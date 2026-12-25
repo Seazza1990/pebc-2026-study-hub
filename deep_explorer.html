@@ -156,10 +156,10 @@
 
         <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
           <div class="flex flex-wrap gap-1.5">
-            <button type="button" data-tier="ALL" class="chip-btn tier-chip active px-2.5 py-1 rounded-full border border-[var(--border)] cursor-pointer">All Tiers</button>
-            <button type="button" data-tier="T1" class="chip-btn tier-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer">🔴 T1 (1047)</button>
-            <button type="button" data-tier="T2" class="chip-btn tier-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer">🟡 T2 (675)</button>
-            <button type="button" data-tier="T3" class="chip-btn tier-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer">🟢 T3 (95)</button>
+            <button type="button" data-tier="ALL" class="chip-btn tier-chip active px-2.5 py-1 rounded-full border border-[var(--border)] cursor-pointer">All · الكل (1820)</button>
+            <button type="button" data-tier="T1" class="chip-btn tier-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer">🔴 T1 أساسية (1047)</button>
+            <button type="button" data-tier="T2" class="chip-btn tier-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer">🟡 T2 مهمة (675)</button>
+            <button type="button" data-tier="T3" class="chip-btn tier-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer">🟢 T3 تفصيلية (98)</button>
             <span class="mx-1 text-[var(--border)]">|</span>
             <button type="button" data-stat="ALL" class="chip-btn stat-chip active px-2.5 py-1 rounded-full border border-[var(--border)] cursor-pointer">All</button>
             <button type="button" data-stat="mastered" class="chip-btn stat-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer">✅ Mastered</button>
@@ -459,7 +459,11 @@
         const [id, mi, tier, title, en, arRule, enWhy, arWhy, enExc, arExc, subs] = r;
         const st = state.prog[id] || '';
         const bCls = st === 'mastered' ? 'border-[var(--success)]' : st === 'review' ? 'border-[var(--warning)]' : 'border-[var(--border)]';
-        const tBadge = tier === 'T1' ? '<span class="text-[var(--error)] font-bold">🔴 T1</span>' : tier === 'T2' ? '<span class="text-[var(--warning)] font-bold">🟡 T2</span>' : '<span class="text-[var(--success)] font-bold">🟢 T3</span>';
+        const tBadge = tier === 'T1'
+          ? '<button type="button" data-tier-jump="T1" title="اعرض القواعد الأساسية T1 فقط" class="px-1.5 py-0.5 rounded-md border border-[var(--error)]/40 bg-[var(--error)]/10 text-[var(--error)] font-bold cursor-pointer">🔴 T1 أساسية</button>'
+          : tier === 'T2'
+          ? '<button type="button" data-tier-jump="T2" title="اعرض القواعد المهمة T2 فقط" class="px-1.5 py-0.5 rounded-md border border-[var(--warning)]/40 bg-[var(--warning)]/10 text-[var(--warning)] font-bold cursor-pointer">🟡 T2 مهمة</button>'
+          : '<button type="button" data-tier-jump="T3" title="اعرض القواعد التفصيلية T3 فقط" class="px-1.5 py-0.5 rounded-md border border-[var(--success)]/40 bg-[var(--success)]/10 text-[var(--success)] font-bold cursor-pointer">🟢 T3 تفصيلية</button>';
         const mName = META[mi] ? META[mi][0] : '';
         const blurCls = state.hideAr ? 'blur-box' : '';
         const subHtml = (subs && subs.length) ? `<div class="v6-sec v6-sub v6-detail space-y-1">
@@ -510,6 +514,21 @@
     }
 
     document.getElementById('rule-list').addEventListener('click', e => {
+      const tj = e.target.closest('[data-tier-jump]');
+      if (tj) {
+        const want = tj.dataset.tierJump;
+        state.tier = (state.tier === want ? 'ALL' : want);
+        state.page = 0;
+        document.querySelectorAll('.tier-chip').forEach(b => {
+          const on = b.dataset.tier === state.tier;
+          b.classList.toggle('active', on);
+          b.classList.toggle('bg-[var(--background)]', !on);
+        });
+        renderRules();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+
       const sb = e.target.closest('[data-st]');
       if (sb) {
         const id = sb.dataset.rid, st = sb.dataset.st;
