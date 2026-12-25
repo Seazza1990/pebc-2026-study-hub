@@ -172,6 +172,10 @@
 
       <!-- RULE LIST -->
       
+      <div id="book-quiz-banner" class="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-2xl border border-[var(--primary)]/30 bg-[var(--primary)]/5">
+        <div class="ar-block text-xs sm:text-sm font-bold text-[var(--foreground)]">🎯 بعد ما تقرأ الكتاب، ثبّت المعلومة بـ 10 حالات امتحانية (5 اختيارات A–E وشرح كل اختيار!)</div>
+        <a id="book-quiz-link" href="./chapter_cases.html?book=0" class="px-3 py-1.5 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-bold whitespace-nowrap no-underline">🎯 اختبر نفسك في الكتاب (10 حالات)</a>
+      </div>
       <div class="v6-toggle-bar pt-1">
         <span class="ar-block text-xs font-bold text-[var(--muted-foreground)]">طريقة العرض:</span>
         <button type="button" id="v6-mode-full" class="v6-mode-btn active">📖 شرح كامل (ترجمة + ليه + استثناء + نقاط فرعية)</button>
@@ -454,6 +458,12 @@
       document.getElementById('prev-btn').disabled = state.page === 0;
       document.getElementById('next-btn').disabled = state.page >= totalPages - 1;
       updateHeader();
+      const bql = document.getElementById('book-quiz-link');
+      if (bql) {
+        const bi = state.mod === -1 ? 0 : state.mod;
+        bql.href = `./chapter_cases.html?book=${bi}`;
+        bql.textContent = state.mod === -1 ? '🎯 امتحانات الـ 13 كتاب (130 حالة)' : `🎯 اختبر نفسك في ${META[bi][0]} (10 حالات)`;
+      }
 
       document.getElementById('rule-list').innerHTML = slice.map(r => {
         const [id, mi, tier, title, en, arRule, enWhy, arWhy, enExc, arExc, subs] = r;
@@ -579,6 +589,13 @@
     renderModChips();
     renderGlossary('');
     renderFamilies('');
+    try {
+      const _sp = new URLSearchParams(location.search);
+      const _md = _sp.get('mod');
+      if (_md !== null && !isNaN(Number(_md)) && Number(_md) >= 0 && Number(_md) < META.length) { state.mod = Number(_md); renderModChips(); renderRules(); }
+      const _sq = _sp.get('search');
+      if (_sq) { state.search = _sq; const _si = document.getElementById('search-input'); if (_si) _si.value = _sq; renderRules(); }
+    } catch (_) {}
     const _fs = document.getElementById('fam-search');
     if (_fs) _fs.addEventListener('input', e => renderFamilies(e.target.value));
     const _fc = document.getElementById('fam-chips');
