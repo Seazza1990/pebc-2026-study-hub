@@ -1,4 +1,4 @@
-const CACHE = 'pebc2026-pwa-v4';
+const CACHE = 'pebc2026-pwa-v5';
 const ASSETS = [
   './', './index.html', './labs_combos.html', './deep_explorer.html',
   './big_pillars.html', './mock_exam.html', './master_app.html',

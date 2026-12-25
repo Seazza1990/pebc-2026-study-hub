@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>PEBC 2026 Master Study App</title>
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <style>
@@ -22,8 +22,44 @@
     .blur-box { filter: blur(6px); user-select: none; transition: filter 0.18s ease; cursor: pointer; }
     .blur-box.revealed { filter: none; user-select: text; }
   </style>
+
+<style id="pebc-pwa-nav-css">
+  #pebc-pwa-nav {
+    position: sticky; top: 0; z-index: 9999;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding: max(8px, env(safe-area-inset-top)) 12px 8px 12px;
+    background: rgba(255, 255, 255, 0.94); border-bottom: 1px solid rgba(20, 93, 160, 0.18);
+    -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
+    direction: ltr;
+  }
+  #pebc-pwa-nav .pnav-group { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+  #pebc-pwa-nav .pnav-btn {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 6px 11px; border-radius: 999px;
+    border: 1px solid #cfe0f2; background: #f0f5fb; color: #132238;
+    font-size: 13px; font-weight: 700; text-decoration: none; cursor: pointer;
+    line-height: 1.2; white-space: nowrap;
+  }
+  #pebc-pwa-nav .pnav-btn:active { transform: scale(0.96); opacity: 0.85; }
+  #pebc-pwa-nav .pnav-title {
+    font-size: 12.5px; font-weight: 700; color: #132238; opacity: 0.88;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: center;
+  }
+</style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+<nav id="pebc-pwa-nav" aria-label="App Navigation">
+  <div class="pnav-group">
+    <button type="button" id="pnav-back" class="pnav-btn">‹ رجوع</button>
+    <a href="./index.html" class="pnav-btn">🏠 الرئيسية</a>
+  </div>
+  <div class="pnav-title">Master Quick App</div>
+  <div class="pnav-group">
+    <a href="./index.html?tab=abbr" class="pnav-btn" title="Abbreviations Glossary">📖 الاختصارات</a>
+  </div>
+</nav>
+
   <div class="max-w-6xl mx-auto px-3 sm:px-5 py-4 space-y-4">
 
     <!-- APP HEADER -->
@@ -1812,5 +1848,20 @@
     calcIV();
     calcEBM();
   </script>
+
+<script id="pebc-pwa-nav-js">
+(function(){
+  var btn = document.getElementById('pnav-back');
+  if (btn) {
+    btn.addEventListener('click', function(){
+      if (window.history.length > 1 && document.referrer && document.referrer.indexOf(window.location.origin) === 0) {
+        window.history.back();
+      } else {
+        window.location.href = './index.html';
+      }
+    });
+  }
+})();
+</script>
 </body>
 </html>
