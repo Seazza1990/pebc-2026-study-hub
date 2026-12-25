@@ -1,7 +1,7 @@
-const CACHE = 'pebc2026-pwa-v21';
+const CACHE = 'pebc2026-pwa-v22';
 const ASSETS = [
   './', './index.html', './labs_combos.html', './deep_explorer.html',
-  './big_pillars.html', './cheat_sheet.html', './recent_2025_audit.html', './drive_audit_status.html', './studybook_audit.html', './phase0_2026_updates.html', './phase1_cvs_updates.html', './pebc_tts.js', './chapter_cases.html', './mock_exam.html', './master_app.html',
+  './big_pillars.html', './cheat_sheet.html', './recent_2025_audit.html', './drive_audit_status.html', './studybook_audit.html', './phase0_2026_updates.html', './phase1_cvs_updates.html', './phase2_end_updates.html', './pebc_tts.js', './chapter_cases.html', './mock_exam.html', './master_app.html',
   './manifest.json', './version.json',
   './icon-180.png', './icon-192.png', './icon-512.png'
 ];
