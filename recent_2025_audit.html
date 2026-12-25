@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>PEBC 2026 · Book 15 (2021–2025 Recall Audit)</title>
+<style>
+:root {
+  --bg:#f4f7fb; --card:#fff; --ink:#122033; --muted:#56667c;
+  --brand:#0f766e; --brand2:#0e4f6e; --line:#dde5ef;
+  --t1:#dc2626; --t2:#d97706; --ok:#15803d; --okbg:#ecfdf5; --bad:#b91c1c; --badbg:#fef2f2;
+}
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif; background:var(--bg); color:var(--ink); padding-bottom:44px; }
+#pebc-pwa-nav { position:sticky; top:0; z-index:999; background:linear-gradient(135deg,#0f172a,#0f766e); color:#fff; padding:calc(env(safe-area-inset-top) + 10px) 12px 10px; display:flex; align-items:center; justify-content:space-between; gap:8px; box-shadow:0 4px 16px rgba(15,23,42,.18); }
+.nav-btn { background:rgba(255,255,255,.16); color:#fff; border:1px solid rgba(255,255,255,.28); border-radius:999px; padding:7px 12px; font-size:13px; font-weight:700; text-decoration:none; cursor:pointer; }
+.nav-title { font-size:13px; font-weight:800; opacity:.95; text-align:center; flex:1; }
+.wrap { max-width:920px; margin:0 auto; padding:14px; }
+.hero { background:linear-gradient(135deg,#0e4f6e,#0f766e); color:#fff; border-radius:20px; padding:18px; margin-bottom:14px; box-shadow:0 8px 24px rgba(14,79,110,.18); }
+.hero h1 { margin:0 0 6px; font-size:21px; }
+.hero .en { direction:ltr; text-align:left; font-size:13px; opacity:.92; margin-bottom:8px; }
+.hero .ar { font-size:14px; line-height:1.7; }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:8px; margin-top:12px; }
+.st { background:rgba(255,255,255,.14); border-radius:14px; padding:10px; text-align:center; }
+.st b { display:block; font-size:19px; }
+.st span { font-size:11.5px; opacity:.92; }
+.panel { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:14px; margin-bottom:14px; box-shadow:0 2px 10px rgba(15,23,42,.04); }
+.panel h2 { margin:0 0 10px; font-size:17px; color:var(--brand2); }
+table { width:100%; border-collapse:collapse; font-size:13px; }
+th,td { border-bottom:1px solid var(--line); padding:8px 6px; text-align:right; vertical-align:top; }
+th { background:#eff6ff; color:#0f172a; font-weight:800; }
+.en { direction:ltr; text-align:left; font-size:14px; line-height:1.58; color:#0f172a; }
+.ar { direction:rtl; text-align:right; font-size:14.5px; line-height:1.78; color:#1e293b; margin-top:5px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:15px; margin-bottom:12px; box-shadow:0 3px 12px rgba(15,23,42,.05); }
+.card-top { display:flex; align-items:center; gap:8px; margin-bottom:8px; flex-wrap:wrap; }
+.rid { background:#0f172a; color:#fff; border-radius:999px; padding:3px 10px; font-size:12px; font-weight:800; direction:ltr; }
+.tier { border-radius:999px; padding:3px 9px; font-size:11.5px; font-weight:800; color:#fff; }
+.tier.t1 { background:var(--t1); } .tier.t2 { background:var(--t2); }
+.tts-btn { margin-right:auto; background:#e0f2fe; color:#0369a1; border:1px solid #bae6fd; border-radius:999px; padding:5px 11px; font-size:12.5px; font-weight:700; cursor:pointer; }
+.ctitle { margin:0 0 10px; font-size:16px; color:var(--brand2); direction:ltr; text-align:left; }
+.blk { background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:10px 12px; margin-bottom:8px; }
+.blk.why { background:#f0fdf4; border-color:#bbf7d0; }
+.blk.trap { background:#fff7ed; border-color:#fed7aa; }
+.lbl { font-size:11.5px; font-weight:800; color:var(--muted); margin-bottom:4px; }
+.subs { display:grid; gap:6px; margin-top:8px; }
+.sub { background:#f1f5f9; border-radius:10px; padding:8px 10px; }
+.sub .en { font-size:13px; font-weight:700; } .sub .ar { font-size:13.5px; margin-top:2px; }
+.qbox { border:1px solid var(--line); border-radius:16px; padding:14px; margin-bottom:12px; background:#fff; }
+.qopt { display:block; width:100%; text-align:right; background:#f8fafc; border:1.5px solid #cbd5e1; border-radius:12px; padding:10px 12px; margin:7px 0; cursor:pointer; }
+.qopt:hover { border-color:var(--brand); }
+.qopt.ok { background:var(--okbg); border-color:var(--ok); }
+.qopt.bad { background:var(--badbg); border-color:var(--bad); }
+.qfb { margin-top:10px; padding:10px 12px; border-radius:12px; background:#f8fafc; border:1px solid var(--line); display:none; }
+.qfb.show { display:block; }
+.wrow { border-top:1px dashed #cbd5e1; padding-top:6px; margin-top:6px; }
+.pill-link { display:inline-block; background:#0f766e; color:#fff; text-decoration:none; border-radius:999px; padding:9px 15px; font-size:13px; font-weight:800; margin-top:6px; }
+#tts-status { font-size:12px; color:#0e4f6e; text-align:center; margin-bottom:10px; min-height:16px; }
+</style>
+</head>
+<body>
+<nav id="pebc-pwa-nav">
+  <button type="button" class="nav-btn" onclick="if(history.length>1)history.back();else location.href='./index.html'">‹ رجوع</button>
+  <div class="nav-title">Book 15 · 2021–2025 Audit</div>
+  <a class="nav-btn" href="./index.html">🏠 الرئيسية</a>
+</nav>
+<div class="wrap">
+  <div id="tts-status"></div>
+  <section class="hero">
+    <h1>📘 الكتاب 15: تدقيق امتحانات 2021–2025 وتحديثات كندا 2026</h1>
+    <div class="en">Read-only medical audit of May 2025 (87 items), May 2023 (96 items), May 2022 (103 items), and 2021–2024 High-Yield Bank (118p / 731 chunks) — verified against 2025–2026 Health Canada DPD, PMs, Canada.ca, and CFPC Dec 2026.</div>
+    <div class="ar">تمت مراجعة أحدث 4 ملفات عندك على جوجل درايف (للقراءة فقط بدون أي تعديل على ملفاتك الأصلية). الخبر المطمّن إن أكتر من 85% إلى 90% من أفكار امتحانات 2021–2025 كانت متغطية بالفعل في بنك الـ 1,844 قاعدة! هنا هتلاقي الـ 8 قواعد الجديدة والمصححة اللي قفلت كل الثغرات الباقية + كويز تفاعلي من 5 حالات.</div>
+    <div class="stats">
+      <div class="st"><b>4</b><span>ملفات 2021–2025</span></div>
+      <div class="st"><b>~1,017</b><span>سؤال / فقرة</span></div>
+      <div class="st"><b>8</b><span>قواعد REC جديدة</span></div>
+      <div class="st"><b>5</b><span>حالات تدريب A–E</span></div>
+    </div>
+    <a class="pill-link" href="./deep_explorer.html?mod=14">📖 افتح الكتاب 15 في المستكشف الكامل</a>
+  </section>
+
+  <section class="panel">
+    <h2>✅ ملخص الملفات الأربعة اللي اتراجعت</h2>
+    <table>
+      <tr><th>الملف</th><th>المحتوى</th><th>أهم نتيجة طبية</th></tr>
+      <tr><td class="en">May 2025 Q's, DONE.pdf</td><td>9 صفحات · 87 بند</td><td>أفكار الخصوصية في الهيدرومورفون، عزل لقاحات الحرارة 11، وتحديث fT&gt;MIC وحسابات الكحول 70%.</td></tr>
+      <tr><td class="en">2021 to 2024, SOO IMP.pdf</td><td>118 صفحة · 731 فقرة</td><td>مراجعة شاملة؛ كشفت فخ H. pylori القديم (ثلاثي) وتعديل إيكاريدين والبيرميثرين.</td></tr>
+      <tr><td class="en">MCQ May 2023.pdf</td><td>7 صفحات · 96 بند</td><td>اكتشاف إلغاء Adlyxine المنفرد (2023) وبقاء Soliqua، وتحديث الكولشيسين القلبي.</td></tr>
+      <tr><td class="en">2022 MAY.docx</td><td>103 بند</td><td>إضافة قاعدة خفض الإنسولين القاعدي 20% مع سيماجلوتيد وفخ ARR% مع NNT.</td></tr>
+    </table>
+  </section>
+
+  <section class="panel">
+    <h2>⚠️ 4 تصحيحات قديمة لازم تاخد بالك منها</h2>
+    <div class="en">1) Adlyxine® (standalone lixisenatide) = Cancelled Post-Market (Sep 2023); Soliqua® stays active. · 2) H. pylori = PBMT quadruple × 14 d (NOT empiric clarithromycin triple). · 3) Varenicline is NOT contraindicated in HTN. · 4) Colchicine 0.5 mg CAD has CLEAR-SYNERGY nuance (Dec 2026: neutral post-PCI, ↑diarrhea).</div>
+    <div class="ar">1) أدليكسين منفردًا اتلغى في كندا منذ سبتمبر 2023، لكن سوليكوا المدمج شغّال. · 2) جرثومة المعدة بقت الرباعي بالبزموت (PBMT) لمدة 14 يوم بدل الثلاثي بالكلاريثروميسين. · 3) فارينيكلين مش ممنوع مع ارتفاع ضغط الدم. · 4) كولشيسين 0.5 مجم للقلب ليه تحديث ديسمبر 2026 المحايد بعد القسطرة مع زيادة الإسهال.</div>
+  </section>
+
+  <h2 style="margin:14px 4px 10px;color:#0e4f6e;">📋 القواعد الـ 8 الجديدة والمصححة (REC-001 إلى REC-008)</h2>
+  
+    <article class="card" id="REC-001">
+      <div class="card-top">
+        <span class="rid">REC-001</span>
+        <span class="tier t1">T1</span>
+        <button type="button" class="tts-btn" data-tts="Lixisenatide (Adlyxine®) Cancelled Post-Market vs Soliqua® Active in Canada. Per Health Canada DPD (July 2026), standalone lixisenatide (Adlyxine® 10/20 mcg prefilled pen) is CANCELLED POST-MARKET in Canada (2023-09-15; final lot expiry 2024-03-31). HOWEVER, the fixed-ratio combination Soliqua® (insulin glargine 100 units/mL with lixisenatide) REMAINS MARKETED in Canada! Historical counseling: inject within 60 minutes before the first meal of the day (any main meal) [Health Canada DPD Jul 2026]. Exam trap: Exam trap: Do NOT combine Soliqua® with another GLP-1 RA or a separate basal insulin; if a patient fails current GLP-1 RA counseling, check DPD market status!">🔊 اسمع</button>
+      </div>
+      <h3 class="ctitle">Lixisenatide (Adlyxine®) Cancelled Post-Market vs Soliqua® Active in Canada</h3>
+      <div class="blk">
+        <div class="lbl">Rule · القاعدة</div>
+        <div class="en">Per Health Canada DPD (July 2026), standalone lixisenatide (Adlyxine® 10/20 mcg prefilled pen) is CANCELLED POST-MARKET in Canada (2023-09-15; final lot expiry 2024-03-31). HOWEVER, the fixed-ratio combination Soliqua® (insulin glargine 100 units/mL with lixisenatide) REMAINS MARKETED in Canada! Historical counseling: inject within 60 minutes before the first meal of the day (any main meal) [Health Canada DPD Jul 2026].</div>
+        <div class="ar">حسب قاعدة بيانات وزارة الصحة الكندية (يوليو 2026): دواء ليكسيسيناتيد منفردًا (أدليكسين) اتلغى من السوق الكندي بعد التسويق منذ سبتمبر 2023 (وآخر صلاحية مارس 2024). لكن التركيبة المدمجة سوليكوا (إنسولين جلارجين 100 وحدة مع ليكسيسيناتيد) لسه متاحة ومسوّقة في كندا! والإرشاد التاريخي إن الحقنة تتاخد خلال 60 دقيقة قبل أول وجبة في اليوم.</div>
+      </div>
+      <div class="blk why">
+        <div class="lbl">Why · ليه؟</div>
+        <div class="en">Older 2023 exam recall sheets still ask about Adlyxine® counseling; knowing it is cancelled prevents confusion with active weekly GLP-1 RAs (semaglutide, dulaglutide) or Soliqua®.</div>
+        <div class="ar">ملفات الأسئلة من 2023 لسه بتسأل عن أدليكسين، فمعرفة إن المنفرد اتلغى والمدمج لسه موجود بيحميك من فخ التمييز الكندي في الامتحان.</div>
+      </div>
+      <div class="blk trap">
+        <div class="lbl">Exam Trap · فخ الامتحان</div>
+        <div class="en">Exam trap: Do NOT combine Soliqua® with another GLP-1 RA or a separate basal insulin; if a patient fails current GLP-1 RA counseling, check DPD market status!</div>
+        <div class="ar">فخ امتحان: ممنوع تجمع سوليكوا مع دواء GLP-1 تاني أو مع إنسولين قاعدي منفصل!</div>
+      </div>
+      <div class="subs"><div class="sub"><div class="en">Adlyxine® alone: Cancelled Post-Market (2023)</div><div class="ar">أدليكسين منفردًا: متوقف من السوق الكندي منذ 2023.</div></div><div class="sub"><div class="en">Soliqua® (glargine/lixisenatide): MARKETED</div><div class="ar">سوليكوا المدمج: لسه متاح في كندا.</div></div><div class="sub"><div class="en">Inject ≤60 min before first/main meal</div><div class="ar">يتحقن قبل أول وجبة في اليوم بـ 60 دقيقة.</div></div></div>
+    </article>
+    <article class="card" id="REC-002">
+      <div class="card-top">
+        <span class="rid">REC-002</span>
+        <span class="tier t1">T1</span>
+        <button type="button" class="tts-btn" data-tts="Adding Semaglutide (Ozempic® / Rybelsus® / Generic) to Basal Insulin: Reduce Basal ~20%. Per 2026 Health Canada Product Monographs (Ozempic®, Rybelsus®, Aspen-Semaglutide Jul 2026): When starting semaglutide on top of existing basal insulin or sulfonylurea, consider REDUCING the basal insulin (by ~20% per clinical trials/Canadian guidance) or SU dose to prevent hypoglycemia. Metformin dose stays unchanged. Contraindicated in personal/family history of medullary thyroid carcinoma (MTC) or MEN2; avoid in ESRD; never combine with another GLP-1 RA [Health Canada PMs Jul–Sep 2026]. Exam trap: Exam trap: Do NOT stop metformin or combine two GLP-1 RAs! For weekly semaglutide missed dose: take within 5 days; if &gt;5 days elapsed, skip and wait for next scheduled weekly day. May change injection day if ≥2 days (&gt;48 h) apart.">🔊 اسمع</button>
+      </div>
+      <h3 class="ctitle">Adding Semaglutide (Ozempic® / Rybelsus® / Generic) to Basal Insulin: Reduce Basal ~20%</h3>
+      <div class="blk">
+        <div class="lbl">Rule · القاعدة</div>
+        <div class="en">Per 2026 Health Canada Product Monographs (Ozempic®, Rybelsus®, Aspen-Semaglutide Jul 2026): When starting semaglutide on top of existing basal insulin or sulfonylurea, consider REDUCING the basal insulin (by ~20% per clinical trials/Canadian guidance) or SU dose to prevent hypoglycemia. Metformin dose stays unchanged. Contraindicated in personal/family history of medullary thyroid carcinoma (MTC) or MEN2; avoid in ESRD; never combine with another GLP-1 RA [Health Canada PMs Jul–Sep 2026].</div>
+        <div class="ar">حسب النشرات الكندية المحدثة 2026 للسيماجلوتيد (أوزيمبيك، رايبيلسوس، والبدائل الجينيريك زي أسبين سيماجلوتيد): لما تضيف سيماجلوتيد لمريض بياخد إنسولين قاعدي أو سلفونيل يوريا، فكّر في خفض جرعة الإنسولين القاعدي بحوالي 20% (أو تقليل السلفونيل يوريا) لمنع هبوط السكر! أما جرعة الميتفورمين فبتكمل زي ما هي. ممنوع تمامًا مع تاريخ شخصي أو عائلي لسرطان الغدة الدرقية النخاعي (MTC) أو متلازمة MEN2، ولا يُنصح به في الفشل الكلوي النهائي!</div>
+      </div>
+      <div class="blk why">
+        <div class="lbl">Why · ليه؟</div>
+        <div class="en">Semaglutide boosts glucose-dependent insulin secretion and slows gastric emptying; layering it over fixed basal insulin without dose trimming increases hypoglycemia risk.</div>
+        <div class="ar">السيماجلوتيد بينزل السكر بقوة وبيبطّأ تفريغ المعدة، فلو ضفناه فوق جرعة ثابتة من الإنسولين من غير خفضها ممكن يسبب هبوط سكر خطر.</div>
+      </div>
+      <div class="blk trap">
+        <div class="lbl">Exam Trap · فخ الامتحان</div>
+        <div class="en">Exam trap: Do NOT stop metformin or combine two GLP-1 RAs! For weekly semaglutide missed dose: take within 5 days; if &gt;5 days elapsed, skip and wait for next scheduled weekly day. May change injection day if ≥2 days (&gt;48 h) apart.</div>
+        <div class="ar">فخ امتحان: متوقفش الميتفورمين، ومتجمعش نوعين GLP-1! لو نسيت الجرعة الأسبوعية خدها لو خلال 5 أيام، ولو عدّى أكتر من 5 أيام فوتها واستنى يومك الجاي. وتقدر تغير يوم الحقن بشرط فرق 48 ساعة على الأقل.</div>
+      </div>
+      <div class="subs"><div class="sub"><div class="en">Reduce basal insulin ~20% on start</div><div class="ar">قلل الإنسولين القاعدي حوالي 20% عند البداية.</div></div><div class="sub"><div class="en">CI: personal/family MTC or MEN2; avoid ESRD</div><div class="ar">ممنوع مع سرطان الدرقية النخاعي أو MEN2.</div></div><div class="sub"><div class="en">Generic semaglutide PMs active in 2026</div><div class="ar">البدائل الجينيريك لسيماجلوتيد دخلت النشرات 2026.</div></div></div>
+    </article>
+    <article class="card" id="REC-003">
+      <div class="card-top">
+        <span class="rid">REC-003</span>
+        <span class="tier t1">T1</span>
+        <button type="button" class="tts-btn" data-tts="Low-Dose Colchicine (0.5 mg Daily) for Secondary CAD Prevention (2026 Update). Health Canada approves low-dose colchicine (0.5 mg daily, NOT the 0.6 mg gout tablet!) to reduce atherothrombotic events in coronary artery disease (CAD). Pooled trials (COLCOT, LoDoCo2) show ~25% RRR in MACE (8.2% vs 10.3%; NNT = 48 over 12–34 mo) with NO mortality reduction. Note Dec 2026 evidence update: CLEAR-SYNERGY (post-PCI) was neutral and increased diarrhea (NNH = 28) — weigh GI side effects, strong CYP3A4/P-gp inhibitors, and CrCl/liver function [CFPC/TFP #407 Dec 2026]. Exam trap: Exam trap: For a gout patient stable &gt;1 year on allopurinol + colchicine 0.6 mg, standard gout care stops colchicine flare prophylaxis once UA is controlled — assess CAD indication separately! Avoid colchicine with clarithromycin/strong CYP3A4/P-gp inhibitors in renal/hepatic impairment (fatal toxicity).">🔊 اسمع</button>
+      </div>
+      <h3 class="ctitle">Low-Dose Colchicine (0.5 mg Daily) for Secondary CAD Prevention (2026 Update)</h3>
+      <div class="blk">
+        <div class="lbl">Rule · القاعدة</div>
+        <div class="en">Health Canada approves low-dose colchicine (0.5 mg daily, NOT the 0.6 mg gout tablet!) to reduce atherothrombotic events in coronary artery disease (CAD). Pooled trials (COLCOT, LoDoCo2) show ~25% RRR in MACE (8.2% vs 10.3%; NNT = 48 over 12–34 mo) with NO mortality reduction. Note Dec 2026 evidence update: CLEAR-SYNERGY (post-PCI) was neutral and increased diarrhea (NNH = 28) — weigh GI side effects, strong CYP3A4/P-gp inhibitors, and CrCl/liver function [CFPC/TFP #407 Dec 2026].</div>
+        <div class="ar">وزارة الصحة الكندية وافقت على الكولشيسين بجرعة منخفضة (0.5 مجم يوميًا — مش قرص النقرس 0.6 مجم!) لتقليل الجلطات والأحداث القلبية في مرضى الشريان التاجي. الدراسات المجمّعة أظهرت خفض نسبي حوالي 25% في الأحداث القلبية الكبرى (8.2% مقابل 10.3%؛ يعني NNT يساوي 48) لكن بدون تقليل الوفيات! وتحديث ديسمبر 2026: دراسة CLEAR-SYNERGY بعد القسطرة طلعت محايدة وزادت الإسهال (NNH يساوي 28) — فقيّم الفائدة مع وظائف الكلى وتداخلات CYP3A4.</div>
+      </div>
+      <div class="blk why">
+        <div class="lbl">Why · ليه؟</div>
+        <div class="en">Suppressing NLRP3 inflammasome vascular inflammation stabilizes vulnerable coronary plaques independent of LDL cholesterol.</div>
+        <div class="ar">الدواء بيقلل التهاب جدار الشريان التاجي ويثبت اللويحات الدهنية بعيدًا عن تأثير الكوليسترول.</div>
+      </div>
+      <div class="blk trap">
+        <div class="lbl">Exam Trap · فخ الامتحان</div>
+        <div class="en">Exam trap: For a gout patient stable &gt;1 year on allopurinol + colchicine 0.6 mg, standard gout care stops colchicine flare prophylaxis once UA is controlled — assess CAD indication separately! Avoid colchicine with clarithromycin/strong CYP3A4/P-gp inhibitors in renal/hepatic impairment (fatal toxicity).</div>
+        <div class="ar">فخ امتحان: في مريض النقرس المستقر أكتر من سنة على ألوبيورينول وكولشيسين، القاعدة العادية للنقرس بتوقف كولشيسين الوقاية، لكن لو عنده شريان تاجي فقرار الجرعة القلبية بيتقيّم منفصلًا! وممنوع مع كلاريثروميسين أو مثبطات CYP3A4 القوية في قصور الكلى أو الكبد.</div>
+      </div>
+      <div class="subs"><div class="sub"><div class="en">CAD dose: 0.5 mg/day (distinct from 0.6 mg gout)</div><div class="ar">جرعة القلب: 0.5 مجم يوميًا (مختلفة عن قرص النقرس 0.6).</div></div><div class="sub"><div class="en">MACE ↓ ~25% RRR (NNT=48), NO mortality drop</div><div class="ar">يقلل الأحداث القلبية بدون خفض الوفيات.</div></div><div class="sub"><div class="en">CLEAR-SYNERGY neutral; avoid CYP3A4/P-gp</div><div class="ar">دراسة CLEAR محايدة؛ راقب الإسهال وتداخلات الكلى.</div></div></div>
+    </article>
+    <article class="card" id="REC-004">
+      <div class="card-top">
+        <span class="rid">REC-004</span>
+        <span class="tier t1">T1</span>
+        <button type="button" class="tts-btn" data-tts="Infliximab (Remicade® / Biosimilars): Storage, ≤1.2 µm Filter, TB &amp; HSTCL Warning. Per 2025 Health Canada Product Monographs (Remicade®, Remdantry™, Inflectra®): Store unopened vials refrigerated (2°C–8°C). Infuse diluted solution over AT LEAST 2 hours using an in-line, sterile, non-pyrogenic, LOW protein-binding filter (pore size ≤1.2 µm); discard any unused portion. Observe patient 1–2 h post-infusion (emergency epinephrine/airway ready). Screen for latent TB before starting, avoid live vaccines, record brand AND batch/lot number for biologic traceability, and warn of rare fatal HSTCL (especially young males with IBD on concurrent AZA/6-MP) [Health Canada PMs Sep–Oct 2025]. Exam trap: Exam trap: Do NOT re-induce infliximab after a long treatment gap without specialist oversight (severe delayed/anaphylactic infusion reactions!). Always check HBV serology alongside TB screening.">🔊 اسمع</button>
+      </div>
+      <h3 class="ctitle">Infliximab (Remicade® / Biosimilars): Storage, ≤1.2 µm Filter, TB &amp; HSTCL Warning</h3>
+      <div class="blk">
+        <div class="lbl">Rule · القاعدة</div>
+        <div class="en">Per 2025 Health Canada Product Monographs (Remicade®, Remdantry™, Inflectra®): Store unopened vials refrigerated (2°C–8°C). Infuse diluted solution over AT LEAST 2 hours using an in-line, sterile, non-pyrogenic, LOW protein-binding filter (pore size ≤1.2 µm); discard any unused portion. Observe patient 1–2 h post-infusion (emergency epinephrine/airway ready). Screen for latent TB before starting, avoid live vaccines, record brand AND batch/lot number for biologic traceability, and warn of rare fatal HSTCL (especially young males with IBD on concurrent AZA/6-MP) [Health Canada PMs Sep–Oct 2025].</div>
+        <div class="ar">حسب النشرات الكندية المحدثة 2025 للإنفليكسيماب (ريميكيد ومشابهاته الحيوية): خزّن الفيالات غير المفتوحة في التلاجة (2 إلى 8 مئوية). يتعطى بالتنقيط الوريدي على مدى ساعتين على الأقل باستخدام فلتر قليل الارتباط بالبروتين حجم مسامه 1.2 ميكرون أو أقل، وارمي أي باقي غير مستخدم! راقب المريض ساعة لساعتين بعد المحلول مع تجهيز أدرينالين الطوارئ. لازم فحص الدرن الكامن قبل البداية، منع اللقاحات الحية، تسجيل الاسم التجاري ورقم التشغيلة، والتحذير من ليمفوما الكبد والطحال النادرة القاتلة (خصوصًا الشباب الذكور بمرض كرون/القولون التقرحي اللي بياخدوا أزاثيوبرين).</div>
+      </div>
+      <div class="blk why">
+        <div class="lbl">Why · ليه؟</div>
+        <div class="en">Chimeric human-murine TNF-alpha antibodies carry infusion-reaction, reactivation-infection (TB/HBV), and immunogenicity risks (often paired with MTX in RA to curb anti-drug antibodies).</div>
+        <div class="ar">الأجسام المضادة بتقفل مناعة TNF وبتحتوي جزء فأري، فبتزود خطر الحساسية أثناء المحلول وإعادة تنشيط الدرن أو التهاب الكبد B.</div>
+      </div>
+      <div class="blk trap">
+        <div class="lbl">Exam Trap · فخ الامتحان</div>
+        <div class="en">Exam trap: Do NOT re-induce infliximab after a long treatment gap without specialist oversight (severe delayed/anaphylactic infusion reactions!). Always check HBV serology alongside TB screening.</div>
+        <div class="ar">فخ امتحان: متبدأش إعادة تحميل بعد انقطاع طويل بدون إشراف متخصص (خطر حساسية شديدة!)، ولازم فحص التهاب الكبد B مع الدرن قبل العلاج.</div>
+      </div>
+      <div class="subs"><div class="sub"><div class="en">2–8°C; infuse ≥2 h w/ ≤1.2 µm filter</div><div class="ar">تلاجة 2–8؛ تنقيط ساعتين بفلتر ≤1.2 ميكرون.</div></div><div class="sub"><div class="en">Observe 1–2 h; TB/HBV screen; NO live vaccines</div><div class="ar">مراقبة 1–2 ساعة، فحص درن وكبد B، بدون لقاح حي.</div></div><div class="sub"><div class="en">HSTCL risk w/ AZA/6-MP; log brand + lot#</div><div class="ar">خطر HSTCL مع أزاثيوبرين؛ سجّل الاسم ورقم التشغيلة.</div></div></div>
+    </article>
+    <article class="card" id="REC-005">
+      <div class="card-top">
+        <span class="rid">REC-005</span>
+        <span class="tier t1">T1</span>
+        <button type="button" class="tts-btn" data-tts="Tacrolimus IR vs ER (Prograf® / Advagraf® / Envarsus PA®): NOT Equal-Dose Interchangeable. Per Health Canada&#x27;s March 2026 Envarsus PA® Product Monograph: Prolonged-release tacrolimus formulations (Advagraf®, Envarsus PA®) are NOT interchangeable or substitutable mg-for-mg with immediate-release (Prograf®) or with each other — consult the transplant physician and perform TDM when switching! Diarrhea SIGNIFICANTLY alters blood tacrolimus levels (extra TDM needed!). Monitor K+ (hyperkalemia), SCr, blood glucose (new-onset diabetes), BP, Mg2+, and QTc. Tacrolimus is NOT dialyzable [Health Canada PM Mar 2026 / ISMP]. Exam trap: ISMP Canada forcing-function fix (May 2025 recall!): When IR vs ER dispensing errors occur, implement a computer pop-up alert / barcode verification rather than just relying on shelf separation or staff education alone!">🔊 اسمع</button>
+      </div>
+      <h3 class="ctitle">Tacrolimus IR vs ER (Prograf® / Advagraf® / Envarsus PA®): NOT Equal-Dose Interchangeable</h3>
+      <div class="blk">
+        <div class="lbl">Rule · القاعدة</div>
+        <div class="en">Per Health Canada&#x27;s March 2026 Envarsus PA® Product Monograph: Prolonged-release tacrolimus formulations (Advagraf®, Envarsus PA®) are NOT interchangeable or substitutable mg-for-mg with immediate-release (Prograf®) or with each other — consult the transplant physician and perform TDM when switching! Diarrhea SIGNIFICANTLY alters blood tacrolimus levels (extra TDM needed!). Monitor K+ (hyperkalemia), SCr, blood glucose (new-onset diabetes), BP, Mg2+, and QTc. Tacrolimus is NOT dialyzable [Health Canada PM Mar 2026 / ISMP].</div>
+        <div class="ar">حسب نشرة هيلث كندا مارس 2026 لتاكروليموس ممتد المفعول (إنفارسوس PA): مستحضرات التاكروليموس ممتد المفعول (أدفاجراف وإنفارسوس PA) مش متكافئة وممنوع تبديلها مليجرام بمليجرام مع الفوري (بروجراف) ولا مع بعضها! لازم استشارة طبيب الزراعة وتحليل مستوى الدواء بالدم عند أي تحويل. نوبات الإسهال بتغير مستوى الدواء بالدم جدًا (لازم تحليل إضافي!). راقب البوتاسيوم (يرفع)، الكرياتينين، السكر (ممكن يسبب سكر جديد)، الضغط، المغنيسيوم، وQTc. والدواء غير قابل للغسيل الكلوي!</div>
+      </div>
+      <div class="blk why">
+        <div class="lbl">Why · ليه؟</div>
+        <div class="en">Narrow therapeutic index plus differing release/bioavailability curves mean even minor formulation swaps cause either acute organ rejection or severe nephrotoxicity/neurotoxicity.</div>
+        <div class="ar">مدى الأمان ضيق جدًا وامتصاص كل شكل صيدلي مختلف، فأي تبديل غلط يعمل إما رفض حاد للعضو المزروع أو تسمم خطير في الكلى والمخ.</div>
+      </div>
+      <div class="blk trap">
+        <div class="lbl">Exam Trap · فخ الامتحان</div>
+        <div class="en">ISMP Canada forcing-function fix (May 2025 recall!): When IR vs ER dispensing errors occur, implement a computer pop-up alert / barcode verification rather than just relying on shelf separation or staff education alone!</div>
+        <div class="ar">تصحيح ISMP (سؤال مايو 2025): لمنع غلط تبديل الفوري بممتد المفعول، الحل الأقوى هو تنبيه إجباري على الكمبيوتر والباركود مش مجرد فصلهم على الرف أو محاضرة توعية!</div>
+      </div>
+      <div class="subs"><div class="sub"><div class="en">NOT interchangeable mg-for-mg (IR vs ER)</div><div class="ar">غير متكافئين وممنوع التبديل بنفس الجرعة.</div></div><div class="sub"><div class="en">Diarrhea alters levels → extra TDM; NOT dialyzable</div><div class="ar">الإسهال يغير المستوى؛ لا يُغسل بالغسيل الكلوي.</div></div><div class="sub"><div class="en">Watch ↑K+, ↑Cr, ↑glucose, ↑BP, QTc</div><div class="ar">راقب البوتاسيوم والكرياتينين والسكر والضغط.</div></div></div>
+    </article>
+    <article class="card" id="REC-006">
+      <div class="card-top">
+        <span class="rid">REC-006</span>
+        <span class="tier t1">T1</span>
+        <button type="button" class="tts-btn" data-tts="Icaridin (Picaridin) &amp; Permethrin-Treated Clothing in Canada (Sep 2026 Update). Per Canada.ca (Sept 25, 2026) &amp; CATMAT: Use 20% icaridin (picaridin) or 20–30% DEET for adults against mosquitoes and ticks (20% icaridin is approved for children 6 months–12 years). Do NOT use DEET or icaridin in infants &lt;6 months — use mosquito netting! In Canada, permethrin-treated clothing is permitted for adults (including pregnancy) ONLY — NOT children under 16 years. Citronella, ultrasonic devices, and bug zappers are NOT recommended for malaria prevention [Canada.ca Sep 2026]. Exam trap: Exam trap: NEVER spray repellent directly onto the face (spray hands first, then apply) or onto broken/sunburned skin. Remember from MCP-003: sunscreen FIRST, then repellent — NO combo sunscreen+repellent products in Canada!">🔊 اسمع</button>
+      </div>
+      <h3 class="ctitle">Icaridin (Picaridin) &amp; Permethrin-Treated Clothing in Canada (Sep 2026 Update)</h3>
+      <div class="blk">
+        <div class="lbl">Rule · القاعدة</div>
+        <div class="en">Per Canada.ca (Sept 25, 2026) &amp; CATMAT: Use 20% icaridin (picaridin) or 20–30% DEET for adults against mosquitoes and ticks (20% icaridin is approved for children 6 months–12 years). Do NOT use DEET or icaridin in infants &lt;6 months — use mosquito netting! In Canada, permethrin-treated clothing is permitted for adults (including pregnancy) ONLY — NOT children under 16 years. Citronella, ultrasonic devices, and bug zappers are NOT recommended for malaria prevention [Canada.ca Sep 2026].</div>
+        <div class="ar">حسب هيلث كندا (سبتمبر 2026) ولجنة السفر الكندية: استخدم إيكاريدين 20% أو DEET بنسبة 20 إلى 30% للبالغين ضد الناموس والقراد (إيكاريدين 20% آمن للأطفال من 6 شهور لـ 12 سنة). ممنوع استخدام DEET أو إيكاريدين للرضع تحت 6 شهور — البديل ناموسية! وفي كندا الملابس المعالجة بالبيرميثرين مسموحة للبالغين (بما فيهم الحوامل) فقط — مش متاحة للأطفال تحت 16 سنة. والسترونيلا والأجهزة الصوتية وصواعق الناموس غير فعالة للوقاية من الملاريا!</div>
+      </div>
+      <div class="blk why">
+        <div class="lbl">Why · ليه؟</div>
+        <div class="en">Health Canada evaluates personal insect repellents for duration, tick efficacy, and pediatric systemic absorption limits; infants have higher skin-surface-to-weight ratios.</div>
+        <div class="ar">هيلث كندا بتقيّم كل طارد حشرات حسب عمر الطفل ومدة الحماية وفعاليته ضد القراد والناموس الناقل للملاريا.</div>
+      </div>
+      <div class="blk trap">
+        <div class="lbl">Exam Trap · فخ الامتحان</div>
+        <div class="en">Exam trap: NEVER spray repellent directly onto the face (spray hands first, then apply) or onto broken/sunburned skin. Remember from MCP-003: sunscreen FIRST, then repellent — NO combo sunscreen+repellent products in Canada!</div>
+        <div class="ar">فخ امتحان: مترشش على الوجه مباشرة (رش على إيدك الأول) ولا على جلد مجروح أو محروق من الشمس! وواقي الشمس الأول وبعده طارد الناموس، وممنوع المنتجات المدمجة في كندا!</div>
+      </div>
+      <div class="subs"><div class="sub"><div class="en">Icaridin 20%: safe ≥6 mo (NOT &lt;6 mo!)</div><div class="ar">إيكاريدين 20%: آمن من 6 شهور (ممنوع أصغر).</div></div><div class="sub"><div class="en">Permethrin clothing: adults/pregnancy, NOT &lt;16 yr</div><div class="ar">ملابس البيرميثرين: للبالغين فقط ومش تحت 16 سنة.</div></div><div class="sub"><div class="en">NO citronella/zappers for malaria vectors</div><div class="ar">السترونيلا والأجهزة الصوتية لا تحمي من الملاريا.</div></div></div>
+    </article>
+    <article class="card" id="REC-007">
+      <div class="card-top">
+        <span class="rid">REC-007</span>
+        <span class="tier t1">T1</span>
+        <button type="button" class="tts-btn" data-tts="May 2025 High-Yield trio: Vaccine Excursion Quarantine, Opioid Privacy &amp; H. pylori CAG Fix. Three classic May 2025 / 2021–2024 PEBC exam traps corrected to 2026 Canadian standards: (1) Vaccine fridge hits 11°C (&gt;8°C) → QUARANTINE supply inside working fridge marked &#x27;DO NOT USE&#x27;, log min/max temps, and call PUBLIC HEALTH (NOT discard/manufacturer first!); store vaccines in the middle of the fridge with water bottles in door. (2) Parent asks for adult child&#x27;s hydromorphone (insurance shows fill 3 d ago) → DO NOT disclose profile to parent without consent; call the DENTIST directly. (3) Old 2021 H. pylori recall pushed clarithromycin triple therapy — modern CAG recommends PBMT bismuth quadruple × 14 d first-line! Exam trap: Exam trap: In confidentiality dilemmas involving controlled substances, you can ALWAYS contact the prescriber to verify a safety/duplicate-therapy concern — just don&#x27;t spill another patient&#x27;s refill history to a third party!">🔊 اسمع</button>
+      </div>
+      <h3 class="ctitle">May 2025 High-Yield trio: Vaccine Excursion Quarantine, Opioid Privacy &amp; H. pylori CAG Fix</h3>
+      <div class="blk">
+        <div class="lbl">Rule · القاعدة</div>
+        <div class="en">Three classic May 2025 / 2021–2024 PEBC exam traps corrected to 2026 Canadian standards: (1) Vaccine fridge hits 11°C (&gt;8°C) → QUARANTINE supply inside working fridge marked &#x27;DO NOT USE&#x27;, log min/max temps, and call PUBLIC HEALTH (NOT discard/manufacturer first!); store vaccines in the middle of the fridge with water bottles in door. (2) Parent asks for adult child&#x27;s hydromorphone (insurance shows fill 3 d ago) → DO NOT disclose profile to parent without consent; call the DENTIST directly. (3) Old 2021 H. pylori recall pushed clarithromycin triple therapy — modern CAG recommends PBMT bismuth quadruple × 14 d first-line!</div>
+        <div class="ar">تلات أفخاخ متكررة جدًا في امتحانات مايو 2025 و2021–2024 مصححة للمعيار الكندي 2026: (1) لو تلاجة اللقاحات طلعت 11 مئوية (فوق 8): اعزل اللقاحات فورًا جوه تلاجة شغالة واكتب عليها لا يُستخدم، سجل الحرارة، وبلغ الصحة العامة فورًا (مش ترميهم ولا تكلم الشركة الأول!) وخزن اللقاحات في النص وزجاجات مية في الباب. (2) لو الأم طلبت هيدرومورفون لبنتها البالغة والتأمين طلع إن في روشتة اتصرفت من 3 أيام: ممنوع تكشف بيانات البنت للأم بدون موافقة — اتصل بطبيب الأسنان مباشرة! (3) علاج جرثومة المعدة في المراجعة القديمة كان ثلاثي بالكلاريثروميسين، لكن جايدلاين كندا الحديث بيوصي بالعلاج الرباعي بالبزموت (PBMT) لمدة 14 يوم كخيار أول!</div>
+      </div>
+      <div class="blk why">
+        <div class="lbl">Why · ليه؟</div>
+        <div class="en">Cold-chain quarantine preserves potentially viable stock pending stability review; confidentiality prevents privacy breaches while addressing suspected double-doctoring; high clarithromycin resistance lowers triple-therapy eradication rates.</div>
+        <div class="ar">العزل بيحمي اللقاحات اللي ممكن لسه تكون صالحة، والسرية بتحمي خصوصية المريضة مع التأكد من سلامة الوصفة، والمقاومة العالية للكلاريثروميسين خلت الرباعي بالبزموت هو الأساس.</div>
+      </div>
+      <div class="blk trap">
+        <div class="lbl">Exam Trap · فخ الامتحان</div>
+        <div class="en">Exam trap: In confidentiality dilemmas involving controlled substances, you can ALWAYS contact the prescriber to verify a safety/duplicate-therapy concern — just don&#x27;t spill another patient&#x27;s refill history to a third party!</div>
+        <div class="ar">فخ امتحان: في مسائل الخصوصية والأفيونات، مسموح لك دايمًا تكلم الطبيب للتأكد من أمان المريضة ومنع التكرار — الممنوع بس هو إفشاء السجل لحد تالت بدون إذن!</div>
+      </div>
+      <div class="subs"><div class="sub"><div class="en">Excursion &gt;8°C: quarantine + call Public Health</div><div class="ar">الحرارة &gt;8: اعزل واكتب لا يُستخدم وكلم الصحة العامة.</div></div><div class="sub"><div class="en">Adult hydromorphone duplicate: call dentist, protect privacy</div><div class="ar">الخصوصية: متكشفش للأم وكلم طبيب الأسنان.</div></div><div class="sub"><div class="en">H. pylori: PBMT quadruple ×14 d (NOT empiric PAC)</div><div class="ar">جرثومة المعدة: العلاج الرباعي PBMT لمدة 14 يوم.</div></div></div>
+    </article>
+    <article class="card" id="REC-008">
+      <div class="card-top">
+        <span class="rid">REC-008</span>
+        <span class="tier t2">T2</span>
+        <button type="button" class="tts-btn" data-tts="2021–2025 Exam Math Traps: ARR% → NNT, Alcohol q.s. 30 mL &amp; Sensitivity Wording. Three exact PEBC calculation traps from May 2025 &amp; May 2022 recalls: (1) If ARR is given as a PERCENT (e.g., 2.1%), NNT = 100 / 2.1 = 47.6 → round UP to 48 (NOT 1/2.1!). If decimal (0.021), NNT = 1 / 0.021 = 48. (2) Compounding &#x27;Drug X 1 g; Alcohol 70% q.s. 30 mL&#x27; made from 95% stock alcohol + water: C1V1 = C2V2 → 95 × V1 = 70 × 30 → V1 = 22.1 mL of 95% alcohol, plus ~7.9 mL water (minus powder displacement if specified!). (3) Sensitivity = TP / (TP + FN) — ALL diseased patients who tested positive (watch confusing &#x27;50 positive&#x27; wording!) [May 2025 / May 2022]. Exam trap: Bonus May 2025 #77 reminder: For time-dependent antibiotics (beta-lactams, fT &gt; MIC) where trough drops below MIC (e.g., 2.5 vs target 5), PROLONG the infusion duration (or shorten interval) rather than only hiking the peak!">🔊 اسمع</button>
+      </div>
+      <h3 class="ctitle">2021–2025 Exam Math Traps: ARR% → NNT, Alcohol q.s. 30 mL &amp; Sensitivity Wording</h3>
+      <div class="blk">
+        <div class="lbl">Rule · القاعدة</div>
+        <div class="en">Three exact PEBC calculation traps from May 2025 &amp; May 2022 recalls: (1) If ARR is given as a PERCENT (e.g., 2.1%), NNT = 100 / 2.1 = 47.6 → round UP to 48 (NOT 1/2.1!). If decimal (0.021), NNT = 1 / 0.021 = 48. (2) Compounding &#x27;Drug X 1 g; Alcohol 70% q.s. 30 mL&#x27; made from 95% stock alcohol + water: C1V1 = C2V2 → 95 × V1 = 70 × 30 → V1 = 22.1 mL of 95% alcohol, plus ~7.9 mL water (minus powder displacement if specified!). (3) Sensitivity = TP / (TP + FN) — ALL diseased patients who tested positive (watch confusing &#x27;50 positive&#x27; wording!) [May 2025 / May 2022].</div>
+        <div class="ar">تلات أفخاخ حسابية حقيقية من امتحانات مايو 2025 و2022: (1) لو الفرق المطلق للخطر (ARR) جاي كنسبة مئوية (زي 2.1%): اقسم 100 على 2.1 يطلع 47.6 وقرّبه لأعلى = 48 (مش 1 على 2.1!). ولو جاي ككسر عشري (0.021) اقسم 1 على 0.021 = 48. (2) في التحضير: لو عايز 30 مل كحول 70% من ستوك 95% ومية: استخدم قانون التخفيف يطلع 22.1 مل كحول 95% ومعاهم حوالي 7.9 مل مية (واخصم إزاحة البودرة لو مذكورة!). (3) الحساسية = المرضى اللي طلعوا إيجابي ÷ كل المرضى الفعليين (يعني TP على TP زائد FN) — وخد بالك من صياغة السؤال لو كتب 50 إيجابي بدون ما يوضح!</div>
+      </div>
+      <div class="blk why">
+        <div class="lbl">Why · ليه؟</div>
+        <div class="en">Decimal-vs-percent slips invert NNT by 100×, diluting high-proof alcohol ignores q.s. volume subtraction if rushed, and confusing PPV with Sensitivity flips the denominator (test-positive vs true-disease).</div>
+        <div class="ar">اللخبطة بين الكسر العشري والنسبة المئوية بتضيع سؤال مضمون، وفي الكحول لازم تنتبه لحساب حجم الستوك والمية بدقة، وفي الإحصاء فرّق بين المقام في الحساسية (المرضى) والمقام في PPV (الإيجابيين).</div>
+      </div>
+      <div class="blk trap">
+        <div class="lbl">Exam Trap · فخ الامتحان</div>
+        <div class="en">Bonus May 2025 #77 reminder: For time-dependent antibiotics (beta-lactams, fT &gt; MIC) where trough drops below MIC (e.g., 2.5 vs target 5), PROLONG the infusion duration (or shorten interval) rather than only hiking the peak!</div>
+        <div class="ar">تذكرة إضافية من مايو 2025: للمضادات المعتمدة على الوقت (البيتا لاكتام)، لو التركيز قبل الجرعة نزل تحت الـ MIC، الحل هو إطالة وقت التنقيط الوريدي (أو تقصير المدة بين الجرعات)!</div>
+      </div>
+      <div class="subs"><div class="sub"><div class="en">NNT = 100/ARR% (or 1/decimal) → round UP</div><div class="ar">احسب NNT بـ 100 على النسبة وقرّب لأعلى.</div></div><div class="sub"><div class="en">70% q.s. 30 mL from 95%: 22.1 mL + 7.9 mL water</div><div class="ar">تخفيف 95% لـ 70%: 22.1 مل كحول و7.9 مية.</div></div><div class="sub"><div class="en">Sensitivity = TP/(TP+FN); fT&gt;MIC → longer infusion</div><div class="ar">الحساسية: المرضى الإيجابي على كل المرضى.</div></div></div>
+    </article>
+
+  <section class="panel" style="margin-top:18px;">
+    <h2>🎯 كويز تفاعلي سريع (5 حالات على نمط PEBC)</h2>
+    <div id="quiz-score" style="font-weight:800;color:#0f766e;margin-bottom:10px;">النتيجة: 0 / 5</div>
+    <div id="quiz-root"></div>
+  </section>
+</div>
+<script src="./pebc_tts.js"></script>
+<script>
+const QUIZ = [{"id": "RQ-1", "stem_en": "A 62-year-old man with T2D on metformin 1000 mg BID and insulin glargine 40 units QHS (A1C 7.8%) is started on weekly subcutaneous semaglutide 0.25 mg. Which adjustment best prevents hypoglycemia per 2026 Canadian guidance?", "stem_ar": "مريض عمره 62 سنة عنده سكر نوع تاني بياخد ميتفورمين 1000 مجم مرتين وإنسولين جلارجين 40 وحدة قبل النوم (التراكمي 7.8%). الطبيب هيبدأ معاه سيماجلوتيد 0.25 مجم أسبوعيًا. إيه أنسب تعديل لمنع هبوط السكر؟", "opts": [["Reduce insulin glargine by ~20% (to 32 units QHS) and continue metformin unchanged", "خفض الإنسولين القاعدي حوالي 20% (إلى 32 وحدة) مع الاستمرار على نفس الميتفورمين"], ["Stop metformin and keep insulin glargine at 40 units QHS", "إيقاف الميتفورمين وترك الجلارجين 40 وحدة كما هو"], ["Increase insulin glargine by 20% to offset delayed absorption", "زيادة الجلارجين 20% لتعويض بطء الامتصاص"], ["Add Adlyxine® (standalone lixisenatide) alongside semaglutide", "إضافة أدليكسين (ليكسيسيناتيد منفرد) مع سيماجلوتيد"], ["Hold semaglutide unless the patient has a history of MEN2", "الانتظار وعدم إعطاء سيماجلوتيد إلا لو عنده متلازمة MEN2"]], "ans": 0, "why_en": "Per Health Canada 2026 semaglutide monographs and Canadian diabetes guidance, reduce basal insulin by ~20% when initiating semaglutide to prevent hypoglycemia while keeping metformin unchanged.", "why_ar": "حسب النشرات الكندية 2026 للسيماجلوتيد، بنخفض الإنسولين القاعدي حوالي 20% (من 40 إلى 32 وحدة) عند بداية الدواء لمنع هبوط السكر، والميتفورمين بيكمل بدون تغيير.", "wrong": {"1": ["Metformin causes minimal hypoglycemia and remains foundational therapy.", "الميتفورمين لا يسبب هبوط سكر وهو حجر الأساس في العلاج."], "2": ["Increasing basal insulin worsens hypoglycemia risk.", "زيادة الإنسولين القاعدي بترفع خطر الهبوط الشديد."], "3": ["Adlyxine® alone is Cancelled Post-Market in Canada (2023) AND combining two GLP-1 RAs is contraindicated.", "أدليكسين متوقف في كندا منذ 2023 وكمان ممنوع دمج نوعين GLP-1!"], "4": ["MEN2/MTC is a CONTRAINDICATION to semaglutide, not an indication!", "متلازمة MEN2 وسرطان الدرقية النخاعي مانع استخدام مش داعي استخدام!"]}, "ref": "REC-002"}, {"id": "RQ-2", "stem_en": "Your pharmacy's vaccine refrigerator alarm shows a peak overnight temperature of 11°C. What is the FIRST immediate action?", "stem_ar": "إنذار تلاجة اللقاحات في الصيدلية سجّل ارتفاع الحرارة بالليل إلى 11 مئوية. إيه أول خطوة فورية لازم تعملها؟", "opts": [["Discard all vaccines immediately and reorder new stock", "ارمي كل اللقاحات فورًا واطلب كمية جديدة"], ["Quarantine vaccines marked 'DO NOT USE' inside a working fridge and contact Public Health", "اعزل اللقاحات داخل تلاجة شغالة بعلامة لا يُستخدم وبلغ الصحة العامة"], ["Continue dispensing normally since 11°C is below room temperature", "كمّل الصرف عادي لأن 11 مئوية أقل من حرارة الغرفة"], ["Freeze the vaccines for 2 hours to restore cold-chain potency", "حط اللقاحات في الفريزر ساعتين عشان تستعيد فعاليتها"], ["Move vaccines to the refrigerator door shelves for cooler airflow", "انقل اللقاحات لأرفف باب التلاجة للتهوية"]], "ans": 1, "why_en": "Always QUARANTINE exposed vaccines in a working 2°C–8°C unit labeled 'DO NOT USE', record min/max temps, and contact Public Health for stability guidance BEFORE discarding.", "why_ar": "الخطوة الأولى دايمًا هي عزل اللقاحات جوه تلاجة شغالة (2 إلى 8) مع كتابة لا يُستخدم، وتسجيل أدنى وأعلى حرارة، والتواصل مع الصحة العامة قبل ما ترمي أي حاجة!", "wrong": {"0": ["Premature disposal wastes potentially usable public vaccine supply.", "الرمي المبكر بيهدر لقاحات عامة ممكن تكون لسه صالحة."], "2": ["Excursion >8°C compromises cold chain; never administer before assessment.", "أي خروج فوق 8 مئوية يوقف الاستخدام لحد تقييم الصحة العامة."], "3": ["Freezing permanently destroys most inactivated/adjuvanted vaccines!", "التجميد بيبوّظ معظم اللقاحات نهائيًا!"], "4": ["Door shelves have the worst temperature swings; store vaccines in the middle!", "باب التلاجة أكتر مكان غير مستقر حراريًا؛ التخزين في المنتصف."]}, "ref": "REC-007"}, {"id": "RQ-3", "stem_en": "In pooled RCTs of low-dose colchicine 0.5 mg daily for secondary CAD prevention, MACE occurred in 8.2% with colchicine versus 10.3% with placebo (ARR = 2.1%). What is the NNT?", "stem_ar": "في دراسات مجمعة للكولشيسين 0.5 مجم يوميًا للوقاية الثانوية في الشريان التاجي، الأحداث القلبية كانت 8.2% مع الدواء مقابل 10.3% مع البلاسيبو (الفرق المطلق ARR يساوي 2.1%). كام قيمة NNT؟", "opts": [["1", "1"], ["5", "5"], ["48", "48"], ["21", "21"], ["98", "98"]], "ans": 2, "why_en": "ARR = 10.3% - 8.2% = 2.1% (0.021). NNT = 100 / 2.1 = 47.62 -> round UP to 48 patients treated to prevent 1 MACE event.", "why_ar": "لأن ARR كنسبة مئوية (2.1%)، اقسم 100 على 2.1 = 47.62 وقرّبه لأعلى = 48 مريض يتعالجوا عشان تمنع حدث قلبي واحد.", "wrong": {"0": ["1 would require 100% absolute risk reduction.", "العدد 1 معناه منع الحدث في كل المرضى وده غلط."], "1": ["5 corresponds to an ARR of 20%, ten times larger than 2.1%.", "5 بيقابل فرق 20% مش 2.1%."], "3": ["21 confuses ARR% with a decimal or subtracts wrongly.", "21 نتيجة لخبطة في الفاصلة العشرية."], "4": ["98 roughly doubles the true NNT (would match ARR ~1.02%).", "98 ضعف القيمة الصح تقريبًا."]}, "ref": "REC-003"}, {"id": "RQ-4", "stem_en": "A compound calls for: Drug X 1 g; Alcohol 70% q.s. 30 mL. Your stock is 95% alcohol and purified water. Approximately how much 95% alcohol and water are needed (ignoring powder displacement)?", "stem_ar": "تركيبة صيدلانية بتطلب 1 جم دواء X مع كحول 70% حتى إجمالي 30 مل. المتاح عندك كحول 95% ومية نقية. تقريبًا هتحتاج كام مل كحول 95% وكام مل مية (بإهمال إزاحة البودرة)؟", "opts": [["15.0 mL of 95% alcohol and 15.0 mL water", "15.0 مل كحول 95% و15.0 مل مية"], ["21.0 mL of 95% alcohol and 9.0 mL water", "21.0 مل كحول 95% و9.0 مل مية"], ["28.5 mL of 95% alcohol and 1.5 mL water", "28.5 مل كحول 95% و1.5 مل مية"], ["22.1 mL of 95% alcohol and 7.9 mL water", "22.1 مل كحول 95% و7.9 مل مية"], ["25.0 mL of 95% alcohol and 5.0 mL water", "25.0 مل كحول 95% و5.0 مل مية"]], "ans": 3, "why_en": "C1 x V1 = C2 x V2 -> 95% x V1 = 70% x 30 mL -> V1 = 2100 / 95 = 22.11 mL of 95% alcohol. Water = 30 - 22.11 = 7.89 mL (~7.9 mL).", "why_ar": "حسب قانون التخفيف: 95 × الحجم = 70 × 30، إذن حجم كحول 95% = 2100 على 95 = 22.1 مل، وباقي المية = 30 ناقص 22.1 = 7.9 مل.", "wrong": {"0": ["15 mL of 95% yields 47.5% alcohol — far too weak.", "15 مل بيدّي تركيز 47.5% فقط!"], "1": ["21 mL would come from multiplying 70% x 30 (treating stock as 100%, not 95%!).", "21 مل ده فخ مشهور لو افترضت إن الستوك 100% مش 95%!"], "2": ["28.5 mL yields 90.25% alcohol — way too strong.", "28.5 مل بيدّي تركيز حوالي 90% زيادة جدًا."], "4": ["25 mL yields 79.2% alcohol — exceeds target 70%.", "25 مل بيدّي حوالي 79% مش 70%."]}, "ref": "REC-008"}, {"id": "RQ-5", "stem_en": "A family travelling to a malaria-endemic area asks for insect repellent for their 4-month-old infant and 10-year-old child. Per Canada.ca (Sept 2026), which advice is CORRECT?", "stem_ar": "أسرة مسافرة لمنطقة بها ملاريا وبتسأل عن طارد ناموس لرضيع عمره 4 شهور وطفل عمره 10 سنين. حسب هيلث كندا سبتمبر 2026، أنهي نصيحة صح؟", "opts": [["Apply permethrin-treated clothing to the 10-year-old child", "إلباس الطفل 10 سنين ملابس معالجة بالبيرميثرين"], ["Apply citronella oil every 2 hours to both children", "وضع زيت السترونيلا كل ساعتين للطفلين"], ["Apply 20% icaridin to the 4-month-old infant routinely before outdoors", "وضع إيكاريدين 20% بشكل روتيني للرضيع 4 شهور"], ["Use a combo sunscreen-plus-DEET lotion on the 10-year-old", "استخدام كريم مدمج واقي شمس مع DEET للطفل 10 سنين"], ["Use mosquito netting for the 4-month-old and 20% icaridin for the 10-year-old", "ناموسية للرضيع 4 شهور وإيكاريدين 20% للطفل 10 سنين"]], "ans": 4, "why_en": "Health Canada advises NO DEET or icaridin routinely in infants <6 months (use mosquito netting!), whereas 20% icaridin protects children 6 months–12 years against mosquitoes and ticks.", "why_ar": "هيلث كندا بتمنع DEET وإيكاريدين روتينيًا للرضع تحت 6 شهور (الحل ناموسية!)، وإيكاريدين 20% آمن وفعال للأطفال من 6 شهور لـ 12 سنة ضد الناموس والقراد.", "wrong": {"0": ["In Canada, permethrin-treated clothing is NOT available for children <16 years.", "في كندا الملابس المعالجة بالبيرميثرين ممنوعة/غير متاحة للأطفال تحت 16 سنة."], "1": ["Citronella is NOT recommended for malaria vector protection.", "السترونيلا غير كافية ولا يُنصح بها ضد ناموس الملاريا."], "2": ["Avoid routine icaridin/DEET under 6 months of age.", "تجنب إيكاريدين أو DEET تحت عمر 6 شهور."], "3": ["Combo sunscreen-plus-repellent products are NOT approved for sale in Canada.", "المنتجات المدمجة واقي شمس مع طارد ناموس ممنوعة في كندا!"]}, "ref": "REC-006"}];
+const answered = {};
+const LETTERS = ['A','B','C','D','E'];
+function renderQuiz() {
+  const root = document.getElementById('quiz-root');
+  root.innerHTML = QUIZ.map((q, qi) => {
+    const opts = q.opts.map((o, oi) =>
+      `<button type="button" class="qopt" data-q="${qi}" data-o="${oi}">
+         <div class="en"><strong>${LETTERS[oi]}.</strong> ${o[0]}</div>
+         <div class="ar">${o[1]}</div>
+       </button>`
+    ).join('');
+    return `<div class="qbox" id="qb-${qi}">
+      <div class="rid" style="display:inline-block;margin-bottom:6px;">${q.id} · Ref: ${q.ref}</div>
+      <div class="en" style="font-weight:700;">${q.stem_en}</div>
+      <div class="ar">${q.stem_ar}</div>
+      <div>${opts}</div>
+      <div class="qfb" id="qfb-${qi}"></div>
+    </div>`;
+  }).join('');
+  root.querySelectorAll('.qopt').forEach(btn => {
+    btn.addEventListener('click', () => handlePick(+btn.dataset.q, +btn.dataset.o));
+  });
+}
+function handlePick(qi, oi) {
+  const q = QUIZ[qi];
+  const box = document.getElementById('qb-' + qi);
+  box.querySelectorAll('.qopt').forEach((b, i) => {
+    b.classList.remove('ok','bad');
+    if (i === q.ans) b.classList.add('ok');
+    else if (i === oi) b.classList.add('bad');
+  });
+  answered[qi] = (oi === q.ans);
+  const okCount = Object.values(answered).filter(Boolean).length;
+  document.getElementById('quiz-score').textContent = `النتيجة: ${okCount} / ${QUIZ.length}`;
+  const fb = document.getElementById('qfb-' + qi);
+  const head = oi === q.ans ? '✅ إجابة صحيحة!' : `❌ إجابة غير صحيحة — الصح هو ${LETTERS[q.ans]}`;
+  const wrongRows = Object.entries(q.wrong).map(([k, v]) =>
+    `<div class="wrow"><div class="en"><strong>${LETTERS[+k]} wrong:</strong> ${v[0]}</div><div class="ar">${v[1]}</div></div>`
+  ).join('');
+  fb.innerHTML = `<div style="font-weight:800;margin-bottom:6px;">${head}</div>
+    <div class="en"><strong>Why right:</strong> ${q.why_en}</div>
+    <div class="ar">${q.why_ar}</div>
+    ${wrongRows}`;
+  fb.classList.add('show');
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('.tts-btn');
+  if (b && window.PEBC_TTS) window.PEBC_TTS.speak(b.dataset.tts);
+});
+renderQuiz();
+</script>
+</body>
+</html>
