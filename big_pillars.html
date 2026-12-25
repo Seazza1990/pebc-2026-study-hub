@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PEBC 2026 Big-Pillar Study Hub — 12 Lessons, Matrix, Switches &amp; Drug Families</title>
+<style>
+  :root {
+    --bg: #f6f8fb;
+    --card: #ffffff;
+    --surface: #eef2f7;
+    --fg: #132238;
+    --muted: #51627a;
+    --border: #d5dfec;
+    --primary: #145da0;
+    --primary-fg: #ffffff;
+    --success: #16794f;
+    --success-bg: #e7f6ee;
+    --warn: #a35e00;
+    --warn-bg: #fff5e2;
+    --err: #b42318;
+    --err-bg: #feeceb;
+    --accent: #0f766e;
+    --shadow: 0 2px 10px rgba(19, 34, 56, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1722;
+      --card: #162231;
+      --surface: #1e2d40;
+      --fg: #e8eef6;
+      --muted: #9eb0c7;
+      --border: #2c4058;
+      --primary: #4ea1f3;
+      --primary-fg: #0b1623;
+      --success: #45d191;
+      --success-bg: rgba(69, 209, 145, 0.14);
+      --warn: #f5b951;
+      --warn-bg: rgba(245, 185, 81, 0.14);
+      --err: #ff7b72;
+      --err-bg: rgba(255, 123, 114, 0.14);
+      --accent: #4ad4c4;
+      --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, sans-serif;
+    background: var(--bg); color: var(--fg); line-height: 1.55;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 14px 14px 48px; }
+  .hidden { display: none !important; }
+  .en { direction: ltr; unicode-bidi: isolate; text-align: left; }
+  .ar { direction: rtl; unicode-bidi: isolate; text-align: right; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 16px; box-shadow: var(--shadow);
+  }
+  header.hero { margin-bottom: 14px; }
+  .hero-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+  .badge {
+    font-size: 11.5px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--muted);
+  }
+  .badge.pri { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+  .badge.ok { background: var(--success-bg); color: var(--success); border-color: var(--success); }
+  .badge.warn { background: var(--warn-bg); color: var(--warn); border-color: var(--warn); }
+  .badge.err { background: var(--err-bg); color: var(--err); border-color: var(--err); }
+  h1 { margin: 0 0 4px; font-size: clamp(19px, 3vw, 26px); }
+  .sub { margin: 0; font-size: 13px; color: var(--muted); }
+  .prog-box { min-width: 185px; font-size: 12px; }
+  .prog-bar { height: 8px; border-radius: 999px; background: var(--surface); overflow: hidden; margin-top: 6px; border: 1px solid var(--border); }
+  .prog-fill { height: 100%; background: var(--success); width: 0%; transition: width .2s; }
+  nav.tabs { display: flex; gap: 8px; overflow-x: auto; padding-top: 12px; margin-top: 12px; border-top: 1px solid var(--border); }
+  .tab-btn {
+    border: 1px solid var(--border); background: var(--surface); color: var(--fg);
+    border-radius: 12px; padding: 9px 14px; font-size: 13px; font-weight: 700;
+    cursor: pointer; white-space: nowrap; transition: .15s;
+  }
+  .tab-btn.active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+  .chip-row { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 12px; }
+  .chip {
+    border: 1px solid var(--border); background: var(--card); color: var(--fg);
+    border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 600;
+    cursor: pointer; white-space: nowrap;
+  }
+  .chip.active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+  .chip.done { border-color: var(--success); color: var(--success); }
+  .chip.active.done { background: var(--success); color: #fff; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+  .search {
+    flex: 1 1 240px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--card); color: var(--fg); font-size: 13px;
+  }
+  .btn {
+    padding: 8px 13px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--fg); font-size: 12.5px; font-weight: 700; cursor: pointer;
+  }
+  .btn.pri { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+  .btn.done { background: var(--success); color: #fff; border-color: var(--success); }
+  /* Pillar layout */
+  .pillar-hdr { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .target-box { background: var(--surface); border-left: 4px solid var(--primary); border-radius: 10px; padding: 10px 12px; font-size: 13px; margin-bottom: 14px; }
+  .tree { display: flex; flex-direction: column; gap: 0; margin-bottom: 14px; }
+  .step-card {
+    border: 1px solid var(--border); border-radius: 12px; padding: 11px 14px;
+    background: var(--bg);
+  }
+  .step-title { font-size: 12px; font-weight: 800; color: var(--primary); letter-spacing: .02em; text-transform: uppercase; margin-bottom: 3px; }
+  .step-body { font-size: 13.5px; }
+  .arrow { text-align: center; font-size: 16px; color: var(--primary); line-height: 1.1; padding: 2px 0; font-weight: 900; }
+  .ar-panel {
+    background: var(--success-bg); border: 1px solid var(--success); border-radius: 14px;
+    padding: 13px 15px; margin-bottom: 14px;
+  }
+  .ar-panel-title { font-size: 12px; font-weight: 800; color: var(--success); margin-bottom: 4px; }
+  .traps-box { background: var(--err-bg); border: 1px solid var(--err); border-radius: 14px; padding: 12px 15px; }
+  .traps-title { font-size: 12px; font-weight: 800; color: var(--err); margin-bottom: 6px; }
+  .traps-box ul { margin: 0; padding-left: 18px; font-size: 13px; }
+  .traps-box li { margin-bottom: 4px; }
+  /* Grids for matrix / switches / families */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 12px; }
+  .mini-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 13px 14px; display: flex; flex-direction: column; gap: 8px; box-shadow: var(--shadow);
+  }
+  .mini-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .mini-ar {
+    background: var(--surface); border-radius: 10px; padding: 8px 10px;
+    font-size: 12.5px; color: var(--fg); border-right: 3px solid var(--success);
+  }
+  .blur { filter: blur(6px); user-select: none; cursor: pointer; transition: .15s; }
+  .blur.open { filter: none; user-select: text; }
+  .suffix {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13px; font-weight: 800; color: var(--primary);
+    background: var(--surface); padding: 2px 8px; border-radius: 8px; border: 1px solid var(--border);
+  }
+  .empty { grid-column: 1 / -1; text-align: center; padding: 30px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="card hero">
+    <div class="hero-top">
+      <div>
+        <div class="badges">
+          <span class="badge pri">PEBC 2026 · Big-Pillar Hub</span>
+          <span class="badge ok">100% Canadian Guidelines</span>
+          <span class="badge">EN Decision Tree فوق · عربي بسيط تحت</span>
+        </div>
+        <h1 class="en">PEBC 2026 Study Roadmap: 12 Big Lessons, Matrix &amp; Drug Families</h1>
+        <p class="sub ar">
+          خريطة الصورة الكبيرة قبل القواعد: 12 درس كبار يمثلوا أساس نص الامتحان + مصفوفة الحمل والأمراض المتداخلة + جدول الأعراض والبدائل + دليل عائلات الأدوية وأساميها!
+        </p>
+      </div>
+      <div class="prog-box en">
+        <div><strong>Pillars Done:</strong> <span id="done-count">0</span> / 12</div>
+        <div class="prog-bar"><div id="done-fill" class="prog-fill"></div></div>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button type="button" class="tab-btn active" data-tab="pillars">🌳 12 Big Lessons (الدروس الكبار)</button>
+      <button type="button" class="tab-btn" data-tab="comorbid">🩺 Comorbidity &amp; Pregnancy Matrix</button>
+      <button type="button" class="tab-btn" data-tab="switches">🔄 Side-Effect → Switch Traps (28)</button>
+      <button type="button" class="tab-btn" data-tab="families">💊 Drug Families &amp; Suffixes (36)</button>
+    </nav>
+  </header>
+
+  <!-- TAB 1: 12 BIG-PILLAR LESSONS -->
+  <section id="tab-pillars" class="panel">
+    <div id="pillar-chips" class="chip-row"></div>
+    <div id="pillar-view" class="card"></div>
+  </section>
+
+  <!-- TAB 2: COMORBIDITY & PREGNANCY MATRIX -->
+  <section id="tab-comorbid" class="panel hidden">
+    <div class="card" style="margin-bottom:12px;">
+      <div class="ar" style="font-size:13px;margin-bottom:8px;">
+        <strong>إجابة سؤالك:</strong> أيوه، التداخلات دي موجودة متفرقة جوه الـ 1,820 قاعدة، وهنا جمعتهالك في مكان واحد عشان تشوف فورًا: لو المريضة حامل أو بتخطط للحمل أو مريض كلى/زلال/هارت فيلير/ربو/مسن — <strong>إيه يتاخد وإيه ممنوع!</strong>
+      </div>
+      <div class="toolbar">
+        <input id="c-search" class="search" type="text" placeholder="Search (e.g., pregnancy, eGFR, asthma, gout, valve, G6PD, زلال)..." />
+      </div>
+      <div id="c-chips" class="chip-row" style="margin-bottom:0;"></div>
+    </div>
+    <div id="c-grid" class="grid"></div>
+  </section>
+
+  <!-- TAB 3: SIDE-EFFECT → SWITCH TRAPS -->
+  <section id="tab-switches" class="panel hidden">
+    <div class="card" style="margin-bottom:12px;">
+      <div class="ar" style="font-size:13px;margin-bottom:8px;">
+        <strong>أشهر أفخاخ الأعراض الجانبية والتبديل في امتحان بيبك</strong> (زي كحة ACEi ← ARB!). اضغط زرار <strong>Hide Answers</strong> عشان تختبر نفسك قبل ما تبص على الحل!
+      </div>
+      <div class="toolbar">
+        <input id="s-search" class="search" type="text" placeholder="Search trigger or switch (e.g., cough, edema, rash, QT, كحة)..." />
+        <button type="button" id="s-quiz-btn" class="btn">👁️ Hide Answers (Quiz Mode)</button>
+      </div>
+      <div id="s-chips" class="chip-row" style="margin-bottom:0;"></div>
+    </div>
+    <div id="s-grid" class="grid"></div>
+  </section>
+
+  <!-- TAB 4: DRUG FAMILIES & SUFFIXES -->
+  <section id="tab-families" class="panel hidden">
+    <div class="card" style="margin-bottom:12px;">
+      <div class="ar" style="font-size:13px;margin-bottom:8px;">
+        <strong>دليل عائلات الأدوية الكندية:</strong> مش لازم تحفظ مئات الأسماء لوحدها — احفظ <strong>النهاية (Suffix)</strong> هتعرف العيلة كلها، أشهر أمثلتها في كندا، وأهم فخ في الامتحان!
+      </div>
+      <div class="toolbar">
+        <input id="f-search" class="search" type="text" placeholder="Search suffix, class, or drug (e.g., -pril, ramipril, -flozin, DOAC)..." />
+      </div>
+      <div id="f-chips" class="chip-row" style="margin-bottom:0;"></div>
+    </div>
+    <div id="f-grid" class="grid"></div>
+  </section>
+</div>
+
+<script>
+const DATA = {"pillars": [{"id": "P01", "icon": "❤️", "title_en": "Hypertension", "title_ar": "الضغط", "guideline": "Hypertension Canada 2025", "time": "15 min", "book": "Book 03 · CVS-001–020", "target_en": "General & high-risk (DM/CKD/CVD): SBP <130 mmHg (when tolerated; office diagnosis ≥140/90, AOBP/HBPM ≥135/85 or ≥130/80).", "steps": [["STEP 1 · Confirm Diagnosis & Lifestyle", "Use validated cuff (AOBP/HBPM/ABPM). Lifestyle FIRST: Na⁺ <2,000 mg/d, DASH diet, exercise 150 min/wk, limit alcohol (CCSA ≤2/wk), stop smoking, weight loss."], ["STEP 2 · Start Low-Dose Dual Combo (1st-Line SPC!)", "HTN Canada 2025: start SINGLE-PILL COMBO (2 drugs at half-max dose) = (ACEi OR ARB) + (Thiazide-like [chlorthalidone/indapamide] OR DHP-CCB [amlodipine]). NEVER combine ACEi + ARB!"], ["STEP 3 · Titrate / Triple Combo", "Reassess at ~4 weeks (check K⁺ & SCr in 1–2 wks after ACEi/ARB/diuretic). If uncontrolled: maximize SPC → Triple Combo (ACEi/ARB + DHP-CCB + Thiazide-like)."], ["STEP 4 · Resistant HTN (on 3 maxed drugs incl. diuretic)", "Confirm adherence & white-coat HTN first! Rule out NSAIDs/decongestants/steroids/licorice/OSA. Add spironolactone (preferred 4th-line, watch K⁺!) or beta-blocker/doxazosin."], ["SPECIAL · Key Compelling Overrides", "DM + ACR ≥3 or CKD: ACEi/ARB mandatory · HFrEF/Post-MI: ACEi/ARNI + evidence-based BB · Gout: prefer losartan/CCB (avoid thiazide!) · Pregnancy: labetalol, nifedipine ER, methyldopa (STOP ACEi/ARB!)."]], "ar_summary": "القاعدة الذهبية لتحديث كندا 2025: أغلب المرضى بيبدأوا بحبة واحدة فيها دوايين مع بعض (مثبط ACE أو ARB + مدر للبول شبه ثيازيد أو أملوديبين) عشان نسيطر على الضغط أسرع! الهدف للغالبية تحت 130. لو الضغط لسه عالي بعد 3 أدوية (منهم مدر للبول) بنضيف سبيرونولاكتون. افتكر إن ACE مع ARB ممنوع تمامًا مع بعض، وفي الحمل بنوقفهم فورًا ونستخدم لابيتالول أو نيفيديبين ممتد أو ميثيل دوبا.", "traps": ["ACEi cough → switch to ARB; ACEi angioedema → STOP ACEi & ARNI forever!", "Avoid sublingual nifedipine or SL captopril for asymptomatic high BP!", "If CrCl <30 mL/min, classic HCTZ loses power — switch to furosemide (chlorthalidone retains partial efficacy)."]}, {"id": "P02", "icon": "🫀", "title_en": "Heart Failure (HFrEF & HFpEF)", "title_ar": "قصور القلب", "guideline": "CCS/CHFS 2021–2025", "time": "15 min", "book": "Book 03 · CVS-033–048 · PSG-101", "target_en": "Reduce mortality & hospitalizations (NYHA II–IV, LVEF ≤40% = HFrEF). Monitor NT-proBNP (NOT BNP on ARNI!), K⁺, SCr, BP, daily weight.", "steps": [["STEP 1 · Decongest Symptoms (Fluid Overload)", "Loop diuretic (furosemide, bumetanide, ethacrynic acid if severe sulfa allergy — rare cross-reactivity!) — improves symptoms & weight (NOT mortality alone)."], ["STEP 2 · Start ALL 4 Mortality Pillars (HFrEF ≤40%)", "(1) ARNI (sacubitril/valsartan — preferred over ACEi/ARB; WAIT 36 h after last ACEi!) · (2) Evidence-based BB (bisoprolol, carvedilol — metoprolol succinate NOT in Canada!) · (3) MRA (spironolactone/eplerenone if K⁺ <5.0 & eGFR ≥30) · (4) SGLT2i (dapagliflozin/empagliflozin EVEN without diabetes!)."], ["STEP 3 · Still Symptomatic? Add-Ons", "HR ≥70 bpm in sinus rhythm on max BB → ivabradine · Black/intolerant to RAAS → hydralazine + isosorbide dinitrate · Worsening HF → vericiguat (CI with riociguat; caution PDE5i!) · Ferritin <100 → IV iron."], ["STEP 4 · HFpEF (LVEF ≥50%)", "SGLT2i (1st-line outcome benefit!) + loop diuretic for congestion + aggressive BP/AFib/obesity control."], ["AVOID · Drugs That Worsen HF (PSG-101)", "NO NSAIDs/COX-2, NO non-DHP CCBs (diltiazem/verapamil in HFrEF!), NO TZDs (pioglitazone), NO saxagliptin/alogliptin, NO itraconazole, NO cilostazol, NO flecainide/dronedarone, NO doxazosin!"]], "ar_summary": "في قصور القلب الانقباضي (HFrEF ≤40%) لازم تفتكر الـ 4 أعمدة اللي بتنقد الحياة: (1) إنتريستو (بس استنى 36 ساعة بعد آخر جرعة ACEi!)، (2) حاصر بيتا مثبت (بيزوبرولول أو كارفيديلول)، (3) سبيرونولاكتون أو إبليرينون، (4) SGLT2i حتى لو مفيش سكر! ومدر البول لازكس للأعراض والتورم بس. خد بالك: تابع تحليل NT-proBNP مش BNP لو بياخد إنتريستو، وابعد عن المسكنات وديلتيازيم وفيراباميل وبيوجليتازون!", "traps": ["MANDATORY 36-hour washout switching ACEi → ARNI (angioedema risk); NO washout needed from ARB → ARNI!", "Sacubitril falsely elevates BNP — ALWAYS order NT-proBNP on Entresto!", "Spironolactone gynecomastia → switch to eplerenone (check K⁺ >5.0–5.5 hold!)."]}, {"id": "P03", "icon": "🩸", "title_en": "AFib, ACS / Post-MI & VTE", "title_ar": "الرجفان والجلطات", "guideline": "CCS / Thrombosis Canada 2025", "time": "18 min", "book": "Book 03 · CVS-055–116 · PSG-002", "target_en": "AFib stroke prevention via CHADS-65 · ACS DAPT + high-intensity statin · VTE 3 mo minimum provoked vs extended unprovoked.", "steps": [["AFib · CHADS-65 Decision", "Age ≥65 OR ANY CHADS2 factor (CHF, HTN, DM, prior Stroke/TIA) → OAC! DOAC preferred over warfarin (apixaban/rivaroxaban/edoxaban/dabigatran). <65 & NO RF → NO antithrombotic (NOT ASA!)."], ["EXCEPTIONS · Mechanical Valve / Mod-Severe MS", "STRICTLY WARFARIN ONLY (ALL DOACs CONTRAINDICATED!). Target INR: aortic valve 2.0–3.0; mitral valve 2.5–3.5."], ["AFib · Rate vs Rhythm Control", "Rate 1st-line: BB or non-DHP CCB (NO non-DHP CCB in HFrEF!). Paroxysmal pill-in-the-pocket: flecainide/propafenone + AV-nodal blocker (ONLY if no structural heart disease!)."], ["ACS / Post-MI Acute & Long-Term", "Load: chewed non-EC ASA 160–325 mg + P2Y12i (ticagrelor preferred; clopidogrel if high bleed/fibrinolysis). Maintenance: ASA 81 mg/d + P2Y12i ×12 mo (then ASA 81 mg lifelong) + high-intensity statin (LDL <1.8, non-HDL <2.4, ApoB <0.7) + BB + ACEi/ARB. Fibrinolysis: TNK/alteplase (streptokinase disc.!)."], ["VTE (DVT/PE) & Inpatient Prophylaxis", "Acute Tx: DOAC 1st-line (apixaban/rivaroxaban no parenteral lead-in; edoxaban/dabigatran NEED 5–10 d LMWH lead-in!). Cancer VTE: apixaban/edoxaban/LMWH (caution luminal GI cancer → LMWH!). Inpatient medical / acute hip fracture: LMWH (NOT DOAC!). Women unprovoked VTE → HERDOO-2 rule!"]], "ar_summary": "في الرجفان الأذيني احفظ كلمة واحدة: CHADS-65! فوق 65 سنة أو أي عامل خطر (ضغط، سكر، قصور قلب، جلطة سابقة) ← مسيّل DOAC. أقل من 65 وبدون عوامل خطر ← مفيش مسيّل ولا أسبرين! بس لو صمام ميكانيكي ← وارفارين فقط وممنوع DOAC تمامًا. بعد جلطة القلب: أسبرين مضغ 160–325 مجم + تيكاجريلور، وبعدها صيانة أسبرين 81 مجم + ستاتين قوي. وفي الجلطات: أبيكسابان وريفاروكسابان بيبدأوا على طول، لكن دابيجاتران وإيدوكسابان لازم 5–10 أيام هيبارين الأول!", "traps": ["NEVER stop OAC purely because HAS-BLED ≥3–4 — fix modifiable bleeding risks (NSAIDs, BP, alcohol)!", "Rivaroxaban 15/20 mg MUST be taken WITH FOOD; apixaban has NO food rule!", "Omeprazole inhibits CYP2C19 → lowers clopidogrel activation (switch PPI to pantoprazole!)."]}, {"id": "P04", "icon": "🧪", "title_en": "Dyslipidemia & CKD / Albuminuria", "title_ar": "الدهون والكلى", "guideline": "CCS 2021 · KDIGO 2024", "time": "12 min", "book": "Book 03 · CVS-019–032 · PSG-095", "target_en": "ASCVD/High-risk: LDL <1.8 mmol/L (non-HDL <2.4, ApoB <0.7) · CKD eGFR via race-free CKD-EPI 2021 · ACR ≥2–3 mg/mmol.", "steps": [["STEP 1 · Lipid Screening vs Statin-Indicated", "Screen: men ≥40, women ≥50/postmenopausal, DM, HTN, smoking, CKD, RA/psoriasis/SLE/HIV, ED. AUTOMATIC statin (no FRS needed!): clinical CVD, AAA, DM (≥40 y OR ≥30 y w/ ≥15 y duration OR microvascular), CKD ≥50 y (eGFR <60 or ACR ≥3), LDL ≥5.0."], ["STEP 2 · Add-Ons If Above Threshold", "High-intensity statin (atorva 40–80, rosuva 20–40) → add ezetimibe 10 mg → PCSK9i (evolocumab/alirocumab) if still high. High TG (1.5–5.6) + CVD or DM ≥50 y + ≥1 RF on statin → icosapent ethyl (Vascepa®)!"], ["STEP 3 · Statin Safety & SAMS", "NO routine serial LFTs/CK in asymptomatic patients! Check CK only if symptoms: CK 5–10× ULN → hold 2–4 wk & rechallenge lower/alternate statin. Asian start: rosuvastatin 5 mg. Simvastatin max 20 mg (amlodipine/amiodarone), max 10 mg (diltiazem/verapamil)."], ["STEP 4 · CKD Core 4 Protections (KDIGO)", "(1) ACEi/ARB if albuminuria (tolerate SCr rise ≤30%!) · (2) SGLT2i initiated down to eGFR ≥20 (continued until dialysis!) · (3) Finerenone (nsMRA) for T2D+CKD w/ ACR ≥3 & K⁺ ≤4.8 · (4) Avoid NSAIDs, Mg/PO₄ laxatives, nitrofurantoin <30, metformin <30."], ["STEP 5 · CKD Comorbidities", "Phosphate binders WITH meals (Ca-based vs sevelamer if hyperCa) · Renal anemia: iron → ESA (target Hb 100–115 g/L, avoid >115!) · Metabolic acidosis: NaHCO₃ if HCO₃⁻ <18–22."]], "ar_summary": "الستاتين بيتاخد فورًا بدون حساب مخاطر في 5 حالات (أمراض شرايين، تمدد شرياني، سكر ≥40 أو ≥15 سنة أو مضاعفات، كلى فوق 50 سنة، أو LDL ≥5). مش بنعمل تحاليل كبد أو عضلات روتينية بدون أعراض! وبالنسبة للكلى: احفظ معادلة CKD-EPI الجديدة بدون عرق، وSGLT2i بيبدأ لحد eGFR 20، وACEi/ARB مسموح معاه زيادة كرياتينين لحد 30% أول أسبوعين!", "traps": ["Acute MI drops LDL falsely for 3 mo — draw lipid panel within 24 hours of MI!", "Niacin add-on to statins = NO CV benefit + harm (do NOT use!); flush-free niacin does NOT lower lipids!", "Check eGFR/CrCl before renal adjustments (CG uses µmol/L in Canada: K = 1.23 M / 1.04 F!)."]}, {"id": "P05", "icon": "🍬", "title_en": "Type 2 Diabetes (T2D)", "title_ar": "السكر النوع الثاني", "guideline": "Diabetes Canada 2024/2025", "time": "15 min", "book": "Book 03 · END-001–029 · PSG-050", "target_en": "Most adults: A1C ≤7.0% · FPG 4.0–7.0 mmol/L · 2hPC 5.0–10.0 mmol/L. Individualize ≤6.5% only if low hypo risk; 7.1–8.5% if frail.", "steps": [["STEP 1 · Check Catabolic / Urgent Signs FIRST", "Symptomatic hyperglycemia (polyuria/weight loss/ketones) OR A1C ≥8.5% → start insulin (± metformin) immediately! Check β-hydroxybutyrate (preferred over urine strips) if DKA/eDKA suspected."], ["STEP 2 · Cardiorenal Risk FIRST (Even if A1C at Target!)", "ASCVD: GLP-1 RA or SGLT2i · HF or CKD (eGFR ≥20 / ACR ≥3): SGLT2i 1st-line (regardless of baseline A1C!) · Weight-loss priority: GLP-1 RA (semaglutide/tirzepatide)."], ["STEP 3 · Glycemic Add-On Foundation", "Metformin (titrate w/ food up to 2,000 mg/d; eGFR 30–44 max 1,000 mg/d; CI <30; check B12 periodically!). Next: SGLT2i / GLP-1 RA → DPP-4i (stop if on GLP-1 RA!) → gliclazide MR (avoid glyburide!) → basal insulin (glargine/degludec/Awiqli® weekly!)."], ["STEP 4 · Hypoglycemia & Sick-Day SADMANS", "Rule of 15 (15 g fast carbs ONLY if able to swallow safely; else glucagon/Baqsimi®!). Sick-day HOLD: S-SGLT2i, A-ACEi, D-Diuretics, M-Metformin, A-ARBs, N-NSAIDs, S-Sulfonylureas (+ monitor eDKA even at normal BG!)."], ["SPECIAL · Pregnancy / GDM (75 g OGTT)", "Screen 24–28 wks: dx if FPG ≥5.3 OR 1h ≥10.6 OR 2h ≥9.0 mmol/L. Targets: FPG <5.3, 1h <7.8, 2h <6.7. Med: insulin 1st-line (metformin/glyburide secondary; NO SGLT2i/GLP-1!)."]], "ar_summary": "في السكر الحديث إحنا بنفكر في حماية القلب والكلى قبل ما نبص على السكر التراكمي لوحده! لو في قصور قلب أو كلى ← SGLT2i فورًا حتى لو A1C مظبوط؛ لو في تصلب شرايين ← GLP-1 أو SGLT2i. ميتفورمين مسموح لحد eGFR 30 (حد أقصى 1000 مجم بين 30–44، وممنوع تحت 30). ولازم تحفظ كلمة SADMANS لأيام المرض (القيء/الإسهال/الجفاف) خصوصًا عشان نمنع حموضة الدم مع SGLT2i حتى لو السكر طبيعي!", "traps": ["CLOPIDOGREL + REPAGLINIDE = CONTRAINDICATED in Canada (CYP2C8 → 5× surge → severe hypo!).", "Semaglutide Health Canada InfoWatch 2026: rare NAION eye warning — sudden vision loss!", "Avoid saxagliptin & alogliptin in HF; avoid glyburide in elderly/CKD (use gliclazide MR)."]}, {"id": "P06", "icon": "🫁", "title_en": "Asthma & COPD", "title_ar": "الربو والسدة الرئوية", "guideline": "CTS 2021 Asthma · CTS 2023 COPD", "time": "12 min", "book": "Book 04 · RSP-001–044", "target_en": "Asthma: symptom control + prevent exacerbations (SABA <2–3×/wk) · COPD: SpO2 88–92% (NEVER >94%!), prevent AECOPD.", "steps": [["ASTHMA ≥12 y · NO SABA-Only!", "Step 1 (mild): PRN budesonide-formoterol (Symbicort® — Track 1 SMART/AIR, max 8/d routine, 12 short-term in Canada!) OR daily low-dose ICS + PRN SABA."], ["ASTHMA Step-Up & Pediatric Notes", "Step 2–3: Daily low→med ICS-LABA (formoterol-based SMART preferred!) → add LAMA (triple) → biologics (omalizumab/mepolizumab/dupilumab/tezepelumab). LTRA (montelukast) = secondary (neuropsych boxed warning! Zafirlukast disc.!). Kids <6 y: ICS + spacer + mask!"], ["ASTHMA Acute Flare", "O₂ target SpO2 93–95% + SABA + ipratropium (first 3 doses) + systemic prednisone 40–50 mg/d ×5 d (no taper if ≤10–14 d!)."], ["COPD · CTS 2023 Upfront Therapy", "Mild/low symptoms: LAMA or LABA mono · Mod-severe / high dyspnea (CAT ≥10, mMRC ≥2): UPFRONT DUAL LAMA + LABA! (STOP ipratropium SAMA when starting LAMA!)."], ["COPD Triple & AECOPD", "Frequent exacerbations (≥2 mod OR ≥1 hosp/yr) + eosinophils (≥300 cells/µL): add ICS → TRIPLE (LAMA+LABA+ICS). AECOPD: prednisone 30–40 mg PO QD ×5 d (NO taper!) + SABA/SAMA + Abx if Anthonisen criteria (↑dyspnea + ↑sputum vol + purulence) + O₂ 88–92%!"]], "ar_summary": "الفرق الأكبر اللي بيجي دايمًا في الامتحان: في الربو (≥12 سنة) ممنوع سالبوتامول لوحده — البداية ببخاخ فيه كورتيزون + فورموتيرول (سيمبيكورت، حد أقصى 8 بخات/يوم روتيني في كندا). وفي الـ COPD البداية بموسعين للشعب (LAMA + LABA) مش كورتيزون لوحده، والكورتيزون يتضاف بس مع النوبات المتكررة والإيوزينوفيل العالي! وخلي بالك من فخ الأكسجين: في نوبة COPD الهدف 88–92% بس!", "traps": ["STOP SAMA (ipratropium) when starting LAMA (tiotropium/umeclidinium/glycopyrronium)!", "Rinse mouth & spit after EVERY ICS inhalation (prevents oral thrush/dysphonia) — spacer helps!", "Solution MDIs (Qvar®, Alvesco®) do NOT need shaking! DPIs need fast deep inhalation; MDIs need slow deep."]}, {"id": "P07", "icon": "🦠", "title_en": "ID Core, STIs, HIV & Vaccines", "title_ar": "المضادات والتطعيمات", "guideline": "AMMI · PHAC 2025/26 · CIG Dec 2026", "time": "20 min", "book": "Book 05 · IDV-001–180 · PSG-016–032", "target_en": "Shortest effective duration, right spectrum, check renal/allergy (R1 side-chain!), keep routine vaccines updated per CIG Dec 2026.", "steps": [["CAP (Adult)", "Healthy outpatient: amoxicillin 1 g TID ×5 d OR doxycycline (macrolide mono ONLY if local resistance <25%!). Comorbid/recent Abx: amox-clav + macrolide/doxy OR resp FQ (levo/moxi). Inpatient ward: ceftriaxone + azithro (≥5 d, afebrile 48–72 h)."], ["UTI & Pyelonephritis", "Uncomp cystitis: nitrofurantoin 100 mg BID ×5 d (CrCl ≥30, w/ food!), fosfomycin 3 g ×1, TMP-SMX DS BID ×3 d (NO FQ 1st-line!). Pregnancy ASB/cystitis: nitrofurantoin 5–7 d (avoid term ≥36–38 w!), cephalexin, fosfomycin. Pyelo: NEVER nitrofurantoin! Use FQ/ceftriaxone ×7–14 d."], ["C. diff, H. pylori & SSTI", "CDI initial: PO vancomycin 125 mg QID OR fidaxomicin 200 mg BID ×10 d (NOT PO metronidazole!). H. pylori: 14-DAY quadruple (PBMT or PAM-C, lansoprazole 30 mg BID!). Purulent MRSA SSTI: I&D + TMP-SMX or doxycycline (NOT cephalexin!)."], ["STIs (PHAC 2025/26)", "Gonorrhea: ceftriaxone 500 mg IM ×1 (even mild/non-severe PCN allergy — alt gentamicin 240 mg IM + azithro 2 g PO!). Chlamydia: doxycycline 100 mg BID ×7 d preferred (azithro 1 g ×1 pregnancy/adherence). Trich: metro 500 mg BID ×7 d (women; treat partners!). Syphilis: benzathine Pen G 2.4 MU IM."], ["Vaccines (CIG/NACI Dec 2026)", "Pneumo ≥65: 1 dose Pneu-C-20 or Pneu-C-21 (Pneu-P-23 disc. Aug 2025!). Shingles ≥50: Shingrix (2 doses, safe at ANY steroid dose; Zostavax disc.!). RSV: ≥75 + Preg Abrysvo 28–36 wk (NACI Apr 2026) or infant clesrovimab/nirsevimab. Tdap: 27–32 wk EVERY pregnancy. HPV: 1 dose 9–20 y! Infant HepB: routine NACI Oct 2026! Egg allergy ≠ flu CI! PEDIACEL disc. → PENTACEL!"]], "ar_summary": "ده أوسع باب في العدوى بس قواعده الذهبية ثابتة: التهاب المثانة نيتروفيورانتوين 5 أيام (وممنوع في التهاب الكلى أو CrCl <30!)؛ كلوستريديوم ديفيسيل فانكوميسين أو فيداكسوميسين بالفم (ومش ميترونيدازول!)؛ جرثومة المعدة 14 يوم رباعي؛ السيلان سيفترياكسون 500 مجم عضل؛ الكلاميديا دوكسيسيكلين 7 أيام! وفي التطعيمات احفظ 2026: الالتهاب الرئوي Pneu-C-20/21، الحزام الناري Shingrix، RSV للحامل 28–36 أسبوع، HPV جرعة واحدة تحت 21، وحساسية البيض مش مانع للإنفلونزا!", "traps": ["Dental IE prophylaxis: NO MVP/RHD, NO clindamycin! Use amoxicillin 2 g PO (alt: azithro/clarithro/doxy).", "Moxifloxacin: NO renal adjustment & NEVER for UTI! Vancomycin TDM = AUC/MIC 400–600 mg·h/L!", "INSTIs (DTG/BIC): separate 2 h BEFORE / 6 h AFTER polyvalent cations (raltegravir + Al/Mg = AVOID!)."]}, {"id": "P08", "icon": "🧠", "title_en": "Depression, Anxiety, Bipolar & Psychosis", "title_ar": "النفسية والذهان", "guideline": "CANMAT 2023–2025", "time": "15 min", "book": "Book 06 · CNS-001–075 · MBG-037", "target_en": "MDD response: sleep/energy 1–2 wk → mood 3 wk → optimal 4–6 wk. Continue 6–9 mo (1st ep) or ≥2 yr/indefinite (recurrent/severe).", "steps": [["MDD · 1st-Line Agents & Choice", "SSRIs (escitalopram, sertraline, citalopram, fluoxetine, paroxetine, fluvoxamine), SNRIs (venlafaxine, duloxetine), bupropion (NO sexual SE, lowers seizure threshold — CI eating disorders!), mirtazapine (appetite/sleep, lowest N&V!), vortioxetine. Match to SEs/DDIs!"], ["Anxiety / OCD / PTSD", "GAD/Panic/Social: SSRI/SNRI + CBT (benzos ONLY short-term bridge ≤2–4 wks!). OCD: SSRIs + ERP co-equal 1st-line (higher doses, 8–12 wk trial!). PTSD: sertraline, paroxetine, fluoxetine, venlafaxine XR + trauma CBT."], ["Bipolar Disorder (STOP Antidepressant in Mania!)", "Acute mania: lithium, valproate (NEVER reproductive-age females!), or SGAs (quetiapine/risperidone/olanzapine/aripiprazole/lurasidone). Acute bipolar depression: quetiapine, lurasidone (≥350 kcal meal!), lithium, lamotrigine (slow titration — SJS!)."], ["Schizophrenia & Clozapine Rules", "SGA preferred for EPS (H1=sedation, α1=orthostasis, M1=anticholinergic, D2=EPS/prolactin). TRS (failed ≥2 trials) → CLOZAPINE! 'No bloodwork, no drug' (ANC registry!), watch constipation/ileus, myocarditis (mo 1!), hypersalivation, smoking cessation ↑clozapine/olanzapine levels!"], ["Key Safety Emergencies", "Serotonin syndrome (fast onset, clonus, hyperreflexia, agitation) vs NMS (slow, lead-pipe rigidity, ↑CK, fever). IM olanzapine + parenteral lorazepam = BANNED (cardiopulmonary arrest!)."]], "ar_summary": "في الاكتئاب احفظ ترتيب التحسن: النوم والطاقة أول أسبوعين ← المزاج الأسبوع التالت ← النتيجة الكاملة 4–6 أسابيع، وتكمّل 6–9 شهور بعد التحسن في أول نوبة! في الهوس الحاد: وقف مضاد الاكتئاب فورًا! وفي الفصام: كلوزابين للحالات المقاومة (بعد فشل دوايين) وقاعدته 'مفيش تحليل دم = مفيش صرف'! وافتكر فرق متلازمة السيروتونين (سريع + رعشة/كلونوس) عن NMS (بطيء + تيبس حديدي)!", "traps": ["Citalopram max: 40 mg/d (20 mg/d if ≥65 y, hepatic, CYP2C19 PM/omeprazole) due to QTc!", "Lithium therapeutic range 0.6–0.8 (maint) / 0.8–1.2 (acute); NSAIDs, ACEi/ARBs, thiazides ↑Li toxicity!", "Do NOT use anticholinergics (benztropine) for Tardive Dyskinesia — worsens TD!"]}, {"id": "P09", "icon": "⚡", "title_en": "Pain, Opioids, Migraine & Neuro", "title_ar": "الألم والصداع والأعصاب", "guideline": "CHS 2024 · CRISM · Canadian Opioid", "time": "15 min", "book": "Book 06 · CNS-095–175", "target_en": "Multimodal non-opioid FIRST · Neuropathic pain ≠ opioids · Acute migraine Maxalt® Canada PM max 20 mg/24 h (10 mg w/ propranolol)!", "steps": [["STEP 1 · Acute & Neuropathic Pain", "Acute nociceptive: APAP/NSAIDs/topical (lido/diclofenac); OA knee topical NSAID 1st-line! Neuropathic (DPN/PHN): gabapentinoids (gabapentin/pregabalin), duloxetine (cap 60 mg/d for pain), venlafaxine, low-dose nortriptyline (avoid amitriptyline in ≥65 y!)."], ["STEP 2 · Opioid Safety & Conversion", "Fentanyl patch ONLY if opioid-tolerant (≥60 mg OME/d × ≥7 d!). Oral morphine 100% → hydromorphone 5:1 (20 mg) · oxycodone 1.5:1 (67 mg) · ALWAYS reduce 25–50% for incomplete cross-tolerance! Mandatory: stimulant + osmotic laxative for OIC (NOT docusate!), take-home naloxone!"], ["STEP 3 · Migraine (CHS 2024)", "Acute mild: NSAIDs/APAP. Mod-severe: triptan AT ONSET OF HEADACHE (not aura!) — CI CAD/stroke/uncontrolled HTN! Max 2 doses/24 h ≥2 h apart ONLY if partial relief/recurrence (NOT zero response!). Preventive (≥4 d/mo): propranolol, candesartan, topiramate (teratogenic!), amitriptyline, anti-CGRP mAbs."], ["STEP 4 · Parkinson's Disease", "Levodopa/carbidopa (or benserazide Prolopa® in Canada!) = most effective at ANY age when function impaired! Nausea: ↑carbidopa (≥75 mg/d), AVOID metoclopramide & haloperidol (D2 block!) and caution domperidone (QT!). Separate high-protein meals 30–60 min!"], ["STEP 5 · Dementia & Gout Quick Anchor", "Mild-mod AD: ChEI (donepezil/rivastigmine/galantamine; restart rivastigmine if missed ≥3 d!). Mod-severe: memantine. FTD: NO ChEI/memantine! Acute gout: NSAID/colchicine (Day 1 max 1.8 mg; CrCl <30 = 0.3 mg QD!) or prednisone. Chronic: allopurinol start ≤100 mg/d (screen HLA-B*5801!) target <360 µmol/L."]], "ar_summary": "المسكنات العادية والأدوية الموضعية خط أول، والأفيون آخر خيار! لاصقة الفنتانيل ممنوعة تمامًا إلا لمريض متحمّل للأفيون (≥60 مجم مورفين/يوم لمدة أسبوع)، ومع أي أفيون لازم ملين حقيقي (سيننا أو PEG مش دوكوسات!) + نالوكسون! في الصداع النصفي التريبتان بيتاخد أول الصداع (مش الهالة)، وفي كندا Maxalt حد أقصى 20 مجم (10 مجم مع بروبرانولول). وفي باركنسون ممنوع ميتوكلوبراميد وهالوبيريدول!", "traps": ["Codeine/tramadol banned <12 y (and <18 y post-T&A or cough) & breastfeeding (CYP2D6 ultra-rapid!).", "Opioid OD triad (miosis, coma, bradypnea) vs Withdrawal (diarrhea, yawning, lacrimation, mydriasis).", "Do NOT start allopurinol at 300–400 mg — start ≤100 mg/d (≤50 mg if CKD 4) to prevent fatal AHS/DRESS!"]}, {"id": "P10", "icon": "🤰", "title_en": "Women's Health, Pregnancy & Contraception", "title_ar": "الحمل ومنع الحمل", "guideline": "SOGC · Health Canada PMs", "time": "12 min", "book": "Book 07 · MIN-090–130 · PSG-114", "target_en": "ALWAYS check pregnancy/lactation/planning status + MEC 4 contraindications before dispensing hormones, teratogens, or live vaccines!", "steps": [["CHCs (Estrogen + Progestin) · MEC 4 Bans!", "AVOID estrogen in: migraine WITH aura (stroke!), smoker ≥35 y (≥15 cig/d), VTE/PE history or active, uncontrolled HTN (≥160/100), breast cancer, <6 wks postpartum (VTE; <21 d non-BF), decompensated cirrhosis. Use POP / LNG-IUD / Cu-IUD / DMPA instead!"], ["Emergency Contraception (EC)", "Most effective = Copper IUD (≤7 d, any weight!). Oral: ulipristal (ella®, ≤5 d, Rx, wait 5 d to restart CHC!) vs levonorgestrel (Plan B® 1.5 mg ×1, ≤72 h–5 d, reduced efficacy >75 kg!). No age restriction in Canada!"], ["Planning Pregnancy / Teratogens", "Start folic acid 0.4 mg (4–5 mg if high-risk/NTD/DM/AED/malabsorption) ≥3 mo pre-conception. STOP/AVOID: ACEi/ARB/ARNI, statins, warfarin (1st tri!), valproate (NEVER!), isotretinoin (1 mo post), acitretin (3 yr post!), methotrexate (1–3 mo F, 3 mo M!), fluconazole PO, live vaccines (MMR/varicella 4 wks pre)!"], ["Safe First-Line Picks IN Pregnancy", "HTN: labetalol, nifedipine ER, methyldopa · Hyperthyroid: PTU 1st tri ONLY → methimazole 2nd–3rd tri! · VTE: LMWH · NVP: doxylamine + pyridoxine (Diclectin®) · UTI: nitrofurantoin (avoid term ≥36–38 w) / cephalexin · Malaria (CQ-R): mefloquine (if no psych/seizure CI!) · Diabetes: insulin."], ["Menopause, Endometriosis & PCOS", "MHT: lowest effective dose; intact uterus MUST add progestogen (transdermal E2 + micronized P4 preferred for VTE!). Non-hormonal VMS: fezolinetant (Veozah® — monitor LFTs!), SSRIs/SNRIs, gabapentin. PCOS: CHC 1st-line menses, letrozole 1st-line ovulation (clomiphene tabs disc. in Canada!)."]], "ar_summary": "القاعدة الأهم في الامتحان: أول سؤال لأي سيدة في سن الإنجاب = 'هل في حمل أو بتخططي للحمل؟'! ممنوع الإستروجين (حبوب منع الحمل المركبة) في الصداع النصفي مع هالة، أو مدخنة ≥35 سنة، أو جلطة سابقة، أو ضغط غير منتظم! وتذكري إن PTU في أول 3 شهور بس وبعدين نتحوّل لميثيمازول، وإن حمض الفوليك يبدأ قبل الحمل بـ 3 شهور، وإن لولب النحاس هو أقوى منع حمل طارئ!", "traps": ["Rifampin, carbamazepine, phenytoin, topiramate ≥200 mg, St. John's wort → CHC failure (backup needed!).", "Amoxicillin/ordinary antibiotics do NOT reduce CHC efficacy (except rifampin/rifabutin!).", "Vitamin A (retinol >10,000 IU/d) is teratogenic — stick to prenatal doses!"]}, {"id": "P11", "icon": "⚖️", "title_en": "Canadian Federal Law, CSR 2026 & Safety", "title_ar": "القانون الكندي والأمان", "guideline": "CSR SOR/2025-242 (Oct 1, 2026) · NAPRA · ISMP", "time": "15 min", "book": "Book 01 · LAW-001–161 · Book 13", "target_en": "Federal PEBC MCQ scope! Always verify Oct 1, 2026 CSR rules — OLD BOTSR/pre-2020 bans on verbal narcotics & transfers are OBSOLETE federally!", "steps": [["CSR Oct 1, 2026 (SOR/2025-242) Game-Changers", "Replaced NCR, BOTSR, FDR Part G/J! Schedules 1–4. Verbal orders & 1-time transfers PERMANENTLY CODIFIED federally for controlled/targeted substances (subject to stricter provincial rules!). Max Rx expiry extended up to 2 yrs federally (check province!). Destruction: NO prior HC approval — 1 qualified witness on-site!"], ["Loss/Theft & Registers (MBG-001)", "Confirmed unexplained loss/theft → report to Health Canada OCS within 10 DAYS! Sales/Dispensing Register (patient/prescriber/qty — NO supplier) vs Purchase/Receiving Record (supplier/invoice/date/qty). Keep records ≥2 yrs."], ["Privacy (PIPEDA) & Mandatory Reporting", "Circle of care = implied consent (minimum necessary). Family/spouse/police/parole officer = NO disclosure without express consent (police needs warrant/court order EXCEPT imminent harm!). Third-party drug plan audit = implied contractual consent (MBG-002!). Mandatory report: child abuse/neglect, sexual abuse by regulated prof, notifiable diseases!"], ["Consent, MAiD & Conscientious Objection", "Mature minor assessed by CAPACITY, not age! SDM order: court guardian → POA → spouse → child/parent → sibling. Conscientious objection: decline politely, NO lecturing, ensure TIMELY referral/continuity of care. MAiD: Bill C-7 + Oct 27, 2026 update."], ["ISMP Safety & Renamed Agencies", "System-focused RCA (never blame!). High-alert: insulin, anticoagulants, opioids, concentrated KCl (premixed minibags!), MTX daily-error! Renamed: TPD→PDD (2022) · CADTH/CDR→CDA-AMC (2024) · CPSI→HEC (2021) · CARN→InfoWatch · CPhIR→NIDR · Schedule F→PDL · Motherisk CLOSED 2019!"]], "ar_summary": "أهم تحديث قانوني في 2026 هو لائحة المواد الخاضعة للرقابة (CSR — 1 أكتوبر 2026): الروشتات الشفهية والنقل لمرة واحدة بقت مقنّنة فيدراليًا، والتخلص من المنتهي الصلاحية بموافقة شاهد مؤهل واحد بالموقع بدون إذن مسبق من هيلث كندا! والسرقة أو الفقد غير المفسر يتبلّغ خلال 10 أيام! وللخصوصية: ممنوع تدي بيانات للزوج أو الشرطة بدون إذن/أمر محكمة إلا لو في خطر جسيم حال (لكن تدقيق التأمين مسموح ضمنيًا!).", "traps": ["Methadone federal s.56 exemption abolished May 2018 (provincial OAT training still applies!).", "Zopiclone & eszopiclone (Lunesta®) are PDL Rx-only — NOT CDSA Schedule IV!", "Every immediate container of a multi-container Rx MUST carry its own dispensing label (MBG-003!)."]}, {"id": "P12", "icon": "🧮", "title_en": "Calculations, PK, EBM & Sterile NAPRA", "title_ar": "الحسابات والإحصاء والتركيبات", "guideline": "PEBC Blueprint · NAPRA Sterile", "time": "15 min", "book": "Book 02 · CAL-001–161", "target_en": "SI Units ONLY (µmol/L, mmol/L, kg, mL)! Double-check decimal zeros (0.5 NOT .5; 5 NOT 5.0!) and MWQ/displacement traps.", "steps": [["Renal & Body-Weight Math", "Cockcroft-Gault (SI): CrCl = [(140−age) × wt(kg) × K] / SCr(µmol/L), K = 1.23 (M) / 1.04 (F). Stable SCr ONLY (NOT AKI!). IBW (kg): 50 (M) / 45.5 (F) + 2.3 × (in >60). AdjBW = IBW + 0.4×(ABW−IBW) if obese >120–130% IBW."], ["Concentration, Alligation & Compounding", "C1V1 = C2V2 (evaporation → smaller V2!). Alligation: pure drug = 100%, diluent = 0%. Powder volume = Total − Diluent (displacement!). Balance MWQ = SR / %Error (e.g., 6 mg / 0.05 = 120 mg → use aliquot if smaller!). Pediatric drops/liquids: NEVER ethanol elixirs <1 y!"], ["TPN, Electrolytes & IV Traps", "Dextrose 3.4 kcal/g · AA 4 kcal/g · Lipids 10% = 1.1 kcal/mL, 20% = 2 kcal/mL. Peripheral line MAX osmolarity ~900 mOsm/L (lipid protects; dextrose/AA cause phlebitis!). 1 mmol KCl = 1 mEq KCl; peripheral KCl max 10 mEq/h (40 mEq/L); central only for >10–20 mEq/h! IV lorazepam max 2 mg/min; IV phenytoin max 50 mg/min (≤1 mg/kg/min)!"], ["PK Core & TDM", "Css = (F × Dose / τ) / CL · Loading dose = (Vd × Target) / F · 4–5 half-lives = steady state (t½ = 0.693×Vd/CL) · Phenytoin = nonlinear zero-order (NEVER linear scaling!) · Corrected phenytoin (albumin) · Vancomycin = AUC/MIC 400–600 mg·h/L! · Digoxin HF = 0.5–0.9 ng/mL (0.6–1.2 nmol/L)!"], ["EBM Formulas & NAPRA Sterile", "ARR = CER − EER · RRR = ARR / CER · NNT = 1 / ARR (round UP!) · NNH = 1 / ARI (round DOWN!) · Accuracy = (TP+TN)/n · SnNOut / SpPIn · 95% CI crossing 0 (diff) or 1 (RR/OR/HR) = NOT significant! NAPRA Sterile: immediate-use ≤1 h, SDV in ISO 5 ≤6 h, MDV ≤28 d (unless PM states otherwise!)."]], "ar_summary": "في الحسابات ركّز على الوحدات الكندية (ميكرومول/لتر، مليمول/لتر، مجم/كجم)! احفظ الثوابت الذهبية: كوكرفت-جولت للمريض المستقر فقط (مضاعف 1.23 راجل / 1.04 ست)، NNT دايمًا يتقرّب لفوق وNNH دايمًا يتقرّب لتحت، فينيتوين مش خطي (متضربش الجرعة في نسبة!)، ومعدل الفانكوميسين الجديد AUC/MIC من 400–600، وأقصى سرعة لورازيبام وريدي 2 مجم/دقيقة وفينيتوين 50 مجم/دقيقة!", "traps": ["Vitamin D: 1 mcg = 40 IU (10 mcg = 400 IU; 1.25 mg = 50,000 IU — NEVER 100 mcg = 400 IU!).", "US pint = 473 mL / gal = 3,785 mL vs Imperial pint = 568 mL / gal = 4,546 mL!", "Parenteral suspensions (Depo-Medrol, Depo-Provera) = IM/SC ONLY — NEVER IV (embolism!)."]}], "comorbid": [["preg", "Pregnancy / Planning", "HTN", "Use ✅", "Labetalol, nifedipine ER, methyldopa", "Avoid ❌ ACEi, ARB, ARNI, aliskiren (fetal renal injury!), atenolol, sodium nitroprusside.", "الضغط في الحمل: لابيتالول أو نيفيديبين ممتد أو ميثيل دوبا — ممنوع ACE/ARB/ARNI!"], ["preg", "Pregnancy / Planning", "Hyperthyroidism", "Caution ⚠️", "PTU (1st trimester ONLY!) → Methimazole (2nd–3rd tri)", "PTU risks fatal hepatotoxicity later; methimazole risks rare embryopathy in 1st tri!", "الغدة النشطة بالحمل: PTU أول 3 شهور بس، وبعدها حوّل لميثيمازول!"], ["preg", "Pregnancy / Planning", "UTI / Cystitis", "Use ✅", "Cephalexin, fosfomycin, nitrofurantoin (avoid term ≥36–38 wk!)", "Avoid ❌ FQs (cartilage), TMP-SMX (esp. 1st tri/term if safer option), doxycycline!", "عدوى البول بالحمل: سيفاليكسين أو فوسفوميسين أو نيتروفيورانتوين (تجنّبه آخر أسابيع الحمل)."], ["preg", "Pregnancy / Planning", "VTE / Mechanical Valve", "Use ✅", "LMWH (preferred!) — Warfarin only 2nd–3rd tri in select mech valve", "Avoid ❌ ALL DOACs (cross placenta!); warfarin 1st tri = embryopathy!", "الجلطات بالحمل: LMWH هو الأأمن — وممنوع كل الـ DOACs تمامًا!"], ["preg", "Pregnancy / Planning", "Epilepsy / Bipolar", "Avoid ❌", "Lamotrigine, levetiracetam (safer choices + folate 4–5 mg/d!)", "STRICTLY AVOID valproate (NTDs + ↓IQ!), topiramate (oral clefts!), phenytoin/CBZ caution!", "الصرع/ثنائي القطب في سن الإنجاب: لاموتريجين أو ليفيتيراسيتام + فوليك 4–5 مجم — ممنوع فالبروات!"], ["preg", "Pregnancy / Planning", "Malaria Prophylaxis (CQ-R)", "Use ✅", "Mefloquine (IF no psych/seizure CI!) + DEET", "Avoid ❌ doxycycline, primaquine; atovaquone/proguanil NOT recommended in pregnancy!", "ملاريا المناطق المقاومة بالحمل: ميفلوكين (بدون أمراض نفسية/صرع) + طارد ناموس DEET."], ["preg", "Pregnancy / Planning", "Diabetes / Dyslipidemia", "Use ✅", "Insulin 1st-line (DM) · STOP statins!", "Avoid ❌ SGLT2i, GLP-1 RAs, statins (hold ≥1–2 mo pre-conception unless FH high risk!).", "السكر والدهون بالحمل: إنسولين فقط — وقف الستاتين وSGLT2i وGLP-1!"], ["bf", "Breastfeeding", "Pain / Cold / Cough", "Use ✅", "Acetaminophen, ibuprofen (preferred!)", "STRICTLY AVOID ❌ codeine, tramadol (CYP2D6 infant OD!), ASA (Reye's!).", "الرضاعة والألم: باراسيتامول أو آيبوبروفين — ممنوع كودايين وترامادول!"], ["bf", "Breastfeeding", "Thyroid / Mastitis / GI", "Use ✅", "Methimazole/PTU (low), cloxacillin/cephalexin (keep nursing!), PEG 3350", "Avoid ❌ radioactive iodine (I-131), lithium (caution/monitor infant), high-dose Vit A >10,000 IU.", "التهاب الثدي بالرضاعة: كمّلي الرضاعة + كلوكساسيلين/سيفاليكسين؛ وممنوع اليود المشع!"], ["ckd", "CKD / Albuminuria", "T2D + ACR ≥3 / eGFR 20–59", "Use ✅", "SGLT2i (start down to eGFR ≥20!) + ACEi/ARB + finerenone (K⁺ ≤4.8)", "Metformin: max 1,000 mg/d at eGFR 30–44; STOP <30! Avoid ❌ glyburide, NSAIDs!", "سكر + زلال + كلى: SGLT2i + ACE/ARB (+ فينيرينون لو بوتاسيوم ≤4.8) — ميتفورمين ممنوع تحت 30!"], ["ckd", "CKD / Albuminuria", "UTI / Gout / Pain", "Avoid ❌", "UTI <30: fosfomycin/β-lactam · Gout <30: short prednisone (colchicine 0.3 mg QD)", "Avoid ❌ nitrofurantoin (CrCl <30!), NSAIDs (AKI!), Mg/PO₄ laxatives, meperidine (seizure!).", "تحت CrCl 30: ممنوع نيتروفيورانتوين والمسكنات وملينات المغنيسيوم/الفوسفات!"], ["ckd", "CKD / Albuminuria", "Anticoagulation (CrCl <30)", "Caution ⚠️", "Apixaban (2.5 BID if ≥2 of age≥80, ≤60 kg, SCr≥133), warfarin, tinzaparin (≥20)", "Avoid ❌ dabigatran (<30), rivaroxaban/edoxaban (<15–30); adjust enoxaparin q24h!", "تحت 30: دابيجاتران ممنوع، وتنزابارين آمن لحد 20، وأبيكسابان بيتظبط بالمعايير!"], ["hf", "Heart Failure (HFrEF)", "Diabetes / HTN / Pain", "Use ✅", "SGLT2i (even no DM!), ARNI/ACEi/ARB, bisoprolol/carvedilol, MRA, APAP", "Avoid ❌ NSAIDs, diltiazem/verapamil, pioglitazone, saxagliptin/alogliptin, doxazosin!", "قصور القلب: SGLT2i ممتاز! وممنوع المسكنات وديلتيازيم/فيراباميل وبيوجليتازون وساكساجليبتين!"], ["hf", "Heart Failure (HFrEF)", "AFib Rate Control", "Use ✅", "Bisoprolol/carvedilol ± digoxin (target 0.5–0.9 ng/mL!)", "Avoid ❌ non-DHP CCBs (diltiazem/verapamil), flecainide, propafenone, dronedarone!", "الرجفان مع قصور القلب: بيزوبرولول أو كارفيديلول أو ديجوكسين — ممنوع ديلتيازيم وفيراباميل!"], ["resp", "Asthma / COPD", "HTN / Glaucoma / Pain", "Caution ⚠️", "HTN: ACEi/ARB/CCB/thiazide · Pain: APAP (check AERD!)", "Avoid ❌ non-selective BBs (propranolol, timolol eye drops!), ASA/NSAIDs in AERD, DXM in asthma!", "في الربو: ابعد عن حاصرات بيتا غير الانتقائية (وقطرة تيمولول!) والأسبرين/NSAIDs لو في ربو أسبرين!"], ["resp", "Asthma / COPD", "Acute Flare Oxygen", "Caution ⚠️", "Asthma: SpO2 93–95% · COPD: SpO2 88–92%", "NEVER blast COPD to >94–100% O₂ (hypercapnic CO₂ narcosis!).", "فخ الأكسجين: في الربو 93–95%، لكن في COPD هدفك 88–92% فقط!"], ["liv", "Liver / Cirrhosis", "Pain / Sedation / Sleep", "Caution ⚠️", "APAP max 2 g/d (chronic cirrhosis) · Benzo (only if needed): LOT", "Avoid ❌ NSAIDs (HRS + variceal bleed!), long-acting CYP benzos (diazepam/chlordiazepoxide)!", "تليف الكبد: باراسيتامول حد أقصى 2 جم/يوم، ممنوع NSAIDs، ولو بنزو للطوارئ استخدم LOT!"], ["liv", "Liver / Cirrhosis", "Alcoholic Hep / Ascites", "Use ✅", "Prednisolone 40 mg ×28 d (Maddrey ≥32) · Spironolactone:furosemide 100:40", "Prefer prednisolone over prednisone (no liver activation needed!). Max wt loss 0.5 kg/d (1 if edema).", "التهاب الكبد الكحولي: بريدنيزولون مش بريدنيزون! والاستسقاء: سبيرونولاكتون 100 إلى لازكس 40."], ["geri", "Elderly ≥65 y (Beers 2023)", "Insomnia / Allergy / Pain", "Use ✅", "CBT-I (1st-line!) · 2nd-gen AH (desloratadine/cetirizine) · topical NSAID", "Avoid ❌ ALL benzos/Z-drugs (falls!), diphenhydramine/gravol, amitriptyline, indomethacin, glyburide!", "كبار السن: ممنوع كل البنزوديازيبينات ودايفينهيدرامين وأميتريبتيلين وإندوميثاسين وجلايبورايد!"], ["geri", "Elderly ≥65 y (Beers 2023)", "Parkinson's + Psychosis/Nausea", "Use ✅", "Nausea: ↑carbidopa · Psychosis: low-dose quetiapine / clozapine (not haloperidol!)", "STRICTLY AVOID ❌ metoclopramide, haloperidol, 1st-gen antipsychotics, prochlorperazine!", "باركنسون: ممنوع ميتوكلوبراميد وهالوبيريدول (بيدمّروا الحركة تمامًا!)"], ["spec", "Gout / BPH / Glaucoma", "HTN / Depression / Cold", "Caution ⚠️", "Gout+HTN: losartan / CCB · BPH+HTN: α1-blocker ok (add-on)", "Gout: avoid ❌ thiazides/loops/ASA · BPH & angle-closure glaucoma: avoid ❌ anticholinergics/TCAs/decongestants!", "النقرس: لوسارتان ممتاز وابعد عن ثيازيد! تضخم البروستاتا والجلوكوما الضيقة: ابعد عن مضادات الكولين!"], ["spec", "Mechanical Heart Valve", "Anticoagulation", "Avoid ❌", "Warfarin ONLY (aortic 2–3; mitral 2.5–3.5)", "STRICTLY AVOID ❌ ALL DOACs (dabigatran/apixaban/rivaroxaban/edoxaban = thrombosis/death!).", "صمام القلب الميكانيكي: وارفارين فقط! كل الـ DOACs ممنوعة وقاتلة!"], ["spec", "G6PD Deficiency", "Malaria / UTI / TLS / RA", "Avoid ❌", "Check risk (African/Mediterranean/SE Asian ancestry) before prescribing!", "STRICTLY AVOID ❌ primaquine, rasburicase (Fasturtec®!), dapsone, high-dose TMP-SMX/sulfasalazine, nitrofurantoin caution!", "نقص G6PD: ممنوع راسبوريكاز وبريماكين ودابسون وحذر من السلفا وسلفاسالازين!"], ["spec", "Penicillin / Sulfa Allergy", "Cross-Reactivity Traps", "Caution ⚠️", "Non-severe PCN rash → different R1 cephalosporin (ceftriaxone/cefuroxime) OK!", "TRUE severe SCAR (SJS/TEN/DRESS) → avoid drug & close R1! Non-arylamine sulfa (HCTZ, furosemide, celecoxib, dorzolamide) RARELY cross-react w/ TMP-SMX!", "حساسية البنسلين الخفيفة بتقبل سيفالوسبورين بسلسلة R1 مختلفة؛ وسلفا الضغط/المدرات نادرًا ما تتفاعل مع مضاد السلفا!"]], "switches": [["CVS", "ACE inhibitor → dry hacking cough (bradykinin!)", "Switch to an ARB (losartan/valsartan/candesartan/telmisartan) — no bradykinin buildup!", "كحة ناشفة مع ACEi ← حوّل فورًا لـ ARB!"], ["CVS", "ACE inhibitor → angioedema (lip/tongue/airway swelling)", "STOP ACEi immediately! NEVER give ACEi or ARNI (Entresto®)! Use CCB/thiazide (cautious ARB only if compelling).", "تورم شفايف/لسان مع ACEi ← وقف فورًا وممنوع إنتريستو أو أي ACEi تاني!"], ["CVS", "Amlodipine (DHP-CCB) → bilateral ankle edema", "DO NOT add furosemide (prescribing cascade!) — reduce dose, switch to ACEi/ARB, or ADD ACEi/ARB (dilates efferent/venule!).", "تورم كاحلين من أملوديبين ← متديش لازكس! ضيف ACEi/ARB أو قلّل الجرعة!"], ["CVS", "Spironolactone → painful gynecomastia (men)", "Switch to eplerenone (selective MRA — far less anti-androgenic/gynecomastia!).", "تثدي مع سبيرونولاكتون ← حوّل لإبليرينون!"], ["CVS", "Statin → muscle aches (SAMS)", "Check CK first! If CK <5× ULN & tolerable: continue or pause 2–4 wk → retry lower dose / rosuvastatin alt-day / pravastatin / ezetimibe!", "ألم عضلات من الستاتين ← حلل CK الأول! متوقفش عشوائي للأبد — جرّب راحة 2–4 أسابيع ثم جرعة أقل أو إيزيتيميب!"], ["CVS", "Clopidogrel + omeprazole (CYP2C19 inhibition!)", "Switch PPI to pantoprazole (minimal CYP2C19 inhibition — preserves clopidogrel activation!).", "كلوبيدوجريل + أوميبرازول ← بدّل الأوميبرازول لـ بانتوبرازول!"], ["CVS", "Clopidogrel + repaglinide (Health Canada CI!)", "DO NOT combine (CYP2C8 → 5× surge → severe hypo!) — switch repaglinide to another DM class!", "كلوبيدوجريل + ريباجلينيد ← ممنوع في كندا (هبوط سكر حاد)! بدّل دواء السكر!"], ["CVS", "Warfarin + TMP-SMX / metronidazole / FQ / fluconazole", "Expect MAJOR INR spike within 3–5 d! Choose non-interacting Abx if possible, OR check INR in 3–5 d & cut warfarin ~25–50%.", "وارفارين + باكتريم/فلاجيل/فلوكونازول ← INR هيعلى جامد! اختار مضاد تاني أو قيس INR خلال 3–5 أيام!"], ["CVS", "Amiodarone → tremor/wt loss/palpitations OR cough/dyspnea", "Check TSH/free T4 q6mo (causes HYPO & HYPER!) + baseline/symptom CXR & PFTs (pulmonary fibrosis — emergency!).", "أميودارون ← تابع الغدة والـ LFTs والرئة (كحة وضيق نفس = خطر تليف رئوي!)."], ["END", "Metformin → diarrhea / nausea / GI upset", "Take WITH meals, titrate slowly (500 mg/wk), OR switch to Metformin ER! (Still stop if eGFR <30!)", "إسهال/غثيان من ميتفورمين ← مع الأكل، زيادة تدريجية، أو حوّل لـ ER!"], ["END", "Glyburide → recurrent hypoglycemia (elderly / CKD)", "Switch to gliclazide MR (much lower hypo!), OR SGLT2i / GLP-1 RA / DPP-4i!", "هبوط سكر من جلايبورايد ← حوّل لجليكلازيد MR أو SGLT2i/GLP-1!"], ["END", "Alendronate → severe heartburn/esophagitis OR ileotomy", "Check upright 30 min + plain water! If persists or GI malabsorption → IV zoledronic acid or SC denosumab (Prolia®)!", "حرقان أو مشاكل بلع/أمعاء مع أليندرونات ← زوليدرونيك وريدي أو دينوسوماب تحت الجلد!"], ["END", "SGLT2i → genital mycotic infection (yeast)", "Treat yeast infection (topical/fluconazole) + hygiene; DO NOT routinely stop SGLT2i unless recurrent/Fournier's!", "فطريات تناسلية مع SGLT2i ← عالجها + نظافة؛ متوقفش الدواء إلا لو متكررة أو شديدة!"], ["END", "Lithium + NSAID / ACEi / ARB / thiazide", "ALL decrease renal Li clearance → ↑Li toxicity! Use APAP instead of NSAID; check Li level 5–7 d after any ACEi/diuretic change!", "ليثيوم + مسكن/ضغط/مدر ← سمية ليثيوم! استخدم باراسيتامول وتابع مستوى الليثيوم!"], ["CNS", "SSRI → sexual dysfunction OR weight gain", "Wait if early; if persistent → lower dose, switch to bupropion (zero sexual SE!) or vortioxetine/mirtazapine, OR add bupropion!", "ضعف جنسي من SSRI ← بدّل أو ضيف بوبروبيون!"], ["CNS", "SSRI → persistent hyperhidrosis (sweating)", "Persistent ADR (not transient 1–2 wk!) → reduce dose, switch SSRI/class, or add anticholinergic/terazosin per specialist.", "عرق غزير مستمر مع SSRI ← قلّل الجرعة أو بدّل الدواء!"], ["CNS", "Risperidone → akathisia ('can't sit still / crawl out of skin')", "DO NOT jump to clozapine! Lower dose, add propranolol/mirtazapine, OR switch to quetiapine! (Anticholinergics poor for akathisia!)", "تململ حركي (akathisia) ← قلّل الجرعة أو ضيف بروبرانولول أو بدّل لكويتيابين (مش كلوزابين!)."], ["CNS", "Long-term antipsychotic → lip smacking / tongue protrusion (TD)", "This is Tardive Dyskinesia — DO NOT give benztropine (worsens TD!). Taper/switch to clozapine/quetiapine or VMAT2i.", "حركات لا إرادية باللسان (TD) ← ممنوع بنزتروبين (بيسوءها)!"], ["CNS", "Levodopa → nausea / vomiting", "Increase carbidopa (≥75 mg/d, switch 100/10 → 100/25) + non-protein snack. AVOID metoclopramide & check QT before domperidone!", "غثيان ليفودوبا ← زوّد كاربيدوبا! ممنوع ميتوكلوبراميد!"], ["CNS", "Opioid → constipation (OIC)", "NEVER rely on docusate alone! Start scheduled sennosides + PEG 3350 (osmotic) + fluids/activity!", "إمساك الأفيون ← ممنوع دوكوسات لوحده! ادي سيننا + PEG 3350!"], ["CNS", "Allopurinol → maculopapular rash / SJS (HLA-B*5801!)", "STOP immediately! Do NOT rechallenge! Switch to febuxostat (caution rare SCAR cross-reactivity/CV!) or probenecid if CrCl >50.", "طفح من ألوبيورينول ← وقف فورًا وممنوع ترجعله!"], ["CNS", "Methotrexate daily dosing error (taken daily instead of weekly!)", "EMERGENCY! Oral ulcers first (3–7 d) → leukopenia (7–10 d)! STOP MTX, give IV/PO FOLINIC acid (leucovorin) rescue (NOT folic acid!).", "خطأ أخذ MTX يومي ← طوارئ! ادي حمض الفولينيك (ليوكوفورين) مش الفوليك العادي!"], ["ID", "Penicillin → non-severe delayed rash vs anaphylaxis", "Non-severe rash → different R1 cephalosporin (cefuroxime/ceftriaxone) OK! Anaphylaxis/SCAR → avoid β-lactam (use doxy/macrolide/aztreonam/clinda).", "طفح بنسلين بسيط ← سيفالوسبورين بـ R1 مختلف آمن؛ حساسية مفرطة ← بديل من عيلة تانية!"], ["ID", "Ciprofloxacin → Achilles tendon pain / QTc / SIADH (2026!)", "STOP FQ immediately & rest tendon! Switch class (e.g., nitrofurantoin/β-lactam for UTI — never FQ 1st-line!).", "ألم وتر أكيليس مع سيبرو ← وقف المضاد فورًا وبدّل العيلة!"], ["ID", "Vancomycin → flushing/red rash on face & neck during IV", "Usually Vancomycin Infusion Reaction (histamine, NOT true allergy!) → slow infusion to ≥2 h + pre-treat diphenhydramine!", "احمرار وحكة وقت تنقيط فانكوميسين ← بطّئ التنقيط ساعتين + مضاد هيستامين (مش حساسية حقيقية غالبًا!)."], ["MIN", "Iron (FeSO₄) → constipation / nausea / dark stool", "Switch to alternate-day dosing (better absorption via lower hepcidin!), take w/ small food/Vit C, or try polysaccharide-Fe / heme-Fe (Proferrin®)!", "إمساك/معدة من الحديد ← جرعة يوم بعد يوم أو حديد هيم (بروفيرين)!"], ["MIN", "Domperidone → palpitations / QTc >500 / strong CYP3A4i", "STOP immediately! CI in cardiac disease, QT prolongation, electrolyte imbalance, hepatic mod-severe, & strong CYP3A4i!", "خفقان أو تطاول QT مع دومبيريدون ← وقف فورًا! ممنوع في أمراض القلب!"], ["MIN", "Topical steroid → facial atrophy / acne / telangiectasia", "Switch face/eyelids/folds to steroid-sparing TCI (tacrolimus / pimecrolimus — ≥2 y, zero atrophy!).", "ترقق جلد الوجه من الكورتيزون ← بدّل لـ تاكروليموس أو بيميكروليموس الموضعي!"]], "families": [["CVS", "-pril", "ACE Inhibitors", "ramipril, perindopril, enalapril, lisinopril, fosinopril, trandolapril", "CI pregnancy, angioedema; watch K⁺/SCr (1–2 wk), dry cough", "آخره -pril: بيوسّع الشرايين وبيحمي الكلى، بس بيعمل كحة وممنوع بالحمل!"], ["CVS", "-sartan", "ARBs", "losartan, valsartan, candesartan, irbesartan, telmisartan, olmesartan", "No cough! CI pregnancy; NEVER combine w/ ACEi! Losartan lowers uric acid", "آخره -sartan: أخو الـ ACE بدون كحة؛ ولوسارتان ممتاز مع النقرس!"], ["CVS", "-olol", "Beta-Blockers", "Cardioselective: bisoprolol, metoprolol tartrate, atenolol · Non-sel: propranolol, nadolol · α/β: carvedilol, labetalol", "HFrEF = bisoprolol/carvedilol (metoprolol succinate NOT in Canada!); mask hypo signs (except sweating!)", "آخره -olol: بيقلل النبض والضغط؛ في قصور القلب بيزوبرولول وكارفيديلول فقط!"], ["CVS", "-dipine", "DHP CCBs", "amlodipine, nifedipine ER, felodipine", "Ankle edema (NO Lasix!), flushing, gingival hyperplasia; safe in asthma & pregnancy (nifedipine ER)", "آخره -dipine: بيوسّع الأوعية (أملوديبين)؛ ورم الرجلين مش معناه مية زايدة!"], ["CVS", "dilt / verap", "Non-DHP CCBs", "diltiazem (IR/CD — NOT interchangeable!), verapamil", "Slows HR (AFib!). AVOID in HFrEF! Verapamil = constipation; strong CYP3A4i", "ديلتيازيم وفيراباميل: للنبض مش لقصور القلب! (وممنوع تبديل IR بـ CD!)"], ["CVS", "-statin", "Statins (HMG-CoA)", "High-int: atorvastatin, rosuvastatin · Mod: simvastatin, pravastatin, fluvastatin, lovastatin", "Lovastatin w/ evening meal; simva/prava evening; atorva/rosuva anytime; CI pregnancy", "آخره -statin: للدهون؛ أتورفا وروسوفا في أي وقت وأقوى اتنين!"], ["CVS", "-xaban", "Factor Xa DOACs", "apixaban, rivaroxaban, edoxaban", "Riva 15/20 mg w/ food! Edoxaban needs 5–10 d LMWH lead-in! CI mechanical valve & pregnancy!", "آخره -xaban: مسيّلات حديثة؛ ممنوعة تمامًا مع الصمام الصناعي والحمل!"], ["CVS", "-gatran", "Direct Thrombin (IIa)", "dabigatran (Pradaxa®)", "Keep in original bottle (moisture!); NO crushing! Antidote = idarucizumab (Praxbind®); CI CrCl <30", "آخره -gatran: دابيجاتران — ممنوع يتفتح ويتحط في علبة أسبوعية وترياقه براكسبايند!"], ["CVS", "-parin", "LMWHs", "enoxaparin, dalteparin, tinzaparin", "Preferred in pregnancy & acute hip fracture; tinzaparin OK down to CrCl 20; partial protamine reversal", "آخره -parin: حقن تحت الجلد آمنة في الحمل؛ تنزابارين ممتاز لضعف الكلى!"], ["CVS", "thiazide-like", "Thiazide / Thiazide-like", "chlorthalidone, indapamide, hydrochlorothiazide (HCTZ)", "↓K⁺/↓Na⁺/↑Ca²⁺/↑uric acid/↑glucose; ineffective <30 mL/min (indapamide lipid-neutral!)", "مدرات ثيازيد: بترفع السكر واليوريك أسيد والكالسيوم، وبتوطي البوتاسيوم والصوديوم!"], ["END", "-flozin", "SGLT2 Inhibitors", "empagliflozin, dapagliflozin, canagliflozin", "Start down to eGFR ≥20 (even no DM in HF/CKD!); hold SADMANS! Yeast infections & rare eDKA!", "آخره -flozin: بتنزّل السكر في البول وتحمي القلب والكلى؛ أوقفها أيام الجفاف!"], ["END", "-glutide / tirz", "GLP-1 / GIP-GLP-1 RAs", "semaglutide (Ozempic/Wegovy/Rybelsus), liraglutide, dulaglutide, tirzepatide (Mounjaro/Zepbound)", "Weight loss! Rybelsus: empty stomach + ≤120 mL water + wait 30 min; CI MTC/MEN2; NAION eye alert 2026!", "آخره -glutide: إبر السكر والتخسيس — ممنوعة في سرطان الغدة الدرقية النخاعي!"], ["END", "-gliptin", "DPP-4 Inhibitors", "sitagliptin, linagliptin, saxagliptin, alogliptin", "Weight-neutral, low hypo; linagliptin = NO renal adjust! AVOID saxa/alo in HF! Stop if on GLP-1!", "آخره -gliptin: لينا مش بيحتاج تعديل كلى؛ ابعد عن ساكسا وألو في قصور القلب!"], ["END", "glime / glic / glyb", "Sulfonylureas", "gliclazide MR (preferred!), glimepiride, glyburide (avoid!)", "Stimulate insulin → hypoglycemia + weight gain! Always choose gliclazide MR over glyburide!", "سلفونيل يوريا: اختار جليكلازيد MR دايمًا وابعد عن جلايبورايد عشان الهبوط!"], ["END", "-dronate", "Bisphosphonates", "alendronate, risedronate (Actonel DR® w/ food!), zoledronic acid IV", "Empty stomach, plain water, upright 30–60 min; 5-yr drug holiday; rare ONJ & atypical femur fx", "آخره -dronate: للهشاشة — على الريق وقاعد 30 دقيقة (إلا Actonel DR مع الأكل!)."], ["END", "-sone / -solone", "Corticosteroids", "prednisone, prednisolone (liver!), dexamethasone, hydrocortisone, budesonide, fluticasone", "Morning dose; taper if >2–3 wk; ↑BG/BP/IOP/osteoporosis; rinse mouth after ICS!", "كورتيزون: الصبح مع الأكل؛ في الكبد استخدم بريدنيزولون مش بريدنيزون!"], ["RSP", "-prazole", "Proton Pump Inhibitors", "pantoprazole, rabeprazole, omeprazole, esomeprazole, lansoprazole, dexlansoprazole", "30–60 min pre-meal (dexlansoprazole anytime!); pantoprazole safest w/ clopidogrel! C. diff/B12/↓Mg²⁺", "آخره -prazole: قبل الأكل بنص ساعة؛ بانتوبرازول الأأمن مع كلوبيدوجريل!"], ["RSP", "-terol", "β2-Agonist Inhalers", "SABA: salbutamol, terbutaline · LABA: formoterol (fast!), salmeterol, vilanterol, indacaterol", "NEVER LABA monotherapy in asthma! Formoterol = fast SMART/AIR reliever!", "آخره -terol: موسّع شعب — ممنوع LABA لوحده في الربو!"], ["RSP", "-tropium / -ium", "Antimuscarinic Inhalers", "SAMA: ipratropium · LAMA: tiotropium, umeclidinium, glycopyrronium, aclidinium", "Dry mouth, urinary retention, angle-closure glaucoma (protect eyes!); STOP SAMA on LAMA!", "آخره -tropium: للـ COPD — بيوقف إفرازات وممنوع تجميع SAMA مع LAMA!"], ["RSP", "-lukast", "LTRAs", "montelukast (zafirlukast DISCONTINUED in Canada!)", "Secondary asthma add-on / AR; Health Canada neuropsychiatric boxed warning (nightmares/mood)!", "مونتيلوكاست فقط في كندا (زافيرلوكاست متوقف!) — راقب الكوابيس والمزاج!"], ["RSP", "-tadine / -zine", "2nd-Gen Antihistamines", "cetirizine, loratadine, desloratadine, fexofenadine, bilastine, rupatadine", "Non/minimally sedating (bilastine empty stomach!); prefer over 1st-gen diphenhydramine in ≥65 y!", "مضادات هيستامين الجيل التاني: مش بتنيم وآمنة لكبار السن أكتر من دايفينهيدرامين!"], ["ID", "-cillin", "Penicillins", "amoxicillin, amox-clav, cloxacillin, piperacillin-tazobactam (nafcillin US-only!)", "Check R1 cross-allergy; amox-clav w/ meals (↓diarrhea); pip-tazo 2026 HC rhabdo warning!", "آخره -cillin: بيتاخد في كندا كلوكساسيلين (نافسيلين أمريكي!)، وأموكس-كلاف مع الأكل!"], ["ID", "cef- / ceph-", "Cephalosporins", "1st: cephalexin, cefazolin · 2nd: cefuroxime, cefprozil · 3rd: ceftriaxone, cefixime · 4th: cefepime", "Zero MRSA (except ceftaroline!) & zero Enterococcus! Ceftriaxone 500 mg IM = gonorrhea 1st-line!", "أوله cef/ceph: ملوش تأثير على MRSA ولا Enterococcus! سيفترياكسون 500 للسيلان!"], ["ID", "-mycin / -thromycin", "Macrolides", "azithromycin, clarithromycin, erythromycin", "Clarithro/erythro = potent CYP3A4i + QT ↑! Azithro = minimal CYP, preferred w/ statins/warfarin!", "أزيثرو الأقل في التفاعلات؛ كلاريثروميسين بيرفع الستاتين والوارفارين وبيطول QT!"], ["ID", "-cycline", "Tetracyclines", "doxycycline (preferred!), minocycline, tetracycline", "Separate Ca/Fe/Mg/Al ≥2 h! Photosensitivity, pill esophagitis (upright 30 min!), CI <8 y & pregnancy!", "آخره -cycline: ابعده عن الكالسيوم والحديد ساعتين، واقف 30 دقيقة، وممنوع بالحمل والأطفال!"], ["ID", "-floxacin", "Fluoroquinolones", "ciprofloxacin, levofloxacin, moxifloxacin (gatifloxacin WITHDRAWN 2006!)", "NOT 1st-line UTI! Tendonitis, aortic aneurysm, neuropathy, dysglycemia, SIADH 2026! Moxi = NO UTI, NO renal adj!", "آخره -floxacin: مش خط أول لالتهاب البول! موكسي ممنوع في البول ومفيش تعديل كلى!"], ["ID", "-conazole", "Azole Antifungals", "fluconazole, itraconazole, voriconazole, posaconazole (PO ketoconazole withdrawn!)", "Potent CYP inhibitors + QT ↑! Itraconazole = CI in HF & needs acid! Fluconazole PO = avoid pregnancy!", "آخره -conazole: مثبطات إنزيمات قوية؛ إيتراكونازول ممنوع في قصور القلب!"], ["ID", "-vir / -tegravir", "Antivirals & HIV INSTIs", "valacyclovir, acyclovir, oseltamivir · INSTIs: dolutegravir, bictegravir, raltegravir", "Valacyclovir BID/TID (NOT 5×/d!). INSTIs separate 2 h pre / 6 h post cations (raltegravir + Al/Mg avoid!).", "مضادات HIV الحديثة كلها INSTIs — افصلها عن الكالسيوم والحديد ساعتين قبل أو 6 بعد!"], ["CNS", "-pram / -tine / -line", "SSRIs / SNRIs", "SSRIs: escitalopram, sertraline, citalopram, fluoxetine, paroxetine, fluvoxamine · SNRIs: venlafaxine, duloxetine", "Onset 4–6 wk! Citalopram max 40/20 mg (QT); fluvoxamine = CYP trap; fluoxetine = 5 wk MAOi washout!", "مضادات الاكتئاب: التحسن الكامل 4–6 أسابيع؛ سيتالوبرام أقصى 40 (20 للمسنين)!"], ["CNS", "-pam / -lam", "Benzodiazepines & Z-drugs", "LOT (liver): lorazepam, oxazepam, temazepam · Others: diazepam, clonazepam · Z: zopiclone, eszopiclone (PDL!)", "Avoid ALL in ≥65 y (Beers)! Taper slowly (NOT cold turkey!). Flumazenil = seizure trap in chronic/TCA OD!", "آخره -pam/-lam: ممنوعة لكبار السن؛ زوبيكلون ولونيستا وصفة عادية مش جدول مخدرات!"], ["CNS", "-pine / -done / -piprazole", "Atypical Antipsychotics (SGAs)", "olanzapine, quetiapine, clozapine, risperidone, paliperidone, aripiprazole, lurasidone", "Clozapine = ANC registry (TRS!); olanzapine/clozapine = highest wt/DM; risperidone = ↑prolactin; lurasidone ≥350 kcal!", "كلوزابين محتاج تحليل دم كل مرة؛ لاراسيدون مع وجبة ≥350 سعرة!"], ["CNS", "-triptan", "Migraine Triptans", "sumatriptan, rizatriptan (Maxalt® max 20 mg/d Canada!), zolmitriptan, almotriptan, frovatriptan", "Take at HEADACHE onset (not aura!); CI CAD/stroke/HTN! Max 2 doses/24 h (NO repeat if zero response!).", "آخره -triptan: للصداع النصفي — ممنوع في أمراض القلب والجلطات؛ Maxalt أقصى 20 مجم بكندا!"], ["CNS", "-phent / -caine / -tin", "Classic AEDs", "phenytoin, carbamazepine, lamotrigine, valproate, levetiracetam, gabapentin/pregabalin", "Phenytoin = zero-order + 8% salt trap! CBZ = HLA-B*1502! Lamotrigine = slow SJS titration! VPA = teratogen!", "فينيتوين مش خطي، كاربامازيبين فحص HLA-B*1502، لاموتريجين بالتدريج، وفالبروات ممنوع للبنات!"], ["MIN", "-prost", "Glaucoma PG Analogs", "latanoprost (Xalatan® 6 wk open RT!), travoprost, bimatoprost", "1st-line open-angle glaucoma! QHS; ↑brown iris/lash growth/eyelid darkening; NO β-blocker lung CI!", "آخره -prost: خط أول للجلوكوما بالليل — بيغمق لون العين والرموش!"], ["MIN", "-setron", "5-HT3 Antiemetics", "ondansetron, granisetron, palonosetron", "CINV/post-op/peds GE! Dose-dependent QTc prolongation + constipation/headache!", "آخره -setron: للغثيان والترجيع — راقب QT والإمساك!"], ["MIN", "-mab / -nib", "Biologics & Small Molecules", "adalimumab, infliximab (≤3 h!), denosumab (rebound!), evolocumab · imatinib, erlotinib, upadacitinib", "Screen TB/HepB pre-TNF-i! NO live vaccines! Live rotavirus delayed in anti-TNF exposed infants! Biosimilar DIN!", "آخره -mab بيولوجي: افحص درن وكبد B قبل مضادات TNF وممنوع التطعيمات الحية!"]]};
+const STORE_KEY = 'pebc2026_bigpillars_done_v1';
+
+function loadDone() {
+  try {
+    const raw = window.localStorage && window.localStorage.getItem(STORE_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch (_) { return {}; }
+}
+function saveDone(obj) {
+  try { window.localStorage && window.localStorage.setItem(STORE_KEY, JSON.stringify(obj)); } catch (_) {}
+}
+function esc(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+const state = {
+  tab: 'pillars',
+  pillarIdx: 0,
+  done: loadDone(),
+  cFilter: 'all', cQuery: '',
+  sFilter: 'ALL', sQuery: '', sQuiz: false,
+  fFilter: 'ALL', fQuery: ''
+};
+
+function updateProgress() {
+  const cnt = DATA.pillars.filter(p => state.done[p.id]).length;
+  document.getElementById('done-count').textContent = String(cnt);
+  document.getElementById('done-fill').style.width = Math.round((cnt / DATA.pillars.length) * 100) + '%';
+}
+
+function renderPillarChips() {
+  const el = document.getElementById('pillar-chips');
+  el.innerHTML = DATA.pillars.map((p, i) => {
+    const cls = ['chip'];
+    if (i === state.pillarIdx) cls.push('active');
+    if (state.done[p.id]) cls.push('done');
+    return `<button type="button" class="${cls.join(' ')}" data-pidx="${i}">${state.done[p.id] ? '✅ ' : ''}${p.icon} ${esc(p.title_en)}</button>`;
+  }).join('');
+}
+
+function renderPillar() {
+  renderPillarChips();
+  const p = DATA.pillars[state.pillarIdx];
+  const isDone = !!state.done[p.id];
+  const treeHtml = p.steps.map(([t, b], idx) =>
+    `<div class="step-card en"><div class="step-title">${esc(t)}</div><div class="step-body">${esc(b)}</div></div>` +
+    (idx < p.steps.length - 1 ? '<div class="arrow">↓</div>' : '')
+  ).join('');
+  const trapsHtml = p.traps.map(x => `<li>${esc(x)}</li>`).join('');
+  document.getElementById('pillar-view').innerHTML = `
+    <div class="pillar-hdr">
+      <div class="en">
+        <div class="badges" style="margin-bottom:6px;">
+          <span class="badge pri">${esc(p.id)} · ${esc(p.guideline)}</span>
+          <span class="badge">⏱️ ${esc(p.time)}</span>
+          <span class="badge">${esc(p.book)}</span>
+        </div>
+        <h2 style="margin:0;font-size:21px;">${p.icon} ${esc(p.title_en)} <span style="color:var(--muted);font-size:15px;">— ${esc(p.title_ar)}</span></h2>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="btn ${isDone ? 'done' : 'pri'}" id="mark-done-btn">${isDone ? '✅ Completed' : 'Mark Lesson Done'}</button>
+        ${state.pillarIdx < DATA.pillars.length - 1 ? '<button type="button" class="btn" id="next-pillar-btn">Next →</button>' : ''}
+      </div>
+    </div>
+    <div class="target-box en"><strong>🎯 Goal / Key Anchor:</strong> ${esc(p.target_en)}</div>
+    <div class="tree">${treeHtml}</div>
+    <div class="ar-panel ar">
+      <div class="ar-panel-title">💡 الشرح المصري البسيط (الصورة الكبيرة كلها)</div>
+      <div style="font-size:14px;line-height:1.7;">${esc(p.ar_summary)}</div>
+    </div>
+    <div class="traps-box en">
+      <div class="traps-title">🚨 Top 3 Exam Traps</div>
+      <ul>${trapsHtml}</ul>
+    </div>
+  `;
+  document.getElementById('mark-done-btn').addEventListener('click', () => {
+    state.done[p.id] = !state.done[p.id];
+    saveDone(state.done);
+    updateProgress();
+    renderPillar();
+  });
+  const nb = document.getElementById('next-pillar-btn');
+  if (nb) nb.addEventListener('click', () => { state.pillarIdx++; renderPillar(); window.scrollTo(0, 0); });
+}
+
+const C_CATS = [
+  ['all', 'All Scenarios'],
+  ['preg', '🤰 Pregnancy / Planning'],
+  ['bf', '🍼 Breastfeeding'],
+  ['ckd', '🫘 CKD / Albuminuria'],
+  ['hf', '🫀 Heart Failure'],
+  ['resp', '🫁 Asthma / COPD'],
+  ['liv', '🟤 Liver / Cirrhosis'],
+  ['geri', '👴 Elderly ≥65'],
+  ['spec', '⚠️ Gout / Valve / G6PD / Allergy']
+];
+
+function renderComorbid() {
+  document.getElementById('c-chips').innerHTML = C_CATS.map(([k, l]) =>
+    `<button type="button" class="chip ${state.cFilter === k ? 'active' : ''}" data-cf="${k}">${l}</button>`
+  ).join('');
+  const q = state.cQuery.trim().toLowerCase();
+  const rows = DATA.comorbid.filter(r => {
+    if (state.cFilter !== 'all' && r[0] !== state.cFilter) return false;
+    if (q && !r.join(' ').toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById('c-grid').innerHTML = rows.map(([, grp, cond, status, useTxt, avoidTxt, ar]) => {
+    const bc = status.includes('Avoid') ? 'err' : status.includes('Caution') ? 'warn' : 'ok';
+    return `<div class="mini-card">
+      <div class="mini-top en">
+        <div>
+          <div style="font-size:11px;font-weight:700;color:var(--muted);">${esc(grp)}</div>
+          <div style="font-size:14.5px;font-weight:800;">${esc(cond)}</div>
+        </div>
+        <span class="badge ${bc}">${esc(status)}</span>
+      </div>
+      <div class="en" style="font-size:13px;"><strong>✅ Prefer / Use:</strong> ${esc(useTxt)}</div>
+      <div class="en" style="font-size:13px;color:var(--err);"><strong>❌ Avoid / Caution:</strong> ${esc(avoidTxt)}</div>
+      <div class="mini-ar ar">${esc(ar)}</div>
+    </div>`;
+  }).join('') || '<div class="empty">No matching scenarios.</div>';
+}
+
+const S_CATS = ['ALL', 'CVS', 'END', 'CNS', 'ID', 'MIN'];
+function renderSwitches() {
+  document.getElementById('s-chips').innerHTML = S_CATS.map(k =>
+    `<button type="button" class="chip ${state.sFilter === k ? 'active' : ''}" data-sf="${k}">${k === 'ALL' ? 'All Systems' : k}</button>`
+  ).join('');
+  document.getElementById('s-quiz-btn').textContent = state.sQuiz ? '👁️ Show All Answers' : '👁️ Hide Answers (Quiz Mode)';
+  const q = state.sQuery.trim().toLowerCase();
+  const rows = DATA.switches.filter(r => {
+    if (state.sFilter !== 'ALL' && r[0] !== state.sFilter) return false;
+    if (q && !r.join(' ').toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById('s-grid').innerHTML = rows.map(([cat, trig, sol, ar]) => `
+    <div class="mini-card">
+      <div class="mini-top en">
+        <div style="font-size:13.5px;font-weight:800;">⚠️ ${esc(trig)}</div>
+        <span class="badge pri">${esc(cat)}</span>
+      </div>
+      <div class="en ${state.sQuiz ? 'blur' : ''}" data-reveal="1" style="font-size:13px;color:var(--success);font-weight:600;">→ ${esc(sol)}</div>
+      <div class="mini-ar ar ${state.sQuiz ? 'blur' : ''}" data-reveal="1">${esc(ar)}</div>
+    </div>
+  `).join('') || '<div class="empty">No matching traps.</div>';
+}
+
+const F_CATS = [
+  ['ALL', 'All Families'],
+  ['CVS', '❤️ CVS & Clots'],
+  ['END', '🍬 Endocrine & Bone'],
+  ['RSP', '🫁 Resp & GI'],
+  ['ID', '🦠 ID & HIV'],
+  ['CNS', '🧠 CNS & Psych'],
+  ['MIN', '👁️ Eye / Onc / N/V']
+];
+function renderFamilies() {
+  document.getElementById('f-chips').innerHTML = F_CATS.map(([k, l]) =>
+    `<button type="button" class="chip ${state.fFilter === k ? 'active' : ''}" data-ff="${k}">${l}</button>`
+  ).join('');
+  const q = state.fQuery.trim().toLowerCase();
+  const rows = DATA.families.filter(r => {
+    if (state.fFilter !== 'ALL' && r[0] !== state.fFilter) return false;
+    if (q && !r.join(' ').toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById('f-grid').innerHTML = rows.map(([cat, suf, name, ex, hook, ar]) => `
+    <div class="mini-card">
+      <div class="mini-top en">
+        <div>
+          <span class="suffix">${esc(suf)}</span>
+          <div style="font-size:14.5px;font-weight:800;margin-top:5px;">${esc(name)}</div>
+        </div>
+        <span class="badge">${esc(cat)}</span>
+      </div>
+      <div class="en" style="font-size:12.5px;"><strong>Canada Examples:</strong> ${esc(ex)}</div>
+      <div class="en" style="font-size:12.5px;color:var(--primary);"><strong>Key Exam Rule:</strong> ${esc(hook)}</div>
+      <div class="mini-ar ar">${esc(ar)}</div>
+    </div>
+  `).join('') || '<div class="empty">No matching families.</div>';
+}
+
+// Delegated event listeners (ZERO inline handlers!)
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    state.tab = btn.dataset.tab;
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b === btn));
+    document.querySelectorAll('.panel').forEach(p => p.classList.toggle('hidden', p.id !== 'tab-' + state.tab));
+  });
+});
+document.getElementById('pillar-chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-pidx]');
+  if (b) { state.pillarIdx = Number(b.dataset.pidx); renderPillar(); }
+});
+document.getElementById('c-chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-cf]');
+  if (b) { state.cFilter = b.dataset.cf; renderComorbid(); }
+});
+document.getElementById('c-search').addEventListener('input', e => { state.cQuery = e.target.value; renderComorbid(); });
+document.getElementById('s-chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-sf]');
+  if (b) { state.sFilter = b.dataset.sf; renderSwitches(); }
+});
+document.getElementById('s-search').addEventListener('input', e => { state.sQuery = e.target.value; renderSwitches(); });
+document.getElementById('s-quiz-btn').addEventListener('click', () => { state.sQuiz = !state.sQuiz; renderSwitches(); });
+document.getElementById('s-grid').addEventListener('click', e => {
+  const r = e.target.closest('[data-reveal]');
+  if (r) r.classList.toggle('open');
+});
+document.getElementById('f-chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-ff]');
+  if (b) { state.fFilter = b.dataset.ff; renderFamilies(); }
+});
+document.getElementById('f-search').addEventListener('input', e => { state.fQuery = e.target.value; renderFamilies(); });
+
+updateProgress();
+renderPillar();
+renderComorbid();
+renderSwitches();
+renderFamilies();
+</script>
+</body>
+</html>

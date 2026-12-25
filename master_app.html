@@ -1,0 +1,1816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PEBC 2026 Master Study App</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    .hidden { display: none !important; }
+    .rtl { direction: rtl; unicode-bidi: isolate; text-align: right; }
+    .ltr { direction: ltr; unicode-bidi: isolate; text-align: left; }
+    bdi, .en-inline { unicode-bidi: isolate; direction: ltr; display: inline-block; }
+    .en-block { direction: ltr; unicode-bidi: isolate; text-align: left; }
+    .ar-block { direction: rtl; unicode-bidi: isolate; text-align: right; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .nav-btn.active, .chip-btn.active {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .blur-box { filter: blur(6px); user-select: none; transition: filter 0.18s ease; cursor: pointer; }
+    .blur-box.revealed { filter: none; user-select: text; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-6xl mx-auto px-3 sm:px-5 py-4 space-y-4">
+
+    <!-- APP HEADER -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div class="space-y-1 min-w-0">
+          <div class="flex flex-wrap gap-1.5 text-xs">
+            <span class="px-2.5 py-0.5 rounded-full font-bold bg-[var(--primary)] text-[var(--primary-foreground)]">PEBC Part I · 2026 App</span>
+            <span class="px-2.5 py-0.5 rounded-full border border-[var(--success)] text-[var(--success)] font-medium">Canadian Guidelines Verified</span>
+            <span class="px-2.5 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">EN فوق · عربي منفصل تحت</span>
+          </div>
+          <h1 class="text-lg sm:text-2xl font-bold en-block">PEBC 2026 Master Interactive Study App</h1>
+          <p class="text-xs text-[var(--muted-foreground)] ar-block leading-relaxed">تطبيق مذاكرة منظم: كل قاعدة مكتوبة بالإنجليزي الأول في سطور واضحة، وبعدها الشرح بالعربي المصري منفصل تحتها عشان الكلام ما يدخلش في بعضه.</p>
+        </div>
+        <div class="flex sm:flex-col items-center sm:items-end justify-between gap-1.5 shrink-0 border-t sm:border-t-0 pt-2 sm:pt-0 border-[var(--border)] text-xs en-block">
+          <div class="font-mono font-bold">Quiz: <span id="hdr-qscore" class="text-[var(--success)]">0</span> / <span id="hdr-qdone">0</span> (of 35)</div>
+          <div class="font-mono font-bold">Cards: <span id="hdr-cmast" class="text-[var(--primary)]">0</span> / 80 mastered</div>
+        </div>
+      </div>
+
+      <!-- NAV BAR -->
+      <nav class="flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5" role="tablist">
+        <button type="button" data-tab="home" class="nav-btn active px-3 py-2 rounded-xl border border-[var(--border)] text-xs sm:text-sm font-semibold whitespace-nowrap cursor-pointer">🏠 الخريطة</button>
+        <button type="button" data-tab="modules" class="nav-btn px-3 py-2 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs sm:text-sm font-semibold whitespace-nowrap cursor-pointer">📚 11 فصل + اختصارات</button>
+        <button type="button" data-tab="quiz" class="nav-btn px-3 py-2 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs sm:text-sm font-semibold whitespace-nowrap cursor-pointer">📝 35 سؤال بشرح A–E</button>
+        <button type="button" data-tab="cards" class="nav-btn px-3 py-2 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs sm:text-sm font-semibold whitespace-nowrap cursor-pointer">⚡ 80 كارت تذكّر</button>
+        <button type="button" data-tab="compare" class="nav-btn px-3 py-2 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs sm:text-sm font-semibold whitespace-nowrap cursor-pointer">🔄 مقارنة القواعد والقاموس</button>
+        <button type="button" data-tab="tools" class="nav-btn px-3 py-2 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs sm:text-sm font-semibold whitespace-nowrap cursor-pointer">🧮 حاسبات + مؤقّت</button>
+      </nav>
+    </header>
+
+    <!-- TAB 1: HOME -->
+    <section id="tab-home" class="tab-panel space-y-4">
+      <!-- KPI ROW -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 text-center">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3.5">
+          <div class="text-xs text-[var(--muted-foreground)]">Master System Rules</div>
+          <div class="text-2xl font-bold font-mono text-[var(--primary)]">~450–500</div>
+          <div class="text-xs text-[var(--muted-foreground)]">372 bullets + 180 table rows</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3.5">
+          <div class="text-xs text-[var(--muted-foreground)]">502p PDF Raw Recalls</div>
+          <div class="text-2xl font-bold font-mono text-[var(--warning)]">~1,880</div>
+          <div class="text-xs text-[var(--muted-foreground)]">→ ~250–350 unique rules</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3.5">
+          <div class="text-xs text-[var(--muted-foreground)]">Interactive 502p MCQs</div>
+          <div class="text-2xl font-bold font-mono text-[var(--success)]">35 Qs</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Full A/B/C/D/E rationale</div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3.5">
+          <div class="text-xs text-[var(--muted-foreground)]">Whole PEBC Core Target</div>
+          <div class="text-2xl font-bold font-mono">1,500–2,300</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Only ~400–600 pure rote</div>
+        </div>
+      </div>
+
+      <!-- Quick Start Cards -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3">
+        <h2 class="text-base font-bold ar-block">ابدأ منين دلوقتي؟ (خريطة التطبيق السريعة)</h2>
+        <div id="home-module-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+      </div>
+
+      <!-- Blueprint + 2026 Highlights -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3">
+          <h3 class="text-sm sm:text-base font-bold en-block">PEBC May 2026 Official Blueprint</h3>
+          <div id="bp-bars" class="space-y-2 text-xs"></div>
+          <p class="text-xs text-[var(--muted-foreground)] ar-block pt-2 border-t border-[var(--border)]"><strong>السرعة المطلوبة:</strong> 200 سؤال في 260 دقيقة = <strong>1.3 دقيقة للسؤال</strong> (78 ثانية).</p>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-2.5 text-xs">
+          <h3 class="text-sm sm:text-base font-bold ar-block">أهم 6 تحديثات كندية حديثة (2022–2026) متراجعة جوه التطبيق</h3>
+          <div class="space-y-2">
+            <div class="p-2 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-0.5">
+              <div class="en-block font-semibold">CSR (Oct 1, 2026): 2 yr verbal/transfer/extend · No HC pre-approval for destruction (1 witness) · 10d theft · 90d travel</div>
+              <div class="ar-block text-[var(--muted-foreground)]">قانون المخدرات الجديد: سنتين نقل وتجديد وverbal، إتلاف بشاهد مؤهل واحد، إبلاغ سرقة 10 أيام، سفر 90 يوم.</div>
+            </div>
+            <div class="p-2 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-0.5">
+              <div class="en-block font-semibold">Vaccines 2026: Pneu-C-20/21 for all ≥65 (Pneu-P-23 stopped Aug 2025) · RSV ≥75 &amp; pregnancy 28–36w (NACI Apr 2026) · Tdap 27–32w every pregnancy</div>
+              <div class="ar-block text-[var(--muted-foreground)]">التطعيمات اتغيرت عن الملف القديم — خصوصًا المكورات الرئوية وRSV وتطعيم الحامل.</div>
+            </div>
+            <div class="p-2 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-0.5">
+              <div class="en-block font-semibold">PHAC 2025/2026 Gonorrhea: ceftriaxone 500 mg IM monotherapy + TOC</div>
+              <div class="ar-block text-[var(--muted-foreground)]">علاج السيلان بقى جرعة 500 مجم لوحدها مع تحليل تأكيد الشفاء.</div>
+            </div>
+            <div class="p-2 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-0.5">
+              <div class="en-block font-semibold">CVS / END 2025: HTN ≥130/80 · HFpEF: GLP-1 RA + finerenone · CKD: SGLT2i down to eGFR 20 + finerenone (K ≤4.8)</div>
+              <div class="ar-block text-[var(--muted-foreground)]">تحديثات الضغط وقصور القلب وكلى السكر كلها متحدثة لـ 2025.</div>
+            </div>
+            <div class="p-2 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-0.5">
+              <div class="en-block font-semibold">Psych / Migraine / Resp: CANMAT (aripiprazole/brexpiprazole) · CHS 2024 (candesartan) · CTS (budes-formot PRN / LABA-LAMA)</div>
+              <div class="ar-block text-[var(--muted-foreground)]">توصيات الاكتئاب والصداع النصفي والربو وCOPD الحديثة في كندا.</div>
+            </div>
+            <div class="p-2 rounded-xl bg-[var(--background)] border border-[var(--border)] space-y-0.5">
+              <div class="en-block font-semibold">502p Error Fixed: dabigatran antidote = idarucizumab (Praxbind) — approved since 2016!</div>
+              <div class="ar-block text-[var(--muted-foreground)]">تصحيح خطأ ص. 500 في الملف القديم اللي كان بيقول مفيش ترياق لدابيجاتران.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: 12 MODULES -->
+    <section id="tab-modules" class="tab-panel hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3.5 sm:p-4 space-y-2.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-sm sm:text-base font-bold rtl">اختار الفصل (كل فصل فيه شرح مصري + اختصاراته!)</h2>
+          <input id="mod-search" type="text" placeholder="ابحث جوه الفصل الحالي أو كل الفصول..." class="w-full sm:w-72 px-3 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+        </div>
+        <div id="mod-chips" class="flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5"></div>
+      </div>
+      <div id="mod-view" class="space-y-3"></div>
+    </section>
+
+    <!-- TAB 3: 35 INTERACTIVE MCQs (EXPLAINING A/B/C/D/E!) -->
+    <section id="tab-quiz" class="tab-panel hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3.5 sm:p-4 space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm sm:text-base font-bold rtl">أسئلة مستخرجة ومنقّاة من ملف الـ 502 صفحة (مصحّحة على 2026!)</h2>
+            <p class="text-xs text-[var(--muted-foreground)] rtl">اختار إجابتك أو اضغط <strong>"إظهار الإجابة والشرح"</strong> — هتلاقي تحت كل سؤال: <strong>ليه الصح صح، وليه كل اختيار تاني (A / B / C / D / E) غلط بالتفصيل!</strong></p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs">
+            <button type="button" id="quiz-show-all-btn" class="px-3 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--background)] font-semibold cursor-pointer">👁️ إظهار كل الشروح</button>
+            <button type="button" id="quiz-reset-btn" class="px-3 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--background)] cursor-pointer">↺ إعادة الاختبار</button>
+          </div>
+        </div>
+        <div id="quiz-filters" class="flex gap-1.5 overflow-x-auto no-scrollbar pb-0.5 text-xs">
+          <button type="button" data-qcat="ALL" class="chip-btn qcat-chip active px-2.5 py-1 rounded-full border border-[var(--border)] cursor-pointer whitespace-nowrap">الكل (35)</button>
+          <button type="button" data-qcat="LAW" class="chip-btn qcat-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer whitespace-nowrap">⚖️ Law, ISMP &amp; Ethics</button>
+          <button type="button" data-qcat="CVS_END" class="chip-btn qcat-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer whitespace-nowrap">❤️ CVS &amp; END</button>
+          <button type="button" data-qcat="ID_VAC" class="chip-btn qcat-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer whitespace-nowrap">🦠 ID &amp; Vaccines</button>
+          <button type="button" data-qcat="CNS_PAIN" class="chip-btn qcat-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer whitespace-nowrap">🧠 CNS, Pain &amp; MSK</button>
+          <button type="button" data-qcat="RESP_GI_OTC" class="chip-btn qcat-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer whitespace-nowrap">🫁 Resp, GI, Peds &amp; OTC</button>
+          <button type="button" data-qcat="CALC_EBM" class="chip-btn qcat-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer whitespace-nowrap">🧮 Calc &amp; EBM</button>
+          <button type="button" data-qcat="UPDATED" class="chip-btn qcat-chip px-2.5 py-1 rounded-full border border-[var(--warning)] text-[var(--warning)] bg-[var(--background)] cursor-pointer whitespace-nowrap">🔄 اتغيرت عن 2014–2018</button>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-mono text-[var(--muted-foreground)]">
+          <span id="quiz-showing">Showing 35 / 35 questions</span>
+          <span>Score: <strong id="quiz-score-lbl" class="text-[var(--success)]">0</strong> correct / <strong id="quiz-done-lbl">0</strong> answered</span>
+        </div>
+      </div>
+      <div id="quiz-list" class="space-y-4"></div>
+    </section>
+
+    <!-- TAB 4: 80 FLASHCARDS -->
+    <section id="tab-cards" class="tab-panel hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3.5 sm:p-4 space-y-2.5">
+        <div class="flex flex-col sm:flex-row gap-2 sm:items-center justify-between">
+          <input id="fc-search" type="text" placeholder="ابحث في الـ 80 كارت (مثال: dabigatran, hit, latanoprost, csr)..." class="w-full sm:w-80 px-3 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+          <div class="flex flex-wrap gap-1.5 text-xs">
+            <button type="button" id="fc-hide-btn" class="px-3 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--background)] font-semibold cursor-pointer">👁️ إخفاء الإجابات (تذكّر نشط)</button>
+            <button type="button" id="fc-reset-btn" class="px-3 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--background)] cursor-pointer">Reset</button>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-1.5 text-xs">
+          <button type="button" data-fctier="ALL" class="chip-btn fc-tier-chip active px-2.5 py-1 rounded-full border border-[var(--border)] cursor-pointer">الكل (80)</button>
+          <button type="button" data-fctier="Tier1" class="chip-btn fc-tier-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer">🔴 Tier 1</button>
+          <button type="button" data-fctier="Tier2" class="chip-btn fc-tier-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer">🟡 Tier 2</button>
+          <button type="button" data-fctier="Tier3" class="chip-btn fc-tier-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer">🟢 Tier 3</button>
+          <button type="button" data-fcstat="REVIEW" class="chip-btn fc-stat-chip px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--background)] cursor-pointer">🔁 للمراجعة فقط</button>
+        </div>
+        <div id="fc-count" class="text-xs font-mono text-[var(--muted-foreground)]">Showing 80 / 80 cards</div>
+      </div>
+      <div id="fc-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+    </section>
+
+    <!-- TAB 5: COMPARISON & GLOSSARY -->
+    <section id="tab-compare" class="tab-panel hidden space-y-4">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3">
+        <h2 class="text-base sm:text-lg font-bold ar-block">مقارنة دقيقة: قواعدنا (2026) مقارنة بقواعد ملف الـ 502 صفحة (2014–2018)</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs border-collapse min-w-[620px]">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)] ar-block">
+                <th class="py-2 pl-3 text-right">المقياس</th>
+                <th class="py-2 pl-3 text-right">نظامنا <bdi>PEBC_2026_Master_System</bdi></th>
+                <th class="py-2 text-right">ملف الـ 502 صفحة <bdi>(2014–2018)</bdi></th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[var(--border)] ar-block">
+              <tr>
+                <td class="py-2.5 pl-3 font-semibold align-top">عدد القواعد / الأسئلة</td>
+                <td class="py-2.5 pl-3 align-top space-y-1">
+                  <div class="en-block font-semibold">372 bold bullets + 180 table rows = 552 raw items (~450–500 unique rules)</div>
+                  <div>+ 80 كارت <bdi>Anki</bdi> + 30 سؤال منفصل + 35 سؤال تفاعلي داخل التطبيق</div>
+                </td>
+                <td class="py-2.5 align-top space-y-1">
+                  <div class="en-block font-semibold">~1,880–2,068 raw numbered stems (1,743 unique prefixes)</div>
+                  <div>بعد إزالة التكرار ≈ <strong>250–350 قاعدة/فكرة أصلية</strong></div>
+                </td>
+              </tr>
+              <tr>
+                <td class="py-2.5 pl-3 font-semibold align-top">المواضيع المغطاة</td>
+                <td class="py-2.5 pl-3 align-top">كل مجالات <bdi>PEBC May 2026</bdi> الـ 6، شامل الـ 6 مواضيع المضافة من مراجعة الـ 502 صفحة (<bdi>03-7</bdi>).</td>
+                <td class="py-2.5 align-top">49 تجمّع مواضيع (38 رئيسي + 11 فرعي)، متكررة عبر 5 سنين امتحانات.</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 pl-3 font-semibold align-top">الدقة الزمنية</td>
+                <td class="py-2.5 pl-3 text-[var(--success)] font-semibold align-top">محدّث لحد ديسمبر 2026 (مصادر كندية رسمية).</td>
+                <td class="py-2.5 text-[var(--error)] font-semibold align-top">2014–2018 فقط (0 إشارات لسنين 2019–2026).</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 pl-3 font-semibold align-top">الأخطاء / التنظيم</td>
+                <td class="py-2.5 pl-3 align-top">منظم بالأولوية + قاموس اختصارات + إنجليزي فوق وعربي منفصل تحت.</td>
+                <td class="py-2.5 align-top">66 صفحة خط يد/صور + أخطاء <bdi>OCR</bdi> + أسئلة بدون إجابات + معلومات قديمة غلط.</td>
+              </tr>
+              <tr>
+                <td class="py-2.5 pl-3 font-semibold align-top">الخلاصة للامتحان</td>
+                <td class="py-2.5 align-top space-y-1" colspan="2">
+                  <div>نسبة التغطية للمواضيع المتكررة في الملف القديم: <strong>عالية جدًا</strong> (بعد إضافة <bdi>03-7</bdi>)، لكن القواعد الـ 450–500 دي <strong>نواة المرحلة الأولى فقط (~25–30%)</strong> من المطلوب للنجاح بثقة (1,500–2,300 قاعدة + حل 1,000–2,000 سؤال).</div>
+                  <div class="en-block text-[var(--muted-foreground)]">New in 2026 (missing in 2014–2018): CSR Oct 2026 · Pneu-C-20/21 · RSV 2026 · Gonorrhea 500 mg · HTN ≥130/80 · HFpEF GLP-1/finerenone · DM CKD 2025 · CANMAT · CHS 2024 · CTS · Tramadol/Carisoprodol · Praxbind</div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Old vs 2026 Key Changes Table -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3">
+        <h3 class="text-sm sm:text-base font-bold ar-block">أخطر الفروق: القديم (2014–2018) مقارنة بالصح في كندا (2026)</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs text-left border-collapse min-w-[620px]">
+            <thead><tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]"><th class="py-2 pr-3">Topic</th><th class="py-2 pr-3">Old (2014–2018)</th><th class="py-2">Canada 2026 Correct</th></tr></thead>
+            <tbody id="old-vs-2026-body" class="divide-y divide-[var(--border)]"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Global Abbreviation Search -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-sm sm:text-base font-bold rtl">🔑 قاموس الاختصارات الشامل (ابحث في أي اختصار!)</h3>
+          <input id="abbr-search" type="text" placeholder="مثال: HFrEF, CSR, NNT, DKA, COC..." class="w-full sm:w-64 px-3 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs focus:outline-none focus:ring-2 focus:ring-[var(--primary)]" />
+        </div>
+        <div id="abbr-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs"></div>
+      </div>
+    </section>
+
+    <!-- TAB 6: CALCULATORS & TIMER -->
+    <section id="tab-tools" class="tab-panel hidden space-y-4">
+      <!-- 25-min Micro-Sprint Timer -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <h2 class="text-base font-bold rtl">⏱️ مؤقّت الجلسة القصيرة (ضد الملل والسرحان!)</h2>
+          <p class="text-xs text-[var(--muted-foreground)] rtl">25 دقيقة: أول 10 د حل أسئلة ← 10 د اقرأ شرح الغلط ← 5 د مسألة حسابات/كروت ← راحة 5 د!</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <div id="timer-display" class="text-3xl font-bold font-mono tabular-nums px-4 py-2 rounded-xl bg-[var(--background)] border border-[var(--border)]">25:00</div>
+          <button type="button" id="timer-start-btn" class="px-3.5 py-2 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-bold cursor-pointer">▶ Start</button>
+          <button type="button" id="timer-reset25-btn" class="px-3 py-2 rounded-xl border border-[var(--border)] text-xs cursor-pointer">25 min</button>
+          <button type="button" id="timer-break5-btn" class="px-3 py-2 rounded-xl border border-[var(--border)] text-xs cursor-pointer">5 min Break</button>
+        </div>
+      </div>
+
+      <!-- Calculators Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <!-- Cockcroft-Gault -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-3">
+          <h3 class="text-sm font-bold">Cockcroft-Gault (SI µmol/L)</h3>
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <label>Age<input id="cg-age" type="number" value="78" class="w-full mt-0.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-mono" /></label>
+            <label>Weight (kg)<input id="cg-wt" type="number" value="56" class="w-full mt-0.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-mono" /></label>
+            <label>SCr (µmol/L)<input id="cg-scr" type="number" value="140" class="w-full mt-0.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-mono" /></label>
+            <label>Sex<select id="cg-sex" class="w-full mt-0.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)]"><option value="F">Female (1.04)</option><option value="M">Male (1.23)</option></select></label>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)] text-sm font-mono font-bold">CrCl = <span id="cg-out" class="text-[var(--primary)]">25.8</span> mL/min</div>
+        </div>
+
+        <!-- IV Infusion Rate -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-3">
+          <h3 class="text-sm font-bold">IV Infusion (mg/min → mL/h)</h3>
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <label>Order (mg/min)<input id="iv-rate" type="number" step="0.1" value="2" class="w-full mt-0.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-mono" /></label>
+            <label>Drug in bag (mg)<input id="iv-mg" type="number" value="2000" class="w-full mt-0.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-mono" /></label>
+            <label class="col-span-2">Bag volume (mL)<input id="iv-vol" type="number" value="500" class="w-full mt-0.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-mono" /></label>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)] text-xs font-mono space-y-0.5">
+            <div>Dose = <strong id="iv-mgh">120</strong> mg/h · Conc = <strong id="iv-conc">4.0</strong> mg/mL</div>
+            <div class="text-sm font-bold">Pump Rate = <span id="iv-out" class="text-[var(--primary)]">30.0</span> mL/h</div>
+          </div>
+        </div>
+
+        <!-- NNT / ARR -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 space-y-3">
+          <h3 class="text-sm font-bold">ARR / RRR / NNT</h3>
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <label>Control % (CER)<input id="ebm-cer" type="number" step="0.1" value="18.0" class="w-full mt-0.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-mono" /></label>
+            <label>Drug % (EER)<input id="ebm-eer" type="number" step="0.1" value="13.5" class="w-full mt-0.5 px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] font-mono" /></label>
+          </div>
+          <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)] text-xs font-mono space-y-1">
+            <div>ARR = <strong id="ebm-arr">4.5%</strong> · RRR = <strong id="ebm-rrr">25.0%</strong></div>
+            <div class="text-sm font-bold">NNT (round UP) = <span id="ebm-nnt" class="text-[var(--primary)]">23</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-center text-xs text-[var(--muted-foreground)] py-3">
+      PEBC 2026 Master Interactive App · Verified Dec 2026 (Health Canada CSR Oct 1 2026, NAPRA 2024, CIG 2026, PHAC 2025/2026, HTN 2025, DM 2025, CCS 2021–2025, CANMAT 2023/2024, CHS 2024, CTS 2023, Osteoporosis 2023, CAR 2022, ISMP Canada).
+    </footer>
+  </div>
+
+  <script>
+    // ---------- DATA ----------
+    const BLUEPRINT = [
+      { label: '1A. Clinical Care (الرعاية الإكلينيكية)', pct: 50, color: 'var(--chart-1)' },
+      { label: '1B. Distribution & Calc (الصرف والحسابات)', pct: 20, color: 'var(--chart-2)' },
+      { label: '5. Professionalism, Law, ISMP & EDI', pct: 12, color: 'var(--chart-5)' },
+      { label: '2. Knowledge, PK & EBM (الأدلة والحركية)', pct: 11, color: 'var(--chart-3)' },
+      { label: '3. Communication & Collaboration', pct: 4, color: 'var(--chart-4)' },
+      { label: '4. Leadership & Public Health / Vaccines', pct: 3, color: 'var(--chart-6)' }
+    ];
+
+    const ABBRS = [
+      ['PEBC','Pharmacy Examining Board of Canada','المجلس الكندي لامتحانات الصيدلة'],
+      ['NAPRA','National Assoc. of Pharmacy Regulatory Authorities','الهيئة الوطنية المنظمة للصيدلة (جداول I, II, III, U)'],
+      ['CDSA','Controlled Drugs and Substances Act','القانون الفيدرالي للمخدرات والمواد المراقبة'],
+      ['CSR','Controlled Substances Regulations (Oct 1, 2026)','اللائحة الجديدة الموحدة (بدلت NCR وBOTSR)'],
+      ['PDL','Prescription Drug List','قائمة الأدوية اللي لازم لها روشتة فيدراليًا'],
+      ['DIN / NPN / DIN-HM','Drug ID / Natural Product / Homeopathic','دواء عادي / أعشاب وفيتامين / هوميوباثي'],
+      ['ISMP','Institute for Safe Medication Practices Canada','معهد أمان الدواء ومنع الأخطاء'],
+      ['DERS','Dose-Error Reduction Software','برنامج في المضخات الذكية يمنع الجرعات الغلط'],
+      ['EDI / TRC','Equity, Diversity, Inclusion / Truth & Reconciliation','العدالة والتنوع والأمان الثقافي للسكان الأصليين'],
+      ['CrCl / eGFR / SCr','Creatinine Clearance / GFR / Serum Creatinine','كفاءة الكلى (بوحدة µmol/L في كندا)'],
+      ['ACR','Albumin-to-Creatinine Ratio','نسبة الزلال في البول'],
+      ['INR','International Normalized Ratio','قياس سيولة الوارفارين (الهدف في AF: 2–3)'],
+      ['HFrEF / HFpEF','Heart Failure Reduced / Preserved EF','قصور قلب مع ضعف ضخ / كفاءة محفوظة'],
+      ['ACEi / ARB / ARNI','RAAS Blockers (-pril / -sartan / sacubitril-valsartan)','أدوية الضغط وقصور القلب الأساسية'],
+      ['CCB','Calcium Channel Blocker (DHP / non-DHP)','أملوديبين / ديلتيازيم وفيراباميل'],
+      ['AF / DOAC / OAC','Atrial Fibrillation / Direct Oral Anticoagulant','رجفان أذيني / مسيلات حديثة / فموية'],
+      ['ACS / PCI / DES','Acute Coronary Syndrome / Stent','جلطة قلب حادة / قسطرة ودعامة'],
+      ['PAD / CAD','Peripheral / Coronary Artery Disease','ضيق شرايين الأطراف / القلب'],
+      ['VTE / DVT / PE / HIT','Clot / Leg / Lung / Heparin Thrombocytopenia','جلطات وريدية / نقص صفائح من الهيبارين'],
+      ['T1D / T2D / DKA','Diabetes Type 1/2 / Ketoacidosis','سكر نوع 1 أو 2 / حموضة كيتونية'],
+      ['SGLT2i / GLP-1 RA','-gliflozin / -glutide','أدوية سكر تحمي القلب والكلى'],
+      ['MTC / MEN2','Medullary Thyroid Cancer / MEN2','سرطان درقية نخاعي (ممنوع مع GLP-1!)'],
+      ['CAP / UTI / STI','Pneumonia / Urinary / Sexually Transmitted','التهاب رئوي / مسالك / عدوى جنسية'],
+      ['TOC','Test of Cure','تحليل تأكيد الشفاء'],
+      ['SSRI / SNRI / MAOi','Antidepressant Classes','مضادات الاكتئاب الأساسية / مثبطات MAO'],
+      ['EPS / NMS','Extrapyramidal / Neuroleptic Malignant Syndrome','أعراض حركية / متلازمة خبيثة من مضادات الذهان'],
+      ['ICS / LABA / LAMA / SABA','Asthma & COPD Inhaler Classes','كورتيزون / موسع طويل / مضاد كولين / فنتولين'],
+      ['COC / EC / BPH','Combined Pill / Emergency Contraception / Prostate','منع حمل مركب / طوارئ / تضخم بروستاتا'],
+      ['BUD','Beyond-Use Date','انتهاء صلاحية التركيبة الصيدلانية'],
+      ['ARR / RRR / NNT','Absolute / Relative Risk Reduction / Number Needed to Treat','أدوات قراءة الدراسات (NNT يتقرب لفوق!)'],
+      ['HR / CI / RCT','Hazard Ratio / Confidence Interval / Trial','معدل الخطورة / فترة الثقة / تجربة عشوائية'],
+      ['SBAR / BPMH','Call Format / Best Possible Med History','تبليغ الطبيب / أدق تاريخ دوائي للمريض']
+    ];
+
+    const MODULES = [
+      {
+        id: 'law', icon: '⚖️', title: '01 · Law, NAPRA, ISMP & EDI', ar: 'القانون والأخلاقيات والأمان (12%)',
+        abbr: [['CSR','لائحة أكتوبر 2026 الموحدة'],['CDSA','قانون المواد المراقبة والمخدرات'],['NAPRA','جداول تصنيف الأدوية'],['ISMP','مؤسسة أمان الدواء الكندية'],['TRC / EDI','الأمان الثقافي والعدالة']],
+        items: [
+          ['🔴 CSR (Oct 1, 2026 — SOR/2025-242)',
+           'Unified NCR, BOTSR & FDR Parts G/J (provinces may be stricter):<br>• Verbal Rx / transfer / extend allowed within <strong>2 years</strong>.<br>• On-site destruction: <strong>NO Health Canada pre-approval</strong>; needs <strong>1 qualified witness</strong>.<br>• Records: keep <strong>≥2 years</strong> · Loss/theft report: <strong>10 days</strong> · Travel: <strong>90 days</strong> (no mail).',
+           'قانون المخدرات الكندي الجديد وحّد اللوائح القديمة: فيدراليًا النقل والتجديد والروشتة الشفهية مسموحة خلال سنتين، والإتلاف داخل الصيدلية بدون موافقة مسبقة بس بوجود شاهد مؤهل واحد. احفظ السجلات سنتين على الأقل، بلّغ عن السرقة خلال 10 أيام، والسفر الشخصي 90 يوم وممنوع البريد.'],
+          ['🔴 Controlled Substance Scheduling (CDSA)',
+           '• <strong>Tramadol</strong> = CDSA Schedule I narcotic (since 2022).<br>• <strong>Carisoprodol</strong> = temp CDSA Sch V (Apr 2025) → permanent <strong>Sch IV targeted</strong> (Dec 19, 2025, SOR/2025-221).<br>• <strong>Zopiclone</strong> = PDL prescription only (NOT targeted federally).<br>• Foreign prescriptions CANNOT be dispensed in Canada.',
+           'ترامادول بقى مخدّر جدول أول من 2022، وكاريزوبرودول كان مؤقت جدول خامس (أبريل 2025) واتنقل نهائيًا لجدول رابع كمادة مستهدفة (ديسمبر 2025)، أما زوبيكلون فدواء روشتة عادي ومش تحت القواعد الفيدرالية المستهدفة. وممنوع صرف أي روشتة مكتوبة بره كندا.'],
+          ['🔴 NAPRA Schedules & Health Canada IDs',
+           '• <strong>Sch I</strong>: Rx required (e.g., insulin analogues).<br>• <strong>Sch II</strong>: Behind counter, pharmacist consult (human insulin, emergency naloxone, levonorgestrel 2-tab 0.75 mg).<br>• <strong>Sch III</strong>: Open shelf (naproxen 220 mg, levonorgestrel 1.5 mg single-dose EC).<br>• <strong>DIN</strong> = drug · <strong>NPN</strong> = natural/vitamin · <strong>DIN-HM</strong> = homeopathic.',
+           'الأدوية بتتقسم 3 جداول: الأول بروشتة، الثاني بدون روشتة ورا الكاونتر بتدخل الصيدلي (زي الإنسولين البشري ونالوكسون وحبة الطوارئ)، والثالث اختيار ذاتي (زي نابروكسين 220). والرقم التعريفي بيفرق بين الدواء العادي والأعشاب والهوميوباثي.'],
+          ['🔴 Privacy, Police & Informed Refusal',
+           '• Police or family ask for med profile → <strong>REFUSE</strong> without patient consent, warrant/court order, or statutory safety exception.<br>• Capable patient refuses a drug (e.g., apixaban) → respect decision, document, notify prescriber, keep door open.',
+           'ممنوع تدي سجل المريض للشرطة أو لأهله من غير موافقته أو أمر قضائي (إلا لو في خطر فوري أو إساءة لطفل). ولو المريض عاقل وقادر ورفض دواء، احترم قراره ووثّق وبلّغ الطبيب وسيب باب المساعدة مفتوح.'],
+          ['🔴 ISMP Canada Error Response Sequence',
+           '1) <strong>Patient safety first</strong> (stop drug / assess harm/bleeding)<br>2) <strong>Contact prescriber</strong><br>3) <strong>Honest disclosure</strong> to patient/family<br>4) <strong>Document &amp; report</strong> (NIDR / NSIR)',
+           'ترتيب التصرف في خطأ الدواء دايمًا: سلامة المريض الأول فورًا، وبعدها تكلّم الدكتور، وبعدها تصارح المريض بصدق، والتوثيق والتقرير دايمًا في الآخر.'],
+          ['🔴 Hierarchy, Do-Not-Use & TRC',
+           '• Strongest fix: <strong>Forcing function</strong> (vincristine in a minibag!).<br>• Weakest fix: blame, warnings, or extra training alone.<br>• Do NOT use: <code>U, IU, 5.0, .5, µg, QD, QOD, MSO4, cc</code>.<br>• Indigenous care (TRC): respect, open questions, collaborative safety.',
+           'أقوى حل لمنع الأخطاء هو تعديل النظام نفسه بحيث الخطأ يبقى مستحيل (زي وضع فينكريستين في كيس وريد)، وأضعف حل هو اللوم أو التنبيه فقط. وتجنب الاختصارات الخطرة، ومع السكان الأصليين استخدم احترام وأسئلة مفتوحة.']
+        ]
+      },
+      {
+        id: 'calc', icon: '🧮', title: '02 · Calculations, PK & EBM', ar: 'الحسابات والحركية والإحصاء (20%+11%)',
+        abbr: [['CrCl','تصفية الكلى بالكرياتينين'],['Vd','حجم التوزيع'],['Cl','معدل التصفية'],['t½','نصف العمر'],['ARR / NNT','التقليل المطلق / العدد اللازم للعلاج']],
+        items: [
+          ['🔴 Cockcroft-Gault (Canadian SI: µmol/L)',
+           '<code>CrCl = [(140 − Age) × Wt (kg) × F] ÷ SCr (µmol/L)</code><br>• <strong>Male F = 1.23</strong><br>• <strong>Female F = 1.04</strong>',
+           'معادلة حساب الكلى في كندا بوحدة الميكرومول: اضرب الناتج في 1.23 للرجل، وفي 1.04 للمرأة. دي من أكتر الحاجات اللي بتوقع الناس في الامتحان!'],
+          ['🔴 IV Infusion Rates',
+           '• <code>mg/min → mL/h</code>: multiply by <strong>60</strong>, then divide by <code>mg/mL</code>.<br>• Heparin infusion: <code>(units/kg/h × Wt) ÷ (units/mL)</code> — <strong>ignore the bolus dose!</strong>',
+           'لتحويل جرعة الوريد لمعدل المضخة في الساعة، اضرب في 60 واقسم على التركيز. وفي حساب معدل تسريب الهيبارين، تجاهل جرعة البولس تمامًا.'],
+          ['🔴 Opioid Rotation Ratios',
+           '<code>PO Morphine 30 ≈ PO Hydromorphone 6 ≈ PO Oxycodone 20 ≈ IV Morphine 10</code><br>• Reduce new dose by <strong>25–50%</strong> (incomplete cross-tolerance).<br>• <strong>NEVER</strong> convert methadone using a fixed linear ratio.',
+           'حافظ النسب التقريبية بين المسكنات الأفيونية: عند التبديل لدواء تاني قلّل الجرعة 25 إلى 50% للأمان. وأوعى تحوّل الميثادون بنسبة ثابتة.'],
+          ['🟡 Alligation, Ratios, mEq & Business Math',
+           '• Alligation: diagonal difference gives relative parts.<br>• <code>1:1000</code> epinephrine = <strong>1 mg/mL</strong> · <code>mEq = mmol × valence</code>.<br>• <strong>Markup</strong> divides by Cost; <strong>Gross Margin</strong> divides by Selling Price (always smaller!).',
+           'في خلط التراكيز استخدم الفرق بالقطر. وافتكر إن الإيبينفرين 1:1000 يساوي 1 مجم لكل مل، والهامش الربحي الإجمالي بيتحسب على سعر البيع فدايمًا أصغر من نسبة الزيادة على التكلفة.'],
+          ['🔴 Pharmacokinetics (PK)',
+           '• Steady state = <strong>4–5 × t½</strong>.<br>• Loading dose (<strong>LD</strong>) depends on <strong>Vd</strong>; Maintenance dose (<strong>MD</strong>) depends on <strong>Cl</strong>.<br>• Zero-order (saturable) drugs: <em>phenytoin, ethanol, high-dose ASA</em>.',
+           'الدواء بيوصل لحالة الثبات بعد 4 إلى 5 أضعاف نص العمر. جرعة التحميل مرتبطة بحجم التوزيع، وجرعة الاستمرار مرتبطة بالتصفية. والجرعات الكبيرة من الأسبرين والفينيتوين والكحول تشبّع إنزيمات الجسم.'],
+          ['🔴 EBM & Biostatistics',
+           '• <code>ARR = CER − EER</code> · <code>NNT = 1 ÷ ARR</code> (<strong>round UP + include duration!</strong>).<br>• 95% CI for HR / RR / OR excluding <strong>1.0</strong> = statistically significant.<br>• Subgroup with <code>p-interaction ≥0.05</code> → follow overall trial result.',
+           'التقليل المطلق هو الفرق بين النسبتين، وعدد المرضى اللازم لعلاجهم مقلوب الفرق ودايمًا يتقرب لفوق مع ذكر المدة. لو مدى الثقة ما فيهوش رقم 1 يبقى النتيجة دالة إحصائيًا.']
+        ]
+      },
+      {
+        id: 'vac', icon: '💉', title: '04 · Comm, Public Health & Vaccines 2026', ar: 'التواصل والتطعيمات (7%)',
+        abbr: [['CIG','دليل التطعيمات الكندي'],['NACI','اللجنة الوطنية للتطعيمات'],['RZV','تطعيم الحزام الناري شينجريكس'],['LAIV','بخاخ إنفلونزا حي'],['SDM','القرار المشترك مع المريض']],
+        items: [
+          ['🔴 Pneumococcal (CIG 2026)',
+           '• 1 dose of <strong>Pneu-C-20 or Pneu-C-21</strong> for ALL adults <strong>≥65 years</strong> (even if previously vaccinated; ≥1 yr after prior, or 8 wks before immunosuppression).<br>• <strong>Pneu-P-23 discontinued in Canada (Aug 2025).</strong>',
+           'التوصية الحالية في كندا لكل من وصل 65 سنة فأكثر هي جرعة واحدة من النوع المطور 20 أو 21، لأن التطعيم القديم 23 اتوقف رسميًا في أغسطس 2025.'],
+          ['🔴 RSV Vaccine (NACI 2026)',
+           '• Strong rec: ALL adults <strong>≥75 yr</strong>, 65–74 high-risk, and 18+ in LTC / lung or HSCT transplant / O2 / dialysis.<br>• Pregnancy: <strong>RSVpreF (Abrysvo)</strong> at <strong>28–36 weeks</strong> (NACI Apr 2026; infant option: clesrovimab/nirsevimab).',
+           'تطعيم الفيروس التنفسي المخلوي موصى به بقوة لكل من بلغ 75 سنة فأكثر، ولمرضى الخطورة العالية، وللحامل في الأسابيع 32 إلى 36 لحماية الرضيع.'],
+          ['🔴 Tdap, Shingrix & Influenza',
+           '• <strong>Tdap</strong>: EVERY pregnancy at <strong>27–32 weeks</strong> (regardless of prior doses).<br>• <strong>Shingrix (RZV)</strong>: non-live, age ≥50, 2 doses <strong>2–6 months</strong> apart.<br>• <strong>Flu</strong>: yearly from 6 mo (egg allergy is NOT a contraindication).',
+           'تطعيم السعال الديكي لازم يتاخد في كل حمل من الأسبوع 27 لـ 32 حتى لو اتاخد قبل كده. شينجريكس من سن 50 جرعتين بينهم 2 إلى 6 شهور، وحساسية البيض ما بقتش مانع للإنفلونزا.'],
+          ['🟡 Tetanus Wounds & Live Vaccines',
+           '• Clean wound booster: <strong>10 years</strong> · Dirty wound: <strong>5 years</strong> (+ <strong>TIG</strong> if &lt;3 doses or unknown).<br>• Live vaccines (MMR, Varicella, LAIV, Yellow Fever): contraindicated in pregnancy; give <strong>same day OR ≥28 days apart</strong>.',
+           'في الجرح النظيف الجرعة التنشيطية كل 10 سنين، والملوث كل 5 سنين (مع الجلوبولين لو التطعيم ناقص أو مجهول). التطعيمات الحية ممنوعة للحامل ولازم تتاخد في نفس اليوم أو بفاصل 28 يوم على الأقل.'],
+          ['🔴 Post-Vaccine Anaphylaxis',
+           '• <strong>IM Epinephrine 0.01 mg/kg</strong> in mid-outer thigh (max <strong>0.5 mg</strong> adult / 0.3 mg child) immediately + call <strong>911</strong>.',
+           'في الحساسية المفرطة بعد التطعيم، الأولوية المطلقة هي حقن الأدرينالين عضلي في الفخذ فورًا مع الاتصال بالإسعاف 911.'],
+          ['🟡 Smoking Interaction & Screening Tools',
+           '• Stopping smoking <strong>INCREASES clozapine &amp; olanzapine</strong> levels (smoke induces CYP1A2, NOT nicotine!).<br>• <strong>CANRISK</strong> = diabetes (40–74) · <strong>FRS</strong> = CVD · <strong>CHADS-65</strong> = AF stroke · <strong>PHQ-9</strong> = depression.',
+           'إيقاف السجاير يرفع تركيز كلوزابين وأولانزابين في الدم لأن الدخان نفسه هو اللي بينشط الإنزيم مش النيكوتين، وده فخ مشهور جدًا في الامتحان.']
+        ]
+      },
+      {
+        id: 'disp', icon: '📦', title: '05 · Dispensing, Storage & Compounding', ar: 'الصرف والتخزين والتركيبات (1B)',
+        abbr: [['MDI / DPI','بخاخات الرذاذ / البودرة'],['BUD','تاريخ صلاحية التركيبة'],['MFR / CR','سجل الوصفة / سجل التحضير']],
+        items: [
+          ['🔴 Never Put in Dosette / Blister Packs',
+           '• <strong>SL nitroglycerin</strong> (keep in original tight glass bottle).<br>• <strong>Dabigatran (Pradaxa)</strong> (moisture-sensitive; discard <strong>4 months</strong> after opening).',
+           'ممنوع نقل حبوب النيتروجليسرين تحت اللسان أو دابيجاتران لعلب تنظيم الأدوية البلاستيك، لأن الرطوبة بتفسدهم بسرعة.'],
+          ['🔴 Antibiotic Liquid Storage Temps',
+           '• <strong>Amox-clav</strong> suspension: refrigerate (<strong>2–8°C</strong>).<br>• <strong>Azithromycin / Clarithromycin</strong>: <strong>room temp</strong> (refrigeration ruins texture/stability!).<br>• <strong>Latanoprost</strong> eye drops: refrigerate until opened.',
+           'الأموكسيكلاف المعلّق لازم في الثلاجة، لكن الأزيثروميسين والكلاريثروميسين السائلين بيتحفظوا في حرارة الغرفة عشان البرودة بتفسد قوامهم.'],
+          ['🔴 Cold Chain & Do-Not-Crush List',
+           '• Power outage on vaccine fridge → <strong>Quarantine &amp; call Public Health</strong> (do NOT discard or use right away).<br>• Do NOT crush: <code>ER/SR/CD/XL/EC</code>, or <code>methotrexate / finasteride</code> (teratogenic dust!).',
+           'لو الكهرباء قطعت عن ثلاجة التطعيمات اعزلهم فورًا وتواصل مع الصحة العامة قبل ما تستخدمهم أو ترميهم. وممنوع طحن الأقراص ممتدة المفعول أو أدوية زي ميثوتريكسات وفيناسترايد.'],
+          ['🟡 Inhaler Technique',
+           '• <strong>MDI</strong>: shake well, slow deep breath + spacer.<br>• <strong>DPI</strong>: do NOT shake, fast forceful breath.<br>• Any <strong>ICS</strong>: <strong>rinse &amp; spit water</strong> (prevent thrush).<br>• <strong>HandiHaler</strong> capsules: inhale ONLY, never swallow!',
+           'بخاخ الرذاذ يترجّ ونفسه بطيء مع ممسك، وبخاخ البودرة ما يترجّش ونفسه سريع وقوي. بعد أي بخاخ كورتيزون لازم مضمضة بالماء لمنع فطريات الفم.'],
+          ['🟢 Non-Sterile Default BUDs (USP 795-2023)',
+           '• Non-aqueous formulations: <strong>≤6 months</strong>.<br>• Oral aqueous: <strong>14 days</strong> refrigerated (35 days if preserved).<br>• Topical aqueous: <strong>30 days</strong> (35 days if preserved).',
+           'الصلاحية الافتراضية للتركيبات غير المعقمة: بدون ماء لحد 6 شهور، السائل الفموي 14 يوم في الثلاجة أو 35 بمادة حافظة، والكريم الموضعي 30 يوم أو 35 بمادة حافظة.']
+        ]
+      },
+      {
+        id: 'cvs', icon: '❤️', title: '03-1 · CVS & Antithrombotics', ar: 'القلب والضغط ومضادات التجلط',
+        abbr: [['HFrEF','قصور ضخ القلب ≤40%'],['HFpEF','قصور القلب بكفاءة محفوظة'],['DOAC','مضادات التجلط الحديثة'],['HIT','نقص صفائح بسبب الهيبارين'],['CHADS-65','حساب خطر سكتة الرجفان']],
+        items: [
+          ['🔴 HTN Canada 2025',
+           '• Hypertension threshold: <strong>≥130/80 mmHg</strong> · Sodium <strong>&lt;2,000 mg/day</strong>.<br>• Bilateral renal artery stenosis: avoid ACEi/ARB → use <strong>amlodipine</strong>.<br>• Resistant HTN (3 optimal drugs): add <strong>spironolactone</strong>.<br>• <strong>NEVER combine ACEi + ARB.</strong>',
+           'حد تعريف الضغط المرتفع في كندا اتحدث لـ 130/80 مع تقليل الصوديوم تحت 2000 مجم. لو الضغط مقاوم على 3 أدوية أضف سبيرونولاكتون، وممنوع تمامًا الجمع بين مثبطات ACE وARB.'],
+          ['🔴 Heart Failure (CCS 2021 + 2025)',
+           '• <strong>HFrEF 4 Pillars</strong>: ARNI (<strong>36-hr washout after ACEi!</strong>) + BB (biso/carv/metop succ) + MRA + SGLT2i.<br>• <strong>2025 HFpEF</strong>: GLP-1 RA + finerenone.<br>• <strong>AVOID</strong>: diltiazem/verapamil, pioglitazone, saxagliptin, NSAIDs.<br>• Prior ACEi angioedema → avoid ACEi &amp; ARNI.',
+           'قصور القلب بضعف الضخ محتاج الأربعة أعمدة الأساسية مع فاصل 36 ساعة عند التحويل لـ ARNI. وفي الكفاءة المحفوظة دخل GLP-1 وفينيرينون، وتجنب مضادات الالتهاب وديليتيازيم وفيراباميل.'],
+          ['🔴 ACS, Angina & Lipids',
+           '• ACS + prior stroke/TIA: <strong>ticagrelor</strong> (NO prasugrel!).<br>• Angina + bradycardia/AV block: <strong>amlodipine</strong>.<br>• NTG patch: <strong>10–12 hr</strong> patch-free interval daily.<br>• <strong>TG &gt;10</strong>: fenofibrate + stop alcohol · <strong>Simvastatin + amlodipine</strong>: max 20 mg (switch to atorva!).',
+           'مع تاريخ جلطة دماغية ممنوع برازوجريل ويفضّل تيكاجريلور. لزقة القلب لازم تتشال 10 إلى 12 ساعة يوميًا لتجنب التعود، ومع أملوديبين أقصى جرعة سيمفاستاتين 20 مجم.'],
+          ['🔴 DOAC Renal Excretion & Warfarin Switch',
+           '• Renal clearance: <strong>Dabigatran 80%</strong> (avoid CrCl &lt;30 in Canada; antidote = <strong>idarucizumab</strong>) &gt; Edox 50% &gt; <strong>Riva 33–35%</strong> (15/20 mg <strong>WITH food!</strong>) &gt; Apix 27%.<br>• Switch from warfarin when INR: Dabi/Apix <strong>&lt;2.0</strong> · Edox <strong>≤2.5</strong> · Riva <strong>&lt;3.0</strong>.',
+           'دابيغاتران أكتر واحد بيعتمد على الكلى وترياقه الرسمي هو إيداروسيزوماب. ريفاروكسابان جرعته 15 و20 لازم تتاخد مع الأكل. واحفظ حدود الـ INR وقت التحويل من الوارفارين.'],
+          ['🔴 Antithrombotic Traps & HIT',
+           '• AF + stent: DOAC + clopidogrel (ASA ≤30d) · AF + prior stroke: DOAC alone.<br>• Mechanical valve: <strong>warfarin ONLY</strong>.<br>• PAD + CAD: riva 2.5 mg BID + ASA · Enoxaparin CrCl &lt;30: <strong>1 mg/kg daily</strong>.<br>• <strong>HIT</strong>: stop ALL heparin/LMWH → start argatroban / fondaparinux.',
+           'الصمام الميكانيكي علاجه الوحيد وارفارين. في نقص الصفائح بسبب الهيبارين أوقف كل أنواع الهيبارين فورًا واستخدم بديل غير هيباريني، وجرعة إينوكسابارين تنزل لمرة يوميًا تحت تصفية 30.']
+        ]
+      },
+      {
+        id: 'end', icon: '🦴', title: '03-2 · END, Diabetic CKD & Bone', ar: 'السكر والغدة والهشاشة',
+        abbr: [['A1C','السكر التراكمي'],['ACR','نسبة الزلال في البول'],['SGLT2i','يحمي القلب والكلى'],['MTC / MEN2','سرطان الغدة الدرقية النخاعي'],['SADMANS','أدوية تُوقف يوم الجفاف']],
+        items: [
+          ['🔴 Diabetic CKD (Diabetes Canada 2025)',
+           '• <strong>SGLT2i</strong> supported for initiation down to <strong>eGFR 20</strong>.<br>• Persistent albuminuria on max ACEi/ARB + SGLT2i → add <strong>finerenone</strong> (10 mg if eGFR 25–59; 20 mg if ≥60).<br>• Kerendia PM: prefer <strong>K ≤4.8</strong> (avoid &gt;5.0).',
+           'في مرضى السكر والكلى، مثبطات SGLT2 بقت مدعومة لحد كفاءة كلى 20. ومع استمرار الزلال الخطوة التالتة هي فينيرينون مع متابعة البوتاسيوم عشان ما يزيدش.'],
+          ['🔴 Diabetes Contraindications, SADMANS & Contrast',
+           '• <strong>MTC / MEN2</strong>: avoid GLP-1 RA &amp; tirzepatide.<br>• <strong>SADMANS</strong> (hold if dehydrated): Sulfonylureas, ACEi, Diuretics, Metformin, ARBs, NSAIDs, SGLT2i.<br>• <strong>Metformin + IV contrast (CAR 2022)</strong>: continue if eGFR <strong>≥30</strong> and no AKI.',
+           'لو في تاريخ عائلي لسرطان الغدة النخاعي ابعد عن إبر GLP-1 وتيرزيباتايد. وفي حالة الجفاف والترجيع أوقف مجموعة SADMANS مؤقتًا. ومع الصبغة الوريدية كمّل الميتفورمين طالما الكلى 30 فأكثر.'],
+          ['🔴 Thyroid Pearls',
+           '• Elderly / CAD: start levothyroxine <strong>12.5–25 mcg</strong> (titrate q6–8 wk).<br>• Amiodarone-induced hypothyroidism: add levothyroxine &amp; continue amiodarone.<br>• Hyperthyroid pregnancy: <strong>PTU</strong> in 1st tri → <strong>methimazole</strong> in 2nd/3rd tri.<br>• Fever + sore throat on antithyroid → urgent <strong>CBC</strong>.',
+           'في كبار السن ومرضى القلب ابدأ ليفوثيروكسين بجرعة صغيرة. في حمل فرط نشاط الدرقية استخدم PTU في الثلث الأول ثم ميثيمازول، ولو جت سخونية والتهاب حلق اطلب صورة دم فورًا.'],
+          ['🔴 Osteoporosis Canada 2023',
+           '• Always calculate <strong>CrCl</strong> first!<br>• Avoid bisphosphonates if CrCl <strong>&lt;35</strong> (alendronate/zoledronic) or <strong>&lt;30</strong> (risedronate).<br>• Use <strong>denosumab 60 mg SC q6mo</strong> (monitor Ca/Vit D; <strong>NEVER delay &gt;1 mo or stop abruptly!</strong>).',
+           'أدوية الهشاشة الفموية والوريدية ممنوعة مع ضعف الكلى الشديد تحت 30–35. البديل الآمن هو دينوسوماب بس راقب الكالسيوم ولا توقفه فجأة عشان ما يحصلش كسور ارتدادية.']
+        ]
+      },
+      {
+        id: 'id', icon: '🦠', title: '03-3 · ID & Antimicrobials', ar: 'المضادات الحيوية والعدوى',
+        abbr: [['CAP','التهاب رئوي مجتمعي'],['UTI','عدوى المسالك البولية'],['MRSA','بكتيريا عنقودية مقاومة'],['NG / CT','سيلان / كلاميديا'],['TOC','تحليل تأكيد الشفاء']],
+        items: [
+          ['🔴 First-Line Infections',
+           '• Healthy <strong>CAP</strong>: amoxicillin 1 g TID or doxycycline (NO cipro!).<br>• Simple <strong>UTI</strong>: nitrofurantoin (avoid CrCl &lt;30 / pyelo / late pregnancy), TMP-SMX, or fosfomycin.<br>• Cat/dog bite (<em>Pasteurella</em>): <strong>amox-clav</strong>.<br>• <em>C. diff</em>: PO vancomycin or fidaxomicin (NO loperamide!).',
+           'الالتهاب الرئوي البسيط أموكسيسيلين أو دوكسيسيكلين مش سيبروفلوكساسين. عضة القطة أو الكلب لازم أموكسيكلاف، وفي إسهال C. diff فانكوميسين بالفم وممنوع وقف الإسهال بلوبيراميد.'],
+          ['🔴 STIs: Gonorrhea & Chlamydia (PHAC 2025/2026)',
+           '• <strong>Gonorrhea</strong>: <strong>ceftriaxone 500 mg IM</strong> single-dose monotherapy + <strong>TOC</strong> (replaces 250 mg + azithro!).<br>• <strong>Chlamydia</strong>: doxycycline 7 days (pregnancy: <strong>azithromycin 1 g</strong>).<br>• <strong>Doxy-PEP</strong>: 200 mg single dose within 72 hr.',
+           'علاج السيلان غير المعقد في كندا اتحدث لجرعة واحدة 500 مجم سيفترياكسون عضلي لوحده مع تحليل تأكيد الشفاء. الكلاميديا دوكسي أسبوع وفي الحمل أزيثروميسين جرام واحد.'],
+          ['🔴 High-Alert Antibiotic Interactions',
+           '• <strong>Linezolid + SSRI</strong>: serotonin syndrome.<br>• <strong>Clarithromycin + colchicine / simvastatin</strong>: fatal toxicity.<br>• <strong>Metronidazole + alcohol</strong>: disulfiram reaction.<br>• <strong>TMP-SMX</strong>: ↑K, ↑INR, avoid in G6PD.<br>• <strong>Doxy</strong>: avoid &lt;8 yr / pregnancy; upright 30 min · <strong>Terbinafine</strong>: check LFTs.',
+           'احفظ التفاعلات القاتلة: لينيزوليد مع مضادات الاكتئاب، وكلاريثروميسين مع الكولشيسين أو سيمفاستاتين، وميترونيدازول مع الكحول. ودوكسيسيكلين يتاخد بماء ووقفة نص ساعة.']
+        ]
+      },
+      {
+        id: 'cns', icon: '🧠', title: '03-4 · CNS, Psych, Pain & MSK', ar: 'النفسية والأعصاب والألم والنقرس',
+        abbr: [['CANMAT','إرشادات الاكتئاب الكندية'],['MAOi','مثبطات إنزيم MAO'],['CHS','جمعية الصداع الكندية'],['MTX','ميثوتريكسات'],['HLA','فحص جيني قبل الدواء']],
+        items: [
+          ['🔴 Depression (CANMAT 2023/2024)',
+           '• 1st-line adjuncts: <strong>aripiprazole</strong> or <strong>brexpiprazole</strong>.<br>• Washout: MAOi ↔ SSRI <strong>≥14 days</strong> · <strong>fluoxetine → MAOi ≥5 weeks!</strong><br>• Post-MI / breastfeeding preferred: <strong>sertraline</strong>.<br>• Citalopram &gt;60 yr: max <strong>20 mg/day</strong> · Bupropion: avoid seizures/eating disorders.',
+           'أول إضافات معتمدة للاكتئاب هي أريبيبرازول أو بريكسبيبرازول. وفاصل التحويل من فلوكسيتين لـ MAOi لازم 5 أسابيع كاملة، وباقي الـ SSRIs أسبوعين.'],
+          ['🔴 Lithium, Clozapine & Epilepsy',
+           '• <strong>Lithium (0.6–0.8)</strong>: toxicity ↑ with NSAIDs, thiazides, ACEi/ARB, dehydration.<br>• <strong>Clozapine</strong>: CBC (agranulocytosis), constipation, myocarditis, <strong>smoking cessation ↑ levels!</strong><br>• <strong>Valproate</strong>: highest teratogen · <strong>Carbamazepine</strong>: HLA-B*1502 + SIADH + inducer.<br>• Parkinson’s: avoid <strong>metoclopramide</strong>.',
+           'مستوى الليثيوم بيعلى مع المسكنات ومدرات البول والجفاف. كلوزابين بيحتاج متابعة صورة دم وتعديل الجرعة لو المريض بطل تدخين. وفي باركنسون ممنوع ميتوكلوبراميد.'],
+          ['🔴 Migraine (CHS 2024) & Opioids',
+           '• Migraine prophylaxis: <strong>candesartan</strong> (strong rec; safe in asthma &amp; HTN). Avoid triptans in CAD.<br>• <strong>Fentanyl patch</strong>: NEVER in opioid-naive patients; avoid external heat.<br>• Tramadol: seizure + serotonin · Meperidine: seizures.<br>• Always start a <strong>bowel regimen</strong> with chronic opioids!',
+           'كانديسارتان بقى توصية قوية للوقاية من الصداع النصفي وآمن مع الربو. لصقة الفينتانيل ممنوعة تمامًا للمريض الجديد على الأفيون، ومع أي أفيون مزمن لازم ملين من أول يوم.'],
+          ['🔴 Gout & Rheumatoid Arthritis',
+           '• Acute gout flare: NSAID / colchicine (<strong>NO clarithro!</strong>) / prednisone.<br>• <strong>Continue allopurinol</strong> during flare (screen <strong>HLA-B*5801</strong> in high-risk).<br>• RA <strong>MTX</strong>: <strong>ONCE WEEKLY + folic acid</strong> (toxicity antidote = <strong>leucovorin / folinic acid</strong>).',
+           'أوعى توقف ألوبيورينول لو المريض بياخده بالفعل وقت نوبة النقرس. والميثوتريكسات في الروماتويد بيتاخد مرة واحدة في الأسبوع فقط مع حمض الفوليك، وترياق التسمم هو لوكوفورين.']
+        ]
+      },
+      {
+        id: 'resp', icon: '🫁', title: '03-5 · Resp, GI & Special Pops', ar: 'التنفس والهضمي والحمل والأطفال وكبار السن',
+        abbr: [['CTS','جمعية الصدر الكندية'],['FEV1','قياس كفاءة التنفس'],['ORS','محلول معالجة الجفاف'],['Beers','قائمة أدوية خطر لكبار السن']],
+        items: [
+          ['🔴 Asthma & COPD (CTS 2021–2025)',
+           '• Confirm asthma diagnosis with <strong>spirometry</strong>.<br>• Mild asthma (≥12 yr): <strong>budesonide-formoterol PRN</strong> (NEVER LABA alone!).<br>• COPD maintenance: <strong>LABA-LAMA</strong> (add ICS only if frequent exacerbations or asthma overlap).',
+           'تشخيص الربو بيتأكد بجهاز قياس التنفس. وفي الربو الخفيف بقى البديل الحديث بخاخ بوديسونيد-فورموتيرول عند اللزوم، وفي COPD الأساس LABA مع LAMA.'],
+          ['🔴 GI Pearls',
+           '• With <strong>clopidogrel</strong>: use <strong>pantoprazole</strong> (avoid omeprazole / esomeprazole!).<br>• Canadian <em>H. pylori</em>: <strong>14-day quadruple therapy</strong> (PBMT or PAMC).<br>• Child watery diarrhea: <strong>ORS only</strong> (NO loperamide / Pepto-Bismol!).<br>• Pregnancy N/V: <strong>Diclectin</strong> (doxylamine + B6).',
+           'مع الكلوبيدوجريل اختار بانتوبرازول لحماية المعدة وابعد عن أوميبرازول. وفي جرثومة المعدة 14 يوم علاج رباعي، وفي إسهال الأطفال محلول الجفاف بس.'],
+          ['🔴 Pregnancy, Pediatrics & Geriatrics',
+           '• <strong>Avoid in pregnancy</strong>: isotretinoin, ACEi/ARB, warfarin, MTX, valproate, statins, doxy, NSAIDs &gt;20w, live vaccines.<br>• <strong>Avoid in children</strong>: ASA &lt;18 w/ viral illness (Reye), codeine/tramadol &lt;12, OTC cold &lt;6, honey &lt;1 yr.<br>• <strong>Beers (elderly)</strong>: avoid diphenhydramine, amitriptyline, oxybutynin, benzos, glyburide.',
+           'احفظ الممنوعات الثلاثية: أدوية الحمل المشوهة، وممنوعات الأطفال (زي الأسبرين مع الفيروسات والعسل تحت سنة)، وقائمة الأدوية التي تسبب سقوط وهذيان لكبار السن.']
+        ]
+      },
+      {
+        id: 'otc', icon: '👁️', title: '03-6 · Ophth, Derm, Women/Men & OTC', ar: 'العيون والجلد وصحة المرأة والرجل',
+        abbr: [['COC','حبوب منع حمل مركبة'],['EC','منع الحمل الطارئ'],['BPH','تضخم البروستاتا الحميد'],['PDE5i','أدوية الانتصاب']],
+        items: [
+          ['🔴 Glaucoma, Eye & Ear',
+           '• Glaucoma + asthma + sulfa allergy → <strong>latanoprost</strong> (avoid timolol &amp; dorzolamide!).<br>• Contact lens wearer + painful red eye → <strong>refer immediately</strong>.<br>• Earwax drops: avoid if suspected perforated eardrum.',
+           'لو مريض جلوكوما عنده ربو وحساسية سلفا اختار لاتانوبروست، وابعد عن تيمولول ودورزولاميد. وأي ألم مع احمرار عين لمستخدم العدسات يتحول للطبيب فورًا.'],
+          ['🟡 Dermatology',
+           '• Face / skin folds / children: use low-potency <strong>hydrocortisone</strong>.<br>• <strong>Rosacea &amp; Tinea</strong>: NEVER apply topical steroids alone.<br>• Head lice: <strong>permethrin 1%</strong>, repeat in <strong>7–10 days</strong>.',
+           'الوجه والثنيات والأطفال بياخدوا كورتيزون ضعيف، وممنوع كورتيزون موضعي على الوردية أو الفطريات. وعلاج القمل بيتعاد بعد 7 إلى 10 أيام.'],
+          ['🔴 Women’s & Men’s Health',
+           '• <strong>Avoid estrogen (COC)</strong>: age ≥35 smoking ≥15/d, migraine WITH aura, DVT/PE, &lt;6w postpartum breastfeeding.<br>• <strong>EC ranking</strong>: Copper IUD &gt; ulipristal (delay COC 5 days!) &gt; Plan B.<br>• <strong>BPH</strong>: tamsulosin (floppy iris), finasteride (halves PSA; teratogenic!).<br>• <strong>PDE5i + nitrates</strong>: contraindicated (24h sildenafil / 48h tadalafil).',
+           'ممنوع الإستروجين مع المدخنات فوق 35 أو الصداع النصفي بهالة أو تاريخ جلطة. وفي منع الحمل الطارئ اللولب النحاسي الأقوى، وممنوع الجمع بين أدوية الانتصاب والنيترات.']
+        ]
+      },
+      {
+        id: 'extras', icon: '🌟', title: '03-7 · 502p Gap Audit Extras', ar: 'الموضوعات الإضافية المكتشفة من الـ 502 صفحة',
+        abbr: [['OAB','فرط نشاط المثانة'],['RIPE','أدوية السل الأربعة'],['SIADH','نقص الصوديوم بسبب ADH'],['NHP','الأعشاب والمكملات الطبيعية']],
+        items: [
+          ['🔴 Anemia, Alzheimer’s, OAB & ADHD',
+           '• <strong>Iron</strong>: take w/ Vit C, separate 2–4 hr from Ca/dairy/PPI; continue <strong>3–6 mo</strong> after Hb normalizes.<br>• <strong>Donepezil cascade</strong>: DO NOT treat incontinence w/ <strong>oxybutynin</strong> (cancels effect!); prefer <strong>mirabegron</strong>.<br>• <strong>Nocturnal enuresis</strong>: bedwetting alarm 1st-line (DDAVP short-term, limit fluids).<br>• <strong>ADHD</strong>: controlled stimulants — monitor height, BP &amp; sleep.',
+           'الحديد بيتاخد مع فيتامين سي وبعيد عن اللبن والكالسيوم ويستمر 3 إلى 6 شهور بعد ما الهيموجلوبين يتعدل. وممنوع تعالج سلس البول الناتج عن دواء الزهايمر بـ أوكسيبيوتينين لأنه يلغي مفعوله.'],
+          ['🔴 Antidotes, Tamoxifen & Hyperkalemia',
+           '• <strong>Tamoxifen</strong>: avoid paroxetine / fluoxetine / bupropion (CYP2D6 inhibitors!).<br>• Key antidotes: Acetaminophen→<strong>NAC</strong> · Heparin→<strong>protamine</strong> · Dabi→<strong>idarucizumab</strong> · Benzo→<strong>flumazenil</strong> · MTX→<strong>leucovorin</strong> · Digoxin→<strong>DigiFab</strong>.<br>• <strong>Hyperkalemia + ECG changes</strong>: give <strong>IV calcium gluconate FIRST</strong>.',
+           'مع تاموكسيفين ابعد عن باروكسيتين وفلوكسيتين عشان بيوقفوا تنشيطه. واحفظ الترياقات الستة الأساسية، وفي ارتفاع البوتاسيوم مع تغيّر تخطيط القلب ابدأ بكالسيوم جلوكونات بالوريد فورًا.'],
+          ['🟡 TB (RIPE), Menopause HRT & Herbals',
+           '• <strong>TB (RIPE)</strong>: Rifampin (orange fluids + inducer) · Isoniazid (neuropathy → <strong>B6</strong>) · Pyrazinamide (gout) · Ethambutol (red-green vision).<br>• <strong>HRT</strong>: intact uterus = <strong>E + P</strong>; post-hysterectomy = <strong>E alone</strong>.<br>• <strong>St John’s Wort</strong>: enzyme inducer (fails COC/DOACs/cyclosporine) · <strong>Ginkgo/garlic</strong>: ↑ bleeding.',
+           'في علاج السل احفظ العرض المميز لكل دواء (خصوصًا فيتامين B6 مع إيزونيازيد). ومع وجود رحم لازم بروجستيرون مع الإستروجين، وعشبة سانت جونز بتفشل حبوب منع الحمل ومسيلات الدم.']
+        ]
+      }
+    ];
+
+    // 35 CLEAN, VERIFIED 5-OPTION MCQs FROM 502-PAGE PDF (2014–2018) UPDATED TO 2026, WITH FULL A/B/C/D/E EXPLANATIONS!
+    const QUIZ = [
+      {
+        id:1, cat:'LAW', updated:true, src:'502p Recall (Nov 2018 p.3) — Updated to CSR Oct 2026',
+        q:'Under Health Canada’s NEW Controlled Substances Regulations (effective Oct 1, 2026), how long must narcotic destruction records be kept, and what approval/witness is required on-site?',
+        opts:[
+          'A. Keep 6 months; requires Health Canada pre-approval and 2 physicians',
+          'B. Keep 1 year; pharmacist can destroy alone with no witness',
+          'C. Keep at least 2 years; NO prior Health Canada approval needed; 1 qualified health professional witness',
+          'D. Keep 10 years; send stock to local police department only',
+          'E. Keep 5 years; only the pharmacy owner may witness destruction'
+        ],
+        ans:2,
+        why:'Federal CSR (SOR/2025-242, in force Oct 1, 2026) keeps the 2-year record retention, permanently removes prior Health Canada approval for on-site destruction, and requires 1 qualified health professional witness (pharmacist, tech, intern, nurse, or practitioner). بالعربي: السجلات سنتين، ومفيش موافقة مسبقة من Health Canada، بس شاهد مؤهل واحد.',
+        wrong:{
+          0:'A غلط: 6 شهور أقل من القانون (سنتين)، وموافقة Health Canada المسبقة اتلغت!',
+          1:'B غلط: سنة واحدة غير كافية، وممنوع الصيدلي يتلف المخدرات لوحده من غير شاهد!',
+          3:'D غلط: الشرطة مش جهة إتلاف روتينية لمخزون الصيدلية، والمدة الفيدرالية سنتين.',
+          4:'E غلط: القانون الفيدرالي يسمح لأي ممارس/صيدلي/فني صيدلة مؤهل يكون شاهد (مش المالك بس).'
+        }
+      },
+      {
+        id:2, cat:'LAW', updated:false, src:'502p Recall (Nov 2018 p.3)',
+        q:'A police officer investigating a car accident asks for the medication profile of a regular pharmacy patient. No warrant or patient consent is provided. What is the CORRECT action?',
+        opts:[
+          'A. Provide the full profile immediately to assist the investigation',
+          'B. Provide only sedating drugs (e.g., opioids, benzodiazepines)',
+          'C. Politely refuse to share personal health info without patient consent or a court order/warrant',
+          'D. Ask the patient’s spouse to approve sharing by phone',
+          'E. Fax the profile to the police station without documenting'
+        ],
+        ans:2,
+        why:'Under Canadian privacy laws (PIPEDA/PHIPA), patient health records are strictly confidential. Police require patient consent, a court order/warrant, or a specific mandatory statutory exception. بالعربي: ممنوع كشف ملف المريض للشرطة من غير موافقته أو أمر قضائي.',
+        wrong:{
+          0:'A غلط: ده خرق صريح للسرية المهنية والقانون الكندي.',
+          1:'B غلط: حتى الكشف الجزئي عن نوع الدواء يُعد إفشاءً لمعلومات صحية محمية.',
+          3:'D غلط: الزوج/الزوجة مش صاحب حق إعطاء موافقة بدال مريض بالغ قادر.',
+          4:'E غلط: إرسال الملف بدون سند قانوني وبدون توثيق مخالفة مزدوجة!'
+        }
+      },
+      {
+        id:3, cat:'LAW', updated:false, src:'502p Recall (p.400 — Hydromorphone vs Morphine error)',
+        q:'A hospital pharmacy discovers a patient accidentally received HYDROmorphone instead of MORPHine (a look-alike/sound-alike narcotic error). Which system change BEST prevents recurrence?',
+        opts:[
+          'A. Tell staff to pay closer attention during night shifts',
+          'B. Issue disciplinary warnings to the dispensing technician',
+          'C. Use TALLman lettering, physical separation of stock, and barcode scanning (plus smart safety checks)',
+          'D. Write "BE CAREFUL" on the narcotic cabinet door',
+          'E. Ban morphine from the hospital formulary'
+        ],
+        ans:2,
+        why:'ISMP Canada emphasizes system-focused safeguards (automation/barcode, TALLman lettering, physical separation) over weak person-focused warnings or blaming staff ("just culture"). بالعربي: الحل الصح هو تعديل النظام (باركود + TALLman + فصل الأرفف)، مش لوم الموظفين!',
+        wrong:{
+          0:'A غلط: الاعتماد على انتباه الإنسان ("pay closer attention") هو أضعف حل في هرم ISMP.',
+          1:'B غلط: العقاب بيخفي الأخطاء ويمنع الإبلاغ عنها (ضد Just Culture).',
+          3:'D غلط: الملصقات التحذيرية العامة ضعيفة جدًا وبيتعود عليها الموظف.',
+          4:'E غلط: المورفين دواء أساسي لا يمكن حذفه من المستشفى.'
+        }
+      },
+      {
+        id:4, cat:'LAW', updated:false, src:'502p Recall (Nov 2018 p.2)',
+        q:'What is the 8-digit Health Canada identifier found on a HOMEOPATHIC medicine, and what is the identifier for an herbal/vitamin product?',
+        opts:[
+          'A. DIN for homeopathic; NPN for herbal',
+          'B. NPN for homeopathic; DIN-HM for herbal',
+          'C. DIN-HM for homeopathic; NPN for herbal/vitamin (Natural Health Product)',
+          'D. DIN for both homeopathic and herbal',
+          'E. DIN-HM for prescription drugs; DIN for vitamins'
+        ],
+        ans:2,
+        why:'Health Canada assigns DIN to conventional Rx/OTC drugs, NPN to Natural Health Products (vitamins/herbals/probiotics), and DIN-HM to homeopathic medicines. بالعربي: DIN-HM هوميوباثي، NPN أعشاب وفيتامينات، DIN دواء عادي.',
+        wrong:{
+          0:'A غلط: DIN للأدوية التقليدية (Rx/OTC) مش للهوميوباثي.',
+          1:'B غلط: معكوسين! NPN للمنتجات الطبيعية مش الهوميوباثي.',
+          3:'D غلط: كل فئة ليها رقم مختلف تمامًا.',
+          4:'E غلط: الأدوية التي تتطلب روشتة بتاخد DIN مش DIN-HM.'
+        }
+      },
+      {
+        id:5, cat:'LAW', updated:false, src:'502p Recall (Nov 2018 p.3)',
+        q:'A patient presents a suspected FORGED prescription for oxycodone. Which response is BEST?',
+        opts:[
+          'A. Dispense 3 tablets to keep the patient calm, then call the doctor tomorrow',
+          'B. Loudly accuse the patient of forgery in front of waiting customers',
+          'C. Do NOT dispense; use a calm delay technique if safe, verify with prescriber, and follow safety/police reporting policy',
+          'D. Confiscate the patient’s driver’s license and lock the pharmacy doors',
+          'E. Hand the prescription back immediately and say "looks fake"'
+        ],
+        ans:2,
+        why:'Never dispense a forged narcotic Rx. Verify discreetly with the prescriber using a calm delay if safe; protect staff safety first (never physically confront). بالعربي: متصرفش أبدًا، استخدم أسلوب تهدئة وتأخير آمن واتأكد من الدكتور.',
+        wrong:{
+          0:'A غلط: صرف حتى قرص واحد من روشتة مزورة مخالفة قانونية وخطر على المريض.',
+          1:'B غلط: المواجهة بصوت عالي خطر على سلامة الطاقم وممكن تكون الروشتة مش مزورة أصلًا!',
+          3:'D غلط: احتجاز المريض أو أوراقه الشخصية غير قانوني وخطر!',
+          4:'E غلط: ممكن يرجع يجربها في صيدلية تانية؛ الأصح التحقق والتصرف المهني الآمن.'
+        }
+      },
+      {
+        id:6, cat:'LAW', updated:false, src:'502p Recall (Nov 2018 p.2)',
+        q:'Which fatal medication error involves administering a chemotherapy drug via the WRONG route (intrathecal instead of IV)?',
+        opts:[
+          'A. Methotrexate given intrathecally',
+          'B. Cytarabine given intrathecally',
+          'C. Vincristine given intrathecally (must be IV ONLY, prepared in a minibag!)',
+          'D. Cisplatin given IV',
+          'E. Tamoxifen given orally'
+        ],
+        ans:2,
+        why:'Intrathecal vincristine is 100% fatal! ISMP strongly recommends preparing vincristine in a minibag (forcing function) so it can never be mistaken for an intrathecal syringe. بالعربي: فينكريستين بالوريد فقط؛ حقنه في النخاع قاتل 100%!',
+        wrong:{
+          0:'A غلط: methotrexate بيتعطى فعلًا intrathecal في بعض بروتوكولات الأورام (الخطر فيه هو أخده يوميًا بدل أسبوعيًا!).',
+          1:'B غلط: cytarabine أيضًا يُعطى intrathecal في بروتوكولات معينة.',
+          3:'D غلط: cisplatin بيتعطى IV عادي.',
+          4:'E غلط: tamoxifen يؤخذ بالفم عادي.'
+        }
+      },
+      {
+        id:7, cat:'LAW', updated:true, src:'502p Recall (Updated to CDSA 2022–2025)',
+        q:'Which statement about Canadian controlled substance scheduling is CORRECT in 2026?',
+        opts:[
+          'A. Tramadol is NOT a controlled substance in Canada',
+          'B. Zopiclone is a federal targeted substance under CDSA',
+          'C. Tramadol is a CDSA Schedule I narcotic (since 2022), while zopiclone remains a PDL prescription drug (not targeted federally)',
+          'D. US prescriptions can be filled in Canadian pharmacies as written',
+          'E. Codeine 8 mg combination OTC products can be placed on open grocery shelves'
+        ],
+        ans:2,
+        why:'Tramadol became a CDSA Schedule I narcotic in 2022. Zopiclone is regulated as an Rx-only PDL drug federally (not targeted). Carisoprodol moved to temp CDSA Sch V (Apr 2025) then permanently to Sch IV targeted substance (Dec 19, 2025, SOR/2025-221). بالعربي: ترامادول مخدّر، زوبيكلون روشتة عادية.',
+        wrong:{
+          0:'A غلط: ده قديم! ترامادول بقى مخدّر رسميًا في كندا من 2022.',
+          1:'B غلط: زوبيكلون مش targeted substance فيدراليًا في كندا.',
+          3:'D غلط: الروشتات الأجنبية لا تُصرف في كندا.',
+          4:'E غلط: كودايين 8 مجم المركّب خلف الكاونتر (Sch II) بدون اختيار ذاتي وممنوع في السوبرماركت!'
+        }
+      },
+      {
+        id:8, cat:'LAW', updated:false, src:'502p Recall (p.100 — Community Seminar)',
+        q:'A pharmacy is organizing a community diabetes education seminar. Which specialist is the BEST choice to invite for practical glucose monitoring and insulin skills?',
+        opts:[
+          'A. Chiropractor',
+          'B. Dermatologist',
+          'C. Certified Diabetes Educator (CDE)',
+          'D. Optician',
+          'E. Audiologist'
+        ],
+        ans:2,
+        why:'A Certified Diabetes Educator (CDE) specializes in glucose meters, insulin technique, sick-day plans, and practical self-management. بالعربي: مثقف السكر المعتمد (CDE) هو الأنسب لتعليم القياس والإنسولين.',
+        wrong:{
+          0:'A غلط: متخصص في العمود الفقري/المفاصل مش إدارة السكر.',
+          1:'B غلط: طبيب جلدية مش دور التثقيف الأساسي للسكر.',
+          3:'D غلط: فني النظارات مش مناسب لتعليم الإنسولين.',
+          4:'E غلط: أخصائي السمعيات غير مرتبط بموضوع السيمينار.'
+        }
+      },
+      {
+        id:9, cat:'LAW', updated:false, src:'502p Recall (Nov 2018 p.3 — Barcode)',
+        q:'What is the PRIMARY patient-safety benefit of barcode scanning (DIN verification) during prescription dispensing?',
+        opts:[
+          'A. Replaces the pharmacist’s clinical check for drug interactions',
+          'B. Eliminates the need for patient counselling',
+          'C. Verifies that the selected stock bottle matches the exact drug, strength, and dosage form ordered',
+          'D. Automatically adjusts renal doses',
+          'E. Guarantees the patient will adhere to therapy'
+        ],
+        ans:2,
+        why:'Barcode scanning matches the physical bottle DIN to the computer order to prevent wrong-drug/wrong-strength selection errors. Clinical assessment and counselling remain pharmacist duties. بالعربي: الباركود يمنع اختيار علبة أو تركيز غلط، بس مش بديل عن مراجعة الصيدلي.',
+        wrong:{
+          0:'A غلط: الباركود لا يقيّم التداخلات الإكلينيكية.',
+          1:'B غلط: استشارة المريض تظل واجب الصيدلي.',
+          3:'D غلط: الباركود لا يحسب جرعات الكلى.',
+          4:'E غلط: الالتزام يعتمد على فهم المريض ومتابعته.'
+        }
+      },
+      {
+        id:10, cat:'CVS_END', updated:true, src:'502p Recall (p.500 — ERRATA FIXED!)',
+        q:'An older recall note says dabigatran "lacks a specific antidote." What is the TRUE status in Canada in 2026?',
+        opts:[
+          'A. True — dabigatran has no reversal agent anywhere',
+          'B. Vitamin K rapidly reverses dabigatran',
+          'C. Idarucizumab (Praxbind) is the approved specific reversal agent for dabigatran in Canada (since 2016)',
+          'D. Protamine sulfate completely reverses dabigatran',
+          'E. Fresh frozen plasma is first-line specific antidote'
+        ],
+        ans:2,
+        why:'Idarucizumab (Praxbind), a monoclonal antibody fragment, specifically and rapidly reverses dabigatran and has been approved in Canada since 2016! بالعربي: تصحيح خطأ الملف القديم! إيداروسيزوماب (براكس بايند) هو الترياق الرسمي لدابيجاتران.',
+        wrong:{
+          0:'A غلط: ده النص القديم الغلط الموجود في صفحة 500 بالملف!',
+          1:'B غلط: فيتامين ك خاص بالوارفارين فقط.',
+          3:'D غلط: البروتامين للهيبارين (UFH) وجزئيًا LMWH.',
+          4:'E غلط: البلازما الطازجة مش ترياق مخصص لدابيجاتران.'
+        }
+      },
+      {
+        id:11, cat:'CVS_END', updated:true, src:'502p Recall (Updated to HTN Canada 2025)',
+        q:'Under the 2025 Hypertension Canada Primary Care Guideline, what BP defines hypertension, and what is the preferred 4th-line add-on for resistant HTN?',
+        opts:[
+          'A. ≥140/90 mmHg; clonidine',
+          'B. ≥150/90 mmHg; dual ACEi + ARB',
+          'C. ≥130/80 mmHg; spironolactone (if K and eGFR allow)',
+          'D. ≥120/80 mmHg; propranolol',
+          'E. ≥140/80 mmHg; ibuprofen'
+        ],
+        ans:2,
+        why:'Hypertension Canada 2025 defines hypertension as ≥130/80 mmHg (properly measured/confirmed). In resistant HTN on optimal ACEi/ARB + CCB + thiazide-like diuretic, spironolactone is the most effective 4th-line agent (PATHWAY-2). بالعربي: تحديث 2025: الضغط ≥130/80 والمقاوم سبيرونولاكتون!',
+        wrong:{
+          0:'A غلط: 140/90 عتبة قديمة، وكلونيدين خط متأخر بسبب النعاس والارتداد.',
+          1:'B غلط: الجمع بين ACEi وARB مضر وممنوع تمامًا!',
+          3:'D غلط: 120/80 ليس تعريف ارتفاع الضغط، وبروبرانولول أضعف كخط رابع.',
+          4:'E غلط: الإيبوبروفين بيرفع الضغط ويؤذي الكلى!'
+        }
+      },
+      {
+        id:12, cat:'CVS_END', updated:true, src:'502p Recall (Updated to CCS/CHFS 2021–2025)',
+        q:'Which combination represents the 4 foundational "pillars" of HFrEF (LVEF ≤40%) therapy in Canada?',
+        opts:[
+          'A. Digoxin + furosemide + amlodipine + ASA',
+          'B. Diltiazem + ramipril + pioglitazone + furosemide',
+          'C. ARNI (or ACEi/ARB) + evidence-based beta-blocker + MRA + SGLT2 inhibitor',
+          'D. Verapamil + ACEi + ARB + saxagliptin',
+          'E. Atenolol + hydrochlorothiazide + NSAID + nitrate'
+        ],
+        ans:2,
+        why:'CCS/CHFS HFrEF 4 pillars (all reduce mortality/hospitalizations): ARNI (preferred, 36h washout post-ACEi) + BB (bisoprolol/carvedilol/metoprolol succinate) + MRA + SGLT2i. بالعربي: الأعمدة الأربعة تحفظهم صم!',
+        wrong:{
+          0:'A غلط: ديجوكسين وفوروسيميد للأعراض، أملوديبين وASA مش أعمدة بقاء.',
+          1:'B غلط: ديلتيازيم وبيوجليتازون ممنوعين في قصور القلب!',
+          3:'D غلط: فيراباميل وACEi+ARB وساكساجليبتين كلهم خطر في HFrEF!',
+          4:'E غلط: أتينولول غير مثبت وNSAID ممنوع في القصور!'
+        }
+      },
+      {
+        id:13, cat:'CVS_END', updated:true, src:'502p Recall (Updated to Diabetes Canada 2025)',
+        q:'A 61-year-old man with T2D, eGFR 42, persistent ACR 45 mg/mmol on max ramipril + empagliflozin 10 mg, K 4.6 mmol/L. BEST next kidney-protective step?',
+        opts:[
+          'A. Stop empagliflozin because eGFR <45',
+          'B. Add losartan to ramipril',
+          'C. Add finerenone 10 mg daily (monitor K/eGFR — Kerendia PM prefers K ≤4.8)',
+          'D. Increase empagliflozin to 25 mg solely for renal protection',
+          'E. Switch ramipril to ibuprofen'
+        ],
+        ans:2,
+        why:'Diabetes Canada 2025 CKD update: SGLT2i stays down to eGFR 20; add finerenone (10 mg if eGFR 25–59) for persistent albuminuria when K ≤4.8 (4.8–5.0 extra check in 4w). بالعربي: فينيرينون هو الخطوة التالتة بعد ACEi وSGLT2i مع زلال مستمر.',
+        wrong:{
+          0:'A غلط: تحديث 2025 يدعم SGLT2i لحد eGFR 20!',
+          1:'B غلط: ممنوع جمع ACEi + ARB!',
+          3:'D غلط: جرعة 10 مجم تكفي للحماية الكلوية.',
+          4:'E غلط: NSAIDs تدمر الكلى!'
+        }
+      },
+      {
+        id:14, cat:'CVS_END', updated:true, src:'502p Recall (Updated to Osteoporosis Canada 2023)',
+        q:'An 82-year-old woman has a hip fracture and CrCl 23 mL/min (replete Ca/Vit D). Which osteoporosis treatment & monitoring plan is BEST?',
+        opts:[
+          'A. Alendronate 70 mg weekly',
+          'B. Zoledronic acid 5 mg IV yearly',
+          'C. Denosumab 60 mg SC q6mo with close Ca monitoring and NEVER stop abruptly without transition',
+          'D. Risedronate 35 mg weekly',
+          'E. Calcium supplements only (no drug needed)'
+        ],
+        ans:2,
+        why:'Bisphosphonates are avoided below CrCl 35 (alendronate/zoledronic) or 30 (risedronate). Denosumab is safe in low eGFR but requires Ca/Vit D & Ca monitoring and must NEVER stop abruptly (rebound vertebral Fx). بالعربي: كلى ضعيفة تحت 30–35 ← دينوسوماب، وتابع الكالسيوم ولا توقفه فجأة!',
+        wrong:{
+          0:'A غلط: أليندرونات غير موصى به تحت 35 mL/min.',
+          1:'B غلط: زوليدرونيك ممنوع تحت CrCl 35.',
+          3:'D غلط: ريسيدرونات غير موصى به تحت 30.',
+          4:'E غلط: كسر الحوض يعني خطر عالي جدًا ويحتاج علاج فعال!'
+        }
+      },
+      {
+        id:15, cat:'CVS_END', updated:true, src:'502p Recall (Updated to CAR 2022)',
+        q:'A patient taking metformin 1000 mg BID has an outpatient CT with IV iodinated contrast tomorrow. Stable eGFR is 52 mL/min/1.73 m² and NO AKI. Best advice?',
+        opts:[
+          'A. Hold metformin 48 hours before and 48 hours after',
+          'B. Stop metformin permanently and start insulin',
+          'C. Continue metformin — holding is only needed if eGFR <30 or AKI',
+          'D. Double the metformin dose after the scan',
+          'E. Hold for 7 full days after the scan'
+        ],
+        ans:2,
+        why:'CAR 2022 consensus guideline: metformin does NOT need to be held for IV contrast when eGFR ≥30 and there is no acute kidney injury. بالعربي: قاعدة الـ 48 ساعة للجميع قديمة — كمّله طالما ≥30 ومفيش AKI.',
+        wrong:{
+          0:'A غلط: قاعدة قديمة غير ضرورية لو eGFR ≥30.',
+          1:'B غلط: لا يوجد مبرر للإيقاف الدائم أو الإنسولين.',
+          3:'D غلط: مضاعفة الجرعة خطيرة وتزيد خطر الآثار الجانبية.',
+          4:'E غلط: إيقاف أسبوع كامل يرفع السكر بدون أي فائدة.'
+        }
+      },
+      {
+        id:16, cat:'CVS_END', updated:false, src:'502p Recall (Nov 2018 p.2 — Bisphosphonate monitoring)',
+        q:'Which counselling instruction is MOST critical for a patient starting oral alendronate 70 mg weekly?',
+        opts:[
+          'A. Take at bedtime with a glass of milk',
+          'B. Crush the tablet into yogurt for easier swallowing',
+          'C. Take in the morning on an empty stomach with a FULL glass of plain water and stay upright ≥30 min',
+          'D. Take together with calcium and iron supplements',
+          'E. Lay flat for 30 min after swallowing'
+        ],
+        ans:2,
+        why:'Oral bisphosphonates cause severe erosive esophagitis and have <1% absorption; plain water + empty stomach + upright ≥30 min is mandatory. بالعربي: على الريق، كوب مية كامل، واقف/قاعد 30 دقيقة لمنع التهاب المريء.',
+        wrong:{
+          0:'A غلط: اللبن يمنع الامتصاص والاستلقاء ليلاً يسبب قرحة مريء!',
+          1:'B غلط: ممنوع كسر أو مضغ القرص (يهيج المريء).',
+          3:'D غلط: الكالسيوم والحديد يوقفوا امتصاصه تمامًا.',
+          4:'E غلط: الاستلقاء يسبب ارتجاع القرص وحرق المريء!'
+        }
+      },
+      {
+        id:17, cat:'CVS_END', updated:false, src:'502p Recall (Warfarin/Digoxin/Statin)',
+        q:'A patient on simvastatin 40 mg daily for prior stroke is newly started on amlodipine 10 mg daily. What is the BEST recommendation?',
+        opts:[
+          'A. Continue simvastatin 40 mg — no interaction exists',
+          'B. Reduce simvastatin to 20 mg daily (sufficient for stroke)',
+          'C. Switch to atorvastatin 40–80 mg daily (avoids interaction AND maintains high-intensity protection)',
+          'D. Stop all statin therapy and use fenofibrate',
+          'E. Add gemfibrozil for extra LDL lowering'
+        ],
+        ans:2,
+        why:'With amlodipine, max simvastatin is 20 mg/day (myopathy risk). Because prior stroke (ASCVD) requires high-intensity statin, switch to atorvastatin 40–80 mg (or rosuvastatin 20–40 mg). بالعربي: تقليل سيمفاستاتين لـ 20 بيحل التداخل بس بيضعف الحماية؛ التحويل لأتورفاستاتين بيحل الاتنين!',
+        wrong:{
+          0:'A غلط: تداخل مهم يرفع خطر تلف العضلات (myopathy).',
+          1:'B غلط: 20 مجم ضعيف جدًا لمريض عنده سكتة دماغية سابقة!',
+          3:'D غلط: الفايبرات مش بديل للستاتين في تقليل خطر الجلطات.',
+          4:'E غلط: جمفيبروزيل مع ستاتين يزود خطر تحلل العضلات بشدة!'
+        }
+      },
+      {
+        id:18, cat:'ID_VAC', updated:true, src:'502p Recall (Nov 2018 p.3 — Updated CIG 2026)',
+        q:'Under the 2026 Canadian Immunization Guide, which pneumococcal vaccine is recommended for ALL healthy adults ≥65 years (and what happened to Pneu-P-23)?',
+        opts:[
+          'A. Repeat Pneu-P-23 every 5 years indefinitely',
+          'B. Pneu-C-13 only; Pneu-C-20 is not approved',
+          'C. 1 dose of Pneu-C-20 or Pneu-C-21 regardless of prior dose (≥1 yr after; Pneu-P-23 discontinued Aug 2025)',
+          'D. No vaccine needed if healthy',
+          'E. Live oral pneumococcal vaccine annually'
+        ],
+        ans:2,
+        why:'CIG 2026 recommends 1 dose of Pneu-C-20 or Pneu-C-21 for ALL adults ≥65 (≥1 yr after prior pneumococcal shot; 8 wks if anticipating immunosuppression). Pneu-P-23 was discontinued in Canada in Aug 2025. بالعربي: تحديث 2026: جرعة واحدة Pneu-C-20 أو 21 لكل ≥65.',
+        wrong:{
+          0:'A غلط: Pneu-P-23 اتوقف رسميًا في كندا أغسطس 2025!',
+          1:'B غلط: Pneu-C-20 وPneu-C-21 هم المعيار الحالي في كندا.',
+          3:'D غلط: التوصية تشمل كل البالغين ≥65 حتى الأصحاء.',
+          4:'E غلط: لا يوجد تطعيم رئوي فموي حي.'
+        }
+      },
+      {
+        id:19, cat:'ID_VAC', updated:true, src:'502p Recall (Updated PHAC 2025/2026)',
+        q:'What is the preferred Canadian treatment (PHAC / NAC-STBBI 2025/2026) for uncomplicated gonorrhea?',
+        opts:[
+          'A. Ceftriaxone 250 mg IM + azithromycin 1 g PO',
+          'B. Ciprofloxacin 500 mg PO single dose',
+          'C. Ceftriaxone 500 mg IM single dose (+ Test of Cure; treat chlamydia w/ doxy 7d if not excluded)',
+          'D. Azithromycin 1 g PO alone',
+          'E. Amoxicillin 500 mg TID × 7 days'
+        ],
+        ans:2,
+        why:'Because azithromycin resistance in Canada exceeded 5%, PHAC/NAC-STBBI updated preferred therapy to ceftriaxone 500 mg IM monotherapy + TOC for all sites! بالعربي: تحديث كندا 2025/2026: سيفترياكسون 500 مجم عضل منفرد + TOC.',
+        wrong:{
+          0:'A غلط: ده النظام القديم اللي اتغير بسبب مقاومة الأزيثرومايسين!',
+          1:'B غلط: مقاومة الكينولونات عالية جدًا في السيلان.',
+          3:'D غلط: أزيثرومايسين لوحده غير كافٍ بسبب المقاومة العالية.',
+          4:'E غلط: الأموكسيسيلين غير فعال لعلاج السيلان.'
+        }
+      },
+      {
+        id:20, cat:'ID_VAC', updated:false, src:'502p Recall (Nov 2018 p.2 — Cat bite)',
+        q:'A woman presents with a deep CAT BITE on her hand. Which pathogen is classic and which oral antibiotic is FIRST-LINE?',
+        opts:[
+          'A. S. pyogenes; cephalexin',
+          'B. E. coli; nitrofurantoin',
+          'C. Pasteurella multocida; amoxicillin-clavulanate',
+          'D. MRSA; vancomycin PO',
+          'E. Mycoplasma; clindamycin'
+        ],
+        ans:2,
+        why:'Animal bites (especially cats!) carry Pasteurella multocida + anaerobes + Staph/Strep. Amoxicillin-clavulanate covers all of them (check tetanus status too!). بالعربي: عضة قطة = باستوريلا = أموكسيسيلين-كلافولانات!',
+        wrong:{
+          0:'A غلط: سيفاليكسين لا يغطي Pasteurella ولا اللاهوائيات!',
+          1:'B غلط: نيتروفيورانتوين للبول فقط.',
+          3:'D غلط: فانكوميسين بالفم لا يُمتص (يستخدم للقولون C. diff فقط!).',
+          4:'E غلط: كليندامايسين لا يغطي Pasteurella!'
+        }
+      },
+      {
+        id:21, cat:'ID_VAC', updated:false, src:'502p Recall (p.32 — Linezolid)',
+        q:'A hospitalized patient on fluoxetine is started on LINEZOLID. What major adverse reaction must the pharmacist monitor for?',
+        opts:[
+          'A. Tendon rupture',
+          'B. Red-orange urine',
+          'C. Serotonin syndrome (linezolid is a weak MAO inhibitor)',
+          'D. Agranulocytosis from folic acid deficiency',
+          'E. Gum hyperplasia'
+        ],
+        ans:2,
+        why:'Linezolid weakly inhibits MAO and precipitates serotonin syndrome (hyperthermia, clonus, agitation, diaphoresis) when combined with SSRIs/SNRIs. بالعربي: لينيزوليد مع SSRI = خطر متلازمة السيروتونين!',
+        wrong:{
+          0:'A غلط: تمزق الأوتار مميز للـ fluoroquinolones (زي cipro).',
+          1:'B غلط: اللون البرتقالي مميز للـ rifampin.',
+          3:'D غلط: خطأ في ربط العرض بالسبب (لينيزوليد قد يسبب نقص صفائح لو >أسبوعين).',
+          4:'E غلط: تضخم اللثة مميز للـ phenytoin/cyclosporine/amlodipine.'
+        }
+      },
+      {
+        id:22, cat:'ID_VAC', updated:true, src:'502p Recall (Updated NACI 2026 RSV & Tdap)',
+        q:'Which patient group has a STRONG NACI 2026 recommendation for RSV vaccination, and when is Tdap given in pregnancy?',
+        opts:[
+          'A. All adults ≥50; Tdap only in first pregnancy',
+          'B. Healthy children aged 10; Tdap in first trimester',
+          'C. All adults ≥75 (plus high-risk 65–74 & 18+ LTC/O2/dialysis/transplant); Tdap EVERY pregnancy at 27–32 weeks',
+          'D. Only hospitalized patients; skip Tdap if vaccinated 3 yrs ago',
+          'E. Pregnant women only at delivery; never give Tdap'
+        ],
+        ans:2,
+        why:'NACI 2026 strongly recommends RSV vaccine for ALL ≥75, high-risk 65–74, & specific 18+ high-risk groups. Tdap is recommended in EVERY pregnancy at 27–32 wks regardless of prior doses. بالعربي: RSV قوي لكل ≥75، وTdap في كل حمل 27–32 أسبوع!',
+        wrong:{
+          0:'A غلط: التوصية القوية لـ ≥75 (مش كل ≥50)، وTdap في كل حمل!',
+          1:'B غلط: مش روتيني لعمر 10 سنين، وTdap مثاليًا 27–32 أسبوع.',
+          3:'D غلط: مينفعش تفوّت Tdap في الحمل حتى لو خدته من 3 سنين!',
+          4:'E غلط: الإعطاء عند الولادة لا ينقل أجسام مضادة للجنين!'
+        }
+      },
+      {
+        id:23, cat:'ID_VAC', updated:false, src:'502p Recall (p.84 — PJP + G6PD)',
+        q:'A patient with G6PD deficiency needs Pneumocystis jirovecii pneumonia (PJP) prophylaxis/treatment. Which drug class poses severe HEMOLYTIC ANEMIA risk?',
+        opts:[
+          'A. Amoxicillin',
+          'B. Azithromycin',
+          'C. Sulfonamides / TMP-SMX (and dapsone, primaquine!)',
+          'D. Cephalexin',
+          'E. Vancomycin'
+        ],
+        ans:2,
+        why:'Oxidative drugs like TMP-SMX, dapsone, primaquine, and nitrofurantoin trigger acute hemolytic anemia in G6PD deficiency! بالعربي: مرض أنيميا الفول (G6PD) ابعد عن السلفا/TMP-SMX والدابسون والبريماكوين!',
+        wrong:{
+          0:'A غلط: أموكسيسيلين آمن في G6PD.',
+          1:'B غلط: أزيثرومايسين آمن.',
+          3:'D غلط: سيفاليكسين آمن.',
+          4:'E غلط: فانكوميسين ليس من محفزات تكسر الدم في G6PD.'
+        }
+      },
+      {
+        id:24, cat:'CNS_PAIN', updated:true, src:'502p Recall (p.100 — Washout + CANMAT 2023/2024)',
+        q:'Which antidepressant switch requires ≥14 days washout (and which agent is a CANMAT 2023/2024 1st-line adjunct for MDD)?',
+        opts:[
+          'A. Citalopram → paroxetine (14 days); lithium',
+          'B. Fluoxetine → citalopram (14 days); amitriptyline',
+          'C. Phenelzine (MAOi) → citalopram (≥14 days); aripiprazole or brexpiprazole',
+          'D. Fluoxetine → phenelzine (24 hours); St John’s wort',
+          'E. Sertraline → escitalopram (5 weeks); trazodone'
+        ],
+        ans:2,
+        why:'Irreversible MAOi (phenelzine) → SSRI requires ≥14 days washout (and fluoxetine → MAOi needs ≥5 WEEKS!). CANMAT 2023/2024 names aripiprazole and brexpiprazole as first-line adjuncts. بالعربي: MAOi→SSRI انتظر أسبوعين؛ وإضافات خط أول أريبيبرازول/بريكس.',
+        wrong:{
+          0:'A غلط: SSRI↔SSRI لا يحتاج أسبوعين انتظار، وlithium خط تاني كإضافة.',
+          1:'B غلط: التحويل بين SSRIs لا يتطلب washout 14 يوم.',
+          3:'D غلط: فلوكسيتين→MAOi محتاج 5 أسابيع (24 ساعة قاتل!).',
+          4:'E غلط: سيرترالين↔إسيتالوبرام لا يحتاج 5 أسابيع.'
+        }
+      },
+      {
+        id:25, cat:'CNS_PAIN', updated:false, src:'502p Recall (Nov 2018 p.2 — Sertraline & Smoking/Clozapine)',
+        q:'A patient stable on CLOZAPINE stops smoking cigarettes completely (switches to a nicotine patch). What happens to the clozapine level?',
+        opts:[
+          'A. Drops by 50% because nicotine induces CYP1A2',
+          'B. Stays completely unchanged',
+          'C. Rises significantly (toxicity/seizure risk!) because tobacco smoke induced CYP1A2',
+          'D. Converts to norclozapine only via CYP2D6',
+          'E. Stops working immediately due to patch interaction'
+        ],
+        ans:2,
+        why:'Polycyclic aromatic hydrocarbons in tobacco SMOKE (not nicotine!) induce CYP1A2. Quitting slows clozapine clearance → levels spike! Monitor & reduce dose. بالعربي: الدخان مش النيكوتين هو اللي بيقلل الكلوزابين؛ لما يبطّل، الكلوزابين بيعلى!',
+        wrong:{
+          0:'A غلط: النيكوتين باتش مش هو اللي بينشّط CYP1A2!',
+          1:'B غلط: تفاعل كلاسيكي خطير جدًا في PEBC.',
+          3:'D غلط: الإنزيم الأساسي هنا هو CYP1A2.',
+          4:'E غلط: مفيش تفاعل مباشر يلغي الكلوزابين مع اللزقة.'
+        }
+      },
+      {
+        id:26, cat:'CNS_PAIN', updated:false, src:'502p Recall (Nov 2014 p.349 — Opioid-naive)',
+        q:'Which opioid formulation MUST NEVER be started in an opioid-naive patient?',
+        opts:[
+          'A. Morphine IR 5 mg PO PRN',
+          'B. Hydromorphone IR 1 mg PO PRN',
+          'C. Transdermal fentanyl patch 25 mcg/h',
+          'D. Acetaminophen 500 mg + ibuprofen 400 mg',
+          'E. Oxycodone IR 5 mg PO PRN'
+        ],
+        ans:2,
+        why:'Fentanyl patch is only for opioid-tolerant patients (≥60 mg oral morphine/day for ≥7 days); fatal respiratory depression in opioid-naive patients! Also avoid external heat. بالعربي: لزقة الفنتانيل ممنوعة تمامًا لأي مريض مش متعود على الأفيونات!',
+        wrong:{
+          0:'A غلط: المورفين سريع المفعول بجرعة صغيرة مناسب للبداية.',
+          1:'B غلط: الهيدرومورفون الفوري بجرعة صغيرة مناسب للبداية.',
+          3:'D غلط: دول مش أفيونات أصلًا.',
+          4:'E غلط: الأوكسيكودون الفوري بجرعة صغيرة مسموح للبداية.'
+        }
+      },
+      {
+        id:27, cat:'CNS_PAIN', updated:false, src:'502p Recall (p.115 — Leucovorin vs Folic Acid)',
+        q:'A nurse cannot find "folinic acid" in the pharmacy. What name should you give her, AND how does it differ from folic acid in methotrexate toxicity?',
+        opts:[
+          'A. Pyridoxine; prevents nausea',
+          'B. Cyanocobalamin; treats anemia',
+          'C. Leucovorin; bypasses DHFR to RESCUE methotrexate toxicity (folic acid only prevents minor side effects!)',
+          'D. Thiamine; prevents Wernicke encephalopathy',
+          'E. N-acetylcysteine; treats acetaminophen overdose'
+        ],
+        ans:2,
+        why:'Folinic acid = leucovorin (active reduced folate). It rescues bone marrow/mucosa from high-dose MTX toxicity; regular folic acid cannot bypass DHFR blockade in acute MTX toxicity. بالعربي: فولينيك أسيد = لوكوفورين = إنقاذ تسمم الميثوتريكسات!',
+        wrong:{
+          0:'A غلط: بيريدوكسين هو فيتامين B6 (يُستخدم مع isoniazid).',
+          1:'B غلط: سيانوكوبالامين هو فيتامين B12.',
+          3:'D غلط: ثيامين هو فيتامين B1.',
+          4:'E غلط: NAC ترياق الباراسيتامول (أسيتامينوفين).'
+        }
+      },
+      {
+        id:28, cat:'CNS_PAIN', updated:false, src:'502p Recall (Nov 2018 p.2 — Tramadol + Parkinson’s)',
+        q:'Which antiemetic should be AVOIDED in Parkinson’s disease, and what CNS risk is associated with tramadol?',
+        opts:[
+          'A. Domperidone; hypotension',
+          'B. Ondansetron; bradycardia',
+          'C. Metoclopramide (blocks central D2 → worsens PD!); tramadol lowers seizure threshold',
+          'D. Ginger; kidney stones',
+          'E. Dimenhydrinate; hyperthyroidism'
+        ],
+        ans:2,
+        why:'Metoclopramide crosses the BBB and blocks dopamine → worsens Parkinsonism (use domperidone w/ QT check if needed!). Tramadol increases seizure risk + serotonin syndrome. بالعربي: ميتوكلوبراميد ممنوع في باركنسون، وترامادول يسبب تشنجات!',
+        wrong:{
+          0:'A غلط: دومبيريدون هو المفضّل نسبيًا لأنه لا يعبر حاجز المخ بسهولة (راقب QT).',
+          1:'B غلط: أوندانسيترون لا يقفل الدوبامين.',
+          3:'D غلط: الزنجبيل لا يسوّء باركنسون.',
+          4:'E غلط: لا علاقة له بفرط نشاط الغدة.'
+        }
+      },
+      {
+        id:29, cat:'CNS_PAIN', updated:false, src:'502p Recall (p.84 — Prescribing Cascade)',
+        q:'A patient on donepezil for Alzheimer’s develops urinary incontinence and is prescribed oxybutynin. Why is this a classic "prescribing cascade" mistake?',
+        opts:[
+          'A. Oxybutynin causes hypertension',
+          'B. Donepezil blocks muscarinic receptors',
+          'C. Oxybutynin is strongly anticholinergic → cancels donepezil’s benefit & worsens confusion/dementia!',
+          'D. Both drugs cause severe diarrhea',
+          'E. Oxybutynin causes agranulocytosis'
+        ],
+        ans:2,
+        why:'Donepezil ↑ ACh (can cause incontinence); adding oxybutynin (blocks ACh!) directly antagonizes donepezil and worsens cognition/falls. Prefer non-drug or mirabegron if needed. بالعربي: متعالجش سلس البول بتاع الدونبيزيل بأوكسيبيوتينين لأنه بيبوظ مفعول الدونبيزيل ويزود الخرف!',
+        wrong:{
+          0:'A غلط: الـ mirabegron هو اللي يرفع الضغط (مش oxybutynin).',
+          1:'B غلط: العكس! donepezil يزوّد الأستيل كولين.',
+          3:'D غلط: donepezil يعمل إسهال، إنما oxybutynin يعمل إمساك شديد!',
+          4:'E غلط: agranulocytosis مع clozapine/methimazole مش oxybutynin.'
+        }
+      },
+      {
+        id:30, cat:'RESP_GI_OTC', updated:true, src:'502p Recall (Nov 2018 p.2 — Updated CTS)',
+        q:'Which test CONFIRMS a diagnosis of asthma, and what is a key CTS-recommended option for mild asthma (≥12 yrs)?',
+        opts:[
+          'A. Chest X-ray; SABA monotherapy forever',
+          'B. Peak flow once; LABA monotherapy',
+          'C. Spirometry (FEV1 ↑ ≥12% & ≥200 mL post-bronchodilator); budesonide-formoterol PRN',
+          'D. Blood IgE level; oral prednisone daily',
+          'E. Sputum culture; propranolol'
+        ],
+        ans:2,
+        why:'Spirometry confirms reversible airflow obstruction in asthma. CTS 2021/2025 recommends budesonide-formoterol PRN as a primary option in mild asthma ≥12y (never LABA alone!). بالعربي: تشخيص الربو = spirometry، والربو الخفيف = بوديسونيد-فورموتيرول!',
+        wrong:{
+          0:'A غلط: أشعة الصدر لا تؤكد تشخيص الربو.',
+          1:'B غلط: LABA لوحده يزيد خطر الوفاة في الربو!',
+          3:'D غلط: IgE مش تشخيص مؤكد، والبريدنيزون اليومي للحالات القصوى فقط.',
+          4:'E غلط: بروبرانولول يضيّق الشعب وممنوع في الربو!'
+        }
+      },
+      {
+        id:31, cat:'RESP_GI_OTC', updated:false, src:'502p Recall (Nov 2014 p.300 — Glaucoma classic!)',
+        q:'A hypertensive patient with ASTHMA and a SULFA ALLERGY needs first-line eye drops for open-angle glaucoma. Which is BEST?',
+        opts:[
+          'A. Timolol (beta-blocker)',
+          'B. Dorzolamide (CAI)',
+          'C. Brinzolamide (CAI)',
+          'D. Latanoprost (prostaglandin analogue — refrigerate unopened!)',
+          'E. Oral acetazolamide'
+        ],
+        ans:3,
+        why:'Latanoprost is first-line, highly effective, safe in asthma & sulfa allergy (SE: brown iris pigmentation, lash growth; refrigerate unopened). بالعربي: لاتانوبروست آمن مع الربو وحساسية السلفا!',
+        wrong:{
+          0:'A غلط: تيمولول بيتا بلوكر غير انتقائي ← يضيّق الشعب في الربو!',
+          1:'B غلط: دورزولاميد يحتوي على سلفا!',
+          2:'C غلط: برينزولاميد يحتوي على سلفا!',
+          4:'E غلط: أسيتازولاميد سلفا + آثار جانبية جهازية شديدة.'
+        }
+      },
+      {
+        id:32, cat:'RESP_GI_OTC', updated:false, src:'502p Recall (p.400 — 7y boy diarrhea)',
+        q:'A 7-year-old boy has had watery diarrhea for 2 days with NO red flags (alert, normal tears, drinking fluids). What is the BEST pharmacist recommendation?',
+        opts:[
+          'A. Dispense loperamide capsules',
+          'B. Dispense bismuth subsalicylate (Pepto-Bismol)',
+          'C. Recommend oral rehydration solution (ORS) and fluids, plus watch for dehydration red flags',
+          'D. Start empiric ciprofloxacin',
+          'E. Send immediately to the ER via ambulance'
+        ],
+        ans:2,
+        why:'Rehydration with ORS is the cornerstone of pediatric acute diarrhea. Avoid bismuth subsalicylate (Reye syndrome!) and routine loperamide in children. بالعربي: علاج إسهال الأطفال الأساسي هو محلول الجفاف ORS!',
+        wrong:{
+          0:'A غلط: لوبيراميد غير موصى به روتينيًا في إسهال الأطفال.',
+          1:'B غلط: Pepto-Bismol يحتوي ساليسيلات ← خطر متلازمة Reye!',
+          3:'D غلط: أغلب حالات إسهال الأطفال فيروسية ولا تحتاج مضاد حيوي.',
+          4:'E غلط: طالما مفيش جفاف شديد أو دم أو خمول ← لا حاجة للـ ER فورًا.'
+        }
+      },
+      {
+        id:33, cat:'RESP_GI_OTC', updated:false, src:'502p Recall (p.144 — Nocturnal enuresis)',
+        q:'A 7-year-old boy has nighttime-only bedwetting (NO daytime incontinence, normal exam). What is the BEST first-line approach?',
+        opts:[
+          'A. Immediate oxybutynin daily',
+          'B. Scolding the child each morning',
+          'C. Reassurance, parent support, fluid hygiene & enuresis alarm (DDAVP if alarm fails / sleepovers)',
+          'D. Oral furosemide at bedtime',
+          'E. Chronic antibiotic prophylaxis'
+        ],
+        ans:2,
+        why:'Primary monosymptomatic nocturnal enuresis responds best long-term to parent support + behavioral measures + enuresis alarm; desmopressin (DDAVP) is useful short-term/sleepovers (restrict evening fluids!). بالعربي: منبّه التبول ودعم الأهل خط أول؛ أو DDAVP للرحلات مع تقليل السوائل ليلًا.',
+        wrong:{
+          0:'A غلط: أوكسيبيوتينين مخصص أكتر لأعراض نهارية/OAB مش خط أول للتبول الليلي المنفرد.',
+          1:'B غلط: العقاب يزيد المشكلة نفسيًا ولا يعالجها.',
+          3:'D غلط: فوروسيميد مدر بول يزوّد التبول الليلي!',
+          4:'E غلط: مفيش التهاب بكتيري يستدعي مضاد حيوي.'
+        }
+      },
+      {
+        id:34, cat:'CALC_EBM', updated:false, src:'502p Recall (Cockcroft-Gault SI trap)',
+        q:'Calculate CrCl (SI units) for a 78-year-old WOMAN, weight 56 kg, SCr 140 µmol/L.',
+        opts:[
+          'A. 21.8 mL/min',
+          'B. 25.8 mL/min',
+          'C. 30.5 mL/min',
+          'D. 18.2 mL/min',
+          'E. 34.1 mL/min'
+        ],
+        ans:1,
+        why:'Female SI formula: [(140 − 78) × 56 × 1.04] ÷ 140 = 3610.88 ÷ 140 = 25.79 ≈ 25.8 mL/min. بالعربي: اوعى تنسى معامل الإناث 1.04!',
+        wrong:{
+          0:'A غلط: ده ناتج حساب بقسمة أو وزن مختلف.',
+          2:'C غلط: 30.5 هي القيمة لو استخدمت معامل الذكور 1.23 بالغلط!!',
+          3:'D غلط: أقل بكتير من الناتج الصحيح.',
+          4:'E غلط: أعلى من الناتج الصحيح.'
+        }
+      },
+      {
+        id:35, cat:'CALC_EBM', updated:false, src:'502p Recall (EBM NNT rounding trap)',
+        q:'In a 2-year HF trial, events occurred in 18.0% of placebo vs 13.5% of drug patients (HR 0.75; 95% CI 0.62–0.91). Which interpretation is CORRECT?',
+        opts:[
+          'A. ARR = 25%, NNT = 4 over 2 years',
+          'B. ARR = 4.5%, NNT = 22 (rounded down), NOT significant',
+          'C. ARR = 4.5%, NNT = 23 over 2 years (rounded UP), statistically significant',
+          'D. RRR = 4.5%, NNT = 23 over 2 years',
+          'E. The CI crosses 0, so the trial failed'
+        ],
+        ans:2,
+        why:'ARR = 18.0 − 13.5 = 4.5% (0.045). NNT = 1 ÷ 0.045 = 22.2 → ALWAYS round UP to 23 over 2 yrs! HR CI (0.62–0.91) excludes 1.0 → significant. بالعربي: NNT يتقرّب لفوق دايمًا (22.2 ← 23)!',
+        wrong:{
+          0:'A غلط: 25% ده التقليل النسبي (RRR) مش المطلق (ARR)!',
+          1:'B غلط: غلطتين — التقريب لتحت غلط، والنتيجة ذات دلالة إحصائية!',
+          3:'D غلط: 4.5% هو ARR مش RRR!',
+          4:'E غلط: مع HR/RR/OR بنبص على رقم 1.0 مش صفر (و0.62–0.91 بعيد عن 1.0)!'
+        }
+      }
+    ];
+
+    // 80 Master Cards (compact array: [front, back, tag, tier])
+    const FC = [
+      ['CSR Oct 1, 2026: verbal/transfer/extend/records/theft/travel','2 yrs (verbal/transfer/extend/records) · 10 days theft report · 90 days personal travel (no mail) · بالعربي: سنتين نقل وتجديد وسجلات، 10 أيام سرقة، 90 يوم سفر.','Law','Tier1'],
+      ['CSR 2026: On-site narcotic destruction','NO prior Health Canada approval · 1 qualified witness (tech allowed federally) · 2-yr records · بالعربي: شاهد مؤهل واحد وسجلات سنتين.','Law','Tier1'],
+      ['Tramadol / Zopiclone / Carisoprodol (Canada)','Tramadol = CDSA Sch I (2022) · Zopiclone = PDL Rx (NOT targeted!) · Carisoprodol = perm Sch IV (Dec 2025, SOR/2025-221).','Law','Tier2'],
+      ['Police asks for med history (no warrant/consent)','REFUSE! Needs patient consent, court order/warrant, or statutory exception.','Law','Tier1'],
+      ['Forged narcotic prescription','Do NOT dispense · calm delay if safe · verify MD · prioritize staff safety.','Law','Tier1'],
+      ['Human vs Analogue Insulin (NAPRA)','Human (Reg/NPH) = Sch II (no Rx, behind counter) · Analogue = Sch I (Rx only).','NAPRA','Tier2'],
+      ['Naproxen 220 mg / Naloxone / Levonorgestrel EC','Naproxen = Sch III · Naloxone = Sch II · Levonorgestrel 1.5 mg single-dose EC = Sch III (other ≤1.5 mg packs Sch II).','NAPRA','Tier2'],
+      ['DIN vs NPN vs DIN-HM','DIN = drug · NPN = natural/herbal · DIN-HM = homeopathic.','NAPRA','Tier2'],
+      ['Medication error response order','1) Patient safety 2) MD/clinical 3) Honest disclosure 4) Document/report (NIDR/NSIR).','ISMP','Tier1'],
+      ['ISMP Hierarchy: Strongest vs Weakest','Forcing function > Automation/barcode/TALLman > Double check > Policies > "Be more careful".','ISMP','Tier1'],
+      ['ISMP Do Not Use abbreviations','U, IU, 5.0, .5, µg, QD, QOD, MSO4, cc (10–1000× overdose risk!).','ISMP','Tier1'],
+      ['Vincristine route trap','IV ONLY (minibag!) — intrathecal is 100% FATAL.','ISMP','Tier1'],
+      ['Indigenous traditional healing (TRC/EDI)','Acknowledge respectfully, open questions, collaborate (incl. Elder) on safety/glucose.','EDI','Tier2'],
+      ['Capable patient refuses apixaban','Respect informed refusal, document, tell MD, keep door open.','Ethics','Tier1'],
+      ['Cockcroft-Gault (SI µmol/L)','[(140 − Age) × Wt × F] ÷ SCr · F = 1.23 (M) or 1.04 (F)!','Calc','Tier1'],
+      ['IV infusion mg/min → mL/h','(mg/min × 60) ÷ (mg/mL). Heparin: (u/kg/h × Wt) ÷ (u/mL) — ignore bolus!','Calc','Tier3'],
+      ['Opioid oral equivalence','PO Morph 30 ≈ PO Hydro 6 ≈ PO Oxy 20 ≈ IV Morph 10. Reduce 25–50% when rotating!','Calc','Tier1'],
+      ['Markup vs Gross Margin','Markup on Cost · Margin on Sell (always smaller!).','Calc','Tier3'],
+      ['Steady state / LD / MD / Zero-order','Tss = 4–5 t½ · LD = Vd · MD = Cl · Zero-order: phenytoin, ethanol, high ASA.','PK','Tier3'],
+      ['ARR, NNT, NNH & 95% CI','NNT = 1/ARR (round UP + timeframe!) · NNH round DOWN · CI excl. 1 (HR/RR/OR) = sig.','EBM','Tier3'],
+      ['Subgroup p-interaction = 0.21','Hypothesis-generating — apply OVERALL trial result!','EBM','Tier3'],
+      ['Pneumococcal >=65 (CIG 2026)','1 dose Pneu-C-20 or 21 (>=1 yr post-prior; 8w if immunosupp). Pneu-P-23 discontinued Aug 2025!','Vaccines','Tier1'],
+      ['RSV older adults & pregnancy (2026)','ALL >=75, high-risk 65–74, 18+ LTC/O2/dialysis/transplant · Preg: RSVpreF 28–36 wks (NACI Apr 2026).','Vaccines','Tier1'],
+      ['Tdap pregnancy & Shingrix >=50','Tdap EVERY pregnancy 27–32 wks · Shingrix 2 doses (2–6 mo), non-live (safe in immunosupp!).','Vaccines','Tier1'],
+      ['Tetanus wound prophylaxis','Clean = 10 yrs · Dirty = 5 yrs (+ TIG if <3 doses/unknown).','Vaccines','Tier2'],
+      ['Live vaccines spacing & anaphylaxis','Same day OR >=28d apart (CI in preg) · IM Epi 0.01 mg/kg (max 0.5 mg adult) thigh!','Vaccines','Tier1'],
+      ['Smoking cessation & CYP1A2','Tobacco SMOKE induces CYP1A2 -> quitting raises clozapine, olanzapine, theophylline!','PublicHlth','Tier1'],
+      ['Canadian screening tools','CANRISK=T2D · FRS=CV · CHADS-65=AF · HAS-BLED=bleed · PHQ-9=dep · CAROC/FRAX=Fx.','PublicHlth','Tier2'],
+      ['HTN Canada 2025','>=130/80 · Sodium <2,000 mg/d · Resistant HTN -> spironolactone.','CVS','Tier1'],
+      ['Bilateral renal artery stenosis','NO ACEi/ARB/ARNI -> use amlodipine or thiazide-like! Never ACEi+ARB.','CVS','Tier1'],
+      ['HFrEF 4 Pillars & HFpEF 2025','HFrEF: ARNI (36h post-ACEi)+BB+MRA+SGLT2i · 2025 HFpEF: GLP-1 RA + finerenone.','CVS','Tier1'],
+      ['HFrEF + ACEi angioedema','NO ARNI, NO ACEi -> ARB with caution (or hydralazine-nitrate).','CVS','Tier1'],
+      ['Avoid in HFrEF','Diltiazem/verapamil, pioglitazone (TZD), saxagliptin, NSAIDs, dronedarone.','CVS','Tier1'],
+      ['Angina + bradycardia & NTG','Use amlodipine (no BB/non-DHP CCB). SL NTG = glass bottle. Patch = 10–12 h off daily.','CVS','Tier1'],
+      ['ACS + prior stroke/TIA','Ticagrelor 90 mg BID + ASA (prasugrel CONTRAINDICATED!).','CVS','Tier1'],
+      ['AF + PCI vs Stroke vs Mech Valve','PCI: DOAC+clop (ASA<=30d) · Stroke: DOAC alone · Mech valve: WARFARIN ONLY.','CVS','Tier1'],
+      ['DOAC renal %, food, switch INR, antidote','Dabi 80% (<30 CI, Praxbind!) · Edox 50% (<=2.5) · Riva 33% (15/20 w/ food, <3.0) · Apix 27% (<2.0).','CVS','Tier1'],
+      ['PAD + CAD low bleed risk','Rivaroxaban 2.5 mg BID + ASA 81 mg (CCS PAD 2022).','CVS','Tier2'],
+      ['Enoxaparin VTE & provoked DVT','CrCl>=30: 1 mg/kg q12h · <30: 1 mg/kg daily. Surgery DVT = 3 mo then stop!','CVS','Tier1'],
+      ['HIT management','Stop ALL heparin (incl. LMWH/flushes) -> argatroban/fondaparinux. NO acute warfarin, NO platelets!','CVS','Tier1'],
+      ['Lipids: TG>10, Simva+Amlo, FRS>=20%','TG>10 -> fenofibrate · Simva+Amlo max 20 (switch atorva if ASCVD) · FRS>=20% -> statin now!','CVS','Tier1'],
+      ['Warfarin diet & INR 4.5–10 no bleed','Consistent Vitamin K! Hold warfarin & recheck INR (no routine Vit K).','CVS','Tier1'],
+      ['Amiodarone + Digoxin / Hypothyroid','Cut digoxin ~50% (P-gp!) · Hypothyroid -> add levothyroxine, usually keep amiodarone.','CVS','Tier1'],
+      ['Diabetes Canada 2025 CKD','SGLT2i down to eGFR 20 · Finerenone eGFR>=25 (Kerendia PM: K<=4.8 pref, avoid >5.0).','END','Tier1'],
+      ['SADMANS sick-day meds','Sulfonylureas, ACEi, Diuretics, Metformin, ARBs, NSAIDs, SGLT2i.','END','Tier1'],
+      ['Metformin + IV contrast & MEN2','CAR 2022: hold ONLY if eGFR<30 or AKI · MTC/MEN2: NO GLP-1 RA / tirzepatide!','END','Tier1'],
+      ['Thyroid: elderly CAD & pregnancy','Elderly/CAD: levo 12.5–25 mcg · Preg hyper: T1 PTU, T2/T3 methimazole · fever+sore throat=CBC!','END','Tier1'],
+      ['Osteoporosis 2023 renal cutoffs','Alend/Zole <35, Rise <30 -> denosumab 60 mg SC q6mo (Ca check, delay <=1mo, NEVER stop abruptly!).','END','Tier1'],
+      ['CAP & UTI first-line','CAP healthy: amox 1 g TID/doxy (no cipro!) · UTI: nitrofurantoin (<30/pyelo/38–42w CI), TMP-SMX, fosfo.','ID','Tier1'],
+      ['Cat bite & C. diff','Cat bite (Pasteurella): amox-clav · C. diff: PO vanco or fidaxomicin (no loperamide!).','ID','Tier1'],
+      ['Gonorrhea & Chlamydia (PHAC 2025/26)','NG: ceftriaxone 500 mg IM single + TOC! CT: doxy 7d (preg: azithro 1 g).','ID','Tier1'],
+      ['Antibiotic safety traps','Linezolid+SSRI=serotonin · Clarithro+colchicine=fatal · Metro+alcohol · Doxy upright 30 min.','ID','Tier1'],
+      ['Terbinafine & PCN allergy','Terbinafine: LFTs, CYP2D6 · Non-severe PCN allergy: cefazolin safe (diff R1 chain).','ID','Tier2'],
+      ['CANMAT 2023/2024 MDD & Washouts','Adjuncts: aripiprazole/brexpiprazole · MAOi<->SSRI >=14d · FLUOXETINE->MAOi >=5 WKS!','CNS','Tier1'],
+      ['Antidepressant selection','Post-MI/BF: sertraline · Epilepsy/bulimia: NO bupropion · Citalopram >60y max 20 mg.','CNS','Tier1'],
+      ['Lithium & Clozapine traps','Lithium: NSAID/thiazide/ACEi toxicity · Clozapine: CBC, constipation, myocarditis, smoking!','CNS','Tier1'],
+      ['Valproate, Carbamazepine, Parkinson','Valproate worst teratogen · Carb HLA-B*1502/inducer · PD: NO metoclopramide!','CNS','Tier1'],
+      ['Migraine (CHS 2024)','Candesartan strong rec (great w/ HTN+asthma) · Triptans CI in CAD/stroke.','CNS','Tier2'],
+      ['Fentanyl patch, Meperidine, Tramadol','Fentanyl: NO naive/NO heat · Meperidine: seizures · Tramadol: seizures+serotonin · Laxative day 1!','Pain','Tier1'],
+      ['Gout & Methotrexate','Keep allopurinol in flare (HLA-B*5801) · Colchicine NO clarithro · MTX WEEKLY + folic (rescue=leucovorin!).','MSK','Tier1'],
+      ['CTS Asthma & COPD','Confirm asthma = spirometry · Mild: budes-formot PRN · COPD: LABA-LAMA (ICS if asthma/exac).','Resp','Tier1'],
+      ['PPI+Clopidogrel & H. pylori','Use pantoprazole (no omeprazole!) · H. pylori Canada: 14d quadruple (PBMT/PAMC).','GI','Tier1'],
+      ['Child diarrhea & Pregnancy N/V','Child: ORS only (NO loperamide/Pepto!) · Preg N/V: Diclectin.','GI','Tier1'],
+      ['Top Pregnancy Teratogens','Isotretinoin, ACEi/ARB, warfarin, MTX, mycophenolate, valproate, statins, tetra, NSAIDs >20w, live vac.','Special','Tier1'],
+      ['Top Pediatric Rules','NO ASA <18 viral · NO codeine/tramadol <12 · NO cough/cold <6 · NO honey <1 yr!','Special','Tier1'],
+      ['Beers (Geriatrics) avoids','Diphenhydramine, hydroxyzine, amitriptyline, oxybutynin, benzos/zopiclone, glyburide, meperidine.','Special','Tier1'],
+      ['Glaucoma + Asthma + Sulfa','Latanoprost (PG analogue; refrigerate unopened!) — avoid timolol & dorzolamide.','Ophth','Tier1'],
+      ['Derm: steroids, rosacea, tinea, lice','Face/kids: hydrocortisone 0.5–1% · NO steroid in rosacea/tinea · Lice: permethrin repeat 7–10d.','Derm','Tier2'],
+      ['COC absolute CI & EC ranking','Age>=35 + >=15 cig, aura migraine, VTE, <6w postpartum BF · EC: Cu-IUD > ella > Plan B.','Women','Tier1'],
+      ['BPH & PDE5i + Nitrates','Tamsulosin = floppy iris · Finasteride = 6mo/halves PSA/teratogen · PDE5i+nitrate CI (24/48h).','Men','Tier1'],
+      ['Oxymetazoline & Pseudoephedrine','Oxymetazoline max 3–5d (rebound!) · Pseudoephedrine ↑BP/BPH/glaucoma.','OTC','Tier2'],
+      ['Storage traps','Dabi & SL NTG = original bottle · Azithro/clarithro susp = ROOM TEMP · Cold chain = quarantine!','Disp','Tier1'],
+      ['Default Non-Sterile BUDs','Non-aqueous <=6mo · Oral aqueous 14d cold (35d preserved) · Topical aqueous 30d (35d preserved).','Comp','Tier3'],
+      ['Anemia: Iron & B12','Iron w/ Vit C, sep 2–4h from Ca/dairy/PPI/levo/FQ/tetra · Don’t mask B12 w/ folate alone!','Extras','Tier2'],
+      ['Donepezil prescribing cascade','Incontinence from donepezil -> DO NOT add oxybutynin (worsens dementia!); prefer mirabegron.','Extras','Tier2'],
+      ['Nocturnal enuresis (child)','Alarm + support 1st-line · DDAVP short-term (restrict evening fluids!).','Extras','Tier2'],
+      ['Tamoxifen + SSRI (CYP2D6)','Avoid paroxetine/fluoxetine/bupropion! Use venlafaxine/citalopram/escitalopram.','Extras','Tier2'],
+      ['TB (RIPE) side effects','Rifampin orange+inducer · Isoniazid neuropathy (B6!) · Pyrazinamide gout · Ethambutol red-green!','Extras','Tier2'],
+      ['Hyperkalemia + ECG changes','IV Calcium gluconate FIRST (protects heart!), then insulin+dextrose.','Extras','Tier1'],
+      ['Herbals: St John’s Wort & Ginkgo','SJW: inducer (fails COC/DOACs) + serotonin · Ginkgo/garlic/ginseng: ↑ bleeding!','Extras','Tier2']
+    ];
+
+    const OLD_VS_2026 = [
+      ['Dabigatran Antidote','Claimed "no specific antidote" (p.500)','Idarucizumab (Praxbind) — approved since 2016','دابيغاتران ليه ترياق رسمي معتمد منذ 2016!'],
+      ['Controlled Substances','NCR/BOTSR · HC pre-approval · 30d travel','CSR Oct 1, 2026: no HC pre-approval (1 witness) · 90d travel · 2y verbal/transfer/extend','لائحة أكتوبر 2026 ألغت الموافقة المسبقة وزوّدت السفر لـ 90 يوم.'],
+      ['HTN Threshold','140/90 mmHg','HTN Canada 2025: ≥130/80 mmHg · Na <2,000 mg/d','حد الضغط اتحدث لـ 130/80 مع تقليل الصوديوم.'],
+      ['Heart Failure','ACEi + BB + MRA only','HFrEF 4 Pillars + 2025 HFpEF: GLP-1 RA & finerenone','إضافة SGLT2i وARNI و2025 لقصور القلب المحفوظ.'],
+      ['Diabetes + CKD','Metformin → Sulfonylurea','DM Canada 2025: SGLT2i down to eGFR 20 + finerenone (K ≤4.8 preferred)','مثبطات SGLT2 لحد كفاءة 20 وبعدها فينيرينون للزلال.'],
+      ['Metformin + Contrast','Hold 48 hours for everyone','CAR 2022: continue if eGFR ≥30 and no AKI','كمّل الميتفورمين طالما الكلى 30 فأكثر ومفيش قصور حاد.'],
+      ['Pneumococcal Vaccine','Pneu-P-23 / Pneu-C-13','Pneu-C-20/21 for all ≥65 (Pneu-P-23 stopped Aug 2025)','توقف التطعيم القديم 23 في كندا أغسطس 2025.'],
+      ['RSV Vaccine','Not available in 2014–2018','NACI 2026: strong rec ≥75 + pregnancy 28–36 wks (NACI Apr 2026)','توصية قوية لكبار السن فوق 75 وللحامل 28–36 أسبوع (تحديث NACI أبريل 2026).'],
+      ['Gonorrhea','Ceftriaxone 250 mg + azithro 1 g','PHAC 2025/2026: Ceftriaxone 500 mg IM monotherapy + TOC','جرعة 500 مجم لوحدها مع تحليل تأكيد الشفاء.'],
+      ['Mild Asthma / COPD','SABA alone / ICS-LABA','CTS: budesonide-formoterol PRN · COPD: LABA-LAMA','الربو الخفيف بوديسونيد-فورموتيرول عند اللزوم وCOPD ثنائي موسّع.'],
+      ['Tramadol / Carisoprodol','Previously non-controlled','Tramadol CDSA Sch I (2022) · Carisoprodol perm Sch IV (Dec 2025)','ترامادول مخدّر جدول أول وكاريزوبرودول نهائي جدول رابع (ديسمبر 2025).'],
+      ['MDD Adjuncts / Migraine','General / propranolol only','CANMAT: aripiprazole / brexpiprazole · CHS 2024: candesartan','إضافات الاكتئاب المعتمدة وكانديسارتان للصداع النصفي.']
+    ];
+
+    // ---------- BALANCE QUIZ ANSWER POSITIONS (7 each of A/B/C/D/E) & CLEAN PREFIXES ----------
+    (function balanceQuiz() {
+      const L = ['A','B','C','D','E'];
+      const targets = [0, 3, 1, 4, 2, 1, 4, 0, 2, 3, 4, 1, 3, 0, 2, 0, 2, 4, 1, 3, 2, 0, 3, 4, 1, 3, 2, 0, 4, 1, 4, 2, 1, 3, 0];
+      QUIZ.forEach((q, qi) => {
+        const target = targets[qi % targets.length];
+        const shift = (target - q.ans + 5) % 5;
+        const newOpts = new Array(5);
+        const newWrong = {};
+        q.opts.forEach((raw, oldIdx) => {
+          const newIdx = (oldIdx + shift) % 5;
+          const body = raw.replace(/^[A-E]\.\s*/, '');
+          newOpts[newIdx] = `${L[newIdx]}. ${body}`;
+          if (oldIdx !== q.ans) {
+            newWrong[newIdx] = String(q.wrong[oldIdx] || '').replace(/^[A-E]\s*غلط:\s*/, '');
+          }
+        });
+        q.opts = newOpts;
+        q.ans = target;
+        q.wrong = newWrong;
+      });
+    })();
+
+    // ---------- STATE (SAFE — NO UNGUARDED LOCALSTORAGE) ----------
+    function safeLoad(k, fallback) {
+      try { const v = window.localStorage && window.localStorage.getItem(k); return v ? JSON.parse(v) : fallback; }
+      catch (e) { return fallback; }
+    }
+    function safeSave(k, val) {
+      try { if (window.localStorage) window.localStorage.setItem(k, JSON.stringify(val)); }
+      catch (e) { /* sandboxed iframe */ }
+    }
+
+    const state = {
+      activeMod: 'law',
+      modSearch: '',
+      qCat: 'ALL',
+      qShowAll: false,
+      qPicked: {},
+      qRevealed: {},
+      fcSearch: '',
+      fcTier: 'ALL',
+      fcStat: null,
+      fcHide: false,
+      fcProg: safeLoad('pebc2026_fc_v1', {}),
+      abbrSearch: '',
+      timerSec: 1500,
+      timerInt: null
+    };
+
+    // ---------- NAVIGATION ----------
+    function switchTab(id) {
+      document.querySelectorAll('.nav-btn').forEach(b => {
+        const on = b.dataset.tab === id;
+        b.classList.toggle('active', on);
+        b.classList.toggle('bg-[var(--background)]', !on);
+      });
+      document.querySelectorAll('.tab-panel').forEach(p => {
+        p.classList.toggle('hidden', p.id !== `tab-${id}`);
+      });
+    }
+    document.querySelectorAll('.nav-btn').forEach(b => {
+      b.addEventListener('click', () => switchTab(b.dataset.tab));
+    });
+
+    function updateHeaderStats() {
+      let ok = 0, done = 0;
+      QUIZ.forEach(q => {
+        if (state.qPicked[q.id] !== undefined) {
+          done++;
+          if (state.qPicked[q.id] === q.ans) ok++;
+        }
+      });
+      document.getElementById('hdr-qscore').textContent = ok;
+      document.getElementById('hdr-qdone').textContent = done;
+      const mast = Object.values(state.fcProg).filter(v => v === 'mastered').length;
+      document.getElementById('hdr-cmast').textContent = mast;
+    }
+
+    // ---------- HOME ----------
+    function renderHome() {
+      document.getElementById('home-module-grid').innerHTML = MODULES.map(m => `
+        <button type="button" data-open-mod="${m.id}" class="text-left p-3 rounded-xl bg-[var(--background)] border border-[var(--border)] hover:border-[var(--primary)] transition cursor-pointer">
+          <div class="flex items-center justify-between"><span class="text-lg">${m.icon}</span><span class="text-xs font-mono text-[var(--muted-foreground)]">${m.items.length} blocks</span></div>
+          <div class="font-bold text-xs sm:text-sm mt-1">${m.title}</div>
+          <div class="text-xs text-[var(--primary)] rtl">${m.ar}</div>
+        </button>
+      `).join('');
+
+      document.getElementById('bp-bars').innerHTML = BLUEPRINT.map(b => `
+        <div class="space-y-0.5">
+          <div class="flex justify-between gap-2"><span>${b.label}</span><span class="font-mono font-bold">${b.pct}%</span></div>
+          <div class="w-full h-2 rounded-full bg-[var(--border)] overflow-hidden"><div class="h-full rounded-full" style="width:${Math.min(100, b.pct * 1.8)}%; background:${b.color}"></div></div>
+        </div>
+      `).join('');
+    }
+    document.getElementById('home-module-grid').addEventListener('click', e => {
+      const btn = e.target.closest('[data-open-mod]');
+      if (!btn) return;
+      state.activeMod = btn.dataset.openMod;
+      renderModules();
+      switchTab('modules');
+    });
+
+    // Wrap Latin/numeric drug tokens inside Arabic text so bidi order never scrambles
+    function isoLTR(text) {
+      return String(text || '').replace(/([A-Za-z][A-Za-z0-9\-+/*×÷≤≥<>%]*(?:[ \t]+[A-Za-z0-9][A-Za-z0-9\-+/*×÷≤≥<>%]*)*)/g, '<bdi>$1</bdi>');
+    }
+
+    // ---------- MODULES ----------
+    function renderModules() {
+      document.getElementById('mod-chips').innerHTML = MODULES.map(m => `
+        <button type="button" data-mod-id="${m.id}" class="chip-btn ${m.id === state.activeMod ? 'active' : 'bg-[var(--background)]'} px-3 py-1.5 rounded-xl border border-[var(--border)] text-xs font-semibold whitespace-nowrap cursor-pointer en-block">${m.icon} ${m.title.split('·')[1].trim()}</button>
+      `).join('');
+
+      const s = state.modSearch.trim().toLowerCase();
+      const targetMods = s ? MODULES : MODULES.filter(m => m.id === state.activeMod);
+      const html = targetMods.map(m => {
+        const items = m.items.filter(([h, en, ar]) => !s || (h + ' ' + en + ' ' + ar + ' ' + m.title + ' ' + m.ar).toLowerCase().includes(s));
+        if (!items.length) return '';
+        const abbrHtml = m.abbr.map(([k, v]) => `
+          <div class="flex items-center justify-between gap-2 px-2.5 py-1 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs">
+            <span class="font-mono font-bold text-[var(--primary)] en-block shrink-0">${k}</span>
+            <span class="text-[var(--muted-foreground)] ar-block">${isoLTR(v)}</span>
+          </div>
+        `).join('');
+        return `
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3.5">
+            <div class="space-y-2.5 border-b border-[var(--border)] pb-3">
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                <h3 class="text-base font-bold en-block">${m.icon} ${m.title}</h3>
+                <div class="text-xs font-semibold text-[var(--primary)] ar-block">${m.ar}</div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-1.5">${abbrHtml}</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              ${items.map(([h, en, ar]) => `
+                <article class="rounded-xl bg-[var(--background)] border border-[var(--border)] overflow-hidden flex flex-col">
+                  <div class="px-3.5 pt-3 pb-2 border-b border-[var(--border)] en-block">
+                    <div class="text-xs sm:text-sm font-bold">${h}</div>
+                  </div>
+                  <div class="px-3.5 py-2.5 space-y-1 en-block flex-1">
+                    <div class="text-[10px] font-mono font-bold uppercase tracking-wider text-[var(--primary)]">EN · Rule</div>
+                    <div class="text-xs leading-relaxed text-[var(--foreground)]">${en}</div>
+                  </div>
+                  <div class="px-3.5 py-2.5 space-y-1 border-t border-[var(--border)] bg-[var(--card)] ar-block">
+                    <div class="text-[10px] font-bold text-[var(--success)]">الشرح بالعربي</div>
+                    <div class="text-xs leading-relaxed text-[var(--foreground)]">${isoLTR(ar)}</div>
+                  </div>
+                </article>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+      document.getElementById('mod-view').innerHTML = html || `<div class="p-6 text-center text-xs text-[var(--muted-foreground)] bg-[var(--card)] border border-[var(--border)] rounded-2xl ar-block">لا توجد نتائج مطابقة للبحث.</div>`;
+    }
+    document.getElementById('mod-chips').addEventListener('click', e => {
+      const btn = e.target.closest('[data-mod-id]');
+      if (!btn) return;
+      state.activeMod = btn.dataset.modId;
+      state.modSearch = '';
+      document.getElementById('mod-search').value = '';
+      renderModules();
+    });
+    document.getElementById('mod-search').addEventListener('input', e => {
+      state.modSearch = e.target.value;
+      renderModules();
+    });
+
+    // ---------- QUIZ (FULL A/B/C/D/E EXPLANATIONS — EN ABOVE, ARABIC BELOW!) ----------
+    function renderQuiz() {
+      const letters = ['A','B','C','D','E'];
+      const list = QUIZ.filter(q => {
+        if (state.qCat === 'ALL') return true;
+        if (state.qCat === 'UPDATED') return q.updated;
+        return q.cat === state.qCat;
+      });
+      document.getElementById('quiz-showing').textContent = `Showing ${list.length} / ${QUIZ.length} questions`;
+
+      let ok = 0, done = 0;
+      QUIZ.forEach(q => { if (state.qPicked[q.id] !== undefined) { done++; if (state.qPicked[q.id] === q.ans) ok++; } });
+      document.getElementById('quiz-score-lbl').textContent = ok;
+      document.getElementById('quiz-done-lbl').textContent = done;
+      updateHeaderStats();
+
+      document.getElementById('quiz-list').innerHTML = list.map(q => {
+        const picked = state.qPicked[q.id];
+        const showExp = state.qShowAll || state.qRevealed[q.id] || picked !== undefined;
+
+        const optsHtml = q.opts.map((opt, idx) => {
+          let cls = 'border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)]';
+          if (picked !== undefined || showExp) {
+            if (idx === q.ans) cls = 'border-[var(--success)] bg-[var(--card)] text-[var(--success)] font-bold';
+            else if (idx === picked) cls = 'border-[var(--error)] bg-[var(--card)] text-[var(--error)] font-semibold';
+          }
+          return `<button type="button" data-qpick="${q.id}" data-oidx="${idx}" class="w-full en-block px-3 py-2 rounded-xl border text-xs sm:text-sm transition cursor-pointer ${cls}">${opt}</button>`;
+        }).join('');
+
+        const whyParts = String(q.why || '').split(/\s*بالعربي:\s*/);
+        const whyEn = whyParts[0] || '';
+        const whyAr = whyParts[1] || '';
+
+        const wrongLines = letters.map((L, idx) => {
+          if (idx === q.ans) {
+            return `
+              <div class="rounded-lg border border-[var(--success)] bg-[var(--card)] overflow-hidden text-xs">
+                <div class="px-2.5 py-2 en-block space-y-0.5">
+                  <div class="font-bold text-[var(--success)]">✅ ${L} — Correct Answer (EN)</div>
+                  <div class="leading-relaxed">${whyEn}</div>
+                </div>
+                ${whyAr ? `
+                  <div class="px-2.5 py-2 border-t border-[var(--border)] bg-[var(--background)] ar-block space-y-0.5">
+                    <div class="text-[10px] font-bold text-[var(--success)]">الخلاصة بالعربي</div>
+                    <div class="leading-relaxed">${isoLTR(whyAr)}</div>
+                  </div>
+                ` : ''}
+              </div>
+            `;
+          }
+          return `<div class="p-2.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs ar-block leading-relaxed"><strong class="text-[var(--error)]">❌ <bdi>${L}</bdi> غلط ليه:</strong> ${isoLTR(q.wrong[idx])}</div>`;
+        }).join('');
+
+        return `
+          <article class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs en-block">
+              <div class="flex items-center gap-2">
+                <span class="font-mono font-bold px-2 py-0.5 rounded bg-[var(--background)] border border-[var(--border)]">Q${q.id}</span>
+                <span class="text-[var(--muted-foreground)]">${q.src}</span>
+              </div>
+              ${q.updated ? `<span class="px-2 py-0.5 rounded-full border border-[var(--warning)] text-[var(--warning)] font-semibold">🔄 Updated for 2026</span>` : ''}
+            </div>
+
+            <div class="text-xs sm:text-sm font-semibold leading-relaxed en-block">${q.q}</div>
+            <div class="space-y-1.5">${optsHtml}</div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+              <button type="button" data-qtoggle="${q.id}" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs font-semibold cursor-pointer hover:border-[var(--primary)]">
+                ${showExp ? '▲ إخفاء الشرح' : '▼ إظهار الإجابة وشرح A / B / C / D / E'}
+              </button>
+              ${picked !== undefined ? `<span class="text-xs font-bold ar-block ${picked === q.ans ? 'text-[var(--success)]' : 'text-[var(--error)]'}">${picked === q.ans ? '✅ إجابتك صح!' : `❌ إجابتك <bdi>${letters[picked]}</bdi> — الصح <bdi>${letters[q.ans]}</bdi>`}</span>` : ''}
+            </div>
+
+            ${showExp ? `
+              <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--success)] space-y-2">
+                <div class="text-xs font-bold text-[var(--success)] ar-block">الإجابة الصحيحة: <bdi>${letters[q.ans]}</bdi> — شرح كل اختيار بالتفصيل:</div>
+                <div class="space-y-1.5">${wrongLines}</div>
+              </div>
+            ` : ''}
+          </article>
+        `;
+      }).join('');
+    }
+    document.getElementById('quiz-list').addEventListener('click', e => {
+      const pbtn = e.target.closest('[data-qpick]');
+      if (pbtn) {
+        const qid = Number(pbtn.dataset.qpick);
+        state.qPicked[qid] = Number(pbtn.dataset.oidx);
+        state.qRevealed[qid] = true;
+        renderQuiz();
+        return;
+      }
+      const tbtn = e.target.closest('[data-qtoggle]');
+      if (tbtn) {
+        const qid = Number(tbtn.dataset.qtoggle);
+        state.qRevealed[qid] = !state.qRevealed[qid];
+        renderQuiz();
+      }
+    });
+    document.querySelectorAll('.qcat-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.qCat = btn.dataset.qcat;
+        document.querySelectorAll('.qcat-chip').forEach(b => {
+          const on = b === btn;
+          b.classList.toggle('active', on);
+          b.classList.toggle('bg-[var(--background)]', !on);
+        });
+        renderQuiz();
+      });
+    });
+    document.getElementById('quiz-show-all-btn').addEventListener('click', e => {
+      state.qShowAll = !state.qShowAll;
+      e.target.textContent = state.qShowAll ? '🙈 إخفاء الشروح غير المجاب عنها' : '👁️ إظهار كل الشروح';
+      renderQuiz();
+    });
+    document.getElementById('quiz-reset-btn').addEventListener('click', () => {
+      state.qPicked = {}; state.qRevealed = {}; state.qShowAll = false;
+      document.getElementById('quiz-show-all-btn').textContent = '👁️ إظهار كل الشروح';
+      renderQuiz();
+    });
+
+    // ---------- 80 FLASHCARDS ----------
+    function renderCards() {
+      const s = state.fcSearch.trim().toLowerCase();
+      const filtered = FC.map((c, idx) => ({ idx, f:c[0], b:c[1], tag:c[2], tier:c[3] })).filter(c => {
+        if (state.fcTier !== 'ALL' && c.tier !== state.fcTier) return false;
+        if (state.fcStat === 'REVIEW' && state.fcProg[c.idx] !== 'review') return false;
+        if (s && !(c.f + ' ' + c.b + ' ' + c.tag).toLowerCase().includes(s)) return false;
+        return true;
+      });
+      document.getElementById('fc-count').textContent = `Showing ${filtered.length} / ${FC.length} cards`;
+      updateHeaderStats();
+
+      document.getElementById('fc-grid').innerHTML = filtered.map(c => {
+        const st = state.fcProg[c.idx];
+        const bCls = st === 'mastered' ? 'border-[var(--success)]' : st === 'review' ? 'border-[var(--warning)]' : 'border-[var(--border)]';
+        const badge = c.tier === 'Tier1' ? '<span class="text-[var(--error)] font-bold">🔴 Tier 1</span>' : c.tier === 'Tier2' ? '<span class="text-[var(--warning)] font-bold">🟡 Tier 2</span>' : '<span class="text-[var(--success)] font-bold">🟢 Tier 3</span>';
+        const parts = String(c.b).split(/\s*·?\s*بالعربي:\s*/);
+        const backHtml = parts.length > 1
+          ? `<div class="en-block leading-relaxed">${parts[0]}</div><div class="ar-block mt-1.5 pt-1.5 border-t border-[var(--border)] text-[var(--muted-foreground)] leading-relaxed">${isoLTR(parts[1])}</div>`
+          : `<div class="en-block leading-relaxed">${c.b}</div>`;
+        return `
+          <article class="bg-[var(--card)] border ${bCls} rounded-2xl p-3.5 flex flex-col justify-between gap-2.5">
+            <div class="space-y-2">
+              <div class="flex justify-between text-xs en-block"><span class="font-mono px-2 py-0.5 rounded bg-[var(--background)] border border-[var(--border)]">${c.tag}</span>${badge}</div>
+              <div class="text-xs sm:text-sm font-bold en-block">${c.f}</div>
+              <div data-fc-reveal="1" class="p-2.5 rounded-xl bg-[var(--background)] border border-[var(--border)] text-xs ${state.fcHide ? 'blur-box' : ''}">${backHtml}</div>
+            </div>
+            <div class="flex gap-2 text-xs">
+              <button type="button" data-fc-idx="${c.idx}" data-fc-st="mastered" class="flex-1 py-1 rounded-lg border cursor-pointer ${st==='mastered'?'bg-[var(--success)] text-[var(--primary-foreground)] border-[var(--success)] font-bold':'border-[var(--border)]'}">✅ Mastered</button>
+              <button type="button" data-fc-idx="${c.idx}" data-fc-st="review" class="flex-1 py-1 rounded-lg border cursor-pointer ${st==='review'?'bg-[var(--warning)] text-[var(--primary-foreground)] border-[var(--warning)] font-bold':'border-[var(--border)]'}">🔁 Review</button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+    document.getElementById('fc-grid').addEventListener('click', e => {
+      const sb = e.target.closest('[data-fc-st]');
+      if (sb) {
+        const i = sb.dataset.fcIdx, st = sb.dataset.fcSt;
+        if (state.fcProg[i] === st) delete state.fcProg[i]; else state.fcProg[i] = st;
+        safeSave('pebc2026_fc_v1', state.fcProg);
+        renderCards();
+        return;
+      }
+      const rb = e.target.closest('[data-fc-reveal]');
+      if (rb) rb.classList.toggle('revealed');
+    });
+    document.getElementById('fc-search').addEventListener('input', e => { state.fcSearch = e.target.value; renderCards(); });
+    document.getElementById('fc-hide-btn').addEventListener('click', e => {
+      state.fcHide = !state.fcHide;
+      e.target.textContent = state.fcHide ? '👁️ إظهار كل الإجابات' : '👁️ إخفاء الإجابات (تذكّر نشط)';
+      renderCards();
+    });
+    document.getElementById('fc-reset-btn').addEventListener('click', () => { state.fcProg = {}; safeSave('pebc2026_fc_v1', {}); renderCards(); });
+    document.querySelectorAll('.fc-tier-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.fcTier = btn.dataset.fctier;
+        document.querySelectorAll('.fc-tier-chip').forEach(b => { b.classList.toggle('active', b === btn); b.classList.toggle('bg-[var(--background)]', b !== btn); });
+        renderCards();
+      });
+    });
+    document.querySelectorAll('.fc-stat-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.fcStat = state.fcStat === 'REVIEW' ? null : 'REVIEW';
+        btn.classList.toggle('active', state.fcStat === 'REVIEW');
+        btn.classList.toggle('bg-[var(--background)]', state.fcStat !== 'REVIEW');
+        renderCards();
+      });
+    });
+
+    // ---------- COMPARE & GLOSSARY ----------
+    function renderCompare() {
+      document.getElementById('old-vs-2026-body').innerHTML = OLD_VS_2026.map(([t,o,n,ar]) => `
+        <tr>
+          <td class="py-2.5 pr-3 font-semibold en-block align-top">${t}</td>
+          <td class="py-2.5 pr-3 text-[var(--error)] en-block align-top">${o}</td>
+          <td class="py-2.5 align-top space-y-1">
+            <div class="text-[var(--success)] font-medium en-block">${n}</div>
+            <div class="text-[var(--muted-foreground)] ar-block border-t border-[var(--border)] pt-1">${isoLTR(ar)}</div>
+          </td>
+        </tr>
+      `).join('');
+      renderAbbrs();
+    }
+    function renderAbbrs() {
+      const s = state.abbrSearch.trim().toLowerCase();
+      const rows = ABBRS.filter(a => !s || (a[0]+' '+a[1]+' '+a[2]).toLowerCase().includes(s));
+      document.getElementById('abbr-grid').innerHTML = rows.map(([k,en,ar]) => `
+        <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] overflow-hidden">
+          <div class="p-2.5 en-block">
+            <div class="font-mono font-bold text-[var(--primary)]">${k}</div>
+            <div class="text-[var(--muted-foreground)]">${en}</div>
+          </div>
+          <div class="px-2.5 py-1.5 border-t border-[var(--border)] bg-[var(--card)] ar-block font-medium">${isoLTR(ar)}</div>
+        </div>
+      `).join('');
+    }
+    document.getElementById('abbr-search').addEventListener('input', e => { state.abbrSearch = e.target.value; renderAbbrs(); });
+
+    // ---------- TOOLS: TIMER & CALCULATORS ----------
+    function drawTimer() {
+      const m = String(Math.floor(state.timerSec / 60)).padStart(2, '0');
+      const s = String(state.timerSec % 60).padStart(2, '0');
+      document.getElementById('timer-display').textContent = `${m}:${s}`;
+    }
+    document.getElementById('timer-start-btn').addEventListener('click', e => {
+      if (state.timerInt) { clearInterval(state.timerInt); state.timerInt = null; e.target.textContent = '▶ Resume'; return; }
+      e.target.textContent = '⏸ Pause';
+      state.timerInt = setInterval(() => {
+        if (state.timerSec > 0) { state.timerSec--; drawTimer(); }
+        else { clearInterval(state.timerInt); state.timerInt = null; e.target.textContent = 'Done!'; }
+      }, 1000);
+    });
+    document.getElementById('timer-reset25-btn').addEventListener('click', () => {
+      if (state.timerInt) { clearInterval(state.timerInt); state.timerInt = null; }
+      state.timerSec = 1500; drawTimer(); document.getElementById('timer-start-btn').textContent = '▶ Start';
+    });
+    document.getElementById('timer-break5-btn').addEventListener('click', () => {
+      if (state.timerInt) { clearInterval(state.timerInt); state.timerInt = null; }
+      state.timerSec = 300; drawTimer(); document.getElementById('timer-start-btn').textContent = '▶ Start';
+    });
+
+    function calcCG() {
+      const a = +document.getElementById('cg-age').value || 0;
+      const w = +document.getElementById('cg-wt').value || 0;
+      const s = +document.getElementById('cg-scr').value || 1;
+      const f = document.getElementById('cg-sex').value === 'F' ? 1.04 : 1.23;
+      document.getElementById('cg-out').textContent = (((140 - a) * w * f) / s).toFixed(1);
+    }
+    ['cg-age','cg-wt','cg-scr','cg-sex'].forEach(id => document.getElementById(id).addEventListener(id==='cg-sex'?'change':'input', calcCG));
+
+    function calcIV() {
+      const r = +document.getElementById('iv-rate').value || 0;
+      const mg = +document.getElementById('iv-mg').value || 0;
+      const v = +document.getElementById('iv-vol').value || 1;
+      const mgh = r * 60;
+      const conc = mg / v;
+      document.getElementById('iv-mgh').textContent = mgh.toFixed(1);
+      document.getElementById('iv-conc').textContent = conc.toFixed(2);
+      document.getElementById('iv-out').textContent = conc ? (mgh / conc).toFixed(1) : '0';
+    }
+    ['iv-rate','iv-mg','iv-vol'].forEach(id => document.getElementById(id).addEventListener('input', calcIV));
+
+    function calcEBM() {
+      const cer = (+document.getElementById('ebm-cer').value || 0) / 100;
+      const eer = (+document.getElementById('ebm-eer').value || 0) / 100;
+      const arr = cer - eer;
+      const rrr = cer > 0 ? (arr / cer) * 100 : 0;
+      document.getElementById('ebm-arr').textContent = (arr * 100).toFixed(1) + '%';
+      document.getElementById('ebm-rrr').textContent = rrr.toFixed(1) + '%';
+      document.getElementById('ebm-nnt').textContent = arr > 0 ? Math.ceil(1 / arr) : '—';
+    }
+    ['ebm-cer','ebm-eer'].forEach(id => document.getElementById(id).addEventListener('input', calcEBM));
+
+    // ---------- BOOT ----------
+    renderHome();
+    renderModules();
+    renderQuiz();
+    renderCards();
+    renderCompare();
+    drawTimer();
+    calcCG();
+    calcIV();
+    calcEBM();
+  </script>
+</body>
+</html>

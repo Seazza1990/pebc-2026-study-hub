@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="manifest" href="./manifest.json" />
+<meta name="theme-color" content="#145da0" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="PEBC 2026" />
+<link rel="apple-touch-icon" href="./icon-180.png" />
+<title>PEBC 2026 Pocket App — Lab Tables, Rules, Exceptions &amp; 6-Step Filter</title>
+<style>
+  :root {
+    --bg: #f4f7fb; --card: #ffffff; --surface: #ecf1f7; --fg: #132238;
+    --muted: #50637b; --border: #d2deeb; --pri: #145da0; --pri-fg: #ffffff;
+    --ok: #147a4f; --ok-bg: #e7f6ee; --warn: #9c5b00; --warn-bg: #fff5e0;
+    --err: #b42318; --err-bg: #feeceb; --shadow: 0 2px 10px rgba(19,34,56,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1621; --card: #152130; --surface: #1d2d40; --fg: #e8eef6;
+      --muted: #9eb1c8; --border: #2c4159; --pri: #4ea1f3; --pri-fg: #0a1522;
+      --ok: #45d191; --ok-bg: rgba(69,209,145,.14); --warn: #f5b951; --warn-bg: rgba(245,185,81,.14);
+      --err: #ff7b72; --err-bg: rgba(255,123,114,.14); --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Tahoma, sans-serif;
+    background: var(--bg); color: var(--fg); line-height: 1.58;
+    padding-bottom: calc(74px + env(safe-area-inset-bottom));
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 14px 13px 20px; }
+  .hidden { display: none !important; }
+  .en { direction: ltr; unicode-bidi: isolate; text-align: left; }
+  .ar { direction: rtl; unicode-bidi: isolate; text-align: right; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 15px; box-shadow: var(--shadow); margin-bottom: 12px; }
+  h1 { margin: 4px 0; font-size: clamp(18px, 3vw, 24px); }
+  h2 { margin: 0 0 6px; font-size: 17px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 4px; }
+  .badge { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); }
+  .badge.pri { background: var(--pri); color: var(--pri-fg); border-color: var(--pri); }
+  .badge.ok { background: var(--ok-bg); color: var(--ok); border-color: var(--ok); }
+  .badge.warn { background: var(--warn-bg); color: var(--warn); border-color: var(--warn); }
+  .badge.err { background: var(--err-bg); color: var(--err); border-color: var(--err); }
+  .sub { font-size: 12.8px; color: var(--muted); margin: 0; }
+  .chip-row { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px; }
+  .chip { border: 1px solid var(--border); background: var(--card); color: var(--fg); border-radius: 999px; padding: 7px 12px; font-size: 12px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+  .chip.active { background: var(--pri); color: var(--pri-fg); border-color: var(--pri); }
+  .search { width: 100%; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--fg); font-size: 13px; margin-bottom: 10px; }
+  /* Explicit separated EN/AR row cards for Lab Tables */
+  .lrow { border: 1px solid var(--border); border-radius: 14px; overflow: hidden; margin-bottom: 10px; }
+  .lrow-hdr { padding: 8px 13px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid var(--border); }
+  .lrow.ok .lrow-hdr { background: var(--ok-bg); color: var(--ok); }
+  .lrow.warn .lrow-hdr { background: var(--warn-bg); color: var(--warn); }
+  .lrow.err .lrow-hdr { background: var(--err-bg); color: var(--err); }
+  .lrow-en { padding: 10px 13px; font-size: 13.5px; background: var(--card); }
+  .lrow-ar { padding: 10px 13px; font-size: 13.5px; background: var(--surface); border-top: 1px solid var(--border); }
+  .lbl { font-size: 10.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; opacity: .75; display: block; margin-bottom: 2px; }
+  /* Rules + Exceptions card */
+  .rcard { background: var(--card); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; margin-bottom: 12px; box-shadow: var(--shadow); }
+  .rcard-hdr { padding: 11px 14px; background: var(--surface); border-bottom: 1px solid var(--border); }
+  .rcard-body { padding: 11px 14px; display: flex; flex-direction: column; gap: 8px; }
+  .exc-box { background: var(--ok-bg); border-left: 4px solid var(--ok); padding: 9px 11px; border-radius: 8px; font-size: 13px; }
+  .ar-box { background: var(--surface); border-right: 4px solid var(--pri); padding: 10px 12px; border-radius: 8px; font-size: 13.5px; line-height: 1.7; }
+  /* Filter step */
+  .fstep { display: flex; gap: 12px; align-items: flex-start; padding: 11px 13px; border: 1px solid var(--border); border-radius: 13px; background: var(--card); margin-bottom: 8px; cursor: pointer; }
+  .fstep.checked { border-color: var(--ok); background: var(--ok-bg); }
+  .fnum { width: 30px; height: 30px; border-radius: 999px; background: var(--pri); color: var(--pri-fg); display: flex; align-items: center; justify-content: center; font-weight: 800; flex-shrink: 0; font-size: 14px; }
+  .fstep.checked .fnum { background: var(--ok); color: #fff; }
+  /* App Launcher grid */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+  .tile { display: flex; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--card); text-decoration: none; color: var(--fg); box-shadow: var(--shadow); }
+  .tile-ic { font-size: 28px; width: 48px; height: 48px; border-radius: 12px; background: var(--surface); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  /* Fixed bottom mobile app bar! */
+  nav.bottom-bar {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+    background: var(--card); border-top: 1px solid var(--border);
+    display: flex; justify-content: space-around; align-items: center;
+    padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+    box-shadow: 0 -2px 12px rgba(0,0,0,.06);
+  }
+  .bnav {
+    flex: 1; background: none; border: none; color: var(--muted);
+    font-size: 11px; font-weight: 700; cursor: pointer;
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    padding: 4px 2px; border-radius: 10px;
+  }
+  .bnav .bi { font-size: 20px; line-height: 1.1; }
+  .bnav.active { color: var(--pri); background: var(--surface); }
+  .btn { padding: 8px 13px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--fg); font-size: 12.5px; font-weight: 700; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="card">
+    <div class="badges">
+      <span class="badge pri">PEBC 2026 Pocket App</span>
+      <span class="badge ok">100% Canadian SI</span>
+      <span class="badge">EN فوق صافي · عربي منفصل تحت</span>
+    </div>
+    <h1 class="en">Lab Tables, Multi-Disease Rules &amp; Exceptions</h1>
+    <p class="sub ar">كل جداول التحاليل مرتبة بجمل كاملة واضحة (بدون اختصارات تلخبطك)، ومعاها القواعد والاستثناءات للأمراض المتداخلة، وفلتر الـ 6 خطوات لأي حالة طويلة!</p>
+  </header>
+
+  <!-- TAB 1: ORDERED LAB TABLES -->
+  <section id="tab-labs" class="panel">
+    <div id="lab-chips" class="chip-row"></div>
+    <div id="lab-content"></div>
+  </section>
+
+  <!-- TAB 2: RULES & EXCEPTIONS -->
+  <section id="tab-rules" class="panel hidden">
+    <input id="r-search" class="search" type="text" placeholder="Search rule or exception (e.g., NSAID, 30%, warfarin, pregnancy, asthma, clopidogrel)..." />
+    <div id="r-chips" class="chip-row"></div>
+    <div id="r-content"></div>
+  </section>
+
+  <!-- TAB 3: 6-STEP FILTER -->
+  <section id="tab-filter" class="panel hidden">
+    <div class="card">
+      <div class="en" style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+        <h2 style="margin:0;">6-Step Patient Filter Checklist</h2>
+        <button type="button" id="f-reset" class="btn">Reset Checks</button>
+      </div>
+      <div class="ar" style="font-size:13px;color:var(--muted);margin-bottom:10px;">
+        اضغط على كل خطوة وأنت بتقرأ أي سؤال حالة طويلة في الامتحان — بالطريقة دي تقدر تحل أي تركيبة أمراض من غير ما تحفظ آلاف السيناريوهات!
+      </div>
+      <div id="f-list"></div>
+    </div>
+    <div class="rcard">
+      <div class="rcard-hdr en"><strong>Worked Example: HTN + Diabetes + Albuminuria + Knee Pain</strong></div>
+      <div class="rcard-body">
+        <div class="en" style="font-size:13.2px;">
+          <span class="lbl">English Decision</span>
+          Keep the ACE inhibitor or ARB and SGLT2 inhibitor for blood pressure and kidney protection. Avoid oral ibuprofen or naproxen because the triple combination of an ACE inhibitor, a diuretic, and an NSAID causes acute kidney injury and high potassium. Recommend acetaminophen or topical diclofenac gel instead.
+        </div>
+        <div class="ar-box ar">
+          <span class="lbl">الشرح بالعربي</span>
+          كمّل مثبط ACE أو ARB مع SGLT2i عشان نحمي الكلى ونضبط الضغط. ابعد عن البروفين أو النابروكسين بالفم لأن اجتماعهم مع دواء الضغط ومدر البول بيعمل فشل كلوي حاد وارتفاع بوتاسيوم. واختار باراسيتامول أو جيل ديكلوفيناك موضعي للركبة.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: ALL APPS LAUNCHER -->
+  <section id="tab-apps" class="panel hidden">
+    <div class="grid">
+      <a class="tile" href="./deep_explorer.html"><div class="tile-ic">📚</div><div class="en"><strong>Deep Rule Explorer</strong><div class="sub">1,820 rules · 13 books</div></div></a>
+      <a class="tile" href="./big_pillars.html"><div class="tile-ic">🌳</div><div class="en"><strong>12 Big-Pillar Lessons</strong><div class="sub">Decision trees · Drug families</div></div></a>
+      <a class="tile" href="./mock_exam.html"><div class="tile-ic">🎯</div><div class="en"><strong>Mock Exam #1 (70 Qs)</strong><div class="sub">Right &amp; wrong explanations</div></div></a>
+      <a class="tile" href="./labs_combos.html"><div class="tile-ic">⚡</div><div class="en"><strong>Lab Simulator &amp; Timer</strong><div class="sub">20-min sprint &amp; mistakes log</div></div></a>
+      <a class="tile" href="./master_app.html"><div class="tile-ic">💊</div><div class="en"><strong>Master Quick App</strong><div class="sub">Fast flashcards &amp; 2026 updates</div></div></a>
+    </div>
+    <div class="card ar" style="margin-top:12px;font-size:13px;line-height:1.75;">
+      <strong>إزاي تخليه أيقونة حقيقية بره على شاشة الآيفون (Home Screen)؟</strong><br />
+      ملف HTML لوحده جوه Google Drive أو الدردشة مش بيتضاف مباشرة على شاشة الآيفون لأن Safari بيحتاج رابط <strong>https</strong>.<br />
+      1) فك ضغط ملف <strong>PEBC_2026_iPhone_PWA.zip</strong>.<br />
+      2) اسحب الفولدر جوه موقع <strong>app.netlify.com/drop</strong> (مجاني وبدون برمجة) عشان تاخد رابط آمن في 10 ثواني.<br />
+      3) افتح الرابط في <strong>Safari على الآيفون</strong> ← اضغط <strong>Share</strong> ← اختار <strong>Add to Home Screen</strong>.<br />
+      هينزل عندك أيقونة <strong>PEBC 2026</strong> تفتح كل التطبيقات الـ 6 دي <strong>بدون إنترنت (Offline)</strong>!
+    </div>
+  </section>
+</div>
+
+<nav class="bottom-bar" role="tablist">
+  <button type="button" class="bnav active" data-tab="labs"><span class="bi">🧪</span><span>Labs</span></button>
+  <button type="button" class="bnav" data-tab="rules"><span class="bi">🛡️</span><span>Rules</span></button>
+  <button type="button" class="bnav" data-tab="filter"><span class="bi">🧠</span><span>Filter</span></button>
+  <button type="button" class="bnav" data-tab="apps"><span class="bi">🏠</span><span>Apps</span></button>
+</nav>
+
+<script>
+const DATA = {"labs": [{"id": "k", "cat": "Electrolytes", "title_en": "Potassium (K⁺)", "title_ar": "البوتاسيوم", "normal_en": "Normal range: 3.5 to 5.0 mmol/L", "rows": [["Below 3.0 mmol/L", "err", "Severe Low Potassium", "Send the patient to the emergency department for intravenous potassium chloride. Do not exceed 10 mEq per hour through a peripheral vein. Check and correct low magnesium first, because potassium will not stay normal while magnesium is low. Hold digoxin if toxicity is suspected.", "نقص بوتاسيوم شديد جدًا. حوّل المريض للطوارئ عشان ياخد بوتاسيوم في الوريد. أقصى سرعة في الوريد الطرفي هي 10 مليمكافئ في الساعة. لازم تفحص وتصلح المغنيسيوم الأول، لأن البوتاسيوم مش هيتظبط لو المغنيسيوم ناقص."], ["3.0 to 3.4 mmol/L", "warn", "Mild Low Potassium", "Give oral potassium chloride tablets or liquid with food and a full glass of water. Review causes such as furosemide, thiazide diuretics, diarrhea, or high-dose inhaled beta-agonists. Consider adding an ACE inhibitor, an ARB, or a potassium-sparing diuretic if ongoing loss continues.", "نقص بوتاسيوم بسيط. ادي بوتاسيوم بالفم مع الأكل وكوباية مية كاملة. دور على السبب زي لازكس أو ثيازيد أو الإسهال، وفكّر تضيف مثبط ACE أو ARB لو النقص متكرر."], ["3.5 to 5.0 mmol/L", "ok", "Normal Potassium", "This range is safe for routine heart and blood pressure therapy. You may safely start spironolactone or eplerenone when potassium is below 5.0 mmol/L.", "المستوى طبيعي وآمن تمامًا لكل أدوية القلب والضغط. ومسموح تبدأ سبيرونولاكتون أو إبليرينون طالما البوتاسيوم أقل من 5."], ["5.1 to 5.5 mmol/L", "warn", "Mild High Potassium", "Stop potassium supplements. Stop potassium-based salt substitutes. Stop NSAIDs such as ibuprofen or naproxen. Do not start spironolactone or eplerenone at this level. Repeat blood work in one to two weeks.", "ارتفاع بسيط في البوتاسيوم. وقّف مكملات البوتاسيوم. وقّف بدائل الملح اللي فيها بوتاسيوم. وقّف المسكنات زي بروفين أو نابروكسين. ومتبدأش سبيرونولاكتون أو إبليرينون عند الرقم ده. وعيد التحليل بعد أسبوع إلى أسبوعين."], ["5.6 to 6.0 mmol/L", "err", "Moderate High Potassium", "Temporarily hold the ACE inhibitor. Temporarily hold the ARB or ARNI (Entresto). Temporarily hold spironolactone or eplerenone. Temporarily hold trimethoprim-sulfamethoxazole if the patient is taking it. Obtain an ECG and repeat potassium and serum creatinine promptly.", "ارتفاع متوسط خطير. وقّف مؤقتًا مثبط ACE. وقّف مؤقتًا الـ ARB أو إنتريستو. وقّف مؤقتًا سبيرونولاكتون أو إبليرينون. وقّف باكتريم لو المريض بياخده. واعمل رسم قلب وعيد تحليل البوتاسيوم والكرياتينين فورًا."], ["Above 6.0 or ECG changes", "err", "Emergency High Potassium", "Send immediately to emergency care and follow three steps in order. First, give intravenous calcium gluconate to protect the heart muscle (it does not lower potassium). Second, give intravenous regular insulin with dextrose, and consider nebulized salbutamol, to move potassium inside the cells. Third, remove potassium from the body using a loop diuretic, sodium zirconium cyclosilicate, or dialysis.", "طوارئ قاتلة لازم تتحول فورًا واتبع ثلاث خطوات بالترتيب. أولًا، ادي كالسيوم جلوكونات في الوريد لحماية عضلة القلب (هو مش بينزل البوتاسيوم، بيحمي القلب بس). ثانيًا، ادي إنسولين عادي مع جلوكوز في الوريد مع بخار سالبوتامول عشان البوتاسيوم يدخل جوه الخلايا. ثالثًا، خرّج البوتاسيوم بره الجسم عن طريق مدر للبول أو غسيل كلوي أو مخفض بوتاسيوم حديث."]]}, {"id": "inr", "cat": "Clotting", "title_en": "INR & Warfarin Bleeding", "title_ar": "السيولة والوارفارين", "normal_en": "Target: 2.0 to 3.0 (Mitral mechanical valve: 2.5 to 3.5)", "rows": [["Below 2.0 (no clot symptoms)", "warn", "Too Low", "Ask about missed warfarin doses first. Ask about a sudden increase in green leafy vegetables rich in vitamin K. Review enzyme inducers such as rifampin, carbamazepine, or St. John's wort. Increase the total weekly warfarin dose by 5 to 20 percent.", "السيولة أقل من المطلوب. اسأل المريض الأول هل نسي جرعات. اسأل هل أكل خضروات ورقية خضراء كتير فجأة. راجع الأدوية اللي بتكسر الوارفارين زي ريفامبين وكاربامازيبين. وزوّد الجرعة الأسبوعية من 5 إلى 20 في المية."], ["2.0 to 3.0 (or 2.5 to 3.5 mitral)", "ok", "On Target", "Continue the current warfarin dose unchanged. Maintain a consistent intake of vitamin K foods every week rather than avoiding vegetables completely.", "السيولة ممتازة ومظبوطة. كمّل نفس الجرعة زي ما هي. وانصح المريض يثبت كمية الخضروات الأسبوعية وميمنعهاش تمامًا."], ["3.1 to 4.5 (no bleeding)", "warn", "Slightly High", "Skip one dose of warfarin or lower the weekly dose slightly. Do not give vitamin K. Recheck INR sooner than usual.", "السيولة عالية شوية بدون نزيف. فوّت جرعة واحدة أو قلّل الجرعة الأسبوعية شوية. متديش فيتامين K خالص. وعيد تحليل السيولة بدري."], ["4.5 to 10.0 (no bleeding)", "warn", "High (No Bleeding)", "Hold one to two doses of warfarin. Per Thrombosis Canada, do not give vitamin K routinely when there is no bleeding. Consider oral vitamin K 1 to 2.5 mg only if the patient has a high risk of bleeding. Recheck INR in 24 to 48 hours.", "السيولة عالية من غير نزيف. وقّف الوارفارين جرعة أو جرعتين. حسب الإرشادات الكندية متديش فيتامين K بشكل روتيني طالما مفيش نزيف. ممكن بس جرعة صغيرة بالفم من 1 إلى 2.5 مجم لو المريض عرضه عالية للنزيف. وعيد التحليل بعد يوم أو يومين."], ["Above 10.0 (no bleeding)", "err", "Very High (No Bleeding)", "Hold warfarin immediately. Give oral vitamin K 2 to 5 mg. Never give vitamin K into the muscle or under the skin because absorption is unpredictable and causes bleeding lumps. Check INR daily until safe.", "السيولة فوق 10 بدون نزيف. وقّف الوارفارين فورًا. ادي فيتامين K بالفم من 2 إلى 5 مجم. وممنوع تمامًا حقنه في العضل أو تحت الجلد لأن امتصاصه مش منتظم وبيعمل تجمعات دموية. وتابع التحليل يوميًا."], ["ANY INR with Major Bleeding", "err", "Emergency Bleed", "Stop warfarin immediately. Give four-factor prothrombin complex concentrate (4F-PCC) for immediate reversal. Also give slow intravenous vitamin K 10 mg over 30 minutes for sustained reversal.", "طوارئ نزيف خطير مع أي رقم للسيولة. وقّف الوارفارين فورًا. ادي مركّز عوامل التجلط الرباعي في الوريد عشان يوقف النزيف فورًا. وادي معاه فيتامين K وريدي 10 مجم ببطء على نص ساعة عشان المفعول يستمر."]]}, {"id": "crcl", "cat": "Kidneys", "title_en": "Creatinine Clearance / eGFR", "title_ar": "تصفية الكرياتينين ووظيفة الكلى", "normal_en": "Normal: 90 mL/min or higher (Check CKD-EPI 2021 or Cockcroft-Gault in SI units)", "rows": [["45 to 59 mL/min", "ok", "Stage 3a", "Adjust levofloxacin when clearance falls below 50 mL/min. For atrial fibrillation, reduce rivaroxaban to 15 mg once daily with food when clearance is 15 to 49 mL/min. Full-dose metformin up to 2,000 mg daily is still acceptable.", "ضعف بسيط في الكلى. عدّل جرعة ليفوفلوكساسين لو التصفية أقل من 50. وفي الرجفان الأذيني نزّل ريفاروكسابان لـ 15 مجم مرة يوميًا مع الأكل لو التصفية بين 15 و49. وميتفورمين لسه مسموح كامل لحد 2000 مجم يوميًا."], ["30 to 44 mL/min", "warn", "Stage 3b", "Limit metformin to a maximum of 1,000 mg per day. Nitrofurantoin may still be used for simple bladder infection down to 30 mL/min. You may start an SGLT2 inhibitor for kidney and heart protection. Adjust gabapentin, pregabalin, and trimethoprim-sulfamethoxazole.", "ضعف متوسط في الكلى. أقصى جرعة للميتفورمين هي 1000 مجم يوميًا. نيتروفيورانتوين لسه مسموح لعدوى المثانة البسيطة لحد رقم 30. وتقدر تبدأ SGLT2i لحماية الكلى والقلب. وعدّل جرعة جابابنتين وبريجابالين وباكتريم."], ["20 to 29 mL/min", "err", "Stage 4 (Below 30 Trap!)", "Stop metformin. Stop nitrofurantoin. Stop dabigatran. Stop silodosin. Stop Pico-Salax bowel prep. Switch classic hydrochlorothiazide to furosemide because thiazides lose effect below 30. Reduce colchicine to 0.3 mg once daily and space enoxaparin to once daily. You may still start an SGLT2 inhibitor or use tinzaparin down to 20 mL/min.", "أهم رقم في الامتحان وهو أقل من 30. وقّف ميتفورمين. وقّف نيتروفيورانتوين. وقّف دابيجاتران. وقّف سيلودوسين. وقّف بيكو سالاكس للمنظار. حوّل من هيدروكلوروثيازيد إلى لازكس. قلّل كولشيسين وإينوكسابارين لمرة يوميًا. لكن لسه مسموح تبدأ SGLT2i أو تستخدم تنزابارين لحد رقم 20."], ["Below 15 or Dialysis", "err", "Stage 5 / End-Stage", "Do not start a new SGLT2 inhibitor (if the patient was already taking it, continue until dialysis starts). Avoid rivaroxaban and edoxaban. Avoid NSAIDs. Avoid magnesium or phosphate laxatives. Avoid glyburide and meperidine.", "فشل كلوي متقدم أو غسيل. متبدأش SGLT2i جديد (لو المريض كان بياخده بالفعل يقدر يكمّله لحد الغسيل). ابعد عن ريفاروكسابان وإيدوكسابان. ابعد عن المسكنات NSAIDs. ابعد عن ملينات المغنيسيوم والفوسفات. ابعد عن جلايبورايد وميبيريدين."]]}, {"id": "scr", "cat": "Kidneys", "title_en": "Serum Creatinine Rise After ACEi / ARB / ARNI", "title_ar": "ارتفاع الكرياتينين بعد أدوية الضغط الكلوية", "normal_en": "Check serum creatinine and potassium 1 to 2 weeks after starting or increasing dose", "rows": [["Rise of 30% or less", "ok", "Expected & Protective", "Continue the ACE inhibitor, ARB, or ARNI. A small rise up to 30 percent is expected from relaxing the outgoing kidney vessel and actually predicts long-term kidney protection. Recheck labs if needed.", "كمّل الدواء طبيعي جدًا. ارتفاع الكرياتينين لحد 30 في المية بعد بدء راميبريل أو فالسارتان أو إنتريستو ده متوقع ومفيد وبيحمي الكلى على المدى الطويل."], ["Rise above 30%", "err", "Too High — Investigate!", "Hold or reduce the ACE inhibitor, ARB, or ARNI. Check for dehydration, vomiting, diarrhea, or excess diuretic use. Stop any NSAID immediately. Rule out bilateral renal artery stenosis.", "وقّف أو قلّل الدواء مؤقتًا. دور على سبب واضح زي الجفاف أو الترجيع أو الإسهال أو زيادة جرعة مدر البول. وقّف أي مسكن NSAID فورًا. واستبعد ضيق شرياني الكلى."]]}, {"id": "ca", "cat": "Electrolytes", "title_en": "Calcium (Albumin-Corrected)", "title_ar": "الكالسيوم المصحح بالألبومين", "normal_en": "Normal: 2.15 to 2.55 mmol/L · Formula: Measured Ca + 0.02 × (40 − Albumin g/L)", "rows": [["Below 2.15 or symptoms", "err", "Low Calcium", "Watch for muscle spasms, tingling around the mouth, Chvostek or Trousseau signs, and prolonged QT interval. For acute symptomatic cases, give intravenous calcium gluconate (safer in peripheral veins than calcium chloride). Check and correct low magnesium too.", "نقص كالسيوم. بيظهر بتنميل حول الفم وتشنجات وتطاول QT. في الحالات الحادة ادي كالسيوم جلوكونات في الوريد لأنه أأمن في الأوردة الطرفية. وصلّح المغنيسيوم لو ناقص."], ["2.56 to 3.0 mmol/L", "warn", "Mild High Calcium", "Stop calcium supplements. Stop vitamin D supplements. Stop thiazide diuretics. Review lithium use. Encourage hydration and investigate parathyroid hormone or malignancy.", "ارتفاع بسيط في الكالسيوم. وقّف مكملات الكالسيوم. وقّف فيتامين D. وقّف مدرات الثيازيد. راجع الليثيوم. وزوّد شرب السوائل وابحث عن السبب."], ["Above 3.0 or symptoms", "err", "Severe High Calcium", "Give intravenous normal saline first to rehydrate the patient. Next, give intravenous zoledronic acid or pamidronate (add calcitonin if you need a fast temporary drop). Give furosemide only after the patient is well hydrated.", "ارتفاع شديد وخطير في الكالسيوم. أولًا ادي محاليل ملح في الوريد عشان ترطّب المريض. ثانيًا ادي زوليدرونيك أو باميدرونات (أو كالسيتونين لنزول سريع مؤقت). ثالثًا ادي لازكس فقط بعد ما المريض ياخد سوائل كفاية."]]}, {"id": "na", "cat": "Electrolytes", "title_en": "Sodium (Na⁺)", "title_ar": "الصوديوم", "normal_en": "Normal: 135 to 145 mmol/L", "rows": [["Below 120 or seizures/coma", "err", "Severe Low Sodium", "Send to emergency care for hypertonic 3 percent saline. Correct slowly at no more than 6 to 8 mmol/L per 24 hours. Correcting faster than 8 mmol/L risks permanent brain injury called osmotic demyelination syndrome.", "نقص صوديوم خطير مع تشنج أو غيبوبة. طوارئ بمحلول ملح مركز 3 في المية. ممنوع يتصلح أسرع من 6 إلى 8 مليمول في اليوم، لأن السرعة بتدمر غلاف الأعصاب في المخ."], ["120 to 134 mmol/L", "warn", "Mild to Moderate Low Sodium", "Review offending drugs including SSRIs, SNRIs, thiazide diuretics, carbamazepine, oxcarbazepine, desmopressin, and ciprofloxacin. Restrict fluids if SIADH is present.", "نقص صوديوم بسيط إلى متوسط. راجع الأدوية السببية زي مضادات الاكتئاب SSRIs والثيازيد وكاربامازيبين وديزموبريسين وسيبروفلوكساسين. وقلّل السوائل لو السبب SIADH."]]}, {"id": "spo2", "cat": "Vitals", "title_en": "Oxygen Target (SpO2)", "title_ar": "نسبة الأكسجين في الدم", "normal_en": "Three different exam targets — do NOT mix them up!", "rows": [["COPD Flare: 88 to 92%", "warn", "COPD Target", "Keep oxygen saturation strictly between 88 and 92 percent. Giving high oxygen above 94 percent suppresses respiratory drive and causes dangerous carbon dioxide buildup.", "في نوبة السدة الرئوية COPD الهدف من 88 إلى 92 في المية فقط. لو زودت الأكسجين زيادة بيتراكم ثاني أكسيد الكربون ويدخل المريض في غيبوبة."], ["Asthma Flare: 93 to 95%", "ok", "Asthma Target", "Adjust oxygen to maintain saturation between 93 and 95 percent during acute asthma attacks.", "في نوبة الربو الحادة الهدف من 93 إلى 95 في المية."], ["Acute Heart Attack: below 90%", "ok", "ACS / MI Rule", "Do not give routine oxygen if saturation is 90 percent or higher. Start oxygen only when saturation drops below 90 percent.", "في جلطة القلب متديش أكسجين بشكل روتيني طالما النسبة 90 أو أكتر. ادي أكسجين بس لو نزلت تحت 90 في المية."]]}, {"id": "bp", "cat": "Vitals", "title_en": "Blood Pressure & Heart Rate", "title_ar": "الضغط ومعدل النبض", "normal_en": "Hypertension Canada 2025 general target: SBP below 130 mmHg", "rows": [["140/90 or higher (office)", "warn", "Start Treatment", "Confirm with home or automated readings. Start lifestyle measures and one single-pill combination containing two blood pressure drugs at half-maximum dose.", "بداية علاج الضغط في كندا 2025. اتأكد بالقياس في البيت وابدأ نمط حياة صحي مع حبة واحدة تجمع دواءين بجرعة نصف القصوى."], ["160/100 or higher", "err", "Estrogen Ban", "Stop combined estrogen-containing birth control pills because of elevated stroke risk. Switch to progestin-only or non-hormonal contraception.", "ممنوع تمامًا حبوب منع الحمل اللي فيها إستروجين لأن خطر الجلطة عالي. بدّل لحبوب بروجستين فقط أو وسيلة غير هرمونية."], ["180/120 or higher (NO symptoms)", "warn", "Urgency (Not Emergency)", "Never give sublingual nifedipine or sublingual captopril because rapid drops can cause stroke. Restart or adjust oral medications and arrange follow-up in a few days.", "ضغط عالي جدًا بس مفيش أعراض خطيرة. ممنوع تمامًا كبسولات نيفيديبين أو كابتوبريل تحت اللسان. عدّل الأدوية بالفم وتابع خلال أيام."], ["180/120 or higher WITH symptoms", "err", "Emergency!", "Send to emergency immediately for chest pain, shortness of breath, headache, vision changes, or weakness. Use intravenous therapy in hospital and do not lower pressure more than 25 percent in the first hour.", "طوارئ حقيقية لو في ألم صدر أو ضيق نفس أو صداع شديد أو ضعف. حوّل للطوارئ فورًا لأدوية وريدية بدون ما تنزل الضغط أكتر من 25 في المية أول ساعة."], ["Heart rate below 50 to 60 bpm", "err", "Slow Heart Rate", "Hold the beta-blocker, diltiazem, verapamil, or digoxin if symptomatic or heart rate drops below 50 beats per minute. Do not start ivabradine unless resting sinus rate is 70 or higher.", "نبض بطيء جدًا. وقّف حاصر بيتا أو ديلتيازيم أو فيراباميل أو ديجوكسين لو في دوخة أو النبض أقل من 50."]]}, {"id": "dm", "cat": "Endocrine", "title_en": "Diabetes Labs & Glucose", "title_ar": "تحاليل السكر", "normal_en": "General target: A1C 7.0% or lower · Fasting 4.0 to 7.0 mmol/L", "rows": [["Glucose below 3.9 mmol/L", "err", "Hypoglycemia", "If the patient is awake and able to swallow safely, give 15 grams of fast-acting sugar and recheck in 15 minutes. If the patient is confused, drowsy, or unconscious, never put sugar in the mouth. Give glucagon injection or nasal glucagon instead.", "هبوط سكر. لو المريض فايق وبيبلع بأمان اديله 15 جرام سكر سريع وعيد القياس بعد ربع ساعة. لو دايخ أو مغمى عليه ممنوع تحط أي سكر في بقه وادي حقنة أو بخاخ جلوكاجون فورًا."], ["A1C 8.5% or higher / symptoms", "err", "Start Insulin Early", "If weight loss, severe thirst, ketones, or A1C at or above 8.5 percent are present, start insulin with or without metformin immediately. Check blood beta-hydroxybutyrate if diabetic ketoacidosis is suspected.", "لو السكر التراكمي 8.5 أو أكتر أو في أعراض شديدة وخسسان، ابدأ إنسولين فورًا مع أو بدون ميتفورمين. وافحص كيتونات الدم لو شاكك في حموضة الدم."], ["GDM 75 g OGTT (24–28 weeks)", "warn", "Pregnancy Cutoffs", "Diagnose gestational diabetes if fasting is 5.3 or higher, 1-hour is 10.6 or higher, or 2-hour is 9.0 or higher mmol/L. During treatment, aim for fasting below 5.3, 1-hour below 7.8, and 2-hour below 6.7 mmol/L.", "أرقام تشخيص سكر الحمل هي 5.3 صائم، أو 10.6 بعد ساعة، أو 9 بعد ساعتين. والأهداف وقت العلاج أقل من 5.3 صائم، وأقل من 7.8 بعد ساعة، وأقل من 6.7 بعد ساعتين."], ["Urine ACR 2.0 to 3.0 or higher", "warn", "Albumin in Urine", "Start an ACE inhibitor or an ARB to protect the kidney filters. Also add an SGLT2 inhibitor even if A1C is already controlled, provided eGFR is 20 mL/min or higher.", "وجود زلال في البول. لازم تبدأ مثبط ACE أو ARB لحماية الكلى، وتضيف SGLT2i حتى لو السكر التراكمي مظبوط طالما الكلى 20 أو أكتر."]]}, {"id": "tdm", "cat": "Drug Levels", "title_en": "Digoxin, Lithium & Vancomycin Levels", "title_ar": "مستوى الأدوية الحساسة في الدم", "normal_en": "Always measure trough right before the next dose at steady state (4 to 5 half-lives)", "rows": [["Digoxin above 1.2 ng/mL", "err", "Digoxin Toxicity", "Target for heart failure is 0.5 to 0.9 ng/mL (0.6 to 1.2 nmol/L). Watch for yellow-green halos, nausea, and irregular heartbeat. Low potassium, low magnesium, high calcium, amiodarone, verapamil, clarithromycin, and NSAIDs trigger toxicity. Antidote is DigiFab.", "هدف الديجوكسين في قصور القلب أقل من 1. علامات التسمم هالات صفراء وخضراء وغثيان واضطراب نبض. ونقص البوتاسيوم أو المغنيسيوم بيزوّد التسمم. الترياق هو DigiFab."], ["Lithium above 1.5 mmol/L", "err", "Lithium Toxicity", "Always draw lithium exactly 12 hours after the last dose (target 0.6 to 0.8 maintenance; 0.8 to 1.2 acute mania). Hold lithium and hydrate for vomiting, coarse tremor, or confusion. Above 2.5 requires emergency dialysis. Remember NSAIDs, ACE inhibitors, ARBs, and thiazides raise lithium.", "اسحب الليثيوم بعد 12 ساعة بالظبط من آخر جرعة. لو عدي 1.5 ومعاه رعشة خشنة أو ترجيع أو توهان، وقّف الليثيوم فورًا وادي سوائل. ولو فوق 2.5 محتاج غسيل كلوي. ومتنساش إن المسكنات وأدوية الضغط ACE/ARB والثيازيد بيرفعوا الليثيوم."], ["Vancomycin AUC/MIC", "ok", "400 to 600 mg·h/L", "Modern Canadian monitoring targets AUC divided by MIC of 400 to 600 instead of peak levels. Monitor serum creatinine closely. If flushing occurs during infusion, slow the infusion to at least 2 hours and give an antihistamine.", "المعيار الحديث لمتابعة فانكوميسين هو AUC/MIC من 400 لـ 600 مع متابعة الكرياتينين. ولو حصل احمرار وقت المحلول بطّئ التنقيط لساعتين وادي مضاد هيستامين."], ["Phenytoin 40 to 80 µmol/L", "warn", "Nonlinear Kinetics", "Never scale phenytoin doses linearly because small increases cause huge jumps in blood level. Correct the measured level when serum albumin is low. Never infuse faster than 50 mg per minute in adults.", "الفينيتوين مش خطي، يعني زيادة بسيطة في الجرعة بتعمل قفزة كبيرة في الدم. صحّح الرقم لو الألبومين قليل. وممنوع تحقنه أسرع من 50 مجم في الدقيقة."]]}, {"id": "cbc", "cat": "Blood & Organs", "title_en": "CBC, CK, ALT, Lipase & QTc", "title_ar": "صورة الدم والعضلات والكبد والبنكرياس", "normal_en": "Critical safety cutoffs that frequently appear in PEBC vignettes", "rows": [["Clozapine with Fever or Low ANC", "err", "No Bloodwork = No Drug", "Hold clozapine immediately if the patient develops fever or sore throat. Order an urgent blood count to rule out agranulocytosis. Also check for chest pain or fast heart rate during month one to rule out myocarditis.", "لو مريض كلوزابين جاله حرارة أو التهاب حلق، وقّف الدواء فورًا واطلب تحليل دم عاجل عشان نستبعد هبوط كرات الدم البيضاء. وراقب ألم الصدر والخفقان في أول شهر لاستبعاد التهاب عضلة القلب."], ["Platelets Drop 50% on Heparin", "err", "HIT (Days 5 to 10)", "Stop all heparin immediately, including catheter flushes. Calculate the 4T score. Start a non-heparin anticoagulant such as argatroban, fondaparinux, or apixaban. Do not start warfarin until platelets recover above 150.", "لو الصفائح نزلت النص بعد 5 إلى 10 أيام من الهيبارين فده HIT. وقّف كل أنواع الهيبارين فورًا حتى بتاع الغسيل. ابدأ بديل غير هيبارين، وممنوع تبدأ وارفارين غير لما الصفائح ترجع فوق 150."], ["Statin CK 5–10× or above 10×", "err", "Muscle Injury", "Do not check CK routinely without symptoms. If muscle pain occurs with CK 5 to 10 times normal, pause the statin for 2 to 4 weeks and retry a lower dose or alternative. Above 10 times normal or dark urine means stop immediately for rhabdomyolysis.", "مفيش تحليل عضلات روتيني من غير أعراض. لو في ألم عضلات وCK من 5 إلى 10 أضعاف الطبيعي، ارتاح من الستاتين أسبوعين إلى 4 وبعدها جرّب جرعة أقل. لو فوق 10 أضعاف أو بول غامق وقّف فورًا طوارئ."], ["Lipase 3× Normal or higher", "err", "Acute Pancreatitis", "Diagnose pancreatitis using lipase (never AST or ALT). Review drug triggers such as GLP-1 agonists, DPP-4 inhibitors, valproate, and azathioprine. Treat with lactated Ringer fluids and early oral or tube feeding within 48 hours.", "التهاب البنكرياس بيتشخص بالليبيز 3 أضعاف الطبيعي مش إنزيمات الكبد. راجع الأدوية المسببة زي GLP-1 وDPP-4 وفالبروات وأزاثيوبرين."], ["QTc above 500 ms (or +60 ms)", "err", "Arrhythmia Danger", "Stop the offending drug such as citalopram, domperidone, amiodarone, clarithromycin, fluoroquinolones, or haloperidol. Correct both potassium and magnesium immediately.", "لو QTc عدّى 500 مللي ثانية، وقّف الدواء المسبب فورًا وصلّح البوتاسيوم والمغنيسيوم مع بعض."]]}], "rules": [["1. Kidneys & Electrolytes", "Rule: Stop Oral NSAIDs in HTN, CKD, or Heart Failure", "Oral NSAIDs block prostaglandins, raise blood pressure, cause kidney injury, hold onto fluid, and raise potassium. Never combine an ACE inhibitor, a diuretic, and an NSAID (the Triple Whammy).", "Exception: Topical diclofenac gel has only about 6 percent systemic absorption, so it is a much safer choice for knee or hand osteoarthritis when oral NSAIDs must be avoided (acetaminophen is also safe).", "ممنوع المسكنات بالفم (بروفين، نابروكسين) مع الضغط أو الكلى أو قصور القلب، وخاصة لو المريض بياخد ACEi ومدر بول مع بعض (الثلاثية القاتلة للكلى). الاستثناء: جيل ديكلوفيناك الموضعي امتصاصه قليل جدًا فبيكون بديل أأمن للركبة أو الإيد مع الباراسيتامول."], ["1. Kidneys & Electrolytes", "Rule: Hold ACEi / ARB / ARNI When Kidney Function Worsens", "Hold these drugs if serum creatinine jumps sharply or potassium rises above 5.5 mmol/L.", "Exception: A creatinine rise of 30 percent or less right after starting therapy (with normal potassium) is EXPECTED and protects the kidneys long term. Do not stop the drug for a mild dip!", "لو الكرياتينين زاد بعد بدء راميبريل أو فالسارتان بنوقّفه، لكن الاستثناء الذهبي إن الزيادة لحد 30 في المية مع بوتاسيوم طبيعي متوقعة وصحية وبتحمي الكلى، فكمّل الدواء عادي."], ["1. Kidneys & Electrolytes", "Rule: Avoid Metformin, Nitrofurantoin & Dabigatran Below CrCl 30", "Below 30 mL/min, metformin risks lactic acidosis, nitrofurantoin fails to reach the urine, and dabigatran accumulates and causes bleeding.", "Exception: SGLT2 inhibitors (dapagliflozin, empagliflozin) and tinzaparin CAN still be started down to eGFR or CrCl 20 mL/min. Also metformin is safe between 30 and 44 at a maximum of 1,000 mg daily.", "تحت رقم 30 بنوقف ميتفورمين ونيتروفيورانتوين ودابيجاتران. الاستثناء المهم: SGLT2i وتنزابارين لسه مسموح تبدأهم لحد رقم 20، وميتفورمين بين 30 و44 مسموح بحد أقصى 1000 مجم يوميًا."], ["1. Kidneys & Electrolytes", "Rule: Stop Oral Drugs During Vomiting, Diarrhea & Dehydration", "Follow SADMANS on sick days: temporarily hold SGLT2 inhibitors, ACE inhibitors, diuretics, metformin, ARBs, NSAIDs, and sulfonylureas.", "Exception: Do not stop insulin completely in type 1 diabetes during illness (risk of ketoacidosis). Adjust doses using frequent glucose and ketone monitoring instead.", "في أيام القيء والإسهال والجفاف احفظ SADMANS ووقّفهم مؤقتًا. الاستثناء: مريض السكر النوع الأول ممنوع يوقف الإنسولين خالص وقت المرض عشان ميجيلوش حموضة الدم."], ["2. Heart, BP & Clots", "Rule: Never Mix Two Drugs That Block the Same RAAS Pathway", "Never combine an ACE inhibitor with an ARB, and never combine either with aliskiren, because of kidney injury and dangerously high potassium.", "Exception: Switching from an ACE inhibitor to Entresto requires waiting 36 hours after the last ACE inhibitor dose. Switching from an ARB to Entresto requires NO 36-hour washout.", "ممنوع تمامًا تجمع ACEi مع ARB. ولما تحوّل من ACEi لإنتريستو لازم تستنى 36 ساعة. الاستثناء: لو بتحوّل من ARB لإنتريستو مش محتاج تستنى 36 ساعة."], ["2. Heart, BP & Clots", "Rule: Avoid Calcium Channel Blockers in Heart Failure?", "Avoid non-dihydropyridine CCBs (diltiazem and verapamil) in HFrEF because they weaken heart pumping.", "Exception: Dihydropyridine CCBs such as amlodipine and felodipine are safe to add for blood pressure control in HFrEF (they do not reduce mortality, but they do not worsen heart failure). Avoid adding furosemide purely for amlodipine ankle swelling!", "ديلتيازيم وفيراباميل ممنوعين في قصور القلب لأنهم بيضعفوا الضخ. الاستثناء: أملوديبين وفيلوديبين آمنين للضغط مع قصور القلب، وتورم الكاحل منهم مش معناه مية زايدة فمتديش لازكس!"], ["2. Heart, BP & Clots", "Rule: Prefer DOACs Over Warfarin in Atrial Fibrillation & VTE", "Use apixaban, rivaroxaban, edoxaban, or dabigatran as first-line over warfarin when CHADS-65 is positive.", "Exception: Use strictly WARFARIN (never any DOAC!) in mechanical heart valves, moderate-to-severe mitral stenosis, pregnancy, and triple-positive antiphospholipid syndrome.", "الـ DOACs مفضلة عن الوارفارين في أغلب حالات الرجفان والجلطات. الاستثناء القاتل: في الصمام الميكانيكي وضيق الميترال الشديد والحمل، استخدم وارفارين فقط وممنوع أي DOAC."], ["2. Heart, BP & Clots", "Rule: Give ASA 81 mg Daily Only When Proven Benefit Exists", "Do NOT recommend daily ASA for routine primary prevention in healthy adults because bleeding risk outweighs benefit.", "Exception: ASA 81 mg daily IS mandatory in secondary prevention (prior heart attack, stent, ischemic stroke, peripheral artery disease) and acute coronary syndrome (load 160 to 325 mg chewed!).", "الأسبرين اليومي بطّل يتاخد للوقاية الأولية للأصحاء بسبب خطر النزيف. الاستثناء: أساسي جدًا بعد جلطة القلب أو الدعامة أو جلطة المخ أو ضيق الشرايين."], ["2. Heart, BP & Clots", "Rule: Avoid NSAIDs & High-Dose Oral Decongestants in High BP / CAD", "Oral pseudoephedrine and phenylephrine raise blood pressure and heart rate.", "Exception: Topical oxymetazoline spray for 3 to 5 days maximum or saline nasal spray is much safer for short-term congestion relief in controlled hypertension.", "أدوية الزكام بالفم بترفع الضغط والنبض. الاستثناء: بخاخ ملح أو أوكسيميتازولين موضعي بحد أقصى 3 إلى 5 أيام أأمن بكتير."], ["3. Pregnancy & Age", "Rule: Avoid Estrogen Contraceptives in High Stroke / Clot Risk", "Never give combined estrogen pills, patches, or rings to smokers aged 35 or older, women with migraine WITH aura, uncontrolled BP (160/100 or higher), or prior blood clots.", "Exception: Migraine WITHOUT aura (under age 35, non-smoker) may use combined contraception cautiously, OR use progestin-only methods (POP, LNG-IUD, copper IUD, DMPA) which are safe in all those cases.", "ممنوع الإستروجين مع التدخين فوق 35 سنة، أو الصداع النصفي مع هالة، أو ضغط 160/100، أو جلطة سابقة. الاستثناء: الصداع النصفي بدون هالة تحت 35 سنة بدون تدخين أقل خطرًا، وكمان وسائل البروجستين فقط آمنة دايمًا."], ["3. Pregnancy & Age", "Rule: Avoid Sulfonamides / Nitrofurantoin & ACEi in Pregnancy", "Stop ACE inhibitors, ARBs, statins, valproate, isotretinoin, acitretin, methotrexate, and oral fluconazole before or during pregnancy.", "Exception: Nitrofurantoin IS safe in first and second trimesters for bladder infection, and should only be avoided near delivery (36 to 38 weeks onward). PTU is used ONLY in the first trimester, then switch to methimazole.", "ممنوع أدوية الضغط ACE/ARB والستاتين وفالبروات وأيزوتريتينوين وفلوكونازول بالفم في الحمل. الاستثناء: نيتروفيورانتوين آمن في أول وتاني ثلث للحمل ويتجنب قرب الولادة فقط؛ وPTU أول 3 شهور بس وبعدين ميثيمازول."], ["3. Pregnancy & Age", "Rule: No Codeine or Tramadol in Children & Breastfeeding", "Strictly avoid codeine and tramadol in children under 12 years, anyone under 18 after tonsil surgery or for cough, and breastfeeding mothers because ultra-rapid CYP2D6 metabolism can cause fatal infant overdose.", "Exception: Acetaminophen and ibuprofen are safe first-line pain relievers during breastfeeding (avoid ibuprofen in infants under 6 months or dehydration).", "ممنوع كودايين وترامادول تحت 12 سنة أو بعد اللوز أو للكحة تحت 18 سنة أو مع الرضاعة. الاستثناء الآمن: باراسيتامول وآيبوبروفين في الرضاعة."], ["3. Pregnancy & Age", "Rule: Avoid ALL Benzodiazepines, Z-Drugs & Anticholinergics in Adults 65+", "Per Beers 2023, avoid all benzos, zopiclone, eszopiclone, diphenhydramine, gravol, and amitriptyline in older adults due to falls, fractures, and delirium.", "Exception: Use short-term lorazepam or oxazepam ONLY for specific emergencies like severe alcohol withdrawal or status epilepticus, never for routine sleep. First-line for insomnia is always CBT-I.", "لكبار السن فوق 65 سنة ممنوع كل المهدئات وأدوية الحساسية المنومة وأميتريبتيلين. الاستثناء الوحيد: طوارئ انسحاب الكحول أو التشنجات المستمرة، أما الأرق فعلاجه السلوكي CBT-I."], ["4. Allergies, Asthma & COPD", "Rule: Avoid Beta-Blockers in Asthma", "Avoid non-selective beta-blockers (propranolol, nadolol, and timolol eye drops!) because they trigger bronchospasm.", "Exception: Cardioselective beta-blockers (bisoprolol, metoprolol) MAY be used cautiously in COPD and well-controlled asthma when there is a strong heart indication (post-MI or heart failure).", "في الربو ممنوع حاصرات بيتا غير الانتقائية بما فيها قطرة تيمولول للعين. الاستثناء: حاصرات بيتا الانتقائية للقلب (بيزوبرولول وميتوبرولول) ممكن تتاخد بحذر في COPD أو الربو المستقر لو في قصور قلب أو جلطة سابقة."], ["4. Allergies, Asthma & COPD", "Rule: Avoid NSAIDs in Aspirin-Exacerbated Asthma (AERD)", "If a patient wheezes after ibuprofen or naproxen, avoid ALL COX-1 NSAIDs including mefenamic acid and ASA.", "Exception: Acetaminophen (normal doses) is generally safe in AERD, and selective COX-2 inhibitors (celecoxib) rarely cross-react.", "لو مريض ربو اتكتم من بروفين أو نابروكسين فابعد عن كل مسكنات NSAIDs التانية زي حمض الميفيناميك. الاستثناء: باراسيتامول آمن، وسيليكوكسيب نادرًا ما يعمل حساسية."], ["4. Allergies, Asthma & COPD", "Rule: Avoid Cephalosporins in Penicillin Allergy?", "Do not give a beta-lactam sharing the SAME R1 side chain after severe anaphylaxis or severe skin reaction (SJS/TEN/DRESS).", "Exception: After a mild non-severe penicillin rash, cephalosporins with a DIFFERENT R1 side chain (such as cefuroxime or ceftriaxone) are safe to use! That is why ceftriaxone 500 mg IM stays first-line for gonorrhea.", "الحساسية الشديدة من البنسلين بتمنع نفس سلسلة R1 فقط. الاستثناء المهم: لو كان طفح خفيف فمسموح سيفالوسبورين بسلسلة مختلفة زي سيفترياكسون أو سيفوروكسيم."], ["5. High-Alert Interactions", "Rule: Clopidogrel Interactions (Two Huge Traps!)", "Avoid omeprazole and esomeprazole (block CYP2C19 activation of clopidogrel). STRICTLY AVOID repaglinide with clopidogrel (Health Canada contraindication: 5× surge causes severe hypoglycemia!).", "Exception: Pantoprazole (or rabeprazole) is the safe PPI to pair with clopidogrel when stomach protection is needed!", "مع كلوبيدوجريل ابعد عن أوميبرازول وإيزوميبرازول، وممنوع تمامًا ريباجلينيد في كندا (هبوط سكر حاد). الاستثناء الآمن للمعدة: بانتوبرازول!"], ["5. High-Alert Interactions", "Rule: Statin Dose Caps & Macrolide Interactions", "Avoid clarithromycin and erythromycin with simvastatin or atorvastatin (severe muscle breakdown risk). Hold simvastatin during strong CYP3A4 inhibitors.", "Exception: Azithromycin does NOT strongly inhibit CYP3A4 and is the safest macrolide to use alongside statins and warfarin!", "كلاريثروميسين وإريثروميسين بيرفعوا سمية الستاتين. الاستثناء الآمن: أزيثرومايسين تفاعلاته قليلة جدًا مع الستاتين والوارفارين!"], ["5. High-Alert Interactions", "Rule: HIV INSTIs & Fluoroquinolones + Minerals", "Separate calcium, iron, magnesium, aluminum, and zinc from tetracyclines and fluoroquinolones by at least 2 hours. For HIV integrase inhibitors (DTG, BIC), take them 2 hours BEFORE or 6 hours AFTER minerals.", "Exception: Raltegravir must NOT be taken with aluminum or magnesium antacids at all (no spacing trick makes it safe!).", "افصل الكالسيوم والحديد والمغنيسيوم عن التتراسيكلين والكينولون ساعتين، وعن أدوية الإيدز INSTIs ساعتين قبل أو 6 ساعات بعد. الاستثناء: رالتيجرافير ممنوع مع مضادات الحموضة اللي فيها ألمنيوم أو مغنيسيوم نهائيًا."], ["5. High-Alert Interactions", "Rule: Stop Live Vaccines in Immunosuppression / Anti-TNF", "Do not give MMR, varicella, LAIV flu spray, or oral yellow fever vaccines to severely immunocompromised patients or patients on biologics.", "Exception: ALL inactivated vaccines (Shingrix, injectable flu, Pneu-C-20/21, COVID, Hep B, Tdap) are SAFE and strongly recommended! In fact, Shingrix is safe at ANY steroid dose.", "ممنوع التطعيمات الحية مع نقص المناعة أو الأدوية البيولوجية. الاستثناء: كل التطعيمات غير الحية زي شنجريكس والإنفلونزا بالحقن والرئوي آمنة ومطلوبة جدًا."], ["6. Red Flags & Referral", "Rule: Always Refer Before Dispensing Minor-Ailment OTCs When Red Flags Appear", "Refer immediately for: first-time vaginal yeast infection, eye pain with vision change or contact lens wear, ear drainage (otorrhea), children under 2 with constipation or fever over 38°C under 3 months, or UTI in a male, pregnant patient, child under 12, or with fever/flank pain.", "Exception: Pharmacist minor-ailment prescribing applies strictly to healthy, uncomplicated cases matching provincial criteria without any exclusion red flags.", "حوّل للطبيب فورًا لو أول مرة فطريات مهبلية، أو ألم بالعين/عدسات لاصقة، أو إفرازات من الأذن، أو عدوى بول في راجل أو حامل أو تحت 12 سنة أو مع حرارة ووجع جنب."]], "filters": [["1", "Kidneys & Urine Protein (CrCl / eGFR / ACR)", "Is any drug banned below 30 (metformin, nitrofurantoin, dabigatran)? Is ACR ≥3 (needs ACEi/ARB + SGLT2i)?", "هل في دواء ممنوع تحت 30؟ وهل في زلال محتاج ACEi/ARB + SGLT2i؟"], ["2", "Electrolytes, Heart & BP (K⁺, Na⁺, HFrEF, QT, BP)", "Does this drug raise K⁺ (>5.0–5.5)? Worsen HFrEF (NSAID, diltiazem, TZD)? Prolong QTc (>500 ms)?", "هل الدواء يرفع البوتاسيوم أو يسوّء قصور القلب أو يطوّل QT؟"], ["3", "Age, Pregnancy & Breastfeeding", "Pregnant or planning? Breastfeeding (no codeine/tramadol)? Child <6 y (no cold meds)? Adult ≥65 y (Beers 2023)?", "حامل/بتخطط؟ بترضّع؟ طفل تحت 6؟ مسن فوق 65؟"], ["4", "Allergies, Asthma & Blood Disorders", "PCN anaphylaxis (R1 chain)? Sulfa SCAR? Aspirin asthma (AERD)? G6PD (no rasburicase/primaquine)?", "حساسية بنسلين/سلفا؟ ربو أسبرين؟ أنيميا الفول G6PD؟"], ["5", "Dangerous Meds Already on Profile", "Warfarin, clopidogrel, lithium, digoxin, methotrexate, statin, MAOI, clozapine, or HIV INSTI?", "بياخد وارفارين، كلوبيدوجريل، ليثيوم، ديجوكسين، MTX، كلوزابين، أو INSTI؟"], ["6", "Red Flags & System Safety", "Does the patient need 911 / ED / physician referral instead of an OTC or refill? Check CSR 2026 & privacy!", "هل في علامة خطر تحتاج طوارئ/طبيب مش صرف؟"]]};
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const state = { labIdx: 0, rCat: 'ALL', rQ: '', checked: {} };
+try { state.checked = JSON.parse(localStorage.getItem('pebc2026_filter_v1') || '{}'); } catch (_) {}
+
+function renderLabs() {
+  document.getElementById('lab-chips').innerHTML = DATA.labs.map((l, i) =>
+    `<button type="button" class="chip ${i === state.labIdx ? 'active' : ''}" data-li="${i}">${esc(l.title_en)}</button>`
+  ).join('');
+  const l = DATA.labs[state.labIdx];
+  const rowsHtml = l.rows.map(([rng, cls, tag, en, ar]) => `
+    <div class="lrow ${cls}">
+      <div class="lrow-hdr en">
+        <strong style="font-size:14px;">${esc(rng)}</strong>
+        <span class="badge ${cls}">${esc(tag)}</span>
+      </div>
+      <div class="lrow-en en"><span class="lbl">English Action</span>${esc(en)}</div>
+      <div class="lrow-ar ar"><span class="lbl">الشرح بالعربي</span>${esc(ar)}</div>
+    </div>`).join('');
+  document.getElementById('lab-content').innerHTML = `
+    <div class="card">
+      <div class="en" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+        <h2>${esc(l.title_en)} <span style="color:var(--muted);font-size:14px;">— ${esc(l.title_ar)}</span></h2>
+        <span class="badge pri">${esc(l.cat)}</span>
+      </div>
+      <div class="en sub" style="margin-bottom:12px;">${esc(l.normal_en)}</div>
+      ${rowsHtml}
+    </div>`;
+}
+
+function renderRules() {
+  const cats = ['ALL', ...Array.from(new Set(DATA.rules.map(r => r[0])))];
+  document.getElementById('r-chips').innerHTML = cats.map(c =>
+    `<button type="button" class="chip ${state.rCat === c ? 'active' : ''}" data-rc="${esc(c)}">${esc(c)}</button>`
+  ).join('');
+  const q = state.rQ.trim().toLowerCase();
+  const rows = DATA.rules.filter(r => (state.rCat === 'ALL' || r[0] === state.rCat) && (!q || r.join(' ').toLowerCase().includes(q)));
+  document.getElementById('r-content').innerHTML = rows.map(([cat, title, rule, exc, ar]) => `
+    <div class="rcard">
+      <div class="rcard-hdr en">
+        <div class="badges"><span class="badge pri">${esc(cat)}</span></div>
+        <strong style="font-size:14.5px;">${esc(title)}</strong>
+      </div>
+      <div class="rcard-body">
+        <div class="en" style="font-size:13.3px;"><span class="lbl">Rule</span>${esc(rule)}</div>
+        <div class="exc-box en"><span class="lbl" style="color:var(--ok);">✅ Key Exception / Safer Alternative</span>${esc(exc)}</div>
+        <div class="ar-box ar"><span class="lbl" style="color:var(--pri);">الشرح والاستثناء بالعربي</span>${esc(ar)}</div>
+      </div>
+    </div>`).join('') || '<div class="card sub">No matching rules.</div>';
+}
+
+function renderFilter() {
+  document.getElementById('f-list').innerHTML = DATA.filters.map(([n, t, en, ar]) => {
+    const on = !!state.checked[n];
+    return `<div class="fstep ${on ? 'checked' : ''}" data-fn="${n}">
+      <div class="fnum">${on ? '✓' : n}</div>
+      <div style="flex:1;">
+        <div class="en" style="font-weight:800;font-size:14px;">${esc(t)}</div>
+        <div class="en" style="font-size:13px;color:var(--muted);margin-top:2px;">${esc(en)}</div>
+        <div class="ar" style="font-size:13px;margin-top:4px;font-weight:600;">${esc(ar)}</div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// Delegated listeners (ZERO inline handlers!)
+document.querySelectorAll('.bnav').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.bnav').forEach(x => x.classList.toggle('active', x === b));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('hidden', p.id !== 'tab-' + b.dataset.tab));
+  window.scrollTo(0, 0);
+}));
+document.getElementById('lab-chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-li]'); if (b) { state.labIdx = Number(b.dataset.li); renderLabs(); }
+});
+document.getElementById('r-chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-rc]'); if (b) { state.rCat = b.dataset.rc; renderRules(); }
+});
+document.getElementById('r-search').addEventListener('input', e => { state.rQ = e.target.value; renderRules(); });
+document.getElementById('f-list').addEventListener('click', e => {
+  const s = e.target.closest('[data-fn]'); if (!s) return;
+  const k = s.dataset.fn; state.checked[k] = !state.checked[k];
+  try { localStorage.setItem('pebc2026_filter_v1', JSON.stringify(state.checked)); } catch (_) {}
+  renderFilter();
+});
+document.getElementById('f-reset').addEventListener('click', () => {
+  state.checked = {};
+  try { localStorage.setItem('pebc2026_filter_v1', '{}'); } catch (_) {}
+  renderFilter();
+});
+
+renderLabs(); renderRules(); renderFilter();
+if ('serviceWorker' in navigator) { navigator.serviceWorker.register('./sw.js').catch(() => {}); }
+</script>
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>PEBC 2026 — SI Lab Triggers, Combo Recipes &amp; iPhone Hub</title>
+<style>
+  :root {
+    --bg: #f5f8fc; --card: #ffffff; --surface: #edf2f8; --fg: #132238;
+    --muted: #52647c; --border: #d4dfed; --primary: #145da0; --primary-fg: #fff;
+    --ok: #157a4f; --ok-bg: #e7f6ee; --warn: #9f5d00; --warn-bg: #fff5e2;
+    --err: #b42318; --err-bg: #feeceb; --shadow: 0 2px 10px rgba(19,34,56,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1621; --card: #152130; --surface: #1d2d40; --fg: #e8eef6;
+      --muted: #9eb1c8; --border: #2c4159; --primary: #4ea1f3; --primary-fg: #0b1623;
+      --ok: #45d191; --ok-bg: rgba(69,209,145,.14); --warn: #f5b951; --warn-bg: rgba(245,185,81,.14);
+      --err: #ff7b72; --err-bg: rgba(255,123,114,.14); --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Tahoma, sans-serif;
+    background: var(--bg); color: var(--fg); line-height: 1.5;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 14px 14px 50px; }
+  .hidden { display: none !important; }
+  .en { direction: ltr; unicode-bidi: isolate; text-align: left; }
+  .ar { direction: rtl; unicode-bidi: isolate; text-align: right; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 15px; box-shadow: var(--shadow); }
+  .hero { margin-bottom: 12px; }
+  h1 { margin: 4px 0; font-size: clamp(18px, 3vw, 24px); }
+  .sub { font-size: 12.5px; color: var(--muted); margin: 0; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 4px; }
+  .badge { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--muted); }
+  .badge.pri { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+  .badge.ok { background: var(--ok-bg); color: var(--ok); border-color: var(--ok); }
+  .badge.warn { background: var(--warn-bg); color: var(--warn); border-color: var(--warn); }
+  .badge.err { background: var(--err-bg); color: var(--err); border-color: var(--err); }
+  nav.tabs { display: flex; gap: 7px; overflow-x: auto; padding-top: 11px; margin-top: 11px; border-top: 1px solid var(--border); }
+  .tab-btn { border: 1px solid var(--border); background: var(--surface); color: var(--fg); border-radius: 11px; padding: 9px 13px; font-size: 12.5px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+  .tab-btn.active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+  .chip-row { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 10px; }
+  .chip { border: 1px solid var(--border); background: var(--card); color: var(--fg); border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+  .chip.active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+  .search, textarea.note { flex: 1 1 220px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--card); color: var(--fg); font-size: 13px; font-family: inherit; }
+  .btn { padding: 8px 13px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--fg); font-size: 12.5px; font-weight: 700; cursor: pointer; }
+  .btn.pri { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+  .btn.ok { background: var(--ok); color: #fff; border-color: var(--ok); }
+  .calc-box { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 13px; margin-bottom: 12px; }
+  .calc-result { margin-top: 10px; border-radius: 12px; padding: 11px 13px; border: 1px solid var(--border); }
+  .calc-result.ok { background: var(--ok-bg); border-color: var(--ok); }
+  .calc-result.warn { background: var(--warn-bg); border-color: var(--warn); }
+  .calc-result.err { background: var(--err-bg); border-color: var(--err); }
+  .lab-row { display: grid; grid-template-columns: 125px 1fr; gap: 8px; padding: 9px 10px; border-radius: 10px; border: 1px solid var(--border); margin-bottom: 7px; font-size: 12.8px; }
+  .lab-row.ok { background: var(--ok-bg); border-color: var(--ok); }
+  .lab-row.warn { background: var(--warn-bg); border-color: var(--warn); }
+  .lab-row.err { background: var(--err-bg); border-color: var(--err); }
+  @media (max-width: 560px) { .lab-row { grid-template-columns: 1fr; } }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 11px; }
+  .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 13px; display: flex; flex-direction: column; gap: 7px; box-shadow: var(--shadow); }
+  .mini-ar { background: var(--surface); border-radius: 9px; padding: 8px 10px; font-size: 12.5px; border-right: 3px solid var(--ok); }
+  .blur { filter: blur(6px); user-select: none; cursor: pointer; }
+  .blur.open { filter: none; user-select: text; }
+  .timer-num { font-family: ui-monospace, Menlo, monospace; font-size: 40px; font-weight: 800; color: var(--primary); text-align: center; margin: 6px 0; }
+  .app-tile { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--fg); background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 16px; box-shadow: var(--shadow); }
+  .app-tile:hover { border-color: var(--primary); }
+  .app-icon { font-size: 32px; width: 52px; height: 52px; display: flex; align-items: center; justify-content: center; background: var(--surface); border-radius: 14px; flex-shrink: 0; }
+  .mist-item { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); font-size: 12.5px; margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="card hero">
+    <div class="badges">
+      <span class="badge pri">PEBC 2026 · Canadian SI</span>
+      <span class="badge ok">Offline-Ready · iPhone Friendly</span>
+      <span class="badge">EN فوق · عربي مصري تحت</span>
+    </div>
+    <h1 class="en">PEBC 2026 — Lab-Value Triggers, Combos &amp; 20-Min Focus</h1>
+    <p class="sub ar">لو التحليل طلع رقم معين (بوتاسيوم، INR، كلى، صوديوم، كالسيوم، ليثيوم، ديجوكسين...) تعمل إيه فورًا؟ + 20 سيناريو متداخل + مؤقت مذاكرة 20 دقيقة وسجل غلطاتك!</p>
+    <nav class="tabs">
+      <button type="button" class="tab-btn active" data-tab="labs">🧪 Lab Triggers (تحاليل + آلة قرار)</button>
+      <button type="button" class="tab-btn" data-tab="combos">🧩 20 Combo Patients</button>
+      <button type="button" class="tab-btn" data-tab="focus">⏱️ 20-Min Focus &amp; Mistakes</button>
+      
+    </nav>
+  </header>
+
+  <!-- TAB 1: LAB TRIGGERS + INTERACTIVE CALCULATOR -->
+  <section id="tab-labs" class="panel">
+    <div class="card calc-box">
+      <div class="en" style="font-size:12.5px;font-weight:800;color:var(--primary);margin-bottom:6px;">⚡ Instant Action Simulator (جرّب رقم التحليل!)</div>
+      <div class="toolbar" style="margin-bottom:6px;">
+        <select id="sim-lab" class="search" style="flex:1 1 180px;"></select>
+        <input id="sim-val" type="number" step="0.1" class="search" style="flex:0 1 130px;font-weight:800;" />
+        <span id="sim-unit" class="badge"></span>
+      </div>
+      <input id="sim-range" type="range" style="width:100%;" />
+      <div id="sim-out" class="calc-result"></div>
+    </div>
+
+    <div id="lab-chips" class="chip-row"></div>
+    <div id="lab-view" class="card"></div>
+  </section>
+
+  <!-- TAB 2: 20 COMBO PATIENTS -->
+  <section id="tab-combos" class="panel hidden">
+    <div class="card" style="margin-bottom:11px;">
+      <div class="ar" style="font-size:13px;margin-bottom:8px;">
+        <strong>20 تركيبة مرضى مكررة جدًا في الامتحان</strong> (ضغط + كلى + بوتاسيوم، حمل + غدة + بول، مسن + أرق + بروستاتا...). شغّل <strong>Hide Answers</strong> واختبر نفسك!
+      </div>
+      <div class="toolbar">
+        <input id="cb-search" class="search" type="text" placeholder="Search (e.g., potassium, pregnancy, valve, clozapine, كلى)..." />
+        <button type="button" id="cb-quiz-btn" class="btn">👁️ Hide Answers</button>
+      </div>
+      <div id="cb-chips" class="chip-row" style="margin-bottom:0;"></div>
+    </div>
+    <div id="cb-grid" class="grid"></div>
+  </section>
+
+  <!-- TAB 3: 20-MIN FOCUS TIMER & MISTAKES LOG -->
+  <section id="tab-focus" class="panel hidden">
+    <div class="grid">
+      <div class="card">
+        <div class="en" style="font-weight:800;font-size:14px;">⏱️ Anti-Distraction 20-Min Timer</div>
+        <div class="ar" style="font-size:12.5px;color:var(--muted);">ممتاز بعد 10 سنين انقطاع: 5 دقايق تحاليل ← 10 دقايق درس/T1 ← 5 دقايق كويز!</div>
+        <div id="t-display" class="timer-num">20:00</div>
+        <div class="toolbar" style="justify-content:center;">
+          <button type="button" class="btn pri" id="t-start">▶ Start</button>
+          <button type="button" class="btn" id="t-pause">⏸ Pause</button>
+          <button type="button" class="btn" id="t-reset">↺ 20m</button>
+          <button type="button" class="btn" id="t-10">10m</button>
+        </div>
+        <div id="t-msg" class="ar" style="text-align:center;font-size:12.5px;font-weight:700;color:var(--ok);"></div>
+      </div>
+      <div class="card">
+        <div class="en" style="font-weight:800;font-size:14px;">📝 My Mistakes Notebook (سجل غلطاتي)</div>
+        <div class="ar" style="font-size:12.5px;color:var(--muted);margin-bottom:8px;">أي قاعدة غلطت فيها في الموك أو التحاليل اكتبها هنا سطر واحد عشان تراجعها كل يوم!</div>
+        <div class="toolbar">
+          <input id="m-input" class="search" type="text" placeholder="Ex: Maxalt Canada max 20 mg, NOT 30 mg!" />
+          <button type="button" id="m-add" class="btn ok">+ Save</button>
+        </div>
+        <div id="m-list"></div>
+      </div>
+    </div>
+  </section>
+  
+</div>
+
+<script>
+const DATA = {"labs": [{"id": "k", "cat": "Electro", "name": "Potassium (K⁺)", "unit": "mmol/L", "normal": "3.5–5.0 mmol/L", "quick": {"min": 2.0, "max": 7.5, "step": 0.1, "def": 5.8, "rules": [[0, 2.99, "err", "SEVERE HYPOKALEMIA (<3.0)", "Urgent ED / IV KCl (peripheral max 10 mEq/h, 40 mEq/L; central for higher!). Check Mg²⁺ FIRST (hypoMg prevents K⁺ correction!). Hold digoxin/diuretics if arrhythmogenic!", "نقص بوتاسيوم شديد جدًا: طوارئ ومحلول بوتاسيوم وريدي (أقصى 10 في الطرفي) + افحص المغنيسيوم الأول!"], [3.0, 3.49, "warn", "MILD–MOD HYPOKALEMIA (3.0–3.4)", "PO KCl preferred (w/ food & water). Review culprits: loop/thiazide, β2-agonist, insulin, diarrhea. Add K⁺-sparing diuretic/ACEi/ARB if ongoing!", "نقص بسيط: بوتاسيوم فموي مع الأكل والمية، ودور على السبب (لازكس/ثيازيد/إسهال)."], [3.5, 5.0, "ok", "NORMAL (3.5–5.0)", "Safe range for digoxin, ACEi/ARB, ARNI & MRA initiation (check MRA start cutoffs <5.0!).", "طبيعي وآمن لكل أدوية القلب والضغط."], [5.01, 5.5, "warn", "MILD HYPERKALEMIA (5.1–5.5)", "CAUTION! Stop K⁺ supplements/salt substitutes/NSAIDs; review ACEi/ARB/MRA (usually DO NOT start MRA if >5.0; monitor closely / lower dose).", "بداية ارتفاع: وقف مكملات البوتاسيوم وبدائل الملح والمسكنات، وراقب أدوية الضغط/MRA."], [5.51, 6.0, "err", "MODERATE HYPERKALEMIA (5.6–6.0)", "HOLD ACEi/ARB/ARNI/MRA/TMP-SMX! Low-K⁺ diet + recheck K⁺ & ECG! Consider loop diuretic / patiromer / sodium zirconium cyclosilicate.", "ارتفاع متوسط خطير: أوقف مؤقتًا ACEi/ARB/إنتريستو/سبيرونولاكتون واعمل تخطيط قلب فورًا!"], [6.01, 99, "err", "EMERGENCY HYPERKALEMIA (>6.0 or ECG!)", "URGENT ED! (1) IV Ca gluconate (stabilize myocardium — does NOT lower K⁺!) → (2) IV regular insulin + dextrose (shifts K⁺ IN!) + neb salbutamol → (3) Eliminate K⁺ (loop/SZC/dialysis). Avoid SPS (bowel necrosis)!", "طوارئ قاتلة! (1) كالسيوم جلوكونات لحماية القلب ← (2) إنسولين مع جلوكوز + سالبوتامول لإدخال البوتاسيوم للخلايا ← (3) إخراج البوتاسيوم!"]]}, "rows": [["<3.0", "err", "Severe HypoK⁺", "Urgent IV KCl (max 10 mEq/h peripheral; central line if urgent severe); correct Mg²⁺ first; ↑digoxin toxicity risk!", "نقص حاد: طوارئ + KCl وريدي + صلح Mg²⁺"], ["3.0–3.4", "warn", "Mild HypoK⁺", "PO KCl w/ meal + water; consider adding ACEi/ARB/MRA if thiazide/loop-induced.", "نقص خفيف: أقراص بوتاسيوم أو مدر حافظ للبوتاسيوم"], ["3.5–5.0", "ok", "Normal", "Target range! Safe to start MRA (start <5.0) & maintain ACEi/ARB/digoxin.", "طبيعي وآمن"], ["5.1–5.5", "warn", "Borderline High", "Stop K⁺ supps/salt substitutes/NSAIDs; avoid starting MRA; recheck in 1–2 wk.", "مرتفع بسيط: وقف المكملات والمسكنات"], ["5.6–6.0", "err", "Moderate High", "HOLD ACEi/ARB/ARNI/MRA/TMP-SMX temporarily; get ECG; recheck K⁺ & SCr!", "خطير: أوقف مؤقتًا ACEi/ARB/MRA + رسم قلب"], [">6.0 / ECG", "err", "Emergency!", "IV Ca gluconate (heart!) → IV insulin+D50W / salbutamol (shift!) → loop/SZC/dialysis (remove!).", "طوارئ فورية: كالسيوم ← إنسولين+سكر ← إخراج!"]], "ar_note": "احفظ تسلسل علاج البوتاسيوم العالي بكلمة (حماية ← إدخال ← إخراج): كالسيوم جلوكونات بيحمي القلب فقط (مش بينزل البوتاسيوم!)، الإنسولين + الجلوكوز بيدخل البوتاسيوم جوه الخلايا، والمدرات/الغسيل بتخرجه برا الجسم!"}, {"id": "inr", "cat": "Clot", "name": "INR (Warfarin)", "unit": "ratio", "normal": "2.0–3.0 (2.5–3.5 mitral mech valve)", "quick": {"min": 1.0, "max": 12.0, "step": 0.1, "def": 5.5, "rules": [[0, 1.99, "warn", "SUBTHERAPEUTIC (<2.0)", "Check adherence, Vit K intake (greens!), or enzyme inducers (rifampin, CBZ, SJW)! Adjust weekly dose +10–20% (check bridging only if very high risk).", "أقل من المطلوب: راجع الالتزام والأكل الأخضر والمحفزات الإنزيمية (ريفامبين)، وزود الجرعة الأسبوعية."], [2.0, 3.0, "ok", "THERAPEUTIC (2.0–3.0)", "Standard target for AFib, VTE, aortic mechanical valve! (Mitral mechanical valve target = 2.5–3.5!)", "ممتاز ومضبوط (بس صمام الميترال الميكانيكي هدفه 2.5–3.5!)."], [3.01, 4.5, "warn", "SUPRATHERAPEUTIC (3.1–4.5, No Bleed)", "Lower weekly dose or omit 1 dose; recheck INR sooner! NO Vitamin K needed!", "عالي شوية بدون نزيف: فوت جرعة واحدة أو قلل الأسبوعية بدون فيتامين K!"], [4.51, 10.0, "warn", "HIGH (4.5–10, No Bleed — Thrombosis Canada!)", "HOLD 1–2 doses warfarin! Usually NO routine Vit K (only consider PO Vit K 1–2.5 mg if high bleeding risk)! Recheck INR in 24–48 h.", "عالي بدون نزيف (4.5–10): أوقف الوارفارين جرعة–جرعتين (ومفيش فيتامين K روتيني إلا لو خطر نزيف عالي!)."], [10.01, 99, "err", "VERY HIGH (>10, No Bleed)", "HOLD warfarin + give PO Vitamin K 2–5 mg (works in ~24 h; avoids IV anaphylaxis!). Monitor INR daily!", "فوق 10 بدون نزيف: أوقف الوارفارين + فيتامين K بالفم 2–5 مجم!"]]}, "rows": [["<2.0", "warn", "Too Low", "Check missed doses, greens, CYP inducers; ↑weekly dose 5–20%.", "واطي: راجع الالتزام والأكل والمحفزات"], ["2.0–3.0", "ok", "Target", "AFib, DVT/PE, aortic mech valve (mitral mech valve = 2.5–3.5!).", "المعدل المطلوب"], ["3.1–4.5 (no bleed)", "warn", "Mildly High", "Omit 1 dose or ↓weekly dose; NO Vit K!", "فوّت جرعة — بدون فيتامين K"], ["4.5–10 (no bleed)", "warn", "High", "HOLD 1–2 doses; NO routine Vit K (1–2.5 mg PO only if high bleed risk).", "وقف جرعة–جرعتين (بدون فيتامين K روتيني)"], [">10 (no bleed)", "err", "Very High", "HOLD warfarin + PO Vitamin K 2–5 mg (NOT SC/IM!).", "وقف + فيتامين K بالفم 2–5 مجم"], ["ANY + Major Bleed", "err", "EMERGENCY!", "HOLD warfarin + 4F-PCC (immediate reversal!) + IV Vit K 10 mg (slow over 30 min — sustained!).", "طوارئ نزيف: 4F-PCC فوري + فيتامين K وريدي 10 مجم!"]], "ar_note": "ممنوع تدي فيتامين K تحت الجلد أو في العضل (امتصاص غير منتظم وورم دموي!) — يا بالفم (بدون نزيف) يا وريدي بطيء (مع نزيف كبير مع 4F-PCC!)."}, {"id": "egfr", "cat": "Renal", "name": "eGFR / CrCl (SI)", "unit": "mL/min", "normal": "≥90 (CKD if <60 or ACR ≥3)", "quick": {"min": 5, "max": 120, "step": 1, "def": 28, "rules": [[60, 200, "ok", "≥60 mL/min", "Most renal-cleared drugs standard dose (check CrCl ≥50 for rivaroxaban 20 mg, levofloxacin, dabigatran full dose).", "طبيعي لأغلب الأدوية."], [45, 59, "ok", "45–59 mL/min (Stage 3a)", "Adjust: levofloxacin (<50), rivaroxaban (15 mg w/ food if CrCl 15–49 in AF!), enoxaparin OK, metformin full (2 g), SGLT2i OK!", "عدّل ليفوفلوكساسين (<50) وريفاروكسابان 15 مجم (مع الأكل)؛ ميتفورمين لسه كامل."], [30, 44, "warn", "30–44 mL/min (Stage 3b)", "Metformin MAX 1,000 mg/d! Nitrofurantoin still OK down to ≥30! Start SGLT2i! Adjust TMP-SMX/gabapentin/allopurinol!", "ميتفورمين حد أقصى 1000 مجم/يوم! نيتروفيورانتوين لسه مسموح لحد 30."], [20, 29, "err", "20–29 mL/min (Stage 4)", "STOP metformin (<30)! STOP nitrofurantoin (<30)! STOP dabigatran (<30)! STOP MRA/colchicine adjust (0.3 mg QD)! SGLT2i OK to START ≥20! Tinzaparin OK ≥20! Classic HCTZ weak → furosemide!", "تحت 30 فخ الامتحان الأكبر: وقف ميتفورمين، نيتروفيورانتوين، دابيجاتران، وHCTZ ضعيف! بس SGLT2i وتنزابارين مسموحين لحد 20!"], [0, 19.9, "err", "<20 mL/min (Stage 4–5 / Dialysis)", "Do NOT initiate SGLT2i (may continue if already on until dialysis!). Avoid rivaroxaban/edoxaban (<15), NSAIDs, Mg/PO₄ laxatives, glyburide, meperidine!", "تحت 20: متبدأش SGLT2i جديد؛ ممنوع NSAIDs وملينات Mg/PO4 وميبيريدين وجلايبورايد!"]]}, "rows": [["≥60", "ok", "Normal / G1–2", "Standard dosing for most meds; screen ACR if DM/HTN!", "طبيعي لأغلب الأدوية"], ["45–59", "ok", "G3a", "Adjust levofloxacin (<50), rivaroxaban 15 mg w/ food (<50 AFib); metformin full!", "تعديل ليفوفلوكساسين وريفاروكسابان"], ["30–44", "warn", "G3b", "Metformin CAP 1,000 mg/d! Nitrofurantoin OK (≥30); adjust gabapentin/pregabalin/DOACs.", "ميتفورمين أقصى 1000 مجم/يوم"], ["20–29", "err", "G4 (Key Cutoff <30!)", "STOP metformin, nitrofurantoin, dabigatran, silodosin! Enoxaparin q24h! Colchicine 0.3 mg QD! SGLT2i & tinzaparin STILL OK ≥20!", "وقف ميتفورمين ونيتروفيورانتوين ودابيجاتران؛ SGLT2i لسه مسموح لحد 20!"], ["<15 / HD", "err", "G5 / Dialysis", "NO SGLT2i initiation (continue if already on!), NO rivaroxaban/edoxaban, NO Mg/PO₄ laxatives, avoid glyburide!", "فشل كلوي نهائي: ممنوع بدء SGLT2i وممنوع NSAIDs/ملينات Mg"]], "ar_note": "الرقم السحري في الامتحان هو 30! تحت 30 بنوقف: ميتفورمين، نيتروفيورانتوين، دابيجاتران، سيلودوسين، وبيكو-سالاكس؛ وبنحول من ثيازيد للازكس. والرقم التاني هو 20: SGLT2i وتنزابارين مسموحين لحد 20!"}, {"id": "na", "cat": "Electro", "name": "Sodium (Na⁺)", "unit": "mmol/L", "normal": "135–145 mmol/L", "rows": [["<120 / Severe Sx", "err", "Severe Hyponatremia", "ED! Hypertonic 3% NaCl if seizures/coma; MAX correction ≤6–8 mmol/L per 24 h (prevents ODS / osmotic demyelination!).", "نقص حاد: طوارئ — التصحيح بطيء جدًا (أقصى 6–8 في 24 ساعة) لمنع تلف الميالين!"], ["120–134", "warn", "Mild–Mod Hyponatremia", "Review culprits: SSRIs/SNRIs, thiazides, CBZ/OXC, desmopressin, cipro (HC 2026!), cyclophosphamide; fluid restrict if SIADH.", "راجع الأدوية السببية: SSRIs، ثيازيد، كاربامازيبين، ديزموبريسين، سيبرو!"], ["135–145", "ok", "Normal", "Normal serum Na⁺.", "طبيعي"], [">145", "warn", "Hypernatremia", "Check dehydration/free-water deficit; Diabetes Insipidus (desmopressin for central; thiazide/NSAID for Li-induced nephrogenic!).", "زيادة صوديوم: جفاف أو سكر كاذب (ديزموبريسين أو ثيازيد حسب السبب)."]], "ar_note": "أخطر فخ في الصوديوم: لو صلّحته بسرعة فوق 8 مليمول في 24 ساعة بتدمر الميالين في المخ (ODS)!"}, {"id": "ca", "cat": "Electro", "name": "Calcium (Corrected Ca²⁺)", "unit": "mmol/L", "normal": "2.15–2.55 mmol/L", "rows": [["<2.15 / Tetany", "err", "Hypocalcemia", "Chvostek/Trousseau, ↑QTc! Acute symptomatic → IV calcium gluconate (safer peripherally than CaCl₂!). Correct Mg²⁺! Check denosumab/bisphosphonate!", "نقص كالسيوم: تطاول QT وتشنجات ← كالسيوم جلوكونات وريدي!"], ["2.15–2.55", "ok", "Normal", "Use albumin-corrected Ca if hypoalbuminemia!", "طبيعي (صحّحه لو الألبومين قليل!)."], ["2.56–3.0", "warn", "Mild Hypercalcemia", "Stop Ca/Vit D/thiazides/lithium; hydrate! Screen PTH/malignancy!", "ارتفاع بسيط: وقف الكالسيوم وفيتامين D والثيازيد والليثيوم!"], [">3.0 / Sx", "err", "Severe Hypercalcemia", "IV NS hydration FIRST! → IV zoledronic acid/pamidronate (or calcitonin fast bridge!) → furosemide ONLY AFTER volume repleted! Denosumab if renal/refractory!", "طوارئ: محاليل ملح الأول وبعدها زوليدرونيك/كالسيتونين (وممنوع لازكس قبل المحاليل!)."]], "ar_note": "معادلة التصحيح بالألبومين في كندا (SI): الكالسيوم المصحح = الكالسيوم المقاس + 0.02 × (40 − الألبومين)."}, {"id": "scr", "cat": "Renal", "name": "SCr Rise (on ACEi/ARB/ARNI)", "unit": "% change", "normal": "Baseline → check 1–2 wk", "rows": [["≤30% rise", "ok", "Expected Hemodynamic Dip", "CONTINUE ACEi / ARB / ARNI (efferent arteriole dilation = long-term renoprotection!). Monitor K⁺ & repeat SCr.", "زيادة لحد 30% طبيعية ومتوقعة ← كمّل الدواء عادي!"], [">30% rise", "err", "Excessive AKI Signal", "HOLD or reduce ACEi/ARB/ARNI! Rule out dehydration, NSAIDs, diuretic excess, or bilateral renal artery stenosis!", "زيادة أكتر من 30% ← أوقف مؤقتًا ودور على جفاف أو مسكنات أو ضيق شريان الكلى!"]], "ar_note": "فخ متكرر جدًا: مش أي زيادة في الكرياتينين مع راميبريل معناها نوقفه! لو الزيادة ≤30% والبوتاسيوم طبيعي كمّل الدواء!"}, {"id": "bp", "cat": "Vitals", "name": "Blood Pressure & HR", "unit": "mmHg / bpm", "normal": "Target SBP <130 mmHg", "rows": [["<130 SBP", "ok", "Controlled (HTN 2025)", "General & DM/CKD/CVD target when tolerated.", "الهدف الكندي الحديث للغالبية!"], ["≥140/90 office", "warn", "Diagnose HTN", "Confirm w/ AOBP/HBPM (≥135/85 or ≥130/80); start SPC 2-drug combo!", "بداية تشخيص الضغط ← حبة مزدوجة من الأول."], ["≥160/100", "err", "Stage 2 / CHC MEC 4", "STOP estrogen contraceptives (stroke risk!) + urgent outpatient Rx optimization.", "ممنوع حبوب منع الحمل المركبة (إستروجين)!"], ["≥180/120 NO organ dmg", "warn", "HTN Urgency", "NO SL nifedipine / SL captopril! Restart/adjust PO meds & follow up in days!", "مرتفع جدًا بدون أعراض أعضاء: ممنوع كبسولات تحت اللسان!"], ["≥180/120 + organ dmg", "err", "HTN Emergency", "Call 911 / ED! IV labetalol/nicardipine/nitroglycerin (lower MAP ≤25% 1st h!).", "طوارئ (ألم صدر/صداع/ضيق نفس/رؤية): 911 فورًا!"], ["HR <50–60 bpm", "err", "Bradycardia", "HOLD BB / non-DHP CCB / digoxin if symptomatic or HR <50! (Ivabradine requires sinus HR ≥70!)", "نبض واطي: أوقف حاصرات بيتا/ديلتيازيم/ديجوكسين!"]], "ar_note": "ممنوع تمامًا نيفيديبين أو كابتوبريل تحت اللسان لو الضغط عالي بدون أعراض — ممكن يعمل جلطة مخية!"}, {"id": "spo2", "cat": "Vitals", "name": "Oxygen Saturation (SpO2)", "unit": "%", "normal": "95–100% healthy", "rows": [["COPD: 88–92%", "warn", "COPD Target!", "NEVER over-oxygenate COPD (>94–100% → hypercapnic CO₂ narcosis!).", "فخ COPD: الهدف 88–92% فقط!"], ["Asthma: 93–95%", "ok", "Asthma Flare Target", "Titrate O₂ to 93–95% during acute asthma exacerbation.", "الربو الحاد: الهدف 93–95%."], ["ACS / MI: <90%", "ok", "O₂ ONLY if <90%", "Do NOT give routine O₂ in NSTEMI/STEMI if SpO2 ≥90%!", "جلطة القلب: أكسجين فقط لو أقل من 90%!"]], "ar_note": "الـ 3 أرقام اللي بيلخبطوا الطلبة: COPD من 88–92% · الربو 93–95% · جلطة القلب مش بندي أكسجين إلا تحت 90%!"}, {"id": "dm", "cat": "Endo", "name": "Diabetes Labs (A1C / BG / OGTT)", "unit": "% / mmol/L", "normal": "A1C ≤7.0% · FPG 4–7", "rows": [["BG <3.9 mmol/L", "err", "Hypoglycemia!", "Rule of 15 (15 g fast carbs ONLY if able to swallow safely!) → recheck 15 min! Unconscious/unable to swallow → glucagon / Baqsimi®!", "هبوط سكر: قاعدة 15 لو بيبلع بأمان؛ لو دايخ/مغمى عليه ← جلوكاجون!"], ["A1C ≤7.0%", "ok", "General Target", "FPG 4.0–7.0, 2hPC 5.0–10.0 mmol/L (≤6.5% only individualized low hypo risk!).", "الهدف العام للبالغين."], ["A1C ≥8.5% / Sx", "err", "Catabolic / High", "Start insulin ± metformin immediately! Check β-OHB for DKA!", "≥8.5% أو أعراض شديدة: ابدأ إنسولين فورًا!"], ["GDM 75 g OGTT", "warn", "24–28 wk Cutoffs", "Dx if FPG ≥5.3 OR 1h ≥10.6 OR 2h ≥9.0! Target: FPG <5.3, 1h <7.8, 2h <6.7!", "أرقام تشخيص سكر الحمل: 5.3 / 10.6 / 9.0!"], ["ACR ≥2–3 mg/mmol", "warn", "Albuminuria!", "Start ACEi/ARB + SGLT2i (even if A1C controlled & eGFR ≥20!).", "زلال بالبول: ابدأ ACEi/ARB + SGLT2i لحماية الكلى!"]], "ar_note": "في سكر الحمل احفظ: التشخيص (5.3 – 10.6 – 9.0)، والهدف أثناء العلاج (تحت 5.3 – تحت 7.8 – تحت 6.7)!"}, {"id": "tdm_dig", "cat": "TDM", "name": "Digoxin Level", "unit": "ng/mL (nmol/L)", "normal": "HF: 0.5–0.9 ng/mL (0.6–1.2 nmol/L)", "rows": [["0.5–0.9 ng/mL", "ok", "HF Optimal Target", "Lower mortality range (0.6–1.2 nmol/L SI)! Sample ≥6–8 h post-dose!", "الهدف الجديد لقصور القلب (أقل من 1.0!)."], [">1.2–2.0 ng/mL", "err", "Toxicity Risk!", "Yellow-green halos (xanthopsia), N/V, arrhythmias! Precipitated by ↓K⁺, ↓Mg²⁺, ↑Ca²⁺, AKI, amiodarone/verapamil/clarithro/NSAIDs! Antidote = DigiFab®!", "تسمم: هالات صفراء/خضراء وغثيان ← ترياقه DigiFab!"]], "ar_note": "لو مريض ديجوكسين بياخد لازكس وبوتاسيومه نزل ← ممكن يحصل تسمم ديجوكسين حتى لو مستواه في الدم عادي!"}, {"id": "tdm_li", "cat": "TDM", "name": "Lithium Level (12-h Trough!)", "unit": "mmol/L", "normal": "0.6–0.8 maint (0.8–1.2 acute)", "rows": [["0.6–0.8 mmol/L", "ok", "Maintenance", "Check 12-h trough 5–7 d after start/dose change; renal/TSH/electrolytes q6mo (NO routine LFTs!).", "تحليل بعد 12 ساعة بالظبط من آخر جرعة! (لا يحتاج تحاليل كبد روتينية!)."], ["0.8–1.2 mmol/L", "ok", "Acute Mania", "Higher target for acute mania; monitor fine tremor/polyuria.", "هدف الهوس الحاد."], ["1.5–2.0 mmol/L", "err", "Mild–Mod Toxicity", "Coarse tremor, vomiting, ataxia, confusion! HOLD lithium + hydrate! Check NSAID/ACEi/ARB/thiazide!", "تسمم: رعشة خشنة وترجيع وتوهان ← أوقف الليثيوم فورًا!"], [">2.5 mmol/L", "err", "Severe Toxicity", "Seizures, coma, arrhythmia → EMERGENCY HEMODIALYSIS!", "طوارئ غسيل كلوي!"]], "ar_note": "احفظ: 12 ساعة بعد الجرعة · 3 أعداء بيرفعوه (NSAIDs, ACEi/ARB, Thiazides) · وترياقه الشديد الغسيل الكلوي!"}, {"id": "tdm_vanco", "cat": "TDM", "name": "Vancomycin & Other TDM", "unit": "SI", "normal": "Vanco: AUC/MIC 400–600", "rows": [["Vanco AUC/MIC", "ok", "400–600 mg·h/L", "Replaces old peak/trough-only! Infusion reaction (flushing) → slow to ≥2 h!", "المعيار الحديث بدل الـ peak/trough!"], ["Phenytoin", "warn", "40–80 µmol/L", "10–20 mg/L! NON-LINEAR zero-order! Correct for low albumin! IV max ≤50 mg/min!", "مش خطي + صحح للألبومين القليل!"], ["Theophylline", "warn", "55–110 µmol/L", "10–20 mg/L! >110 = arrhythmia/seizure! ↑ w/ cipro/clarithro/fluvoxamine; ↓ w/ smoking!", "السيجارة بتقلله، وسيبرو/كلاريثروميسين بيرفعوه جامد!"], ["Valproate / CBZ", "ok", "VPA 350–700 · CBZ 17–51 µmol/L", "VPA: teratogen/hepatotox/↑NH₃! CBZ: HLA-B*1502, autoinduction (2–4 wk), SIADH!", "فالبروات ممنوع للحمل؛ كاربامازيبين بيكسر نفسه بعد أسبوعين–4!"]], "ar_note": "القاعدة الذهبية في الـ TDM: بتسحب العينة قبل الجرعة (Trough) عند الحالة المستقرة (بعد 4–5 أعمار نصف)!"}, {"id": "cbc", "cat": "CBC", "name": "CBC Alerts (ANC, Plt, Hb, Hct)", "unit": "SI", "normal": "ANC ≥1.5 · Plt ≥150 · Hb 120–160", "rows": [["Clozapine ANC", "err", "No Bloodwork = No Drug!", "Hold if severe drop/agranulocytosis (<1.0–1.5 per registry); fever on clozapine → STAT CBC/ANC + rule out myocarditis!", "كلوزابين مع أي حرارة أو التهاب حلق ← تحليل دم فوري ووقف!"], ["Heparin Plt ≥50% drop", "err", "HIT (Days 5–10!)", "Calculate 4T score → STOP ALL heparin (incl. flushes!) → switch to argatroban/bivalirudin/fondaparinux/apixaban (NO warfarin until Plt >150!)", "نقص الصفائح ≥50% بعد 5–10 أيام هيبارين = HIT! أوقف كل الهيبارين فورًا!"], ["CKD Hb (ESA)", "warn", "Target 100–115 g/L", "NEVER push Hb >115–120 g/L with ESA (stroke/thrombosis!). Replenish iron FIRST!", "أنيميا الكلى: صلح الحديد الأول ومترفعش الهيموجلوبين فوق 115!"], ["TRT Hct >54–55%", "err", "Stop/Hold Testosterone", "Polycythemia thrombosis risk → hold/reduce TRT or therapeutic phlebotomy!", "تستوستيرون ورفع الهيماتوكريت فوق 54–55% ← أوقف/قلّل الجرعة!"], ["RLS Ferritin <75 µg/L", "warn", "Give Iron First!", "Treat iron deficiency BEFORE α2δ ligand (gabapentin/pregabalin) or DA!", "تململ الساقين: افحص الفيريتين وادي حديد لو أقل من 75!"]], "ar_note": "نقص الصفائح مع الهيبارين (HIT): أوقف كل الهيبارين بما فيه الغسيل، وممنوع تبدأ وارفارين غير لما الصفائح ترجع فوق 150!"}, {"id": "organ", "cat": "Organ", "name": "CK, ALT, Lipase, TSH & QTc", "unit": "Various", "normal": "Check baselines!", "rows": [["Statin CK 5–10× / >10×", "err", "5–10×: Hold 2–4 wk", "If CK >10× ULN or rhabdo (dark tea urine/AKI) → STOP + IV fluids! NO routine serial CK/LFT!", "CK 5–10×: راحة 2–4 أسابيع ثم جرعة أقل؛ >10×: طوارئ ووقف فوري!"], ["ALT >3× ULN", "err", "Drug Hepatotoxicity", "Re-check & review hepatotoxins (INH, statin w/ sx, MTX, terbinafine, ketoconazole, Veozah®, valproate, APAP!).", "إنزيمات الكبد >3× الحد الطبيعي: راجع الأدوية المسببة!"], ["Lipase ≥3× ULN", "err", "Acute Pancreatitis!", "NOT AST/ALT! Triggers: GLP-1/DPP-4, VPA, azathioprine, alcohol, gallstones, TG >10! Tx: LR + early enteral ≤48 h!", "التهاب البنكرياس تشخيصه بالليبيز ≥3× الطبيعي (مش AST/ALT!)."], ["TSH High / Low", "warn", "Adjust q4–8 wk!", "Primary hypo = ↑TSH, ↓T4 (don't use T3!). Levothyroxine empty stomach 30–60 min; sep Ca/Fe 4 h! (Pregnancy ↑dose ~25–30%!)", "تعديل الثيروكسين كل 4–8 أسابيع، وافصله عن الحديد والكالسيوم 4 ساعات!"], ["QTc >500 ms (or +60)", "err", "Torsades Risk!", "STOP culprit (citalopram, domperidone, amiodarone, clarithro, FQ, ondansetron, haloperidol)! Correct K⁺ & Mg²⁺!", "فوق 500 مللي ثانية: أوقف الدواء المسبب وصلّح البوتاسيوم والمغنيسيوم فورًا!"]], "ar_note": "في أي تطاول QT لازم دايمًا تصلح الاتنين مع بعض: البوتاسيوم والمغنيسيوم!"}], "combos": [["CVS/CKD", "HTN + CKD + K⁺ 5.9 mmol/L", "HOLD ACEi/ARB/MRA temporarily! Get ECG + manage hyperK⁺! Bridge BP w/ amlodipine/loop if needed (NO K⁺-sparing, NO NSAIDs!).", "ضغط + كلى + بوتاسيوم عالي (5.9): أوقف ACEi/ARB/سبيرونولاكتون مؤقتًا + رسم قلب! ممكن أملوديبين أو لازكس للضغط مؤقتًا."], ["CVS/CKD", "HTN + CKD (eGFR 35) + K⁺ 3.2 mmol/L", "Check diuretic culprit (HCTZ/chlorthalidone)! Prefer adding ACEi/ARB (renoprotective + raises K⁺!) & PO KCl if low; cap metformin 1,000 mg/d!", "ضغط + كلى + بوتاسيوم قليل (3.2): ميزة ممتازة! ابدأ أو زوّد ACEi/ARB (بيحمي الكلى ويرفع البوتاسيوم!) وصلح البوتاسيوم."], ["CVS", "HTN + Gout + Diabetes", "Choose losartan (uricosuric!) ± amlodipine! AVOID thiazides & loops (↑uric acid!) and low-dose ASA unless CVD! Target SBP <130!", "ضغط + نقرس + سكر: لوسارتان هو البطل (بينزل اليوريك أسيد!) ± أملوديبين، وابعد عن الثيازيد!"], ["DM/HF", "T2D + HFrEF (EF 30%) + eGFR 25", "START SGLT2i (safe ≥20!) + ARNI/ACEi/ARB + bisoprolol/carvedilol + MRA (if K⁺ <5)! STOP metformin (<30!), STOP pioglitazone/saxagliptin/NSAIDs!", "سكر + قصور قلب + كلى 25: SGLT2i + الـ 4 أعمدة! ووقف ميتفورمين (تحت 30!) وبيوجليتازون وساكسا!"], ["DM", "T2D + Prior MI + Obesity (BMI 34)", "Metformin + GLP-1 RA (semaglutide/tirzepatide) and/or SGLT2i! High-intensity statin + ASA 81 mg + SBP <130! (Skip glyburide!)", "سكر + جلطة سابقة + سمنة: GLP-1 (± SGLT2i) + ميتفورمين + ستاتين قوي + أسبرين 81!"], ["Clot", "AFib (CHADS-65+) + CrCl 25 + Weight 58 kg, Age 82", "Apixaban 2.5 mg PO BID (≥2 criteria: age≥80 + wt≤60!) — AVOID dabigatran (<30) & rivaroxaban/edoxaban caution/CI (<15–30)!", "رجفان + كلى 25 + 82 سنة + 58 كجم: أبيكسابان 2.5 مجم مرتين! ممنوع دابيجاتران!"], ["Clot", "Mechanical Mitral Valve + Major GI Bleed", "HOLD warfarin → 4F-PCC + IV Vit K 10 mg! Once bleed controlled, RESTART warfarin (INR 2.5–3.5) — NEVER switch to DOAC!", "صمام ميترال ميكانيكي + نزيف كبير: 4F-PCC + فيتامين K وريدي 10 مجم، ولما النزيف يقف ارجع للوارفارين (ممنوع DOAC!)."], ["Clot", "AFib + HFrEF + Rapid Ventricular Rate", "Rate control: bisoprolol/carvedilol ± digoxin (0.5–0.9 ng/mL)! AVOID diltiazem/verapamil & flecainide/dronedarone!", "رجفان + قصور قلب: بيزوبرولول/كارفيديلول ± ديجوكسين — ممنوع ديلتيازيم وفيراباميل!"], ["Preg", "Pregnancy (8 wks) + HTN + Acute Migraine", "HTN: labetalol / nifedipine ER / methyldopa (STOP ACEi/ARB!). Migraine: APAP ± metoclopramide (avoid NSAIDs ≥20 wks, avoid ergots!). Add folate!", "حمل 8 أسابيع + ضغط + صداع: لابيتالول/نيفيديبين للضغط، باراسيتامول للصداع، وفوليك أسيد!"], ["Preg", "Pregnancy (10 wks) + UTI + Hyperthyroidism", "UTI: cephalexin / fosfomycin / nitrofurantoin (avoid term ≥36–38 w). Hyperthyroid: PTU 1st trimester ONLY → switch methimazole 2nd–3rd tri!", "حمل 10 أسابيع + عدوى بول + غدة نشطة: سيفاليكسين/نيتروفيورانتوين، وPTU أول 3 شهور بس وبعدين ميثيمازول!"], ["Geri", "78 yo + Insomnia + BPH + Depression", "Insomnia: CBT-I (NO benzos/Z-drugs/diphenhydramine!). Depression: sertraline/escitalopram (NO amitriptyline — worsens BPH retention & falls!).", "مسن 78 + أرق + بروستاتا + اكتئاب: CBT-I للأرق + سيرترالين/إيسيتالوبرام — ممنوع أميتريبتيلين ودايفينهيدرامين!"], ["CNS", "Parkinson's + Levodopa Nausea + Psychosis", "Nausea: ↑carbidopa (≥75 mg/d) — NO metoclopramide! Psychosis: low-dose quetiapine / clozapine — NO haloperidol / risperidone!", "باركنسون + غثيان + ذهان: زوّد كاربيدوبا + كويتيابين جرعة قليلة! ممنوع ميتوكلوبراميد وهالوبيريدول!"], ["Resp", "Asthma + HTN + Glaucoma + Headache", "HTN: ACEi/ARB/CCB (avoid non-sel BB!). Glaucoma: latanoprost (avoid timolol drops!). Pain: APAP (screen AERD before NSAID!).", "ربو + ضغط + جلوكوما + صداع: لوسارتان/أملوديبين + قطرة لاتانوبروست (ممنوع تيمولول!) + باراسيتامول!"], ["Resp", "COPD + Osteoporosis + Oral Thrush", "COPD: LAMA+LABA upfront (ICS ONLY if freq. exac + eosinophils!). Thrush: nystatin + rinse after ICS! Bone: Ca/Vit D + bisphosphonate/denosumab!", "COPD + هشاشة + فطريات فم: LAMA+LABA، غسيل الفم + نيستاتين للفطريات، وكالسيوم/فيتامين D + دواء هشاشة!"], ["Psych", "Clozapine Patient + Fever 39°C + Quits Smoking", "STAT CBC/ANC (rule out agranulocytosis & myocarditis — HOLD clozapine if drop!). Quitting smoking ↓CYP1A2 → ↑clozapine toxicity (~50% cut needed!).", "كلوزابين + حرارة 39 + بطّل تدخين: تحليل دم فوري + خفض جرعة الكلوزابين لأن التوقف عن التدخين بيرفع مستواه في الدم!"], ["Clot", "Warfarin + Uncomp UTI + Acute Gout", "UTI: nitrofurantoin (preferred — minimal INR hit; avoid TMP-SMX/FQ!). Gout: short oral prednisone or colchicine (avoid NSAIDs — GI bleed!).", "وارفارين + عدوى بول + نقرس: نيتروفيورانتوين للبول (ابعد عن باكتريم!)، وبريدنيزون/كولشيسين للنقرس (ابعد عن NSAIDs!)."], ["CVS", "Post-MI (on ASA + Clopidogrel) + Severe GERD", "Give PANTOPRAZOLE (NO omeprazole/esomeprazole — blocks CYP2C19 clopidogrel activation!). Keep ASA 81 mg/d!", "بعد جلطة قلب + كلوبيدوجريل + ارتجاع: بانتوبرازول هو الآمن (ممنوع أوميبرازول!) + أسبرين 81!"], ["Psych", "Depression + Sexual SE + Wants to Quit Smoking", "WIN-WIN: switch or add BUPROPION (treats MDD + smoking cessation + ZERO sexual SE — screen seizure/eating-disorder CIs!)!", "اكتئاب + ضعف جنسي + عايز يبطل تدخين: بوبروبيون (2×1 ومفيش ضعف جنسي بس اسأل عن الصرع واضطراب الأكل!)."], ["Liver", "Child-Pugh C Cirrhosis + Pain + Anxiety", "Pain: APAP max 2 g/d (NO NSAIDs — varices/HRS!). Anxiety/sleep: cautious LOT (lorazepam/oxazepam) if essential — NO diazepam!", "تليف كبد شديد + ألم + قلق: باراسيتامول أقصى 2 جم/يوم (ممنوع NSAIDs!)، ولو اضطريت لمهدئ استخدم LOT فقط!"], ["Auto", "RA Patient (on MTX + Infliximab) + Daily Error / Vaccines", "MTX taken DAILY → EMERGENCY! Oral ulcers first → leucovorin (folinic acid!) rescue! Vaccines: Shingrix/flu/Pneu OK — NO live vaccines!", "روماتويد + أخدت MTX يوميًا بالغلط ← طوارئ ليوكوفورين (حمض الفولينيك!)! وتطعيماتها كلها غير حية فقط!"]]};
+const MIST_KEY = 'pebc2026_mistakes_v1';
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+function loadM() { try { return JSON.parse(localStorage.getItem(MIST_KEY) || '[]'); } catch (_) { return []; } }
+function saveM(a) { try { localStorage.setItem(MIST_KEY, JSON.stringify(a)); } catch (_) {} }
+
+const state = {
+  labIdx: 0,
+  cbCat: 'ALL', cbQ: '', cbQuiz: false,
+  mistakes: loadM(),
+  secs: 1200, timer: null
+};
+
+// Interactive simulator only for labs with numeric slider rules
+const SIM_LABS = DATA.labs.filter(l => !!l.quick);
+function initSim() {
+  const sel = document.getElementById('sim-lab');
+  sel.innerHTML = SIM_LABS.map((l, i) => `<option value="${i}">${esc(l.name)}</option>`).join('');
+  loadSimLab(0);
+}
+function loadSimLab(i) {
+  const l = SIM_LABS[i];
+  const r = document.getElementById('sim-range'), v = document.getElementById('sim-val');
+  r.min = l.quick.min; r.max = l.quick.max; r.step = l.quick.step; r.value = l.quick.def;
+  v.min = l.quick.min; v.max = l.quick.max; v.step = l.quick.step; v.value = l.quick.def;
+  document.getElementById('sim-unit').textContent = l.unit;
+  evalSim();
+}
+function evalSim() {
+  const i = Number(document.getElementById('sim-lab').value || 0);
+  const l = SIM_LABS[i];
+  const val = Number(document.getElementById('sim-val').value);
+  const rule = l.quick.rules.find(r => val >= r[0] && val <= r[1]) || l.quick.rules[0];
+  const out = document.getElementById('sim-out');
+  out.className = 'calc-result ' + rule[2];
+  out.innerHTML = `<div class="en" style="font-size:13px;font-weight:800;">${esc(rule[3])}</div>
+    <div class="en" style="font-size:12.8px;margin:3px 0;">${esc(rule[4])}</div>
+    <div class="ar" style="font-size:12.8px;font-weight:600;">${esc(rule[5])}</div>`;
+}
+
+function renderLabChips() {
+  document.getElementById('lab-chips').innerHTML = DATA.labs.map((l, i) =>
+    `<button type="button" class="chip ${i === state.labIdx ? 'active' : ''}" data-lidx="${i}">${esc(l.name)}</button>`
+  ).join('');
+}
+function renderLab() {
+  renderLabChips();
+  const l = DATA.labs[state.labIdx];
+  const rows = l.rows.map(([val, cls, lbl, en, ar]) => `
+    <div class="lab-row ${cls}">
+      <div class="en"><strong>${esc(val)}</strong><div style="font-size:11px;opacity:.85;">${esc(lbl)}</div></div>
+      <div><div class="en">${esc(en)}</div><div class="ar" style="font-size:12px;margin-top:3px;font-weight:600;">${esc(ar)}</div></div>
+    </div>`).join('');
+  document.getElementById('lab-view').innerHTML = `
+    <div class="en" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:10px;">
+      <h2 style="margin:0;font-size:18px;">${esc(l.name)}</h2>
+      <span class="badge pri">Normal: ${esc(l.normal)}</span>
+    </div>
+    ${rows}
+    <div class="mini-ar ar" style="margin-top:8px;">💡 ${esc(l.ar_note)}</div>`;
+}
+
+const CB_CATS = ['ALL', 'CVS/CKD', 'CVS', 'DM/HF', 'DM', 'Clot', 'Preg', 'Geri', 'CNS', 'Resp', 'Psych', 'Liver', 'Auto'];
+function renderCombos() {
+  document.getElementById('cb-chips').innerHTML = CB_CATS.map(c =>
+    `<button type="button" class="chip ${state.cbCat === c ? 'active' : ''}" data-cbc="${c}">${c}</button>`
+  ).join('');
+  document.getElementById('cb-quiz-btn').textContent = state.cbQuiz ? '👁️ Show Answers' : '👁️ Hide Answers';
+  const q = state.cbQ.trim().toLowerCase();
+  const rows = DATA.combos.filter(r => (state.cbCat === 'ALL' || r[0] === state.cbCat) && (!q || r.join(' ').toLowerCase().includes(q)));
+  document.getElementById('cb-grid').innerHTML = rows.map(([cat, title, en, ar]) => `
+    <div class="mini-card">
+      <div class="en" style="display:flex;justify-content:space-between;gap:6px;">
+        <strong style="font-size:13.5px;">${esc(title)}</strong>
+        <span class="badge pri">${esc(cat)}</span>
+      </div>
+      <div class="en ${state.cbQuiz ? 'blur' : ''}" data-rev="1" style="font-size:12.8px;color:var(--ok);font-weight:600;">→ ${esc(en)}</div>
+      <div class="mini-ar ar ${state.cbQuiz ? 'blur' : ''}" data-rev="1">${esc(ar)}</div>
+    </div>`).join('') || '<div class="sub">No matching scenarios.</div>';
+}
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60), r = s % 60;
+  return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+}
+function renderTimer() { document.getElementById('t-display').textContent = fmtTime(state.secs); }
+function stopTimer() { if (state.timer) { clearInterval(state.timer); state.timer = null; } }
+function startTimer() {
+  if (state.timer) return;
+  document.getElementById('t-msg').textContent = '';
+  state.timer = setInterval(() => {
+    if (state.secs <= 0) { stopTimer(); document.getElementById('t-msg').textContent = '🎉 ممتاز! خلّصت الجلسة — خد راحة 5 دقايق!'; return; }
+    state.secs--; renderTimer();
+  }, 1000);
+}
+
+function renderMistakes() {
+  document.getElementById('m-list').innerHTML = state.mistakes.map((t, i) => `
+    <div class="mist-item"><span>${esc(t)}</span><button type="button" class="btn" style="padding:3px 8px;font-size:11px;" data-del="${i}">✕</button></div>`
+  ).join('') || '<div class="ar" style="font-size:12px;color:var(--muted);margin-top:8px;">لسه فاضي — ضيف أول غلطة هنا!</div>';
+}
+
+// Events (ZERO inline handlers!)
+document.querySelectorAll('.tab-btn').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.tab-btn').forEach(x => x.classList.toggle('active', x === b));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('hidden', p.id !== 'tab-' + b.dataset.tab));
+}));
+document.getElementById('sim-lab').addEventListener('change', e => loadSimLab(Number(e.target.value)));
+document.getElementById('sim-range').addEventListener('input', e => { document.getElementById('sim-val').value = e.target.value; evalSim(); });
+document.getElementById('sim-val').addEventListener('input', e => { document.getElementById('sim-range').value = e.target.value; evalSim(); });
+document.getElementById('lab-chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-lidx]'); if (b) { state.labIdx = Number(b.dataset.lidx); renderLab(); }
+});
+document.getElementById('cb-chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-cbc]'); if (b) { state.cbCat = b.dataset.cbc; renderCombos(); }
+});
+document.getElementById('cb-search').addEventListener('input', e => { state.cbQ = e.target.value; renderCombos(); });
+document.getElementById('cb-quiz-btn').addEventListener('click', () => { state.cbQuiz = !state.cbQuiz; renderCombos(); });
+document.getElementById('cb-grid').addEventListener('click', e => {
+  const r = e.target.closest('[data-rev]'); if (r) r.classList.toggle('open');
+});
+document.getElementById('t-start').addEventListener('click', startTimer);
+document.getElementById('t-pause').addEventListener('click', stopTimer);
+document.getElementById('t-reset').addEventListener('click', () => { stopTimer(); state.secs = 1200; renderTimer(); });
+document.getElementById('t-10').addEventListener('click', () => { stopTimer(); state.secs = 600; renderTimer(); });
+document.getElementById('m-add').addEventListener('click', () => {
+  const v = document.getElementById('m-input').value.trim(); if (!v) return;
+  state.mistakes.unshift(v); saveM(state.mistakes); document.getElementById('m-input').value = ''; renderMistakes();
+});
+document.getElementById('m-list').addEventListener('click', e => {
+  const b = e.target.closest('[data-del]'); if (!b) return;
+  state.mistakes.splice(Number(b.dataset.del), 1); saveM(state.mistakes); renderMistakes();
+});
+
+initSim(); renderLab(); renderCombos(); renderTimer(); renderMistakes();
+
+</script>
+</body>
+</html>

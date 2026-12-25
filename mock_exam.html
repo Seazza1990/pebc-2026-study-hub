@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PEBC Part I (MCQ) 2026 Mock Exam — 70 Questions</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    .hidden { display: none !important; }
+    .en-block { direction: ltr; unicode-bidi: isolate; text-align: left; }
+    .ar-block { direction: rtl; unicode-bidi: isolate; text-align: right; line-height: 1.85; }
+    bdi { unicode-bidi: isolate; direction: ltr; display: inline-block; }
+
+    .opt-btn {
+      transition: border-color 140ms ease, background-color 140ms ease, transform 80ms ease;
+    }
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background-color: color-mix(in srgb, var(--primary) 8%, var(--card));
+    }
+    .opt-selected {
+      border-color: var(--primary) !important;
+      background-color: color-mix(in srgb, var(--primary) 12%, var(--card)) !important;
+    }
+    .opt-correct {
+      border-color: var(--success) !important;
+      background-color: color-mix(in srgb, var(--success) 13%, var(--card)) !important;
+    }
+    .opt-wrong {
+      border-color: var(--error) !important;
+      background-color: color-mix(in srgb, var(--error) 12%, var(--card)) !important;
+    }
+    .box-correct {
+      border-color: color-mix(in srgb, var(--success) 55%, var(--border));
+      background-color: color-mix(in srgb, var(--success) 9%, var(--card));
+    }
+    .box-wrong {
+      border-color: color-mix(in srgb, var(--error) 40%, var(--border));
+      background-color: color-mix(in srgb, var(--error) 6%, var(--card));
+    }
+    .badge-2026 {
+      border-color: color-mix(in srgb, var(--warning) 60%, var(--border));
+      background-color: color-mix(in srgb, var(--warning) 16%, transparent);
+      color: var(--warning);
+    }
+    .badge-primary {
+      border-color: color-mix(in srgb, var(--primary) 45%, var(--border));
+      background-color: color-mix(in srgb, var(--primary) 14%, transparent);
+      color: var(--primary);
+    }
+    .nav-cell-answered {
+      border-color: var(--primary);
+      background-color: color-mix(in srgb, var(--primary) 18%, var(--card));
+      color: var(--foreground);
+    }
+    .nav-cell-flagged {
+      box-shadow: inset 0 0 0 2px var(--warning);
+    }
+    .nav-cell-correct {
+      border-color: var(--success) !important;
+      background-color: color-mix(in srgb, var(--success) 22%, var(--card)) !important;
+      color: var(--foreground) !important;
+    }
+    .nav-cell-wrong {
+      border-color: var(--error) !important;
+      background-color: color-mix(in srgb, var(--error) 20%, var(--card)) !important;
+      color: var(--foreground) !important;
+    }
+    .timer-warn { color: var(--warning) !important; }
+    .timer-crit { color: var(--error) !important; font-weight: 700; }
+    .tab-active {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .tab-idle {
+      background-color: var(--card);
+      color: var(--foreground);
+      border-color: var(--border);
+    }
+    .tab-idle:hover {
+      border-color: var(--primary);
+    }
+    .scroll-mt-header { scroll-margin-top: 120px; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+
+  <!-- Sticky Control Header -->
+  <header class="sticky top-0 z-30 border-b border-[var(--border)] bg-[var(--background)]/95 backdrop-blur">
+    <div class="max-w-5xl mx-auto px-3 sm:px-5 py-2.5 space-y-2">
+      <!-- Top row: Title + Mode Toggle + Timer -->
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-2">
+            <h1 class="text-sm sm:text-base font-bold tracking-tight text-[var(--foreground)] truncate">
+              PEBC Part I (MCQ) · Dec 2026 Mock Exam
+            </h1>
+            <span class="text-xs px-2 py-0.5 rounded-full border badge-2026 font-semibold whitespace-nowrap">70 Qs · Blueprint</span>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">
+            May 2021–2025 Themes · Verified to Dec 2026 Canadian Guidelines (CSR Oct 2026, HTN 2025, HFnrEF 2025, Rybelsus 2026, Gonorrhea 500 mg)
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-1.5">
+          <!-- Mode Switcher -->
+          <div class="inline-flex rounded-lg border border-[var(--border)] p-0.5 bg-[var(--card)]" role="group" aria-label="Exam mode">
+            <button type="button" id="btn-mode-study" class="px-2.5 py-1 text-xs font-semibold rounded-md transition tab-active whitespace-nowrap">
+              📖 Study Mode
+            </button>
+            <button type="button" id="btn-mode-exam" class="px-2.5 py-1 text-xs font-semibold rounded-md transition text-[var(--muted-foreground)] whitespace-nowrap">
+              ⏱️ Timed Exam (91m)
+            </button>
+          </div>
+
+          <!-- Timer Display -->
+          <div id="timer-box" class="hidden inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-mono tabular-nums">
+            <span id="timer-display" class="font-semibold text-[var(--foreground)]">91:00</span>
+            <button type="button" id="btn-timer-toggle" class="px-1.5 py-0.5 rounded border border-[var(--border)] hover:border-[var(--primary)] text-[var(--foreground)]">
+              Pause
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second row: Progress + Primary Actions -->
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div class="flex flex-wrap items-center gap-2 text-[var(--muted-foreground)]">
+          <span id="progress-pill" class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] font-medium tabular-nums">
+            Answered: 0 / 70
+          </span>
+          <span id="flagged-pill" class="px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--card)] tabular-nums">
+            Flagged: 0
+          </span>
+          <span id="mode-hint" class="hidden sm:inline">
+            Click any option to reveal EN + Egyptian Arabic explanations immediately.
+          </span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button type="button" id="btn-toggle-nav" class="px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--card)] hover:border-[var(--primary)] text-[var(--foreground)] font-medium">
+            Grid (1–70)
+          </button>
+          <button type="button" id="btn-show-all" class="px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--card)] hover:border-[var(--primary)] text-[var(--foreground)] font-medium">
+            Show All
+          </button>
+          <button type="button" id="btn-submit" class="px-3 py-1 rounded-md border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold hover:opacity-90">
+            Submit Exam &amp; Grade
+          </button>
+          <button type="button" id="btn-reset" class="px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--card)] hover:border-[var(--error)] text-[var(--foreground)] font-medium">
+            Reset
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-3 sm:px-5 py-4 space-y-4">
+
+    <!-- Storage notice (only shown if localStorage throws SecurityError) -->
+    <div id="storage-notice" class="hidden text-xs px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)]">
+      Session progress is kept in memory only (browser preview storage is restricted).
+    </div>
+
+    <!-- Collapsible Question Navigator Grid -->
+    <section id="navigator-panel" class="hidden rounded-xl border border-[var(--border)] bg-[var(--card)] p-3 sm:p-4 space-y-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <span class="font-semibold text-[var(--foreground)]">Question Navigator (1–70)</span>
+        <div class="flex flex-wrap items-center gap-3 text-[var(--muted-foreground)]">
+          <span class="inline-flex items-center gap-1"><span class="w-3 h-3 rounded-sm border border-[var(--primary)] bg-[var(--primary)]/20 inline-block"></span> Answered</span>
+          <span class="inline-flex items-center gap-1"><span class="w-3 h-3 rounded-sm border border-[var(--border)] inline-block" style="box-shadow: inset 0 0 0 2px var(--warning);"></span> Flagged</span>
+          <span class="inline-flex items-center gap-1"><span class="w-3 h-3 rounded-sm border border-[var(--success)] bg-[var(--success)]/25 inline-block"></span> Correct</span>
+          <span class="inline-flex items-center gap-1"><span class="w-3 h-3 rounded-sm border border-[var(--error)] bg-[var(--error)]/25 inline-block"></span> Wrong</span>
+        </div>
+      </div>
+      <div id="nav-grid" class="grid grid-cols-7 sm:grid-cols-10 md:grid-cols-14 gap-1.5" style="grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));"></div>
+    </section>
+
+    <!-- Score Report Banner (revealed on Submit) -->
+    <section id="score-report" class="hidden rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 sm:p-5 space-y-4">
+      <div class="flex flex-wrap items-start justify-between gap-3">
+        <div class="space-y-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <h2 class="text-lg sm:text-xl font-bold text-[var(--foreground)]" id="score-headline">Score: 0 / 70 (0%)</h2>
+            <span id="readiness-badge" class="text-xs px-2.5 py-0.5 rounded-full border font-semibold"></span>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)]" id="score-subline">
+            Practice benchmark ~70% — Note: this is a self-assessment practice target, NOT an official PEBC cut score or scaled passing mark.
+          </p>
+          <p class="text-xs text-[var(--muted-foreground)] tabular-nums" id="score-meta"></p>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <button type="button" data-status-filter="all" class="px-2.5 py-1 text-xs rounded-md border font-medium tab-active">All (70)</button>
+          <button type="button" data-status-filter="wrong" class="px-2.5 py-1 text-xs rounded-md border font-medium tab-idle">Wrong Only</button>
+          <button type="button" data-status-filter="flagged" class="px-2.5 py-1 text-xs rounded-md border font-medium tab-idle">Flagged Only</button>
+          <button type="button" data-status-filter="updated" class="px-2.5 py-1 text-xs rounded-md border font-medium tab-idle">Updated for 2026</button>
+        </div>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-xs font-semibold uppercase tracking-wide text-[var(--muted-foreground)]">
+          Category Breakdown (click a category to filter)
+        </h3>
+        <div id="cat-breakdown" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+      </div>
+    </section>
+
+    <!-- Category & Status Filters + Search -->
+    <section class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-3 space-y-2.5">
+      <div class="flex flex-wrap items-center gap-1.5 overflow-x-auto" id="cat-filters"></div>
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[var(--border)]">
+        <div class="flex flex-wrap items-center gap-1.5" id="status-filters">
+          <button type="button" data-status="all" class="px-2.5 py-1 text-xs rounded-md border font-medium tab-active">All</button>
+          <button type="button" data-status="wrong" class="px-2.5 py-1 text-xs rounded-md border font-medium tab-idle">Wrong Only</button>
+          <button type="button" data-status="flagged" class="px-2.5 py-1 text-xs rounded-md border font-medium tab-idle">Flagged Only</button>
+          <button type="button" data-status="updated" class="px-2.5 py-1 text-xs rounded-md border font-medium tab-idle">Updated for 2026</button>
+        </div>
+        <div class="flex items-center gap-2 min-w-0 flex-1 sm:flex-initial">
+          <input id="search-input" type="search" placeholder="Search topic, drug, guideline..." class="w-full sm:w-56 px-2.5 py-1 text-xs rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] placeholder-[var(--muted-foreground)] focus:outline-none focus:border-[var(--primary)]" />
+          <span id="showing-count" class="text-xs text-[var(--muted-foreground)] whitespace-nowrap tabular-nums">70 shown</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Questions Container -->
+    <section id="questions-container" class="space-y-4"></section>
+
+    <!-- Empty Filter State -->
+    <div id="empty-state" class="hidden rounded-xl border border-[var(--border)] bg-[var(--card)] p-8 text-center space-y-2">
+      <p class="text-sm font-semibold text-[var(--foreground)]">No questions match the current filter.</p>
+      <button type="button" id="btn-clear-filters" class="px-3 py-1.5 text-xs rounded-md border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">
+        Reset Filters
+      </button>
+    </div>
+
+    <!-- Bottom Submit Bar -->
+    <footer class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 flex flex-wrap items-center justify-between gap-3 text-xs">
+      <div class="text-[var(--muted-foreground)]">
+        <strong class="text-[var(--foreground)]">Balanced Answer Key:</strong>
+        14 A · 14 B · 14 C · 14 D · 14 E · Official blueprint practice proportions · Self-contained offline exam.
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" id="btn-scroll-top" class="px-3 py-1.5 rounded-md border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] text-[var(--foreground)] font-medium">
+          Back to Top
+        </button>
+        <button type="button" id="btn-submit-bottom" class="px-3 py-1.5 rounded-md border border-[var(--primary)] bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">
+          Submit Exam &amp; Grade
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const QUIZ = [{"id":1,"cat":"LAW","theme":"May 2025 · CSR Oct 2026 Consolidation","updated2026":true,"stem":"Effective October 1, 2026, Health Canada's new Controlled Substances Regulations (CSR, SOR/2025-242) came into force across Canada. A community pharmacy owner asks how the CSR consolidates legacy federal rules and affects central-fill operations and patient personal travel limits. Which statement is MOST accurate?","opts":{"A":"The CSR replaces only the Benzodiazepines and Other Targeted Substances Regulations, while narcotics remain under the Narcotic Control Regulations and central-fill pharmacies still need a dealer's licence.","B":"The CSR replaces the Narcotic Control Regulations, the Benzodiazepines and Other Targeted Substances Regulations, and Parts G and J of the Food and Drug Regulations; central-fill pharmacies no longer require a dealer's licence, and personal-use travel limits expand from 30 to 90 days.","C":"The CSR transfers jurisdiction over drug scheduling from Health Canada to individual provincial pharmacy colleges and shortens personal travel limits to 14 days.","D":"The CSR permits community pharmacies to manufacture wholesale bulk narcotics without a dealer's licence and extends the pharmacist pandemic exemption indefinitely.","E":"The CSR eliminates all federal prescription record-retention requirements and allows patients to import controlled substances without any day-supply limit."},"ans":"B","why":"Effective October 1, 2026, Health Canada's CSR (SOR/2025-242) consolidates the NCR, BOTSR, Parts G & J of the FDR, and New Classes of Practitioners Regulations into one framework. Central-fill pharmacies fulfilling prescriptions no longer need a dealer's licence, and the personal-use import/export limit for controlled substances (excluding restricted drugs) expanded from 30 days to 90 days. بالعربي: من 1 أكتوبر 2026 لائحة CSR الجديدة جمعت كل اللوائح الفيدرالية للمواد المراقَبة في قانون واحد (NCR وBOTSR وParts G/J)، وخلّت صيدليات الـ central fill تشتغل من غير dealer's licence، وزوّدت حد السفر الشخصي من 30 لـ 90 يوم.","wrong":{"A":"الـ CSR لغت الـ NCR وParts G/J كمان مش الـ BOTSR بس، وصيدليات الـ central fill مبقتش محتاجة dealer's licence.","C":"تحديد الجداول (scheduling) لسه سلطة فيدرالية تحت Health Canada، وحد السفر زاد لـ 90 يوم مش قلّ لـ 14 يوم.","D":"التصنيع بالجملة لسه محتاج dealer's licence، والإعفاء المؤقت بتاع كورونا انتهى يوم 30 سبتمبر 2026 واتستبدل بالـ CSR.","E":"الاحتفاظ بالسجلات الفيدرالية لسه إجباري (على الأقل سنتين)، والسفر الشخصي ليه سقف 90 يوم مش مفتوح."}},{"id":2,"cat":"LAW","theme":"CSR Oct 2026 · Therapeutic Substitution","updated2026":true,"stem":"A patient in Ontario presents a valid prescription for Hydromorph Contin 6 mg capsules (3 refills remaining; 1 already dispensed). Due to a national manufacturer shortage, 6 mg capsules are unavailable. Under section 100 of the federal Controlled Substances Regulations (CSR, effective October 1, 2026), which action is permissible?","opts":{"A":"The pharmacist may only substitute the original prescription and must reset the refill count back to 3 refills to avoid gaps in therapy.","B":"The pharmacist may substitute any controlled substance automatically in every Canadian province and territory, even if provincial law prohibits it.","C":"A regulated pharmacy technician may independently perform the therapeutic substitution as long as the prescriber is notified within 72 hours.","D":"The pharmacist may therapeutically substitute another controlled substance with a similar therapeutic effect for only the remaining 2 refills, provided provincial pharmacy legislation authorizes the substitution.","E":"Federal law still strictly prohibits pharmacists from therapeutically substituting any Schedule I opioid under all circumstances."},"ans":"D","why":"Under CSR s. 100 (effective October 1, 2026), pharmacists gain federal authority to therapeutically substitute a controlled substance with another expected to have a similar therapeutic effect ONLY where authorized by provincial/territorial law. Any substitution applies strictly to the remaining un-dispensed refills (here, 2 refills). بالعربي: تحت CSR الجديدة (المادة 100)، الصيدلي يقدر يعمل therapeutic substitution لمادة مراقَبة بشرط يكون مسموح في قانون المقاطعة بتاعته، وبيتطبق على الـ refills المتبقية بس (هنا اتنين مش تلاتة).","wrong":{"A":"ممنوع ترجّع عدد الـ refills للأصل؛ الـ substitution بيتعمل على الباقي بس (2 refills).","B":"الصلاحية الفيدرالية لازم تتماشى مع قانون المقاطعة؛ لو المقاطعة مش بتسمح، الصيدلي ما يقدرش يعمل الـ substitution.","C":"الـ therapeutic substitution ده قرار إكلينيكي خاص بالصيدلي بس، مش من صلاحيات الـ pharmacy technician.","E":"ده كان الوضع القديم قبل أكتوبر 2026؛ دلوقتي CSR سمحت به فيديرالياً لو المقاطعة بتسمح."}},{"id":3,"cat":"LAW","theme":"CSR Oct 2026 · Transfers & Refill Intervals","updated2026":true,"stem":"On November 15, 2026, a patient asks to transfer a lorazepam 1 mg prescription (originally received at Pharmacy A on February 1, 2025, with 2 remaining refills and NO refill interval written by the prescriber) from Pharmacy B to Pharmacy C in another province. How does the CSR (October 2026) govern this transfer and refill?","opts":{"A":"The 2-year transfer clock resets to November 15, 2026, extending validity until November 15, 2028.","B":"The prescription is invalid because federal law requires the prescriber to write an exact refill interval on every controlled substance prescription.","C":"The transfer must be refused because controlled substance prescriptions may only be transferred once in Canada.","D":"The prescription may be transferred because transfers are unlimited in number within 2 years of original receipt (until February 1, 2027), and the pharmacist may dispense remaining refills without a prescriber-specified interval based on clinical assessment.","E":"Only inter-provincial transfers of Schedule IV drugs are prohibited; intra-provincial transfers are allowed."},"ans":"D","why":"Under the October 2026 CSR, a controlled substance prescription can be transferred between pharmacists/technicians in Canada with NO limit on the number of transfers, provided it occurs within 2 years of the date it was ORIGINALLY received (Feb 1, 2025 → expires Feb 1, 2027). Also, prescriber-specified refill intervals are no longer mandatory (though if written, they must be respected). بالعربي: تحت CSR الجديدة، مفيش حد أقصى لعدد مرات نقل روشتات المواد المراقَبة داخل كندا طالما لسه جوه السنتين من تاريخ أول استلام أصلي (فبراير 2025 لحد فبراير 2027)، ومش شرط الطبيب يكتب فاصل زمني للـ refills بس لو كتبه لازم نحترمه.","wrong":{"A":"السنتين بيتحسبوا من تاريخ أول استلام للروشتة الأصلية، مش بيتجددوا مع كل تحويل.","B":"الـ CSR شالت شرط كتابة الفاصل الزمني الإجباري من الطبيب؛ الصيدلي يقيّم إكلينيكياً لو مش مكتوب.","C":"الشرط القديم بتاع مرة واحدة بس اتلغى في الـ CSR الجديدة؛ دلوقتي مفيش حد لعدد مرات النقل.","E":"النقل مسموح بين الصيدليات المرخصة في كندا كلها مش جوه نفس المقاطعة بس."}},{"id":4,"cat":"LAW","theme":"CSR Oct 2026 · Loss/Theft & Destruction","updated2026":true,"stem":"During a routine narcotics reconciliation, a pharmacy manager discovers an unexplained shortage of 45 oxycodone 10 mg tablets. Separately, the pharmacy also has expired hydromorphone tablets and patient-returned fentanyl patches awaiting disposal. What is the CORRECT action under Health Canada's CSR (October 2026)?","opts":{"A":"Wait until the annual inventory audit before reporting the shortage, and obtain written Health Canada authorization before destroying patient returns.","B":"Report the unexplained shortage to Health Canada's Office of Controlled Substances within 10 days of discovery, and destroy the expired stock and patient returns on site with an authorized witness without requesting prior Health Canada approval.","C":"Report the shortage to Health Canada within 60 days and mail the expired narcotics directly to Health Canada for incineration.","D":"Have a single pharmacy technician destroy the expired tablets alone in the trash after dissolving them in water.","E":"Report the unexplained shortage to police only within 24 hours; Health Canada no longer requires loss or theft reporting from pharmacies."},"ans":"B","why":"Under Health Canada's October 2026 CSR guidance for community pharmacies, unexplained shortages/loss or theft must be reported to the Office of Controlled Substances within 10 days after discovery. Pharmacists/technicians may destroy expired stock and patient returns locally in a witnessed, irreversible (unusable) manner WITHOUT prior Health Canada approval. بالعربي: النقص غير المبرر لازم يتبلّغ لـ Office of Controlled Substances في خلال 10 أيام من اكتشافه، وإعدام الأدوية المنتهية ومرتجعات المرضى بيتعمل في الصيدلية بحضور شاهد مؤهل من غير ما نستنى موافقة مسبقة من Health Canada.","wrong":{"A":"ماينفعش تستنى الجرد السنوي، ومعدش مطلوب موافقة مسبقة لإعدام الأدوية المنتهية أو مرتجعات المرضى.","C":"المهلة 10 أيام مش 60 يوم، ومفيش إرسال بالبريد لـ Health Canada لإعدام المخدرات.","D":"الإعدام لازم يكون في حضور شاهد وبشكل يجعل المادة غير قابلة للاستخدام، مش رمي في الزبالة لوحدها.","E":"التبليغ لـ Health Canada لسه إجباري خلال 10 أيام بجانب إبلاغ الشرطة عند الاشتباه في سرقة."}},{"id":5,"cat":"LAW","theme":"May 2023 · Pharmacy Technician Scope","updated2026":false,"stem":"A busy community pharmacy employs a regulated pharmacy technician (RPhT) and a pharmacist. Which task MUST be performed exclusively by the pharmacist and CANNOT be delegated independently to the RPhT?","opts":{"A":"Performing the final technical accuracy check (independent double check / product release) for a prescription already clinically verified by a pharmacist.","B":"Receiving a verbal prescription for a non-controlled drug from a physician's office (where permitted provincially).","C":"Completing a non-complex prescription transfer of a non-controlled maintenance drug to another pharmacy.","D":"Reconstituting an oral antibiotic suspension and verifying correct DIN, lot number, and expiry date.","E":"Clinically evaluating a drug-therapy problem (e.g., adjusting a warfarin dose or performing therapeutic substitution) and counselling the patient on a new medication."},"ans":"E","why":"Regulated pharmacy technicians own the TECHNICAL aspects of dispensing (product release, transcription/verbal orders where allowed, compounding, transfers). Pharmacists retain exclusive responsibility for CLINICAL judgment, therapeutic assessment, drug-therapy problem resolution, adaptation/substitution, and patient counselling. بالعربي: الصيدلي هو الوحيد المسؤول عن القرار الإكلينيكي، تقييم مشاكل الدواء، تعديل الجرعات، الـ therapeutic substitution، والـ patient counselling؛ الـ technician شغله تقني (فحص المنتج، التحضير، النقل).","wrong":{"A":"الـ final technical check وإصدار المنتج بعد مراجعة الصيدلي الإكلينيكية من صميم شغل الـ RPhT.","B":"استلام أوامر شفوية غير مراقَبة مسموح للـ RPhT في أغلب المقاطعات.","C":"نقل الروشتات العادية بين الصيدليات من صلاحيات الـ RPhT المرخّص.","D":"تحضير المعلقات ومراجعة الـ DIN وتاريخ الصلاحية مهام تقنية مسموحة للـ RPhT."}},{"id":6,"cat":"LAW","theme":"May 2022 · Ethics · Mature Minor Confidentiality","updated2026":false,"stem":"A 15-year-old female comes alone to your pharmacy requesting emergency contraception (levonorgestrel). She demonstrates clear understanding of how the medication works, its side effects, and alternatives. Her father later calls asking whether his daughter purchased anything. What is the MOST ethical and legally appropriate response?","opts":{"A":"Decline to confirm or deny whether she visited the pharmacy or received any medication, respecting the mature minor's right to confidentiality.","B":"Tell the father she was in the store, but refuse to name the medication.","C":"Refuse to sell emergency contraception in the future without written parental consent.","D":"Inform the father that she bought emergency contraception because she is under 18 years old.","E":"Call the girl's school nurse to inform her of the purchase as a safety precaution."},"ans":"A","why":"Under Canadian law and pharmacy codes of ethics, a 'mature minor' who demonstrates capacity to understand risks, benefits, and alternatives can consent independently to confidential reproductive/STI care. Confirming even her presence breaches privacy. بالعربي: في كندا، الـ mature minor اللي بتفهم الدواء ومخاطره وبدائله ليها حق كامل في السرية الطبية؛ حتى تأكيد إنها زارت الصيدلية يعتبر خرق للخصوصية.","wrong":{"B":"حتى تأكيد إنها كانت في الصيدلية بيكشف معلومة صحية خاصة وده ممنوع.","C":"الـ emergency contraception مش محتاج موافقة ولي الأمر لـ mature minor.","D":"السن تحت 18 مش بيمنع السرية طالما القاصر ناضجة وقادرة تفهم وتوافق (mature minor).","E":"إبلاغ المدرسة خرق جسيم للسرية ومفيش مبرر قانوني ليه."}},{"id":7,"cat":"LAW","theme":"May 2024 · Ethics · Conscientious Objection","updated2026":false,"stem":"A pharmacist has a deeply held personal moral objection to dispensing Mifegymiso (mifepristone/misoprostol). A patient arrives with a valid prescription for Mifegymiso and states she is already at Day 56 of gestation. What is the pharmacist's ethical obligation?","opts":{"A":"Provide respectful, non-judgmental care and promptly facilitate access to another pharmacist or pharmacy able to dispense the medication without delaying treatment.","B":"Post the patient's prescription details on the provincial college public forum to seek peer opinion.","C":"Lecture the patient on alternative options and refuse to return the prescription until she sees a counsellor.","D":"Dispense only the misoprostol portion of the kit to compromise with personal values.","E":"Simply hand back the prescription and tell the patient to figure it out on her own because personal beliefs override continuity of care."},"ans":"A","why":"Pharmacists may exercise conscientious objection ONLY if patient care is not compromised or delayed. They must remain non-judgmental, protect dignity, and arrange timely referral/access (especially critical with gestational-age cutoffs like 63 days). بالعربي: الصيدلي من حقه الاعتراض الأخلاقي بس بشرط ما يعطّلش المريض ومايحكمش عليه، ولازم يوجّهه فوراً وبأدب لصيدلي أو صيدلية تانية تصرفله الدواء خصوصاً عشان عامل الوقت.","wrong":{"B":"نشر بيانات مريضة ده خرق فادح للسرية.","C":"الوعظ أو حجز الروشتة غير أخلاقي وممنوع وبيعرض المريضة لتأخير خطير.","D":"صرف نص الكيت (misoprostol لوحده) خطر طبي وتغيير غير مصرح بيه في الروشتة.","E":"رفض المساعدة في التحويل بيسيب المريضة بدون رعاية وبيخالف مبدأ continuity of care."}},{"id":8,"cat":"LAW","theme":"May 2021 · Ethics · Conflict of Interest","updated2026":false,"stem":"A pharmaceutical sales representative offers to pay for an all-expenses-paid weekend resort conference for a pharmacist and spouse in exchange for recommending their brand-name SGLT2 inhibitor to prescribers during academic detailing visits. How should the pharmacist respond?","opts":{"A":"Accept the conference for the pharmacist only, declining the spouse's ticket to make it acceptable.","B":"Decline the offer completely to avoid a real or perceived conflict of interest and preserve independent, evidence-based clinical judgment.","C":"Ask the representative to pay the equivalent cash donation directly into the pharmacist's personal bank account.","D":"Accept the trip provided the pharmacist discloses it to patients during counselling.","E":"Accept the gift only if the drug is listed on the provincial drug benefit formulary."},"ans":"B","why":"Accepting extravagant gifts, travel, or hospitality tied to promoting a specific brand creates a direct conflict of interest and violates Canadian pharmacy codes of ethics (and Innovative Medicines Canada standards). Disclosure does not cure an improper inducement. بالعربي: قبول رحلات أو هدايا من شركات أدوية مقابل ترويج منتج معين ده conflict of interest صريح وضد أخلاقيات المهنة، والإفصاح وحده مش بيحل المشكلة؛ لازم الرفض الكامل.","wrong":{"A":"حتى لو للـ pharmacist لوحده، السفرية المدفوعة مقابل الترويج لسه تضارب مصالح.","C":"تحويلها لكاش شخصي أسوأ بكتير وبيعتبر رشوة/عمولة.","D":"الإفصاح للمريض مش بيخلي الهدية غير الأخلاقية مقبولة.","E":"وجود الدواء في الـ formulary ملوش علاقة بأخلاقيات قبول الهدايا."}},{"id":9,"cat":"LAW","theme":"May 2023 · ISMP Canada · Abbreviations & Tall Man","updated2026":false,"stem":"During order entry, you review a handwritten hospital prescription that reads: 'Morphine 5.0 mg SC q4h PRN pain; Hydralazine 25 mg PO QD; Humalog 8 U SC AC.' Which set of safety fixes directly aligns with ISMP Canada 'Do Not Use' abbreviation and Tall Man lettering guidelines?","opts":{"A":"Convert 'q4h' to 'Q.I.D.' and replace '8 U' with '8 IU' to prevent 10-fold dosing errors.","B":"Write '.5 mg' without a leading zero, replace 'QD' with 'OD', and abbreviate units as 'IU' for clarity.","C":"Write 'hydralazine' in all lowercase and replace 'Morphine' with 'MSO4' to save label space.","D":"Keep '5.0 mg' to show precision, replace 'SC' with 'SQ', and keep 'U' because it is standard.","E":"Remove the trailing zero ('5 mg'), replace 'QD' with 'daily', replace 'U' with 'units', and display 'hydrALAZINE' (distinct from 'hydroXYzine') using Tall Man lettering."},"ans":"E","why":"ISMP Canada flags trailing zeros ('5.0' misread as '50'), 'U' (misread as '0' or '4'), 'IU' (misread as 'IV'), 'QD/QOD' (confused with 'QID'), 'MSO4' (confused with 'MgSO4'), and look-alike pairs like hydrALAZINE vs hydroXYzine. Always write '5 mg', 'daily', 'units', and use Tall Man lettering. بالعربي: توصيات ISMP Canada بتمنع الصفر بعد العلامة (5.0 تتقري 50)، وبتمنع U وIU وQD وMSO4، وبتستخدم Tall Man lettering للتفريق بين الأسماء المتشابهة زي hydrALAZINE وhydroXYzine.","wrong":{"A":"q4h مش بتساوي QID، وIU ممنوعة برضه.","B":"نسيان الصفر قبل العلامة (.5) خطير، وOD ممكن تتقري right eye، وIU بتتقري IV.","C":"MSO4 من الاختصارات الممنوعة لأنها بتتلخبط مع MgSO4.","D":"5.0 mg وU هما السبب الرئيسي لأخطاء جرعات 10 أضعاف."}},{"id":10,"cat":"LAW","theme":"ISMP Canada Alert (Sept 2026) · Rybelsus Formulation","updated2026":true,"stem":"On September 30, 2026, ISMP Canada issued a safety bulletin warning of dosing errors during the transition to the new optimized formulation of oral semaglutide (Rybelsus). A patient previously stabilized on the ORIGINAL 14 mg daily tablet brings a new prescription written for 'Rybelsus 9 mg PO daily'. How should the pharmacist verify and prevent error?","opts":{"A":"Refuse to dispense 9 mg and automatically give three original 3 mg tablets daily without counselling.","B":"Treat all Rybelsus strengths as mg-for-mg interchangeable because oral semaglutide bioavailability is identical across formulations.","C":"Recognize that the new optimized formulation (1.5 mg, 4 mg, 9 mg) has higher bioavailability and is equivalent to the original 3 mg, 7 mg, 14 mg strengths—confirm the exact formulation/box on the shelf and counsel the patient NOT to double up or mix old and new tablets.","D":"Substitute subcutaneous semaglutide 9 mg weekly directly to avoid tablet confusion.","E":"Tell the patient that 9 mg is a dose reduction from 14 mg and instruct them to take two 9 mg tablets daily for equivalent control."},"ans":"C","why":"Launched in Canada in June 2026, the optimized Rybelsus (2G) tablets (1.5 mg, 4 mg, 9 mg) have higher bioavailability and match the ORIGINAL 3 mg, 7 mg, and 14 mg strengths respectively. As ISMP Canada highlighted on Sept 30, 2026, they are NOT mg-for-mg interchangeable; double-checking the formulation prevents severe GI toxicity or underdosing. بالعربي: في تحذير ISMP Canada (سبتمبر 2026)، التركيبة الجديدة لـ Rybelsus (تركيزات 1.5 و4 و9 مجم) ليها امتصاص أعلى وبتعادل القديمة (3 و7 و14 مجم) بالترتيب؛ يعني مش متكافئين مجم-لـ-مجم، ولازم نأكد على المريض مايخلطش بينهم.","wrong":{"A":"تلات أقراص 3 مجم قديمة بتدي 9 مجم من التركيبة القديمة (أقل من 14 مجم)، وكمان من غير استشارة ده غلط.","B":"التكافؤ مش مجم-لـ-مجم بسبب اختلاف الـ bioavailability بين التركيبتين.","D":"أقراص Rybelsus وOzempic (حقن) ليهم جرعات مختلفة تماماً؛ 9 مجم حقن أسبوعي جرعة قاتلة/شديدة السمية!","E":"أخذ قرصين من 9 مجم جديدة ده بيعادل 28 مجم قديمة وده overdose خطير!"}},{"id":11,"cat":"LAW","theme":"May 2022 · Drug Information References","updated2026":false,"stem":"A critical care nurse calls asking whether IV pantoprazole and IV cefepime can be infused concurrently through the SAME Y-site line for a patient with limited venous access. Which reference is the FIRST-LINE, most authoritative resource to answer this specific question?","opts":{"A":"Natural Medicines Database.","B":"LactMed / Briggs Drugs in Pregnancy and Lactation.","C":"Compendium of Therapeutics for Minor Ailments (CTMA).","D":"Canadian Immunization Guide (CIG).","E":"Trissel's / Handbook on Injectable Drugs (or King Guide to Parenteral Admixtures)."},"ans":"E","why":"Trissel's (Handbook on Injectable Drugs, now hosted in Lexicomp/Micromedex) and King Guide to Parenteral Admixtures are the gold-standard references for IV Y-site physical/chemical compatibility and stability. بالعربي: مرجع Trissel's أو King Guide هم المرجع الذهبي الأول لتوافق الأدوية الوريدية (Y-site compatibility) وثبات المحاليل.","wrong":{"A":"ده مرجع الأعشاب والمكملات الغذائية (NHPs) مش التوافق الوريدي.","B":"ده للحمل والرضاعة بس.","C":"ده للأمراض البسيطة في الصيدلية المجتمعية (Minor Ailments).","D":"ده مرجع التطعيمات واللقاحات الكندي."}},{"id":12,"cat":"LAW","theme":"CDSA Schedules · Tramadol & Carisoprodol (2025/2026)","updated2026":true,"stem":"A pharmacist receives two prescriptions: one for tramadol 50 mg tablets and one for carisoprodol (a centrally acting sedative muscle relaxant). Which statement CORRECTLY describes their federal Canadian CDSA scheduling status as of December 2026?","opts":{"A":"Both tramadol and carisoprodol are uncontrolled Prescription Drug List (PDL) items with no federal tracking requirements.","B":"Tramadol is controlled under Schedule I of the CDSA (since March 2022), and carisoprodol is permanently controlled under Schedule IV of the CDSA (since November 2025); federal controlled substance records must be retained for at least 2 years.","C":"Tramadol is Schedule IV (targeted substance) and carisoprodol is Schedule I (narcotic).","D":"Tramadol may be sold without a prescription in low-dose combination tablets containing acetaminophen and caffeine.","E":"Carisoprodol is an OTC Schedule II behind-the-counter muscle relaxant in Canada."},"ans":"B","why":"Tramadol moved off the PDL to CDSA Schedule I (narcotic controls) on March 31, 2022. Carisoprodol was permanently added to CDSA Schedule IV (SOR/2025-221/222, Nov 2025) as a targeted substance. Under CSR s. 123 (Oct 2026), federal retention for controlled substance records is ≥2 years (provinces may require longer). بالعربي: الـ Tramadol اتنقل لـ Schedule I من مارس 2022، والـ Carisoprodol اتضاف بشكل دائم لـ Schedule IV في نوفمبر 2025، ومدة حفظ السجلات الفيدرالية على الأقل سنتين (وممكن المقاطعة تطلب أكتر).","wrong":{"A":"الاتنين مش PDL عادية؛ الاتنين دلوقتي تحت رقابة الـ CDSA الفيدرالية.","C":"الترتيب معكوس: tramadol هو Schedule I وcarisoprodol هو Schedule IV.","D":"مفيش tramadol من غير روشتة في كندا، وحتى التركيبات مع acetaminophen بتخضع لـ Schedule I (مش زي كوديين الجرعات القليلة).","E":"carisoprodol مش OTC ولا Schedule II؛ ده دواء مراقَب Schedule IV."}},{"id":13,"cat":"CALC","theme":"May 2025 · SI Cockcroft-Gault CrCl","updated2026":false,"stem":"A 72-year-old female (height 163 cm, actual weight 55 kg [IBW ≈ 55.1 kg]) has a stable serum creatinine (SCr) of 136 µmol/L. Using the Canadian SI Cockcroft-Gault equation (CrCl = [(140 − age) × weight (kg) × 1.04] / SCr [µmol/L] for females), what is her estimated creatinine clearance (CrCl)?","opts":{"A":"33.8 mL/min","B":"19.5 mL/min","C":"42.9 mL/min","D":"57.2 mL/min","E":"28.6 mL/min"},"ans":"E","why":"Because actual weight (55 kg) ≈ IBW (55.1 kg), use 55 kg: CrCl = [(140 − 72) × 55 × 1.04] / 136 = (68 × 55 × 1.04) / 136 = 3889.6 / 136 = 28.6 mL/min (<30 mL/min — flags renal dose adjustment for DOACs, metformin, nitrofurantoin!). بالعربي: بما إن الوزن الفعلي (55 كجم) بيساوي تقريباً الوزن المثالي (55.1 كجم)، بنعوض مباشرة: (140−72)×55×1.04 على 136 = 3889.6 / 136 = 28.6 mL/min (أقل من 30، يعني لازم نراجع جرعات الكلى).","wrong":{"A":"ده الناتج لو استخدمت ثابت الذكور 1.23 بدل الإناث 1.04 (3889.6×1.23/1.04 = 4600.2 / 136 = 33.8).","B":"أقل بكتير من الناتج الفعلي؛ راجع طرح 140 − 72 = 68.","C":"ده لو غلطت في الحساب أو ما ضربتش في معامل الجنس أو استخدمت عمر أصغر.","D":"ضعف الناتج تقريباً، ممكن بسبب نسيان قسمة SCr الصح أو غلط في الضرب."}},{"id":14,"cat":"CALC","theme":"May 2023 · IV Infusion Rate & Drop Factor","updated2026":false,"stem":"A patient is ordered vancomycin 1 g in 250 mL D5W to be infused over exactly 100 minutes (maximum safe rate 10 mg/min to minimize flushing reaction). The manual IV tubing has a drop factor of 20 gtt/mL. What are the correct infusion pump rate (mL/h) AND manual drip rate (gtt/min)?","opts":{"A":"150 mL/h and 38 gtt/min","B":"200 mL/h and 67 gtt/min","C":"250 mL/h and 83 gtt/min","D":"100 mL/h and 33 gtt/min","E":"150 mL/h and 50 gtt/min"},"ans":"E","why":"Rate (mL/h) = 250 mL ÷ (100/60 h) = 250 × 0.6 = 150 mL/h. Manual drip rate (gtt/min) = (250 mL × 20 gtt/mL) ÷ 100 min = 5000 ÷ 100 = 50 gtt/min. Check drug rate: 1000 mg ÷ 100 min = 10 mg/min (safe!). بالعربي: معدل البامب = 250 ÷ (100/60) = 150 mL/h. ومعدل التنقيط = (250 × 20) ÷ 100 = 50 gtt/min. ومعدل الدواء = 1000 مجم ÷ 100 دقيقة = 10 مجم/دقيقة (آمن).","wrong":{"A":"معدل mL/h صح لكن الـ gtt/min هنا محسوب على drop factor 15 مش 20.","B":"ده محسوب على 75 دقيقة، مش 100 دقيقة.","C":"ده لو اتضخّت في 60 دقيقة بس (16.7 مجم/دقيقة) وده أسرع من المسموح للـ vancomycin.","D":"ده لو اتضخّت في ساعتين ونص (150 دقيقة) مش 100 دقيقة."}},{"id":15,"cat":"CALC","theme":"May 2024 · PK/PD · Beta-Lactam fT>MIC","updated2026":false,"stem":"An ICU patient with Pseudomonas aeruginosa pneumonia is started on piperacillin-tazobactam 4.5 g IV q8h. The pharmacist recommends extending each infusion from 30 minutes to 4 hours. Which pharmacodynamic parameter does this optimize, and what percentage of the 8-hour dosing interval is spent actively infusing?","opts":{"A":"fT > MIC (time-dependent killing); 50% of the dosing interval is spent infusing (compared with 6.25% for 30 min).","B":"AUC24 / MIC; 25% of the interval is spent infusing.","C":"Peak serum trough ratio; 75% of the interval is spent infusing.","D":"Cmax / MIC (concentration-dependent killing); 50% of the interval is spent infusing.","E":"Post-antibiotic effect (PAE); 12.5% of the interval is spent infusing."},"ans":"A","why":"Beta-lactams (penicillins, cephalosporins, carbapenems) exhibit time-dependent bacterial killing governed by fT > MIC (fraction of time free drug stays above the pathogen's MIC). Infusing over 4 h of an 8 h interval = 4/8 = 50% (vs 0.5/8 = 6.25%), maximizing fT > MIC. بالعربي: الـ beta-lactams بتشتغل بالوقت (time-dependent) والمعامل بتاعها هو fT > MIC. مد التسريب لـ 4 ساعات كل 8 ساعات = 50% من الفترة (بدل 6.25% في نص ساعة)، وده بيحافظ على التركيز فوق الـ MIC أطول وقت.","wrong":{"B":"AUC/MIC ده بتاع vancomycin، والنسبة 4/8 = 50% مش 25%.","C":"مافيش معامل اسمه كده، و4 ساعات من 8 هي 50% مش 75%.","D":"Cmax/MIC ده بتاع الـ aminoglycosides اللي بتعتمد على التركيز، مش beta-lactams.","E":"الـ beta-lactams ليها PAE ضعيف/معدوم ماعدا الـ carbapenems، والنسبة غلط (4/8 = 50%)."}},{"id":16,"cat":"CALC","theme":"May 2022 · Pediatric Weight-Based Dose & Rounding","updated2026":false,"stem":"An 18 kg 4-year-old child is diagnosed with acute otitis media (AOM) requiring high-dose amoxicillin at 90 mg/kg/day divided twice daily (BID). The pharmacy stocks amoxicillin 400 mg/5 mL oral suspension. What is the MOST practical, accurate, and safe single dose to label for the parent?","opts":{"A":"10 mL (800 mg) PO twice daily","B":"10.125 mL PO twice daily","C":"20.25 mL (1620 mg) PO twice daily","D":"5 mL (400 mg) PO twice daily","E":"15 mL (1200 mg) PO twice daily"},"ans":"A","why":"Total daily dose = 90 × 18 = 1620 mg/day. Single BID dose = 1620 ÷ 2 = 810 mg/dose. Volume = (810 mg × 5 mL) ÷ 400 mg = 10.125 mL. Standard pediatric rounding (within ±10%) rounds 10.125 mL to 10 mL (800 mg, only 1.2% difference), which parents can measure accurately with an oral syringe. بالعربي: الجرعة اليومية = 90 × 18 = 1620 مجم، يعني الجرعة الواحدة = 810 مجم = 10.125 مل من 400 مجم/5 مل. بنقرّبها بأمان لأقرب رقم عملي (10 مل = 800 مجم، فرق 1.2% بس) عشان الأهل يقيسوها بدقة بالسرنجة.","wrong":{"B":"كتابة 10.125 مل غير عملية ومربكة جداً للأهل وتسبب أخطاء قياس؛ الصح التقريب لـ 10 مل.","C":"دي الجرعة اليومية كاملة مش جرعة واحدة (اتنست القسمة على 2)!","D":"5 مل = 400 مجم مرتين في اليوم = 44 مجم/كجم/يوم (نصف الجرعة المطلوبة، هيفشل العلاج).","E":"15 مل = 1200 مجم مرتين = 133 مجم/كجم/يوم (جرعة زيادة جداً)."}},{"id":17,"cat":"CALC","theme":"May 2025 · Opioid Equianalgesic Conversion","updated2026":false,"stem":"A palliative patient with severe cancer pain is taking controlled-release morphine 60 mg PO q12h (total 120 mg/day). Due to intolerable nausea, the physician switches to immediate-release hydromorphone PO q4h. Using a 5:1 oral morphine-to-oral hydromorphone ratio and applying a 25% reduction for incomplete cross-tolerance, what is the target hydromorphone dose?","opts":{"A":"4 mg PO q4h (24 mg/day total)","B":"6 mg PO q4h (36 mg/day total)","C":"15 mg PO q4h (90 mg/day total)","D":"3 mg PO q4h (18 mg/day total)","E":"2 mg PO q4h (12 mg/day total)"},"ans":"D","why":"Step 1: Total morphine = 60 mg × 2 = 120 mg/day PO. Step 2: 5:1 ratio → 120 ÷ 5 = 24 mg/day PO hydromorphone. Step 3: Reduce by 25% for incomplete cross-tolerance → 24 × 0.75 = 18 mg/day. Step 4: Divided q4h (6 doses/day) → 18 ÷ 6 = 3 mg PO q4h. بالعربي: 120 مجم مورفين ÷ 5 = 24 مجم hydromorphone في اليوم. نقلّل 25% عشان incomplete cross-tolerance → 24 × 0.75 = 18 مجم/يوم. نقسم على 6 جرعات (q4h) = 3 مجم كل 4 ساعات.","wrong":{"A":"ده من غير خصم 25% للـ incomplete cross-tolerance؛ خطر جرعة زيادة وتهدئة/توقف تنفس.","B":"ده تقريباً ضعف الجرعة الصح (36 مجم/يوم)؛ راجع القسمة على 5.","C":"اتنسى التحويل بنسب 5:1 تماماً؛ دي جرعة قاتلة لو اتصرفت!","E":"ده خصم 50% (12 مجم/يوم = 2 مجم q4h)، أقل من المطلوب في المسألة اللي طالبة 25%."}},{"id":18,"cat":"CALC","theme":"May 2023 · EBM · 2×2 Diagnostic Test (PPV)","updated2026":false,"stem":"A rapid screening test is evaluated in 1,000 patients (100 truly have the disease; 900 do not). Results: True Positives (TP) = 90, False Negatives (FN) = 10, False Positives (FP) = 180, True Negatives (TN) = 720. What are the test's Sensitivity and Positive Predictive Value (PPV)?","opts":{"A":"Sensitivity = 90.0%, PPV = 33.3%","B":"Sensitivity = 80.0%, PPV = 98.6%","C":"Sensitivity = 90.0%, PPV = 98.6%","D":"Sensitivity = 90.0%, PPV = 80.0%","E":"Sensitivity = 33.3%, PPV = 90.0%"},"ans":"A","why":"Sensitivity = TP / (TP + FN) = 90 / (90 + 10) = 90/100 = 90.0%. PPV = TP / (TP + FP) = 90 / (90 + 180) = 90/270 = 33.3%. Notice how low prevalence (10%) drives PPV down despite high sensitivity (90%) and specificity (80%)! بالعربي: الحساسية Sensitivity = TP/(TP+FN) = 90/100 = 90%. والقيمة التنبؤية الموجبة PPV = TP/(TP+FP) = 90/270 = 33.3%. لما المرض نادر (10%)، الـ PPV بتقل حتى لو الاختبار حساس جداً.","wrong":{"B":"80.0% هي الـ Specificity، و98.6% هي الـ NPV (720/730).","C":"98.6% هي الـ Negative Predictive Value (NPV = 720/730) مش PPV.","D":"80.0% هي الـ Specificity (720/900) مش الـ PPV.","E":"الأرقام معكوسة بين Sensitivity وPPV."}},{"id":19,"cat":"CALC","theme":"May 2022 · EBM · ARR, RRR & NNT","updated2026":false,"stem":"In a 5-year randomized controlled trial of Drug X vs placebo (400 patients per group), major cardiovascular events occurred in 32/400 patients on Drug X and 48/400 patients on placebo. What are the Absolute Risk Reduction (ARR) and Number Needed to Treat (NNT)?","opts":{"A":"ARR = 4.0%, NNT = 40","B":"ARR = 12.0%, NNT = 8","C":"ARR = 4.0%, NNT = 25","D":"ARR = 33.3%, NNT = 3","E":"ARR = 8.0%, NNT = 13"},"ans":"C","why":"CER (placebo) = 48/400 = 12.0%; EER (Drug X) = 32/400 = 8.0%. ARR = CER − EER = 12.0% − 8.0% = 4.0% (0.04). NNT = 1 / ARR = 1 / 0.04 = 25 patients treated for 5 years to prevent 1 event. (RRR = 4/12 = 33.3%.) بالعربي: معدل الحدوث في الدواء الوهمي = 12% وفي الدواء = 8%. يبقى الـ ARR = 12 − 8 = 4% (0.04)، والـ NNT = 1 / 0.04 = 25 مريض لمدة 5 سنين عشان نمنع حالة واحدة.","wrong":{"A":"الـ ARR صح (4%) لكن 1/0.04 = 25 مش 40.","B":"12% هي الـ CER نفسه مش الفرق.","D":"33.3% هي الـ RRR (النسبة النسبية) مش الـ ARR، واستخدام 1/RRR خطأ كلاسيكي في الـ PEBC!","E":"8% هي الـ EER نفسه مش الفرق."}},{"id":20,"cat":"CALC","theme":"May 2024 · EBM · Non-Inferiority Trial","updated2026":false,"stem":"A new oral anticoagulant (Drug Z) is compared to apixaban in a non-inferiority trial for stroke prevention. The pre-specified non-inferiority margin (upper bound hazard ratio Δ) is 1.25. Both intention-to-treat (ITT) and per-protocol (PP) analyses show HR 1.06 (95% CI: 0.94 to 1.19). What is the CORRECT conclusion?","opts":{"A":"Drug Z is statistically superior to apixaban because HR 1.06 is below the margin of 1.25.","B":"Drug Z failed non-inferiority because the 95% CI crossed 1.0.","C":"Drug Z met the criterion for non-inferiority (upper 95% CI 1.19 < 1.25), but superiority over apixaban was NOT demonstrated (95% CI crosses 1.0).","D":"Drug Z is inferior to apixaban because the point estimate (1.06) is greater than 1.0.","E":"The trial is invalid because non-inferiority trials should only report ITT analysis, never PP analysis."},"ans":"C","why":"In a non-inferiority trial, non-inferiority is met if the ENTIRE 95% CI stays below the margin Δ (here, upper limit 1.19 < 1.25). Consistent ITT and PP results strengthen this conclusion. Because the CI crosses 1.0 (0.94–1.19), superiority is NOT proven. بالعربي: في تجارب الـ non-inferiority، الدواء بينجح لو الحد الأعلى لـ 95% CI أقل من الـ margin Δ (هنا 1.19 < 1.25)، وتوافق ITT مع PP بيدعم النتيجة. لكن بما إن الـ CI عدّت على 1.0، ما نقدرش نقول إنه أفضل (superior).","wrong":{"A":"عشان نقول superior لازم الـ CI كلها تكون تحت 1.0 (هنا من 0.94 لـ 1.19 بتعدي على 1.0).","B":"عبور 1.0 مش بيفشل الـ non-inferiority؛ اللي بيفشله هو عبور الـ margin Δ (1.25).","D":"المقارنة مش مع 1.0 للنقطة بس؛ لازم نعتمد على الـ 95% CI وعلاقتها بالـ Δ.","E":"العكس! في تجارب الـ non-inferiority لازم نشوف ITT وPP الاتنين لأن ITT لوحدها ممكن تميل ناحية المساواة."}},{"id":21,"cat":"CALC","theme":"May 2021 · EBM · Study Design & Bias","updated2026":false,"stem":"Researchers want to investigate whether a rare cancer (incidence 1 per 100,000/year) is associated with exposure to a medication used 15 years earlier. They identify 80 patients with the cancer and 320 matched cancer-free controls, then interview both groups about past medication use. What is the study design and its PRIMARY bias concern?","opts":{"A":"Randomized controlled trial; selection bias.","B":"Case-control study; recall bias (and cannot directly calculate incidence or true relative risk).","C":"Systematic review; publication bias.","D":"Cross-sectional survey; immortal time bias.","E":"Prospective cohort study; attrition bias."},"ans":"B","why":"Starting from outcome status (cases vs controls) and looking backward for exposures defines a case-control study—ideal for rare diseases with long latency. Its classic weakness is recall bias (cases remember past exposures more intensely than controls), and it yields an odds ratio (OR), not direct incidence/RR. بالعربي: لما نبدأ بالمرض (cases وcontrols) ونرجع لورا نسأل عن التعرض لدواء قديم، ده case-control study (ممتاز للأمراض النادرة). أشهر عيب فيه هو الـ recall bias وبيطلع Odds Ratio مش Incidence.","wrong":{"A":"مفيش توزيع عشوائي (randomization) ولا تدخل علاجي هنا.","C":"مفيش تجميع لدراسات سابقة هنا.","D":"الـ cross-sectional بياخد لقطة واحدة في لحظة واحدة (prevalence).","E":"الـ cohort بيبدأ من الـ exposure ويمشي لقدام، ومش مناسب للأمراض النادرة جداً."}},{"id":22,"cat":"CALC","theme":"May 2023 · Compounding · Alligation Medial/Alternate","updated2026":false,"stem":"A dermatologist orders 100 g of hydrocortisone 1% cream. Your pharmacy only has hydrocortisone 2.5% cream and hydrocortisone 0.5% cream in stock. Using alligation alternate, how many grams of each cream are required?","opts":{"A":"40 g of 2.5% cream and 60 g of 0.5% cream","B":"25 g of 2.5% cream and 75 g of 0.5% cream","C":"50 g of 2.5% cream and 50 g of 0.5% cream","D":"75 g of 2.5% cream and 25 g of 0.5% cream","E":"20 g of 2.5% cream and 80 g of 0.5% cream"},"ans":"B","why":"Parts of 2.5% = 1.0 − 0.5 = 0.5 parts. Parts of 0.5% = 2.5 − 1.0 = 1.5 parts. Total = 2.0 parts. Amount of 2.5% = (0.5/2.0) × 100 g = 25 g; amount of 0.5% = (1.5/2.0) × 100 g = 75 g. Check: (25×2.5 + 75×0.5)/100 = 100/100 = 1.0%. بالعربي: بطريقة الـ alligation: أجزاء 2.5% = 1.0−0.5 = 0.5 جزء، وأجزاء 0.5% = 2.5−1.0 = 1.5 جزء (المجموع 2). إذن ناخد 25 جم من 2.5% و75 جم من 0.5%. للتأكد: (62.5 + 37.5) / 100 = 1%.","wrong":{"A":"40 جم من 2.5% + 60 جم من 0.5% = (100+30)/100 = 1.3%.","C":"خلط 50/50 بيدي 1.5% مش 1%.","D":"الأوزان معكوسة وبتدّي 2.0% (أقوى من المطلوب بالضعف).","E":"20 جم من 2.5% + 80 جم من 0.5% = (50+40)/100 = 0.9%."}},{"id":23,"cat":"CVS_END","theme":"Hypertension Canada 2025 Primary Care Guideline","updated2026":true,"stem":"A 56-year-old adult with no diabetes or CKD has repeated, properly measured standardized office blood pressure readings averaging 134/84 mmHg. According to the Hypertension Canada 2025 Primary Care Guideline, how is hypertension defined and what is the recommended systolic BP treatment target (if well tolerated)?","opts":{"A":"Hypertension is defined as BP ≥ 130/80 mmHg; initiate healthy behaviours and pharmacotherapy when indicated, targeting SBP < 130 mmHg if well tolerated (often using single-pill combinations).","B":"Hypertension is defined only when BP ≥ 140/90 mmHg; target SBP < 140 mmHg for all non-diabetic adults.","C":"No lifestyle changes are required if a low-dose thiazide is initiated; target SBP < 110 mmHg aggressively.","D":"Beta-blockers are preferred first-line monotherapy for all adults ≥ 55 years under the 2025 guideline.","E":"Hypertension is defined as BP ≥ 150/90 mmHg, and treatment should start only after 12 months of diet alone."},"ans":"A","why":"The 2025 Hypertension Canada Primary Care Guideline lowered the adult diagnostic threshold to BP ≥ 130/80 mmHg and recommends a treatment target of SBP < 130 mmHg when well tolerated, favouring low-dose single-pill combinations (SPC) for adherence and efficacy. بالعربي: تحديث Hypertension Canada 2025 نزل حد تشخيص الضغط لـ ≥130/80 mmHg، والهدف العلاجي هو SBP < 130 mmHg طالما المريض متحمله، مع تفضيل الحبة الواحدة المركبة (SPC) لرفع الالتزام.","wrong":{"B":"140/90 ده كان الحد القديم قبل تحديث 2025؛ دلوقتي ≥130/80.","C":"تعديل أسلوب الحياة أساسي دايماً، والهدف <130 مش <110 عشان نتجنب الهبوط والدوخة.","D":"الـ beta-blockers مش خط أول للضغط غير المعقد فوق 55-60 سنة (الخط الأول ACEi/ARB أو CCB أو thiazide-like).","E":"150/90 ده متأخر جداً وتأخير العلاج سنة كاملة بيزوّد خطر الجلطات."}},{"id":24,"cat":"CVS_END","theme":"May 2022 · HTN · Pregnancy & Compelling Indications","updated2026":false,"stem":"A 31-year-old woman taking ramipril 10 mg daily for hypertension discovers she is 7 weeks pregnant. Which medication switch is MOST appropriate immediately?","opts":{"A":"Switch ramipril to valsartan because ARBs do not cross the placenta.","B":"Continue ramipril until 28 weeks gestation because ACE inhibitors are only harmful in the 3rd trimester.","C":"Add aliskiren to ramipril to improve blood pressure control during pregnancy.","D":"Stop ramipril immediately and switch to a pregnancy-safe antihypertensive such as labetalol, nifedipine XL, or methyldopa.","E":"Replace ramipril with spironolactone monotherapy for renal protection."},"ans":"D","why":"ACE inhibitors, ARBs, and direct renin inhibitors (aliskiren) are contraindicated in pregnancy (fetal renal dysplasia, oligohydramnios, skull hypoplasia, fetal death). Preferred safe alternatives in Canada (SOGC) are labetalol, nifedipine ER (XL), and methyldopa. بالعربي: الـ ACEi والـ ARB وaliskiren ممنوعين في الحمل عشان تشوهات كلى الجنين وقلة السائل الأمنيوسي. البدائل الآمنة هي labetalol أو nifedipine XL أو methyldopa.","wrong":{"A":"الـ ARBs (valsartan) ليها نفس السمية القاتلة على الجنين زي الـ ACEi.","B":"لازم يتوقف أول ما يتعرف الحمل فوراً، مش نستنى التالت.","C":"aliskiren ممنوع في الحمل، وكمان الجمع بين ACEi وaliskiren (dual RAAS blockade) ممنوع أصلاً.","E":"spironolactone مش خط أول في الحمل وعنده تأثيرات مضادة للأندروجين."}},{"id":25,"cat":"CVS_END","theme":"CCS/CHFS 2025 Heart Failure Update · HFnrEF","updated2026":true,"stem":"A 68-year-old woman has dyspnea on exertion, ankle edema, elevated NT-proBNP, and an echocardiogram showing LVEF of 52%. Under the October 2025 CCS/CHFS Guideline Update for Heart Failure with Non-Reduced Ejection Fraction (LVEF > 40%), what unified classification and foundational drug class apply?","opts":{"A":"Classify as HFrEF and treat exclusively with loop diuretics plus digoxin.","B":"Withhold all pharmacotherapy because LVEF > 40% represents normal heart function with no evidence-based treatments.","C":"Avoid SGLT2 inhibitors because they are approved only for patients with LVEF ≤ 35% and type 2 diabetes.","D":"Start non-dihydropyridine calcium channel blocker (diltiazem) as first-line mortality therapy.","E":"Classify as HFnrEF (heart failure with non-reduced ejection fraction, LVEF > 40%) and strongly recommend initiating an SGLT2 inhibitor (empagliflozin or dapagliflozin) to reduce HF hospitalizations and CV death."},"ans":"E","why":"The 2025 CCS/CHFS update adopted the unified term 'HFnrEF' for symptomatic HF with LVEF > 40% (combining former HFmrEF and HFpEF) because evidence shows consistent benefit across this spectrum. SGLT2 inhibitors (empagliflozin/dapagliflozin) are foundational regardless of diabetes status. بالعربي: تحديث CCS/CHFS 2025 وحّد مصطلح HFnrEF لكل حالات فشل القلب اللي LVEF > 40% (بدل فصل HFmrEF وHFpEF)، وبيوصي بقوة ببدء SGLT2i (empagliflozin أو dapagliflozin) لتقليل دخول المستشفى والوفيات سواء المريض عنده سكر أو لأ.","wrong":{"A":"LVEF 52% مش HFrEF (اللي ≤40%)، والمدرات وdigoxin مش بيقللوا الوفيات هنا.","B":"فشل القلب مع LVEF > 40% مرض حقيقي خطير وعنده علاجات مبنية على الدليل زي SGLT2i.","C":"الـ SGLT2i مفيدة عبر كل طيف الـ LVEF ومش مشروطة بوجود مرض السكر.","D":"الـ diltiazem مش علاج بيقلل الوفيات في فشل القلب."}},{"id":26,"cat":"CVS_END","theme":"CCS 2021 Heart Failure (HFrEF) · 4 Pillars & ARNI Washout","updated2026":false,"stem":"A 62-year-old man with HFrEF (LVEF 30%, NYHA Class II) is currently on perindopril 4 mg daily, bisoprolol 5 mg daily, spironolactone 25 mg daily, and dapagliflozin 10 mg daily. His BP is 118/72 mmHg and K+ is 4.4 mmol/L. The cardiologist wants to switch perindopril to sacubitril/valsartan (Entresto). What mandatory washout rule prevents life-threatening angioedema?","opts":{"A":"Stop perindopril and wait at least 36 hours after the last ACE inhibitor dose before administering the first dose of sacubitril/valsartan.","B":"Start sacubitril/valsartan 4 hours after perindopril; no washout is needed for perindopril.","C":"Switch only if K+ is > 5.5 mmol/L and SBP < 90 mmHg.","D":"Overlap perindopril and sacubitril/valsartan for 7 days to avoid rebound hypertension.","E":"Stop dapagliflozin and bisoprolol permanently before switching to sacubitril/valsartan."},"ans":"A","why":"Co-administering an ACEi and a neprilysin inhibitor (sacubitril) markedly increases bradykinin and angioedema risk. A strict ≥36-hour washout is mandatory when switching ACEi ↔ ARNI (no washout is required when switching ARB → ARNI). All 4 foundational pillars (ARNI, BB, MRA, SGLT2i) should be maintained. بالعربي: لازم نوقف الـ ACEi (perindopril) ونستنى على الأقل 36 ساعة قبل أول جرعة من sacubitril/valsartan (Entresto) عشان نتجنب الـ angioedema القاتلة (لكن من ARB لـ ARNI مش محتاجين washout).","wrong":{"B":"4 ساعات مش كفاية؛ لازم 36 ساعة كاملة لكل الـ ACE inhibitors.","C":"البوتاسيوم >5.5 والضغط <90 دي موانع استخدام للـ ARNI مش شروط بدء.","D":"الجمع بين ACEi وARNI ممنوع تماماً وبيسبب angioedema خطيرة.","E":"الـ beta-blocker والـ SGLT2i من الـ 4 أعمدة الأساسية ومش بنوقفهم."}},{"id":27,"cat":"CVS_END","theme":"CCS 2021 Dyslipidemia · Vascepa (Icosapent Ethyl)","updated2026":false,"stem":"A 64-year-old man with established coronary artery disease (prior MI 1 year ago) takes rosuvastatin 40 mg daily. His fasting lipid panel shows LDL-C 1.7 mmol/L (at target < 1.8 mmol/L) and triglycerides (TG) 2.8 mmol/L. Which add-on therapy reduces major cardiovascular events per CCS 2021 guidelines?","opts":{"A":"Icosapent ethyl (Vascepa) 2 g PO twice daily with food (purified EPA ethyl ester).","B":"Niacin extended-release 2,000 mg PO at bedtime.","C":"Over-the-counter omega-3 fish oil capsules (EPA/DHA) 1,000 mg daily.","D":"No therapy—Stop rosuvastatin because LDL-C is already below 1.8 mmol/L.","E":"Fenofibrate 145 mg PO daily added to rosuvastatin 40 mg."},"ans":"A","why":"Under CCS 2021 Dyslipidemia Guidelines (REDUCE-IT), icosapent ethyl (Vascepa) 2 g BID is strongly recommended to reduce CV risk in patients with established CVD (or DM + risk factors) whose fasting TG remains 1.5–5.6 mmol/L despite maximally tolerated statin therapy. OTC omega-3 mixes, fibrates, and niacin do NOT reduce CV events here. بالعربي: حسب CCS 2021، لو مريض عنده CVD وبياخد أقصى ستاتين والـ TG بين 1.5 و5.6 mmol/L، الدواء اللي بيثبت تقليل الجلطات هو icosapent ethyl (Vascepa) 2 جم مرتين يومياً مع الأكل — مش زيت السمك الـ OTC.","wrong":{"B":"الـ niacin مش موصى بيه لتقليل خطر القلب بعد فشل دراسات AIM-HIGH/HPS2.","C":"مكملات أوميجا 3 التجارية (EPA/DHA) مش بتقلل خطر القلب والأوعية الدموية في الدراسات.","D":"ممنوع نوقف الستاتين؛ الـ LDL وصل للهدف بسبب الستاتين!","E":"الـ fibrates مابتقللش أحداث القلب لما تتضاف على ستاتين وبتزوّد خطر العضلات."}},{"id":28,"cat":"CVS_END","theme":"May 2023 · AF · CCS CHADS-65 Algorithm","updated2026":false,"stem":"A 66-year-old woman is newly diagnosed with non-valvular atrial fibrillation. She has NO history of hypertension, heart failure, diabetes, or stroke/TIA, and normal renal function (CrCl 78 mL/min). Using the CCS CHADS-65 algorithm, what stroke prevention therapy is recommended?","opts":{"A":"Start warfarin targeting INR 2.5–3.5 as first-line over DOACs.","B":"No antithrombotic therapy is needed until she turns 75 years old.","C":"Start dual antiplatelet therapy (ASA + clopidogrel) lifelong.","D":"Start ASA 81 mg PO daily alone because her CHADS2 score is 0.","E":"Initiate a direct oral anticoagulant (DOAC, e.g., apixaban, rivaroxaban, edoxaban, or dabigatran) in preference to warfarin."},"ans":"E","why":"Under the CCS CHADS-65 algorithm, ANY patient age ≥65 OR with any CHADS2 factor (CHF, HTN, DM, prior stroke/TIA) warrants oral anticoagulation—and DOACs are preferred over warfarin for non-valvular AF. ASA alone is no longer recommended for stroke prevention solely due to AF. بالعربي: في خوارزمية CHADS-65 الكندية، أي مريض سنه ≥65 سنة (حتى لو مفيش عنده أمراض تانية!) لازم ياخد مسيل دم فموي، والـ DOACs مفضّلة على الـ warfarin في الـ non-valvular AF.","wrong":{"A":"الـ DOAC مفضل على الـ warfarin في الـ non-valvular AF، والهدف 2.5-3.5 ده للصمام المعدني التاجي بس.","B":"الحد في كندا هو 65 سنة (CHADS-65) مش 75 سنة.","C":"الـ DAPT بتزوّد النزيف جداً ومنعها للجلطة أضعف بكتير من الـ DOAC.","D":"الـ ASA لوحده مش فعال كفاية لمنع جلطة المخ في الـ AF ومعدش خط أول."}},{"id":29,"cat":"CVS_END","theme":"May 2022 · AF · HAS-BLED Interpretation","updated2026":false,"stem":"A 74-year-old man with non-valvular AF (CHADS-65 positive), uncontrolled BP (168/94 mmHg), chronic naproxen use for knee OA, and heavy weekend alcohol intake has a HAS-BLED score of 4. How should the pharmacist interpret this score?","opts":{"A":"Withhold all anticoagulants permanently and switch to ASA 325 mg daily.","B":"Use half-dose apixaban 2.5 mg BID solely to offset his high HAS-BLED score (weight 84 kg, SCr 82 µmol/L).","C":"Initiate/continue DOAC anticoagulation while actively correcting modifiable bleeding risks (control BP, stop naproxen, reduce alcohol)—a high HAS-BLED score is NOT a standalone reason to withhold anticoagulation.","D":"Switch to dabigatran plus clopidogrel to lower GI bleeding risk.","E":"Stop anticoagulation whenever HAS-BLED ≥ 3, regardless of stroke risk."},"ans":"C","why":"HAS-BLED identifies patients who need closer follow-up and reversal of MODIFIABLE bleeding risk factors (uncontrolled SBP >160, NSAIDs, alcohol, labile INR). It should NOT be used alone to withhold life-saving anticoagulation when stroke risk is high. Do not arbitrarily underdose DOACs! بالعربي: ارتفاع الـ HAS-BLED مش سبب لوقف مسيل الدم لوحده؛ دوره ينبّهنا نعالج العوامل القابلة للتعديل (نضبط الضغط، نوقف الـ NSAID زي naproxen، نقلّل الكحول) مع استمرار الـ DOAC بالجرعة الكاملة الصحيحة.","wrong":{"A":"وقف المسيل وتحويله لـ ASA 325 بيزوّد خطر الجلطة جداً من غير ما يكون آمن فعلاً.","B":"تقليل جرعة apixaban بدون ما يحقق 2 من 3 معايير (عمر ≥80، وزن ≤60، SCr ≥133) خطأ وبيعرضه لجلطة.","D":"إضافة clopidogrel بتضاعف النزيف، وdabigatran بيزوّد نزيف الجهاز الهضمي.","E":"ده خطأ شائع؛ HAS-BLED ≥3 معناها متابعة أقرب وتعديل مخاطر، مش منع العلاج."}},{"id":30,"cat":"CVS_END","theme":"May 2024 · Warfarin vs DOAC · Mechanical Valve","updated2026":false,"stem":"A 54-year-old man undergoes placement of a mechanical mitral heart valve and also develops atrial fibrillation. Which oral anticoagulant regimen and target INR are indicated?","opts":{"A":"Apixaban 5 mg PO twice daily.","B":"Warfarin targeting an INR of 1.5–2.0 plus ibuprofen for valve discomfort.","C":"Rivaroxaban 20 mg PO once daily with the evening meal.","D":"Warfarin targeting an INR of 2.5–3.5 (DOACs are contraindicated for mechanical valves and moderate-to-severe mitral stenosis).","E":"Dabigatran 150 mg PO twice daily."},"ans":"D","why":"DOACs are strictly CONTRAINDICATED in patients with mechanical heart valves (RE-ALIGN trial showed excess stroke & bleeding) and moderate-to-severe rheumatic mitral stenosis. Mechanical mitral valves require warfarin with a target INR of 2.5–3.5 (target 3.0). بالعربي: الـ DOACs ممنوعة تماماً مع الصمامات الصناعية المعدنية أو ضيق الصمام الميترالي الشديد؛ الحل الوحيد هو warfarin بهدف INR من 2.5 إلى 3.5 للصمام الميترالي المعدني.","wrong":{"A":"apixaban ممنوع في الصمامات المعدنية.","B":"INR 1.5–2.0 أقل من المطلوب بكتير وخطر جلطة عالي، وibuprofen بيزوّد النزيف.","C":"rivaroxaban ممنوع في الصمامات المعدنية.","E":"dabigatran فشل في تجربة RE-ALIGN وزوّد الجلطات والنزيف في الصمامات المعدنية."}},{"id":31,"cat":"CVS_END","theme":"May 2025 · HIT (Heparin-Induced Thrombocytopenia)","updated2026":false,"stem":"On Day 7 of unfractionated heparin (UFH) prophylaxis after orthopedic surgery, a patient's platelets drop from 260 × 10⁹/L to 95 × 10⁹/L (63% drop), with a new unilateral swollen calf (DVT suspected). High-probability 4Ts score is calculated. What is the IMMEDIATE priority action?","opts":{"A":"Discontinue UFH only and withhold all anticoagulation until platelets normalize.","B":"Immediately stop ALL heparin products (including UFH/LMWH and heparin line flushes) and initiate a non-heparin anticoagulant (e.g., argatroban, fondaparinux, or DOAC if stable); do NOT start warfarin until platelets recover > 150 × 10⁹/L.","C":"Wait for confirmatory serotonin release assay (SRA) results before making any medication changes.","D":"Administer prophylactic platelet transfusions and immediately load warfarin 10 mg daily.","E":"Switch from UFH to enoxaparin (LMWH) and continue monitoring platelets daily."},"ans":"B","why":"HIT causes a paradoxical PRO-thrombotic state. High 4Ts score requires IMMEDIATE cessation of ALL heparins (including LMWH and catheter flushes!) and starting a non-heparin anticoagulant without waiting for labs. Avoid early warfarin (risk of venous limb gangrene!) until platelets recover ≥150 × 10⁹/L. بالعربي: في الـ HIT (هبوط الصفائح ≥50% في أيام 5–10)، الخطر الأكبر هو الجلطات! لازم نوقف كل أنواع الـ heparin فوراً (حتى الـ flushes والـ LMWH) ونبدأ مسيل غير-هيبارين زي argatroban أو fondaparinux، وممنوع نبدأ warfarin قبل ما الصفائح تعدي 150.","wrong":{"A":"وقف الهيبارين لوحده بدون بديل بيسيب المريض عرضة لجلطة قاتلة بنسبة تصل لـ 50%.","C":"ماينفعش نستنى نتيجة الـ SRA؛ لازم نبدأ العلاج فوراً بناءً على الاشتباه (4Ts score).","D":"نقل الصفائح مش مطلوب وقد يفاقم الجلطات، وبدء warfarin بدري بيعمل venous limb gangrene!","E":"الـ LMWH بيتفاعل مع أجسام HIT المضادة بنسبة عالية وممنوع تماماً."}},{"id":32,"cat":"CVS_END","theme":"Diabetes Canada 2025 · Rybelsus 2026 CV Approval","updated2026":true,"stem":"A 61-year-old man with T2DM (A1C 8.1%), established atherosclerotic CVD (prior stroke), and metformin intolerance needs an oral agent with proven cardiovascular risk reduction. In 2026, oral semaglutide (Rybelsus) received Health Canada approval to reduce major adverse CV events (MACE). How MUST Rybelsus be taken to ensure absorption?","opts":{"A":"Take immediately after breakfast with a full glass (250 mL) of milk or coffee to reduce nausea.","B":"Take at bedtime with dinner to improve overnight glycemic suppression.","C":"Take simultaneously with morning levothyroxine so both are absorbed together.","D":"Take on an empty stomach upon waking with no more than 120 mL (4 oz) of plain water, swallow whole, and wait at least 30 minutes before eating, drinking, or taking other oral medications (e.g., levothyroxine).","E":"Crush the tablet and mix with applesauce for patients who have mild dysphagia."},"ans":"D","why":"Oral semaglutide (Rybelsus, approved in Canada in 2026 for MACE reduction in T2DM with established/high-risk CVD) uses SNAC absorption enhancer requiring an empty stomach, ≤120 mL plain water, swallowing whole, and a ≥30-minute wait before food, other drinks, or oral drugs. بالعربي: الـ Rybelsus (اللي خد موافقة Health Canada سنة 2026 لتقليل الـ MACE في مرضى السكر ذوي خطر القلب) لازم يتاخد على معدة فاضية أول ما تصحى مع ≤120 مل مياه عادية بس، يتبلع سليم، ونستنى 30 دقيقة على الأقل قبل الأكل أو الشرب أو أي دواء تاني.","wrong":{"A":"الأكل أو اللبن أو القهوة أو مياه أكتر من 120 مل بيدمروا امتصاصه تماماً!","B":"أخذه مع العشاء بيخلي امتصاصه شبه صفر.","C":"لازم يتفصل عن أي دواء تاني (خاصة levothyroxine) 30 دقيقة على الأقل.","E":"ممنوع يتكسر أو يتطحن لأن طبقة الـ SNAC بتحمي الدواء في المعدة."}},{"id":33,"cat":"CVS_END","theme":"May 2022 · Dawn Phenomenon vs Somogyi Effect","updated2026":false,"stem":"A patient with type 2 diabetes on basal insulin glargine 32 units QHS consistently reports fasting morning blood glucose (BG) of 11.5–13.0 mmol/L despite bedtime BG of 6.5 mmol/L. What is the BEST next step to distinguish the Dawn phenomenon from the Somogyi effect?","opts":{"A":"Advise the patient to eat a large high-sugar snack at midnight to prevent morning hyperglycemia.","B":"Immediately double the bedtime glargine dose to 64 units without checking overnight glucose.","C":"Ask the patient to check a 3:00 AM BG: normal/elevated 3:00 AM BG suggests Dawn phenomenon (increase basal insulin), whereas nocturnal hypoglycemia (<4.0 mmol/L) suggests Somogyi rebound (decrease basal insulin).","D":"Check an HbA1c today; HbA1c clearly distinguishes nocturnal hypoglycemia from early-morning hormone surge.","E":"Stop basal insulin permanently and switch to regular insulin three times daily."},"ans":"C","why":"Both Dawn phenomenon (early-morning surge of cortisol/growth hormone) and Somogyi effect (rebound hyperglycemia after overnight hypoglycemia) present with high fasting BG. A 3:00 AM BG check differentiates them and dictates opposite dose adjustments! بالعربي: عشان نفرّق بين الـ Dawn phenomenon والـ Somogyi effect، بنقيس السكر الساعة 3 الفجر: لو طبيعي/عالي يبقى Dawn (نزوّد الـ basal insulin)، لو واطي (<4) يبقى Somogyi (نقلّل الـ basal insulin).","wrong":{"A":"أكل سكريات نص الليل هيزوّد السكر الصبح أكتر في حالة Dawn.","B":"مضاعفة الجرعة بدون ما نعرف سبب الارتفاع ممكن تعمل هبوط سكر ليلي قاتل لو الحالة Somogyi!","D":"الـ HbA1c بيقيس متوسط 3 شهور ومايفرّقش بين Dawn وSomogyi.","E":"وقف الـ basal insulin كله غلط وهيرفع السكر طول اليوم."}},{"id":34,"cat":"CVS_END","theme":"Diabetes Canada · SADMANS & IV Contrast Metformin Rule","updated2026":false,"stem":"A 69-year-old man with T2DM and CKD (baseline eGFR 38 mL/min) takes metformin, empagliflozin, ramipril, hydrochlorothiazide, and gliclazide. He develops 2 days of severe vomiting and diarrhea, AND is scheduled next week for a non-emergent CT scan with IV iodinated contrast. Which advice combines Diabetes Canada SADMANS and contrast guidance accurately?","opts":{"A":"Continue empagliflozin during vomiting/diarrhea to prevent hyperglycemia, and double metformin on the day of CT contrast.","B":"During acute dehydrating illness, temporarily HOLD all SADMANS drugs (empagliflozin, ramipril, HCTZ, metformin, gliclazide if not eating) until fluid intake normalizes; for IV iodinated contrast with reduced renal function/risk factors, check eGFR and wait 48 hours post-contrast to recheck renal function before restarting metformin.","C":"Stop only HCTZ during vomiting; SGLT2 inhibitors and metformin never carry risk during dehydration.","D":"Advise ibuprofen PRN for abdominal cramping during the stomach flu.","E":"Hold ramipril and metformin permanently after any CT scan regardless of renal function."},"ans":"B","why":"SADMANS sick-day list (Sulfonylureas, ACEi, Diuretics, Metformin, ARBs, NSAIDs, SGLT2i) should be temporarily held during acute dehydrating illness to prevent AKI, euglycemic DKA (SGLT2i!), lactic acidosis (metformin), and hypoglycemia. For IV contrast in at-risk/CKD patients, hold metformin and recheck eGFR at 48 h before restarting. بالعربي: قاعدة SADMANS بتوقف مؤقتاً (Sulfonylureas, ACEi, Diuretics, Metformin, ARBs, NSAIDs, SGLT2i) مع القيء/الإسهال والجفاف عشان نحمي الكلى ونمنع الـ euglycemic DKA والـ lactic acidosis. وبعد صبغة الأشعة الوريدية في مرضى الكلى، نعيد تحليل الكلى بعد 48 ساعة قبل ما نرجّع الـ metformin.","wrong":{"A":"استمرار الـ SGLT2i مع الجفاف بيعمل euglycemic DKA خطير جداً!","C":"الـ metformin مع الجفاف بيعمل lactic acidosis، وempagliflozin بيعمل DKA.","D":"الـ NSAIDs (ibuprofen) بتدمّر الكلى في الجفاف وهي ضمن قائمة N في SADMANS الممنوعة!","E":"الإيقاف مؤقت بس؛ بنرجّع الأدوية لما الأكل والشرب والكلى تستقر."}},{"id":35,"cat":"CVS_END","theme":"May 2023 · Osteoporosis · Actonel DR Counseling","updated2026":false,"stem":"A 67-year-old woman with postmenopausal osteoporosis is switched from immediate-release alendronate to delayed-release risedronate 35 mg weekly (Actonel DR) because she hates waking up 30 minutes before eating. How MUST she take Actonel DR?","opts":{"A":"Take lying down right before sleeping so gravity helps gastric coating dissolve.","B":"Take with a calcium carbonate 500 mg tablet at the same breakfast meal.","C":"Chew the tablet thoroughly with a cup of calcium-fortified orange juice at bedtime.","D":"Take on an empty stomach at least 60 minutes before breakfast, exactly like immediate-release risedronate.","E":"Take immediately AFTER breakfast (with at least 120 mL of plain water), swallow whole, and remain upright (sitting/standing) for at least 30 minutes."},"ans":"E","why":"Actonel DR (risedronate delayed-release) is uniquely formulated with EDTA/enteric coating so it MUST be taken IMMEDIATELY AFTER breakfast with ≥120 mL plain water, swallowed whole, remaining upright for ≥30 minutes—unlike IR bisphosphonates which require fasting. بالعربي: ميزة Actonel DR الوحيدة إنه بيتاخد مباشرة بعد الفطار (مش على معدة فاضية!) مع ≥120 مل مياه عادية، ويتبلع سليم، والمريضة تفضل قاعدة/واقفة 30 دقيقة عشان نتجنب قرحة المريء.","wrong":{"A":"ممنوع الاستلقاء بعده؛ لازم تبقى upright 30 دقيقة.","B":"أدوية الكالسيوم والحديد والمغنيسيوم لازم تتفصل عن Actonel DR.","C":"ممنوع المضغ (enteric-coated)، والكالسيوم/عصير البرتقال بيلغي الامتصاص.","D":"ده للـ immediate-release بس؛ الـ DR بيتاخد بعد الفطار مباشرة."}},{"id":36,"cat":"CVS_END","theme":"May 2021 · CKD-MBD · Cinacalcet Counseling","updated2026":false,"stem":"A 59-year-old man on hemodialysis for ESRD has secondary hyperparathyroidism (iPTH elevated, serum corrected calcium 2.45 mmol/L). The nephrologist initiates cinacalcet 30 mg PO daily. Which administration instruction and safety monitoring are ESSENTIAL?","opts":{"A":"Take on a strictly empty stomach 1 hour before meals and avoid calcium-rich foods.","B":"Hold cinacalcet if serum potassium exceeds 4.5 mmol/L because it is a potassium-sparing agent.","C":"Cinacalcet commonly causes severe hypercalcemia, so avoid monitoring low calcium levels.","D":"Crushing cinacalcet tablets and dissolving in water improves absorption by 80%.","E":"Take cinacalcet WITH food (or shortly after a meal) to increase bioavailability and reduce GI upset; monitor serum corrected calcium closely for hypocalcemia (paresthesias, tetany, QT prolongation) and PTH."},"ans":"E","why":"Cinacalcet is a calcimimetic that increases parathyroid calcium-sensing receptor sensitivity, lowering PTH AND serum calcium. Food boosts bioavailability (~50–80%) and reduces nausea. Monitor corrected calcium (do NOT initiate if <2.1 mmol/L; hold if <1.87 mmol/L or symptomatic hypocalcemia/QTc prolongation). بالعربي: الـ Cinacalcet لازم يتاخد مع الأكل (بيرفع الامتصاص ويقلل الغثيان)، وبنتابع الكالسيوم المصحح والـ PTH لأنه ممكن يسبب نقص كالسيوم حاد (تنميل، تشنجات، وإطالة QT).","wrong":{"A":"الأكل بيزوّد امتصاصه بشكل ملحوظ (50–80%) مش بيقلله.","B":"الـ cinacalcet مش بيرفع البوتاسيوم؛ المشكلة الرئيسية هي نقص الكالسيوم.","C":"العكس تماماً! هو بينزّل الكالسيوم وبيسبب hypocalcemia مش hypercalcemia.","D":"الأقراص المغلفة بتتبلع سليمة مع الأكل."}},{"id":37,"cat":"RSP_GI","theme":"CTS Asthma Guidelines · No SABA-Only Monotherapy","updated2026":false,"stem":"A 22-year-old university student with mild asthma (daytime symptoms 2×/week, no nighttime awakenings, normal spirometry) currently uses only salbutamol PRN. According to the Canadian Thoracic Society (CTS) Asthma Guidelines, what is the preferred treatment strategy?","opts":{"A":"Prescribe tiotropium monotherapy as the sole rescue inhaler.","B":"Start long-term oral prednisone 10 mg daily for baseline airway protection.","C":"Switch to PRN low-dose budesonide-formoterol (ICS-formoterol) as anti-inflammatory reliever therapy, or start regular daily low-dose ICS plus PRN SABA—do NOT leave mild asthma on SABA-only monotherapy.","D":"Continue salbutamol PRN alone and add oral montelukast only if he is hospitalized.","E":"Initiate long-acting beta-agonist (salmeterol) monotherapy without an inhaled corticosteroid."},"ans":"C","why":"CTS (and GINA) recommend against SABA-only monotherapy in patients ≥12 years because it fails to treat underlying airway inflammation and raises severe exacerbation risk. First-line preferred option is PRN budesonide-formoterol (rapid-acting LABA + ICS) or daily low-dose ICS + PRN SABA. بالعربي: إرشادات CTS الكندية بتمنع الاعتماد على salbutamol لوحده في الربو الخفيف (≥12 سنة)؛ البديل الأول هو budesonide-formoterol عند اللزوم (بيجمع موسع سريع + كورتيزون مضاد للالتهاب) أو كورتيزون يومي بجرعة قليلة.","wrong":{"A":"الـ tiotropium بطيء المفعول ومش inhaler للطوارئ.","B":"الـ prednisone الفموي المزمن آخر حل مش أول خط في الربو الخفيف.","D":"الاعتماد على SABA لوحده بيزوّد خطر النوبات الشديدة والوفاة.","E":"الـ LABA لوحده من غير ICS ممنوع في الربو (black box risk of asthma-related death)."}},{"id":38,"cat":"RSP_GI","theme":"CTS 2023 COPD Guidelines · mMRC & Triple Therapy","updated2026":false,"stem":"A 68-year-old ex-smoker with COPD (mMRC dyspnea score 3) has had 2 moderate exacerbations requiring oral prednisone in the past year despite adherent dual bronchodilator therapy (umeclidinium/vilanterol LAMA/LABA). Blood eosinophil count is 380 cells/µL. What is the BEST escalation step per CTS 2023 guidelines?","opts":{"A":"Switch from LAMA/LABA to ICS monotherapy.","B":"Add daily oral azithromycin immediately before trying an ICS.","C":"Escalate to single-inhaler triple therapy (LAMA + LABA + ICS, e.g., fluticasone/umeclidinium/vilanterol) while reviewing inhaler technique and vaccination status.","D":"Step down to PRN ipratropium alone to minimize inhaler burden.","E":"Add a non-selective beta-blocker (propranolol) to improve dyspnea."},"ans":"C","why":"Per CTS 2023 COPD Guidelines, patients experiencing persistent exacerbations (≥2 moderate or ≥1 severe) on LAMA/LABA dual therapy—especially with blood eosinophils ≥300 cells/µL—benefit most from escalating to triple therapy (LAMA + LABA + ICS), ideally via a single inhaler. بالعربي: في COPD، لو المريض بيكررله exacerbations على LAMA/LABA وعنده eosinophils عالية (≥300)، الخطوة الجاية هي الترقية لـ triple therapy (LAMA+LABA+ICS) في بخاخ واحد.","wrong":{"A":"الـ ICS لوحده مش موصى بيه في COPD ومش كفاية لتوسيع الشعب.","B":"الـ azithromycin الوقائي بيُحجز للحالات المستمرة بعد فشل الـ triple therapy (بعد استبعاد QTc ومشاكل السمع).","D":"تقليل العلاج لمريض عنده نوبتين خطير جداً.","E":"الـ non-selective beta-blocker بيزوّد تضيق الشعب (bronchospasm)."}},{"id":39,"cat":"RSP_GI","theme":"May 2022 · Umeclidinium (Incruse Ellipta) Counselling","updated2026":false,"stem":"A 65-year-old man starts umeclidinium 62.5 mcg dry-powder inhaler (Incruse Ellipta) once daily for COPD maintenance. Which counselling statement is ACCURATE?","opts":{"A":"Inhale once daily via a quick, deep breath as maintenance therapy (NOT for sudden shortness of breath), and monitor for anticholinergic effects such as dry mouth, urinary retention (especially with BPH), or worsening narrow-angle glaucoma.","B":"Expect significant oral thrush unless the patient washes the device with hot soapy water daily.","C":"Use two extra puffs whenever sudden acute wheezing starts because umeclidinium acts in 2 minutes.","D":"Exhale deeply into the Ellipta mouthpiece right before inhaling to warm the powder.","E":"Stop umeclidinium abruptly after 14 days once sputum clears."},"ans":"A","why":"Umeclidinium is a LAMA maintenance inhaler—NOT a rescue agent. DPIs require a brisk, deep inhalation (do NOT exhale into mouthpiece—moisture clumps the powder!). Key anticholinergic adverse effects: dry mouth, constipation, urinary retention, narrow-angle glaucoma if sprayed into eyes. بالعربي: الـ umeclidinium (Incruse Ellipta) بخاخ صيانة يومي (LAMA) مش للطوارئ. الـ DPI محتاج شهيق سريع وعميق (وممنوع الزفير جواه عشان الرطوبة ماتكلكعش البودرة)، وانتبه من آثار anticholinergic (جفاف فم، احتباس بول مع البروستاتا، جلوكوما ضيقة الزاوية).","wrong":{"B":"الـ oral thrush بتحصل مع الـ ICS مش الـ LAMA، والـ Ellipta ماتتغسلش بالمية.","C":"ده مش بخاخ طوارئ؛ سريع المفعول هو salbutamol/SABA.","D":"الزفير جوه البخاخ بيبوّظ البودرة بالرطوبة.","E":"ده علاج مزمن يومي لتقليل الأعراض والنوبات."}},{"id":40,"cat":"RSP_GI","theme":"May 2024 · Montelukast Neuropsychiatric Warning","updated2026":false,"stem":"A mother calls because her 9-year-old son started montelukast 5 mg chewable tablet 3 weeks ago for mild allergic rhinitis and asthma. He has since developed severe nightmares, uncharacteristic aggression, and statements about wishing he 'disappeared'. What is the MOST appropriate pharmacist recommendation?","opts":{"A":"Switch the child to morning montelukast so it does not affect night sleep, and do not notify the physician.","B":"Add diphenhydramine nightly to mask the agitation.","C":"Double the montelukast dose to 10 mg to stabilize sleep cycles.","D":"Advise stopping montelukast immediately and arrange urgent medical evaluation—Health Canada warns of serious neuropsychiatric events (agitation, sleep disturbances, depression, suicidal ideation) with montelukast.","E":"Reassure the mother that nightmares are unrelated and continue montelukast indefinitely."},"ans":"D","why":"Health Canada issued a prominent boxed warning regarding serious neuropsychiatric adverse reactions with montelukast (agitation, hostility, vivid dreams, depression, suicidality). It should be reserved for cases with inadequate response/intolerance to alternatives and discontinued IMMEDIATELY if symptoms occur. بالعربي: Health Canada حطت تحذير قوي (boxed warning) إن montelukast ممكن يسبب أعراض نفسية عصبية خطيرة (كوابيس، عدوانية، اكتئاب، أفكار انتحارية). أول ما تظهر لازم يتوقف فوراً ويتراجع الدكتور!","wrong":{"A":"تغيير الوقت مش بيمنع الأفكار الانتحارية أو العدوانية؛ لازم إيقاف وتقييم طبي.","B":"الـ diphenhydramine بيسبّب إثارة عكسية (paradoxical agitation) في الأطفال.","C":"زيادة الجرعة هتزوّد السمية النفسية بشكل خطير.","E":"دي أعراض دوائية معروفة وخطيرة ومش طبيعية."}},{"id":41,"cat":"RSP_GI","theme":"May 2023 · H. pylori Eradication (Canadian Guideline)","updated2026":false,"stem":"A 45-year-old Canadian patient with biopsy-confirmed H. pylori peptic ulcer disease has NO drug allergies and NO prior macrolide exposure. Per Canadian Association of Gastroenterology (CAG) guidelines, which 14-day regimen is preferred FIRST-LINE over legacy clarithromycin triple therapy (PAC)?","opts":{"A":"7-day ranitidine plus bismuth subsalicylate.","B":"Bismuth quadruple therapy (PBMT: PPI + bismuth subsalicylate + metronidazole + tetracycline) OR concomitant non-bismuth quadruple therapy (PAM-C: PPI + amoxicillin + metronidazole + clarithromycin) for 14 days.","C":"14-day PPI monotherapy followed by repeat urea breath test.","D":"7-day standard triple therapy (PPI + amoxicillin + clarithromycin) because resistance is < 2% in Canada.","E":"10-day amoxicillin plus ciprofloxacin dual therapy."},"ans":"B","why":"Due to high clarithromycin resistance (>15%) across Canada, CAG recommends 14-day regimens: either Bismuth Quadruple Therapy (PBMT — preferred if penicillin-allergic or prior macrolides) or Concomitant Therapy (PAM-C). Test of cure (urea breath test or stool antigen) ≥4 weeks after finishing antibiotics (and off PPI ≥2 weeks)! بالعربي: بسبب مقاومة clarithromycin العالية في كندا (>15%)، CAG بتفضّل العلاج الرباعي لمدة 14 يوم: إما PBMT (مع bismuth) أو PAM-C. واختبار التأكيد بعد 4 أسابيع من نهاية المضاد (وبعد إيقاف الـ PPI بأسبوعين).","wrong":{"A":"ranitidine اتسحب/مش كافي ومن غير مضادات حيوية.","C":"الـ PPI لوحده مش بيقضي على البكتيريا.","D":"العلاج الثلاثي 7 أيام (PAC) فشل في كندا بسبب ارتفاع المقاومة.","E":"ده مش نظام معتمد لـ H. pylori ومقاومة ciprofloxacin عالية."}},{"id":42,"cat":"RSP_GI","theme":"May 2022 · PPI + Clopidogrel CYP2C19 Interaction","updated2026":false,"stem":"A 64-year-old man who received a drug-eluting coronary stent 2 months ago takes ASA 81 mg daily and clopidogrel 75 mg daily. He starts over-the-counter omeprazole 20 mg daily for GERD/GI protection. Which pharmacist intervention is MOST appropriate?","opts":{"A":"Tell him omeprazole increases clopidogrel toxicity and causes severe bruising.","B":"Stop ASA and keep omeprazole + clopidogrel unchanged.","C":"Switch omeprazole to esomeprazole 40 mg daily because it does not inhibit CYP2C19.","D":"Discontinue clopidogrel permanently to avoid bleeding from omeprazole.","E":"Recommend switching omeprazole to pantoprazole 40 mg daily (or rabeprazole) to minimize CYP2C19 inhibition and preserve clopidogrel antiplatelet activation."},"ans":"E","why":"Clopidogrel is a prodrug requiring CYP2C19 activation. Omeprazole and esomeprazole strongly inhibit CYP2C19, lowering active metabolite levels and risking stent thrombosis! Pantoprazole (weakest CYP2C19 inhibitor) or rabeprazole are preferred for GI protection. بالعربي: الـ clopidogrel دواء prodrug بيتفعل بـ CYP2C19. الـ omeprazole وesomeprazole بيثبّطوا الإنزيم ده ويقللوا فعاليته وده خطر على دعامة القلب! الحل نحوله لـ pantoprazole (أقل تداخل).","wrong":{"A":"العكس: omeprazole بيقلل فعالية clopidogrel مش بيزوّد النزيف.","B":"لازم يستمر على DAPT (ASA + clopidogrel)؛ الـ PPI هو اللي يتغير.","C":"esomeprazole هو الأيزومر بتاع omeprazole وبيثبّط CYP2C19 بنفس القوة!","D":"وقف clopidogrel بعد شهرين من دعامة القلب كارثة وهيعمل تجلط في الدعامة!"}},{"id":43,"cat":"RSP_GI","theme":"May 2025 · C. difficile Infection (Initial Episode)","updated2026":false,"stem":"A 71-year-old inpatient develops watery diarrhea (6 stools/day), fever, and positive PCR/toxin assay for Clostridioides difficile infection (CDI) 5 days after completing ceftriaxone. WBC is 12.5 × 10⁹/L and SCr is normal (initial, non-severe episode). What is the FIRST-LINE guideline-recommended therapy?","opts":{"A":"Oral metronidazole 500 mg PO TID × 10 days as mandatory first-line over vancomycin.","B":"Oral ciprofloxacin 500 mg PO BID × 7 days.","C":"Oral vancomycin 125 mg PO QID × 10 days OR fidaxomicin 200 mg PO BID × 10 days (plus stop offending antibiotic if possible and avoid anti-motility agents like loperamide).","D":"IV vancomycin 1 g q12h × 10 days.","E":"Loperamide 4 mg stat then 2 mg after each loose stool to halt toxin excretion."},"ans":"C","why":"Per IDSA/SHEA & AMMI Canada guidelines, metronidazole is NO longer first-line for adult CDI. First-line for an initial episode is fidaxomicin 200 mg PO BID × 10 d (lower recurrence) OR oral vancomycin 125 mg PO QID × 10 d. Avoid loperamide (toxic megacolon risk). بالعربي: في عدوى C. difficile عند الكبار، الـ metronidazole معدش خط أول! الخط الأول هو vancomycin فموي 125 مجم 4 مرات أو fidaxomicin 200 مجم مرتين لمدة 10 أيام، وممنوع loperamide عشان خطر toxic megacolon.","wrong":{"A":"الـ metronidazole بقى بديل بس لو مفيش vancomycin أو fidaxomicin.","B":"الـ fluoroquinolones من أسوأ مسببات C. diff نفسها!","D":"الـ vancomycin الوريدي مابيوصلش لتجويف الأمعاء وموش أي دور في C. diff!","E":"الـ loperamide بيحبس السم جوه القولون ويعمل toxic megacolon."}},{"id":44,"cat":"RSP_GI","theme":"May 2023 · IBD / HBV Reactivation & HCV DAA Care","updated2026":false,"stem":"A 48-year-old man with moderate-to-severe ulcerative colitis is about to initiate infliximab (anti-TNF biologic). Separately, his partner recently started glecaprevir/pibrentasvir for chronic HCV. Which viral screening/monitoring pearl is MOST critical BEFORE starting infliximab?","opts":{"A":"Screen only for Hepatitis A IgM because anti-TNF agents reactivate HAV exclusively.","B":"Administer live attenuated MMR and varicella vaccines AFTER starting infliximab to boost immunity.","C":"Stop infliximab if anti-HBs alone is positive (from prior vaccination).","D":"Screen for Hepatitis B (HBsAg, anti-HBc, anti-HBs) and latent tuberculosis (TB) before starting infliximab to prevent fatal HBV reactivation and disseminated TB; check HCV DAA drug interactions (e.g., avoid strong CYP/P-gp inducers, watch statins/PPIs).","E":"No infectious screening is needed before anti-TNF therapy if baseline ALT is normal."},"ans":"D","why":"Anti-TNF biologics (infliximab, adalimumab) carry a serious risk of HBV reactivation (even in HBsAg-negative/anti-HBc-positive patients!) and latent TB reactivation. Always screen HBsAg, anti-HBc, anti-HBs, and IGRA/TST BEFORE starting. For HCV DAAs, confirm SVR12 cure and rigorously screen DDIs (especially PPIs/statins/amiodarone). بالعربي: قبل بدء الـ anti-TNF (زي infliximab) لازم نفحص فيروس B كامل (HBsAg وanti-HBc وanti-HBs) والدرن الكامن (TB) عشان نمنع إعادة التنشيط القاتلة. وفي أدوية فيروس C (DAAs) نراجع تفاعلات الدواء ونقيم SVR12.","wrong":{"A":"فيروس A مش بيعمل عدوى مزمنة ولا إعادة تنشيط.","B":"اللقاحات الحية ممنوعة أثناء العلاج بالـ biologics (لازم تتاخد قبل البدء بـ 4 أسابيع على الأقل).","C":"وجود anti-HBs لوحده معناه مناعة من التطعيم ومش مانع للعلاج.","E":"الـ ALT الطبيعي مش بيستبعد وجود عدوى HBV مزمنة أو خفية."}},{"id":45,"cat":"RSP_GI","theme":"May 2024 · Urology · OAB (Mirabegron) vs Antimuscarinics","updated2026":false,"stem":"A 79-year-old woman with mild dementia, dry mouth, constipation, and well-controlled hypertension (BP 126/74 mmHg) presents with bothersome overactive bladder (OAB) urgency incontinence. Non-drug measures (bladder training, pelvic floor exercises) were insufficient. Which medication is PREFERRED and what must be monitored?","opts":{"A":"Oral desmopressin 0.2 mg TID without fluid restriction.","B":"Oxybutynin immediate-release 5 mg PO TID because it is safest in dementia.","C":"Mirabegron (beta-3 adrenergic agonist) — avoids anticholinergic cognitive/constipation burden; monitor blood pressure periodically (avoid in severe uncontrolled HTN ≥ 180/110 mmHg).","D":"Tamsulosin 0.4 mg daily to relax the detrusor muscle in women.","E":"Tolterodine plus diphenhydramine QHS for synergistic bladder control."},"ans":"C","why":"Antimuscarinics (especially oxybutynin!) worsen cognition, delirium, falls, dry mouth, and constipation in older adults (Beers Criteria). Mirabegron (β3-agonist) avoids anticholinergic burden; monitor BP (contraindicated if SBP ≥180 or DBP ≥110). (Bonus pearls: tamsulosin → IFIS during cataract surgery; desmopressin for enuresis → strict evening fluid restriction to prevent hyponatremia!) بالعربي: في كبار السن ومرضى الخرف، الـ antimuscarinics (زي oxybutynin) بتزوّد النسيان والإمساك وجفاف الفم. البديل الأفضل هو mirabegron (β3-agonist) مع متابعة الضغط (ممنوع لو ≥180/110).","wrong":{"A":"desmopressin بدون تقييد السوائل بيعمل نقص صوديوم خطير (hyponatremia).","B":"oxybutynin أسوأ اختيار لكبار السن والخرف بسبب عبء الـ anticholinergic العالي.","D":"tamsulosin للـ BPH عند الرجال وممكن يعمل intraoperative floppy iris syndrome في عملية المية البيضا.","E":"دمج اتنين anticholinergics (tolterodine + diphenhydramine) كارثة على كبار السن."}},{"id":46,"cat":"ID_VAC","theme":"May 2023 · Asymptomatic Bacteriuria (ASB)","updated2026":false,"stem":"An 82-year-old woman residing in a long-term care (LTC) home has a routine urine culture ordered after a nurse noted 'cloudy, smelly urine.' The patient is alert, afebrile, at baseline mental status, with NO dysuria, frequency, or flank pain. Culture grows E. coli > 10⁸ CFU/L. What is the BEST recommendation?","opts":{"A":"Treat with nitrofurantoin 100 mg PO BID × 5 days to prevent urosepsis.","B":"Start lifelong low-dose TMP-SMX prophylaxis.","C":"Do NOT prescribe antibiotics—this is asymptomatic bacteriuria (ASB). In Canada (AMMI/IDSA), treat ASB ONLY in pregnant patients or before invasive urologic procedures with expected mucosal bleeding.","D":"Treat with ciprofloxacin 500 mg PO BID × 14 days because LTC residents always require eradication.","E":"Order IV ceftriaxone immediately based solely on foul-smelling urine."},"ans":"C","why":"Cloudy or malodorous urine alone is NOT a symptom of UTI. Treating asymptomatic bacteriuria in elderly/LTC/catheterized patients provides zero benefit and increases antibiotic resistance and C. difficile. Only treat ASB in PREGNANCY and prior to invasive urologic procedures causing mucosal bleeding. بالعربي: البول العكر أو له ريحة لوحده مش أعراض التهاب مسالك! في كبار السن وبيوت الرعاية ممنوع نعالج الـ asymptomatic bacteriuria عشان مش بتمنع التسمم وبتزوّد المقاومة وC. diff. بنعالجها بس في الحمل أو قبل مناظير/عمليات مسالك بتسبب نزيف.","wrong":{"A":"علاج الـ ASB في كبار السن ضار ومابيجيبش أي فائدة.","B":"الوقاية الدائمة بـ TMP-SMX غير مبررة وتزوّد السمية والمقاومة.","D":"ciprofloxacin مش خط أول وكمان مفيش دواعي لعلاج مريضة بدون أعراض.","E":"Ceftriaxone الوريدي بدون أي أعراض أو حمى ده إفراط خطير في المضادات."}},{"id":47,"cat":"ID_VAC","theme":"May 2022 · UTI in Pregnancy & Hyperkalemia Risk","updated2026":false,"stem":"A 29-year-old woman who is 38 weeks pregnant presents with symptomatic acute uncomplicated cystitis (dysuria, urgency). Urine culture is pending. Which antibiotic choice is MOST appropriate and safe near term?","opts":{"A":"Doxycycline 100 mg PO BID × 7 days.","B":"Nitrofurantoin 100 mg PO BID × 5 days.","C":"Ciprofloxacin 250 mg PO BID × 3 days.","D":"Cephalexin 500 mg PO QID × 5–7 days (or amoxicillin-clavulanate/fosfomycin based on susceptibility).","E":"Trimethoprim-sulfamethoxazole (TMP-SMX) DS PO BID × 3 days."},"ans":"D","why":"At 38 weeks (near term): avoid TMP-SMX (term neonatal hyperbilirubinemia/kernicterus; also avoid 1st trimester due to folate antagonism; remember hyperkalemia risk with ACEi/ARB in non-pregnant adults!), avoid nitrofurantoin near term (38–42 wks — risk of neonatal hemolytic anemia/G6PD!), avoid fluoroquinolones and tetracyclines. Cephalexin or fosfomycin are safe choices. بالعربي: في الأسبوع 38 (قرب الولادة)، cephalexin (أو fosfomycin) آمنين. بنبعد عن TMP-SMX (خطر kernicterus للبيبي وخطر زيادة البوتاسيوم في العموم) وبنبعد عن nitrofurantoin في آخر أسبوعين-أربعة (خطر تكسير الدم في المولود) وعن ciprofloxacin وdoxycycline.","wrong":{"A":"doxycycline ممنوع في الحمل (تصبغ الأسنان وتثبيط نمو العظم).","B":"nitrofurantoin آمن في الثلث الأول والتاني، لكن نبعد عنه قرب الولادة (≥38 أسبوع) وعند G6PD.","C":"الـ fluoroquinolones ممنوعة في الحمل (تأثير محتمل على غضاريف الجنين).","E":"TMP-SMX ممنوع في الثلث الأول (نقص فوليك) وعند الولادة (kernicterus)، وبيرفع البوتاسيوم."}},{"id":48,"cat":"ID_VAC","theme":"May 2024 · Pediatric AOM + Non-Severe PCN Rash","updated2026":false,"stem":"A 3-year-old boy with severe acute otitis media (bulging tympanic membrane, fever 39.2°C, otalgia) has a documented history of a mild, non-itchy maculopapular rash on Day 6 of amoxicillin 1 year ago (NO hives, NO swelling, NO breathing trouble, NO blistering/SCAR). Which antibiotic is BEST per CPS/CPS-adapted allergy guidance?","opts":{"A":"Azithromycin monotherapy as preferred first-line over beta-lactams.","B":"Doxycycline oral suspension.","C":"Cefuroxime axetil (a 2nd-generation cephalosporin with a dissimilar R1 side chain) — cross-reactivity with penicillins is very low (< 1–2%).","D":"Withhold all antibiotics permanently because any penicillin rash contraindicates all beta-lactams forever.","E":"Ciprofloxacin oral suspension."},"ans":"C","why":"A delayed, mild, non-urticarial maculopapular rash is NOT an IgE-mediated anaphylactic allergy or SCAR. Second-/third-generation cephalosporins with dissimilar R1 side chains (e.g., cefuroxime, cefdinir, cefpodoxime, ceftriaxone) are safe with <1–2% cross-reactivity and superior S. pneumoniae coverage over macrolides. بالعربي: الطفح البقعي المتأخر البسيط من غير ارتيكاريا أو ضيق نفس أو تقشر جلد مش حساسية قاتلة. الـ cephalosporins الجيل التاني/التالت (زي cefuroxime) ليها سلسلة جانبية مختلفة ومعدل تفاعل متصالب <1–2%، وفعالة أكتر بكتير من azithromycin.","wrong":{"A":"مقاومة S. pneumoniae للـ azithromycin عالية جداً؛ ده بديل بس لو حساسية شديدة فعلاً.","B":"doxycycline مش خط أول في AOM الأطفال (تحت 8 سنين نفضل البدائل).","D":"تاريخ طفح بسيط مش بيمنع كل الـ beta-lactams مدى الحياة!","E":"الـ fluoroquinolones مش روتينية في الأطفال الصغيرين للـ AOM."}},{"id":49,"cat":"ID_VAC","theme":"PHAC Gonorrhea Update (2024–2026) · 500 mg Monotherapy","updated2026":true,"stem":"A 26-year-old man (negative for chlamydia by NAAT) is diagnosed with uncomplicated urogenital Neisseria gonorrhoeae infection. According to the current PHAC Canadian STI Guidelines (updated December 2024 and reaffirmed through 2026), what is the PREFERRED first-line treatment?","opts":{"A":"Cefixime 400 mg PO single dose as first-line over ceftriaxone.","B":"Ceftriaxone 500 mg IM as a single dose (monotherapy), plus advise test of cure per guideline and partner notification/treatment.","C":"Ciprofloxacin 500 mg PO single dose.","D":"Azithromycin 2 g PO single-dose monotherapy.","E":"Ceftriaxone 250 mg IM plus azithromycin 1 g PO single dose."},"ans":"B","why":"PHAC raised the preferred uncomplicated gonorrhea dose from 250 mg IM to CEFTRIAXONE 500 mg IM single-dose MONOTHERAPY (no routine azithromycin!) to overcome rising reduced susceptibility and preserve macrolides (if chlamydia is NOT ruled out, add doxycycline 100 mg BID × 7d or azithromycin). بالعربي: تحديث PHAC (ديسمبر 2024 ومستمر 2026) رفع جرعة علاج السيلان غير المعقد لـ Ceftriaxone 500 mg IM جرعة واحدة لوحده (بدل 250 مجم مع azithromycin) لمواجهة المقاومة المتزايدة.","wrong":{"A":"cefixime الفموي بقى بديل بس لو الحقن مش متاح.","C":"مقاومة السيلان للـ ciprofloxacin عالية جداً في كندا وممنوع تجريبياً.","D":"مقاومة السيلان للـ azithromycin عالية جداً ومش خط أول.","E":"ده البروتوكول القديم قبل تحديث ديسمبر 2024؛ الجرعة بقت 500 مجم لوحدها طالما chlamydia منفية."}},{"id":50,"cat":"ID_VAC","theme":"May 2023 · Syphilis & Jarisch-Herxheimer Reaction","updated2026":false,"stem":"A 32-year-old man with primary syphilis (painless chancre, positive RPR/treponemal serology) receives benzathine penicillin G 2.4 million units IM × 1 dose. Six hours later, he develops fever (38.8°C), chills, headache, and myalgias WITHOUT hives, wheezing, or angioedema. What is the BEST clinical interpretation and management?","opts":{"A":"Steven-Johnson syndrome — start IV acyclovir.","B":"Jarisch-Herxheimer reaction — an acute, self-limited inflammatory response to spirochete lysis; reassure the patient, provide supportive antipyretics (acetaminophen/NSAIDs), and do NOT document this as a penicillin allergy.","C":"Secondary syphilis progression — administer a second IM benzathine penicillin G dose tonight.","D":"True IgE-mediated anaphylactic penicillin allergy — administer IM epinephrine immediately and tag chart 'severe allergy.'","E":"Treatment failure — switch immediately to doxycycline 100 mg BID × 28 days."},"ans":"B","why":"The Jarisch-Herxheimer reaction occurs within hours (typically <24 h) of treating spirochetal infections (especially early syphilis) due to endotoxin/cytokine release from dying bacteria. It resolves spontaneously within 24 h with supportive care and is NOT a penicillin allergy! بالعربي: ده Jarisch-Herxheimer reaction (حمى ورعشة وتكسير جسم خلال ساعات من أول جرعة بنسلين للزهري) بسبب تكسّر البكتيريا. علاجه راحة ومسكنات/خافض حرارة ويخف لوحده في 24 ساعة — ومش حساسية بنسلين!","wrong":{"A":"مفيش تقشر جلد أو تقرحات أغشية مخاطية.","C":"الجرعة التانية مش مطلوبة للـ primary syphilis.","D":"مفيش ارتيكاريا ولا ضيق نفس ولا ورم؛ دي مش anaphylaxis.","E":"مش فشل علاجي؛ بالعكس ده دليل إن البكتيريا بتموت فعلاً."}},{"id":51,"cat":"ID_VAC","theme":"Canadian HIV PrEP/PEP 2025 Update","updated2026":true,"stem":"A 24-year-old man presents 36 hours after a single high-risk condomless receptive anal exposure with a partner of unknown HIV status. He had no prior HIV testing and is interested in both immediate protection and future ongoing prevention. Per the 2025 Canadian Guideline on HIV PrEP and PEP, which recommendation is CORRECT?","opts":{"A":"Refuse PEP because he waited more than 24 hours after exposure.","B":"Recommend HIV PrEP instead of PEP right now because PEP is only for occupational needlesticks.","C":"Initiate HIV PEP immediately (within the 72-hour window) for 28 days of daily oral therapy, perform baseline HIV testing, and transition to ongoing PrEP (daily oral TDF/FTC or long-acting injectable cabotegravir q2months after 2 monthly initiation injections) if risk continues.","D":"Start a single dose of oral tenofovir/emtricitabine as complete post-exposure protection.","E":"Instruct him to wait 3 months for an HIV test before starting any antiretroviral medication."},"ans":"C","why":"Under the 2025 Canadian HIV PrEP/PEP Guideline, PEP should begin ASAP and up to 72 hours after high-risk occupational or non-occupational exposure, continuing for 28 days. For ongoing HIV risk, offer PrEP—now including long-acting injectable cabotegravir (2 monthly loading doses, then q2months) in addition to oral PrEP. بالعربي: في تحديث كندا 2025 لـ HIV PrEP/PEP، الـ PEP لازم يبدأ بأسرع وقت وخلال 72 ساعة من التعرض العالي الخطورة ولمدة 28 يوم. وبعدها لو الخطر مستمر، بنحوّله على PrEP (أقراص يومية أو حقن cabotegravir كل شهرين بعد جرعتين تحميل).","wrong":{"A":"نافذة الـ PEP هي 72 ساعة (3 أيام)، مش 24 ساعة بس!","B":"الـ PEP للـ occupational والـ non-occupational (الجنسي وغيره) عادي جداً.","D":"جرعة واحدة مش كفاية؛ لازم كورس كامل 28 يوم.","E":"استناء 3 شهور بيضيّع فرصة منع العدوى تماماً!"}},{"id":52,"cat":"ID_VAC","theme":"Zika Virus · Canada.ca / CATMAT (2026 Guidance)","updated2026":true,"stem":"A healthy married couple (woman age 30, man age 32) returns today from a 10-day vacation in an area with an active Zika virus outbreak. Neither had symptoms. They ask how long they should wait before trying to conceive a baby. Per current PHAC/Canada.ca (2026) guidance, what is the CORRECT wait period?","opts":{"A":"Wait 2 weeks only because both remained completely asymptomatic.","B":"The woman should wait at least 2 months and the man should wait at least 3 months (using condoms correctly or abstaining) after travel or onset of illness (whichever is longer), so the couple must wait 3 months total before unprotected attempts to conceive.","C":"No wait period is required if neither partner had mosquito bites noticed on their skin.","D":"The man should wait 6 months and the woman should wait 6 months in all cases.","E":"Women wait 3 months and men wait 1 month because Zika clears rapidly from semen."},"ans":"B","why":"Per PHAC/Canada.ca (updated July/Aug 2026), Zika virus can persist in semen much longer than in blood—even with NO symptoms! Women wait 2 months and MEN wait 3 months (condoms/abstinence) after travel or symptom onset (whichever is longer). Thus, a couple where both travelled waits 3 months total. بالعربي: حسب توصيات Canada.ca (2026)، حتى بدون أعراض: الست تستنى شهرين والراجل يستنى 3 شهور (باستخدام واقي ذكري أو الامتناع) بعد السفر أو بداية الأعراض أيهما أطول؛ يعني الزوجين سوا يستنوا 3 شهور.","wrong":{"A":"أغلب إصابات Zika بدون أعراض وممكن تتنقل جنسياً؛ أسبوعين مش كفاية خالص.","C":"عدم ملاحظة لدغات مش بينفي التعرض للفيروس.","D":"الـ 6 شهور للراجل كانت التوصية القديمة؛ دلوقتي بقت 3 شهور للراجل وشهرين للست.","E":"العكس! الفيروس بيفضل في السائل المنوي أطول، فالراجل 3 شهور والست شهرين."}},{"id":53,"cat":"ID_VAC","theme":"NACI Adult Vaccines (2025–2026) · Pneu-C-20/21, RSV & Tdap","updated2026":true,"stem":"A healthy 76-year-old man comes to your clinic asking which vaccines NACI currently recommends for his age group. He received PPSV23 (Pneumovax 23) 6 years ago and has never received an RSV vaccine. What is the BEST advice per December 2026 Canadian Immunization Guide / NACI guidance?","opts":{"A":"Offer RSV vaccine only if he lives in long-term care; NACI does not recommend RSV for community-dwelling adults ≥ 75.","B":"Administer Tdap every single year at age 76 instead of pneumococcal vaccines.","C":"Decline pneumococcal vaccination because PPSV23 provides lifelong immunity.","D":"Offer 1 dose of Pneu-C-20 (Prevnar 20) OR Pneu-C-21 (Capvaxive) regardless of prior pneumococcal vaccination history, PLUS 1 dose of RSV vaccine (strongly recommended by NACI for ALL adults ≥ 75 years).","E":"Give Pneu-C-13 followed 1 year later by another PPSV23 as preferred over Pneu-C-20/21."},"ans":"D","why":"Per NACI (updated through late 2026): offer ONE dose of Pneu-C-20 or Pneu-C-21 to ALL adults ≥65 years regardless of prior pneumococcal vaccines! Also, NACI strongly recommends ONE dose of RSV vaccine for ALL adults ≥75 years (protects ≥3 years). (Bonus pearl: Tdap is recommended in EVERY pregnancy at 27–32 weeks!) بالعربي: حسب NACI (2026): كل الكبار ≥65 سنة ياخدوا جرعة واحدة من Pneu-C-20 أو Pneu-C-21 بغض النظر عن التطعيمات القديمة. وكمان تطعيم الـ RSV موصى به بقوة لكل الكبار ≥75 سنة (وتطعيم Tdap في كل حمل بين الأسبوع 27–32).","wrong":{"A":"NACI بتوصي بقوة بـ RSV لكل الكبار ≥75 حتى اللي عايشين في البيت بشكل مستقل.","B":"الـ Tdap مرة واحدة في الكبار (أو كل 10 سنين كـ Td/Tdap، وكل حمل 27–32 أسبوع) مش كل سنة.","C":"الـ PPSV23 مش بتدي مناعة مدى الحياة ومش بتغني عن Pneu-C-20/21.","E":"الـ Pneu-C-20 وPneu-C-21 حلّوا محل التسلسل القديم بتاع Pneu-C-13/PPSV23 للكبار."}},{"id":54,"cat":"ID_VAC","theme":"May 2024 · Herpes Zoster · Hutchinson Sign & Transmission","updated2026":false,"stem":"A 61-year-old man presents with a painful blistering rash on his right forehead extending down to the TIP of his nose (Hutchinson sign), accompanied by eye redness, for 36 hours. He asks if he can visit his newborn granddaughter who has never had chickenpox. Which response is MOST accurate?","opts":{"A":"Tell him shingles blisters transmit shingles directly, so he can cuddle the baby if he wears a surgical mask only.","B":"Administer Shingrix (RZV) today to treat the acute nose blisters.","C":"Wait 7 days to see if the rash improves before starting valacyclovir.","D":"Refer URGENTLY to ophthalmology/ED (risk of herpes zoster ophthalmicus/vision loss) and start oral antiviral therapy within 72 hours; advise avoiding direct contact with the unvaccinated newborn until ALL blisters have crusted over (fluid can transmit varicella/chickenpox).","E":"Dispense topical hydrocortisone cream and reassure him shingles is never contagious."},"ans":"D","why":"Hutchinson sign (vesicles on tip/side of nose = nasociliary nerve involvement) strongly predicts herpes zoster ophthalmicus → URGENT eye exam + systemic antiviral (valacyclovir/famciclovir/acyclovir) within 72 h. Blister fluid transmits VARICELLA (chickenpox) to susceptible contacts until completely crusted. Shingrix (2 doses, ≥50 yrs) prevents recurrence after recovery, NOT acute treatment. بالعربي: ظهور بثور على طرف الأنف (Hutchinson sign) بينذر بإصابة العين (HZO) وخطر فقدان البصر؛ لازم تحويل عاجل لطبيب عيون ومضاد فيروسات فموي خلال 72 ساعة. والبثور بتعدي بـ جديري مائي (varicella) بالتلامس المباشر لحد ما تنشف تماماً، ولقاح Shingrix للوقاية بعد الشفاء مش علاج حاد.","wrong":{"A":"العدوى مش بتتنقل كـ shingles لكن كـ varicella، والكمامة لوحدها مش بتمنع التلامس مع السائل.","B":"Shingrix لقاح وقائي مش علاج لنوبة حادة.","C":"التأخير بيضيع نافذة الـ 72 ساعة وبيزوّد خطر العمى والألم العصبي.","E":"الستيرويد الموضعي لوحده خطير، وسوائل البثور معدية بـ chickenpox."}},{"id":55,"cat":"ID_VAC","theme":"May 2022–2025 · Cat Bite vs Travel, CAP & Skin/Bone ID","updated2026":false,"stem":"A 42-year-old woman was bitten on her hand by a neighbourhood cat 6 hours ago. The puncture wound is swollen and tender. She has NO drug allergies and her last tetanus booster was 12 years ago. Which FIRST-LINE antibiotic AND preventive step are indicated?","opts":{"A":"Cephalexin monotherapy because it has excellent Pasteurella multocida activity.","B":"Amoxicillin-clavulanate (covers Pasteurella multocida, S. aureus, and anaerobes) plus tetanus booster now (Tdap/Td since > 5–10 years for dirty wound).","C":"Ciprofloxacin monotherapy and Dukoral oral vaccine for travel protection.","D":"Clindamycin monotherapy because it covers both Pasteurella and anaerobes.","E":"Apply warm water only because cat bites are less likely to infect than dog bites."},"ans":"B","why":"Cat bites carry high infection risk (>30–50%), especially deep hand punctures (Pasteurella multocida + anaerobes + Staph/Strep). First-line = amoxicillin-clavulanate + tetanus booster! Other ID pearls: cephalexin/clindamycin miss Pasteurella; Dukoral is NOT routine for traveller's diarrhea (treat severe/dysenteric TD with azithromycin); CURB-65 guides CAP admission; hot-tub folliculitis is self-limited Pseudomonas (usually no antibiotics); osteomyelitis needs 4–6+ weeks targeted therapy. بالعربي: عضات القطط بتعمل عدوى خطيرة بسبب Pasteurella multocida والبكتيريا اللاهوائية، والخط الأول هو amoxicillin-clavulanate مع جرعة التيتانوس! (معلومة سريعة: cephalexin وclindamycin مابيغطوش Pasteurella، وDukoral مش روتيني لإسهال المسافرين، وCURB-65 بيحدد تنويم التهاب الرئة، وhot-tub folliculitis بيخف لوحده، وosteomyelitis محتاج 4–6 أسابيع علاج).","wrong":{"A":"الـ cephalexin والـ dicloxacillin مابيغطوش Pasteurella multocida خالص — خطأ مشهور جداً في الامتحان!","C":"الـ Dukoral مش موصى بيه روتينياً لإسهال المسافرين، وciprofloxacin لوحده بيفوّت الـ anaerobes.","D":"الـ clindamycin برضه بيفوّت Pasteurella multocida (ضعيف ضد البكتيريا الهوائية سالبة الجرام دي).","E":"عضات القطط أخطر في العدوى من عضات الكلاب بسبب الأنياب الرفيعة العميقة اللي بتزرع Pasteurella جوه اليد."}},{"id":56,"cat":"CNS_PAIN","theme":"May 2023 · Adult ADHD + Comorbid Major Depression","updated2026":false,"stem":"A 29-year-old man presents with moderate-to-severe major depressive disorder (PHQ-9 = 19, passive suicidal ideation, anhedonia, severe insomnia) alongside longstanding adult ADHD symptoms. Which treatment sequence aligns BEST with Canadian (CADDRA/CANMAT) clinical priorities?","opts":{"A":"Initiate atomoxetine plus phenelzine (MAOI) together for fast dual coverage.","B":"Prescribe diazepam 10 mg TID as monotherapy for both depression and ADHD.","C":"Avoid all antidepressants permanently in anyone with an ADHD history.","D":"Start high-dose amphetamine/dextroamphetamine monotherapy immediately while ignoring depressive symptoms.","E":"Stabilize and treat the acute moderate-to-severe depressive episode FIRST (e.g., SSRI/SNRI/bupropion, plus safety assessment and psychotherapy) before initiating stimulant monotherapy for ADHD."},"ans":"E","why":"Per CADDRA & CANMAT guidelines, prioritize the most impairing/acute condition first: severe MDD (or bipolar mania, psychosis, substance instability) MUST be stabilized before starting stimulants. Bupropion or SNRIs can sometimes help both once assessed safely. بالعربي: الأولوية في CADDRA/CANMAT هي علاج وتثبيت الاكتئاب الشديد الأول (مع تقييم الأمان والعلاج النفسي) قبل بدء المنبهات (stimulants) للـ ADHD، وممكن bupropion أو SNRI يساعد في الاتنين.","wrong":{"A":"جمع atomoxetine مع MAOI ممنوع تماماً (خطر أزمة ضغط وserotonin syndrome)!","B":"البنزوديازيبينات بتسوء الاكتئاب والتركيز ومش علاج لأي منهم.","C":"مفيش مانع من مضادات الاكتئاب مع الـ ADHD.","D":"المنبهات لوحدها ممكن تزوّد القلق والأرق وعدم الاستقرار لما الاكتئاب الشديد لسه مش متعالج."}},{"id":57,"cat":"CNS_PAIN","theme":"May 2024 · QTc Prolongation & CredibleMeds","updated2026":false,"stem":"A 68-year-old woman (weight 58 kg) takes citalopram 40 mg daily for depression, domperidone 10 mg TID for gastroparesis, and is prescribed clarithromycin 500 mg BID for pneumonia. Checking CredibleMeds highlights stacked QTc-prolongation risk. Which intervention is MOST appropriate?","opts":{"A":"Increase citalopram to 60 mg daily to counteract clarithromycin CYP inhibition.","B":"Add ondansetron 8 mg TID PRN for nausea while continuing all three drugs.","C":"Assume QTc prolongation is only a concern if the patient has asthma.","D":"Substitute haloperidol for domperidone because antipsychotics never prolong QTc.","E":"Reduce citalopram to max 20 mg daily (mandatory max dose in patients > 60 years!), avoid adding clarithromycin (choose doxycycline/amoxicillin instead), review stopping/lowering domperidone, and check K+/Mg2+ and ECG."},"ans":"E","why":"Health Canada limits citalopram to MAX 20 mg/day in adults >60 years (or hepatic impairment/CYP2C19 poor metabolizers) due to dose-dependent QTc prolongation/Torsades de Pointes! Stacking domperidone + clarithromycin (CYP3A4 inhibitor + QTc drug!) dramatically amplifies TdP risk. Always check K+/Mg2+ and use CredibleMeds. بالعربي: جرعة citalopram القصوى فوق 60 سنة هي 20 مجم بس! وتجميعه مع domperidone وclarithromycin بيرفع خطر Torsades de Pointes جداً (راجع CredibleMeds واضبط البوتاسيوم والمغنيسيوم).","wrong":{"A":"زيادة citalopram فوق 20 مجم لكبار السن (حتى 60 مجم) ممنوعة تماماً لخطر إيقاف القلب!","B":"ondansetron كمان بيطوّل الـ QTc وهيضاعف الخطر!","C":"الخطر قلبي (Torsades de Pointes) مش مرتبط بالربو.","D":"haloperidol من أشهر الأدوية اللي بتطوّل الـ QTc."}},{"id":58,"cat":"CNS_PAIN","theme":"May 2025 · Clozapine + Smoking Cessation & Lithium","updated2026":false,"stem":"A 38-year-old man stabilized on clozapine 400 mg/day (and smokes 25 cigarettes/day) enters a hospital smoking-cessation program using nicotine patches. Five days after quitting tobacco cigarettes, he develops heavy sedation, hypersalivation, tachycardia, and a generalized seizure. What caused this toxicity?","opts":{"A":"Polycyclic aromatic hydrocarbons (PAHs) in tobacco smoke—NOT nicotine—induce CYP1A2; abrupt smoking cessation removes CYP1A2 induction, causing clozapine levels to spike markedly (require proactive clozapine dose reduction + TDM!).","B":"Nicotine replacement therapy must be doubled immediately to reverse hypersalivation.","C":"The nicotine patch directly inhibits renal excretion of clozapine.","D":"Smoking induces CYP2D6, so quitting lowered clozapine levels causing withdrawal seizures.","E":"Clozapine levels are completely unaffected by cigarette smoke."},"ans":"A","why":"Tobacco SMOKE (PAHs)—NOT nicotine itself—strongly induces CYP1A2. Stopping smoking (even while wearing nicotine patches!) causes clozapine (and olanzapine) plasma levels to rise 50–100% within days → seizures, sedation, myocarditis risk! Reduce dose ~30–50% and check serum levels. (Bonus pearl: Lithium toxicity is triggered by NSAIDs, ACEi/ARBs, thiazides, and dehydration/low sodium!) بالعربي: دخان السجاير (PAHs) مش النيكوتين هو اللي بيحفّز CYP1A2؛ لما المريض يبطّل تدخين (حتى مع لزقة النيكوتين!) مستوى الـ clozapine بينط لفوق ويسبب تشنجات وخمول وزيادة لعاب. لازم نقلّل الجرعة ونتابع المستوى في الدم!","wrong":{"B":"تزويد النيكوتين مش بيعكس تسمم الـ clozapine؛ لازم تقليل جرعة الـ clozapine.","C":"النيكوتين ملوش دور في إفراز clozapine الكلوي ولا في إنزيم CYP1A2.","D":"الإنزيم هو CYP1A2 مش CYP2D6، والوقف بيرفع المستوى مش بيقلله.","E":"تأثير التدخين على clozapine من أشهر التفاعلات الخطيرة في الطب النفسي."}},{"id":59,"cat":"CNS_PAIN","theme":"May 2022 · Lurasidone (Bipolar Depression vs Mania)","updated2026":false,"stem":"A 41-year-old woman with bipolar I disorder presents in a severe depressive episode. She is started on lurasidone 20 mg PO daily. Which statement accurately describes its indication and CRITICAL food-absorption requirement?","opts":{"A":"Lurasidone is indicated for bipolar I DEPRESSION (NOT acute mania) and MUST be taken with at least 350 kcal of food (otherwise absorption drops by ~50%).","B":"Lurasidone requires a fat-free snack under 100 kcal to prevent rapid toxicity.","C":"Lurasidone is safe without food if taken with grapefruit juice.","D":"Lurasidone is first-line monotherapy for acute bipolar mania and must be taken on an empty stomach.","E":"Lurasidone is interchangeable with lithium for acute manic agitation."},"ans":"A","why":"CANMAT endorses lurasidone (monotherapy or adjunctive to lithium/valproate) for BIPOLAR I DEPRESSION—it is NOT approved/recommended for acute mania! Food (≥350 kcal, regardless of fat content) doubles AUC and triples Cmax. Avoid grapefruit juice (CYP3A4 inhibitor). بالعربي: الـ lurasidone علاج لاكتئاب ثنائي القطب (bipolar depression) مش للهوس الحاد (mania)! ولازم يتاخد مع وجبة ≥350 سعر حراري عشان يمتص صح (بدون أكل امتصاصه بيقل للنص).","wrong":{"B":"أقل من 100 سعر مش كفاية؛ لازم ≥350 سعر حراري.","C":"عصير الجريب فروت بيثبّط CYP3A4 وممنوع مع lurasidone!","D":"مش معتمد للـ acute mania، وعلى معدة فاضية امتصاصه بيضيع للنص.","E":"الـ lithium (أو valproate/olanzapine/quetiapine) هو الأساس للـ mania مش lurasidone."}},{"id":60,"cat":"CNS_PAIN","theme":"CANMAT · MDD, Perinatal Depression & OCD","updated2026":false,"stem":"A 30-year-old breastfeeding mother develops moderate postpartum depression requiring an SSRI. Separately, a clinic colleague asks how SSRI dosing for OCD differs from MDD. Which pairing is CORRECT per CANMAT guidelines?","opts":{"A":"Paroxetine is preferred first-line in pregnancy because it carries the lowest risk of cardiac malformations.","B":"All SSRIs are strictly contraindicated in breastfeeding; mothers must immediately stop nursing.","C":"Fluoxetine is strictly preferred over sertraline in breastfeeding because of its ultra-short half-life; OCD responds to lower doses in 2 weeks.","D":"OCD is best treated first-line with benzodiazepine monotherapy for 12 weeks.","E":"Sertraline is a preferred first-line SSRI during breastfeeding (very low infant milk exposure); OCD requires HIGHER SSRI doses and a LONGER trial (8–12 weeks) than MDD."},"ans":"E","why":"Sertraline (along with paroxetine/citalopram) produces minimal/undetectable infant plasma levels during breastfeeding—preferred first-line per CANMAT/MotherToBaby (avoid fluoxetine first-line due to long half-life/accumulation). For OCD, SSRIs need HIGHER target doses and 8–12 weeks to evaluate full response! بالعربي: الـ sertraline هو الـ SSRI المفضل أول خط في الرضاعة (أقل تعرض للبيبي)، وفي الـ OCD بنحتاج جرعات أعلى ومدة أطول (8–12 أسبوع) من الاكتئاب العادي.","wrong":{"A":"الـ paroxetine هو الأعلى ارتباطاً بعيوب قلب الجنين (atrial/ventricular septal defects) ونتجنبه في الحمل.","B":"أغلب مضادات الاكتئاب (خصوصاً sertraline) آمنة مع الرضاعة؛ مفيش داعي لوقف الرضاعة.","C":"الـ fluoxetine عنده half-life طويل جداً وممكن يتراكم في دم البيبي، والـ OCD محتاج جرعات أعلى مش أقل.","D":"البنزوديازيبينات مش علاج للـ OCD."}},{"id":61,"cat":"CNS_PAIN","theme":"May 2023 · Chronic Insomnia · CBT-I & Eszopiclone","updated2026":false,"stem":"A 70-year-old retired teacher reports chronic insomnia (difficulty maintaining sleep 5 nights/week for 6 months). She asks for 'a strong sleeping pill like lorazepam or dimenhydrinate.' What is the FIRST-LINE recommendation and appropriate short-term pharmacologic option if needed?","opts":{"A":"Cognitive behavioural therapy for insomnia (CBT-I) is FIRST-LINE; if short-term medication is required, consider a dual orexin receptor antagonist (lemborexant/daridorexant) or low-dose Z-drug (e.g., eszopiclone 1 mg, max 2 mg in elderly) — avoid benzos and anticholinergics.","B":"Dimenhydrinate 50 mg QHS lifelong because OTC antihistamines are safe in older adults.","C":"Trazodone 150 mg QHS is approved first-line by Health Canada for chronic insomnia.","D":"Lorazepam 2 mg QHS long-term as first-line over non-drug therapy.","E":"Advise drinking 2 glasses of wine before bed to hasten sleep onset."},"ans":"A","why":"CBT-I is the indisputable FIRST-LINE therapy for chronic insomnia across all ages! In older adults, Beers Criteria strongly warns against benzodiazepines, anticholinergic antihistamines (diphenhydramine/dimenhydrinate), and chronic high-dose Z-drugs (falls, delirium, fractures). If a med is needed short-term, use DORAs or lowest effective Z-drug (eszopiclone 1 mg QHS start). بالعربي: العلاج النفسي السلوكي للأرق (CBT-I) هو الخط الأول بلا منازع! ولو اضطرينا لدوا قصير المدى في كبار السن: DORAs أو أقل جرعة Z-drug (زي eszopiclone 1 مجم)، ونبعد تماماً عن البنزوديازيبينات ومضادات الهيستامين المنومة (خطر السقوط والخرف).","wrong":{"B":"مضادات الهيستامين الجيل الأول بتعمل هذيان وسقوط وإمساك في كبار السن.","C":"الـ trazodone استخدامه off-label وجرعة 150 مجم عالية جداً ومنومة/هابطة للضغط.","D":"البنزوديازيبينات خطر جداً على كبار السن (كسور حوض وهذيان وإدمان).","E":"الكحول بيكسّر جودة النوم (بيقلل الـ REM) وبيزوّد الاستيقاظ آخر الليل."}},{"id":62,"cat":"CNS_PAIN","theme":"May 2024 · Migraine · Zolmitriptan Nasal, Topiramate & Candesartan","updated2026":false,"stem":"A 34-year-old woman (healthy BP 122/76 mmHg, no CAD, planning pregnancy next year) experiences 8 migraine days/month with severe vomiting during attacks. Which combination of ACUTE and PREVENTIVE therapy is MOST appropriate?","opts":{"A":"Acute: zolmitriptan nasal spray (rapid non-oral route ideal for vomiting) + Preventive: candesartan (or propranolol) — avoid topiramate in patients planning pregnancy due to teratogenicity (oral clefts).","B":"Avoid triptans completely because vomiting is a contraindication to nasal triptans.","C":"Acute: daily oxycodone + Preventive: daily ibuprofen for 30 days/month.","D":"Acute: oral sumatriptan only + Preventive: topiramate 100 mg daily (safest option in pregnancy).","E":"Acute: ergotamine plus zolmitriptan together + Preventive: valproate."},"ans":"A","why":"Non-oral triptans (zolmitriptan/sumatriptan nasal spray or SC sumatriptan) bypass gastric stasis and vomiting! For prevention (Canadian Headache Society — CHS), candesartan, propranolol, or amitriptyline are first-line options—AVOID topiramate (cleft palate/lip risk, renal stones, acute angle-closure glaucoma, weight loss) and valproate in pregnancy-capable patients planning conception! بالعربي: بخاخ الأنف zolmitriptan مثالي مع القيء والغثيان. وللوقاية (CHS)، candesartan أو propranolol اختيارات ممتازة، ولازم نبعد عن topiramate في الستات اللي بتخطط للحمل (خطر شفة أرنبية وحصوات كلى وجلوكوما).","wrong":{"B":"القيء هو السبب الرئيسي لاختيار البخاخ الأنفي مش مانع ليه!","C":"الأفيونات وibuprofen اليومي بيعملوا medication overuse headache.","D":"topiramate مشوه للأجنة (cleft lip/palate) وغير مناسب للي بتخطط للحمل، والأقراص بتترجع مع القيء.","E":"الجمع بين ergotamine وtriptan ممنوع خلال 24 ساعة، وvalproate أسوأ مشوه للأجنة!"}},{"id":63,"cat":"CNS_PAIN","theme":"May 2025 · Gout · Allopurinol + Colchicine & Pain Safety Pearls","updated2026":false,"stem":"A 56-year-old man of Han Chinese descent experiences his 3rd acute gout flare this year (normal renal function, no ulcers). He is prescribed colchicine for the flare and the physician wants to start allopurinol urate-lowering therapy next week. Which recommendation is MOST accurate?","opts":{"A":"Stop allopurinol permanently every time a patient develops an acute gout flare.","B":"Prescribe oral ketorolac 10 mg QID for 30 days to prevent future gout flares.","C":"Give methotrexate 2.5 mg PO DAILY (instead of once weekly) for chronic gout flares.","D":"Screen for HLA-B*58:01 BEFORE initiating allopurinol (high risk of SCAR/SJS/TEN in Han Chinese, Korean, and Thai descent), co-prescribe anti-inflammatory prophylaxis (e.g., low-dose colchicine 0.6 mg daily/BID for 3–6 months) when starting allopurinol, and never stop established allopurinol during an acute flare.","E":"Start allopurinol 600 mg daily immediately without HLA screening or prophylaxis."},"ans":"D","why":"HLA-B*58:01 screening is strongly recommended before allopurinol in Han Chinese, Korean, Thai, and African-descent patients to prevent fatal SJS/TEN! Start low (50–100 mg/d), titrate to serum urate <360 µmol/L, and add flare prophylaxis (colchicine 0.6 mg daily/BID × 3–6 mo). Never stop existing allopurinol during a flare. Bonus pain pearls: ketorolac max 5 days total (IV+PO); MTX for RA/psoriasis is once weekly only; topical lidocaine 5% patch is first-line focal therapy for PHN. بالعربي: لازم نعمل فحص HLA-B*58:01 قبل allopurinol في أصول شرق آسيا (صيني/كوري/تايلاندي) عشان نمنع SJS/TEN القاتلة! بنبدأ بجرعة صغيرة مع وقاية بـ colchicine لمدة 3–6 شهور وممنوع نوقف allopurinol القديم أثناء النوبة الحادة. (ملحوظة: ketorolac أقصاه 5 أيام بس، وMTX مرة أسبوعياً مش يومياً، ولزقة lidocaine 5% ممتازة للـ PHN).","wrong":{"A":"إيقاف allopurinol أثناء النوبة الحادة بيلخبط مستوى حمض اليوريك ويطوّل النوبة.","B":"ketorolac أقصى مدة له 5 أيام فقط (IV+PO مجتمعين) بسبب خطر نزيف المعدة والفشل الكلوي القاتل.","C":"خطأ قاتل مشهور في ISMP: methotrexate بيتاخد مرة واحدة في الأسبوع مش يومياً!","E":"البدء بجرعة عالية بدون فحص HLA-B*58:01 بيعرّض المريض لمتلازمة SJS/TEN القاتلة!"}},{"id":64,"cat":"MIN_SPC","theme":"May 2025 · Transgender Health · T Therapy & Isotretinoin","updated2026":false,"stem":"A 24-year-old transgender man (assigned female at birth; intact uterus and ovaries) has been taking intramuscular testosterone cypionate for 2 years with amenorrhea. He is sexually active with a cisgender male partner (receptive vaginal sex). His dermatologist prescribes isotretinoin for severe nodulocystic acne. What gender-affirming, clinically accurate counselling is REQUIRED?","opts":{"A":"Use respectful gender-affirming language/pronouns; clearly explain that testosterone therapy is NOT reliable contraception, so isotretinoin STILL requires 2 negative pregnancy tests before starting, monthly tests, and 2 effective forms of contraception (progestin-only options/IUD/barrier—avoid unnecessary estrogen if unwanted).","B":"Prescribe estrogen-containing oral contraceptives without discussing his dysphoria or preferences.","C":"Stop his testosterone immediately without consulting his endocrinologist because testosterone causes acne and must never be used with isotretinoin.","D":"Assure him that 2 years of testosterone amenorrhea completely prevents ovulation and waives all isotretinoin pregnancy tests.","E":"Refuse to dispense isotretinoin solely because the patient is transgender."},"ans":"A","why":"Testosterone therapy can suppress menses, but ovulation and pregnancy STILL occur! Anyone with intact uterus/ovaries having receptive vaginal sex with sperm-producing partners needs contraception—and isotretinoin (severe teratogen) strictly mandates 2 negative baseline pregnancy tests, monthly testing, and 2 effective contraception methods (e.g., copper/LNG IUD, DMPA, progestin-only pill, condoms). بالعربي: بلغة محترمة وداعمة (gender-affirming)، التستوستيرون مش وسيلة منع حمل مضمونة حتى مع انقطاع الدورة! لذلك مع isotretinoin لازم اختبارين حمل سالبين قبل البدء، وفحص شهري، ووسيلتين منع حمل فعالتين (يفضّل خيارات بدون إستروجين زي اللولب أو progestin).","wrong":{"B":"يجب مناقشة تفضيلات المريض (الإستروجين ممكن يسبب gender dysphoria).","C":"مش بنوقف هرمونات التوافق الجندري بدون طبيب الغدد؛ بنعالج الحبوب عادي.","D":"انقطاع الدورة مع التستوستيرون مش بيمنع التبويض ولا الحمل؛ ده خطأ خطير جداً مع isotretinoin.","E":"رفض الصرف ده تمييز غير أخلاقي وغير قانوني."}},{"id":65,"cat":"MIN_SPC","theme":"May 2023 · Mifegymiso (63 Days) & EC Day 6 (Copper IUD)","updated2026":false,"stem":"Two women visit your pharmacy on the same day: Patient A wants emergency contraception (EC) 6 days (144 hours) after a single episode of unprotected intercourse (UPSI). Patient B has a valid Mifegymiso prescription at 58 days since her last menstrual period (LMP) and asks whether an ultrasound is federally mandatory. Which guidance is MOST accurate per Canadian (Health Canada/SOGC) standards?","opts":{"A":"Patient A: double-dose levonorgestrel 3 mg PO. Patient B: dispense misoprostol 24 hours BEFORE mifepristone.","B":"Patient A: dispense levonorgestrel 1.5 mg PO (effective through Day 10). Patient B: refuse Mifegymiso past Day 49.","C":"Patient A: dispense ulipristal acetate (Ella) at Day 6. Patient B: require an ultrasound report at the pharmacy counter before dispensing.","D":"Patient A: no EC works past 72 hours. Patient B: Mifegymiso is illegal without partner consent.","E":"Patient A: refer urgently for a Copper IUD (the ONLY effective EC up to 7 days post-UPSI in Canada!). Patient B: Mifegymiso is Health Canada–approved up to 63 days LMP (SOGC clinical evidence up to 70 days), and mandatory ultrasound was removed in 2019."},"ans":"E","why":"Day 6 post-UPSI exceeds oral EC windows (LNG = ≤72 h [up to 5 d declining], UPA = ≤5 d / 120 h); the Copper IUD is >99% effective up to 7 days in Canada (SOGC)! Mifegymiso (200 mg mifepristone FIRST, then 800 mcg misoprostol 24–48 h later) is Health Canada–approved up to 63 days LMP (SOGC evidence up to 70 days), with NO mandatory ultrasound (removed 2019) and NO partner/parent consent required. بالعربي: في اليوم السادس بعد العلاقة، اللولب النحاسي (Copper IUD) هو الوسيلة الوحيدة الفعالة لحد 7 أيام! وMifegymiso معتمد في كندا لحد 63 يوم من آخر دورة (ودليل SOGC لحد 70 يوم) ومعدش محتاج سونار إجباري ولا موافقة شريك.","wrong":{"A":"مضاعفة الـ LNG مش بتمدد المدة، والترتيب الصح mifepristone الأول ثم misoprostol بعد 24–48 ساعة.","B":"الـ LNG بيضعف جداً بعد 72 ساعة ويخلص يوم 5، وحد Mifegymiso مش 49 يوم (الحد 63 يوم).","C":"الـ ulipristal آخره 5 أيام (120 ساعة) مش 6، والـ ultrasound اتشال كشرط إجباري سنة 2019.","D":"اللولب النحاسي فعّال لحد 7 أيام، ومفيش قانون في كندا بيطلب موافقة الشريك."}},{"id":66,"cat":"MIN_SPC","theme":"May 2024 · Ophthalmology · Contact Lens, Viral vs Bacterial & Latanoprost","updated2026":false,"stem":"A 22-year-old soft contact lens wearer presents with a painful, red right eye, watery discharge, and photophobia after sleeping in her lenses. She asks to buy OTC Polysporin eye drops. Separately, her grandmother asks how to store and sequence latanoprost eye drops with an antibiotic ointment. What is the BEST advice?","opts":{"A":"Diagnose viral conjunctivitis because watery discharge rules out corneal ulcer in contact lens wearers.","B":"Sell OTC Polysporin drops for the contact lens wearer and instruct her to keep her lenses in to shield the cornea.","C":"Freeze latanoprost bottles after opening to extend shelf life for 6 months.","D":"For the contact lens wearer: STOP lenses immediately, DO NOT give OTC Polysporin, and refer urgently to an optometrist/MD (risk of sight-threatening Pseudomonas keratitis!). For grandmother: store UNOPENED latanoprost refrigerated, take at bedtime (counsel on iris darkening/eyelash growth), and always apply drops BEFORE ointment separated by ≥ 5 minutes.","E":"Apply eye ointment FIRST, wait 30 seconds, then instill latanoprost drops on top."},"ans":"D","why":"Red painful eye + photophobia + contact lens wear = red flag for Pseudomonas corneal ulcer (keratitis) → urgent referral, STOP lenses, NO OTC Polysporin! Viral (adenovirus) = watery, preauricular node, supportive care (no antibiotics). Sequence: solutions/drops → suspensions (shake!) → gels → ointments last, spaced 5 minutes apart. Latanoprost: refrigerate unopened (room temp ≤6 wks once opened), QHS dosing, iris/lid pigmentation & lash growth. بالعربي: مستخدم العدسات اللاصقة اللي عنده عين حمراء ومؤلمة وحساسية للضوء دي حالة طوارئ (خطر قرحة Pseudomonas): يوقف العدسات فوراً وتحويل عاجل وممنوع Polysporin OTC. والترتيب: القطرات قبل المرهم بـ 5 دقائق، وlatanoprost يتخزن في التلاجة قبل الفتح ويتاخد بالليل.","wrong":{"A":"الألم وحساسية الضوء مع العدسات علامة خطر لقرحة قرنية مش التهاب فيروسي بسيط.","B":"العدسات بتفاقم القرحة والـ Polysporin غير كافية وبتأخر العلاج وتهدد البصر!","C":"تجميد القطرة بيبوّظ الدواء؛ بعد الفتح تتحفظ في حرارة الغرفة لمدة 6 أسابيع.","E":"المرهم بيغطي العين ويمنع القطرة اللي بعده من الامتصاص؛ القطرة الأول دايماً."}},{"id":67,"cat":"MIN_SPC","theme":"May 2022 · Breastfeeding Vaccines, Cataract Drops & Motion Sickness","updated2026":false,"stem":"A breastfeeding mother of a healthy 4-month-old infant asks whether she can safely receive the MMR vaccine today, AND asks for a motion sickness preventive for her 78-year-old father before a cruise. Which response is ACCURATE?","opts":{"A":"Avoid MMR during breastfeeding because attenuated measles virus always causes severe infant pneumonia.","B":"Advise patients after cataract surgery to mix prednisolone acetate, ketorolac, and moxifloxacin drops into one combined bottle.","C":"Advise pumping and dumping breast milk for 28 days after MMR vaccination.","D":"MMR (and varicella) vaccines are SAFE during breastfeeding (caution/defer applies mainly to YELLOW FEVER vaccine when infant < 9 months); for the 78-year-old father, avoid scopolamine patch and dimenhydrinate (strong anticholinergics/delirium/falls!) and favour non-drug measures (ginger, sea-bands, mid-ship cabin).","E":"Recommend transdermal scopolamine patch behind the ear for the 78-year-old because it has zero anticholinergic effects."},"ans":"D","why":"Per NACI/Canadian Immunization Guide, routine inactivated AND live vaccines (MMR, varicella) are SAFE during breastfeeding! Exception: yellow fever (risk of infant meningoencephalitis if <9 mo). In older adults, scopolamine patches (also warn: wash hands after applying to prevent accidental unilateral mydriasis!) and dimenhydrinate carry severe anticholinergic/fall risk. Post-cataract drops: NEVER mix bottles—shake suspensions (prednisolone) and separate by 5 min! بالعربي: التطعيمات الحية الروتينية زي MMR وvaricella آمنة تماماً مع الرضاعة (الاستثناء المهم هو الحمى الصفراء لو الرضيع <9 شهور). وللأب المسن (78 سنة) نبعد عن لزقة scopolamine وdimenhydrinate (خطر الهذيان والسقوط)، ولزقة scopolamine لازم نغسل الإيد بعد لمسها عشان ماتوسّعش حدقة العين.","wrong":{"A":"الـ MMR آمن جداً أثناء الرضاعة ومش بيسبب التهاب رئوي للرضيع.","B":"ممنوع خلط قطرات ما بعد المية البيضا؛ لازم ترجّ الـ suspension وتفصل كل قطرة 5 دقائق.","C":"مفيش داعي لـ pump and dump بعد الـ MMR.","E":"الـ scopolamine من أقوى مضادات الكولين وبيسبب هذيان وسقوط واحتباس بول لكبار السن."}},{"id":68,"cat":"MIN_SPC","theme":"May 2023 · Oncology · CINV Prophylaxis (Cisplatin)","updated2026":false,"stem":"A 57-year-old man is receiving high-dose cisplatin (80 mg/m²) — classified as highly emetogenic chemotherapy (HEC). Which prophylactic antiemetic regimen aligns with current NCCN/MASCC/CCO Canadian oncology guidelines?","opts":{"A":"Ondansetron 8 mg PO single dose alone (no steroid or NK1-RA).","B":"Metoclopramide 10 mg PO PRN nausea only after vomiting begins.","C":"A 4-drug regimen: NK1-receptor antagonist (aprepitant/fosaprepitant) + 5-HT3 receptor antagonist (palonosetron/ondansetron) + dexamethasone + olanzapine.","D":"Dimenhydrinate 50 mg PO BID starting on Day 2.","E":"Proton pump inhibitor monotherapy plus ginger tea."},"ans":"C","why":"Cisplatin is the prototype highly emetogenic chemotherapy (HEC; >90% acute emesis risk). Optimal guideline prophylaxis requires a 4-drug regimen: NK1-RA + 5-HT3-RA + dexamethasone + olanzapine (note: aprepitant inhibits CYP3A4 → reduce oral dexamethasone dose!). بالعربي: الـ cisplatin من أعلى الأدوية المسببة للقيء (HEC). البروتوكول الوقائي القياسي هو 4 أدوية: NK1-RA (aprepitant) + 5-HT3-RA (palonosetron/ondansetron) + dexamethasone + olanzapine.","wrong":{"A":"ondansetron لوحده غير كافي خالص مع cisplatin.","B":"الوقاية لازم تبدأ قبل الكيماوي؛ العلاج بعد القيء بيفشل.","D":"dimenhydrinate ضعيف جداً ومش فعال للقيء الكيماوي العالي.","E":"الـ PPI والزنجبيل لوحدهم غير كافيين تماماً."}},{"id":69,"cat":"MIN_SPC","theme":"May 2025 · Transplant (Advagraf vs Prograf) & Cyclophosphamide","updated2026":false,"stem":"A kidney transplant recipient stabilized on Prograf (tacrolimus immediate-release) 3 mg PO BID is accidentally switched by an automated pharmacy system to Advagraf (tacrolimus extended-release) 3 mg PO BID. Separately, a patient receiving high-dose IV cyclophosphamide asks why mesna is infused alongside it. Which statement is CORRECT?","opts":{"A":"Mesna prevents cyclophosphamide-induced pulmonary fibrosis and alopecia.","B":"HOLD the Prograf/Advagraf error immediately — IR (Prograf) and ER (Advagraf) are NOT automatically interchangeable (risk of acute graft rejection or nephrotoxicity; specialist + TDM required!). Mesna prevents cyclophosphamide-induced hemorrhagic cystitis by neutralizing acrolein in the bladder.","C":"Advagraf is always dosed twice daily while Prograf is dosed once weekly.","D":"Leave the switch in place and recheck creatinine in 12 months.","E":"Advagraf and Prograf are completely interchangeable generic equivalents with identical PK profiles."},"ans":"B","why":"ISMP Canada warns repeatedly about tacrolimus IR (Prograf, BID) vs ER (Advagraf, once daily) confusion! They are NOT interchangeable without transplant-team supervision and trough TDM (underexposure → acute rejection; overexposure → nephrotoxicity/neurotoxicity). Mesna + vigorous hydration binds toxic acrolein in urine to prevent hemorrhagic cystitis with high-dose cyclophosphamide/ifosfamide. بالعربي: Prograf (مرتين يومياً) وAdvagraf (مرة واحدة يومياً) مش بدائل متبادلة تلقائياً — اللخبطة بينهم بتسبب رفض للكلية المزروعة أو سمية كلوية! وmesna بيتاخد مع جرعات cyclophosphamide العالية عشان يمسك مادة acrolein في المثانة ويمنع نزيف المثانة (hemorrhagic cystitis).","wrong":{"A":"mesna لحماية المثانة من النزيف مش لمنع التليف الرئوي أو تساقط الشعر.","C":"العكس: Prograf مرتين يومياً وAdvagraf مرة واحدة يومياً.","D":"تأخير المتابعة 12 شهر كارثة على العضو المزروع!","E":"ده خطأ خطير جداً؛ ليهم حركية دوائية مختلفة تماماً وبيحتاجوا متابعة مستويات الدم."}},{"id":70,"cat":"MIN_SPC","theme":"May 2024 · Toxicology (NAC, Iron) & Hyperkalemia (Lokelma)","updated2026":false,"stem":"Three emergency consults arrive: (1) acetaminophen 20 g ingested 4 hours ago; (2) acute severe hyperkalemia (K+ 6.8 mmol/L with peaked T waves on ECG); (3) toddler swallowed 12 adult ferrous sulfate tablets. Which triad of antidotes/acute agents is CORRECT?","opts":{"A":"(1) Flumazenil; (2) IV calcium lowers serum K+ by 2 mmol/L directly; (3) N-acetylcysteine for iron.","B":"(1) Naloxone; (2) Sodium polystyrene sulfonate (Kayexalate) IV push; (3) Activated charcoal binds iron tightly.","C":"(1) Plot 4-hour level on Rumack-Matthew nomogram & start N-acetylcysteine (NAC); (2) IV calcium gluconate (cardiac membrane stabilization ONLY) + insulin/D50 + Lokelma (sodium zirconium cyclosilicate, rapid ~1 h K+ binder); (3) Deferoxamine chelation for severe iron toxicity (activated charcoal does NOT bind iron!).","D":"(1) Protamine sulfate; (2) IV calcium chloride is banned; (3) Syrup of ipecac routinely at home.","E":"(1) Wait 24 hours before drawing acetaminophen level; (2) Oral furosemide alone for peaked T waves; (3) Milk reverses iron toxicity."},"ans":"C","why":"Key Canadian ED pearls: Acetaminophen → draw serum level at 4 h post-ingestion (Rumack-Matthew nomogram) → NAC (replenishes glutathione). Hyperkalemia with ECG changes → IV calcium FIRST (stabilizes myocardium, does NOT lower K+!), then insulin/glucose (shifts K+ intracellularly), then Lokelma (sodium zirconium cyclosilicate, faster ~1 h onset & avoids SPS/Kayexalate intestinal necrosis risk!). Iron → deferoxamine (activated charcoal does NOT adsorb metals/iron/lithium/alcohols!). بالعربي: الباراسيتامول: اسحب التحليل عند 4 ساعات (Rumack-Matthew) وادي NAC. فرط البوتاسيوم مع تغيرات ECG: ادي كالسيوم وريدي الأول (يثبّت عضلة القلب ومش بينزّل K+) ثم إنسولين+جلوكوز ثم Lokelma (أسرع من Kayexalate وبدون خطر نخر الأمعاء). الحديد: deferoxamine (الفحم النشط مش بيمسك الحديد!).","wrong":{"A":"flumazenil للبنزوديازيبينات، والكالسيوم الوريدي مش بينزّل الـ K+ من الدم (بيثبّت كهرباء القلب بس).","B":"naloxone للأفيونات، Kayexalate فموي/شرجي (مش وريدي وممكن يعمل نخر في الأمعاء)، والفحم النشط مش بيمسك الحديد!","D":"protamine للهبارين، وipecac بطل يُنصح به نهائياً.","E":"مستوى الباراسيتامول بيتسحب عند 4 ساعات مش 24 ساعة، والـ furosemide لوحده بطيء على تغييرات ECG خطيرة."}}];
+      const LETTERS = ['A', 'B', 'C', 'D', 'E'];
+      const CAT_META = {
+        ALL: { label: 'All', count: 70 },
+        LAW: { label: 'LAW · Ethics · CSR 2026', count: 12 },
+        CALC: { label: 'CALC · PK · EBM', count: 10 },
+        CVS_END: { label: 'CVS · DM · Endocrine', count: 14 },
+        RSP_GI: { label: 'Resp · GI · Urology', count: 9 },
+        ID_VAC: { label: 'ID · STI · Vaccines', count: 10 },
+        CNS_PAIN: { label: 'CNS · Psych · Pain', count: 8 },
+        MIN_SPC: { label: 'Minor · Women · Onc/Tox', count: 7 }
+      };
+      const EXAM_SECONDS = 91 * 60; // 91 min = 78 sec/Q
+      const STORAGE_KEY = 'pebc_2026_mock_exam_v1';
+
+      // Safe localStorage wrapper (never throws SecurityError in restricted iframes)
+      let memoryStore = {};
+      let storageRestricted = false;
+      function safeGet(key) {
+        try {
+          if (typeof window !== 'undefined' && window.localStorage) {
+            return window.localStorage.getItem(key);
+          }
+        } catch (_e) {
+          storageRestricted = true;
+        }
+        return Object.prototype.hasOwnProperty.call(memoryStore, key) ? memoryStore[key] : null;
+      }
+      function safeSet(key, val) {
+        try {
+          if (typeof window !== 'undefined' && window.localStorage) {
+            window.localStorage.setItem(key, val);
+            return;
+          }
+        } catch (_e) {
+          storageRestricted = true;
+        }
+        memoryStore[key] = val;
+      }
+
+      // Application State
+      const defaultState = () => ({
+        mode: 'study',        // 'study' | 'exam'
+        answers: {},          // { [qId]: 'A'..'E' }
+        flagged: {},          // { [qId]: true }
+        revealed: {},         // { [qId]: true } (used in study mode or post-submit)
+        submitted: false,
+        secondsLeft: EXAM_SECONDS,
+        timerPaused: false,
+        activeCat: 'ALL',
+        statusFilter: 'all',  // 'all' | 'wrong' | 'flagged' | 'updated'
+        search: '',
+        navOpen: false,
+        showAll: false,
+        resetArmed: false
+      });
+
+      let state = defaultState();
+      function loadState() {
+        const raw = safeGet(STORAGE_KEY);
+        if (!raw) return;
+        try {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            state.mode = parsed.mode === 'exam' ? 'exam' : 'study';
+            state.answers = parsed.answers && typeof parsed.answers === 'object' ? parsed.answers : {};
+            state.flagged = parsed.flagged && typeof parsed.flagged === 'object' ? parsed.flagged : {};
+            state.revealed = parsed.revealed && typeof parsed.revealed === 'object' ? parsed.revealed : {};
+            state.submitted = Boolean(parsed.submitted);
+            if (typeof parsed.secondsLeft === 'number' && parsed.secondsLeft >= 0 && parsed.secondsLeft <= EXAM_SECONDS) {
+              state.secondsLeft = Math.floor(parsed.secondsLeft);
+            }
+            state.timerPaused = Boolean(parsed.timerPaused);
+          }
+        } catch (_e) {
+          // ignore malformed saved data
+        }
+      }
+      function saveState() {
+        safeSet(STORAGE_KEY, JSON.stringify({
+          mode: state.mode,
+          answers: state.answers,
+          flagged: state.flagged,
+          revealed: state.revealed,
+          submitted: state.submitted,
+          secondsLeft: state.secondsLeft,
+          timerPaused: state.timerPaused
+        }));
+      }
+
+      // HTML escaping + STRICT zero-scramble LTR isolator for Arabic explanations
+      function escHtml(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function stripWrongPrefix(str) {
+        return String(str || '').replace(/^\s*(?:[A-E]\s*(?:غلط|خطأ)?\s*[:：—-]|(?:Option|Choice|الاختيار|الخيار)\s+[A-E]\s*(?:غلط|خطأ)?\s*[:：—-])\s*/i, '').trim();
+      }
+
+      // Wraps Latin/drug/unit/number-operator runs in <bdi> WITHOUT swallowing surrounding Arabic parentheses, trailing punctuation, or HTML entities.
+      function isoLTR(raw) {
+        const src = String(raw == null ? '' : raw);
+        const tokenRe = /(?:[<>≤≥±~]\s*)?(?:[A-Za-z][A-Za-z0-9]*(?:[\-\/*+.:'’_µ%×–][A-Za-z0-9%µ]*)*|[0-9]+(?:\.[0-9]+)?(?:\s*(?:–|-|\/|×|:)\s*[0-9]+(?:\.[0-9]+)?)?(?:\s*(?:mg|mcg|g|kg|mL|L|h|hr|hrs|min|d|wks|wk|mo|m|mmHg|mmol|µmol|units?|IU|gtt|kcal|CFU|cells|%)(?:\/[A-Za-z0-9µ]+)*))(?:\s+(?:(?:[<>≤≥±~=]+|[+&]|or|to|vs|for|[A-Za-z0-9%µ][A-Za-z0-9\-\/*+.:'’_µ%×–]*)))*/g;
+        let out = '';
+        let last = 0;
+        let m;
+        while ((m = tokenRe.exec(src)) !== null) {
+          out += escHtml(src.slice(last, m.index));
+          let core = m[0];
+          let lead = '';
+          let trail = '';
+          while (core.length && /[\s.,;:!?)]/.test(core[core.length - 1])) {
+            trail = core[core.length - 1] + trail;
+            core = core.slice(0, -1);
+          }
+          while (core.length && /[\s(]/.test(core[0])) {
+            lead = lead + core[0];
+            core = core.slice(1);
+          }
+          out += core ? (escHtml(lead) + '<bdi>' + escHtml(core) + '</bdi>' + escHtml(trail)) : escHtml(m[0]);
+          last = tokenRe.lastIndex;
+        }
+        out += escHtml(src.slice(last));
+        return out;
+      }
+
+      function splitWhy(whyText) {
+        const marker = 'بالعربي:';
+        const idx = String(whyText || '').indexOf(marker);
+        if (idx === -1) {
+          return { en: String(whyText || '').trim(), ar: '' };
+        }
+        return {
+          en: whyText.slice(0, idx).trim(),
+          ar: whyText.slice(idx + marker.length).trim()
+        };
+      }
+
+      function formatTime(sec) {
+        const s = Math.max(0, Math.floor(sec));
+        const m = Math.floor(s / 60);
+        const r = s % 60;
+        return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+      }
+
+      // Timer engine
+      let timerId = null;
+      function stopTimer() {
+        if (timerId !== null) {
+          clearInterval(timerId);
+          timerId = null;
+        }
+      }
+      function startTimerIfNeeded() {
+        stopTimer();
+        if (state.mode === 'exam' && !state.submitted && !state.timerPaused && state.secondsLeft > 0) {
+          timerId = setInterval(function () {
+            if (state.mode !== 'exam' || state.submitted || state.timerPaused) {
+              stopTimer();
+              return;
+            }
+            state.secondsLeft = Math.max(0, state.secondsLeft - 1);
+            updateTimerUI();
+            if (state.secondsLeft === 0) {
+              stopTimer();
+              submitExam();
+            } else if (state.secondsLeft % 15 === 0) {
+              saveState();
+            }
+          }, 1000);
+        }
+      }
+
+      function updateTimerUI() {
+        const box = document.getElementById('timer-box');
+        const disp = document.getElementById('timer-display');
+        const btn = document.getElementById('btn-timer-toggle');
+        if (!box || !disp || !btn) return;
+        if (state.mode === 'exam') {
+          box.classList.remove('hidden');
+          disp.textContent = formatTime(state.secondsLeft);
+          disp.className = 'font-semibold';
+          if (state.secondsLeft <= 300) disp.classList.add('timer-crit');
+          else if (state.secondsLeft <= 900) disp.classList.add('timer-warn');
+          btn.textContent = state.submitted ? 'Ended' : (state.timerPaused ? 'Resume' : 'Pause');
+          btn.disabled = state.submitted;
+        } else {
+          box.classList.add('hidden');
+        }
+      }
+
+      // Filtering helper
+      function getFilteredQuestions() {
+        const term = state.search.trim().toLowerCase();
+        return QUIZ.filter(function (q) {
+          if (state.activeCat !== 'ALL' && q.cat !== state.activeCat) return false;
+          if (state.statusFilter === 'updated' && !q.updated2026) return false;
+          if (state.statusFilter === 'flagged' && !state.flagged[q.id]) return false;
+          if (state.statusFilter === 'wrong') {
+            const chosen = state.answers[q.id];
+            if (state.submitted) {
+              if (chosen === q.ans) return false;
+            } else {
+              if (!chosen || chosen === q.ans) return false;
+            }
+          }
+          if (term) {
+            const hay = (q.theme + ' ' + q.cat + ' ' + q.stem + ' ' + Object.values(q.opts).join(' ') + ' ' + q.why).toLowerCase();
+            if (!hay.includes(term)) return false;
+          }
+          return true;
+        });
+      }
+
+      function isExplanationVisible(q) {
+        if (state.showAll) {
+          return state.mode === 'study' || state.submitted;
+        }
+        if (state.mode === 'exam' && !state.submitted) return false;
+        return Boolean(state.revealed[q.id]);
+      }
+
+      function computeStats() {
+        let answered = 0;
+        let correct = 0;
+        let flagged = 0;
+        const byCat = {};
+        for (const k of Object.keys(CAT_META)) {
+          if (k !== 'ALL') byCat[k] = { total: 0, correct: 0, answered: 0 };
+        }
+        for (const q of QUIZ) {
+          byCat[q.cat].total++;
+          const ans = state.answers[q.id];
+          if (ans) {
+            answered++;
+            byCat[q.cat].answered++;
+            if (ans === q.ans) {
+              correct++;
+              byCat[q.cat].correct++;
+            }
+          }
+          if (state.flagged[q.id]) flagged++;
+        }
+        return { answered, correct, flagged, byCat };
+      }
+
+      function renderHeaderControls() {
+        const stats = computeStats();
+        const studyBtn = document.getElementById('btn-mode-study');
+        const examBtn = document.getElementById('btn-mode-exam');
+        const modeHint = document.getElementById('mode-hint');
+        const showAllBtn = document.getElementById('btn-show-all');
+        const resetBtn = document.getElementById('btn-reset');
+        const submitBtn = document.getElementById('btn-submit');
+        const submitBottom = document.getElementById('btn-submit-bottom');
+
+        if (state.mode === 'study') {
+          studyBtn.className = 'px-2.5 py-1 text-xs font-semibold rounded-md transition tab-active whitespace-nowrap';
+          examBtn.className = 'px-2.5 py-1 text-xs font-semibold rounded-md transition text-[var(--muted-foreground)] whitespace-nowrap';
+          modeHint.textContent = 'Study Mode: clicking an option immediately reveals full EN + Arabic rationale.';
+        } else {
+          examBtn.className = 'px-2.5 py-1 text-xs font-semibold rounded-md transition tab-active whitespace-nowrap';
+          studyBtn.className = 'px-2.5 py-1 text-xs font-semibold rounded-md transition text-[var(--muted-foreground)] whitespace-nowrap';
+          modeHint.textContent = state.submitted
+            ? 'Exam graded! Review all explanations and category breakdown below.'
+            : 'Timed Exam Mode (78 sec/Q): explanations stay hidden until you submit.';
+        }
+
+        document.getElementById('progress-pill').textContent = 'Answered: ' + stats.answered + ' / ' + QUIZ.length;
+        document.getElementById('flagged-pill').textContent = 'Flagged: ' + stats.flagged;
+
+        const canRevealAll = state.mode === 'study' || state.submitted;
+        showAllBtn.disabled = !canRevealAll;
+        showAllBtn.classList.toggle('opacity-50', !canRevealAll);
+        showAllBtn.textContent = state.showAll ? 'Hide All' : 'Show All';
+
+        submitBtn.textContent = state.submitted ? 'View Score Report' : 'Submit Exam & Grade';
+        submitBottom.textContent = state.submitted ? 'Back to Score Report' : 'Submit Exam & Grade';
+        resetBtn.textContent = state.resetArmed ? 'Confirm Reset?' : 'Reset';
+        resetBtn.classList.toggle('border-[var(--error)]', state.resetArmed);
+        resetBtn.classList.toggle('text-[var(--error)]', state.resetArmed);
+
+        document.getElementById('storage-notice').classList.toggle('hidden', !storageRestricted);
+        updateTimerUI();
+      }
+
+      function renderCatFilters() {
+        const container = document.getElementById('cat-filters');
+        const html = Object.keys(CAT_META).map(function (key) {
+          const active = state.activeCat === key;
+          const cls = active ? 'tab-active' : 'tab-idle';
+          return '<button type="button" data-cat="' + key + '" class="px-2.5 py-1 text-xs rounded-md border font-medium whitespace-nowrap transition ' + cls + '">'
+            + escHtml(CAT_META[key].label) + ' (' + CAT_META[key].count + ')</button>';
+        }).join('');
+        container.innerHTML = html;
+
+        document.querySelectorAll('#status-filters button[data-status]').forEach(function (btn) {
+          const active = btn.getAttribute('data-status') === state.statusFilter;
+          btn.className = 'px-2.5 py-1 text-xs rounded-md border font-medium transition ' + (active ? 'tab-active' : 'tab-idle');
+        });
+        document.querySelectorAll('#score-report button[data-status-filter]').forEach(function (btn) {
+          const active = btn.getAttribute('data-status-filter') === state.statusFilter;
+          btn.className = 'px-2.5 py-1 text-xs rounded-md border font-medium transition ' + (active ? 'tab-active' : 'tab-idle');
+        });
+      }
+
+      function renderNavigator() {
+        const panel = document.getElementById('navigator-panel');
+        panel.classList.toggle('hidden', !state.navOpen);
+        if (!state.navOpen) return;
+
+        const grid = document.getElementById('nav-grid');
+        grid.innerHTML = QUIZ.map(function (q) {
+          const chosen = state.answers[q.id];
+          const classes = ['px-1 py-1.5 text-xs font-mono tabular-nums rounded-md border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] hover:border-[var(--primary)]'];
+          if (state.flagged[q.id]) classes.push('nav-cell-flagged');
+          if (state.submitted || (state.mode === 'study' && isExplanationVisible(q) && chosen)) {
+            if (chosen === q.ans) classes.push('nav-cell-correct');
+            else if (chosen) classes.push('nav-cell-wrong');
+          } else if (chosen) {
+            classes.push('nav-cell-answered');
+          }
+          return '<button type="button" data-jump="' + q.id + '" class="' + classes.join(' ') + '" title="Question ' + q.id + (state.flagged[q.id] ? ' (flagged)' : '') + '">' + q.id + '</button>';
+        }).join('');
+      }
+
+      function renderScoreReport() {
+        const report = document.getElementById('score-report');
+        if (!state.submitted) {
+          report.classList.add('hidden');
+          return;
+        }
+        report.classList.remove('hidden');
+        const stats = computeStats();
+        const pct = Math.round((stats.correct / QUIZ.length) * 1000) / 10;
+        const elapsed = EXAM_SECONDS - state.secondsLeft;
+
+        document.getElementById('score-headline').textContent = 'Score: ' + stats.correct + ' / ' + QUIZ.length + ' (' + pct + '%)';
+
+        const badge = document.getElementById('readiness-badge');
+        if (pct >= 70) {
+          badge.textContent = 'Ready Range (≥70% practice benchmark)';
+          badge.style.borderColor = 'var(--success)';
+          badge.style.color = 'var(--success)';
+          badge.style.backgroundColor = 'color-mix(in srgb, var(--success) 14%, transparent)';
+        } else if (pct >= 55) {
+          badge.textContent = 'Borderline (55–69% · Target weak domains)';
+          badge.style.borderColor = 'var(--warning)';
+          badge.style.color = 'var(--warning)';
+          badge.style.backgroundColor = 'color-mix(in srgb, var(--warning) 16%, transparent)';
+        } else {
+          badge.textContent = 'Needs Review (<55% · Focus on rationales)';
+          badge.style.borderColor = 'var(--error)';
+          badge.style.color = 'var(--error)';
+          badge.style.backgroundColor = 'color-mix(in srgb, var(--error) 14%, transparent)';
+        }
+
+        document.getElementById('score-meta').textContent =
+          'Answered: ' + stats.answered + '/' + QUIZ.length
+          + ' · Unanswered: ' + (QUIZ.length - stats.answered)
+          + ' · Flagged: ' + stats.flagged
+          + (state.mode === 'exam' ? (' · Time used: ' + formatTime(elapsed) + ' / 91:00') : ' · Mode: Study');
+
+        const breakdown = document.getElementById('cat-breakdown');
+        breakdown.innerHTML = Object.keys(stats.byCat).map(function (cat) {
+          const item = stats.byCat[cat];
+          const cpct = Math.round((item.correct / item.total) * 100);
+          const barColor = cpct >= 70 ? 'var(--success)' : (cpct >= 50 ? 'var(--warning)' : 'var(--error)');
+          return '<button type="button" data-cat-jump="' + cat + '" class="text-left p-2.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] transition space-y-1.5">'
+            + '<div class="flex items-center justify-between text-xs gap-2">'
+            + '<span class="font-semibold text-[var(--foreground)]">' + escHtml(CAT_META[cat].label) + '</span>'
+            + '<span class="font-mono tabular-nums text-[var(--muted-foreground)]">' + item.correct + '/' + item.total + ' (' + cpct + '%)</span>'
+            + '</div>'
+            + '<div class="w-full h-2 rounded-full bg-[var(--border)] overflow-hidden">'
+            + '<div class="h-full rounded-full" style="width:' + cpct + '%; background-color:' + barColor + ';"></div>'
+            + '</div>'
+            + '</button>';
+        }).join('');
+      }
+
+      function renderExplanation(q) {
+        const parts = splitWhy(q.why);
+        const wrongHtml = LETTERS.filter(function (l) { return l !== q.ans; }).map(function (l) {
+          const rawTxt = stripWrongPrefix(q.wrong[l]);
+          return '<div class="rounded-lg border box-wrong p-2.5 sm:p-3">'
+            + '<div class="ar-block text-xs sm:text-sm text-[var(--foreground)]">'
+            + '<span class="inline-flex items-center gap-1 font-bold text-[var(--error)] ml-1.5"><bdi>' + l + '</bdi> غلط:</span> '
+            + isoLTR(rawTxt)
+            + '</div>'
+            + '</div>';
+        }).join('');
+
+        return '<div class="mt-3 pt-3 border-t border-[var(--border)] space-y-2.5">'
+          + '<div class="rounded-lg border box-correct overflow-hidden">'
+          +   '<div class="p-3 sm:p-3.5 en-block space-y-1">'
+          +     '<div class="text-xs sm:text-sm font-bold text-[var(--success)]">✅ ' + q.ans + ' — Correct Answer (EN)</div>'
+          +     '<p class="text-xs sm:text-sm leading-relaxed text-[var(--foreground)]">' + escHtml(parts.en) + '</p>'
+          +   '</div>'
+          +   '<div class="border-t border-[var(--border)] p-3 sm:p-3.5 ar-block space-y-1" style="background-color: color-mix(in srgb, var(--success) 5%, transparent);">'
+          +     '<div class="text-xs font-bold text-[var(--success)]">الخلاصة بالعربي</div>'
+          +     '<p class="text-xs sm:text-sm text-[var(--foreground)]">' + isoLTR(parts.ar) + '</p>'
+          +   '</div>'
+          + '</div>'
+          + '<div class="space-y-1.5">'
+          +   '<div class="ar-block text-xs font-semibold text-[var(--muted-foreground)]">ليه باقي الاختيارات غلط؟</div>'
+          +   wrongHtml
+          + '</div>'
+          + '</div>';
+      }
+
+      function renderQuestions() {
+        const container = document.getElementById('questions-container');
+        const empty = document.getElementById('empty-state');
+        const list = getFilteredQuestions();
+        document.getElementById('showing-count').textContent = list.length + ' shown';
+
+        if (!list.length) {
+          container.innerHTML = '';
+          empty.classList.remove('hidden');
+          return;
+        }
+        empty.classList.add('hidden');
+
+        const canTogglePerQ = state.mode === 'study' || state.submitted;
+
+        container.innerHTML = list.map(function (q) {
+          const chosen = state.answers[q.id];
+          const revealed = isExplanationVisible(q);
+          const flagged = Boolean(state.flagged[q.id]);
+
+          const optButtons = LETTERS.map(function (l) {
+            let cls = 'opt-btn w-full text-left flex items-start gap-2.5 p-2.5 sm:p-3 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] cursor-pointer';
+            if (revealed) {
+              if (l === q.ans) cls += ' opt-correct';
+              else if (chosen === l) cls += ' opt-wrong';
+            } else if (chosen === l) {
+              cls += ' opt-selected';
+            }
+            const tag = revealed && l === q.ans
+              ? '<span class="ml-auto text-xs font-bold text-[var(--success)] shrink-0">✓</span>'
+              : (revealed && chosen === l && l !== q.ans
+                ? '<span class="ml-auto text-xs font-bold text-[var(--error)] shrink-0">✗</span>'
+                : '');
+            return '<button type="button" data-q="' + q.id + '" data-opt="' + l + '" class="' + cls + '">'
+              + '<span class="w-6 h-6 shrink-0 rounded-md border border-[var(--border)] bg-[var(--card)] inline-flex items-center justify-center text-xs font-bold font-mono">' + l + '</span>'
+              + '<span class="en-block text-xs sm:text-sm leading-relaxed flex-1 min-w-0">' + escHtml(q.opts[l]) + '</span>'
+              + tag
+              + '</button>';
+          }).join('');
+
+          const flagBtnCls = flagged
+            ? 'px-2 py-0.5 text-xs rounded border border-[var(--warning)] text-[var(--warning)] font-semibold'
+            : 'px-2 py-0.5 text-xs rounded border border-[var(--border)] text-[var(--muted-foreground)] hover:border-[var(--warning)]';
+
+          const statusBadge = revealed && chosen
+            ? (chosen === q.ans
+              ? '<span class="text-xs px-2 py-0.5 rounded-full border font-semibold" style="border-color:var(--success); color:var(--success);">Correct</span>'
+              : '<span class="text-xs px-2 py-0.5 rounded-full border font-semibold" style="border-color:var(--error); color:var(--error);">Wrong (picked ' + chosen + ')</span>')
+            : (state.submitted && !chosen
+              ? '<span class="text-xs px-2 py-0.5 rounded-full border font-semibold" style="border-color:var(--warning); color:var(--warning);">Unanswered</span>'
+              : '');
+
+          return '<article id="q-' + q.id + '" class="scroll-mt-header rounded-xl border border-[var(--border)] bg-[var(--card)] p-3.5 sm:p-5 space-y-3">'
+            + '<div class="flex flex-wrap items-center justify-between gap-2">'
+            +   '<div class="flex flex-wrap items-center gap-1.5">'
+            +     '<span class="text-xs font-bold font-mono px-2 py-0.5 rounded border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]">Q' + q.id + '</span>'
+            +     '<span class="text-xs font-semibold px-2 py-0.5 rounded border badge-primary">' + escHtml(q.cat) + '</span>'
+            +     (q.updated2026 ? '<span class="text-xs font-semibold px-2 py-0.5 rounded border badge-2026">Updated 2026</span>' : '')
+            +     '<span class="text-xs text-[var(--muted-foreground)] en-block">' + escHtml(q.theme) + '</span>'
+            +     statusBadge
+            +   '</div>'
+            +   '<div class="flex items-center gap-1.5">'
+            +     '<button type="button" data-flag="' + q.id + '" class="' + flagBtnCls + '">' + (flagged ? '🚩 Flagged' : 'Flag') + '</button>'
+            +     (canTogglePerQ
+                ? '<button type="button" data-toggle-why="' + q.id + '" class="px-2 py-0.5 text-xs rounded border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] text-[var(--foreground)] font-medium">'
+                  + (revealed ? 'Hide Explanation' : 'Show Explanation') + '</button>'
+                : '')
+            +   '</div>'
+            + '</div>'
+            + '<p class="en-block text-sm sm:text-[15px] leading-relaxed font-medium text-[var(--foreground)]">' + escHtml(q.stem) + '</p>'
+            + '<div class="space-y-2">' + optButtons + '</div>'
+            + (revealed ? renderExplanation(q) : '')
+            + '</article>';
+        }).join('');
+      }
+
+      function renderAll() {
+        renderHeaderControls();
+        renderCatFilters();
+        renderNavigator();
+        renderScoreReport();
+        renderQuestions();
+      }
+
+      function submitExam() {
+        state.submitted = true;
+        state.timerPaused = true;
+        state.showAll = true;
+        for (const q of QUIZ) state.revealed[q.id] = true;
+        stopTimer();
+        saveState();
+        renderAll();
+        const report = document.getElementById('score-report');
+        if (report && report.scrollIntoView) report.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      function setMode(nextMode) {
+        if (state.mode === nextMode) return;
+        state.mode = nextMode;
+        if (nextMode === 'exam' && !state.submitted) {
+          state.showAll = false;
+          state.timerPaused = false;
+          startTimerIfNeeded();
+        } else {
+          stopTimer();
+        }
+        saveState();
+        renderAll();
+      }
+
+      // Wire ALL events via addEventListener & delegation (ZERO inline handlers!)
+      document.getElementById('btn-mode-study').addEventListener('click', function () { setMode('study'); });
+      document.getElementById('btn-mode-exam').addEventListener('click', function () { setMode('exam'); });
+
+      document.getElementById('btn-timer-toggle').addEventListener('click', function () {
+        if (state.submitted) return;
+        state.timerPaused = !state.timerPaused;
+        saveState();
+        updateTimerUI();
+        if (state.timerPaused) stopTimer();
+        else startTimerIfNeeded();
+      });
+
+      document.getElementById('btn-toggle-nav').addEventListener('click', function () {
+        state.navOpen = !state.navOpen;
+        renderNavigator();
+      });
+
+      document.getElementById('btn-show-all').addEventListener('click', function () {
+        if (state.mode !== 'study' && !state.submitted) return;
+        state.showAll = !state.showAll;
+        if (state.showAll) {
+          for (const q of QUIZ) state.revealed[q.id] = true;
+        } else {
+          state.revealed = {};
+        }
+        saveState();
+        renderAll();
+      });
+
+      document.getElementById('btn-submit').addEventListener('click', submitExam);
+      document.getElementById('btn-submit-bottom').addEventListener('click', submitExam);
+
+      document.getElementById('btn-scroll-top').addEventListener('click', function () {
+        if (typeof window !== 'undefined' && window.scrollTo) window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      document.getElementById('btn-reset').addEventListener('click', function () {
+        if (!state.resetArmed) {
+          state.resetArmed = true;
+          renderHeaderControls();
+          setTimeout(function () {
+            if (state.resetArmed) {
+              state.resetArmed = false;
+              renderHeaderControls();
+            }
+          }, 4000);
+          return;
+        }
+        stopTimer();
+        const keepMode = state.mode;
+        state = defaultState();
+        state.mode = keepMode;
+        if (keepMode === 'exam') startTimerIfNeeded();
+        saveState();
+        renderAll();
+      });
+
+      document.getElementById('btn-clear-filters').addEventListener('click', function () {
+        state.activeCat = 'ALL';
+        state.statusFilter = 'all';
+        state.search = '';
+        document.getElementById('search-input').value = '';
+        renderAll();
+      });
+
+      document.getElementById('search-input').addEventListener('input', function (e) {
+        state.search = e.target.value || '';
+        renderQuestions();
+      });
+
+      // Delegated clicks on category filters
+      document.getElementById('cat-filters').addEventListener('click', function (e) {
+        const btn = e.target.closest('button[data-cat]');
+        if (!btn) return;
+        state.activeCat = btn.getAttribute('data-cat');
+        renderCatFilters();
+        renderQuestions();
+      });
+
+      // Delegated clicks on status filters
+      document.getElementById('status-filters').addEventListener('click', function (e) {
+        const btn = e.target.closest('button[data-status]');
+        if (!btn) return;
+        state.statusFilter = btn.getAttribute('data-status');
+        renderCatFilters();
+        renderQuestions();
+      });
+
+      // Delegated clicks inside Score Report (filter buttons + category breakdown jump)
+      document.getElementById('score-report').addEventListener('click', function (e) {
+        const sfBtn = e.target.closest('button[data-status-filter]');
+        if (sfBtn) {
+          state.statusFilter = sfBtn.getAttribute('data-status-filter');
+          renderCatFilters();
+          renderQuestions();
+          return;
+        }
+        const catBtn = e.target.closest('button[data-cat-jump]');
+        if (catBtn) {
+          state.activeCat = catBtn.getAttribute('data-cat-jump');
+          renderCatFilters();
+          renderQuestions();
+        }
+      });
+
+      // Delegated clicks on Navigator grid
+      document.getElementById('nav-grid').addEventListener('click', function (e) {
+        const btn = e.target.closest('button[data-jump]');
+        if (!btn) return;
+        const id = btn.getAttribute('data-jump');
+        state.activeCat = 'ALL';
+        state.statusFilter = 'all';
+        state.search = '';
+        document.getElementById('search-input').value = '';
+        renderCatFilters();
+        renderQuestions();
+        const el = document.getElementById('q-' + id);
+        if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      // Delegated clicks on Questions Container (option select, flag, show/hide explanation)
+      document.getElementById('questions-container').addEventListener('click', function (e) {
+        const optBtn = e.target.closest('button[data-opt]');
+        if (optBtn) {
+          const qId = Number(optBtn.getAttribute('data-q'));
+          const opt = optBtn.getAttribute('data-opt');
+          state.answers[qId] = opt;
+          if (state.mode === 'study') state.revealed[qId] = true;
+          saveState();
+          renderAll();
+          return;
+        }
+        const flagBtn = e.target.closest('button[data-flag]');
+        if (flagBtn) {
+          const qId = Number(flagBtn.getAttribute('data-flag'));
+          if (state.flagged[qId]) delete state.flagged[qId];
+          else state.flagged[qId] = true;
+          saveState();
+          renderHeaderControls();
+          renderNavigator();
+          renderQuestions();
+          return;
+        }
+        const whyBtn = e.target.closest('button[data-toggle-why]');
+        if (whyBtn) {
+          if (state.mode === 'exam' && !state.submitted) return;
+          const qId = Number(whyBtn.getAttribute('data-toggle-why'));
+          if (state.revealed[qId]) delete state.revealed[qId];
+          else { state.showAll = false; state.revealed[qId] = true; }
+          saveState();
+          renderAll();
+        }
+      });
+
+      // Expose read-only inspection helper for verification harness
+      window.__PEBC_DEBUG__ = {
+        getQuiz: function () { return QUIZ; },
+        getState: function () { return state; },
+        isoLTR: isoLTR
+      };
+
+      // Init
+      loadState();
+      renderAll();
+      if (state.mode === 'exam' && !state.submitted && !state.timerPaused) startTimerIfNeeded();
+    })();
+  </script>
+</body>
+</html>
