@@ -269,7 +269,7 @@
           '</div>' +
           '<div class="tts-tip">' +
             '<strong>💡 سر مهم لصوت استوديو نقي مجانًا على الآيفون (أقوى بكتير من الصوت العادي!):</strong><br />' +
-            'ادخل على <strong>Settings → Accessibility → Spoken Content → Voices → English</strong> ونزّل صوت <strong>Ava (Enhanced)</strong> أو <strong>Samantha (Enhanced)</strong> أو <strong>Karen (Enhanced)</strong>. مجاني 100% ويشتغل بدون نت، وأول ما تنزله التطبيق هيختاره تلقائيًا!' +
+            'ادخل على <strong>Settings → Accessibility → Read &amp; Speak → Voices → English</strong> (في iOS 18 أو أقدم اسمها Spoken Content) ونزّل صوت <strong>Ava (Enhanced)</strong> أو <strong>Samantha (Enhanced)</strong> أو <strong>Karen (Enhanced)</strong> (أو Premium لو متاح). مجاني 100% ويشتغل بدون نت، وأول ما تنزله التطبيق هيختاره تلقائيًا!' +
           '</div>' +
           '<div class="tts-actions">' +
             '<button type="button" id="tts-test-btn" class="tts-act-btn pri">🔊 جرّب الصوت</button>' +
