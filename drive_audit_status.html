@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0f766e">
+<title>PEBC 2026 · Drive Audit Tracker (26/26)</title>
+<style>
+  :root { --pri:#0f766e; --bg:#f0fdfa; --card:#fff; --ink:#0f172a; --muted:#475569; --bd:#ccfbf1; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif; background:var(--bg); color:var(--ink); padding-bottom:40px; }
+  header { position:sticky; top:0; z-index:20; background:linear-gradient(135deg,#0f766e,#115e59); color:#fff; padding:14px 16px calc(12px + env(safe-area-inset-top)); display:flex; align-items:center; justify-content:space-between; box-shadow:0 2px 10px rgba(0,0,0,.12); }
+  header h1 { margin:0; font-size:1.05rem; }
+  .back { background:rgba(255,255,255,.18); color:#fff; text-decoration:none; padding:6px 12px; border-radius:10px; font-weight:700; font-size:.86rem; }
+  .wrap { max-width:920px; margin:0 auto; padding:14px; }
+  .hero { background:#fff; border:1px solid var(--bd); border-radius:16px; padding:16px; margin-bottom:14px; box-shadow:0 2px 8px rgba(15,118,110,.06); }
+  .en { direction:ltr; text-align:left; unicode-bidi:isolate; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:12px; }
+  .kpi { background:#f0fdfa; border:1px solid #99f6e4; border-radius:12px; padding:10px 6px; text-align:center; }
+  .kpi b { display:block; font-size:1.25rem; color:#0f766e; }
+  .kpi span { font-size:.74rem; color:var(--muted); }
+  .bar-bg { height:12px; background:#e2e8f0; border-radius:999px; overflow:hidden; margin:8px 0 4px; }
+  .bar-fill { height:100%; background:linear-gradient(90deg,#0f766e,#14b8a6); border-radius:999px; }
+  .panel { background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:14px; margin-bottom:14px; }
+  .panel h2 { margin:0 0 10px; font-size:.98rem; color:#0f766e; border-bottom:1px dashed #cbd5e1; padding-bottom:6px; }
+  .frow { border:1px solid #e2e8f0; border-radius:12px; padding:10px; margin-bottom:8px; background:#f8fafc; }
+  .frow.pend-row { background:#fffbeb; border-color:#fde68a; }
+  .fhead { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+  .fname { font-weight:700; font-size:.86rem; flex:1; min-width:160px; color:#0f172a; }
+  .fsize { font-size:.76rem; color:#475569; background:#e2e8f0; padding:2px 8px; border-radius:999px; }
+  .fnote { font-size:.8rem; color:#334155; margin-top:5px; line-height:1.45; }
+  .badge { font-size:.72rem; font-weight:800; padding:3px 8px; border-radius:999px; }
+  .badge.ok { background:#dcfce7; color:#166534; }
+  .badge.wait { background:#fef3c7; color:#92400e; }
+  @media (max-width:560px) { .kpis { grid-template-columns:repeat(2,1fr); } }
+</style>
+</head>
+<body>
+<header>
+  <h1>📂 سجل مراجعة ملفات الدرايف · v16</h1>
+  <a class="back" href="./index.html">← رجوع</a>
+</header>
+<div class="wrap">
+  <section class="hero">
+    <div class="en" style="font-weight:800;color:#0f766e;font-size:1rem;">Google Drive Audit Tracker — Antigravity mcq Folder (Read-Only)</div>
+    <div style="margin-top:6px;font-size:.9rem;line-height:1.6;">
+      كل الملفات الأصلية على جوجل درايف محفوظة بدون أي تعديل (قراءة فقط!). خلصنا بفضل الله مراجعة الـ 26 ملف بالكامل كمعلومات طبية محدثة لمعايير كندا 2026، وشغالين دلوقتي بهدوء في باقي أجزاء بنك الأسئلة الكبير (MCQ.pdf).
+    </div>
+    <div class="kpis">
+      <div class="kpi"><b>26 / 26</b><span>ملف درايف مكتمل</span></div>
+      <div class="kpi"><b>3 / 10</b><span>دفعات MCQ.pdf</span></div>
+      <div class="kpi"><b>1,866</b><span>قاعدة موثقة</span></div>
+      <div class="kpi"><b>22</b><span>قواعد Book 15</span></div>
+    </div>
+    <div style="margin-top:12px;font-size:.82rem;font-weight:700;color:#0f766e;">تقدم ملفات الدرايف (100% مكتمل)</div>
+    <div class="bar-bg"><div class="bar-fill" style="width:100%;"></div></div>
+    <div style="margin-top:8px;font-size:.82rem;font-weight:700;color:#b45309;">تقدم بنك الأسئلة MCQ.pdf (1,968 صفحة · 30% — الدفعات 1 إلى 3 تمت)</div>
+    <div class="bar-bg"><div class="bar-fill" style="width:30%;background:linear-gradient(90deg,#d97706,#f59e0b);"></div></div>
+    <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;">
+      <a href="./recent_2025_audit.html" style="background:#0f766e;color:#fff;text-decoration:none;padding:8px 14px;border-radius:10px;font-weight:700;font-size:.85rem;">📘 افتح Book 15 (22 قاعدة + 7 حالات)</a>
+      <a href="./deep_explorer.html?mod=14" style="background:#0369a1;color:#fff;text-decoration:none;padding:8px 14px;border-radius:10px;font-weight:700;font-size:.85rem;">📖 استكشف القواعد بالصوت</a>
+    </div>
+  </section>
+
+  <section class="panel"><h2>Wave 0 · بنوك الأسئلة الكبرى (Core Banks)</h2>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">Q &amp; A Focus MCQ PP 2019.pdf</span>
+          <span class="fsize en">502p</span>
+        </div>
+        <div class="fnote en">Full audit &amp; outdated corrections added (Books 1–13)</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">MCQ NOV 1.pdf</span>
+          <span class="fsize en">OCR</span>
+        </div>
+        <div class="fnote en">Full medical audit vs 2026 Canadian guidelines</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">MCQ NOV 2.pdf</span>
+          <span class="fsize en">OCR</span>
+        </div>
+        <div class="fnote en">Full medical audit + Book 10–12 closures</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">Misbah MCQ Qs Bank 1286 Pages.pdf</span>
+          <span class="fsize en">1,286p</span>
+        </div>
+        <div class="fnote en">Unique concept audit + Book 11–13 additions</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">Recall Bank v2 (Shared Drive Folder)</span>
+          <span class="fsize en">3,000+ Qs</span>
+        </div>
+        <div class="fnote en">Read-only mirror audit + Book 13 rules</div>
+      </div></section><section class="panel"><h2>Wave 1 · امتحانات حديثة 2021–2025 (Recent Exams)</h2>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">May 2025 Q&#x27;s, DONE.pdf</span>
+          <span class="fsize en">9p · 87 Qs</span>
+        </div>
+        <div class="fnote en">100% read → REC-001 to REC-008 (Adlyxine, cold chain, PBMT, math)</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">MCQ May 2023.pdf</span>
+          <span class="fsize en">7p · 96 Qs</span>
+        </div>
+        <div class="fnote en">100% read → verified vs 2026 guidelines &amp; math</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">2022 MAY.docx</span>
+          <span class="fsize en">103 items</span>
+        </div>
+        <div class="fnote en">100% read → alcohol dilution, NNT, fT&gt;MIC</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">2021 to 2024, SOOOOOOOOO IMP.pdf</span>
+          <span class="fsize en">118p</span>
+        </div>
+        <div class="fnote en">Top 100 novel traps read → infliximab, tacrolimus Envarsus PA, icaridin</div>
+      </div></section><section class="panel"><h2>Batch A · حسابات، أعصاب وحمل (Calc, CNS &amp; Pregnancy)</h2>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">Roshdy Calculations Revision.pdf</span>
+          <span class="fsize en">6p</span>
+        </div>
+        <div class="fnote en">100% read → fixed CG 1.2→1.23, RRR denom, old MDRD → REC-014</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">Calculations-Marian-1.pdf</span>
+          <span class="fsize en">19p</span>
+        </div>
+        <div class="fnote en">100% read → fixed phenytoin linear fallacy, NNT 3.6→4, #27/#21 typos → REC-014</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">CNS TEST SOOOOOOO IMP.pdf</span>
+          <span class="fsize en">18p</span>
+        </div>
+        <div class="fnote en">100% read → fluoxetine→moclobemide 5-wk washout → REC-011</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">Drug Use during Pregnancy.pdf (RxTx)</span>
+          <span class="fsize en">24p</span>
+        </div>
+        <div class="fnote en">100% read → teratology windows (1–17, 18–60, ≥20 wk) → REC-013</div>
+      </div></section><section class="panel"><h2>Wave 2 · كل باقي ملفات فولدر الدرايف (13/13 Complete!)</h2>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">contraception_20200206154611.pdf</span>
+          <span class="fsize en">4p scanned</span>
+        </div>
+        <div class="fnote en">All 4 PNG pages visually inspected! Fixed LAM, Diane-35, rifampin 28d, DMPA weeks → REC-019</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">MG Tips.pdf</span>
+          <span class="fsize en">16p</span>
+        </div>
+        <div class="fnote en">100% read → fixed Validity≠Reliability &amp; RRR denom → REC-021</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">Pharmacist Process for Self-Treating Patient.pdf</span>
+          <span class="fsize en">10p</span>
+        </div>
+        <div class="fnote en">100% read → CPS PPCP 5 steps, 3-part Goal, 24h ORS callback → REC-022</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">I Miss You Virus2.pdf</span>
+          <span class="fsize en">11p</span>
+        </div>
+        <div class="fnote en">100% read → Toujeo, cannabis driving, buprenorphine CSR transfer → REC-016</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">Clinical Pharmacology Tips.pdf</span>
+          <span class="fsize en">1,709 lines</span>
+        </div>
+        <div class="fnote en">Audited → caught cancelled delavirdine &amp; withdrawn daclizumab → REC-020</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">Pharmacy Practice Tips.pdf</span>
+          <span class="fsize en">2,296 lines</span>
+        </div>
+        <div class="fnote en">Audited → verified DIN-HM typo, teriparatide, premix cartridge rule</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">TC1 and 2 summary-1(1).pdf</span>
+          <span class="fsize en">177p</span>
+        </div>
+        <div class="fnote en">Novel medical audit → triptan/MAOI nuance, HTN BB update, IBS antispasmodics</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">2020 qualifying exam.docx</span>
+          <span class="fsize en">2,707 lines</span>
+        </div>
+        <div class="fnote en">Audited → CredibleMeds, Trissel&#x27;s, tadalafil 48h, CMPA, quinine ban (all covered)</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">AUGUST-20201.pdf</span>
+          <span class="fsize en">66p</span>
+        </div>
+        <div class="fnote en">Audited → caught TIV→QIV transition update (2025–2027 TIV!) → REC-015</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">2019 masti-A.pdf</span>
+          <span class="fsize en">31p</span>
+        </div>
+        <div class="fnote en">Novel medical audit → DHE/triptan 24h &amp; VTE risk (already in bank)</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">Miscellaneous 1.pdf</span>
+          <span class="fsize en">28p</span>
+        </div>
+        <div class="fnote en">Novel medical audit → inventory reconciliation, EPS, SMX-TMP neutropenia</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">Bos_4.pdf</span>
+          <span class="fsize en">14p</span>
+        </div>
+        <div class="fnote en">Novel medical audit → urinary incontinence, OTC PMS traps</div>
+      </div>
+      <div class="frow">
+        <div class="fhead">
+          <span class="badge ok">✅ تم</span>
+          <span class="fname en">I Miss You Virus.pdf</span>
+          <span class="fsize en">31p</span>
+        </div>
+        <div class="fnote en">Novel medical audit → 0 major uncovered clinical gaps</div>
+      </div></section>
+
+  <section class="panel">
+    <h2>📚 MCQ.pdf (1,968 صفحة) — خطة الدفعات الهادئة (10 دفعات × ~200 صفحة)</h2>
+    
+  <div class="frow done-row">
+    <div class="fhead">
+      <span class="badge ok">✅ تم</span>
+      <span class="fname en">Batch 1 · ~pp. 1–200</span>
+      <span class="fsize en">661 blocks</span>
+    </div>
+    <div class="fnote en">MCP-001 to MCP-020 (Nabilone, MedEffect, SPS Jun 2026, CIG Jul 2026)</div>
+  </div>
+  <div class="frow done-row">
+    <div class="fhead">
+      <span class="badge ok">✅ تم</span>
+      <span class="fname en">Batch 2 · ~pp. 201–400</span>
+      <span class="fsize en">661 blocks</span>
+    </div>
+    <div class="fnote en">REC-009 to REC-012 (Herceptin/Kadcyla, HPV 1-dose, 4 cancelled DPD drugs)</div>
+  </div>
+  <div class="frow done-row">
+    <div class="fhead">
+      <span class="badge ok">✅ تم</span>
+      <span class="fname en">Batch 3 · ~pp. 401–600</span>
+      <span class="fsize en">661 blocks</span>
+    </div>
+    <div class="fnote en">REC-016 to REC-020 (CSR 2026 s.102/111, hazardous counter ban, OxyNEO, CoActifed)</div>
+  </div>
+  <div class="frow pend-row">
+    <div class="fhead">
+      <span class="badge wait">⏳ قادم</span>
+      <span class="fname en">Batch 4 · ~pp. 601–800</span>
+      <span class="fsize en">Queued</span>
+    </div>
+    <div class="fnote en">Next turn — calm medical audit</div>
+  </div>
+  <div class="frow pend-row">
+    <div class="fhead">
+      <span class="badge wait">⏳ قادم</span>
+      <span class="fname en">Batch 5 · ~pp. 801–1000</span>
+      <span class="fsize en">Queued</span>
+    </div>
+    <div class="fnote en">Queued after Batch 4</div>
+  </div>
+  <div class="frow pend-row">
+    <div class="fhead">
+      <span class="badge wait">⏳ قادم</span>
+      <span class="fname en">Batch 6 · ~pp. 1001–1200</span>
+      <span class="fsize en">Queued</span>
+    </div>
+    <div class="fnote en">Queued</div>
+  </div>
+  <div class="frow pend-row">
+    <div class="fhead">
+      <span class="badge wait">⏳ قادم</span>
+      <span class="fname en">Batch 7 · ~pp. 1201–1400</span>
+      <span class="fsize en">Queued</span>
+    </div>
+    <div class="fnote en">Queued</div>
+  </div>
+  <div class="frow pend-row">
+    <div class="fhead">
+      <span class="badge wait">⏳ قادم</span>
+      <span class="fname en">Batch 8 · ~pp. 1401–1600</span>
+      <span class="fsize en">Queued</span>
+    </div>
+    <div class="fnote en">Queued</div>
+  </div>
+  <div class="frow pend-row">
+    <div class="fhead">
+      <span class="badge wait">⏳ قادم</span>
+      <span class="fname en">Batch 9 · ~pp. 1601–1800</span>
+      <span class="fsize en">Queued</span>
+    </div>
+    <div class="fnote en">Queued</div>
+  </div>
+  <div class="frow pend-row">
+    <div class="fhead">
+      <span class="badge wait">⏳ قادم</span>
+      <span class="fname en">Batch 10 · ~pp. 1801–1968</span>
+      <span class="fsize en">Queued</span>
+    </div>
+    <div class="fnote en">Final chunk</div>
+  </div>
+  </section>
+</div>
+</body>
+</html>
