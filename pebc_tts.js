@@ -152,6 +152,14 @@
     return voices[0];
   }
 
+  var currentUtter = null;
+  var fallbackTimer = null;
+
+  function setStatus(msg) {
+    var el = document.getElementById('tts-status');
+    if (el) el.textContent = msg;
+  }
+
   function resetBtn(btn) {
     if (!btn) return;
     btn.classList.remove('tts-playing');
@@ -159,10 +167,83 @@
   }
 
   function stop() {
+    if (fallbackTimer) { clearTimeout(fallbackTimer); fallbackTimer = null; }
     if ('speechSynthesis' in global) {
-      try { global.speechSynthesis.cancel(); } catch (_) {}
+      try {
+        if (global.speechSynthesis.speaking || global.speechSynthesis.pending) {
+          global.speechSynthesis.cancel();
+        }
+      } catch (_) {}
     }
+    currentUtter = null;
     if (state.activeBtn) { resetBtn(state.activeBtn); state.activeBtn = null; }
+  }
+
+  function fireUtter(text, btn, useVoiceObj, isRetry) {
+    var ss = global.speechSynthesis;
+    var utter = new SpeechSynthesisUtterance(text);
+    currentUtter = utter;
+    global.__pebcUtter = utter; // Prevent iOS Safari GC bug
+
+    var v = useVoiceObj ? pickVoice() : null;
+    if (v) {
+      try { utter.voice = v; utter.lang = v.lang || 'en-US'; }
+      catch (_) { utter.lang = 'en-US'; }
+    } else {
+      utter.lang = 'en-US';
+    }
+    utter.rate = state.rate || 0.9;
+    utter.pitch = 1.0;
+    utter.volume = 1.0;
+
+    var started = false;
+    utter.onstart = function () {
+      started = true;
+      if (fallbackTimer) { clearTimeout(fallbackTimer); fallbackTimer = null; }
+      setStatus('▶ بيقرأ دلوقتي (' + (v ? v.name : 'Default iPhone EN') + ') — لو مش سامع، اتأكد إن زر الصامت مش شغال وعلي الصوت!');
+    };
+    utter.onend = function () {
+      if (fallbackTimer) { clearTimeout(fallbackTimer); fallbackTimer = null; }
+      if (state.activeBtn === btn) { resetBtn(btn); state.activeBtn = null; }
+      currentUtter = null;
+      setStatus('✅ انتهت القراءة.');
+    };
+    utter.onerror = function (ev) {
+      if (fallbackTimer) { clearTimeout(fallbackTimer); fallbackTimer = null; }
+      if (!isRetry && v) {
+        // Retry once with plain system default voice (no voice object)
+        setStatus('⏳ بجرب صوت الآيفون الافتراضي...');
+        try { ss.cancel(); } catch (_) {}
+        setTimeout(function () { fireUtter(text, btn, false, true); }, 60);
+        return;
+      }
+      if (state.activeBtn === btn) { resetBtn(btn); state.activeBtn = null; }
+      currentUtter = null;
+      setStatus('⚠️ تعذر تشغيل الصوت (' + (ev && ev.error ? ev.error : 'error') + '). افتح التطبيق من Safari مباشرة وتأكد إن الصامت مقفول.');
+    };
+
+    try {
+      if (ss.paused) ss.resume();
+      ss.speak(utter);
+      // Fallback if iOS silently ignores a specific voice URI (e.g. Enhanced/Premium not ready in standalone)
+      if (!isRetry && v) {
+        fallbackTimer = setTimeout(function () {
+          if (!started && currentUtter === utter && !ss.speaking) {
+            try { ss.cancel(); } catch (_) {}
+            setStatus('⏳ الصوت المختار ما ردّش، بجرب الصوت الافتراضي...');
+            fireUtter(text, btn, false, true);
+          }
+        }, 900);
+      }
+    } catch (err) {
+      if (!isRetry && v) {
+        fireUtter(text, btn, false, true);
+      } else {
+        resetBtn(btn);
+        state.activeBtn = null;
+        setStatus('⚠️ حصل خطأ في تشغيل الصوت على المتصفح.');
+      }
+    }
   }
 
   function speak(rawText, btn) {
@@ -170,21 +251,18 @@
       alert('المتصفح لا يدعم القراءة الصوتية — افتح التطبيق من Safari على الآيفون.');
       return;
     }
+    var ss = global.speechSynthesis;
     // Toggle off if pressing the same button currently playing
-    if (btn && state.activeBtn === btn && global.speechSynthesis.speaking) {
+    if (btn && state.activeBtn === btn && (ss.speaking || ss.pending)) {
       stop();
+      setStatus('⏹ تم الإيقاف.');
       return;
     }
-    stop();
     var text = cleanForSpeech(rawText);
     if (!text) return;
 
-    var utter = new SpeechSynthesisUtterance(text);
-    var v = pickVoice();
-    if (v) { utter.voice = v; utter.lang = v.lang || 'en-CA'; }
-    else { utter.lang = 'en-CA'; }
-    utter.rate = state.rate || 0.9;
-    utter.pitch = 1.0;
+    var wasBusy = ss.speaking || ss.pending;
+    stop();
 
     if (btn) {
       if (!btn.dataset.origLabel) btn.dataset.origLabel = btn.textContent;
@@ -192,13 +270,13 @@
       btn.classList.add('tts-playing');
       state.activeBtn = btn;
     }
-    utter.onend = function () { if (state.activeBtn === btn) { resetBtn(btn); state.activeBtn = null; } };
-    utter.onerror = function () { if (state.activeBtn === btn) { resetBtn(btn); state.activeBtn = null; } };
-    try {
-      global.speechSynthesis.speak(utter);
-    } catch (_) {
-      resetBtn(btn);
-      state.activeBtn = null;
+
+    var shouldUseVoice = (state.voiceURI !== '__DEFAULT__');
+    if (wasBusy) {
+      // Tiny delay ONLY when canceling an active utterance (classic iOS WebKit fix)
+      setTimeout(function () { fireUtter(text, btn, shouldUseVoice, false); }, 60);
+    } else {
+      fireUtter(text, btn, shouldUseVoice, false);
     }
   }
 
@@ -230,19 +308,17 @@
     var voices = getEnglishVoices();
     var current = pickVoice();
     sel.innerHTML = '';
-    if (!voices.length) {
-      var o0 = document.createElement('option');
-      o0.value = '';
-      o0.textContent = 'Default iPhone English voice';
-      sel.appendChild(o0);
-      return;
-    }
+    var oDef = document.createElement('option');
+    oDef.value = '__DEFAULT__';
+    oDef.textContent = 'Default iPhone System Voice (Auto / Fallback)';
+    if (state.voiceURI === '__DEFAULT__') oDef.selected = true;
+    sel.appendChild(oDef);
     voices.forEach(function (v) {
       var o = document.createElement('option');
       o.value = v.voiceURI;
       var q = /premium|natural|neural/i.test(v.name) ? ' ★ Studio' : (/enhanced|siri/i.test(v.name) ? ' ★ Enhanced' : '');
       o.textContent = v.name + ' (' + v.lang + ')' + q;
-      if (current && v.voiceURI === current.voiceURI) o.selected = true;
+      if (state.voiceURI !== '__DEFAULT__' && current && v.voiceURI === current.voiceURI) o.selected = true;
       sel.appendChild(o);
     });
   }
@@ -267,9 +343,12 @@
             '<button type="button" class="tts-spd-btn" data-rate="0.9">0.9x واضح</button>' +
             '<button type="button" class="tts-spd-btn" data-rate="1">1.0x طبيعي</button>' +
           '</div>' +
+          '<div id="tts-status" style="margin-top:10px;padding:8px 10px;border-radius:10px;background:#f1f5f9;font-size:12px;direction:rtl;text-align:right;color:#0f4c81;font-weight:700;">جاهز — اضغط «جرّب الصوت» بالأسفل.</div>' +
           '<div class="tts-tip">' +
-            '<strong>💡 سر مهم لصوت استوديو نقي مجانًا على الآيفون (أقوى بكتير من الصوت العادي!):</strong><br />' +
-            'ادخل على <strong>Settings → Accessibility → Read &amp; Speak → Voices → English</strong> (في iOS 18 أو أقدم اسمها Spoken Content) ونزّل صوت <strong>Ava (Enhanced)</strong> أو <strong>Samantha (Enhanced)</strong> أو <strong>Karen (Enhanced)</strong> (أو Premium لو متاح). مجاني 100% ويشتغل بدون نت، وأول ما تنزله التطبيق هيختاره تلقائيًا!' +
+            '<strong>💡 لو مفيش صوت طالع على الآيفون:</strong><br />' +
+            '1) اتأكد إن <strong>زر الصامت (Silent Mode)</strong> على جنب الآيفون مقفول وعلي صوت الميديا.<br />' +
+            '2) لو الصوت المختار معلق، اختار <strong>Default iPhone System Voice</strong> من القائمة فوق.<br />' +
+            '3) لصوت استوديو نقي: <strong>Settings → Accessibility → Read &amp; Speak → Voices → English → Ava (Premium)</strong>.' +
           '</div>' +
           '<div class="tts-actions">' +
             '<button type="button" id="tts-test-btn" class="tts-act-btn pri">🔊 جرّب الصوت</button>' +
