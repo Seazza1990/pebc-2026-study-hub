@@ -70,6 +70,7 @@
   .fam-chip { padding: 5px 11px; border-radius: 999px; border: 1px solid var(--border); background: var(--background); font-size: 12px; font-weight: 700; cursor: pointer; }
   .fam-chip.active { background: #6d28d9; color: #fff; border-color: #6d28d9; }
 </style>
+<script src="./pebc_tts.js"></script>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
 <nav id="pebc-pwa-nav" aria-label="App Navigation">
@@ -77,9 +78,9 @@
     <button type="button" id="pnav-back" class="pnav-btn">‹ رجوع</button>
     <a href="./index.html" class="pnav-btn">🏠 الرئيسية</a>
   </div>
-  <div class="pnav-title">Deep Explorer v6 · 1,820</div>
+  <div class="pnav-title">Deep Explorer · 1,820</div>
   <div class="pnav-group">
-    <a href="./index.html?tab=abbr" class="pnav-btn" title="Abbreviations Glossary">📖 الاختصارات</a>
+    <button type="button" id="pnav-tts" class="pnav-btn">🔊 الصوت</button>
   </div>
 </nav>
 
@@ -492,6 +493,7 @@
               <h3 class="text-sm font-bold text-[var(--foreground)]">${esc(title)}</h3>
             </div>
             <div class="flex items-center gap-1.5">
+              <button type="button" data-tts-rule="${esc(id)}" class="tts-btn">🔊 اسمع</button>
               <button type="button" data-rid="${esc(id)}" data-st="mastered" class="px-2.5 py-1 rounded-lg border text-xs font-semibold cursor-pointer ${st==='mastered'?'bg-[var(--success)] text-[var(--primary-foreground)] border-[var(--success)] font-bold':'bg-[var(--card)] border-[var(--border)]'}">✅ Mastered</button>
               <button type="button" data-rid="${esc(id)}" data-st="review" class="px-2.5 py-1 rounded-lg border text-xs font-semibold cursor-pointer ${st==='review'?'bg-[var(--warning)] text-[var(--primary-foreground)] border-[var(--warning)] font-bold':'bg-[var(--card)] border-[var(--border)]'}">🔁 Review</button>
             </div>
@@ -524,6 +526,12 @@
     }
 
     document.getElementById('rule-list').addEventListener('click', e => {
+      const tb = e.target.closest('[data-tts-rule]');
+      if (tb && window.PEBC_TTS) {
+        const rr = RULES.find(x => x[0] === tb.dataset.ttsRule);
+        if (rr) window.PEBC_TTS.speak(rr[3] + '. ' + rr[4] + (rr[6] ? ' Why: ' + rr[6] : '') + (rr[8] ? ' Exception: ' + rr[8] : ''), tb);
+        return;
+      }
       const tj = e.target.closest('[data-tier-jump]');
       if (tj) {
         const want = tj.dataset.tierJump;
@@ -620,6 +628,7 @@
 
 <script id="pebc-pwa-nav-js">
 (function(){
+  var tbtn = document.getElementById('pnav-tts'); if (tbtn) tbtn.addEventListener('click', function(){ if (window.PEBC_TTS) window.PEBC_TTS.openSettings(); });
   var btn = document.getElementById('pnav-back');
   if (btn) {
     btn.addEventListener('click', function(){

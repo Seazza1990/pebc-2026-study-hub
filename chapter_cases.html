@@ -83,6 +83,7 @@
   .prog-fill { height: 100%; background: var(--ok); transition: .25s; }
   .stat-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
 </style>
+<script src="./pebc_tts.js"></script>
 </head>
 <body>
 <nav id="pebc-pwa-nav" aria-label="App Navigation">
@@ -92,7 +93,7 @@
   </div>
   <div class="pnav-title">Chapter Cases · 130</div>
   <div class="pnav-group">
-    <a href="./index.html?tab=abbr" class="pnav-btn">📖 الاختصارات</a>
+    <button type="button" id="pnav-tts" class="pnav-btn">🔊 الصوت</button>
   </div>
 </nav>
 
@@ -257,7 +258,7 @@ function renderCaseCard(c, idxLabel) {
         ${diffBadge}
         ${calcBadge}
       </div>
-      <div style="font-size:11.5px;color:var(--muted);">${answered ? (isOk ? '✅ Correct' : '❌ Wrong') : 'Tap A–E'}</div>
+      <button type="button" class="tts-btn" data-cspeak="${esc(c.id)}">🔊 اسمع</button>
     </div>
     <div class="qbody">
       <div class="en" style="font-size:13.8px;line-height:1.6;">${esc(c.stem_en)}</div>
@@ -339,6 +340,12 @@ document.getElementById('book-grid').addEventListener('click', e => {
   document.getElementById('book-hdr').scrollIntoView({ behavior: 'smooth', block: 'start' });
 });
 function handleOptClick(e) {
+  const sb = e.target.closest('[data-cspeak]');
+  if (sb && window.PEBC_TTS) {
+    const cs = CASES.find(x => x.id === sb.dataset.cspeak);
+    if (cs) window.PEBC_TTS.speak(cs.stem_en + ' ' + cs.question_en, sb);
+    return;
+  }
   const btn = e.target.closest('[data-opt]');
   if (!btn) return;
   const cid = btn.dataset.cid, opt = btn.dataset.opt;
@@ -361,6 +368,7 @@ document.getElementById('btn-reset-all').addEventListener('click', () => {
   state.answers = {}; saveState(); renderBookQuiz();
 });
 
+document.getElementById('pnav-tts').addEventListener('click', () => { if (window.PEBC_TTS) window.PEBC_TTS.openSettings(); });
 document.getElementById('pnav-back').addEventListener('click', () => {
   if (window.history.length > 1 && document.referrer && document.referrer.indexOf(window.location.origin) === 0) window.history.back();
   else window.location.href = './index.html';
