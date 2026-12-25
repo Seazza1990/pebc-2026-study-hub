@@ -174,7 +174,7 @@
       <!-- RULE LIST -->
       
       <div id="book-quiz-banner" class="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-2xl border border-[var(--primary)]/30 bg-[var(--primary)]/5">
-        <div class="ar-block text-xs sm:text-sm font-bold text-[var(--foreground)]">🎯 بعد ما تقرأ الكتاب، ثبّت المعلومة بـ 10 حالات امتحانية (5 اختيارات A–E وشرح كل اختيار!)</div>
+        <div class="ar-block text-xs sm:text-sm font-bold text-[var(--foreground)]">🎯 خطة الصفحة: اقرأ 30 قاعدة في اليوم (تقدر تخفي العربي للتسميع!) — ولما تخلص T1 للكتاب ده اضغط لحل 10 حالات ميكس:</div>
         <a id="book-quiz-link" href="./chapter_cases.html?book=0" class="px-3 py-1.5 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-bold whitespace-nowrap no-underline">🎯 اختبر نفسك في الكتاب (10 حالات)</a>
       </div>
       <div class="v6-toggle-bar pt-1">
@@ -600,7 +600,17 @@
     try {
       const _sp = new URLSearchParams(location.search);
       const _md = _sp.get('mod');
-      if (_md !== null && !isNaN(Number(_md)) && Number(_md) >= 0 && Number(_md) < META.length) { state.mod = Number(_md); renderModChips(); renderRules(); }
+      const _tr = _sp.get('tier');
+      if (_tr && ['ALL','T1','T2','T3'].includes(_tr)) {
+        state.tier = _tr;
+        document.querySelectorAll('.tier-chip').forEach(b => {
+          const on = b.dataset.tier === state.tier;
+          b.classList.toggle('active', on);
+          b.classList.toggle('bg-[var(--background)]', !on);
+        });
+      }
+      if (_md !== null && !isNaN(Number(_md)) && Number(_md) >= 0 && Number(_md) < META.length) { state.mod = Number(_md); renderModChips(); }
+      if (_md !== null || _tr) { state.page = 0; renderRules(); }
       const _sq = _sp.get('search');
       if (_sq) { state.search = _sq; const _si = document.getElementById('search-input'); if (_si) _si.value = _sq; renderRules(); }
     } catch (_) {}

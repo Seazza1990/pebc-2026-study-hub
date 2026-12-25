@@ -278,9 +278,10 @@ function renderBookQuiz() {
   const bc = CASES.filter(c => c.book_idx === state.book);
   const done = bc.filter(c => state.answers[c.id]).length;
   const ok = bc.filter(c => state.answers[c.id] === c.ans).length;
-  const calcNote = bc.some(c => c.calc_trigger)
+  const mixNote = `<div class="ar" style="margin-top:6px;font-size:12.4px;color:var(--muted);">📌 <strong>ملاحظة:</strong> الـ 10 حالات دول <strong>ميكس على الكتاب كله</strong> (مش متقسمين لكل 25 قاعدة). الأفضل تخلص <strong>T1</strong> بتاعة الكتاب الأول، وبعدين تحلهم — وأي قاعدة تغلط فيها هتلاقي رابطها تحت الشرح!</div>`;
+  const calcNote = mixNote + (bc.some(c => c.calc_trigger)
     ? `<div class="ar" style="margin-top:6px;font-size:12.5px;color:var(--calc);font-weight:700;">💡 الكتاب ده فيه حالات <strong>حساب مخفي (🧮 Hidden Calc)</strong> — افتح عينك على السن والوزن والكرياتينين والألبومين قبل ما تختار!</div>`
-    : '';
+    : '');
   document.getElementById('book-hdr').innerHTML = `
     <div class="stat-row">
       <div>
