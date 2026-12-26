@@ -1,7 +1,7 @@
-const CACHE = 'pebc2026-pwa-v41';
+const CACHE = 'pebc2026-pwa-v42';
 const ASSETS = [
   './', './index.html', './labs_combos.html', './deep_explorer.html',
-  './big_pillars.html', './cheat_sheet.html', './recent_2025_audit.html', './drive_audit_status.html', './studybook_audit.html', './phase0_2026_updates.html', './phase1_cvs_updates.html', './phase2_end_updates.html', './phase3a_cns_updates.html', './phase3b_cns_updates.html', './phase4_id_updates.html', './phase5a_minor_updates.html', './phase5b_minor_updates.html', './phase6_resp_updates.html', './phase7_gi_updates.html', './phase8_womens_updates.html', './phase9_renal_updates.html', './pebc_tts.js', './chapter_cases.html', './mock_exam.html', './master_app.html',
+  './big_pillars.html', './cheat_sheet.html', './recent_2025_audit.html', './drive_audit_status.html', './studybook_audit.html', './phase0_2026_updates.html', './phase1_cvs_updates.html', './phase2_end_updates.html', './phase3a_cns_updates.html', './phase3b_cns_updates.html', './phase4_id_updates.html', './phase5a_minor_updates.html', './phase5b_minor_updates.html', './phase6_resp_updates.html', './phase7_gi_updates.html', './phase8_womens_updates.html', './phase9_renal_updates.html', './phase10_peds_geri_vax_updates.html', './pebc_tts.js', './chapter_cases.html', './mock_exam.html', './master_app.html',
   './manifest.json', './version.json',
   './icon-180.png', './icon-192.png', './icon-512.png'
 ];
