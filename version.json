@@ -1,6 +1,6 @@
 {
   "app": "PEBC 2026 Canadian Pharmacy Hub",
-  "version": "2026.12.28-v61",
+  "version": "2026.12.28-v62",
   "rules": 2183,
   "books": 31,
   "subPoints": 6712,
@@ -158,7 +158,7 @@
   "tier2Total": 755,
   "tier3Total": 92,
   "booksTotal": 32,
-  "subPointsTotal": 7221,
+  "subPointsTotal": 7225,
   "abbrevsTotal": 1301,
   "phase12bStarted": true,
   "phase12bBook32RulesTotal": 80,
@@ -215,5 +215,22 @@
   "mockExamQuestionsTotal": 90,
   "step2Audit": "v60 Step 2: cheat_sheet.html upgraded 65->100 (+35 Phase 12A/B 2025-2026 + FIN-07 tactics) & mock_exam.html upgraded 70->90 (+20 balanced A-E P12_NC Qs, total A:18..E:18, 117 min).",
   "legacyBackticksRemaining": 0,
-  "step3Cleanup": "v61 Step 3 global cleanup: stripped 14416 legacy backticks across 1638 rules (0 remaining in all 2,263 rules / 1,301 abbrevs / 32 books!) + replaced 102 Arabic prose ' + ' shortcuts across 48 rules while preserving 18 authentic math equations."
+  "step3Cleanup": "v61 Step 3 global cleanup: stripped 14416 legacy backticks across 1638 rules (0 remaining in all 2,263 rules / 1,301 abbrevs / 32 books!) + replaced 102 Arabic prose ' + ' shortcuts across 48 rules while preserving 18 authentic math equations.",
+  "phase13HubPage": "./phase13_fin_hub.html",
+  "phase13TotalCases": 644,
+  "phase13Breakdown": {
+    "fin05Count": 44,
+    "fin07Count": 8,
+    "mock1Count": 200,
+    "mock2Count": 200,
+    "mock3Count": 200,
+    "totalCases": 644
+  },
+  "phase13InPlaceFixes": [
+    "CVS-057",
+    "IDV-171",
+    "IDV-115",
+    "MIN-056"
+  ],
+  "phase13Audit": "v62: Integrated ALL 644 Phase 13 cases (FIN-05 44 multimorbidity + FIN-08 Mock 1 200 + FIN-09..12 Mock 2 200 + FIN-14..17 Mock 3 200) + FIN-07 Exam-Day Strategy (25 rules) + 4 verified CA gap fixes (CVS-057 ticagrelor NG, IDV-171 MMR+TST, IDV-115 darunavir boosters, MIN-056 betaxolol)."
 }
