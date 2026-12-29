@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.29-v2-m40",
+  "version": "2026.12.29-v2-m41",
   "auditedTopics": 107,
   "totalTopics": 107,
-  "curatedRules": 2329,
+  "curatedRules": 2334,
   "app1Coverage": "2263/2263",
   "addedM19Rules": 20,
   "addedM29DistilledRules": 12,
@@ -40,7 +40,7 @@
   ],
   "totalRecallQuestions": 4846,
   "phase12NonClinicalQuestions": 973,
-  "goldEnrichedQuestions": 220,
+  "goldEnrichedQuestions": 307,
   "goldEnrichedTopics": [
     "CVS-01 (14)",
     "CVS-02 (20)",
@@ -51,17 +51,24 @@
     "CVS-07 (17)",
     "CVS-08 (17)",
     "CVS-09 (18)",
-    "CVS-10 (18)"
+    "CVS-10 (18)",
+    "END-01 (17)",
+    "END-02 (17)",
+    "END-03 (17)",
+    "END-04 (18)",
+    "END-05 (18)"
   ],
   "recallTopicsPopulated": "107/107",
   "mockQuestions": 690,
   "fin05Cases": 44,
   "fin07Tips": 8,
-  "notes": "v2-m40 HOTFIX (caught by Live Browser QA!): Normalized crossCutting from boolean to array across ALL 40 affected rules (P0Q-001..004 -> tag arrays fixing P0-04, P0-02 Set 6, P0-03, P0-05 rendering; 36 false -> []) + added Array.isArray guard in index.html. Phase 0 (40/40 Gold MCQs, 176 rules) & Phase 1 (180/180 Gold MCQs) 100% live — 107/107 topics populated, 2,329 rules, 4,846 Qs!",
+  "notes": "v2-m41: 100% PHASE 2 (END) GOLD COMPLETE (87/87 QB-* MCQs across END-01..END-05 -> 307 total Gold Qs!). Medically verified against Diabetes Canada 2025, Tzield® (Health Canada May 5, 2025; CDA-AMC Jan 5, 2026 NO public reimbursement), Baqsimi® (≥4 yrs Canada PM), Levemir® (disc. 2025), ATA 2026 Pregnancy/Anti-TPO (May 2026), Osteoporosis Canada 2023, ESE/ES 2024 GC-AI taper/cortisol cutoffs, Hypertension Canada PA screening, & boosted HIV beclomethasone swap. Added 5 missing high-yield rules (P2Q-002..006 -> 116 P2 rules, 2,334 total), upgraded P2Q-001, stripped 4 title_en **, and synced Phase 2 counts in v2_topics.json.",
   "addedM37DistilledRules": 4,
   "addedM38DistilledRules": 5,
   "goldEnrichedPhase1Complete": "180/180 (100%)",
   "addedM39DistilledRules": 4,
   "phase0GoldQuestions": 40,
-  "goldEnrichedPhase0Complete": "40/40 (100%)"
+  "goldEnrichedPhase0Complete": "40/40 (100%)",
+  "addedM41DistilledRules": 5,
+  "goldEnrichedPhase2Complete": "87/87 (100%)"
 }
