@@ -308,7 +308,7 @@
       </div>
     </div>
     <div class="top-actions">
-      <span class="pill teal" id="auditPill">10/107</span>
+      <span class="pill teal" id="auditPill">20/107</span>
       <button class="icon-btn" id="themeBtn" title="تغيير المظهر">☀️</button>
     </div>
   </div>
@@ -445,19 +445,26 @@
 
   async function init() {
     try {
-      const [topics, p0, cross, fam, abbrevs] = await Promise.all([
+      const [topics, cross, fam, abbrevs] = await Promise.all([
         fetch("./v2_topics.json").then(r => r.json()),
-        fetch("./v2_phase0.json").then(r => r.json()),
         fetch("./v2_cross.json").then(r => r.json()),
         fetch("./v2_families.json").then(r => r.json()),
         fetch("./v2_abbrevs.json").then(r => r.json()),
       ]);
       TOPICS_DATA = topics;
-      PHASE_CACHE[0] = p0.rules || [];
-      ALL_LOADED_RULES = [...PHASE_CACHE[0]];
       CROSS_DATA = cross;
       FAM_DATA = fam;
       ABBREVS = abbrevs;
+
+      // Dynamically load every audited phase JSON file (zero hardcoding for future phases!)
+      const auditedPhases = (topics.phases || []).filter(p => p.auditedCount > 0);
+      const uniqueFiles = [...new Set(auditedPhases.flatMap(p => p.topics.filter(t => t.dataFile).map(t => t.dataFile)))];
+      const loaded = await Promise.all(uniqueFiles.map(fn => fetch(`./${fn}`).then(r => r.json())));
+      ALL_LOADED_RULES = [];
+      for (const pd of loaded) {
+        PHASE_CACHE[pd.phaseIndex] = pd.rules || [];
+        ALL_LOADED_RULES.push(...(pd.rules || []));
+      }
 
       updateHeader();
       renderTopicsHome();
@@ -625,6 +632,7 @@
                       <span class="chip t2">T2: ${t.t2}</span>
                       ${t.t3 ? `<span class="chip t3">T3: ${t.t3}</span>` : ""}
                       <span class="chip teal">🔗 ${t.crossCount} مشتركة</span>
+                      ${(t.relatedP0 && t.relatedP0.length) ? `<span class="chip">+${t.relatedP0.length} من P0</span>` : ""}
                     </div>` : ""}
                 </button>`;
             }).join("")}
@@ -720,7 +728,15 @@
           `<button class="fbtn ${readerFilter === k ? "active" : ""}" data-rf="${k}">${lbl}</button>`
         ).join("")}
       </div>
-      <div id="readerRules">${filtered.length ? filtered.map(r => ruleCardHTML(r)).join("") : `<div class="empty">مفيش قواعد مطابقة للفلتر ده.</div>`}</div>`;
+      <div id="readerRules">${filtered.length ? filtered.map(r => ruleCardHTML(r)).join("") : `<div class="empty">مفيش قواعد مطابقة للفلتر ده.</div>`}</div>
+      ${(topic.relatedP0 && topic.relatedP0.length) ? (() => {
+        const relRules = topic.relatedP0.map(id => ALL_LOADED_RULES.find(x => x.id === id)).filter(Boolean);
+        return relRules.length ? `
+          <details class="subs" style="margin-top:14px;padding:10px 12px;border-color:rgba(20,184,166,0.38)">
+            <summary style="font-size:13.5px">🔗 قواعد أساسية مرتبطة من المرحلة 0 (${relRules.length}) — اضغط للعرض بدون تكرار</summary>
+            <div id="relatedP0Box" style="margin-top:10px">${relRules.map(r => ruleCardHTML(r, { showTopic: true })).join("")}</div>
+          </details>` : "";
+      })() : ""}`;
 
     $("backTopics").addEventListener("click", renderTopicsHome);
     if (prevT) $("prevTopic").addEventListener("click", () => openTopic(phase.index, prevT.code));
@@ -729,6 +745,8 @@
       b.addEventListener("click", () => { readerFilter = b.dataset.rf; renderTopicReader(phase, topic); });
     });
     wireRuleActions($("readerRules"));
+    const rp0 = $("relatedP0Box");
+    if (rp0) wireRuleActions(rp0);
   }
 
   // -------------------- TAB 2: CROSS-CUTTING HUB --------------------
@@ -912,6 +930,30 @@
         <a class="tool-tile" href="../phase13_fin_hub.html"><span class="ico">🏆</span><span class="ttl">Phase 13 (644 حالة)</span><span class="dsc">3 امتحانات كاملة + FIN-05 + FIN-07</span></a>
         <a class="tool-tile" href="../mock_exam.html"><span class="ico">⏱️</span><span class="ttl">امتحان مصغر (90 سؤال)</span><span class="dsc">مؤقت 117 دقيقة للتدريب السريع</span></a>
       </div>
+      <details class="subs" style="margin-bottom:14px;padding:10px 12px;border-color:rgba(20,184,166,0.38)">
+        <summary style="font-size:13.5px">📊 جدول Hypertension Canada 2025 (${(FAM_DATA.htnMatrix || []).length} حالة)</summary>
+        <div style="margin-top:8px;overflow-x:auto">
+          <table style="width:100%;border-collapse:collapse;font-size:12px;direction:ltr;text-align:left">
+            <thead>
+              <tr style="border-bottom:1px solid var(--line);color:var(--accent-strong)">
+                <th style="padding:6px">Patient Scenario</th>
+                <th style="padding:6px">1st-Line</th>
+                <th style="padding:6px">Avoid / Caution</th>
+                <th style="padding:6px">Key Target</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${(FAM_DATA.htnMatrix || []).map(row => `
+                <tr style="border-bottom:1px dashed var(--line)">
+                  <td style="padding:6px">${fmt(row[0] || "")}</td>
+                  <td style="padding:6px">${fmt(row[1] || "")}</td>
+                  <td style="padding:6px">${fmt(row[2] || "")}</td>
+                  <td style="padding:6px">${fmt(row[3] || "")}</td>
+                </tr>`).join("")}
+            </tbody>
+          </table>
+        </div>
+      </details>
       <div class="hero" style="margin-bottom:10px">
         <h1>💊 عائلات الأدوية ونهاياتها (${fams.length})</h1>
         <p>ابحث بالنهاية (-pril, -statin) أو باسم الدواء أو الفئة.</p>
@@ -956,10 +998,12 @@
       return `${r.id} ${r.primaryTopic} ${r.title_en} ${r.en} ${r.ar} ${r.exc_en}`.toLowerCase().includes(q);
     });
 
+    const auditedCount = TOPICS_DATA ? TOPICS_DATA.auditedTopics : 0;
+    const totalTopics = TOPICS_DATA ? TOPICS_DATA.totalTopics : 107;
     $("view-search").innerHTML = `
       <div class="hero">
         <h1>🔍 بحث سريع في القواعد المعتمدة</h1>
-        <p>يبحث حالياً في ${ALL_LOADED_RULES.length} قاعدة (المرحلة 0 مكتملة)، ومع كل مرحلة جديدة بيدخل محتواها هنا تلقائياً.</p>
+        <p>يبحث حالياً في ${ALL_LOADED_RULES.length} قاعدة (${auditedCount}/${totalTopics} موضوع معتمد)، ومع كل مرحلة جديدة بيدخل محتواها هنا تلقائياً.</p>
       </div>
       <input class="search-input" id="globalQ" type="search" placeholder="ابحث: lithium, SGLT2, MME, CYP1A2, LASA..." value="${esc(searchQuery)}">
       <div class="filter-bar">
