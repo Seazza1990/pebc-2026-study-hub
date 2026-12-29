@@ -1006,7 +1006,7 @@
                   ${wrongEntries.length ? `
                     <div class="ar" style="margin-top:8px;padding-top:7px;border-top:1px dashed var(--line);font-size:12.3px;line-height:1.58">
                       <div style="font-weight:800;color:#fca5a5;margin-bottom:3px">❌ ليه الباقي غلط:</div>
-                      ${wrongEntries.map(([wk, wv]) => { const isAr = /[\u0600-\u06FF]/.test(String(wv||"")); return `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"};margin-bottom:3px"><b dir="ltr" style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(wv)}</div>`; }).join("")}
+                      ${wrongEntries.map(([wk, wv]) => { const parts = String(wv||"").split("\n").map(x=>x.trim()).filter(Boolean); if (parts.length > 1) { return `<div style="margin-bottom:6px"><div dir="ltr" style="text-align:left;color:var(--text)"><b style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(parts[0])}</div>${parts.slice(1).map(p => `<div dir="rtl" style="text-align:right;color:var(--muted);margin-top:1px">${esc(p)}</div>`).join("")}</div>`; } const isAr = /[\u0600-\u06FF]/.test(String(wv||"")); return `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"};margin-bottom:3px"><b dir="ltr" style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(wv)}</div>`; }).join("")}
                     </div>` : ""}
                   ${q.trap_ar ? `
                     <div class="ar" style="margin-top:8px;padding:7px 9px;border-radius:9px;background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.38);font-size:12.2px">
@@ -1360,10 +1360,10 @@
         <p>كل الأدوات القوية من التطبيق الأول متوصلة هنا بضغطة واحدة (أشكال الأدوية، التحاليل، ورقة آخر أسبوع، والامتحانات التجريبية).</p>
       </div>
       <div class="tools-grid">
-        <a class="tool-tile" href="../phase12b_nc11_pharmaceutics.html"><span class="ico">🧴</span><span class="ttl">أشكال الأدوية (NC-11)</span><span class="dsc">الأقراص، ER/SR/EC، الحقن، والتحويلات</span></a>
+        <button class="tool-tile" id="goNC11" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(56,189,248,0.45)"><span class="ico">🧴</span><span class="ttl">أشكال الأدوية (NC-11)</span><span class="dsc">مُدمَج هنا · الأقراص، ER/SR/EC، الحقن، والتحويلات</span></button>
         <button class="tool-tile" id="goLabsHub" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(20,184,166,0.45)"><span class="ico">🩺</span><span class="ttl">التحاليل SI والحاسبة (27 كارت)</span><span class="dsc">مُدمَج هنا · CrCl/Ca/Na/Phenytoin/INR</span></button>
-        <a class="tool-tile" href="../cheat_sheet.html"><span class="ico">⚡</span><span class="ttl">ورقة آخر أسبوع (100)</span><span class="dsc">الأرقام والفخاخ واستراتيجيات يوم الامتحان</span></a>
-        <a class="tool-tile" href="../big_pillars.html"><span class="ico">🏛️</span><span class="ttl">الأعمدة الكبرى</span><span class="dsc">ملخص العائلات والصور الكبيرة</span></a>
+        <button class="tool-tile" id="goCheatSheet" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(245,158,11,0.45)"><span class="ico">⚡</span><span class="ttl">ورقة آخر أسبوع (100)</span><span class="dsc">مُدمَجة هنا · الأرقام والفخاخ وتحديثات كندا 2026</span></button>
+        <button class="tool-tile" id="goBigPillars" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(167,139,250,0.45)"><span class="ico">🏛️</span><span class="ttl">الأعمدة الكبرى (12 + 24 + 28)</span><span class="dsc">مُدمَجة هنا · الدروس الكبرى والسيناريوهات والتحويلات</span></button>
         <button class="tool-tile" id="goMocksHub" style="cursor:pointer;font-family:inherit;text-align:right"><span class="ico">🏆</span><span class="ttl">الامتحانات التجريبية (644 حالة)</span><span class="dsc">مُدمَجة هنا: Mock 1/2/3، FIN-05، FIN-07</span></button>
         <button class="tool-tile" id="goMock90" style="cursor:pointer;font-family:inherit;text-align:right"><span class="ico">⏱️</span><span class="ttl">امتحان 2026 المصغر (90 سؤال)</span><span class="dsc">مُدمَج هنا · مؤقت 120 دقيقة للتدريب السريع</span></button>
       </div>
@@ -1435,12 +1435,134 @@
         if (pIdx !== null) { switchTab("topics"); openTopic(pIdx, code); }
       });
     });
+    const gnc11 = $("goNC11");
+    if (gnc11) gnc11.addEventListener("click", () => { switchTab("topics"); openTopic(12, "NC-11"); });
+    const gcs = $("goCheatSheet");
+    if (gcs) gcs.addEventListener("click", () => openCheatSheetView());
+    const gbp = $("goBigPillars");
+    if (gbp) gbp.addEventListener("click", () => openBigPillarsView());
     const glHub = $("goLabsHub");
     if (glHub) glHub.addEventListener("click", () => { labSub = "cards"; switchTab("labs"); });
     const gmHub = $("goMocksHub");
     if (gmHub) gmHub.addEventListener("click", () => { activeMockKey = null; switchTab("mocks"); });
     const gm90 = $("goMock90");
     if (gm90) gm90.addEventListener("click", () => { switchTab("mocks"); openMock("mock90"); });
+  }
+
+  let CS_DATA = null, csCat = "ALL", csQuery = "";
+  let BP_DATA = null, bpSub = "pillars", bpQuery = "", bpSwCat = "ALL";
+
+  async function openCheatSheetView() {
+    const view = $("view-families");
+    if (!CS_DATA) {
+      view.innerHTML = `<div class="empty">⏳ جاري تحميل ورقة آخر أسبوع (100)...</div>`;
+      try { CS_DATA = await fetch("./v2_cheatsheet.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+      catch (e) { view.innerHTML = `<div class="empty">⚠️ تعذر تحميل البيانات (${esc(e.message)}).</div>`; return; }
+    }
+    const q = csQuery.trim().toLowerCase();
+    const list = (CS_DATA.items || []).filter(it => {
+      if (csCat !== "ALL" && it[1] !== csCat) return false;
+      if (!q) return true;
+      return `${it[0]} ${it[1]} ${it[2]} ${it[3]} ${it[4]}`.toLowerCase().includes(q);
+    });
+    view.innerHTML = `
+      <button class="back-btn" id="csBack">→ رجوع للعائلات والأدوات</button>
+      <div class="hero" style="margin-bottom:10px">
+        <h1>⚡ ورقة آخر أسبوع (${(CS_DATA.items || []).length} نقطة ذهبية)</h1>
+        <p>الأرقام الحرجة، الفخاخ القاتلة، وتحديثات كندا 2026 — تعمل أوفلاين بالكامل داخل التطبيق.</p>
+      </div>
+      <div class="search-wrap" style="margin-bottom:10px">
+        <input id="csSearch" class="search-inp" type="search" placeholder="ابحث في الـ 100 نقطة (مثلاً: CrCl, INR, Ondexxya, CSR)..." value="${esc(csQuery)}">
+      </div>
+      <div class="filter-bar" style="margin-bottom:10px">
+        ${(CS_DATA.cats || [["ALL","الكل"]]).map(([k, lbl]) => `<button class="fbtn ${csCat === k ? "active" : ""}" data-cscat="${esc(k)}">${esc(lbl)}</button>`).join("")}
+      </div>
+      <div style="font-size:12px;color:var(--muted);margin-bottom:8px">المعروض: <b>${list.length}</b> من ${(CS_DATA.items||[]).length}</div>
+      <div class="rules-list">
+        ${list.map(it => `
+          <article class="rule-card">
+            <div class="rule-head">
+              <span class="badge-tier t1">${esc(it[0])}</span>
+              <span class="chip">${esc(it[1])}</span>
+            </div>
+            <div class="en" style="font-weight:800;margin-bottom:4px;direction:ltr;text-align:left">${esc(it[2])}</div>
+            <div class="en" style="font-size:13px;line-height:1.55;direction:ltr;text-align:left">${esc(it[3])}</div>
+            <div class="ar" style="margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);font-size:13px;line-height:1.6">${esc(it[4])}</div>
+          </article>`).join("") || `<div class="empty">لا توجد نتائج مطابقة.</div>`}
+      </div>`;
+    $("csBack").addEventListener("click", () => renderFamilies());
+    const si = $("csSearch");
+    si.addEventListener("input", (e) => { csQuery = e.target.value; const pos = si.selectionStart; openCheatSheetView(); const n = $("csSearch"); n.focus(); n.setSelectionRange(pos, pos); });
+    view.querySelectorAll("[data-cscat]").forEach(b => b.addEventListener("click", () => { csCat = b.dataset.cscat; openCheatSheetView(); }));
+  }
+
+  async function openBigPillarsView() {
+    const view = $("view-families");
+    if (!BP_DATA) {
+      view.innerHTML = `<div class="empty">⏳ جاري تحميل الأعمدة الكبرى...</div>`;
+      try { BP_DATA = await fetch("./v2_pillars.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+      catch (e) { view.innerHTML = `<div class="empty">⚠️ تعذر تحميل البيانات (${esc(e.message)}).</div>`; return; }
+    }
+    const q = bpQuery.trim().toLowerCase();
+    const swCats = ["ALL", ...new Set((BP_DATA.switches || []).map(s => s[0]))];
+    let body = "";
+    if (bpSub === "pillars") {
+      const list = (BP_DATA.pillars || []).filter(p => !q || `${p.id} ${p.title_en} ${p.title_ar} ${p.target_en} ${p.ar_summary}`.toLowerCase().includes(q));
+      body = `<div class="rules-list">${list.map(p => `
+        <details class="rule-card" style="cursor:pointer">
+          <summary style="list-style:none">
+            <div class="rule-head"><span class="badge-tier t1">${esc(p.id)}</span><span class="chip">${esc(p.guideline || "")}</span></div>
+            <div class="en" style="font-weight:800;direction:ltr;text-align:left">${esc(p.icon || "📘")} ${esc(p.title_en)}</div>
+            <div class="ar" style="font-size:13px;color:var(--accent-strong)">${esc(p.title_ar)}</div>
+          </summary>
+          <div style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)">
+            <div class="en" style="font-size:12.8px;margin-bottom:6px;direction:ltr;text-align:left"><b>Target:</b> ${esc(p.target_en || "")}</div>
+            ${(p.steps || []).map(st => `<div style="margin-bottom:6px;direction:ltr;text-align:left;font-size:12.6px"><b>${esc(st[0])}:</b> ${esc(st[1])}</div>`).join("")}
+            <div class="ar" style="margin-top:8px;padding:7px 9px;border-radius:9px;background:rgba(20,184,166,0.10);font-size:12.8px"><b>الخلاصة بالعربي:</b> ${esc(p.ar_summary || "")}</div>
+            ${(p.traps || []).length ? `<div style="margin-top:7px;padding:7px 9px;border-radius:9px;background:rgba(245,158,11,0.12);font-size:12.3px;direction:ltr;text-align:left"><b>⚠️ Exam Traps:</b><br>${p.traps.map(t => `• ${esc(t)}`).join("<br>")}</div>` : ""}
+          </div>
+        </details>`).join("") || `<div class="empty">لا توجد نتائج.</div>`}</div>`;
+    } else if (bpSub === "comorbid") {
+      const list = (BP_DATA.comorbid || []).filter(c => !q || c.join(" ").toLowerCase().includes(q));
+      body = `<div class="rules-list">${list.map(c => `
+        <article class="rule-card">
+          <div class="rule-head"><span class="chip">${esc(c[1])}</span><span class="badge-tier t1">${esc(c[2])}</span><span class="chip">${esc(c[3])}</span></div>
+          <div class="en" style="font-size:13px;font-weight:700;direction:ltr;text-align:left">✅ ${esc(c[4])}</div>
+          <div class="en" style="font-size:12.4px;color:#fca5a5;margin-top:3px;direction:ltr;text-align:left">${esc(c[5])}</div>
+          <div class="ar" style="margin-top:5px;font-size:12.8px">${esc(c[6])}</div>
+        </article>`).join("") || `<div class="empty">لا توجد نتائج.</div>`}</div>`;
+    } else {
+      const list = (BP_DATA.switches || []).filter(s => (bpSwCat === "ALL" || s[0] === bpSwCat) && (!q || s.join(" ").toLowerCase().includes(q)));
+      body = `
+        <div class="filter-bar" style="margin-bottom:8px">${swCats.map(k => `<button class="fbtn ${bpSwCat===k?"active":""}" data-bpsw="${esc(k)}">${k==="ALL"?"الكل":esc(k)}</button>`).join("")}</div>
+        <div class="rules-list">${list.map(s => `
+          <article class="rule-card">
+            <div class="rule-head"><span class="badge-tier t2">${esc(s[0])}</span></div>
+            <div class="en" style="font-weight:700;font-size:13px;direction:ltr;text-align:left">${esc(s[1])}</div>
+            <div class="en" style="font-size:12.6px;color:var(--accent-strong);margin-top:3px;direction:ltr;text-align:left">→ ${esc(s[2])}</div>
+            <div class="ar" style="margin-top:5px;font-size:12.8px">${esc(s[3])}</div>
+          </article>`).join("") || `<div class="empty">لا توجد نتائج.</div>`}</div>`;
+    }
+    view.innerHTML = `
+      <button class="back-btn" id="bpBack">→ رجوع للعائلات والأدوات</button>
+      <div class="hero" style="margin-bottom:10px">
+        <h1>🏛️ الأعمدة الكبرى (أوفلاين)</h1>
+        <p>12 درساً كبيراً · 24 سيناريو أمراض مشتركة · 28 تحويلة دوائية سريعة.</p>
+      </div>
+      <div class="filter-bar" style="margin-bottom:8px">
+        <button class="fbtn ${bpSub==="pillars"?"active":""}" data-bpsub="pillars">📘 12 درساً كبرى</button>
+        <button class="fbtn ${bpSub==="comorbid"?"active":""}" data-bpsub="comorbid">🩺 24 أمراض مشتركة</button>
+        <button class="fbtn ${bpSub==="switches"?"active":""}" data-bpsub="switches">🔄 28 تحويلة دوائية</button>
+      </div>
+      <div class="search-wrap" style="margin-bottom:10px">
+        <input id="bpSearch" class="search-inp" type="search" placeholder="ابحث (مثلاً: pregnancy, HTN, cough, CKD)..." value="${esc(bpQuery)}">
+      </div>
+      ${body}`;
+    $("bpBack").addEventListener("click", () => renderFamilies());
+    view.querySelectorAll("[data-bpsub]").forEach(b => b.addEventListener("click", () => { bpSub = b.dataset.bpsub; openBigPillarsView(); }));
+    view.querySelectorAll("[data-bpsw]").forEach(b => b.addEventListener("click", () => { bpSwCat = b.dataset.bpsw; openBigPillarsView(); }));
+    const bi = $("bpSearch");
+    bi.addEventListener("input", (e) => { bpQuery = e.target.value; const pos = bi.selectionStart; openBigPillarsView(); const n = $("bpSearch"); n.focus(); n.setSelectionRange(pos, pos); });
   }
 
   // -------------------- TAB 4: GLOBAL SEARCH --------------------
@@ -2131,7 +2253,7 @@
               <div class="en" style="font-weight:700;margin:6px 0 8px">${esc(q.q)}</div>
               <div style="font-size:12.4px;margin-bottom:6px;direction:ltr;text-align:left"><b>✅ Answer ${esc(q.ans)}:</b> ${esc((q.opts||{})[q.ans]||"")}</div>
               <div class="ar" style="font-size:12.5px"><b>الصح ليه:</b> ${esc(q.why_ar)}</div>
-              ${wrongEntries.length ? `<div class="ar" style="margin-top:6px;font-size:12px;color:var(--muted)">${wrongEntries.map(([wk,wv])=>{ const isAr = /[\u0600-\u06FF]/.test(String(wv||"")); return `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"}"><b dir="ltr">${esc(wk)}.</b> ${esc(wv)}</div>`; }).join("")}</div>` : ""}
+              ${wrongEntries.length ? `<div class="ar" style="margin-top:6px;font-size:12px;color:var(--muted)">${wrongEntries.map(([wk,wv])=>{ const parts = String(wv||"").split("\n").map(x=>x.trim()).filter(Boolean); if (parts.length > 1) { return `<div style="margin-bottom:5px"><div dir="ltr" style="text-align:left;color:var(--text)"><b>${esc(wk)}.</b> ${esc(parts[0])}</div>${parts.slice(1).map(p => `<div dir="rtl" style="text-align:right;color:var(--muted)">${esc(p)}</div>`).join("")}</div>`; } const isAr = /[\u0600-\u06FF]/.test(String(wv||"")); return `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"}"><b dir="ltr">${esc(wk)}.</b> ${esc(wv)}</div>`; }).join("")}</div>` : ""}
               ${q.trap_ar ? `<div class="ar" style="margin-top:6px;padding:6px 8px;border-radius:8px;background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.35);font-size:12px"><b>⚠️ فخ الامتحان:</b> ${esc(q.trap_ar)}</div>` : ""}
             </article>`;
         }).join("") || `<div class="empty">🎉 ممتاز! مفيش أخطاء أو أسئلة مميزة حاليًا — كل إجاباتك صح!</div>`}
