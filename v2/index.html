@@ -1057,7 +1057,7 @@
       if (!q) return true;
       const hay = [
         f.cat, f.suffix, f.name, f.examples, f.signature || "",
-        f.en, f.ar, f.trap || "", f.canada || "",
+        f.en, f.ar, f.examQ || "", f.trap || "", f.canada || "",
         (f.keywords || []).join(" "), (f.topics || []).join(" ")
       ].join(" ").toLowerCase();
       return hay.includes(q);
@@ -1126,7 +1126,8 @@
             <h3 class="rule-title-en">${esc(f.name)}</h3>
             ${f.signature ? `<div style="direction:ltr;text-align:left;font-size:11.5px;font-weight:700;color:var(--accent-strong);background:rgba(20,184,166,0.09);border:1px solid rgba(20,184,166,0.28);border-radius:8px;padding:5px 8px;margin-bottom:6px">★ ${esc(f.signature)}</div>` : ""}
             <div class="en-box" style="margin-bottom:6px"><strong>Examples:</strong> ${esc(f.examples)}<br>${esc(f.en)}</div>
-            <div class="ar-box" style="margin-bottom:${(f.trap || f.canada) ? "6px" : "0"};line-height:1.7">${formatFamAr(f.ar)}</div>
+            <div class="ar-box" style="margin-bottom:${(f.examQ || f.trap || f.canada) ? "6px" : "0"};line-height:1.7">${formatFamAr(f.ar)}</div>
+            ${f.examQ ? `<div style="direction:ltr;text-align:left;font-size:12px;background:rgba(56,189,248,0.11);border:1px solid rgba(56,189,248,0.36);border-radius:8px;padding:7px 9px;margin-bottom:${(f.trap || f.canada) ? "6px" : "0"}"><strong>🎯 How PEBC Asks It:</strong> ${esc(f.examQ)}</div>` : ""}
             ${f.trap ? `<div style="direction:ltr;text-align:left;font-size:12px;background:rgba(245,158,11,0.11);border:1px solid rgba(245,158,11,0.35);border-radius:8px;padding:7px 9px;margin-bottom:${f.canada ? "6px" : "0"}"><strong>⚠️ PEBC Trap:</strong> ${esc(f.trap)}</div>` : ""}
             ${f.canada ? `<div style="direction:ltr;text-align:left;font-size:12px;background:rgba(239,68,68,0.09);border:1px solid rgba(239,68,68,0.32);border-radius:8px;padding:7px 9px"><strong>🇨🇦 Canada 2025–2026:</strong> ${esc(f.canada)}</div>` : ""}
           </article>`).join("") || `<div class="empty">لا توجد عائلات مطابقة.</div>`}
