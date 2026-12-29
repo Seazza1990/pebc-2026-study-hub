@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0">
+<title>PEBC 2026 — 107 Topics (V2)</title>
+<meta name="theme-color" content="#0f766e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PEBC 107">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<style>
+  :root {
+    --bg: #0b1220;
+    --bg2: #0f172a;
+    --card: #131f35;
+    --card2: #182742;
+    --line: rgba(148, 163, 184, 0.16);
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #14b8a6;
+    --accent-soft: rgba(20, 184, 166, 0.14);
+    --accent-strong: #2dd4bf;
+    --gold: #f59e0b;
+    --gold-soft: rgba(245, 158, 11, 0.14);
+    --red: #f43f5e;
+    --red-soft: rgba(244, 63, 94, 0.14);
+    --blue: #38bdf8;
+    --blue-soft: rgba(56, 189, 248, 0.14);
+    --green: #22c55e;
+    --green-soft: rgba(34, 197, 94, 0.14);
+    --purple: #a78bfa;
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bot: env(safe-area-inset-bottom, 0px);
+  }
+  body.light {
+    --bg: #f1f5f9;
+    --bg2: #ffffff;
+    --card: #ffffff;
+    --card2: #f8fafc;
+    --line: rgba(15, 23, 42, 0.11);
+    --text: #0f172a;
+    --muted: #475569;
+    --accent: #0f766e;
+    --accent-soft: rgba(15, 118, 110, 0.10);
+    --accent-strong: #0d9488;
+    --gold: #b45309;
+    --gold-soft: rgba(245, 158, 11, 0.14);
+    --red: #be123c;
+    --red-soft: rgba(244, 63, 94, 0.10);
+    --blue: #0369a1;
+    --blue-soft: rgba(56, 189, 248, 0.14);
+    --green: #15803d;
+    --green-soft: rgba(34, 197, 94, 0.12);
+    --shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "SF Pro Arabic", "Geeza Pro", Tahoma, sans-serif; min-height: 100dvh; }
+  button, input, select { font: inherit; color: inherit; }
+  a { color: var(--accent-strong); text-decoration: none; }
+
+  /* Top Header */
+  .topbar {
+    position: sticky; top: 0; z-index: 40;
+    background: color-mix(in srgb, var(--bg2) 92%, transparent);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+    padding: calc(10px + var(--safe-top)) 14px 10px;
+  }
+  .topbar-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; max-width: 960px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 9px; min-width: 0; }
+  .brand-badge {
+    width: 34px; height: 34px; border-radius: 10px;
+    background: linear-gradient(135deg, #0f766e, #14b8a6);
+    color: #fff; font-weight: 800; font-size: 13px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 2px 10px rgba(20, 184, 166, 0.35); flex-shrink: 0;
+  }
+  .brand-title { font-size: 15px; font-weight: 800; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .brand-sub { font-size: 11px; color: var(--muted); }
+  .top-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 5px;
+    padding: 5px 10px; border-radius: 999px;
+    font-size: 11px; font-weight: 700;
+    border: 1px solid var(--line); background: var(--card);
+  }
+  .pill.teal { background: var(--accent-soft); color: var(--accent-strong); border-color: rgba(20,184,166,0.35); }
+  .pill.gold { background: var(--gold-soft); color: var(--gold); border-color: rgba(245,158,11,0.35); }
+  .icon-btn {
+    width: 34px; height: 34px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--card);
+    display: inline-flex; align-items: center; justify-content: center;
+    cursor: pointer; font-size: 15px;
+  }
+
+  /* Main Content */
+  .main { max-width: 960px; margin: 0 auto; padding: 14px 12px calc(88px + var(--safe-bot)); }
+  .hidden { display: none !important; }
+
+  /* Hero Progress */
+  .hero {
+    background: linear-gradient(135deg, rgba(15, 118, 110, 0.22), rgba(19, 31, 53, 0.92));
+    border: 1px solid rgba(45, 212, 191, 0.28);
+    border-radius: 18px; padding: 14px 15px; margin-bottom: 14px;
+    box-shadow: var(--shadow);
+  }
+  body.light .hero { background: linear-gradient(135deg, rgba(15,118,110,0.10), #ffffff); }
+  .hero-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
+  .hero h1 { margin: 0 0 4px; font-size: 18px; }
+  .hero p { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+  .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px; }
+  @media (max-width: 480px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
+  .stat-box { background: color-mix(in srgb, var(--bg) 55%, transparent); border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; text-align: center; }
+  .stat-val { font-size: 17px; font-weight: 800; color: var(--accent-strong); }
+  .stat-lbl { font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+  .prog-bar { height: 7px; border-radius: 999px; background: rgba(148,163,184,0.18); overflow: hidden; margin-top: 12px; }
+  .prog-fill { height: 100%; background: linear-gradient(90deg, #0d9488, #2dd4bf); border-radius: 999px; transition: width 0.3s; }
+
+  /* Phase Accordion */
+  .phase-card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    margin-bottom: 10px; overflow: hidden; box-shadow: var(--shadow);
+  }
+  .phase-card.audited { border-color: rgba(20, 184, 166, 0.42); }
+  .phase-hdr {
+    width: 100%; border: 0; background: transparent; padding: 13px 14px;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    cursor: pointer; text-align: right;
+  }
+  .phase-hdr-main { min-width: 0; flex: 1; }
+  .phase-title-ar { font-size: 14.5px; font-weight: 800; display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .phase-title-en { font-size: 11.5px; color: var(--muted); direction: ltr; text-align: left; margin-top: 3px; }
+  .phase-meta { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+  .phase-body { border-top: 1px solid var(--line); padding: 10px; background: color-mix(in srgb, var(--bg) 35%, transparent); }
+
+  /* Topic Card */
+  .topic-btn {
+    width: 100%; border: 1px solid var(--line); background: var(--card);
+    border-radius: 13px; padding: 11px 12px; margin-bottom: 8px;
+    display: flex; flex-direction: column; gap: 6px;
+    text-align: right; cursor: pointer; transition: transform 0.1s, border-color 0.15s;
+  }
+  .topic-btn:last-child { margin-bottom: 0; }
+  .topic-btn:active { transform: scale(0.99); }
+  .topic-btn.audited { border-right: 4px solid var(--accent); }
+  .topic-btn.pending { opacity: 0.9; }
+  .topic-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .topic-code { font-size: 11.5px; font-weight: 800; color: var(--accent-strong); direction: ltr; unicode-bidi: isolate; }
+  .topic-title-en { font-size: 13px; font-weight: 700; direction: ltr; text-align: left; line-height: 1.38; color: var(--text); }
+  .topic-sum-ar { font-size: 11.5px; color: var(--muted); line-height: 1.45; }
+  .chip-row { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+  .chip {
+    font-size: 10.5px; font-weight: 700; padding: 2px 7px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--card2); color: var(--muted);
+    direction: ltr; unicode-bidi: isolate;
+  }
+  .chip.t1 { background: var(--red-soft); color: var(--red); border-color: rgba(244,63,94,0.3); }
+  .chip.t2 { background: var(--gold-soft); color: var(--gold); border-color: rgba(245,158,11,0.3); }
+  .chip.t3 { background: var(--blue-soft); color: var(--blue); border-color: rgba(56,189,248,0.3); }
+  .chip.ok { background: var(--green-soft); color: var(--green); border-color: rgba(34,197,94,0.3); }
+  .chip.teal { background: var(--accent-soft); color: var(--accent-strong); border-color: rgba(20,184,166,0.35); }
+
+  /* Filter Bar */
+  .filter-bar { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; }
+  .fbtn {
+    border: 1px solid var(--line); background: var(--card); color: var(--muted);
+    border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 700; cursor: pointer;
+  }
+  .fbtn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .search-input {
+    width: 100%; border: 1px solid var(--line); background: var(--card);
+    border-radius: 12px; padding: 10px 13px; font-size: 14px; outline: none; margin-bottom: 10px;
+  }
+  .search-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+
+  /* Rule Card */
+  .rule-card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 13px 14px; margin-bottom: 11px; box-shadow: var(--shadow);
+  }
+  .rule-card.learned { border-color: rgba(34, 197, 94, 0.48); }
+  .rule-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 8px; }
+  .rule-badges { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+  .rule-id { font-size: 11px; font-weight: 800; color: var(--accent-strong); direction: ltr; unicode-bidi: isolate; }
+  .rule-title-en { font-size: 14.5px; font-weight: 800; direction: ltr; text-align: left; line-height: 1.38; margin: 0 0 9px; color: var(--text); }
+  .en-box {
+    direction: ltr; text-align: left;
+    background: color-mix(in srgb, var(--bg) 52%, transparent);
+    border-left: 3px solid var(--blue); border-radius: 8px;
+    padding: 10px 11px; font-size: 13.5px; line-height: 1.58; margin-bottom: 8px;
+  }
+  .ar-box {
+    direction: rtl; text-align: right;
+    background: color-mix(in srgb, var(--bg) 42%, transparent);
+    border-right: 3px solid var(--accent); border-radius: 8px;
+    padding: 10px 11px; font-size: 14px; line-height: 1.68; margin-bottom: 8px;
+  }
+  .note-box {
+    border-radius: 10px; padding: 8px 10px; font-size: 12.2px; line-height: 1.52; margin-top: 7px;
+  }
+  .note-box.why { background: var(--blue-soft); border: 1px solid rgba(56,189,248,0.25); }
+  .note-box.exc { background: var(--red-soft); border: 1px solid rgba(244,63,94,0.28); }
+  .note-box .en-line { direction: ltr; text-align: left; margin-bottom: 4px; }
+  .note-box .ar-line { direction: rtl; text-align: right; }
+  .rule-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-top: 10px; padding-top: 9px; border-top: 1px solid var(--line); }
+  .act-btn {
+    border: 1px solid var(--line); background: var(--card2); border-radius: 10px;
+    padding: 6px 10px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 4px;
+  }
+  .act-btn.on { background: var(--green-soft); color: var(--green); border-color: rgba(34,197,94,0.45); }
+  .act-btn.star.on { background: var(--gold-soft); color: var(--gold); border-color: rgba(245,158,11,0.45); }
+  .audit-line { font-size: 10.5px; color: var(--muted); direction: ltr; text-align: left; margin-top: 6px; }
+  details.subs { margin-top: 8px; border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; background: color-mix(in srgb, var(--bg) 32%, transparent); }
+  details.subs summary { cursor: pointer; font-size: 12px; font-weight: 700; color: var(--accent-strong); }
+  .sub-item { padding: 7px 0; border-bottom: 1px dashed var(--line); }
+  .sub-item:last-child { border-bottom: 0; }
+  .sub-en { direction: ltr; text-align: left; font-size: 12.3px; line-height: 1.48; margin-bottom: 3px; }
+  .sub-ar { direction: rtl; text-align: right; font-size: 12.7px; line-height: 1.56; color: var(--muted); }
+
+  /* Navigation & Header inside Topic Reader */
+  .reader-nav { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+  .back-btn {
+    border: 1px solid var(--line); background: var(--card); border-radius: 11px;
+    padding: 8px 13px; font-size: 13px; font-weight: 700; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+
+  /* Quiz Cards (FIN-05) */
+  .opt-btn {
+    width: 100%; text-align: left; direction: ltr;
+    border: 1px solid var(--line); background: var(--card2);
+    border-radius: 11px; padding: 10px 12px; margin-bottom: 7px;
+    cursor: pointer; font-size: 13px; line-height: 1.45;
+    display: flex; gap: 8px; align-items: flex-start;
+  }
+  .opt-btn.correct { background: var(--green-soft); border-color: var(--green); color: var(--text); }
+  .opt-btn.wrong { background: var(--red-soft); border-color: var(--red); color: var(--text); }
+  .opt-key { font-weight: 800; color: var(--accent-strong); flex-shrink: 0; min-width: 18px; }
+
+  /* Study Tools Grid */
+  .tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; margin-bottom: 14px; }
+  @media (min-width: 640px) { .tools-grid { grid-template-columns: repeat(3, 1fr); } }
+  .tool-tile {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 12px; display: flex; flex-direction: column; gap: 4px;
+    color: var(--text); box-shadow: var(--shadow);
+  }
+  .tool-tile .ico { font-size: 20px; }
+  .tool-tile .ttl { font-size: 13px; font-weight: 800; }
+  .tool-tile .dsc { font-size: 11px; color: var(--muted); line-height: 1.38; }
+
+  /* Abbrevs Table */
+  .abbr-item { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-bottom: 7px; }
+  .abbr-code { font-size: 14px; font-weight: 800; color: var(--accent-strong); direction: ltr; unicode-bidi: isolate; }
+  .abbr-en { direction: ltr; text-align: left; font-size: 12.5px; margin-top: 2px; }
+  .abbr-ar { direction: rtl; text-align: right; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+
+  /* Bottom Tab Bar */
+  .tabbar {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+    background: color-mix(in srgb, var(--bg2) 94%, transparent);
+    backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    border-top: 1px solid var(--line);
+    padding: 6px 6px calc(6px + var(--safe-bot));
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px;
+  }
+  .tab {
+    border: 0; background: transparent; color: var(--muted);
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    padding: 5px 2px; border-radius: 11px; cursor: pointer; font-size: 10.5px; font-weight: 700;
+  }
+  .tab .ti { font-size: 18px; line-height: 1; }
+  .tab.active { color: var(--accent-strong); background: var(--accent-soft); }
+
+  /* Subtabs */
+  .subtabs { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-bottom: 12px; }
+  .subtab {
+    border: 1px solid var(--line); background: var(--card); color: var(--muted);
+    border-radius: 12px; padding: 9px 10px; font-size: 12.5px; font-weight: 800; cursor: pointer;
+  }
+  .subtab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+  .empty { text-align: center; padding: 30px 16px; color: var(--muted); font-size: 13.5px; }
+  .pager { display: flex; justify-content: center; align-items: center; gap: 10px; margin-top: 12px; }
+  .toast {
+    position: fixed; bottom: calc(78px + var(--safe-bot)); left: 50%; transform: translateX(-50%);
+    background: #0f766e; color: #fff; padding: 8px 16px; border-radius: 999px;
+    font-size: 12.5px; font-weight: 700; z-index: 90; box-shadow: var(--shadow);
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div class="brand">
+      <div class="brand-badge">107</div>
+      <div>
+        <div class="brand-title">PEBC 2026 — 107 Topics</div>
+        <div class="brand-sub" id="topSub">النسخة الجديدة المنظمة بالموضوع · جاري التحميل...</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span class="pill teal" id="auditPill">10/107</span>
+      <button class="icon-btn" id="themeBtn" title="تغيير المظهر">☀️</button>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+  <!-- TAB 1: 107 TOPICS -->
+  <section id="view-topics">
+    <div id="topics-home"></div>
+    <div id="topic-reader" class="hidden"></div>
+  </section>
+
+  <!-- TAB 2: CROSS-CUTTING HUB -->
+  <section id="view-cross" class="hidden">
+    <div class="subtabs">
+      <button class="subtab active" id="sub-cross-rules">🔗 القواعد المشتركة</button>
+      <button class="subtab" id="sub-cross-cases">🩺 44 حالة متعددة الأمراض (FIN-05)</button>
+    </div>
+    <div id="cross-rules-pane"></div>
+    <div id="cross-cases-pane" class="hidden"></div>
+  </section>
+
+  <!-- TAB 3: DRUG FAMILIES & TOOLS -->
+  <section id="view-families" class="hidden"></section>
+
+  <!-- TAB 4: GLOBAL SEARCH -->
+  <section id="view-search" class="hidden"></section>
+
+  <!-- TAB 5: ABBREVIATIONS -->
+  <section id="view-abbrevs" class="hidden"></section>
+</main>
+
+<nav class="tabbar" aria-label="التنقل الرئيسي">
+  <button class="tab active" data-tab="topics"><span class="ti">🗂️</span><span>107 موضوع</span></button>
+  <button class="tab" data-tab="cross"><span class="ti">🔗</span><span>المشتركة</span></button>
+  <button class="tab" data-tab="families"><span class="ti">💊</span><span>العائلات</span></button>
+  <button class="tab" data-tab="search"><span class="ti">🔍</span><span>بحث</span></button>
+  <button class="tab" data-tab="abbrevs"><span class="ti">🔤</span><span>الاختصارات</span></button>
+</nav>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="../pebc_tts.js" defer></script>
+<script>
+(() => {
+  const LS_KEY = "pebc2026_v2_state_v1";
+  const defaultState = { learned: {}, starred: {}, fin05: {}, theme: "dark", expandedPhases: { 0: true } };
+  let STATE = loadState();
+  if (STATE.theme === "light") document.body.classList.add("light");
+  updateThemeIcon();
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(LS_KEY);
+      if (!raw) return structuredClone(defaultState);
+      const p = JSON.parse(raw);
+      return {
+        learned: p.learned || {},
+        starred: p.starred || {},
+        fin05: p.fin05 || {},
+        theme: p.theme || "dark",
+        expandedPhases: p.expandedPhases || { 0: true }
+      };
+    } catch { return structuredClone(defaultState); }
+  }
+  function saveState() {
+    try { localStorage.setItem(LS_KEY, JSON.stringify(STATE)); } catch {}
+  }
+
+  let TOPICS_DATA = null;
+  let PHASE_CACHE = {}; // phaseIndex -> rules[]
+  let ALL_LOADED_RULES = [];
+  let CROSS_DATA = null;
+  let FAM_DATA = null;
+  let ABBREVS = null;
+  let FIN05 = null;
+
+  let activeTab = "topics";
+  let currentTopicCode = null;
+  let readerFilter = "ALL";
+  let crossTag = "ALL";
+  let crossPage = 0;
+  let fin05Page = 0;
+  let fin05Filter = "ALL";
+  let famCat = "ALL";
+  let famQuery = "";
+  let searchQuery = "";
+  let searchTier = "ALL";
+  let searchOnly = "ALL";
+  let abbrQuery = "";
+  let abbrPage = 0;
+
+  const $ = (id) => document.getElementById(id);
+
+  function esc(s) {
+    return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+  function fmt(s) {
+    // Safe HTML-escaped bold **text** renderer
+    return esc(s).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  }
+  function toast(msg) {
+    const el = $("toast");
+    el.textContent = msg;
+    el.classList.remove("hidden");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => el.classList.add("hidden"), 2000);
+  }
+  function updateThemeIcon() {
+    $("themeBtn").textContent = document.body.classList.contains("light") ? "🌙" : "☀️";
+  }
+
+  function speakEnglish(text) {
+    const clean = String(text || "").replace(/\*\*/g, "").replace(/[®™]/g, "");
+    try {
+      if (window.PEBC_TTS && typeof window.PEBC_TTS.speak === "function") {
+        window.PEBC_TTS.speak(clean);
+        return;
+      }
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(clean);
+        u.lang = "en-CA";
+        const voices = window.speechSynthesis.getVoices() || [];
+        const pick = voices.find(v => /en[-_]CA/i.test(v.lang)) || voices.find(v => /en[-_](GB|US|AU)/i.test(v.lang));
+        if (pick) u.voice = pick;
+        u.rate = 0.96;
+        window.speechSynthesis.speak(u);
+      } else {
+        toast("الصوت غير مدعوم على هذا المتصفح");
+      }
+    } catch { toast("تعذر تشغيل الصوت"); }
+  }
+
+  async function init() {
+    try {
+      const [topics, p0, cross, fam, abbrevs] = await Promise.all([
+        fetch("./v2_topics.json").then(r => r.json()),
+        fetch("./v2_phase0.json").then(r => r.json()),
+        fetch("./v2_cross.json").then(r => r.json()),
+        fetch("./v2_families.json").then(r => r.json()),
+        fetch("./v2_abbrevs.json").then(r => r.json()),
+      ]);
+      TOPICS_DATA = topics;
+      PHASE_CACHE[0] = p0.rules || [];
+      ALL_LOADED_RULES = [...PHASE_CACHE[0]];
+      CROSS_DATA = cross;
+      FAM_DATA = fam;
+      ABBREVS = abbrevs;
+
+      updateHeader();
+      renderTopicsHome();
+    } catch (e) {
+      $("topics-home").innerHTML = `<div class="empty">⚠️ تعذر تحميل بيانات التطبيق. تأكد من الاتصال بالإنترنت ثم أعد المحاولة.<br><small>${esc(e.message)}</small></div>`;
+    }
+  }
+
+  function updateHeader() {
+    if (!TOPICS_DATA) return;
+    const learnedCount = ALL_LOADED_RULES.filter(r => STATE.learned[r.id]).length;
+    $("auditPill").textContent = `${TOPICS_DATA.auditedTopics}/${TOPICS_DATA.totalTopics}`;
+    $("topSub").textContent = `تم اعتماد ${TOPICS_DATA.auditedTopics} موضوع · ${ALL_LOADED_RULES.length} قاعدة · حفظت ${learnedCount}`;
+  }
+
+  function ruleCardHTML(r, opts = {}) {
+    const isL = !!STATE.learned[r.id];
+    const isS = !!STATE.starred[r.id];
+    const tierCls = r.tier === "T1" ? "t1" : (r.tier === "T2" ? "t2" : "t3");
+    const tags = (r.crossCutting || []).map(t => `<span class="chip">${esc(t)}</span>`).join("");
+    const subs = (r.subs || []);
+    const subsHTML = subs.length ? `
+      <details class="subs">
+        <summary>📌 تفاصيل فرعية (${subs.length})</summary>
+        ${subs.map(sp => `
+          <div class="sub-item">
+            <div class="sub-en">${fmt(sp[0])}</div>
+            <div class="sub-ar">${fmt(sp[1])}</div>
+          </div>`).join("")}
+      </details>` : "";
+
+    const whyHTML = (r.why_en || r.why_ar) ? `
+      <div class="note-box why">
+        ${r.why_en ? `<div class="en-line"><strong>Why:</strong> ${fmt(r.why_en)}</div>` : ""}
+        ${r.why_ar ? `<div class="ar-line"><strong>ليه مهمة:</strong> ${fmt(r.why_ar)}</div>` : ""}
+      </div>` : "";
+
+    const excHTML = (r.exc_en || r.exc_ar) ? `
+      <div class="note-box exc">
+        ${r.exc_en ? `<div class="en-line"><strong>Trap / Exception:</strong> ${fmt(r.exc_en)}</div>` : ""}
+        ${r.exc_ar ? `<div class="ar-line"><strong>فخ / استثناء:</strong> ${fmt(r.exc_ar)}</div>` : ""}
+      </div>` : "";
+
+    const topicChip = opts.showTopic ? `<span class="chip teal">${esc(r.primaryTopic)}</span>` : "";
+
+    return `
+      <article class="rule-card ${isL ? "learned" : ""}" data-rid="${esc(r.id)}">
+        <div class="rule-head">
+          <div class="rule-badges">
+            <span class="rule-id">${esc(r.id)}</span>
+            <span class="chip ${tierCls}">${esc(r.tier)}</span>
+            ${topicChip}
+            ${r.sourceBook ? `<span class="chip">${esc(r.sourceBook)}</span>` : ""}
+            ${r.verified2026 ? `<span class="chip ok">✓ CA 2026</span>` : ""}
+          </div>
+        </div>
+        <h3 class="rule-title-en">${fmt(r.title_en)}</h3>
+        <div class="en-box">${fmt(r.en)}</div>
+        <div class="ar-box">${fmt(r.ar)}</div>
+        ${whyHTML}
+        ${excHTML}
+        ${subsHTML}
+        ${tags ? `<div class="chip-row" style="margin-top:8px">${tags}</div>` : ""}
+        ${r.auditNote ? `<div class="audit-line">🔎 ${esc(r.auditNote)}</div>` : ""}
+        <div class="rule-actions">
+          <button class="act-btn ${isL ? "on" : ""}" data-act="learn" data-id="${esc(r.id)}">${isL ? "✅ تم الحفظ" : "⬜ علّم كمحفوظ"}</button>
+          <button class="act-btn star ${isS ? "on" : ""}" data-act="star" data-id="${esc(r.id)}">${isS ? "⭐ مميزة" : "☆ تمييز"}</button>
+          <button class="act-btn" data-act="speak" data-id="${esc(r.id)}">🔊 استمع (EN)</button>
+        </div>
+      </article>`;
+  }
+
+  function wireRuleActions(container) {
+    container.querySelectorAll("[data-act]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.id;
+        const act = btn.dataset.act;
+        if (act === "learn") {
+          if (STATE.learned[id]) delete STATE.learned[id]; else STATE.learned[id] = 1;
+          saveState(); updateHeader();
+          btn.classList.toggle("on", !!STATE.learned[id]);
+          btn.textContent = STATE.learned[id] ? "✅ تم الحفظ" : "⬜ علّم كمحفوظ";
+          const card = btn.closest(".rule-card");
+          if (card) card.classList.toggle("learned", !!STATE.learned[id]);
+        } else if (act === "star") {
+          if (STATE.starred[id]) delete STATE.starred[id]; else STATE.starred[id] = 1;
+          saveState();
+          btn.classList.toggle("on", !!STATE.starred[id]);
+          btn.textContent = STATE.starred[id] ? "⭐ مميزة" : "☆ تمييز";
+        } else if (act === "speak") {
+          const r = ALL_LOADED_RULES.find(x => x.id === id);
+          if (r) speakEnglish(`${r.title_en}. ${r.en}`);
+        }
+      });
+    });
+  }
+
+  // -------------------- TAB 1: 107 TOPICS --------------------
+  function renderTopicsHome() {
+    if (!TOPICS_DATA) return;
+    currentTopicCode = null;
+    $("topic-reader").classList.add("hidden");
+    $("topics-home").classList.remove("hidden");
+
+    const total = TOPICS_DATA.totalTopics;
+    const audited = TOPICS_DATA.auditedTopics;
+    const pct = Math.round((audited / total) * 100);
+    const learnedCount = ALL_LOADED_RULES.filter(r => STATE.learned[r.id]).length;
+    const starredCount = ALL_LOADED_RULES.filter(r => STATE.starred[r.id]).length;
+
+    let html = `
+      <div class="hero">
+        <div class="hero-top">
+          <div>
+            <h1>🗂️ نظام الـ 107 موضوع (النسخة المستقلة V2)</h1>
+            <p>مبني على التقسيمة الرسمية الكاملة (Phase 0 ← Phase 12) وبمراجعة طبية كندية 2026 واحدة بواحدة، والتطبيق القديم محفوظ زي ما هو كنسخة احتياطية.</p>
+          </div>
+          <a class="pill gold" href="../index.html">📦 فتح التطبيق القديم (v62)</a>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-box"><div class="stat-val">${audited}/${total}</div><div class="stat-lbl">مواضيع معتمدة</div></div>
+          <div class="stat-box"><div class="stat-val">${ALL_LOADED_RULES.length}</div><div class="stat-lbl">قاعدة منقولة الآن</div></div>
+          <div class="stat-box"><div class="stat-val">${learnedCount}</div><div class="stat-lbl">حفظتها</div></div>
+          <div class="stat-box"><div class="stat-val">${starredCount}</div><div class="stat-lbl">مميزة بنجمة</div></div>
+        </div>
+        <div class="prog-bar"><div class="prog-fill" style="width:${Math.max(4, pct)}%"></div></div>
+      </div>`;
+
+    for (const p of TOPICS_DATA.phases) {
+      const open = !!STATE.expandedPhases[p.index];
+      const isAud = p.auditedCount > 0;
+      const badge = isAud
+        ? `<span class="chip ok">✅ ${p.auditedCount}/${p.topicCount} · ${p.ruleCount} قاعدة</span>`
+        : `<span class="chip">⏳ 0/${p.topicCount} قادم</span>`;
+
+      html += `
+        <div class="phase-card ${isAud ? "audited" : ""}">
+          <button class="phase-hdr" data-pidx="${p.index}">
+            <div class="phase-hdr-main">
+              <div class="phase-title-ar">
+                <span>${esc(p.titleAr)}</span>
+                ${badge}
+              </div>
+              <div class="phase-title-en">${esc(p.titleEn)}</div>
+            </div>
+            <div class="phase-meta"><span style="font-size:16px">${open ? "▾" : "◂"}</span></div>
+          </button>
+          <div class="phase-body ${open ? "" : "hidden"}" id="pbody-${p.index}">
+            ${p.topics.map(t => {
+              const tRules = t.audited ? (PHASE_CACHE[p.index] || []).filter(r => r.primaryTopic === t.code) : [];
+              const tDone = tRules.filter(r => STATE.learned[r.id]).length;
+              return `
+                <button class="topic-btn ${t.audited ? "audited" : "pending"}" data-pidx="${p.index}" data-tcode="${esc(t.code)}">
+                  <div class="topic-top">
+                    <span class="topic-code">#${t.num} · ${esc(t.code)}</span>
+                    ${t.audited
+                      ? `<span class="chip ok">✅ معتمد · ${tDone}/${t.ruleCount}</span>`
+                      : `<span class="chip">⏳ قادم</span>`}
+                  </div>
+                  <div class="topic-title-en">${esc(t.title)}</div>
+                  <div class="topic-sum-ar">${esc(t.summaryAr)}</div>
+                  ${t.audited ? `
+                    <div class="chip-row">
+                      <span class="chip t1">T1: ${t.t1}</span>
+                      <span class="chip t2">T2: ${t.t2}</span>
+                      ${t.t3 ? `<span class="chip t3">T3: ${t.t3}</span>` : ""}
+                      <span class="chip teal">🔗 ${t.crossCount} مشتركة</span>
+                    </div>` : ""}
+                </button>`;
+            }).join("")}
+          </div>
+        </div>`;
+    }
+
+    $("topics-home").innerHTML = html;
+
+    $("topics-home").querySelectorAll(".phase-hdr").forEach(b => {
+      b.addEventListener("click", () => {
+        const pi = Number(b.dataset.pidx);
+        STATE.expandedPhases[pi] = !STATE.expandedPhases[pi];
+        saveState();
+        renderTopicsHome();
+      });
+    });
+    $("topics-home").querySelectorAll(".topic-btn").forEach(b => {
+      b.addEventListener("click", () => {
+        openTopic(Number(b.dataset.pidx), b.dataset.tcode);
+      });
+    });
+  }
+
+  function openTopic(phaseIdx, topicCode) {
+    const phase = TOPICS_DATA.phases.find(p => p.index === phaseIdx);
+    const topic = phase?.topics.find(t => t.code === topicCode);
+    if (!topic) return;
+
+    currentTopicCode = topicCode;
+    readerFilter = "ALL";
+    $("topics-home").classList.add("hidden");
+    const box = $("topic-reader");
+    box.classList.remove("hidden");
+    window.scrollTo({ top: 0, behavior: "instant" });
+
+    if (!topic.audited) {
+      box.innerHTML = `
+        <div class="reader-nav">
+          <button class="back-btn" id="backTopics">← رجوع للـ 107 موضوع</button>
+        </div>
+        <div class="hero">
+          <span class="chip">#${topic.num} · ${esc(topic.code)}</span>
+          <h1 style="direction:ltr;text-align:left;margin-top:8px">${esc(topic.title)}</h1>
+          <p style="margin-top:8px">الموضوع ده في <strong>${esc(phase.titleAr)}</strong> ولسه في خطة النقل والمراجعة الطبية الكندية الهادئة (دفعة وراء دفعة بدون استعجال).<br>لو عايز تذاكر تحديثاته دلوقتي، تقدر تفتح صفحته في التطبيق الأول مباشرة:</p>
+          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="fbtn active" href="${esc(topic.app1Link)}">📘 افتح ${esc(phase.code)} في التطبيق الأول</a>
+            <a class="fbtn" href="../deep_explorer.html">🔎 مستكشف الـ 2,263 قاعدة</a>
+          </div>
+        </div>`;
+      $("backTopics").addEventListener("click", renderTopicsHome);
+      return;
+    }
+
+    renderTopicReader(phase, topic);
+  }
+
+  function renderTopicReader(phase, topic) {
+    const box = $("topic-reader");
+    const rules = (PHASE_CACHE[phase.index] || []).filter(r => r.primaryTopic === topic.code);
+    const filtered = rules.filter(r => {
+      if (readerFilter === "T1" || readerFilter === "T2" || readerFilter === "T3") return r.tier === readerFilter;
+      if (readerFilter === "TODO") return !STATE.learned[r.id];
+      if (readerFilter === "STAR") return !!STATE.starred[r.id];
+      return true;
+    });
+    const done = rules.filter(r => STATE.learned[r.id]).length;
+    const auditedTopics = phase.topics.filter(t => t.audited);
+    const curPos = auditedTopics.findIndex(t => t.code === topic.code);
+    const prevT = curPos > 0 ? auditedTopics[curPos - 1] : null;
+    const nextT = curPos >= 0 && curPos < auditedTopics.length - 1 ? auditedTopics[curPos + 1] : null;
+
+    box.innerHTML = `
+      <div class="reader-nav">
+        <button class="back-btn" id="backTopics">← رجوع للـ 107 موضوع</button>
+        <div style="display:flex;gap:6px">
+          ${prevT ? `<button class="back-btn" id="prevTopic">‹ ${esc(prevT.code)}</button>` : ""}
+          ${nextT ? `<button class="back-btn" id="nextTopic">${esc(nextT.code)} ›</button>` : ""}
+        </div>
+      </div>
+      <div class="hero">
+        <div class="chip-row" style="margin-bottom:7px">
+          <span class="chip teal">#${topic.num} · ${esc(topic.code)}</span>
+          <span class="chip ok">✅ معتمد كندي 2026</span>
+          <span class="chip">${done}/${rules.length} محفوظة</span>
+        </div>
+        <h1 style="direction:ltr;text-align:left">${esc(topic.title)}</h1>
+        <p>${esc(topic.summaryAr)}</p>
+        <div class="prog-bar"><div class="prog-fill" style="width:${rules.length ? Math.round((done/rules.length)*100) : 0}%"></div></div>
+      </div>
+      <div class="filter-bar">
+        ${[["ALL", `الكل (${rules.length})`], ["T1", `T1 (${topic.t1})`], ["T2", `T2 (${topic.t2})`], ...(topic.t3 ? [["T3", `T3 (${topic.t3})`]] : []), ["TODO", "غير محفوظة"], ["STAR", "مميزة"]].map(([k, lbl]) =>
+          `<button class="fbtn ${readerFilter === k ? "active" : ""}" data-rf="${k}">${lbl}</button>`
+        ).join("")}
+      </div>
+      <div id="readerRules">${filtered.length ? filtered.map(r => ruleCardHTML(r)).join("") : `<div class="empty">مفيش قواعد مطابقة للفلتر ده.</div>`}</div>`;
+
+    $("backTopics").addEventListener("click", renderTopicsHome);
+    if (prevT) $("prevTopic").addEventListener("click", () => openTopic(phase.index, prevT.code));
+    if (nextT) $("nextTopic").addEventListener("click", () => openTopic(phase.index, nextT.code));
+    box.querySelectorAll("[data-rf]").forEach(b => {
+      b.addEventListener("click", () => { readerFilter = b.dataset.rf; renderTopicReader(phase, topic); });
+    });
+    wireRuleActions($("readerRules"));
+  }
+
+  // -------------------- TAB 2: CROSS-CUTTING HUB --------------------
+  $("sub-cross-rules").addEventListener("click", () => {
+    $("sub-cross-rules").classList.add("active");
+    $("sub-cross-cases").classList.remove("active");
+    $("cross-rules-pane").classList.remove("hidden");
+    $("cross-cases-pane").classList.add("hidden");
+    renderCrossRules();
+  });
+  $("sub-cross-cases").addEventListener("click", async () => {
+    $("sub-cross-cases").classList.add("active");
+    $("sub-cross-rules").classList.remove("active");
+    $("cross-cases-pane").classList.remove("hidden");
+    $("cross-rules-pane").classList.add("hidden");
+    await ensureFin05();
+    renderFin05();
+  });
+
+  function renderCrossRules() {
+    if (!CROSS_DATA) return;
+    const ruleMap = Object.fromEntries(ALL_LOADED_RULES.map(r => [r.id, r]));
+    const items = CROSS_DATA.items.filter(it => crossTag === "ALL" || it.tags.includes(crossTag));
+    const perPage = 12;
+    const pages = Math.max(1, Math.ceil(items.length / perPage));
+    if (crossPage >= pages) crossPage = 0;
+    const slice = items.slice(crossPage * perPage, (crossPage + 1) * perPage);
+
+    const tagButtons = [["ALL", `الكل (${CROSS_DATA.totalCrossRules})`], ...Object.entries(CROSS_DATA.tagCounts)]
+      .map(([k, v]) => `<button class="fbtn ${crossTag === k ? "active" : ""}" data-ctag="${esc(k)}">${typeof v === "string" ? v : `${esc(k)} (${v})`}</button>`)
+      .join("");
+
+    $("cross-rules-pane").innerHTML = `
+      <div class="hero">
+        <h1>🔗 القواعد المشتركة بين أكتر من جهاز</h1>
+        <p>أي قاعدة بتمس أكتر من نظام طبي (مثل الكلى + القلب + الحمل + CYP) متجمعة هنا تلقائي عشان ترجع لها بسهولة قبل الامتحان.</p>
+      </div>
+      <div class="filter-bar">${tagButtons}</div>
+      <div id="crossList">${slice.map(it => ruleMap[it.id] ? ruleCardHTML(ruleMap[it.id], { showTopic: true }) : "").join("")}</div>
+      <div class="pager">
+        <button class="back-btn" id="cPrev" ${crossPage===0 ? "disabled" : ""}>السابق</button>
+        <span class="chip">${crossPage+1} / ${pages}</span>
+        <button class="back-btn" id="cNext" ${crossPage>=pages-1 ? "disabled" : ""}>التالي</button>
+      </div>`;
+
+    $("cross-rules-pane").querySelectorAll("[data-ctag]").forEach(b => {
+      b.addEventListener("click", () => { crossTag = b.dataset.ctag; crossPage = 0; renderCrossRules(); });
+    });
+    $("cPrev").addEventListener("click", () => { if (crossPage > 0) { crossPage--; renderCrossRules(); window.scrollTo(0,0); }});
+    $("cNext").addEventListener("click", () => { if (crossPage < pages-1) { crossPage++; renderCrossRules(); window.scrollTo(0,0); }});
+    wireRuleActions($("crossList"));
+  }
+
+  async function ensureFin05() {
+    if (FIN05) return;
+    $("cross-cases-pane").innerHTML = `<div class="empty">⏳ جاري تحميل 44 حالة متعددة الأمراض (FIN-05)...</div>`;
+    try {
+      const data = await fetch("../phase13_fin_data.json").then(r => r.json());
+      FIN05 = data.fin05 || [];
+    } catch {
+      FIN05 = [];
+      $("cross-cases-pane").innerHTML = `<div class="empty">⚠️ تعذر تحميل حالات FIN-05. <a href="../phase13_fin_hub.html">افتح صفحة Phase 13 مباشرة</a></div>`;
+    }
+  }
+
+  function renderFin05() {
+    if (!FIN05 || !FIN05.length) return;
+    const answered = FIN05.filter(c => STATE.fin05[c.id]);
+    const right = answered.filter(c => STATE.fin05[c.id] === c.k).length;
+    const list = FIN05.filter(c => {
+      if (fin05Filter === "TODO") return !STATE.fin05[c.id];
+      if (fin05Filter === "WRONG") return STATE.fin05[c.id] && STATE.fin05[c.id] !== c.k;
+      return true;
+    });
+    const perPage = 6;
+    const pages = Math.max(1, Math.ceil(list.length / perPage));
+    if (fin05Page >= pages) fin05Page = 0;
+    const slice = list.slice(fin05Page * perPage, (fin05Page + 1) * perPage);
+
+    $("cross-cases-pane").innerHTML = `
+      <div class="hero">
+        <h1>🩺 44 حالة طويلة متعددة الأمراض (FIN-05)</h1>
+        <p>حلّها مباشرة هنا مع التصحيح الفوري والشرح بالعربي والإنجليزي وفخ الامتحان.</p>
+        <div class="chip-row" style="margin-top:8px">
+          <span class="chip teal">تم الحل: ${answered.length}/44</span>
+          <span class="chip ok">صحيح: ${right}</span>
+          <span class="chip t1">خطأ: ${answered.length - right}</span>
+        </div>
+      </div>
+      <div class="filter-bar">
+        ${[["ALL","الكل (44)"],["TODO","لسه ماحليتهاش"],["WRONG","الأخطاء"]].map(([k,l]) =>
+          `<button class="fbtn ${fin05Filter===k ? "active" : ""}" data-ff="${k}">${l}</button>`).join("")}
+      </div>
+      <div id="fin05List">
+        ${slice.map(c => {
+          const picked = STATE.fin05[c.id];
+          const done = !!picked;
+          const keys = ["A","B","C","D","E"];
+          return `
+            <article class="rule-card">
+              <div class="rule-badges" style="margin-bottom:6px">
+                <span class="rule-id">${esc(c.id)}</span>
+                ${done ? `<span class="chip ${picked===c.k ? "ok" : "t1"}">${picked===c.k ? "✓ إجابة صحيحة" : `✗ الصحيح ${c.k}`}</span>` : ""}
+              </div>
+              <h3 class="rule-title-en">${esc(c.t)}</h3>
+              <div class="en-box">${esc(c.s)}<div style="margin-top:7px;font-weight:800">${esc(c.q)}</div></div>
+              <div>
+                ${(c.o || []).map((opt, idx) => {
+                  const k = keys[idx];
+                  let cls = "";
+                  if (done) {
+                    if (k === c.k) cls = "correct";
+                    else if (k === picked && k !== c.k) cls = "wrong";
+                  }
+                  return `<button class="opt-btn ${cls}" data-cid="${esc(c.id)}" data-ok="${k}"><span class="opt-key">${k}.</span><span>${esc(opt)}</span></button>`;
+                }).join("")}
+              </div>
+              ${done ? `
+                <div class="note-box why">
+                  <div class="en-line"><strong>Rule:</strong> ${esc(c.r || "")}</div>
+                  <div class="ar-line"><strong>القاعدة:</strong> ${esc(c.ra || "")}</div>
+                </div>
+                <div class="note-box why" style="margin-top:6px">
+                  <div class="en-line"><strong>Why ${c.k}:</strong> ${esc(c.w || "")}</div>
+                  <div class="ar-line"><strong>ليه ${c.k}:</strong> ${esc(c.wa || "")}</div>
+                </div>
+                ${(c.tr || c.tra) ? `<div class="note-box exc">
+                  <div class="en-line"><strong>Trap:</strong> ${esc(c.tr || "")}</div>
+                  <div class="ar-line"><strong>الفخ:</strong> ${esc(c.tra || "")}</div>
+                </div>` : ""}
+                ${(c.nx || c.na) ? `<div class="note-box why" style="background:var(--accent-soft)">
+                  <div class="en-line"><strong>Next time:</strong> ${esc(c.nx || "")}</div>
+                  <div class="ar-line"><strong>المرة الجاية:</strong> ${esc(c.na || "")}</div>
+                </div>` : ""}
+              ` : ""}
+            </article>`;
+        }).join("")}
+      </div>
+      <div class="pager">
+        <button class="back-btn" id="fPrev" ${fin05Page===0 ? "disabled" : ""}>السابق</button>
+        <span class="chip">${fin05Page+1} / ${pages}</span>
+        <button class="back-btn" id="fNext" ${fin05Page>=pages-1 ? "disabled" : ""}>التالي</button>
+      </div>`;
+
+    $("cross-cases-pane").querySelectorAll("[data-ff]").forEach(b => {
+      b.addEventListener("click", () => { fin05Filter = b.dataset.ff; fin05Page = 0; renderFin05(); });
+    });
+    $("cross-cases-pane").querySelectorAll("[data-cid]").forEach(b => {
+      b.addEventListener("click", () => {
+        STATE.fin05[b.dataset.cid] = b.dataset.ok;
+        saveState();
+        renderFin05();
+      });
+    });
+    $("fPrev").addEventListener("click", () => { if (fin05Page > 0) { fin05Page--; renderFin05(); window.scrollTo(0,0); }});
+    $("fNext").addEventListener("click", () => { if (fin05Page < pages-1) { fin05Page++; renderFin05(); window.scrollTo(0,0); }});
+  }
+
+  // -------------------- TAB 3: FAMILIES & TOOLS --------------------
+  function renderFamilies() {
+    if (!FAM_DATA) return;
+    const fams = FAM_DATA.families;
+    const cats = ["ALL", ...new Set(fams.map(f => f.cat))];
+    const q = famQuery.trim().toLowerCase();
+    const list = fams.filter(f => {
+      if (famCat !== "ALL" && f.cat !== famCat) return false;
+      if (!q) return true;
+      return `${f.suffix} ${f.name} ${f.examples} ${f.en} ${f.ar}`.toLowerCase().includes(q);
+    });
+
+    $("view-families").innerHTML = `
+      <div class="hero">
+        <h1>🧰 أدوات المذاكرة السريعة</h1>
+        <p>كل الأدوات القوية من التطبيق الأول متوصلة هنا بضغطة واحدة (أشكال الأدوية، التحاليل، ورقة آخر أسبوع، والامتحانات التجريبية).</p>
+      </div>
+      <div class="tools-grid">
+        <a class="tool-tile" href="../phase12b_nc11_pharmaceutics.html"><span class="ico">🧴</span><span class="ttl">أشكال الأدوية (NC-11)</span><span class="dsc">الأقراص، ER/SR/EC، الحقن، والتحويلات</span></a>
+        <a class="tool-tile" href="../labs_combos.html"><span class="ico">🧪</span><span class="ttl">التحاليل SI والتداخلات</span><span class="dsc">أهم أرقام التحاليل الكندية والتجميعات</span></a>
+        <a class="tool-tile" href="../cheat_sheet.html"><span class="ico">⚡</span><span class="ttl">ورقة آخر أسبوع (100)</span><span class="dsc">الأرقام والفخاخ واستراتيجيات يوم الامتحان</span></a>
+        <a class="tool-tile" href="../big_pillars.html"><span class="ico">🏛️</span><span class="ttl">الأعمدة الكبرى</span><span class="dsc">ملخص العائلات والصور الكبيرة</span></a>
+        <a class="tool-tile" href="../phase13_fin_hub.html"><span class="ico">🏆</span><span class="ttl">Phase 13 (644 حالة)</span><span class="dsc">3 امتحانات كاملة + FIN-05 + FIN-07</span></a>
+        <a class="tool-tile" href="../mock_exam.html"><span class="ico">⏱️</span><span class="ttl">امتحان مصغر (90 سؤال)</span><span class="dsc">مؤقت 117 دقيقة للتدريب السريع</span></a>
+      </div>
+      <div class="hero" style="margin-bottom:10px">
+        <h1>💊 عائلات الأدوية ونهاياتها (${fams.length})</h1>
+        <p>ابحث بالنهاية (-pril, -statin) أو باسم الدواء أو الفئة.</p>
+      </div>
+      <input class="search-input" id="famSearch" type="search" placeholder="ابحث: pril, statin, metformin, anticoag..." value="${esc(famQuery)}">
+      <div class="filter-bar">
+        ${cats.map(c => `<button class="fbtn ${famCat===c ? "active" : ""}" data-fcat="${esc(c)}">${c==="ALL" ? "الكل" : esc(c)}</button>`).join("")}
+      </div>
+      <div>
+        ${list.map(f => `
+          <article class="rule-card">
+            <div class="rule-badges" style="margin-bottom:6px">
+              <span class="chip teal">${esc(f.cat)}</span>
+              <span class="chip t1">${esc(f.suffix)}</span>
+            </div>
+            <h3 class="rule-title-en">${esc(f.name)}</h3>
+            <div class="en-box" style="margin-bottom:6px"><strong>Examples:</strong> ${esc(f.examples)}<br>${esc(f.en)}</div>
+            <div class="ar-box" style="margin-bottom:0">${esc(f.ar)}</div>
+          </article>`).join("") || `<div class="empty">لا توجد عائلات مطابقة.</div>`}
+      </div>`;
+
+    const finp = $("famSearch");
+    finp.addEventListener("input", (e) => {
+      famQuery = e.target.value;
+      const pos = finp.selectionStart;
+      renderFamilies();
+      const nf = $("famSearch"); nf.focus(); nf.setSelectionRange(pos, pos);
+    });
+    $("view-families").querySelectorAll("[data-fcat]").forEach(b => {
+      b.addEventListener("click", () => { famCat = b.dataset.fcat; renderFamilies(); });
+    });
+  }
+
+  // -------------------- TAB 4: GLOBAL SEARCH --------------------
+  function renderSearch() {
+    const q = searchQuery.trim().toLowerCase();
+    const list = ALL_LOADED_RULES.filter(r => {
+      if (searchTier !== "ALL" && r.tier !== searchTier) return false;
+      if (searchOnly === "STAR" && !STATE.starred[r.id]) return false;
+      if (searchOnly === "TODO" && STATE.learned[r.id]) return false;
+      if (!q) return true;
+      return `${r.id} ${r.primaryTopic} ${r.title_en} ${r.en} ${r.ar} ${r.exc_en}`.toLowerCase().includes(q);
+    });
+
+    $("view-search").innerHTML = `
+      <div class="hero">
+        <h1>🔍 بحث سريع في القواعد المعتمدة</h1>
+        <p>يبحث حالياً في ${ALL_LOADED_RULES.length} قاعدة (المرحلة 0 مكتملة)، ومع كل مرحلة جديدة بيدخل محتواها هنا تلقائياً.</p>
+      </div>
+      <input class="search-input" id="globalQ" type="search" placeholder="ابحث: lithium, SGLT2, MME, CYP1A2, LASA..." value="${esc(searchQuery)}">
+      <div class="filter-bar">
+        ${[["ALL","الكل"],["T1","T1"],["T2","T2"],["T3","T3"]].map(([k,l]) =>
+          `<button class="fbtn ${searchTier===k ? "active" : ""}" data-st="${k}">${l}</button>`).join("")}
+        ${[["ALL","كل الحالات"],["TODO","غير محفوظة"],["STAR","مميزة ⭐"]].map(([k,l]) =>
+          `<button class="fbtn ${searchOnly===k ? "active" : ""}" data-so="${k}">${l}</button>`).join("")}
+      </div>
+      <div class="chip-row" style="margin-bottom:10px"><span class="chip teal">النتائج: ${list.length}</span></div>
+      <div id="searchResults">${list.slice(0, 35).map(r => ruleCardHTML(r, { showTopic: true })).join("") || `<div class="empty">لا توجد نتائج مطابقة.</div>`}</div>
+      ${list.length > 35 ? `<div class="empty">يتم عرض أول 35 نتيجة — اكتب كلمة أدق لتضييق البحث.</div>` : ""}`;
+
+    const inp = $("globalQ");
+    inp.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      const pos = inp.selectionStart;
+      renderSearch();
+      const n = $("globalQ"); n.focus(); n.setSelectionRange(pos, pos);
+    });
+    $("view-search").querySelectorAll("[data-st]").forEach(b => b.addEventListener("click", () => { searchTier = b.dataset.st; renderSearch(); }));
+    $("view-search").querySelectorAll("[data-so]").forEach(b => b.addEventListener("click", () => { searchOnly = b.dataset.so; renderSearch(); }));
+    wireRuleActions($("searchResults"));
+  }
+
+  // -------------------- TAB 5: ABBREVIATIONS --------------------
+  function renderAbbrevs() {
+    if (!ABBREVS) return;
+    const q = abbrQuery.trim().toLowerCase();
+    const list = q
+      ? ABBREVS.filter(a => `${a[0]} ${a[1]} ${a[2]}`.toLowerCase().includes(q))
+      : ABBREVS;
+    const perPage = 40;
+    const pages = Math.max(1, Math.ceil(list.length / perPage));
+    if (abbrPage >= pages) abbrPage = 0;
+    const slice = list.slice(abbrPage * perPage, (abbrPage + 1) * perPage);
+
+    $("view-abbrevs").innerHTML = `
+      <div class="hero">
+        <h1>🔤 قاموس الاختصارات الثنائي (${ABBREVS.length.toLocaleString()})</h1>
+        <p>كل الاختصارات الطبية والقانونية الكندية بالإنجليزي والمصري.</p>
+      </div>
+      <input class="search-input" id="abbrQ" type="search" placeholder="ابحث: CrCl, MME, CDSA, NNH, OABD..." value="${esc(abbrQuery)}">
+      <div class="chip-row" style="margin-bottom:8px"><span class="chip teal">المعروض: ${list.length}</span></div>
+      <div>
+        ${slice.map(a => `
+          <div class="abbr-item">
+            <div class="abbr-code">${esc(a[0])}</div>
+            <div class="abbr-en">${esc(a[1])}</div>
+            <div class="abbr-ar">${esc(a[2])}</div>
+          </div>`).join("") || `<div class="empty">لا يوجد اختصار مطابق.</div>`}
+      </div>
+      <div class="pager">
+        <button class="back-btn" id="aPrev" ${abbrPage===0 ? "disabled" : ""}>السابق</button>
+        <span class="chip">${abbrPage+1} / ${pages}</span>
+        <button class="back-btn" id="aNext" ${abbrPage>=pages-1 ? "disabled" : ""}>التالي</button>
+      </div>`;
+
+    const inp = $("abbrQ");
+    inp.addEventListener("input", (e) => {
+      abbrQuery = e.target.value; abbrPage = 0;
+      const pos = inp.selectionStart;
+      renderAbbrevs();
+      const n = $("abbrQ"); n.focus(); n.setSelectionRange(pos, pos);
+    });
+    $("aPrev").addEventListener("click", () => { if (abbrPage > 0) { abbrPage--; renderAbbrevs(); window.scrollTo(0,0); }});
+    $("aNext").addEventListener("click", () => { if (abbrPage < pages-1) { abbrPage++; renderAbbrevs(); window.scrollTo(0,0); }});
+  }
+
+  // -------------------- TAB SWITCHING --------------------
+  function switchTab(tab) {
+    activeTab = tab;
+    document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.tab === tab));
+    ["topics","cross","families","search","abbrevs"].forEach(k => {
+      $(`view-${k}`).classList.toggle("hidden", k !== tab);
+    });
+    if (tab === "topics" && !currentTopicCode) renderTopicsHome();
+    if (tab === "cross") {
+      if (!$("cross-cases-pane").classList.contains("hidden")) renderFin05();
+      else renderCrossRules();
+    }
+    if (tab === "families") renderFamilies();
+    if (tab === "search") renderSearch();
+    if (tab === "abbrevs") renderAbbrevs();
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  document.querySelectorAll(".tab").forEach(btn => {
+    btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+  });
+
+  $("themeBtn").addEventListener("click", () => {
+    document.body.classList.toggle("light");
+    STATE.theme = document.body.classList.contains("light") ? "light" : "dark";
+    saveState();
+    updateThemeIcon();
+  });
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {});
+    });
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
