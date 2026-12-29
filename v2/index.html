@@ -1108,9 +1108,9 @@
       </details>
       <div class="hero" style="margin-bottom:10px">
         <h1>💊 عائلات الأدوية وحزم الأمراض (${fams.length})</h1>
-        <p>محدّثة طبقًا للبروتوكول الكندي 2025–2026: ابحث بالنهاية (-pril, -statin)، اسم الدواء، أو المرض (gout, asthma, pregnancy, HIV).</p>
+        <p>محدّثة طبقًا للبروتوكول الكندي 2025–2026 · تغطي كل مواضيع المراحل 1–12 (${kitCount} حزمة مرضية وغير سريرية • ${fams.length} سؤال «🎯 How PEBC Asks It»).</p>
       </div>
-      <input class="search-input" id="famSearch" type="search" placeholder="ابحث: pril, metformin, Nilemdo, gout, pregnancy, vaccines..." value="${esc(famQuery)}">
+      <input class="search-input" id="famSearch" type="search" placeholder="ابحث: pril, CSR 2026, NNT, ADHD, cannabis, Nilemdo..." value="${esc(famQuery)}">
       <div class="filter-bar">
         ${cats.map(c => `<button class="fbtn ${famCat===c ? "active" : ""}" data-fcat="${esc(c)}">${esc(catLabel(c))}</button>`).join("")}
       </div>
