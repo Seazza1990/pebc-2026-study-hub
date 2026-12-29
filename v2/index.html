@@ -602,7 +602,7 @@
     const isL = !!STATE.learned[r.id];
     const isS = !!STATE.starred[r.id];
     const tierCls = r.tier === "T1" ? "t1" : (r.tier === "T2" ? "t2" : "t3");
-    const tags = (r.crossCutting || []).map(t => `<span class="chip">${esc(t)}</span>`).join("");
+    const tags = (Array.isArray(r.crossCutting) ? r.crossCutting : []).map(t => `<span class="chip">${esc(t)}</span>`).join("");
     const subs = (r.subs || []);
     const subsHTML = subs.length ? `
       <details class="subs">
