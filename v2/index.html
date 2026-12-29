@@ -755,7 +755,7 @@
       </div>
       <div class="phases-grid">${tilesHTML}</div>
       <div style="margin-top:14px;padding:11px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between">
-        <div style="font-size:12px;color:var(--muted)">💾 حفظ واسترجاع تقدمك (القواعد + النجوم + الامتحانات + الـ ${TOPICS_DATA.totalRecallQuestions||3170} سؤال ريكول)</div>
+        <div style="font-size:12px;color:var(--muted)">💾 حفظ واسترجاع تقدمك (القواعد + النجوم + الامتحانات + الـ ${TOPICS_DATA.totalRecallQuestions||3391} سؤال ريكول)</div>
         <div style="display:flex;gap:7px">
           <button class="fbtn" id="exportStateBtn" style="border-color:rgba(20,184,166,0.45);color:var(--accent-strong)">⬇️ تصدير ملف</button>
           <button class="fbtn" id="importStateBtn">⬆️ استيراد ملف</button>
@@ -2108,7 +2108,7 @@
       <div class="reader-nav"><button class="back-btn" id="grBack">→ كل الامتحانات</button></div>
       <div class="hero">
         <h1>📓 دفتر أخطائي ومميزاتي (${list.length} سؤال)</h1>
-        <p>مجمّعة تلقائيًا من كل مراحل الـ <b>${TOPICS_DATA.totalRecallQuestions||3170}</b> سؤال ريكول عشان تراجع نقط ضعفك قبل الامتحان مباشرة.</p>
+        <p>مجمّعة تلقائيًا من كل مراحل الـ <b>${TOPICS_DATA.totalRecallQuestions||3391}</b> سؤال ريكول عشان تراجع نقط ضعفك قبل الامتحان مباشرة.</p>
         <div class="stats-row">
           <span class="chip" style="border-color:rgba(239,68,68,0.5);color:#fca5a5">❌ أخطائي: ${wrongs.length}</span>
           <span class="chip" style="border-color:rgba(245,158,11,0.5);color:#fcd34d">⭐ مميزة: ${stars.length}</span>
@@ -2189,7 +2189,7 @@
             <span class="pt-code">RECALL LOG</span>
           </div>
           <div class="pt-title-ar">دفتر أخطائي ومميزاتي (كل المراحل)</div>
-          <div class="pt-title-en" style="direction:rtl;text-align:right">مراجعة كل أسئلة الريكول الخاطئة أو المميزة بنجمة من الـ ${(TOPICS_DATA&&TOPICS_DATA.totalRecallQuestions)||3170} سؤال</div>
+          <div class="pt-title-en" style="direction:rtl;text-align:right">مراجعة كل أسئلة الريكول الخاطئة أو المميزة بنجمة من الـ ${(TOPICS_DATA&&TOPICS_DATA.totalRecallQuestions)||3391} سؤال</div>
           <div class="pt-stats">
             <span class="chip teal">محلول: ${Object.keys(STATE.rq||{}).length}</span>
             <span class="chip">⭐ ${Object.keys(STATE.rqStar||{}).length}</span>
