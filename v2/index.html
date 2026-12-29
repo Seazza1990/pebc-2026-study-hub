@@ -755,7 +755,7 @@
       </div>
       <div class="phases-grid">${tilesHTML}</div>
       <div style="margin-top:14px;padding:11px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between">
-        <div style="font-size:12px;color:var(--muted)">💾 حفظ واسترجاع تقدمك (القواعد + النجوم + الامتحانات + الـ ${TOPICS_DATA.totalRecallQuestions||3113} سؤال ريكول)</div>
+        <div style="font-size:12px;color:var(--muted)">💾 حفظ واسترجاع تقدمك (القواعد + النجوم + الامتحانات + الـ ${TOPICS_DATA.totalRecallQuestions||3170} سؤال ريكول)</div>
         <div style="display:flex;gap:7px">
           <button class="fbtn" id="exportStateBtn" style="border-color:rgba(20,184,166,0.45);color:var(--accent-strong)">⬇️ تصدير ملف</button>
           <button class="fbtn" id="importStateBtn">⬆️ استيراد ملف</button>
@@ -2073,6 +2073,79 @@
     return (MOCKS_DATA && MOCKS_DATA[key]) || [];
   }
 
+  async function renderGlobalRecallReview() {
+    const box = $("view-mocks");
+    const ansStore = STATE.rq || (STATE.rq = {});
+    const starStore = STATE.rqStar || (STATE.rqStar = {});
+    const needIds = new Set([...Object.keys(ansStore), ...Object.keys(starStore)]);
+    if (!needIds.size) {
+      box.innerHTML = `
+        <div class="reader-nav"><button class="back-btn" id="grBack">→ كل الامتحانات</button></div>
+        <div class="empty">لسه محلّيتش أو ما ميّزتش أسئلة ريكول بعد! افتح أي موضوع داخل <b>107 موضوع</b> واضغط <b>🎯 أسئلة الريكول</b> لتبدأ، وهتتجمع أخطاؤك ومميزاتك هنا تلقائيًا!</div>`;
+      $("grBack").addEventListener("click", () => renderMocksHome());
+      return;
+    }
+    box.innerHTML = `<div class="empty">⏳ جاري تجميع أخطائك وأسئلتك المميزة من المراحل...</div>`;
+    const vq = encodeURIComponent((TOPICS_DATA && TOPICS_DATA.version) || Date.now());
+    const phases = (TOPICS_DATA.phases || []).filter(p => p.recallFile);
+    await Promise.all(phases.map(async p => {
+      if (!RQ_CACHE[p.index]) {
+        try {
+          const d = await fetch(`./${p.recallFile}?v=${vq}`).then(r => r.json());
+          RQ_CACHE[p.index] = d.questions || [];
+        } catch {}
+      }
+    }));
+    const all = phases.flatMap(p => RQ_CACHE[p.index] || []);
+    const wrongs = all.filter(q => ansStore[q.id] && ansStore[q.id] !== q.ans);
+    const stars = all.filter(q => starStore[q.id]);
+    const list = [];
+    const seen = new Set();
+    for (const q of [...wrongs, ...stars]) {
+      if (!seen.has(q.id)) { seen.add(q.id); list.push(q); }
+    }
+    box.innerHTML = `
+      <div class="reader-nav"><button class="back-btn" id="grBack">→ كل الامتحانات</button></div>
+      <div class="hero">
+        <h1>📓 دفتر أخطائي ومميزاتي (${list.length} سؤال)</h1>
+        <p>مجمّعة تلقائيًا من كل مراحل الـ <b>${TOPICS_DATA.totalRecallQuestions||3170}</b> سؤال ريكول عشان تراجع نقط ضعفك قبل الامتحان مباشرة.</p>
+        <div class="stats-row">
+          <span class="chip" style="border-color:rgba(239,68,68,0.5);color:#fca5a5">❌ أخطائي: ${wrongs.length}</span>
+          <span class="chip" style="border-color:rgba(245,158,11,0.5);color:#fcd34d">⭐ مميزة: ${stars.length}</span>
+        </div>
+      </div>
+      <div>
+        ${list.slice(0, 60).map(q => {
+          const picked = ansStore[q.id];
+          const isRight = picked && picked === q.ans;
+          const wrongEntries = Object.entries(q.wrong || {}).sort((a,b)=>a[0].localeCompare(b[0]));
+          return `
+            <article class="lab-card" style="border-color:${isRight ? "rgba(16,185,129,0.45)" : (picked ? "rgba(239,68,68,0.45)" : "rgba(245,158,11,0.45)")}">
+              <div class="lab-head">
+                <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center">
+                  <span class="chip teal" style="direction:ltr">${esc(q.id)}</span>
+                  <button class="chip" data-grtopic="${esc(q.topic)}" style="cursor:pointer;border:1px solid var(--line);background:rgba(255,255,255,0.06);color:var(--accent-strong);font-family:inherit;direction:ltr">${esc(q.topic)} ↗</button>
+                </div>
+                <span class="chip">${starStore[q.id] ? "⭐ مميزة" : "❌ خطأ"}</span>
+              </div>
+              <div class="en" style="font-weight:700;margin:6px 0 8px">${esc(q.q)}</div>
+              <div style="font-size:12.4px;margin-bottom:6px;direction:ltr;text-align:left"><b>✅ Answer ${esc(q.ans)}:</b> ${esc((q.opts||{})[q.ans]||"")}</div>
+              <div class="ar" style="font-size:12.5px"><b>الصح ليه:</b> ${esc(q.why_ar)}</div>
+              ${wrongEntries.length ? `<div class="ar" style="margin-top:6px;font-size:12px;color:var(--muted)">${wrongEntries.map(([wk,wv])=>`<div><b dir="ltr">${esc(wk)}.</b> ${esc(wv)}</div>`).join("")}</div>` : ""}
+              ${q.trap_ar ? `<div class="ar" style="margin-top:6px;padding:6px 8px;border-radius:8px;background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.35);font-size:12px"><b>⚠️ فخ الامتحان:</b> ${esc(q.trap_ar)}</div>` : ""}
+            </article>`;
+        }).join("") || `<div class="empty">🎉 ممتاز! مفيش أخطاء أو أسئلة مميزة حاليًا — كل إجاباتك صح!</div>`}
+      </div>`;
+    $("grBack").addEventListener("click", () => renderMocksHome());
+    box.querySelectorAll("[data-grtopic]").forEach(b => {
+      b.addEventListener("click", () => {
+        const code = b.dataset.grtopic;
+        const pIdx = findTopicPhase(code);
+        if (pIdx !== null) { switchTab("topics"); openTopic(pIdx, code); }
+      });
+    });
+  }
+
   async function renderMocksHome() {
     stopMockTimer();
     const box = $("view-mocks");
@@ -2110,6 +2183,18 @@
             <span class="chip">${Object.keys(STATE.labQuiz||{}).length}/30</span>
           </div>
         </button>
+        <button class="phase-tile audited" id="goGlobalWrongRq" style="border-color:rgba(245,158,11,0.5)">
+          <div class="pt-top">
+            <div class="pt-icon">📓</div>
+            <span class="pt-code">RECALL LOG</span>
+          </div>
+          <div class="pt-title-ar">دفتر أخطائي ومميزاتي (كل المراحل)</div>
+          <div class="pt-title-en" style="direction:rtl;text-align:right">مراجعة كل أسئلة الريكول الخاطئة أو المميزة بنجمة من الـ ${(TOPICS_DATA&&TOPICS_DATA.totalRecallQuestions)||3170} سؤال</div>
+          <div class="pt-stats">
+            <span class="chip teal">محلول: ${Object.keys(STATE.rq||{}).length}</span>
+            <span class="chip">⭐ ${Object.keys(STATE.rqStar||{}).length}</span>
+          </div>
+        </button>
         ${MOCK_META.map(m => {
           const items = m.key === "fin07" ? [] : getMockItems(m.key);
           const store = m.key === "fin07" ? {} : getMockStore(m.key);
@@ -2136,6 +2221,8 @@
 
     const glq = $("goLabQuizFromMocks");
     if (glq) glq.addEventListener("click", () => { labSub = "quiz"; switchTab("labs"); });
+    const gwr = $("goGlobalWrongRq");
+    if (gwr) gwr.addEventListener("click", () => renderGlobalRecallReview());
     box.querySelectorAll("[data-mkey]").forEach(btn => {
       btn.addEventListener("click", () => openMock(btn.dataset.mkey));
     });
