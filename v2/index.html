@@ -1027,16 +1027,47 @@
   }
 
   // -------------------- TAB 3: FAMILIES & TOOLS --------------------
+  function formatFamAr(ar) {
+    return String(ar || "").split("\n").map(line => {
+      const m = line.match(/^([^:]{2,22}):\s*(.*)$/);
+      if (m) return `<div><strong style="color:var(--accent-strong)">${esc(m[1])}:</strong> ${esc(m[2])}</div>`;
+      return `<div>${esc(line)}</div>`;
+    }).join("");
+  }
+
+  function findTopicPhase(code) {
+    if (!TOPICS_DATA || !TOPICS_DATA.phases) return null;
+    for (const ph of TOPICS_DATA.phases) {
+      if ((ph.topics || []).some(t => t.code === code)) return ph.index;
+    }
+    return null;
+  }
+
   function renderFamilies() {
     if (!FAM_DATA) return;
     const fams = FAM_DATA.families;
-    const cats = ["ALL", ...new Set(fams.map(f => f.cat))];
+    const catCounts = {};
+    fams.forEach(f => { catCounts[f.cat] = (catCounts[f.cat] || 0) + 1; });
+    const kitCount = fams.filter(f => f.suffix === "Disease Kit").length;
+    const cats = ["ALL", "KITS", ...Object.keys(catCounts)];
     const q = famQuery.trim().toLowerCase();
     const list = fams.filter(f => {
-      if (famCat !== "ALL" && f.cat !== famCat) return false;
+      if (famCat === "KITS" && f.suffix !== "Disease Kit") return false;
+      else if (famCat !== "ALL" && famCat !== "KITS" && f.cat !== famCat) return false;
       if (!q) return true;
-      return `${f.suffix} ${f.name} ${f.examples} ${f.en} ${f.ar}`.toLowerCase().includes(q);
+      const hay = [
+        f.cat, f.suffix, f.name, f.examples, f.signature || "",
+        f.en, f.ar, f.trap || "", f.canada || "",
+        (f.keywords || []).join(" "), (f.topics || []).join(" ")
+      ].join(" ").toLowerCase();
+      return hay.includes(q);
     });
+
+    const catLabel = (c) => {
+      if (c === "ALL") return `الكل (${fams.length})`;
+      if (c === "KITS") return `🩺 حزم الأمراض (${kitCount})`;
+      return `${c} (${catCounts[c] || 0})`;
+    };
 
     $("view-families").innerHTML = `
       <div class="hero">
@@ -1048,7 +1079,7 @@
         <a class="tool-tile" href="../labs_combos.html"><span class="ico">🧪</span><span class="ttl">التحاليل SI والتداخلات</span><span class="dsc">أهم أرقام التحاليل الكندية والتجميعات</span></a>
         <a class="tool-tile" href="../cheat_sheet.html"><span class="ico">⚡</span><span class="ttl">ورقة آخر أسبوع (100)</span><span class="dsc">الأرقام والفخاخ واستراتيجيات يوم الامتحان</span></a>
         <a class="tool-tile" href="../big_pillars.html"><span class="ico">🏛️</span><span class="ttl">الأعمدة الكبرى</span><span class="dsc">ملخص العائلات والصور الكبيرة</span></a>
-        <button class="tool-tile" id="goMocksHub" style="cursor:pointer;font-family:inherit;text-align:right"><span class="ico">🏆</span><span class="ttl">الامتحانات التجريبية (644 حالة)</span><span class="dsc">مُدمَجة هنا: Mock 1/2/3 + FIN-05 + FIN-07</span></button>
+        <button class="tool-tile" id="goMocksHub" style="cursor:pointer;font-family:inherit;text-align:right"><span class="ico">🏆</span><span class="ttl">الامتحانات التجريبية (644 حالة)</span><span class="dsc">مُدمَجة هنا: Mock 1/2/3، FIN-05، FIN-07</span></button>
         <button class="tool-tile" id="goMock90" style="cursor:pointer;font-family:inherit;text-align:right"><span class="ico">⏱️</span><span class="ttl">امتحان 2026 المصغر (90 سؤال)</span><span class="dsc">مُدمَج هنا · مؤقت 120 دقيقة للتدريب السريع</span></button>
       </div>
       <details class="subs" style="margin-bottom:14px;padding:10px 12px;border-color:rgba(20,184,166,0.38)">
@@ -1076,23 +1107,28 @@
         </div>
       </details>
       <div class="hero" style="margin-bottom:10px">
-        <h1>💊 عائلات الأدوية ونهاياتها (${fams.length})</h1>
-        <p>ابحث بالنهاية (-pril, -statin) أو باسم الدواء أو الفئة.</p>
+        <h1>💊 عائلات الأدوية وحزم الأمراض (${fams.length})</h1>
+        <p>محدّثة طبقًا للبروتوكول الكندي 2025–2026: ابحث بالنهاية (-pril, -statin)، اسم الدواء، أو المرض (gout, asthma, pregnancy, HIV).</p>
       </div>
-      <input class="search-input" id="famSearch" type="search" placeholder="ابحث: pril, statin, metformin, anticoag..." value="${esc(famQuery)}">
+      <input class="search-input" id="famSearch" type="search" placeholder="ابحث: pril, metformin, Nilemdo, gout, pregnancy, vaccines..." value="${esc(famQuery)}">
       <div class="filter-bar">
-        ${cats.map(c => `<button class="fbtn ${famCat===c ? "active" : ""}" data-fcat="${esc(c)}">${c==="ALL" ? "الكل" : esc(c)}</button>`).join("")}
+        ${cats.map(c => `<button class="fbtn ${famCat===c ? "active" : ""}" data-fcat="${esc(c)}">${esc(catLabel(c))}</button>`).join("")}
       </div>
+      <div style="font-size:12px;color:var(--muted);margin:2px 4px 10px">يعرض ${list.length} من ${fams.length} عائلة / حزمة مرضية</div>
       <div>
         ${list.map(f => `
           <article class="rule-card">
-            <div class="rule-badges" style="margin-bottom:6px">
+            <div class="rule-badges" style="margin-bottom:6px;flex-wrap:wrap">
               <span class="chip teal">${esc(f.cat)}</span>
               <span class="chip t1">${esc(f.suffix)}</span>
+              ${(f.topics || []).map(tc => `<button class="chip" data-fam-topic="${esc(tc)}" style="cursor:pointer;border:1px solid var(--line);background:rgba(20,184,166,0.12);color:var(--accent-strong);font-family:inherit">${esc(tc)} ↗</button>`).join("")}
             </div>
             <h3 class="rule-title-en">${esc(f.name)}</h3>
+            ${f.signature ? `<div style="direction:ltr;text-align:left;font-size:11.5px;font-weight:700;color:var(--accent-strong);background:rgba(20,184,166,0.09);border:1px solid rgba(20,184,166,0.28);border-radius:8px;padding:5px 8px;margin-bottom:6px">★ ${esc(f.signature)}</div>` : ""}
             <div class="en-box" style="margin-bottom:6px"><strong>Examples:</strong> ${esc(f.examples)}<br>${esc(f.en)}</div>
-            <div class="ar-box" style="margin-bottom:0">${esc(f.ar)}</div>
+            <div class="ar-box" style="margin-bottom:${(f.trap || f.canada) ? "6px" : "0"};line-height:1.7">${formatFamAr(f.ar)}</div>
+            ${f.trap ? `<div style="direction:ltr;text-align:left;font-size:12px;background:rgba(245,158,11,0.11);border:1px solid rgba(245,158,11,0.35);border-radius:8px;padding:7px 9px;margin-bottom:${f.canada ? "6px" : "0"}"><strong>⚠️ PEBC Trap:</strong> ${esc(f.trap)}</div>` : ""}
+            ${f.canada ? `<div style="direction:ltr;text-align:left;font-size:12px;background:rgba(239,68,68,0.09);border:1px solid rgba(239,68,68,0.32);border-radius:8px;padding:7px 9px"><strong>🇨🇦 Canada 2025–2026:</strong> ${esc(f.canada)}</div>` : ""}
           </article>`).join("") || `<div class="empty">لا توجد عائلات مطابقة.</div>`}
       </div>`;
 
@@ -1105,6 +1141,13 @@
     });
     $("view-families").querySelectorAll("[data-fcat]").forEach(b => {
       b.addEventListener("click", () => { famCat = b.dataset.fcat; renderFamilies(); });
+    });
+    $("view-families").querySelectorAll("[data-fam-topic]").forEach(b => {
+      b.addEventListener("click", () => {
+        const code = b.dataset.famTopic;
+        const pIdx = findTopicPhase(code);
+        if (pIdx !== null) { switchTab("topics"); openTopic(pIdx, code); }
+      });
     });
     const gmHub = $("goMocksHub");
     if (gmHub) gmHub.addEventListener("click", () => { activeMockKey = null; switchTab("mocks"); });
