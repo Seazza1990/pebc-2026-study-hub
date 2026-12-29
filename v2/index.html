@@ -753,11 +753,56 @@
         </div>
         <div class="prog-bar"><div class="prog-fill" style="width:${Math.max(4, pct)}%"></div></div>
       </div>
-      <div class="phases-grid">${tilesHTML}</div>`;
+      <div class="phases-grid">${tilesHTML}</div>
+      <div style="margin-top:14px;padding:11px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+        <div style="font-size:12px;color:var(--muted)">💾 حفظ واسترجاع تقدمك (القواعد + النجوم + الامتحانات + الـ ${TOPICS_DATA.totalRecallQuestions||3113} سؤال ريكول)</div>
+        <div style="display:flex;gap:7px">
+          <button class="fbtn" id="exportStateBtn" style="border-color:rgba(20,184,166,0.45);color:var(--accent-strong)">⬇️ تصدير ملف</button>
+          <button class="fbtn" id="importStateBtn">⬆️ استيراد ملف</button>
+          <input type="file" id="importStateFile" accept="application/json,.json" class="hidden">
+        </div>
+      </div>`;
 
     $("topics-home").querySelectorAll("[data-openphase]").forEach(b => {
       b.addEventListener("click", () => openPhaseDetail(Number(b.dataset.openphase)));
     });
+    const expBtn = $("exportStateBtn");
+    if (expBtn) expBtn.addEventListener("click", () => {
+      try {
+        const blob = new Blob([JSON.stringify({ app: "pebc2026-v2", exportedAt: new Date().toISOString(), state: STATE }, null, 2)], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url; a.download = `pebc2026-backup-${new Date().toISOString().slice(0,10)}.json`;
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        toast("تم تنزيل نسخة احتياطية لتقدمك ✓");
+      } catch { toast("تعذر تصدير النسخة الاحتياطية"); }
+    });
+    const impBtn = $("importStateBtn"), impInp = $("importStateFile");
+    if (impBtn && impInp) {
+      impBtn.addEventListener("click", () => impInp.click());
+      impInp.addEventListener("change", (ev) => {
+        const file = ev.target.files && ev.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(String(reader.result || "{}"));
+            const next = parsed.state || parsed;
+            if (typeof next !== "object" || !next) throw new Error("bad");
+            STATE = { ...structuredClone(defaultState), ...next };
+            if (STATE.theme === "light") document.body.classList.add("light");
+            else document.body.classList.remove("light");
+            updateThemeIcon();
+            saveState();
+            updateHeader();
+            renderTopicsHome();
+            toast("تم استرجاع تقدمك بنجاح ✓");
+          } catch { toast("ملف النسخة الاحتياطية غير صالح"); }
+        };
+        reader.readAsText(file);
+      });
+    }
   }
 
   function openPhaseDetail(phaseIdx) {

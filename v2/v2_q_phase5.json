@@ -2,8 +2,8 @@
   "phaseIndex": 5,
   "verifiedDate": "2026-12-28",
   "source": "Recall Bank v2 (Google Drive, updated Dec 16, 2026) — audited vs Canadian 2025–2026 guidelines",
-  "total": 198,
-  "flagged2026": 21,
+  "total": 211,
+  "flagged2026": 23,
   "questions": [
     {
       "id": "RQ-ID-206",
@@ -1926,6 +1926,150 @@
       "auditNote": ""
     },
     {
+      "id": "RQ-MA06-001",
+      "topic": "MA-06",
+      "q": "A 56-year-old man with no history of colorectal screening reports 2 weeks of painless bright red rectal bleeding, unintentional 5 kg weight loss, and alternating constipation/diarrhea. What is the MOST appropriate pharmacist recommendation?",
+      "opts": {
+        "A": "Recommend hydrocortisone 0.5% rectal ointment for 7 days and reassess",
+        "B": "Start oral psyllium plus sitz baths only",
+        "C": "Refer promptly to a physician/ED for evaluation (alarm features / rule out colorectal malignancy)",
+        "D": "Dispense topical lidocaine suppositories for 14 days",
+        "E": "Recommend topical phenylephrine gel and reassure"
+      },
+      "ans": "C",
+      "why_ar": "فقدان وزن غير مبرر مع تغير عادات الإخراج في سن >45–50 سنة مع نزيف شرجي = علامات إنذار خطيرة (alarm features)! لازم تحويل فوري للطبيب لاستبعاد سرطان القولون/المستقيم قبل أي علاج للبواسير.",
+      "wrong": {
+        "A": "الكورتيزون الموضعي يؤخر التشخيص ولا يعالج علامات الإنذار.",
+        "B": "الألياف والمغطس الدافئ لحالات بسيطة بدون أعراض خطيرة فقط.",
+        "D": "لا يُصرف مسكن موضعي 14 يومًا مع فقدان وزن وتغير إخراج.",
+        "E": "الـ phenylephrine لا يُعطي طمأنة في وجود علامات سرطان محتمل."
+      },
+      "trap_ar": "أوعى تعالج نزيف شرجي مع فقدان وزن أو تغير إخراج أو سن >45–50 كبواسير عادية — حوّل فورًا!",
+      "source": "CPS / Canadian Minor Ailments 2026",
+      "flag2026": false,
+      "auditNote": ""
+    },
+    {
+      "id": "RQ-MA06-002",
+      "topic": "MA-06",
+      "q": "A pregnant woman (30 weeks gestation) has mild, itchy internal hemorrhoids without fever, severe pain, or alarm symptoms. Which counselling and first-line approach is BEST?",
+      "opts": {
+        "A": "Oral ibuprofen 400 mg q6h PRN",
+        "B": "Increase dietary fibre (psyllium), fluids, avoid straining, sitz baths, and short-term topical hydrocortisone (≤7 days) if needed",
+        "C": "Topical hydrocortisone continuously for 6 weeks",
+        "D": "Oral mineral oil nightly throughout pregnancy",
+        "E": "High-dose topical phenylephrine suppositories indefinitely"
+      },
+      "ans": "B",
+      "why_ar": "خط العلاج الأول في بواسير الحمل: تعديل الإمساك (ألياف psyllium مع سوائل، تجنب الحزق)، مغطس ماء دافئ، ولو لزم الأمر هيدروكورتيزون موضعي قصير المدى ≤7 أيام (تأكد من طبيبها/الصيدلي).",
+      "wrong": {
+        "A": "ممنوع NSAIDs الجهازية في الحمل من ≥20 أسبوعًا (خطر على كلى الجنين وقلة السائل الأمنيوسي و≥28 أسبوعًا القناة الشريانية!).",
+        "C": "الستيرويد الموضعي أكثر من 7 أيام يسبب ترقق الجلد وضمور الغشاء المخاطي.",
+        "D": "زيت البارافين يقلل امتصاص الفيتامينات الذائبة في الدهون (A, D, E, K).",
+        "E": "الـ phenylephrine الموضعي لفترة طويلة قد يرفع الضغط ويقلل تدفق الدم ويهيج الموضع."
+      },
+      "trap_ar": "احذر NSAIDs في الحمل ≥20 أسبوعًا، وحد أقصى الستيرويد الموضعي الشرجي = 7 أيام فقط!",
+      "source": "CPS / Health Canada Pregnancy 2026",
+      "flag2026": true,
+      "auditNote": "Health Canada pregnancy warning: AVOID systemic NSAIDs from ≥20 weeks gestation (oligohydramnios/fetal renal) and CI ≥28–30 wk (ductus arteriosus)!"
+    },
+    {
+      "id": "RQ-MA06-003",
+      "topic": "MA-06",
+      "q": "A 38-year-old man presents with a sudden, severely painful, bluish tense lump at the anal margin that started 24 hours ago. Best next step?",
+      "opts": {
+        "A": "Start witch hazel pads and reassess in 2 weeks",
+        "B": "Give oral senna only and reassure",
+        "C": "Refer promptly to a physician/ED — likely acute thrombosed external hemorrhoid (<72 h excision window!)",
+        "D": "Apply hydrocortisone 2.5% for 4 weeks",
+        "E": "Use OTC benzocaine spray indefinitely"
+      },
+      "ans": "C",
+      "why_ar": "كتلة زرقاء مشدودة شديدة الألم على حافة الشرج خلال 24 ساعة = بواسير خارجية متجلطة حادة (thrombosed external hemorrhoid)! التحويل العاجل مهم لأن التدخل الجراحي البسيط (excision) يكون أفضل خلال أول 48–72 ساعة.",
+      "wrong": {
+        "A": "الانتظار أسبوعين يضيع نافذة التدخل السريع مع ألم شديد.",
+        "B": "الملينات وحدها لا تكفي لحالة حادة متجلطة مؤلمة.",
+        "D": "الكورتيزون 4 أسابيع خاطئ ويسبب ضمورًا وعدوى.",
+        "E": "البنزوكايين لا يُستخدم طويلًا وله خطر حساسية تلامسية وMetHb."
+      },
+      "trap_ar": "نافذة التدخل الجراحي للبواسير الخارجية المتجلطة = أول 72 ساعة!",
+      "source": "CPS / Patient Self-Care",
+      "flag2026": false,
+      "auditNote": ""
+    },
+    {
+      "id": "RQ-MA06-004",
+      "topic": "MA-06",
+      "q": "A 32-year-old woman has sharp, tearing pain during and after hard bowel movements with a small streak of bright red blood on the toilet paper, consistent with an acute anal fissure. After fibre, fluids, and sitz baths, which prescription topical option promotes healing?",
+      "opts": {
+        "A": "Topical diltiazem 2% (or nifedipine 0.2%) compounded ointment/cream",
+        "B": "Oral amoxicillin-clavulanate",
+        "C": "High-potency clobetasol ointment for 4 weeks",
+        "D": "Oral fluconazole 150 mg",
+        "E": "Topical permethrin 5% cream"
+      },
+      "ans": "A",
+      "why_ar": "الشرخ الشرجي الحاد يُعالج أولًا بالألياف والسوائل والمغطس الدافئ. الأدوية الموضعية الموصوفة لإرخاء العضلة العاصرة وتحسين تدفق الدم: diltiazem 2% أو nifedipine 0.2% موضعيًا (أقل صداعًا من nitroglycerin الموضعي!).",
+      "wrong": {
+        "B": "لا توجد عدوى بكتيرية تستدعي مضادًا حيويًا.",
+        "C": "الستيرويد القوي يمنع التئام الشرخ ويسبب ضمورًا.",
+        "D": "مضاد الفطريات ليس له دور في الشرخ الشرجي.",
+        "E": "الـ permethrin للجرب وليس للشرخ."
+      },
+      "trap_ar": "ألم حاد كالتمزق مع البراز = شرخ شرجي (anal fissure) وليس بواسير داخلية! diltiazem/nifedipine موضعي أقل صداعًا من NTG.",
+      "source": "CPS Canadian Guidelines",
+      "flag2026": false,
+      "auditNote": ""
+    },
+    {
+      "id": "RQ-MA06-005",
+      "topic": "MA-06",
+      "q": "A patient with hypertension, BPH, and mild hemorrhoids asks for an OTC product containing phenylephrine rectal ointment. Why should the pharmacist caution him?",
+      "opts": {
+        "A": "Phenylephrine causes severe hypoglycemia",
+        "B": "Systemic absorption of topical phenylephrine (alpha-agonist) can worsen hypertension, interact with MAOIs, and aggravate urinary retention in BPH",
+        "C": "Phenylephrine is contraindicated in all patients <65 years",
+        "D": "It causes irreversible ototoxicity",
+        "E": "It must be refrigerated at 2–8 °C"
+      },
+      "ans": "B",
+      "why_ar": "الـ phenylephrine قابض أوعية (alpha-1 agonist)؛ عند امتصاصه موضعيًا قد يرفع ضغط الدم، يتفاعل مع مثبطات MAOI، ويزيد احتباس البول في مرضى تضخم البروستاتا (BPH)!",
+      "wrong": {
+        "A": "لا يسبب هبوط سكر شديد.",
+        "C": "ليس ممنوعًا على كل من هم أقل من 65 سنة.",
+        "D": "لا يسبب سمية أذن.",
+        "E": "يُحفظ في درجة حرارة الغرفة."
+      },
+      "trap_ar": "انتبه لتأثير قابضات الأوعية الموضعية (phenylephrine) على الضغط والسكري والـ BPH والـ MAOIs!",
+      "source": "CPS / Patient Self-Care",
+      "flag2026": false,
+      "auditNote": ""
+    },
+    {
+      "id": "RQ-MA06-006",
+      "topic": "MA-06",
+      "q": "A patient has persistent perianal itching (pruritus ani) despite using scented wet wipes and aggressive soap washing after every bowel movement. Best initial counselling?",
+      "opts": {
+        "A": "Switch to stronger antibacterial soap and scrub vigorously",
+        "B": "Apply clobetasol 0.05% twice daily for 1 month",
+        "C": "Stop scented wipes/soap, gently clean with lukewarm water, pat dry, apply a plain zinc oxide barrier ointment, and screen for pinworms/fungus/diabetes if persistent",
+        "D": "Take oral metronidazole empirically",
+        "E": "Use daily laxative enemas"
+      },
+      "ans": "C",
+      "why_ar": "الحكة الشرجية غالبًا سببها تهيج من المناديل المعطرة والصابون والفرك! العلاج الأول: إيقاف المهيجات، غسل لطيف بماء فاتر مع تجفيف بالربت، دهان واقٍ بأكسيد الزنك، واستبعاد الديدان الدبوسية أو الفطريات أو السكري لو استمرت.",
+      "wrong": {
+        "A": "الصابون القوي والفرك يفاقمان التهيج والحكة.",
+        "B": "الستيرويد عالي القوة يسبب ضمور الجلد وقد يخفي عدوى فطرية.",
+        "D": "لا دور لميترونيدازول بدون تشخيص عدوى.",
+        "E": "الحقن الشرجية اليومية تزيد التهيج."
+      },
+      "trap_ar": "الخطوة الأولى في pruritus ani: وقف المناديل المعطرة والصابون مع واقي zinc oxide قبل أي ستيرويد!",
+      "source": "CPS / Patient Self-Care",
+      "flag2026": false,
+      "auditNote": ""
+    },
+    {
       "id": "RQ-DERM_EYE-003",
       "topic": "MA-07",
       "q": "Which drug can cause acneiform eruptions?",
@@ -3414,6 +3558,30 @@
       "auditNote": ""
     },
     {
+      "id": "RQ-ID-359",
+      "topic": "MA-11",
+      "q": "A child in an endemic area of Canada had a blacklegged tick removed 12 hours after it was noticed. When is single-dose doxycycline post-exposure prophylaxis recommended for Lyme disease?",
+      "opts": {
+        "A": "Only if a bull's-eye rash has already appeared",
+        "B": "Never; only treat after a positive serology",
+        "C": "Only for children older than 8 years",
+        "D": "For any tick bite, whatever the attachment time",
+        "E": "When the tick was attached for 24 hours or more (or engorged) and doxycycline can be started within 72 hours of removal"
+      },
+      "ans": "E",
+      "why_ar": "معايير الوقاية في كندا: قرادة blacklegged من منطقة endemic، متعلّقة ≥24 ساعة (أو منتفخة)، ونقدر نبدأ خلال 72 ساعة من الإزالة → doxycycline جرعة واحدة (200 mg بالغ، 4.4 mg/kg للطفل بحد أقصى 200 mg) لأي سن. القرادة اللي اتشالت بسرعة (<24 ساعة) خطر نقلها منخفض.",
+      "wrong": {
+        "A": "ظهور erythema migrans يعني عدوى محتاجة علاج كامل، مش وقاية.",
+        "B": "السيرولوجي بدري بيبقى سلبي، والوقاية بتتعمل من غير تحليل.",
+        "C": "جرعة doxycycline الواحدة/القصيرة مسموحة لأي سن (ما بتصبغش الأسنان).",
+        "D": "مش كل لدغة؛ الخطر بيعتمد على مدة التعلّق ونوع القرادة والمنطقة."
+      },
+      "trap_ar": "\"doxycycline ممنوع تحت 8 سنين\" (قديم للكورسات القصيرة).",
+      "source": "PHAC Lyme disease guidance; CPS position statement · Q&A Focus 2019 handwritten recall (paraphrased)",
+      "flag2026": true,
+      "auditNote": "Relocated from ID-02 to MA-11 (Ticks/Lyme PEP). Verified CPS/CATMAT Canada: single-dose doxycycline (4.4 mg/kg, max 200 mg) is acceptable <8 y!"
+    },
+    {
       "id": "RQ-DERM_EYE-009",
       "topic": "MA-12",
       "q": "Scabies in a patient with ragweed/chrysanthemum allergy. Choice?",
@@ -4754,6 +4922,150 @@
       },
       "trap_ar": "اختيار علاج الشريك كقاعدة عامة.",
       "source": "Patient Self-Care VVC · PharmacyPrep mock (paraphrased)",
+      "flag2026": false,
+      "auditNote": ""
+    },
+    {
+      "id": "RQ-MA16-001",
+      "topic": "MA-16",
+      "q": "A healthy, non-pregnant 28-year-old woman presents to a Canadian pharmacist with 2 days of dysuria, urgency, and frequency, NO fever, NO flank pain, NO nausea, and CrCl 105 mL/min. Under provincial minor-ailment UTI prescribing frameworks, which FIRST-LINE oral option is BEST?",
+      "opts": {
+        "A": "Ciprofloxacin 250 mg PO BID × 3 days",
+        "B": "Nitrofurantoin macrocrystals/monohydrate 100 mg PO BID × 5 days (with food)",
+        "C": "Amoxicillin 500 mg PO TID × 7 days",
+        "D": "Ceftriaxone 500 mg IM single dose",
+        "E": "Trimethoprim-sulfamethoxazole for 14 days"
+      },
+      "ans": "B",
+      "why_ar": "الخط الأول المفضّل في كندا لالتهاب المثانة غير المعقّد عند السيدات (minor ailment): nitrofurantoin 100 مجم مرتين يوميًا لمدة 5 أيام مع الأكل! (أو fosfomycin 3 جم جرعة واحدة، أو TMP-SMX لو المقاومة المحلية <20%).",
+      "wrong": {
+        "A": "الـ fluoroquinolones ليست خط أول في التهاب البول البسيط بسبب المقاومة والآثار الخطيرة (الأوتار، QTc، C. diff).",
+        "C": "الأموكسيسيلين منفردًا له مقاومة عالية جدًا ضد E. coli.",
+        "D": "السيفترياكسون 500 مجم عضلي للسيلان (gonorrhea) وليس المثانة البسيطة.",
+        "E": "مدة 14 يومًا مبالغ فيها جدًا (TMP-SMX لمدة 3 أيام فقط في غير المعقد)."
+      },
+      "trap_ar": "لا تختر ciprofloxacin أو amoxicillin كخط أول لالتهاب المثانة البسيط عند سيدة سليمة!",
+      "source": "AMMI / Bugs & Drugs / Provincial Minor Ailments 2026",
+      "flag2026": false,
+      "auditNote": ""
+    },
+    {
+      "id": "RQ-MA16-002",
+      "topic": "MA-16",
+      "q": "Which patient presenting with urinary symptoms is ELIGIBLE for independent pharmacist minor-ailment prescribing for uncomplicated cystitis (without physician referral)?",
+      "opts": {
+        "A": "A 32-year-old man with dysuria and urgency",
+        "B": "A 26-year-old woman at 14 weeks of pregnancy with dysuria",
+        "C": "A 45-year-old woman with fever 38.7 °C, chills, and right flank pain",
+        "D": "A 30-year-old non-pregnant woman with 2 days of dysuria, normal renal function, no catheter, and first episode in 12 months",
+        "E": "A 71-year-old woman with an indwelling Foley catheter and cloudy urine"
+      },
+      "ans": "D",
+      "why_ar": "أهلية الصيدلي تقتصر على: سيدة/شخص أنثى تشريحيًا غير حامل، سليمة، بدون حرارة أو ألم جنب (pyelonephritis)، بدون قسطرة، بدون نوبات متكررة حديثًا، وبدون قصور كلوي شديد أو علامات STI.",
+      "wrong": {
+        "A": "الرجال يُعدّ التهاب البول لديهم معقدًا ويستوجب تحويل الطبيب.",
+        "B": "الحمل يستلزم تحويل/مزرعة بول ومراجعة الطبيب دائمًا.",
+        "C": "الحرارة والقشعريرة وألم الجنب = pyelonephritis (تحويل فوري!).",
+        "E": "وجود قسطرة بولية = معقد ويحتاج تقييم طبي."
+      },
+      "trap_ar": "أي ذكر، حامل، حرارة/ألم جنب، قسطرة، دم ظاهر أو نوبات متكررة = خارج صلاحية minor ailment ويجب التحويل!",
+      "source": "Provincial Minor Ailment Protocols 2026",
+      "flag2026": false,
+      "auditNote": ""
+    },
+    {
+      "id": "RQ-MA16-003",
+      "topic": "MA-16",
+      "q": "An 81-year-old woman in long-term care has a positive routine urine culture (>10⁵ CFU/mL E. coli) with cloudy, foul-smelling urine, NO dysuria, NO fever, and stable baseline mental status. Per Choosing Wisely Canada / AMMI, BEST action?",
+      "opts": {
+        "A": "Start nitrofurantoin 100 mg BID × 5 days immediately",
+        "B": "Start ciprofloxacin 500 mg BID × 7 days",
+        "C": "Do NOT prescribe antibiotics — this is asymptomatic bacteriuria (ASB)!",
+        "D": "Start fosfomycin 3 g PO daily × 5 days",
+        "E": "Give IV ceftriaxone"
+      },
+      "ans": "C",
+      "why_ar": "البول العكر أو ذو الرائحة بدون أعراض بولية أو حرارة = بيلة جرثومية لا عرضية (ASB)! حسب Choosing Wisely Canada: لا تُعالج بالمضادات الحيوية (الاستثناءات الأساسية فقط: الحمل، وقبل جراحة مسالك بولية باضعة!).",
+      "wrong": {
+        "A": "العلاج يسبب مقاومة وآثارًا جانبية وC. diff بدون فائدة.",
+        "B": "الـ ciprofloxacin ضار خاصة في كبار السن وبدون داعٍ هنا.",
+        "D": "جرعة fosfomycin اليومية 5 أيام خاطئة أصلًا (جرعة واحدة فقط عند الحاجة).",
+        "E": "لا داعي لأي مضاد وريدي."
+      },
+      "trap_ar": "لا تعالج ASB! الاستثناءان الكلاسيكيان فقط: الحمل مع ما قبل الإجراءات البولية الباضعة (TURP/urologic surgery).",
+      "source": "Choosing Wisely Canada / AMMI",
+      "flag2026": false,
+      "auditNote": ""
+    },
+    {
+      "id": "RQ-MA16-004",
+      "topic": "MA-16",
+      "q": "A healthy 29-year-old non-pregnant woman with uncomplicated cystitis has an allergy to nitrofurantoin (prior severe rash) and a documented CrCl of 22 mL/min. Which option is BEST (assuming physician consult if outside pharmacist scope)?",
+      "opts": {
+        "A": "Nitrofurantoin 100 mg BID × 5 days (safe at CrCl 22)",
+        "B": "Fosfomycin 3 g PO single dose (check local guidelines & consult due to CKD <30!)",
+        "C": "Oral amoxicillin for 3 days",
+        "D": "Phenazopyridine monotherapy without antibiotic",
+        "E": "Cranberry juice alone"
+      },
+      "ans": "B",
+      "why_ar": "الـ nitrofurantoin ممنوع تمامًا عند CrCl <30 مل/دقيقة (تركيز البول غير فعال مع ارتفاع السمية!) وعند وجود حساسية. عند توافق الإرشادات: fosfomycin 3 جم جرعة واحدة خيار بديل فعال مع الانتباه لتحويل الحالات ذات القصور الكلوي الشديد (eGFR <30) للتقييم الطبي.",
+      "wrong": {
+        "A": "ممنوع للسببين: حساسية شديدة وCrCl 22 (<30!).",
+        "C": "الأموكسيسيلين ليس فعالًا كعلاج تجريبي.",
+        "D": "الـ phenazopyridine مسكن أعراض فقط ولا يعالج العدوى.",
+        "E": "التوت البري للوقاية الضعيفة فقط وليس للعلاج الحاد."
+      },
+      "trap_ar": "تذكّر: nitrofurantoin ممنوع لو CrCl <30 مل/دقيقة ويفشل في pyelonephritis!",
+      "source": "AMMI / CPS 2026",
+      "flag2026": false,
+      "auditNote": ""
+    },
+    {
+      "id": "RQ-MA16-005",
+      "topic": "MA-16",
+      "q": "A 25-year-old woman was prescribed nitrofurantoin 100 mg BID × 5 days by the pharmacist for uncomplicated cystitis. Which follow-up and red-flag counselling is ESSENTIAL?",
+      "opts": {
+        "A": "Stop the antibiotic as soon as burning improves on day 2",
+        "B": "Take on an empty stomach for better absorption",
+        "C": "Take with food, expect harmless dark yellow/brown urine, finish full 5-day course, and seek urgent care if fever, flank pain, vomiting, or NO improvement in 48–72 hours",
+        "D": "Avoid drinking water to keep drug concentrated",
+        "E": "Double the dose if symptoms persist on day 2"
+      },
+      "ans": "C",
+      "why_ar": "إرشادات nitrofurantoin الذهبية: يُؤخذ مع الأكل (تحسين الامتصاص وتقليل الغثيان)، يُطمئن المريض من تغير لون البول للبني/الأصفر الغامق، يُكمّل الـ 5 أيام كاملة، ويتابع/يحوّل فورًا مع حرارة أو ألم جنب أو عدم تحسن خلال 48–72 ساعة!",
+      "wrong": {
+        "A": "إيقاف المضاد مبكرًا يسبب انتكاسًا ومقاومة.",
+        "B": "الأكل يزيد الامتصاص ويقلل اضطراب المعدة.",
+        "D": "شرب السوائل الكافي يساعد على غسل المسالك البولية.",
+        "E": "مضاعفة الجرعة خطيرة ولا تُنصح."
+      },
+      "trap_ar": "متابعة التحسن خلال 48–72 ساعة وأخذ nitrofurantoin مع الأكل وتنبيه لون البول = ثلاثي امتحان كلاسيكي!",
+      "source": "CPS / Provincial Minor Ailment Follow-Up",
+      "flag2026": false,
+      "auditNote": ""
+    },
+    {
+      "id": "RQ-MA16-006",
+      "topic": "MA-16",
+      "q": "A 24-year-old woman presents requesting minor-ailment UTI prescribing because of dysuria AND new thick yellow-green vaginal discharge with a new sexual partner 10 days ago. Best action?",
+      "opts": {
+        "A": "Prescribe nitrofurantoin × 5 days only",
+        "B": "Prescribe single-dose fosfomycin and ignore the discharge",
+        "C": "Do NOT treat empirically as uncomplicated UTI — refer for STI testing (chlamydia/gonorrhea/trichomonas)!",
+        "D": "Recommend OTC vaginal clotrimazole and send home",
+        "E": "Give phenazopyridine for 7 days"
+      },
+      "ans": "C",
+      "why_ar": "إفرازات مهبلية جديدة صفراء-خضراء مع شريك جنسي جديد مع حرقة بول = اشتباه قوي في عدوى منقولة جنسيًا (STI) مثل الكلاميديا/السيلان/التريكوموناس! ليست UTI بسيطة → يجب التحويل للفحص المخبري والعلاج الصحيح.",
+      "wrong": {
+        "A": "علاج UTI فقط يترك STI بدون علاج ويعرضها لـ PID وعقم.",
+        "B": "تجاهل الإفرازات خطأ سريري جسيم.",
+        "D": "الـ clotrimazole للفطريات (إفرازات بيضاء متجبنة بدون رائحة غالبًا) وليس إفرازات صفراء-خضراء.",
+        "E": "يغطي الأعراض ويؤخر تشخيص STI."
+      },
+      "trap_ar": "أي إفرازات مهبلية جديدة أو خطر STI يخرج المريضة فورًا من مسار UTI البسيط!",
+      "source": "PHAC STI Guidelines / Provincial Minor Ailments",
       "flag2026": false,
       "auditNote": ""
     }
