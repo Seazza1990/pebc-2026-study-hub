@@ -281,6 +281,45 @@
 
   /* Subtabs */
   .subtabs { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-bottom: 12px; }
+  .subtabs-3 { grid-template-columns: 1fr 1fr 1fr; }
+  .lab-card {
+    border: 1px solid var(--line); background: var(--card); border-radius: 16px;
+    padding: 13px; margin-bottom: 12px; box-shadow: var(--shadow);
+  }
+  .lab-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  .lab-title { font-size: 14.5px; font-weight: 800; color: var(--text); direction: ltr; text-align: left; }
+  .lab-meta { font-size: 11.5px; color: var(--accent-strong); font-weight: 700; direction: ltr; text-align: left; margin-top: 2px; }
+  .lab-box { border-radius: 11px; padding: 9px 10px; font-size: 12.2px; line-height: 1.5; margin-top: 7px; }
+  .lab-trap { background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.4); color: var(--text); direction: ltr; text-align: left; }
+  .lab-formula { background: rgba(20, 184, 166, 0.1); border: 1px solid rgba(20, 184, 166, 0.35); color: var(--text); direction: ltr; text-align: left; font-family: ui-monospace, SFMono-Regular, monospace; font-size: 11.7px; white-space: pre-wrap; }
+  .lab-when { background: rgba(56, 189, 248, 0.11); border: 1px solid rgba(56, 189, 248, 0.35); color: var(--text); direction: ltr; text-align: left; }
+  .lab-pills { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; direction: ltr; }
+  .pill-give { font-size: 11px; padding: 3px 8px; border-radius: 999px; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(16, 185, 129, 0.4); color: var(--text); }
+  .pill-hold { font-size: 11px; padding: 3px 8px; border-radius: 999px; background: rgba(239, 68, 68, 0.14); border: 1px solid rgba(239, 68, 68, 0.4); color: var(--text); }
+  .calc-card {
+    border: 1px solid rgba(20, 184, 166, 0.35); background: var(--card); border-radius: 16px;
+    padding: 13px; margin-bottom: 12px; box-shadow: var(--shadow);
+  }
+  .calc-card h3 { margin: 0 0 6px; font-size: 14px; color: var(--accent-strong); direction: ltr; text-align: left; }
+  .calc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 8px; direction: ltr; }
+  @media (min-width: 600px) { .calc-grid.cols-3 { grid-template-columns: repeat(3, 1fr); } }
+  .calc-field label { display: block; font-size: 11px; font-weight: 700; color: var(--muted); margin-bottom: 3px; text-align: left; }
+  .calc-field input, .calc-field select {
+    width: 100%; box-sizing: border-box; padding: 8px 9px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--text); font-size: 13.5px; font-weight: 700;
+  }
+  .calc-btn {
+    margin-top: 9px; width: 100%; padding: 9px 12px; border-radius: 11px; border: none;
+    background: var(--accent); color: #fff; font-weight: 800; font-size: 13px; cursor: pointer;
+  }
+  .calc-out {
+    margin-top: 9px; padding: 10px; border-radius: 11px; font-size: 12.5px; line-height: 1.55;
+    background: rgba(20, 184, 166, 0.11); border: 1px solid rgba(20, 184, 166, 0.4);
+    direction: ltr; text-align: left;
+  }
+  .calc-flag { margin-top: 5px; padding: 5px 8px; border-radius: 8px; font-size: 11.8px; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.35); }
+  .calc-flag.bad { background: rgba(239, 68, 68, 0.14); border-color: rgba(239, 68, 68, 0.4); }
+  .calc-flag.ok { background: rgba(16, 185, 129, 0.14); border-color: rgba(16, 185, 129, 0.4); }
   .subtab {
     border: 1px solid var(--line); background: var(--card); color: var(--muted);
     border-radius: 12px; padding: 9px 10px; font-size: 12.5px; font-weight: 800; cursor: pointer;
@@ -371,8 +410,17 @@
   <!-- TAB 5: GLOBAL SEARCH -->
   <section id="view-search" class="hidden"></section>
 
-  <!-- TAB 6: ABBREVIATIONS -->
-  <section id="view-abbrevs" class="hidden"></section>
+  <!-- TAB 6: CANADIAN SI LABS, CALCULATORS & ABBREVIATIONS -->
+  <section id="view-labs" class="hidden">
+    <div class="subtabs subtabs-3">
+      <button class="subtab active" id="sub-lab-cards">🧪 التحاليل</button>
+      <button class="subtab" id="sub-lab-calc">🧮 حاسبة SI</button>
+      <button class="subtab" id="sub-lab-abbr">🔤 الاختصارات</button>
+    </div>
+    <div id="labs-cards-pane"></div>
+    <div id="labs-calc-pane" class="hidden"></div>
+    <div id="view-abbrevs" class="hidden"></div>
+  </section>
 </main>
 
 <nav class="tabbar" aria-label="التنقل الرئيسي">
@@ -381,7 +429,7 @@
   <button class="tab" data-tab="mocks"><span class="ti">🧪</span><span>الامتحانات</span></button>
   <button class="tab" data-tab="families"><span class="ti">💊</span><span>العائلات</span></button>
   <button class="tab" data-tab="search"><span class="ti">🔍</span><span>بحث</span></button>
-  <button class="tab" data-tab="abbrevs"><span class="ti">🔤</span><span>الاختصارات</span></button>
+  <button class="tab" data-tab="labs"><span class="ti">🩺</span><span>التحاليل</span></button>
 </nav>
 
 <div id="toast" class="toast hidden"></div>
@@ -422,6 +470,10 @@
   let CROSS_DATA = null;
   let FAM_DATA = null;
   let ABBREVS = null;
+  let LABS_DATA = null;
+  let labSub = "cards"; // "cards" | "calc" | "abbr"
+  let labCat = "ALL";
+  let labQuery = "";
   let FIN05 = null;
   let MOCKS_DATA = null;
   let MOCK90_DATA = null;
@@ -495,15 +547,17 @@
       const cb = Date.now();
       const topics = await fetch(`./v2_topics.json?cb=${cb}`, { cache: "no-store" }).then(r => r.json());
       const vq = encodeURIComponent(topics.version || cb);
-      const [cross, fam, abbrevs] = await Promise.all([
+      const [cross, fam, abbrevs, labs] = await Promise.all([
         fetch(`./v2_cross.json?v=${vq}`).then(r => r.json()),
         fetch(`./v2_families.json?v=${vq}`).then(r => r.json()),
         fetch(`./v2_abbrevs.json?v=${vq}`).then(r => r.json()),
+        fetch(`./v2_labs.json?v=${vq}`).then(r => r.json()),
       ]);
       TOPICS_DATA = topics;
       CROSS_DATA = cross;
       FAM_DATA = fam;
       ABBREVS = abbrevs;
+      LABS_DATA = labs;
 
       // Dynamically load every audited phase JSON file (version-busted!)
       const auditedPhases = (topics.phases || []).filter(p => p.auditedCount > 0);
@@ -1095,7 +1149,7 @@
       </div>
       <div class="tools-grid">
         <a class="tool-tile" href="../phase12b_nc11_pharmaceutics.html"><span class="ico">🧴</span><span class="ttl">أشكال الأدوية (NC-11)</span><span class="dsc">الأقراص، ER/SR/EC، الحقن، والتحويلات</span></a>
-        <a class="tool-tile" href="../labs_combos.html"><span class="ico">🧪</span><span class="ttl">التحاليل SI والتداخلات</span><span class="dsc">أهم أرقام التحاليل الكندية والتجميعات</span></a>
+        <button class="tool-tile" id="goLabsHub" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(20,184,166,0.45)"><span class="ico">🩺</span><span class="ttl">التحاليل SI والحاسبة (27 كارت)</span><span class="dsc">مُدمَج هنا · CrCl/Ca/Na/Phenytoin/INR</span></button>
         <a class="tool-tile" href="../cheat_sheet.html"><span class="ico">⚡</span><span class="ttl">ورقة آخر أسبوع (100)</span><span class="dsc">الأرقام والفخاخ واستراتيجيات يوم الامتحان</span></a>
         <a class="tool-tile" href="../big_pillars.html"><span class="ico">🏛️</span><span class="ttl">الأعمدة الكبرى</span><span class="dsc">ملخص العائلات والصور الكبيرة</span></a>
         <button class="tool-tile" id="goMocksHub" style="cursor:pointer;font-family:inherit;text-align:right"><span class="ico">🏆</span><span class="ttl">الامتحانات التجريبية (644 حالة)</span><span class="dsc">مُدمَجة هنا: Mock 1/2/3، FIN-05، FIN-07</span></button>
@@ -1169,6 +1223,8 @@
         if (pIdx !== null) { switchTab("topics"); openTopic(pIdx, code); }
       });
     });
+    const glHub = $("goLabsHub");
+    if (glHub) glHub.addEventListener("click", () => { labSub = "cards"; switchTab("labs"); });
     const gmHub = $("goMocksHub");
     if (gmHub) gmHub.addEventListener("click", () => { activeMockKey = null; switchTab("mocks"); });
     const gm90 = $("goMock90");
@@ -1217,6 +1273,381 @@
   }
 
   // -------------------- TAB 5: ABBREVIATIONS --------------------
+  // -------------------- TAB 6: CANADIAN SI LABS, CALCULATORS & ABBREVIATIONS --------------------
+  function setLabSub(sub) {
+    labSub = sub;
+    $("sub-lab-cards").classList.toggle("active", sub === "cards");
+    $("sub-lab-calc").classList.toggle("active", sub === "calc");
+    $("sub-lab-abbr").classList.toggle("active", sub === "abbr");
+    $("labs-cards-pane").classList.toggle("hidden", sub !== "cards");
+    $("labs-calc-pane").classList.toggle("hidden", sub !== "calc");
+    $("view-abbrevs").classList.toggle("hidden", sub !== "abbr");
+    if (sub === "cards") renderLabCards();
+    if (sub === "calc") renderLabCalcs();
+    if (sub === "abbr") renderAbbrevs();
+  }
+
+  function renderLabsHub() {
+    $("sub-lab-cards").onclick = () => setLabSub("cards");
+    $("sub-lab-calc").onclick = () => setLabSub("calc");
+    $("sub-lab-abbr").onclick = () => setLabSub("abbr");
+    setLabSub(labSub);
+  }
+
+  const LAB_CAT_LABELS = {
+    ALL: "الكل",
+    RENAL: "الكلى (Renal)",
+    ELEC: "الأملاح (Elec)",
+    COAG: "السيولة (INR)",
+    HEME: "الدم (CBC/ANC)",
+    ENDO: "السكر والغدد",
+    LIVER: "الكبد والسمية",
+    TDM: "مستوى الأدوية",
+    CARDIO: "القلب وABG"
+  };
+
+  function renderLabCards() {
+    if (!LABS_DATA) {
+      $("labs-cards-pane").innerHTML = `<div class="empty">جاري تحميل بيانات التحاليل الكندية...</div>`;
+      return;
+    }
+    const all = LABS_DATA.labs || [];
+    const cats = ["ALL", ...new Set(all.map(x => x.cat))];
+    const q = labQuery.trim().toLowerCase();
+    const list = all.filter(l => {
+      if (labCat !== "ALL" && l.cat !== labCat) return false;
+      if (!q) return true;
+      return `${l.name} ${l.shortName} ${l.normalSI} ${l.usTrap} ${l.whenCalc} ${l.formula} ${l.en} ${l.ar} ${l.examQ} ${(l.giveDrugs||[]).join(" ")} ${(l.holdDrugs||[]).join(" ")}`.toLowerCase().includes(q);
+    });
+
+    $("labs-cards-pane").innerHTML = `
+      <div class="hero">
+        <h1>🩺 قرارات التحاليل الكندية SI (${all.length} كارت)</h1>
+        <p>متى تحسب المعادلة؟ ماذا يعني الرقم المرتفع أو المنخفض؟ أي دواء تعطيه وأي دواء توقفه؟ — طبقًا للمراجع الكندية الرسمية (Diabetes Canada، Thrombosis/NAC Blood، Health Canada، BC Cancer/CSHP).</p>
+      </div>
+      <button class="calc-btn" id="jumpToCalcBtn" style="margin:0 0 12px">🧮 افتح حاسبة SI التفاعلية (CrCl · الكالسيوم · الصوديوم · الفينيتوين · AG · المحوّل)</button>
+      <div class="tools-grid" style="grid-template-columns:1fr;margin-bottom:10px">
+        <details class="subs" style="padding:10px 12px;border-color:rgba(239,68,68,0.42)">
+          <summary style="font-size:13.2px;font-weight:800">🩸 سلّم قرار الوارفارين INR الكندي (${(LABS_DATA.inrLadder||[]).length} خطوات)</summary>
+          <div style="margin-top:8px;overflow-x:auto">
+            <table style="width:100%;border-collapse:collapse;font-size:12px;direction:ltr;text-align:left">
+              <tbody>
+                ${(LABS_DATA.inrLadder||[]).map(r => `
+                  <tr style="border-bottom:1px dashed var(--line)">
+                    <td style="padding:6px;font-weight:800;color:var(--accent-strong);white-space:nowrap;vertical-align:top">${esc(r[0])}</td>
+                    <td style="padding:6px;line-height:1.45">${esc(r[1])}</td>
+                  </tr>`).join("")}
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="subs" style="padding:10px 12px;border-color:rgba(20,184,166,0.42)">
+          <summary style="font-size:13.2px;font-weight:800">🫘 جدول تعديل جرعات الأدوية حسب الكلى (${(LABS_DATA.renalMatrix||[]).length} دواء)</summary>
+          <div style="margin-top:8px;overflow-x:auto">
+            <table style="width:100%;border-collapse:collapse;font-size:11.6px;direction:ltr;text-align:left">
+              <thead>
+                <tr style="border-bottom:1px solid var(--line);color:var(--accent-strong)">
+                  <th style="padding:5px">Drug</th><th style="padding:5px">Metric</th><th style="padding:5px">Canadian Cutoff / Action</th><th style="padding:5px">PEBC Trap</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${(LABS_DATA.renalMatrix||[]).map(r => `
+                  <tr style="border-bottom:1px dashed var(--line)">
+                    <td style="padding:5px;font-weight:800">${esc(r[0])}</td>
+                    <td style="padding:5px;color:var(--accent-strong)">${esc(r[1])}</td>
+                    <td style="padding:5px">${esc(r[2])}</td>
+                    <td style="padding:5px;color:var(--muted)">${esc(r[3])}</td>
+                  </tr>`).join("")}
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="subs" style="padding:10px 12px;border-color:rgba(56,189,248,0.4)">
+          <summary style="font-size:13.2px;font-weight:800">🔄 جدول تحويل الوحدات الكندية SI ↔ الأمريكية (${(LABS_DATA.siConversions||[]).length} تحليل)</summary>
+          <div style="margin-top:8px;overflow-x:auto">
+            <table style="width:100%;border-collapse:collapse;font-size:11.6px;direction:ltr;text-align:left">
+              <thead>
+                <tr style="border-bottom:1px solid var(--line);color:var(--accent-strong)">
+                  <th style="padding:5px">Lab</th><th style="padding:5px">Canada SI</th><th style="padding:5px">US</th><th style="padding:5px">Factor</th><th style="padding:5px">Example</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${(LABS_DATA.siConversions||[]).map(r => `
+                  <tr style="border-bottom:1px dashed var(--line)">
+                    <td style="padding:5px;font-weight:800">${esc(r[0])}</td>
+                    <td style="padding:5px;color:var(--accent-strong)">${esc(r[1])}</td>
+                    <td style="padding:5px">${esc(r[2])}</td>
+                    <td style="padding:5px">${esc(r[3])}</td>
+                    <td style="padding:5px;color:var(--muted)">${esc(r[4])}</td>
+                  </tr>`).join("")}
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+      <div class="chip-row" style="margin-bottom:8px">
+        ${cats.map(c => {
+          const cnt = c === "ALL" ? all.length : all.filter(x => x.cat === c).length;
+          return `<button class="fbtn ${labCat===c?"active":""}" data-labcat="${c}">${esc(LAB_CAT_LABELS[c]||c)} (${cnt})</button>`;
+        }).join("")}
+      </div>
+      <input class="search-input" id="labSearch" type="search" placeholder="ابحث: CrCl, K+, INR, Andexxa, DKA, phenytoin, clozapine, Hy's Law..." value="${esc(labQuery)}">
+      <div style="font-size:12px;color:var(--muted);margin:4px 2px 10px">يعرض ${list.length} من ${all.length} كارت تحاليل</div>
+      <div>
+        ${list.map(l => `
+          <article class="lab-card">
+            <div class="lab-head">
+              <div>
+                <div class="lab-title">${esc(l.name)}</div>
+                <div class="lab-meta">SI: ${esc(l.unitSI)} · ${esc(l.normalSI)}</div>
+              </div>
+              <button class="chip" data-labtopic="${esc(l.topic)}" style="cursor:pointer;border:1px solid var(--line);background:rgba(255,255,255,0.06);color:var(--accent-strong);font-family:inherit;direction:ltr">${esc(l.topic)} ↗</button>
+            </div>
+            ${l.usTrap ? `<div class="lab-box lab-trap"><b>⚠️ SI / Canada Trap:</b> ${esc(l.usTrap)}</div>` : ""}
+            ${l.whenCalc ? `<div class="lab-box lab-when"><b>🕒 When to Calculate / Order:</b> ${esc(l.whenCalc)}</div>` : ""}
+            ${l.formula ? `<div class="lab-box lab-formula">${esc(l.formula)}</div>` : ""}
+            <div class="en" style="margin-top:8px">${esc(l.en)}</div>
+            <div class="ar">${esc(l.ar)}</div>
+            ${(l.giveDrugs||[]).length ? `<div class="lab-pills">${l.giveDrugs.map(g => `<span class="pill-give">✅ ${esc(g)}</span>`).join("")}</div>` : ""}
+            ${(l.holdDrugs||[]).length ? `<div class="lab-pills">${l.holdDrugs.map(h => `<span class="pill-hold">⛔ ${esc(h)}</span>`).join("")}</div>` : ""}
+            ${l.examQ ? `<div class="lab-box" style="background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.42);direction:ltr;text-align:left"><b>🎯 How PEBC Asks It:</b> ${esc(l.examQ)}</div>` : ""}
+          </article>`).join("") || `<div class="empty">لا يوجد كارت مطابق.</div>`}
+      </div>`;
+
+    $("jumpToCalcBtn").addEventListener("click", () => setLabSub("calc"));
+    $("labs-cards-pane").querySelectorAll("[data-labcat]").forEach(b => {
+      b.addEventListener("click", () => { labCat = b.dataset.labcat; renderLabCards(); });
+    });
+    const ls = $("labSearch");
+    ls.addEventListener("input", (e) => {
+      labQuery = e.target.value;
+      const pos = ls.selectionStart;
+      renderLabCards();
+      const n = $("labSearch"); n.focus(); n.setSelectionRange(pos, pos);
+    });
+    $("labs-cards-pane").querySelectorAll("[data-labtopic]").forEach(b => {
+      b.addEventListener("click", () => {
+        const code = b.dataset.labtopic;
+        const pIdx = findTopicPhase(code);
+        if (pIdx !== null) { switchTab("topics"); openTopic(pIdx, code); }
+      });
+    });
+  }
+
+  function renderLabCalcs() {
+    $("labs-calc-pane").innerHTML = `
+      <div class="hero">
+        <h1>🧮 حاسبة التحاليل الكندية SI (بدون إنترنت)</h1>
+        <p>أدخل المعطيات من السؤال واضغط احسب — تعطيك الرقم الصحيح بالوحدات الكندية مع تنبيه فوري لأي دواء يجب إيقافه أو تعديل جرعته.</p>
+      </div>
+
+      <!-- 1. CrCl Cockcroft-Gault SI -->
+      <div class="calc-card">
+        <h3>1) CrCl — Cockcroft-Gault (Canada SI µmol/L)</h3>
+        <div class="calc-grid cols-3">
+          <div class="calc-field"><label>Sex</label><select id="cgSex"><option value="M">Male (1.23)</option><option value="F">Female (1.04)</option></select></div>
+          <div class="calc-field"><label>Age (years)</label><input id="cgAge" type="number" inputmode="decimal" value="72"></div>
+          <div class="calc-field"><label>SCr (µmol/L)</label><input id="cgScr" type="number" inputmode="decimal" value="133"></div>
+          <div class="calc-field"><label>Actual Weight (kg)</label><input id="cgWt" type="number" inputmode="decimal" value="68"></div>
+          <div class="calc-field"><label>Height (cm, optional for IBW)</label><input id="cgHt" type="number" inputmode="decimal" value="170"></div>
+        </div>
+        <button class="calc-btn" id="cgBtn">احسب CrCl وتنبيهات الأدوية</button>
+        <div id="cgOut"></div>
+      </div>
+
+      <!-- 2. Corrected Calcium SI -->
+      <div class="calc-card">
+        <h3>2) Corrected Calcium (SI — Albumin &lt;40 g/L)</h3>
+        <div class="calc-grid">
+          <div class="calc-field"><label>Total Ca (mmol/L)</label><input id="caTot" type="number" step="0.01" inputmode="decimal" value="2.75"></div>
+          <div class="calc-field"><label>Albumin (g/L)</label><input id="caAlb" type="number" step="1" inputmode="decimal" value="25"></div>
+        </div>
+        <button class="calc-btn" id="caBtn">احسب الكالسيوم المصحح</button>
+        <div id="caOut"></div>
+      </div>
+
+      <!-- 3. Corrected Sodium (Hyperglycemia SI) -->
+      <div class="calc-card">
+        <h3>3) Corrected Sodium (Hyperglycemia — Katz SI)</h3>
+        <div class="calc-grid">
+          <div class="calc-field"><label>Measured Na⁺ (mmol/L)</label><input id="naMeas" type="number" inputmode="decimal" value="128"></div>
+          <div class="calc-field"><label>Glucose (mmol/L)</label><input id="naGlu" type="number" step="0.1" inputmode="decimal" value="30"></div>
+        </div>
+        <button class="calc-btn" id="naBtn">احسب الصوديوم المصحح</button>
+        <div id="naOut"></div>
+      </div>
+
+      <!-- 4. Corrected Phenytoin (Sheiner-Tozer SI) -->
+      <div class="calc-card">
+        <h3>4) Corrected Phenytoin (Sheiner-Tozer SI)</h3>
+        <div class="calc-grid">
+          <div class="calc-field"><label>Total Phenytoin (µmol/L)</label><input id="phTot" type="number" inputmode="decimal" value="35"></div>
+          <div class="calc-field"><label>Albumin (g/L)</label><input id="phAlb" type="number" inputmode="decimal" value="20"></div>
+        </div>
+        <label style="display:flex;align-items:center;gap:7px;margin-top:8px;font-size:12px;direction:ltr;cursor:pointer">
+          <input type="checkbox" id="phEsrd"> ESRD / CrCl &lt;10 mL/min (uses 0.01 × Alb + 0.1)
+        </label>
+        <button class="calc-btn" id="phBtn">احسب الفينيتوين المصحح</button>
+        <div id="phOut"></div>
+      </div>
+
+      <!-- 5. Anion Gap & Albumin-Corrected AG -->
+      <div class="calc-card">
+        <h3>5) Anion Gap &amp; Albumin-Corrected AG (SI)</h3>
+        <div class="calc-grid cols-3">
+          <div class="calc-field"><label>Na⁺ (mmol/L)</label><input id="agNa" type="number" inputmode="decimal" value="140"></div>
+          <div class="calc-field"><label>Cl⁻ (mmol/L)</label><input id="agCl" type="number" inputmode="decimal" value="100"></div>
+          <div class="calc-field"><label>HCO₃⁻ (mmol/L)</label><input id="agHco" type="number" inputmode="decimal" value="12"></div>
+          <div class="calc-field"><label>Albumin (g/L, opt.)</label><input id="agAlb" type="number" inputmode="decimal" value="40"></div>
+        </div>
+        <button class="calc-btn" id="agBtn">احسب Anion Gap</button>
+        <div id="agOut"></div>
+      </div>
+
+      <!-- 6. Quick SI <-> US Converter -->
+      <div class="calc-card">
+        <h3>6) Quick Converter: Canada SI ↔ US Units</h3>
+        <div class="calc-grid cols-3">
+          <div class="calc-field">
+            <label>Analyte</label>
+            <select id="cvType">
+              <option value="glu">Glucose (mmol/L ↔ mg/dL)</option>
+              <option value="scr">SCr (µmol/L ↔ mg/dL)</option>
+              <option value="ca">Calcium (mmol/L ↔ mg/dL)</option>
+              <option value="chol">LDL/HDL/TC (mmol/L ↔ mg/dL)</option>
+              <option value="tg">Triglycerides (mmol/L ↔ mg/dL)</option>
+              <option value="hgb">Hemoglobin (g/L ↔ g/dL)</option>
+              <option value="bili">Bilirubin (µmol/L ↔ mg/dL)</option>
+              <option value="apap">Acetaminophen (µmol/L ↔ µg/mL)</option>
+              <option value="pht">Phenytoin (µmol/L ↔ µg/mL)</option>
+              <option value="dig">Digoxin (nmol/L ↔ ng/mL)</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <label>Direction</label>
+            <select id="cvDir">
+              <option value="us2si">US → Canada SI</option>
+              <option value="si2us">Canada SI → US</option>
+            </select>
+          </div>
+          <div class="calc-field"><label>Value</label><input id="cvVal" type="number" step="0.01" inputmode="decimal" value="150"></div>
+        </div>
+        <button class="calc-btn" id="cvBtn">حوّل الوحدة فورًا</button>
+        <div id="cvOut"></div>
+      </div>`;
+
+    $("cgBtn").addEventListener("click", () => {
+      const sex = $("cgSex").value;
+      const age = parseFloat($("cgAge").value);
+      const scr = parseFloat($("cgScr").value);
+      const tbw = parseFloat($("cgWt").value);
+      const ht = parseFloat($("cgHt").value);
+      if (!(age > 0 && scr > 0 && tbw > 0)) { $("cgOut").innerHTML = `<div class="calc-out">Enter valid positive numbers.</div>`; return; }
+      const n = sex === "M" ? 1.23 : 1.04;
+      let usedWt = tbw, wtNote = "Actual Body Weight (TBW)";
+      let ibwInfo = "";
+      if (ht > 100) {
+        const inchesOver5ft = (ht / 2.54) - 60;
+        const ibw = Math.max(20, (sex === "M" ? 50 : 45.5) + 2.3 * inchesOver5ft);
+        const abw = ibw + 0.4 * (tbw - ibw);
+        ibwInfo = ` · IBW: <b>${ibw.toFixed(1)} kg</b> · ABW: <b>${abw.toFixed(1)} kg</b>`;
+        if (tbw < ibw) { usedWt = tbw; wtNote = "TBW (since TBW < IBW)"; }
+        else if (tbw > 1.2 * ibw) { usedWt = abw; wtNote = "ABW (obese: TBW > 120% IBW)"; }
+        else { usedWt = ibw; wtNote = "IBW (within 100–120% IBW)"; }
+      }
+      const crcl = ((140 - age) * usedWt * n) / scr;
+      const flags = [];
+      if (crcl < 30) {
+        flags.push(`<div class="calc-flag bad">⛔ <b>&lt;30 mL/min:</b> AVOID nitrofurantoin, metformin (don't start), dabigatran, NSAIDs, oral bisphosphonates (&lt;30–35), morphine/codeine/meperidine! Enoxaparin → q24h (or 30 mg OD proph).</div>`);
+      } else if (crcl < 45) {
+        flags.push(`<div class="calc-flag">⚠️ <b>30–44 mL/min:</b> Metformin max 1,000 mg/d (don't start new). Rivaroxaban AF 15 mg OD w/ supper. Check dabigatran 110 mg BID, edoxaban 30 mg OD, sotalol (&lt;40 CI), gabapentinoids!</div>`);
+      } else if (crcl < 60) {
+        flags.push(`<div class="calc-flag">⚠️ <b>45–59 mL/min:</b> Review DOACs (edoxaban 30 mg if ≤50), gabapentin/pregabalin, TMP-SMX, atenolol, finerenone (10 mg if 25–59).</div>`);
+      } else {
+        flags.push(`<div class="calc-flag ok">✅ <b>≥60 mL/min:</b> Standard renal dosing for most meds (watch edoxaban &gt;95 mL/min AF warning!).</div>`);
+      }
+      if (scr >= 133 && (age >= 80 || tbw <= 60)) {
+        flags.push(`<div class="calc-flag">💊 <b>Apixaban AF trigger met:</b> SCr ≥133 µmol/L + ${age>=80?"age ≥80":""}${age>=80&&tbw<=60?" + ":""}${tbw<=60?"wt ≤60 kg":""} → reduce to <b>2.5 mg BID</b>!</div>`);
+      }
+      $("cgOut").innerHTML = `<div class="calc-out"><b>CrCl = ${crcl.toFixed(1)} mL/min</b><br>Weight used: <b>${usedWt.toFixed(1)} kg</b> (${wtNote})${ibwInfo}<br>SCr: ${scr} µmol/L (≈ ${(scr/88.4).toFixed(2)} mg/dL)${flags.join("")}</div>`;
+    });
+
+    $("caBtn").addEventListener("click", () => {
+      const ca = parseFloat($("caTot").value);
+      const alb = parseFloat($("caAlb").value);
+      if (!(ca > 0 && alb >= 0)) return;
+      const corr = alb < 40 ? ca + 0.02 * (40 - alb) : ca;
+      const cls = corr > 2.60 ? "bad" : (corr < 2.15 ? "bad" : "ok");
+      const msg = corr > 2.60
+        ? "HYPERCALCEMIA (>2.60)! Hold thiazides/lithium/Vit D. Severe (>3.5/symptomatic): IV 0.9% NaCl FIRST, then IV bisphosphonate/denosumab!"
+        : (corr < 2.15 ? "HYPOCALCEMIA (<2.15)! Check Mg²⁺ & Vit D; watch QT prolongation; IV calcium gluconate if tetany/symptomatic!" : "Normal corrected calcium (2.15–2.60 mmol/L).");
+      $("caOut").innerHTML = `<div class="calc-out"><b>Corrected Ca = ${corr.toFixed(2)} mmol/L</b> ${alb<40?`(formula: ${ca} + 0.02 × [40 − ${alb}])`:`(albumin ≥40, no correction needed)`}<div class="calc-flag ${cls}">${msg}</div></div>`;
+    });
+
+    $("naBtn").addEventListener("click", () => {
+      const na = parseFloat($("naMeas").value);
+      const glu = parseFloat($("naGlu").value);
+      if (!(na > 0 && glu >= 0)) return;
+      const corr = glu > 5.6 ? na + 0.3 * (glu - 5.6) : na;
+      const cls = corr < 135 ? "bad" : (corr > 145 ? "bad" : "ok");
+      const msg = corr < 135
+        ? "TRUE HYPONATREMIA (<135)! Check SIADH drugs (SSRI/SNRI, thiazide, carbamazepine). CAP correction ≤6–8 mmol/L/24 h (prevents ODS!)."
+        : (corr > 145 ? "TRUE HYPERNATREMIA (>145)! Large free-water deficit (think DKA/HHS dehydration or lithium NDI!)." : "Normal true sodium (135–145 mmol/L) — measured low Na was dilutional from hyperglycemia!");
+      $("naOut").innerHTML = `<div class="calc-out"><b>Corrected Na⁺ = ${corr.toFixed(1)} mmol/L</b> (Katz SI: +0.3 per mmol/L glu &gt;5.6)<div class="calc-flag ${cls}">${msg}</div></div>`;
+    });
+
+    $("phBtn").addEventListener("click", () => {
+      const tot = parseFloat($("phTot").value);
+      const alb = parseFloat($("phAlb").value);
+      const esrd = $("phEsrd").checked;
+      if (!(tot > 0 && alb >= 0)) return;
+      const factor = esrd ? 0.01 : 0.02;
+      const corr = tot / ((factor * alb) + 0.1);
+      const cls = corr > 80 ? "bad" : (corr < 40 ? "" : "ok");
+      const msg = corr > 80
+        ? "TOXIC (>80 µmol/L)! Hold dose & watch nystagmus/ataxia/lethargy (zero-order kinetics!)."
+        : (corr < 40 ? "Subtherapeutic (<40 µmol/L) — check adherence & adjust cautiously (30–50 mg/d increments)." : "THERAPEUTIC (40–80 µmol/L)! Do NOT increase dose based on low total level!");
+      $("phOut").innerHTML = `<div class="calc-out"><b>Corrected Phenytoin = ${corr.toFixed(1)} µmol/L</b> (${tot} ÷ [${factor}×${alb} + 0.1])<div class="calc-flag ${cls}">${msg}</div></div>`;
+    });
+
+    $("agBtn").addEventListener("click", () => {
+      const na = parseFloat($("agNa").value), cl = parseFloat($("agCl").value), hco = parseFloat($("agHco").value);
+      const alb = parseFloat($("agAlb").value);
+      if (isNaN(na) || isNaN(cl) || isNaN(hco)) return;
+      const ag = na - (cl + hco);
+      const agCorr = (!isNaN(alb) && alb < 40) ? ag + 0.25 * (40 - alb) : ag;
+      const high = agCorr > 12;
+      $("agOut").innerHTML = `<div class="calc-out"><b>Anion Gap = ${ag.toFixed(1)}</b> · <b>Albumin-Corrected = ${agCorr.toFixed(1)} mmol/L</b><div class="calc-flag ${high?"bad":"ok"}">${high ? "HIGH ANION GAP (&gt;12)! Think MUDPILES: Methanol, Uremia, DKA (incl. SGLT2i euglycemic!), Propylene glycol, Iron/INH, Lactic acidosis (metformin/sepsis), Ethylene glycol, Salicylates!" : "Normal AG (8–12 mmol/L). If acidotic, think diarrhea, RTA, or excess NS!"}</div></div>`;
+    });
+
+    const CV_FACTORS = {
+      glu:  { f: 18,    si: "mmol/L", us: "mg/dL" },
+      scr:  { f: 88.4,  si: "µmol/L", us: "mg/dL", inv: true },
+      ca:   { f: 4,     si: "mmol/L", us: "mg/dL" },
+      chol: { f: 38.67, si: "mmol/L", us: "mg/dL" },
+      tg:   { f: 88.57, si: "mmol/L", us: "mg/dL" },
+      hgb:  { f: 10,    si: "g/L",    us: "g/dL",  inv: true },
+      bili: { f: 17.1,  si: "µmol/L", us: "mg/dL", inv: true },
+      apap: { f: 6.62,  si: "µmol/L", us: "µg/mL", inv: true },
+      pht:  { f: 3.964, si: "µmol/L", us: "µg/mL", inv: true },
+      dig:  { f: 1.281, si: "nmol/L", us: "ng/mL", inv: true },
+    };
+    $("cvBtn").addEventListener("click", () => {
+      const k = $("cvType").value, dir = $("cvDir").value, v = parseFloat($("cvVal").value);
+      if (isNaN(v)) return;
+      const c = CV_FACTORS[k];
+      let res, unitOut, unitIn;
+      if (dir === "us2si") {
+        res = c.inv ? v * c.f : v / c.f;
+        unitIn = c.us; unitOut = c.si;
+      } else {
+        res = c.inv ? v / c.f : v * c.f;
+        unitIn = c.si; unitOut = c.us;
+      }
+      $("cvOut").innerHTML = `<div class="calc-out"><b>${v} ${unitIn} = ${res.toFixed(2)} ${unitOut}</b></div>`;
+    });
+  }
+
   function renderAbbrevs() {
     if (!ABBREVS) return;
     const q = abbrQuery.trim().toLowerCase();
@@ -1593,9 +2024,10 @@
 
   // -------------------- TAB SWITCHING --------------------
   function switchTab(tab) {
+    if (tab === "abbrevs") { tab = "labs"; labSub = "abbr"; }
     activeTab = tab;
     document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.tab === tab));
-    ["topics","cross","mocks","families","search","abbrevs"].forEach(k => {
+    ["topics","cross","mocks","families","search","labs"].forEach(k => {
       $(`view-${k}`).classList.toggle("hidden", k !== tab);
     });
     if (tab === "topics") {
@@ -1613,7 +2045,7 @@
     }
     if (tab === "families") renderFamilies();
     if (tab === "search") renderSearch();
-    if (tab === "abbrevs") renderAbbrevs();
+    if (tab === "labs") renderLabsHub();
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 
