@@ -308,7 +308,7 @@
       </div>
     </div>
     <div class="top-actions">
-      <span class="pill teal" id="auditPill">20/107</span>
+      <span class="pill teal" id="auditPill">25/107</span>
       <button class="icon-btn" id="themeBtn" title="تغيير المظهر">☀️</button>
     </div>
   </div>
@@ -356,7 +356,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const LS_KEY = "pebc2026_v2_state_v1";
-  const defaultState = { learned: {}, starred: {}, fin05: {}, theme: "dark", expandedPhases: { 0: true, 1: true } };
+  const defaultState = { learned: {}, starred: {}, fin05: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
   let STATE = loadState();
   if (STATE.theme === "light") document.body.classList.add("light");
   updateThemeIcon();
@@ -371,7 +371,7 @@
         starred: p.starred || {},
         fin05: p.fin05 || {},
         theme: p.theme || "dark",
-        expandedPhases: p.expandedPhases || { 0: true, 1: true }
+        expandedPhases: p.expandedPhases || { 0: true, 1: true, 2: true }
       };
     } catch { return structuredClone(defaultState); }
   }
@@ -631,7 +631,7 @@
                       <span class="chip t2">T2: ${t.t2}</span>
                       ${t.t3 ? `<span class="chip t3">T3: ${t.t3}</span>` : ""}
                       <span class="chip teal">🔗 ${t.crossCount} مشتركة</span>
-                      ${(t.relatedP0 && t.relatedP0.length) ? `<span class="chip">+${t.relatedP0.length} من P0</span>` : ""}
+                      ${(t.relatedP0 && t.relatedP0.length) ? `<span class="chip">+${t.relatedP0.length} مرتبطة</span>` : ""}
                     </div>` : ""}
                 </button>`;
             }).join("")}
@@ -732,7 +732,7 @@
         const relRules = topic.relatedP0.map(id => ALL_LOADED_RULES.find(x => x.id === id)).filter(Boolean);
         return relRules.length ? `
           <details class="subs" style="margin-top:14px;padding:10px 12px;border-color:rgba(20,184,166,0.38)">
-            <summary style="font-size:13.5px">🔗 قواعد أساسية مرتبطة من المرحلة 0 (${relRules.length}) — اضغط للعرض بدون تكرار</summary>
+            <summary style="font-size:13.5px">🔗 قواعد مرتبطة من مراحل سابقة (${relRules.length}) — اضغط للعرض بدون تكرار</summary>
             <div id="relatedP0Box" style="margin-top:10px">${relRules.map(r => ruleCardHTML(r, { showTopic: true })).join("")}</div>
           </details>` : "";
       })() : ""}`;
