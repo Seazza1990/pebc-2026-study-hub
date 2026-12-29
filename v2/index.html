@@ -281,7 +281,7 @@
 
   /* Subtabs */
   .subtabs { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-bottom: 12px; }
-  .subtabs-3 { grid-template-columns: 1fr 1fr 1fr; }
+  .subtabs-4 { grid-template-columns: 1fr 1fr; }
   .lab-card {
     border: 1px solid var(--line); background: var(--card); border-radius: 16px;
     padding: 13px; margin-bottom: 12px; box-shadow: var(--shadow);
@@ -412,12 +412,14 @@
 
   <!-- TAB 6: CANADIAN SI LABS, CALCULATORS & ABBREVIATIONS -->
   <section id="view-labs" class="hidden">
-    <div class="subtabs subtabs-3">
-      <button class="subtab active" id="sub-lab-cards">🧪 التحاليل</button>
-      <button class="subtab" id="sub-lab-calc">🧮 حاسبة SI</button>
+    <div class="subtabs subtabs-4">
+      <button class="subtab active" id="sub-lab-cards">🧪 التحاليل (27)</button>
+      <button class="subtab" id="sub-lab-quiz">🎯 تدريب (30)</button>
+      <button class="subtab" id="sub-lab-calc">🧮 حاسبة SI (6)</button>
       <button class="subtab" id="sub-lab-abbr">🔤 الاختصارات</button>
     </div>
     <div id="labs-cards-pane"></div>
+    <div id="labs-quiz-pane" class="hidden"></div>
     <div id="labs-calc-pane" class="hidden"></div>
     <div id="view-abbrevs" class="hidden"></div>
   </section>
@@ -439,7 +441,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const LS_KEY = "pebc2026_v2_state_v1";
-  const defaultState = { learned: {}, starred: {}, fin05: {}, mocks: {}, mockStarred: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
+  const defaultState = { learned: {}, starred: {}, fin05: {}, mocks: {}, mockStarred: {}, labQuiz: {}, labQuizStar: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
   let STATE = loadState();
   if (STATE.theme === "light") document.body.classList.add("light");
   updateThemeIcon();
@@ -455,6 +457,8 @@
         fin05: p.fin05 || {},
         mocks: p.mocks || {},
         mockStarred: p.mockStarred || {},
+        labQuiz: p.labQuiz || {},
+        labQuizStar: p.labQuizStar || {},
         theme: p.theme || "dark",
         expandedPhases: p.expandedPhases || { 0: true, 1: true, 2: true }
       };
@@ -471,6 +475,8 @@
   let FAM_DATA = null;
   let ABBREVS = null;
   let LABS_DATA = null;
+  let LAB_QUIZ = null;
+  let labQuizFilter = "ALL";
   let labSub = "cards"; // "cards" | "calc" | "abbr"
   let labCat = "ALL";
   let labQuery = "";
@@ -547,17 +553,19 @@
       const cb = Date.now();
       const topics = await fetch(`./v2_topics.json?cb=${cb}`, { cache: "no-store" }).then(r => r.json());
       const vq = encodeURIComponent(topics.version || cb);
-      const [cross, fam, abbrevs, labs] = await Promise.all([
+      const [cross, fam, abbrevs, labs, labQuiz] = await Promise.all([
         fetch(`./v2_cross.json?v=${vq}`).then(r => r.json()),
         fetch(`./v2_families.json?v=${vq}`).then(r => r.json()),
         fetch(`./v2_abbrevs.json?v=${vq}`).then(r => r.json()),
         fetch(`./v2_labs.json?v=${vq}`).then(r => r.json()),
+        fetch(`./v2_lab_quiz.json?v=${vq}`).then(r => r.json()),
       ]);
       TOPICS_DATA = topics;
       CROSS_DATA = cross;
       FAM_DATA = fam;
       ABBREVS = abbrevs;
       LABS_DATA = labs;
+      LAB_QUIZ = labQuiz;
 
       // Dynamically load every audited phase JSON file (version-busted!)
       const auditedPhases = (topics.phases || []).filter(p => p.auditedCount > 0);
@@ -1277,18 +1285,22 @@
   function setLabSub(sub) {
     labSub = sub;
     $("sub-lab-cards").classList.toggle("active", sub === "cards");
+    $("sub-lab-quiz").classList.toggle("active", sub === "quiz");
     $("sub-lab-calc").classList.toggle("active", sub === "calc");
     $("sub-lab-abbr").classList.toggle("active", sub === "abbr");
     $("labs-cards-pane").classList.toggle("hidden", sub !== "cards");
+    $("labs-quiz-pane").classList.toggle("hidden", sub !== "quiz");
     $("labs-calc-pane").classList.toggle("hidden", sub !== "calc");
     $("view-abbrevs").classList.toggle("hidden", sub !== "abbr");
     if (sub === "cards") renderLabCards();
+    if (sub === "quiz") renderLabQuiz();
     if (sub === "calc") renderLabCalcs();
     if (sub === "abbr") renderAbbrevs();
   }
 
   function renderLabsHub() {
     $("sub-lab-cards").onclick = () => setLabSub("cards");
+    $("sub-lab-quiz").onclick = () => setLabSub("quiz");
     $("sub-lab-calc").onclick = () => setLabSub("calc");
     $("sub-lab-abbr").onclick = () => setLabSub("abbr");
     setLabSub(labSub);
@@ -1325,7 +1337,10 @@
         <h1>🩺 قرارات التحاليل الكندية SI (${all.length} كارت)</h1>
         <p>متى تحسب المعادلة؟ ماذا يعني الرقم المرتفع أو المنخفض؟ أي دواء تعطيه وأي دواء توقفه؟ — طبقًا للمراجع الكندية الرسمية (Diabetes Canada، Thrombosis/NAC Blood، Health Canada، BC Cancer/CSHP).</p>
       </div>
-      <button class="calc-btn" id="jumpToCalcBtn" style="margin:0 0 12px">🧮 افتح حاسبة SI التفاعلية (CrCl · الكالسيوم · الصوديوم · الفينيتوين · AG · المحوّل)</button>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:12px">
+        <button class="calc-btn" id="jumpToQuizBtn" style="margin:0;background:#0284c7">🎯 تدريب التحاليل (30 سؤال PEBC)</button>
+        <button class="calc-btn" id="jumpToCalcBtn" style="margin:0">🧮 حاسبة SI التفاعلية (6)</button>
+      </div>
       <div class="tools-grid" style="grid-template-columns:1fr;margin-bottom:10px">
         <details class="subs" style="padding:10px 12px;border-color:rgba(239,68,68,0.42)">
           <summary style="font-size:13.2px;font-weight:800">🩸 سلّم قرار الوارفارين INR الكندي (${(LABS_DATA.inrLadder||[]).length} خطوات)</summary>
@@ -1414,6 +1429,7 @@
           </article>`).join("") || `<div class="empty">لا يوجد كارت مطابق.</div>`}
       </div>`;
 
+    $("jumpToQuizBtn").addEventListener("click", () => setLabSub("quiz"));
     $("jumpToCalcBtn").addEventListener("click", () => setLabSub("calc"));
     $("labs-cards-pane").querySelectorAll("[data-labcat]").forEach(b => {
       b.addEventListener("click", () => { labCat = b.dataset.labcat; renderLabCards(); });
@@ -1430,6 +1446,115 @@
         const code = b.dataset.labtopic;
         const pIdx = findTopicPhase(code);
         if (pIdx !== null) { switchTab("topics"); openTopic(pIdx, code); }
+      });
+    });
+  }
+
+  function renderLabQuiz() {
+    const box = $("labs-quiz-pane");
+    if (!LAB_QUIZ || !LAB_QUIZ.questions) {
+      box.innerHTML = `<div class="empty">جاري تحميل أسئلة التحاليل...</div>`;
+      return;
+    }
+    const qs = LAB_QUIZ.questions;
+    const ansStore = STATE.labQuiz || (STATE.labQuiz = {});
+    const starStore = STATE.labQuizStar || (STATE.labQuizStar = {});
+    const doneCount = qs.filter(q => ansStore[q.id]).length;
+    const rightCount = qs.filter(q => ansStore[q.id] === q.ans).length;
+    const wrongCount = doneCount - rightCount;
+    const pct = doneCount ? Math.round((rightCount / doneCount) * 100) : 0;
+    const calcCount = qs.filter(q => q.isCalc).length;
+    const starCount = qs.filter(q => starStore[q.id]).length;
+
+    const list = qs.filter(q => {
+      if (labQuizFilter === "CALC") return q.isCalc;
+      if (labQuizFilter === "UNSOLVED") return !ansStore[q.id];
+      if (labQuizFilter === "WRONG") return ansStore[q.id] && ansStore[q.id] !== q.ans;
+      if (labQuizFilter === "STAR") return !!starStore[q.id];
+      return true;
+    });
+
+    box.innerHTML = `
+      <div class="hero">
+        <h1>🎯 تدريب التحاليل والحسابات الكندية SI (${qs.length} سؤال PEBC)</h1>
+        <p>حالات امتحانية أصلية بنفس أسلوب PEBC الكندي: CrCl، Apixaban، الكالسيوم والصوديوم والفينيتوين المصححين، INR/4F-PCC، البوتاسيوم، DKA، كلوزابين، Hy's Law، الباراسيتامول، وAnion Gap — مع تصحيح فوري وشرح إنجليزي ومصري.</p>
+        <div class="stats-row">
+          <span class="chip teal">محلول: ${doneCount}/${qs.length}</span>
+          <span class="chip" style="border-color:rgba(16,185,129,0.5);color:#6ee7b7">✅ صح: ${rightCount}</span>
+          <span class="chip" style="border-color:rgba(239,68,68,0.5);color:#fca5a5">❌ خطأ: ${wrongCount}</span>
+          <span class="chip">الدقة: ${pct}%</span>
+        </div>
+      </div>
+      <div class="chip-row" style="margin-bottom:10px">
+        <button class="fbtn ${labQuizFilter==="ALL"?"active":""}" data-lqf="ALL">الكل (${qs.length})</button>
+        <button class="fbtn ${labQuizFilter==="CALC"?"active":""}" data-lqf="CALC">🧮 حسابات (${calcCount})</button>
+        <button class="fbtn ${labQuizFilter==="UNSOLVED"?"active":""}" data-lqf="UNSOLVED">لم يُحل (${qs.length - doneCount})</button>
+        <button class="fbtn ${labQuizFilter==="WRONG"?"active":""}" data-lqf="WRONG">أخطائي (${wrongCount})</button>
+        <button class="fbtn ${labQuizFilter==="STAR"?"active":""}" data-lqf="STAR">⭐ مميزة (${starCount})</button>
+        <button class="fbtn" id="resetLabQuizBtn" style="border-color:rgba(239,68,68,0.45);color:#fca5a5">🔄 تصفير</button>
+      </div>
+      <div>
+        ${list.map(q => {
+          const picked = ansStore[q.id];
+          const isStar = !!starStore[q.id];
+          const isRight = picked && picked === q.ans;
+          return `
+            <article class="lab-card" style="border-color:${picked ? (isRight ? "rgba(16,185,129,0.45)" : "rgba(239,68,68,0.45)") : "var(--line)"}">
+              <div class="lab-head">
+                <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+                  <span class="chip teal" style="direction:ltr">${esc(q.id)}</span>
+                  <span class="chip" style="direction:ltr">${esc(q.cat)}</span>
+                  ${q.isCalc ? `<span class="chip t1">🧮 CALC</span>` : ""}
+                </div>
+                <button class="act-btn star ${isStar ? "on" : ""}" data-lqstar="${esc(q.id)}" style="padding:4px 9px;font-size:12px">${isStar ? "⭐ مميزة" : "☆ تمييز"}</button>
+              </div>
+              <div class="en" style="font-weight:700;margin:6px 0 10px">${esc(q.stem)}</div>
+              <div style="display:flex;flex-direction:column;gap:6px;direction:ltr">
+                ${["A","B","C","D"].map(k => {
+                  let cls = "";
+                  if (picked) {
+                    if (k === q.ans) cls = "ok";
+                    else if (k === picked) cls = "bad";
+                  }
+                  return `<button class="opt-btn ${cls}" data-lqid="${esc(q.id)}" data-lqopt="${k}" style="text-align:left"><span class="opt-key">${k}.</span><span>${esc(q.opts[k])}</span></button>`;
+                }).join("")}
+              </div>
+              ${picked ? `
+                <div style="margin-top:10px;border-radius:11px;padding:9px 10px;background:${isRight ? "rgba(16,185,129,0.11)" : "rgba(239,68,68,0.11)"};border:1px solid ${isRight ? "rgba(16,185,129,0.38)" : "rgba(239,68,68,0.38)"}">
+                  <div style="font-weight:800;font-size:12.5px;margin-bottom:5px">${isRight ? "✅ إجابة صحيحة!" : `❌ الإجابة الصحيحة: ${q.ans}`}</div>
+                  <div class="en" style="font-size:12.3px">${esc(q.re)}</div>
+                  <div class="ar" style="font-size:12.5px;margin-top:6px">${esc(q.ra)}</div>
+                </div>` : ""}
+            </article>`;
+        }).join("") || `<div class="empty">لا توجد أسئلة مطابقة لهذا الفلتر.</div>`}
+      </div>`;
+
+    box.querySelectorAll("[data-lqf]").forEach(b => {
+      b.addEventListener("click", () => { labQuizFilter = b.dataset.lqf; renderLabQuiz(); });
+    });
+    const rst = $("resetLabQuizBtn");
+    if (rst) rst.addEventListener("click", () => {
+      STATE.labQuiz = {};
+      saveState();
+      labQuizFilter = "ALL";
+      toast("تم تصفير تدريب التحاليل");
+      renderLabQuiz();
+    });
+    box.querySelectorAll("[data-lqstar]").forEach(b => {
+      b.addEventListener("click", () => {
+        const id = b.dataset.lqstar;
+        if (STATE.labQuizStar[id]) delete STATE.labQuizStar[id];
+        else STATE.labQuizStar[id] = 1;
+        saveState();
+        renderLabQuiz();
+      });
+    });
+    box.querySelectorAll("[data-lqid]").forEach(b => {
+      b.addEventListener("click", () => {
+        const id = b.dataset.lqid;
+        STATE.labQuiz[id] = b.dataset.lqopt;
+        saveState();
+        renderLabQuiz();
       });
     });
   }
@@ -1769,6 +1894,18 @@
         </div>
       </div>
       <div class="phases-grid">
+        <button class="phase-tile audited" id="goLabQuizFromMocks" style="border-color:rgba(56,189,248,0.5)">
+          <div class="pt-top">
+            <div class="pt-icon">🎯</div>
+            <span class="pt-code">LABS SI</span>
+          </div>
+          <div class="pt-title-ar">تدريب التحاليل والحسابات</div>
+          <div class="pt-title-en" style="direction:rtl;text-align:right">أسئلة PEBC على CrCl والكالسيوم وINR وDKA وTDM</div>
+          <div class="pt-stats">
+            <span class="chip teal">30 سؤال</span>
+            <span class="chip">${Object.keys(STATE.labQuiz||{}).length}/30</span>
+          </div>
+        </button>
         ${MOCK_META.map(m => {
           const items = m.key === "fin07" ? [] : getMockItems(m.key);
           const store = m.key === "fin07" ? {} : getMockStore(m.key);
@@ -1793,6 +1930,8 @@
         }).join("")}
       </div>`;
 
+    const glq = $("goLabQuizFromMocks");
+    if (glq) glq.addEventListener("click", () => { labSub = "quiz"; switchTab("labs"); });
     box.querySelectorAll("[data-mkey]").forEach(btn => {
       btn.addEventListener("click", () => openMock(btn.dataset.mkey));
     });

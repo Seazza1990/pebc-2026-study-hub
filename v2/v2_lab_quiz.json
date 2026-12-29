@@ -1,0 +1,456 @@
+{
+  "version": "2026.12.28-v2-m21",
+  "count": 30,
+  "questions": [
+    {
+      "id": "LABQ-01",
+      "cat": "RENAL",
+      "isCalc": true,
+      "stem": "A 79-year-old woman (weight 48 kg, height 160 cm) has SCr 98 µmol/L. Lab-reported eGFR is 50 mL/min/1.73 m². She needs renal dosing review for a narrow-margin drug. Using Canadian Cockcroft-Gault (SI), what is her CrCl and which weight must you use?",
+      "opts": {
+        "A": "CrCl ~31.1 mL/min using actual weight (48 kg, since TBW < IBW 52.4 kg)",
+        "B": "CrCl ~50.0 mL/min using lab eGFR directly",
+        "C": "CrCl ~33.9 mL/min using IBW (52.4 kg)",
+        "D": "CrCl ~36.8 mL/min using male constant 1.23"
+      },
+      "ans": "A",
+      "re": "IBW (female, 160 cm ≈ 63 in) = 45.5 + 2.3×3 = 52.4 kg. Because actual weight (48 kg) < IBW, use TBW (48 kg)! CrCl = [(140−79) × 48 × 1.04] ÷ 98 = 31.1 mL/min. Lab eGFR overestimates clearance sharply in frail low-weight elderly — critical for drugs like dabigatran, enoxaparin, vancomycin, and nitrofurantoin (<30 avoid)!",
+      "ra": "الوزن المثالي (سيدة 160 سم) = 52.4 كجم. طالما الوزن الفعلي (48 كجم) أقل من المثالي بنستخدم الوزن الفعلي! المعادلة الكندية: (140−79) × 48 × 1.04 ÷ 98 = 31.1 مل/دقيقة. فخ شائع جدًا: الـ eGFR بيدي رقم أكبر ومضلل في كبار السن النحاف!"
+    },
+    {
+      "id": "LABQ-02",
+      "cat": "RENAL",
+      "isCalc": true,
+      "stem": "A 65-year-old man (actual weight 110 kg, height 175 cm) has SCr 120 µmol/L. Which Cockcroft-Gault (SI) estimate is MOST appropriate for renal drug dosing?",
+      "opts": {
+        "A": "~84.6 mL/min using actual weight (110 kg)",
+        "B": "~54.2 mL/min using Ideal Body Weight (~70.5 kg)",
+        "C": "~66.3 mL/min using Adjusted Body Weight (~86.3 kg)",
+        "D": "~56.1 mL/min using female constant 1.04"
+      },
+      "ans": "C",
+      "re": "IBW (male, 175 cm ≈ 68.9 in) = 50 + 2.3×8.9 = 70.5 kg. TBW (110 kg) is 156% of IBW (>120% → obese!). Use ABW = IBW + 0.4×(TBW−IBW) = 86.3 kg. CrCl = (75 × 86.3 × 1.23) ÷ 120 = 66.3 mL/min! Using TBW wildly overestimates renal clearance in obesity.",
+      "ra": "الوزن المثالي للرجل = 70.5 كجم، والوزن الفعلي 110 كجم يعني أكتر من 120% من المثالي (سمنة)! إذن نستخدم الوزن المعدل ABW = 86.3 كجم، وCrCl = (75 × 86.3 × 1.23) ÷ 120 = 66.3 مل/دقيقة. استخدام الوزن الفعلي يضخم الرقم غلط!"
+    },
+    {
+      "id": "LABQ-03",
+      "cat": "RENAL",
+      "isCalc": false,
+      "stem": "An 82-year-old woman with non-valvular atrial fibrillation weighs 64 kg and has SCr 136 µmol/L. She is prescribed apixaban. What is the CORRECT dose?",
+      "opts": {
+        "A": "Apixaban 5 mg PO BID (weight >60 kg, so standard AF dose)",
+        "B": "Switch to dabigatran 150 mg BID",
+        "C": "Apixaban 5 mg PO OD",
+        "D": "Apixaban 2.5 mg PO BID (meets ≥2 dose-reduction criteria)"
+      },
+      "ans": "D",
+      "re": "Apixaban AF dose reduction to 2.5 mg BID requires ≥2 of 3 criteria: (1) Age ≥80 y (YES, 82), (2) Weight ≤60 kg (NO, 64), (3) SCr ≥133 µmol/L / 1.5 mg/dL (YES, 136!). That is 2 of 3 → reduce to 2.5 mg PO BID! Classic SI conversion trap: 1.5 mg/dL = 133 µmol/L.",
+      "ra": "تخفيض جرعة apixaban في الرجفان الأذيني إلى 2.5 مجم مرتين يوميًا يتطلب شرطين من 3: العمر ≥80 (نعم 82)، الوزن ≤60 (لا 64)، الكرياتينين ≥133 µmol/L (نعم 136!). كده تحقق شرطان إذن الجرعة 2.5 مجم مرتين يوميًا."
+    },
+    {
+      "id": "LABQ-04",
+      "cat": "RENAL",
+      "isCalc": false,
+      "stem": "A healthy 44-year-old man (weight 92 kg, SCr 65 µmol/L) with newly diagnosed non-valvular atrial fibrillation has CrCl 124 mL/min. Which DOAC has a SPECIFIC Canadian/regulatory warning against use in AF at his renal function?",
+      "opts": {
+        "A": "Apixaban",
+        "B": "Edoxaban",
+        "C": "Rivaroxaban",
+        "D": "Dabigatran"
+      },
+      "ans": "B",
+      "re": "Edoxaban (Lixiana®) MUST BE AVOIDED in AF when CrCl >95 mL/min because of decreased efficacy / paradoxical HIGHER risk of ischemic stroke compared to warfarin! (Also remember: reduce edoxaban to 30 mg OD if CrCl 15–50, weight ≤60 kg, or strong P-gp inhibitor.)",
+      "ra": "دواء edoxaban (Lixiana®) ممنوع يُستخدم في الرجفان الأذيني لو CrCl أعلى من 95 مل/دقيقة لأن فاعليته بتقل وخطر الجلطة الدماغية بيزيد عكسيًا!"
+    },
+    {
+      "id": "LABQ-05",
+      "cat": "RENAL",
+      "isCalc": false,
+      "stem": "A 66-year-old man started ramipril 5 mg daily 2 weeks ago for diabetic CKD. His baseline SCr was 90 µmol/L (K+ 4.4 mmol/L). Today SCr is 112 µmol/L and K+ is 4.7 mmol/L. He feels well with BP 126/74. What is the BEST action?",
+      "opts": {
+        "A": "Stop ramipril immediately due to acute kidney injury",
+        "B": "Switch ramipril to dual ACEi + ARB therapy",
+        "C": "Continue ramipril and recheck SCr/K+ (expected ≤30% rise)",
+        "D": "Start sodium zirconium cyclosilicate immediately"
+      },
+      "ans": "C",
+      "re": "Percent SCr rise = (112 − 90) ÷ 90 × 100 = +24.4%! Up to a ≤30% rise in SCr after starting ACEi/ARB with K+ <5.5 mmol/L is an EXPECTED benign hemodynamic effect (efferent arteriole dilation) and actually predicts long-term renoprotection! Continue ramipril and recheck. NEVER combine ACEi + ARB.",
+      "ra": "نسبة الزيادة = (112−90) ÷ 90 = 24.4% (أقل من 30%) والبوتاسيوم 4.7 (<5.5)! دي زيادة متوقعة وطبيعية بعد بدء ACEi/ARB — كمّل ramipril وتابع التحليل. أبدًا لا تجمع ACEi مع ARB!"
+    },
+    {
+      "id": "LABQ-06",
+      "cat": "RENAL",
+      "isCalc": true,
+      "stem": "A 76-year-old woman taking ramipril, furosemide, and newly added OTC ibuprofen for knee pain presents dizzy and dry. Labs: Urea 18 mmol/L, SCr 125 µmol/L (baseline 82 µmol/L). What is her SI Urea:SCr ratio and the classic diagnosis?",
+      "opts": {
+        "A": "Ratio 144 (SI >100) — Pre-renal 'Triple Whammy' AKI",
+        "B": "Ratio 14.4 — Post-renal obstruction",
+        "C": "Ratio 0.14 — Intrinsic ATN",
+        "D": "Normal ratio — continue ibuprofen and add naproxen"
+      },
+      "ans": "A",
+      "re": "SI Urea:SCr ratio = [Urea (mmol/L) × 1000] ÷ SCr (µmol/L) = (18 × 1000) ÷ 125 = 144 (>100 SI, equivalent to US BUN:Cr >20:1!). Combined with SCr jump >50% on ACEi + diuretic + NSAID = classic 'Triple Whammy' pre-renal AKI. Hold all three temporarily and hydrate!",
+      "ra": "النسبة الكندية = (اليوريا 18 × 1000) ÷ الكرياتينين 125 = 144 (أعلى من 100 = سبب قبل الكلى!). مع ثلاثي الضربة القاضية للكلى (ACEi مع مدرّ بول وNSAID) لازم توقف التلاتة مؤقتًا وتعوّض سوائل."
+    },
+    {
+      "id": "LABQ-07",
+      "cat": "RENAL",
+      "isCalc": false,
+      "stem": "A 38-year-old HIV-positive man started bictegravir/emtricitabine/TAF 3 weeks ago. Baseline SCr 80 µmol/L → today 94 µmol/L (+17%). Urinalysis is completely bland, BP normal, asymptomatic. Most likely explanation?",
+      "opts": {
+        "A": "Severe drug-induced glomerulonephritis — stop ART",
+        "B": "Hyperkalemic renal failure — start hemodialysis",
+        "C": "Rhabdomyolysis from emtricitabine",
+        "D": "Pseudo-elevation of SCr via blocked tubular creatinine secretion (not true AKI)"
+      },
+      "ans": "D",
+      "re": "Bictegravir, dolutegravir, cobicistat, trimethoprim (TMP-SMX), cimetidine, and fenofibrate can cause a mild (~10–20%) PSEUDO-RISE in SCr by inhibiting tubular creatinine secretion (OCT2/MATE1) WITHOUT reducing true GFR or harming the kidney! Reassure & monitor trend.",
+      "ra": "دواء bictegravir (وكذلك dolutegravir وTMP-SMX وcimetidine وfenofibrate) يمنع إفراز الكرياتينين من الأنابيب الكلوية فيرفع الرقم كذبًا بدون ضرر حقيقي للكلى! طالما الزيادة بسيطة بدون أعراض نتابع فقط."
+    },
+    {
+      "id": "LABQ-08",
+      "cat": "RENAL",
+      "isCalc": false,
+      "stem": "A 69-year-old man with T2D, HF, and CKD started empagliflozin 10 mg daily when his eGFR was 34 mL/min/1.73 m². Four weeks later he feels great, no volume depletion, and eGFR is 24. Best action?",
+      "opts": {
+        "A": "Stop empagliflozin because glycemic effect is gone below eGFR 45",
+        "B": "Continue empagliflozin for cardio-renal protection (initiate ≥20; continue until dialysis)",
+        "C": "Switch empagliflozin to glyburide",
+        "D": "Double empagliflozin to 25 mg daily"
+      },
+      "ans": "B",
+      "re": "Under current Canadian CKD/HF guidance (Diabetes Canada / CCS): empagliflozin/dapagliflozin can be INITIATED down to eGFR ≥20 mL/min/1.73 m² and CONTINUED until dialysis! Even when glycemic lowering fades below eGFR 45, kidney/HF mortality protection remains powerful. (Remember: hold during acute illness & 3 d pre-op!)",
+      "ra": "حسب إرشادات كندا الحديثة: نبدأ SGLT2i حتى eGFR ≥20 ونستمر عليه لحد الغسيل الكلوي لحماية القلب والكلى حتى لو خف تأثيره على السكر! نوقفه فقط وقت المرض الحاد أو قبل العمليات بـ 3 أيام."
+    },
+    {
+      "id": "LABQ-09",
+      "cat": "RENAL",
+      "isCalc": false,
+      "stem": "A 62-year-old woman with T2D and CKD is on max ramipril and empagliflozin. Labs: eGFR 42 mL/min/1.73 m², ACR 18 mg/mmol, K+ 5.3 mmol/L. Can you INITIATE finerenone (Kerendia®) today?",
+      "opts": {
+        "A": "NO — do NOT initiate finerenone because K+ >5.0 mmol/L",
+        "B": "Yes, start finerenone 20 mg daily",
+        "C": "Yes, start finerenone 10 mg daily",
+        "D": "NO — finerenone is only allowed if eGFR >60"
+      },
+      "ans": "A",
+      "re": "Finerenone (Kerendia®) initiation requires eGFR ≥25, ACR >3 mg/mmol, AND K+ ≤5.0 mmol/L! With K+ 5.3 mmol/L, DO NOT start today (check diet/meds/recheck K+). Once K+ ≤5.0: start 10 mg OD if eGFR 25–59 (20 mg if ≥60) and recheck K+ in 4 weeks!",
+      "ra": "لبدء finerenone لازم eGFR ≥25 وACR >3 والأهم البوتاسيوم K+ ≤5.0! هنا البوتاسيوم 5.3 فممنوع البدء النهاردة. (ولما البوتاسيوم يتضبط: الجرعة 10 مجم لو eGFR 25–59، و20 مجم لو ≥60)."
+    },
+    {
+      "id": "LABQ-10",
+      "cat": "ELEC",
+      "isCalc": false,
+      "stem": "A patient with CKD arrives weak with serum K+ 6.6 mmol/L and peaked T waves on ECG. Which medication MUST be administered FIRST?",
+      "opts": {
+        "A": "Oral sodium zirconium cyclosilicate (Lokelma®)",
+        "B": "IV regular insulin + dextrose 50%",
+        "C": "IV calcium gluconate",
+        "D": "Oral furosemide"
+      },
+      "ans": "C",
+      "re": "With ECG changes (peaked T waves, wide QRS) or severe hyperkalemia ≥6.5, give IV CALCIUM GLUCONATE FIRST! It stabilizes the myocardial membrane within 1–3 minutes to prevent fatal VF/asystole (note: it does NOT lower serum K+!). Immediately follow with IV insulin + dextrose (± salbutamol) to shift K+, then loop/binder to remove K+.",
+      "ra": "بوتاسيوم 6.6 مع تغييرات ECG دي طوارئ قلب! أول دواء يُعطى فورًا هو كالسيوم جلوكونات وريدي عشان يثبت غشاء القلب ويمنع توقفه خلال 1–3 دقائق (لا ينزل البوتاسيوم!)، وبعدين إنسولين مع جلوكوز لإدخال البوتاسيوم للخلايا، وبعدين مدرات أو Lokelma."
+    },
+    {
+      "id": "LABQ-11",
+      "cat": "ELEC",
+      "isCalc": false,
+      "stem": "A 78-year-old HF patient taking digoxin 0.125 mg daily and furosemide 40 mg daily presents with nausea, confusion, and yellow-green halos around lights. Digoxin level is 1.0 nmol/L (within HF target 0.6–1.2!), SCr 90 µmol/L, K+ 2.8 mmol/L. Why is she toxic?",
+      "opts": {
+        "A": "Impossible — normal digoxin level rules out toxicity",
+        "B": "Hypokalemia (K+ 2.8) markedly increases digoxin binding/toxicity even at normal levels",
+        "C": "Hypernatremia caused the visual halos",
+        "D": "Furosemide directly mimics xanthopsia"
+      },
+      "ans": "B",
+      "re": "Digoxin competes with K+ at the Na+/K+-ATPase binding site! Hypokalemia (also ↓Mg2+ and ↑Ca2+) dramatically amplifies digoxin toxicity even when serum digoxin is completely normal (1.0 nmol/L). Check & correct K+ and Mg2+, hold digoxin, monitor ECG!",
+      "ra": "نقص البوتاسيوم (2.8) بيزوّد ارتباط الديجوكسين بمضخة القلب فيعمل تسمم كامل (غثيان وهالات صفراء-خضراء!) حتى لو مستوى الديجوكسين نفسه طبيعي (1.0 nmol/L)! لازم نوقف الديجوكسين ونعوّض البوتاسيوم والماغنسيوم فورًا."
+    },
+    {
+      "id": "LABQ-12",
+      "cat": "ELEC",
+      "isCalc": false,
+      "stem": "A patient taking pantoprazole 40 mg daily for 4 years and HCTZ 25 mg daily has persistent K+ 2.9 mmol/L despite oral KCl 60 mmol/day. Which hidden lab MUST you check immediately?",
+      "opts": {
+        "A": "Serum uric acid",
+        "B": "Serum amylase",
+        "C": "Total cholesterol",
+        "D": "Serum magnesium (Mg²⁺)"
+      },
+      "ans": "D",
+      "re": "Hypomagnesemia (classic with chronic PPIs + diuretics + alcohol) causes refractory renal K+ wasting (ROMK channel remains open!). You CANNOT correct hypokalemia reliably until you check and replace Magnesium first! (Normal Mg²⁺: 0.70–1.05 mmol/L.)",
+      "ra": "نقص الماغنسيوم (مشهور مع PPI لسنوات مع مدرّات البول) بيمنع الكلى من الاحتفاظ بالبوتاسيوم فالبوتاسيوم مبيعلاش مهما اديت KCl! لازم تفحص وتعوّض الماغنسيوم الأول."
+    },
+    {
+      "id": "LABQ-13",
+      "cat": "ELEC",
+      "isCalc": true,
+      "stem": "A patient in DKA has measured Na+ 126 mmol/L and blood glucose 35.6 mmol/L. Using the Canadian SI Katz formula, what is his CORRECTED sodium?",
+      "opts": {
+        "A": "135.0 mmol/L — normal (low measured Na was dilutional)",
+        "B": "126.0 mmol/L — severe true hyponatremia",
+        "C": "144.0 mmol/L — severe hypernatremia",
+        "D": "130.8 mmol/L — still moderate hyponatremia"
+      },
+      "ans": "A",
+      "re": "Katz SI formula: Corrected Na+ = Measured Na+ + 0.3 × (Glucose − 5.6) = 126 + 0.3 × (35.6 − 5.6) = 126 + 0.3 × 30 = 135.0 mmol/L! This is NORMAL (135–145) — the measured Na+ of 126 was simply osmotic water dilution from hyperglycemia!",
+      "ra": "المعادلة الكندية: الصوديوم المصحح = المقاس + 0.3 × (الجلوكوز − 5.6) = 126 + 0.3 × 30 = 135.0 mmol/L! يعني الصوديوم الحقيقي طبيعي والانخفاض كان كاذب بسبب السكر العالي."
+    },
+    {
+      "id": "LABQ-14",
+      "cat": "ELEC",
+      "isCalc": false,
+      "stem": "A 75-year-old woman started citalopram 20 mg and HCTZ 12.5 mg 3 weeks ago. Today she is mildly confused with Na+ 121 mmol/L (chronic >48 h). To prevent Osmotic Demyelination Syndrome (ODS), what is the MAXIMUM safe Na+ correction over the first 24 hours?",
+      "opts": {
+        "A": "≤18–20 mmol/L per 24 hours",
+        "B": "Correct immediately to 140 mmol/L within 6 hours",
+        "C": "≤6–8 mmol/L per 24 hours",
+        "D": "1 mmol/L per hour (24 mmol/L/day)"
+      },
+      "ans": "C",
+      "re": "Chronic hyponatremia (>48 h, classically SSRI/SNRI + thiazide SIADH in elderly women!) MUST be corrected slowly — MAX ≤6–8 mmol/L per 24 hours to prevent irreversible Osmotic Demyelination Syndrome (ODS / locked-in syndrome)! Stop culprit HCTZ/citalopram.",
+      "ra": "في نقص الصوديوم المزمن (>48 ساعة — أشهر سبب له في المسنات ثيازيد مع SSRI)، الحد الأقصى الآمن للرفع هو ≤6–8 mmol/L في أول 24 ساعة عشان نمنع تلف جذع المخ الخطير (ODS)! وأوقف الدواء المسبب فورًا."
+    },
+    {
+      "id": "LABQ-15",
+      "cat": "ELEC",
+      "isCalc": true,
+      "stem": "A hospitalized cancer patient has Total Ca²⁺ 2.75 mmol/L and Albumin 25 g/L. Using Canadian SI units, what is her Corrected Calcium and FIRST treatment step?",
+      "opts": {
+        "A": "2.45 mmol/L — normal, observe only",
+        "B": "3.05 mmol/L — true hypercalcemia; give IV 0.9% NaCl FIRST",
+        "C": "3.05 mmol/L — give IV furosemide alone FIRST",
+        "D": "14.75 mmol/L — using US 0.8 formula"
+      },
+      "ans": "B",
+      "re": "Canada SI formula: Corrected Ca = 2.75 + 0.02 × (40 − 25) = 2.75 + 0.30 = 3.05 mmol/L (TRUE hypercalcemia >2.60!). Trap: NEVER use US 0.8 × (4.0 − Alb)! FIRST treatment step for significant hypercalcemia is aggressive IV 0.9% NaCl hydration (NOT furosemide first!), then IV bisphosphonate (zoledronic acid/pamidronate) or denosumab if renal failure.",
+      "ra": "المعادلة الكندية: 2.75 + 0.02 × (40 − 25) = 3.05 mmol/L (ارتفاع كالسيوم حقيقي!). فخ أمريكا: لا تستخدم 0.8! الخطوة الأولى هي محلول ملح 0.9% وريدي بكثرة (وليس لازكس الأول!) ثم bisphosphonate وريدي."
+    },
+    {
+      "id": "LABQ-16",
+      "cat": "COAG",
+      "isCalc": false,
+      "stem": "An AF patient stable on warfarin (target 2.0–3.0) completed a 3-day course of TMP-SMX for UTI. Today he has NO bleeding, feels completely well, and INR is 7.2. Best Canadian management?",
+      "opts": {
+        "A": "Give 4F-PCC (Octaplex®) + IV Vitamin K 10 mg",
+        "B": "Give high-dose Vitamin K 10 mg IM",
+        "C": "Switch permanently to dabigatran tomorrow while INR is 7.2",
+        "D": "Hold 1–2 doses of warfarin and recheck INR in 1–3 days (no routine Vitamin K)"
+      },
+      "ans": "D",
+      "re": "For INR >4.5 to 10 WITHOUT clinically significant bleeding (ASH / Thrombosis Canada / NAC Blood Canada): simply HOLD 1–2 doses of warfarin and recheck INR closely! Routine Vitamin K is NOT required unless high bleeding risk (if used, low-dose PO 1–2.5 mg). NEVER give PCC without bleeding or IM Vitamin K!",
+      "ra": "لو INR بين 4.5 و10 بدون نزيف: نوقف جرعة أو اتنين من الوارفارين ونتابع التحليل فقط (بدون فيتامين K روتيني وبدون PCC)! وممنوع فيتامين K عضلي!"
+    },
+    {
+      "id": "LABQ-17",
+      "cat": "COAG",
+      "isCalc": false,
+      "stem": "A patient on warfarin presents with NO bleeding, no bruising, and an INR of 11.4. What is the MOST appropriate management?",
+      "opts": {
+        "A": "Hold warfarin + give low-dose ORAL Vitamin K (2.5–5 mg) and recheck INR in 24 h",
+        "B": "Hold warfarin only without any Vitamin K",
+        "C": "Give 4F-PCC 50 IU/kg IV immediately",
+        "D": "Give Vitamin K 10 mg SC"
+      },
+      "ans": "A",
+      "re": "For INR >10 WITHOUT major bleeding: hold warfarin AND give low-dose ORAL Vitamin K (2.5–5 mg; the injectable vial can be given PO!) and recheck INR in 24 h. PCC is NOT recommended for elevated INR without bleeding or urgent surgery.",
+      "ra": "لو INR أعلى من 10 بدون نزيف: نوقف الوارفارين وندي فيتامين K فموي بجرعة صغيرة (2.5–5 مجم — ويمكن إعطاء أمبول الحقن بالفم!) ونعيد التحليل خلال 24 ساعة. بدون PCC طالما مفيش نزيف."
+    },
+    {
+      "id": "LABQ-18",
+      "cat": "COAG",
+      "isCalc": true,
+      "stem": "An 80 kg man on warfarin (NO history of HIT) presents with acute intracranial hemorrhage and INR 7.0. Under NAC Blood Canada guidelines, what is the CORRECT 4F-PCC + Vitamin K regimen?",
+      "opts": {
+        "A": "4F-PCC 4,000 IU single dose + IV Vitamin K 10 mg",
+        "B": "4F-PCC 2,000 IU alone (skip Vitamin K)",
+        "C": "4F-PCC 3,000 IU single dose (50 IU/kg capped!) + IV Vitamin K 10 mg CONCURRENTLY",
+        "D": "IM Vitamin K 10 mg alone"
+      },
+      "ans": "C",
+      "re": "NAC Blood Canada 4F-PCC dosing: INR 2–<4 → 25 IU/kg; INR 4–6 → 35 IU/kg; INR >6 → 50 IU/kg — BUT single dose MUST NOT exceed 3,000 IU! (80 kg × 50 IU/kg = 4,000 IU → CAP at 3,000 IU!). ALWAYS give IV Vitamin K 10 mg concurrently because PCC's effect fades in ~6 h just as Vitamin K begins working!",
+      "ra": "في نزيف المخ مع INR >6: الجرعة 50 وحدة/كجم (80 × 50 = 4,000) ولكن الحد الأقصى للجرعة الواحدة في كندا هو 3,000 وحدة! لازم نعطي معاه فيتامين K وريدي 10 مجم في نفس الوقت لأن مفعول PCC يخلص بعد ~6 ساعات لما يبدأ فيتامين K يشتغل."
+    },
+    {
+      "id": "LABQ-19",
+      "cat": "COAG",
+      "isCalc": false,
+      "stem": "A 71-year-old woman taking apixaban 5 mg BID for AF presents to a Canadian emergency department with life-threatening intracranial bleeding. Which reversal agent is the STANDARD Canadian choice?",
+      "opts": {
+        "A": "Andexanet alfa (Andexxa)",
+        "B": "4F-PCC (Octaplex® / Beriplex®)",
+        "C": "Idarucizumab (Praxbind®)",
+        "D": "Protamine sulfate"
+      },
+      "ans": "B",
+      "re": "CRITICAL 2025–2026 CANADA UPDATE: Andexanet alfa (Andexxa) is NOT approved by Health Canada (and was withdrawn from the US market Dec 22, 2025 due to fatal thrombosis!). Canadian standard for severe Factor Xa inhibitor (apixaban/rivaroxaban/edoxaban) bleeding is 4F-PCC (2,000 IU fixed or 25–50 IU/kg, max 3,000 IU). Idarucizumab (Praxbind®) reverses dabigatran ONLY!",
+      "ra": "فخ كندي مهم جدًا (2025–2026): دواء Andexxa غير معتمد في كندا (واتسحب من أمريكا ديسمبر 2025)! لعكس نزيف apixaban/rivaroxaban/edoxaban الخطير في كندا نستخدم 4F-PCC. أما Praxbind® فلـ dabigatran فقط، والبروتامين للهيبارين!"
+    },
+    {
+      "id": "LABQ-20",
+      "cat": "COAG",
+      "isCalc": false,
+      "stem": "On day 7 of IV unfractionated heparin (UFH), a patient's platelets drop from 260 → 105 ×10⁹/L (>50% drop) and he develops a new swollen calf (DVT). What is the IMMEDIATE best action?",
+      "opts": {
+        "A": "Switch UFH to enoxaparin (LMWH)",
+        "B": "Stop ALL heparin (incl. flushes) + start warfarin alone today",
+        "C": "Transfuse platelets immediately and continue UFH",
+        "D": "Stop ALL heparin (incl. flushes & LMWH) + start non-heparin anticoagulant (argatroban/danaparoid/fondaparinux)"
+      },
+      "ans": "D",
+      "re": "Classic HIT (high 4Ts score: >50% platelet drop days 5–10 + thrombosis)! STOP ALL heparin immediately (including catheter flushes & LMWH — cross-reacts ~100%!) and start a NON-heparin anticoagulant (argatroban, danaparoid, or fondaparinux). Do NOT start warfarin until platelets recover ≥150 ×10⁹/L (risk of venous limb gangrene!).",
+      "ra": "انخفاض الصفائح >50% بعد 5–10 أيام من الهيبارين مع جلطة جديدة = HIT! أوقف كل الهيبارين فورًا (بما فيه غسيل الكانيولا وLMWH) وابدأ بديل غير هيبارين (argatroban أو danaparoid أو fondaparinux). ممنوع الوارفارين قبل رجوع الصفائح ≥150!"
+    },
+    {
+      "id": "LABQ-21",
+      "cat": "HEME",
+      "isCalc": false,
+      "stem": "A 68-year-old man taking metformin for 11 years presents with fatigue, numbness in both toes, Hgb 98 g/L, and MCV 108 fL. Which action is SAFEST first?",
+      "opts": {
+        "A": "Check and treat Vitamin B12 deficiency FIRST (rule out B12 before giving folate alone!)",
+        "B": "Start folic acid 5 mg daily empirically",
+        "C": "Start oral ferrous sulfate 300 mg TID",
+        "D": "Stop metformin solely for anemia"
+      },
+      "ans": "A",
+      "re": "Macrocytic anemia (MCV >100 fL) + paresthesia + long-term metformin = classic Vitamin B12 deficiency! NEVER give folic acid monotherapy before ruling out/treating B12 — folate corrects the anemia/MCV while irreversible B12 neurological damage worsens silently! Note Canadian Hgb units: 98 g/L (= 9.8 g/dL).",
+      "ra": "أنيميا كبيرة الكريات (MCV 108) مع تنميل وميتفورمين لسنوات = نقص B12! ممنوع تدي فوليك أسيد لوحده قبل ما تفحص وتعالج B12، لأن الفوليك يخفي الأنيميا ويسيب تلف الأعصاب يكمل بلا توقف!"
+    },
+    {
+      "id": "LABQ-22",
+      "cat": "HEME",
+      "isCalc": false,
+      "stem": "A schizophrenia patient on clozapine (week 10, non-BEN) has a routine weekly CBC showing WBC 3.1 ×10⁹/L and ANC 1.7 ×10⁹/L. He is afebrile with no sore throat. Under Health Canada monitoring rules, what is the status and required action?",
+      "opts": {
+        "A": "GREEN — continue normally and repeat in 4 weeks",
+        "B": "RED ALERT — discontinue clozapine permanently today",
+        "C": "YELLOW ALERT — continue clozapine and repeat WBC/ANC TWICE weekly until ANC ≥2.0",
+        "D": "Start IV piperacillin-tazobactam immediately"
+      },
+      "ans": "C",
+      "re": "Health Canada clozapine zones (non-BEN): GREEN ≥2.0 ×10⁹/L | YELLOW 1.5 to <2.0 ×10⁹/L (or drop ≥1.5 over 4 wks) → continue clozapine + repeat CBC TWICE weekly until back ≥2.0! | RED <1.5 ×10⁹/L → STOP immediately! (Trap: Canadian thresholds are stricter than US FDA REMS!)",
+      "ra": "حسب نظام Health Canada للكلوزابين (الأشد من أمريكا!): أخضر ≥2.0 · أصفر (1.5 إلى أقل من 2.0) = كمل الدواء مع إعادة التحليل مرتين أسبوعيًا حتى يعود ≥2.0 · أحمر (<1.5) = أوقف فورًا! هنا ANC 1.7 إذن YELLOW."
+    },
+    {
+      "id": "LABQ-23",
+      "cat": "HEME",
+      "isCalc": false,
+      "stem": "A breast cancer patient 10 days post-chemotherapy has a single oral temperature of 38.4°C and ANC 0.3 ×10⁹/L. She feels mildly fatigued. Best IMMEDIATE action?",
+      "opts": {
+        "A": "Give acetaminophen and recheck temperature in 24 h at home",
+        "B": "Immediate ER transfer for IV empiric antipseudomonal β-lactam (e.g., piperacillin-tazobactam)",
+        "C": "Start oral amoxicillin for 7 days",
+        "D": "Give oral filgrastim only and discharge"
+      },
+      "ans": "B",
+      "re": "Febrile neutropenia (single temp ≥38.3°C OR ≥38.0°C for ≥1 h + ANC <0.5 ×10⁹/L) is a life-threatening oncology emergency! Send immediately to ER for blood cultures + IV antipseudomonal β-lactam (pip-tazo, cefepime, or meropenem) within 1 hour!",
+      "ra": "حرارة ≥38.3°C مرة واحدة مع ANC أقل من 0.5 = طوارئ Febrile Neutropenia! لازم تحويل فوري للطوارئ لأخذ مزرعة دم وإعطاء مضاد حيوي وريدي يغطي Pseudomonas خلال ساعة!"
+    },
+    {
+      "id": "LABQ-24",
+      "cat": "ENDO",
+      "isCalc": false,
+      "stem": "A 24-year-old man with T1D presents in DKA: glucose 29 mmol/L, pH 7.12, HCO₃⁻ 9 mmol/L, AG 26, blood β-hydroxybutyrate 5.8 mmol/L, and K+ 3.0 mmol/L. A 0.9% NaCl bolus is running. What MUST you do about the insulin infusion?",
+      "opts": {
+        "A": "Give an IV insulin bolus immediately to drop glucose fast",
+        "B": "Start regular insulin infusion now and add KCl 20 mmol/L later",
+        "C": "Give IV sodium bicarbonate to correct pH first",
+        "D": "HOLD insulin and replace K+ FIRST until serum K+ ≥3.3 mmol/L (Diabetes Canada!)"
+      },
+      "ans": "D",
+      "re": "Diabetes Canada Ch. 15 DKA rule: when serum K+ <3.3 mmol/L, WITHHOLD insulin and replace K+ (at 40 mmol/h) until K+ ≥3.3 mmol/L! Starting insulin drives K+ intracellularly → life-threatening arrhythmia. (Also: add dextrose when glucose hits 14.0 mmol/L; avoid routine NaHCO₃!)",
+      "ra": "قاعدة Diabetes Canada في DKA: لو البوتاسيوم أقل من 3.3 mmol/L → ممنوع تبدأ الإنسولين! عوض بوتاسيوم الأول حتى يوصل ≥3.3 لأن الإنسولين يدخّل البوتاسيوم للخلايا ويسبب اضطراب قلب مميت!"
+    },
+    {
+      "id": "LABQ-25",
+      "cat": "ENDO",
+      "isCalc": false,
+      "stem": "An alert 60-year-old T2D patient taking acarbose + basal insulin feels shaky and sweaty; capillary glucose is 3.2 mmol/L. Which hypoglycemia treatment is CORRECT?",
+      "opts": {
+        "A": "15 g pure glucose / dextrose tablets (Rule of 15!)",
+        "B": "15 g table sugar (sucrose) dissolved in water",
+        "C": "A chocolate bar",
+        "D": "Diet cola"
+      },
+      "ans": "A",
+      "re": "Acarbose inhibits alpha-glucosidase, blocking digestion of sucrose (table sugar) into absorbable monosaccharides! Patients on acarbose experiencing hypoglycemia (<4.0 mmol/L) MUST treat with PURE GLUCOSE/DEXTROSE tablets (or milk/honey? Dextrose tabs/gel are gold standard!) and recheck in 15 min.",
+      "ra": "دواء acarbose بيمنع تكسير السكر العادي (sucrose) في الأمعاء! لو المريض هبط سكره (<4.0) لازم ياخد أقراص جلوكوز صافي (dextrose) مش سكر مائدة ولا شوكولاتة!"
+    },
+    {
+      "id": "LABQ-26",
+      "cat": "ENDO",
+      "isCalc": false,
+      "stem": "A healthy 34-year-old woman with NO palpitations, tremor, or weight loss brings routine labs: TSH 0.06 mIU/L (low), Free T4 28 pmol/L (high). She takes an OTC 'Hair, Skin & Nails' supplement containing biotin 10,000 mcg daily. Best next step?",
+      "opts": {
+        "A": "Start methimazole 10 mg daily immediately",
+        "B": "Hold biotin for 2–3 days and repeat TSH/FT4 BEFORE diagnosing hyperthyroidism",
+        "C": "Start PTU immediately",
+        "D": "Refer urgently for radioactive iodine ablation"
+      },
+      "ans": "B",
+      "re": "Classic lab-interference trap! High-dose OTC biotin interferes with streptavidin-biotin thyroid assays, causing FALSELY LOW TSH and FALSELY HIGH Free T4 (mimicking Graves' disease!). Stop biotin for 2–3 days and recheck labs before treating.",
+      "ra": "مكملات البيوتين بجرعات عالية للشعر والأظافر بتلخبط جهاز التحليل وتدي نتيجة كاذبة شبه فرط الغدة الدرقية (TSH منخفض وFT4 مرتفع)! أوقف البيوتين 2–3 أيام وأعد التحليل قبل أي علاج."
+    },
+    {
+      "id": "LABQ-27",
+      "cat": "LIVER",
+      "isCalc": false,
+      "stem": "A 52-year-old man started isoniazid (INH) 6 weeks ago for latent TB. He returns with fatigue and dark urine. Labs: ALT 240 U/L (6× ULN), Total Bilirubin 54 µmol/L (2.7× ULN), ALP 95 U/L. What does this pattern represent and what is the action?",
+      "opts": {
+        "A": "Benign adaptation — continue INH and recheck in 3 months",
+        "B": "Pure cholestasis from vitamin B6",
+        "C": "Meets Hy's Law (ALT >3× + Bili >2× ULN) — STOP INH immediately!",
+        "D": "Normal bilirubin in Canadian units (mg/dL)"
+      },
+      "ans": "C",
+      "re": "Hy's Law = ALT/AST >3× ULN AND Total Bilirubin >2× ULN without biliary obstruction/cholestasis (~10% risk of acute liver failure/death!). STOP the offending drug (INH) immediately! (SI trap: Total Bili 54 µmol/L ÷ 17.1 = 3.2 mg/dL, normal <20 µmol/L!)",
+      "ra": "قانون Hy's Law الخطير: ALT/AST أعلى من 3 أضعاف الطبيعي مع Bilirubin أعلى من الضعف (الطبيعي في كندا <20 µmol/L!) = تلف كبدي خطير! أوقف INH فورًا."
+    },
+    {
+      "id": "LABQ-28",
+      "cat": "LIVER",
+      "isCalc": false,
+      "stem": "A 22-year-old ingested 15 g of immediate-release acetaminophen 2 hours ago. An ER serum level drawn RIGHT NOW returns 610 µmol/L. Can you clear him using the Rumack-Matthew nomogram?",
+      "opts": {
+        "A": "Yes — below 1,000 µmol/L so discharge safely",
+        "B": "No — 150 µmol/L is the 4-hour Canadian cutoff",
+        "C": "Start warfarin immediately",
+        "D": "NO — levels <4 hours post-ingestion are uninterpretable! Give charcoal if eligible & redraw at ≥4 hours"
+      },
+      "ans": "D",
+      "re": "TWO classic PEBC traps in one! (1) Rumack-Matthew nomogram is ONLY valid at ≥4 HOURS post-ingestion (absorption is incomplete at 2 h!). (2) Canadian SI 4-hour threshold is ~1,000 µmol/L (993 µmol/L = US 150 µg/mL!). Consider activated charcoal if recent and redraw at ≥4 h for NAC decision!",
+      "ra": "فخ مزدوج: (1) لا تقرأ تحليل الباراسيتامول على المخطط قبل 4 ساعات من البلع (الامتصاص لسه شغال)! (2) الحد الكندي عند 4 ساعات هو ~1,000 µmol/L (مش 150 زي أمريكا!). أعد التحليل عند 4 ساعات لتحديد بدء NAC."
+    },
+    {
+      "id": "LABQ-29",
+      "cat": "TDM",
+      "isCalc": true,
+      "stem": "A patient with cirrhosis (normal renal function, Albumin 20 g/L) takes phenytoin 300 mg daily. Seizures are well controlled, no ataxia/nystagmus. Total phenytoin level returns 35 µmol/L (looks subtherapeutic!). Using Canadian Sheiner-Tozer (SI), what is the CORRECTED level and action?",
+      "opts": {
+        "A": "70.0 µmol/L — THERAPEUTIC (40–80 µmol/L); DO NOT increase dose!",
+        "B": "35.0 µmol/L — increase phenytoin to 500 mg daily immediately",
+        "C": "116.7 µmol/L — toxic (using ESRD 0.01 factor wrongly)",
+        "D": "17.5 µmol/L — double the dose"
+      },
+      "ans": "A",
+      "re": "Sheiner-Tozer SI (normal renal): Corrected = 35 ÷ [(0.02 × 20) + 0.1] = 35 ÷ 0.5 = 70.0 µmol/L! Right in the middle of therapeutic 40–80 µmol/L! (Only use 0.01 in ESRD CrCl <10.) Increasing dose on a low total level with zero-order kinetics risks severe toxicity!",
+      "ra": "معادلة الفينيتوين الكندية: 35 ÷ [(0.02 × 20) + 0.1] = 35 ÷ 0.5 = 70.0 µmol/L — يعني ممتاز جوه المدى العلاجي (40–80)! ممنوع ترفع الجرعة بسبب الألبومين الواطي (تذكّر: استخدم 0.01 فقط في الفشل الكلوي النهائي ESRD)."
+    },
+    {
+      "id": "LABQ-30",
+      "cat": "CARDIO",
+      "isCalc": true,
+      "stem": "A man presents drowsy after drinking windshield washer fluid. Labs: pH 7.18, Na+ 140 mmol/L, Cl− 100 mmol/L, HCO₃⁻ 12 mmol/L, Albumin 40 g/L, high osmolar gap. What is his Anion Gap and the FIRST-LINE antidote?",
+      "opts": {
+        "A": "AG = 28 (normal) — give IV 0.9% NaCl only",
+        "B": "AG = 28 (HIGH >12, MUDPILES — methanol!) — give FOMEPIZOLE",
+        "C": "AG = 12 — give flumazenil",
+        "D": "AG = 28 — give naloxone"
+      },
+      "ans": "B",
+      "re": "Anion Gap = Na+ − (Cl− + HCO₃⁻) = 140 − (100 + 12) = 28 mmol/L (HIGH >12 → MUDPILES!). Windshield washer fluid = METHANOL (high AG + high osmolar gap!). Antidote: FOMEPIZOLE (inhibits alcohol dehydrogenase → stops conversion to toxic formic acid, preventing blindness & death!).",
+      "ra": "Anion Gap = 140 − (100 + 12) = 28 (عالية جدًا >12!). سائل مسّاحات الزجاج = ميثانول (يعمل حموضة مع Anion Gap وOsmolar Gap عاليين). الترياق الأول: Fomepizole لمنع تحوله لحمض الفورميك المسبب للعمى!"
+    }
+  ]
+}
