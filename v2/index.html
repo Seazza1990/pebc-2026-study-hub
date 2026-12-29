@@ -286,6 +286,8 @@
     border: 1px solid var(--line); background: var(--card); border-radius: 16px;
     padding: 13px; margin-bottom: 12px; box-shadow: var(--shadow);
   }
+  .lab-card .en { direction: ltr; text-align: left; }
+  .lab-card .ar { direction: rtl; text-align: right; }
   .lab-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
   .lab-title { font-size: 14.5px; font-weight: 800; color: var(--text); direction: ltr; text-align: left; }
   .lab-meta { font-size: 11.5px; color: var(--accent-strong); font-weight: 700; direction: ltr; text-align: left; margin-top: 2px; }
@@ -1482,7 +1484,7 @@
           <span class="chip teal">محلول: ${doneCount}/${qs.length}</span>
           <span class="chip" style="border-color:rgba(16,185,129,0.5);color:#6ee7b7">✅ صح: ${rightCount}</span>
           <span class="chip" style="border-color:rgba(239,68,68,0.5);color:#fca5a5">❌ خطأ: ${wrongCount}</span>
-          <span class="chip">الدقة: ${pct}%</span>
+          <span class="chip">الدقة: <span dir="ltr">${pct}%</span></span>
         </div>
       </div>
       <div class="chip-row" style="margin-bottom:10px">
@@ -1513,10 +1515,10 @@
                 ${["A","B","C","D"].map(k => {
                   let cls = "";
                   if (picked) {
-                    if (k === q.ans) cls = "ok";
-                    else if (k === picked) cls = "bad";
+                    if (k === q.ans) cls = "correct";
+                    else if (k === picked) cls = "wrong";
                   }
-                  return `<button class="opt-btn ${cls}" data-lqid="${esc(q.id)}" data-lqopt="${k}" style="text-align:left"><span class="opt-key">${k}.</span><span>${esc(q.opts[k])}</span></button>`;
+                  return `<button class="opt-btn ${cls}" data-lqid="${esc(q.id)}" data-lqopt="${k}" style="direction:ltr;text-align:left;justify-content:flex-start"><span class="opt-key">${k}.</span><span>${esc(q.opts[k])}</span></button>`;
                 }).join("")}
               </div>
               ${picked ? `
