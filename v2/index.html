@@ -1001,16 +1001,25 @@
               </div>
               ${picked ? `
                 <div style="margin-top:10px;border-radius:11px;padding:10px;background:${isRight ? "rgba(16,185,129,0.10)" : "rgba(239,68,68,0.10)"};border:1px solid ${isRight ? "rgba(16,185,129,0.38)" : "rgba(239,68,68,0.38)"}">
-                  <div style="font-weight:800;font-size:12.8px;margin-bottom:5px">${isRight ? "✅ إجابة صحيحة!" : `❌ الإجابة الصحيحة: ${q.ans}`}</div>
-                  <div class="ar" style="font-size:12.8px;line-height:1.6"><b>الصح ليه:</b> ${esc(q.why_ar)}</div>
+                  <div style="font-weight:800;font-size:12.8px;margin-bottom:6px">${isRight ? "✅ إجابة صحيحة!" : `❌ الإجابة الصحيحة: ${q.ans}`}</div>
+                  ${q.why_en ? `<div class="en" dir="ltr" style="font-size:12.6px;line-height:1.58;text-align:left;margin-bottom:4px"><b style="color:#6ee7b7">✅ Why ${esc(q.ans)} is right:</b> ${esc(q.why_en)}</div>` : ""}
+                  <div class="ar" dir="rtl" style="font-size:12.8px;line-height:1.62;text-align:right"><b>الصح ليه:</b> ${esc(q.why_ar)}</div>
+                  ${(q.rule_en || q.rule_ar) ? `
+                    <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(20,184,166,0.12);border:1px solid rgba(20,184,166,0.42)">
+                      <div style="font-weight:800;color:#5eead4;font-size:12px;margin-bottom:3px">📘 القاعدة الأساسية المستفادة (Core Rule)</div>
+                      ${q.rule_en ? `<div dir="ltr" style="font-size:12.2px;line-height:1.52;text-align:left;color:var(--text)">${esc(q.rule_en)}</div>` : ""}
+                      ${q.rule_ar ? `<div dir="rtl" style="font-size:12.3px;line-height:1.58;text-align:right;color:var(--muted);margin-top:2px">${esc(q.rule_ar)}</div>` : ""}
+                    </div>` : ""}
                   ${wrongEntries.length ? `
                     <div class="ar" style="margin-top:8px;padding-top:7px;border-top:1px dashed var(--line);font-size:12.3px;line-height:1.58">
-                      <div style="font-weight:800;color:#fca5a5;margin-bottom:3px">❌ ليه الباقي غلط:</div>
+                      <div style="font-weight:800;color:#fca5a5;margin-bottom:4px">❌ ليه باقي الاختيارات غلط (Why Others Are Wrong):</div>
                       ${wrongEntries.map(([wk, wv]) => { const parts = String(wv||"").split("\n").map(x=>x.trim()).filter(Boolean); if (parts.length > 1) { return `<div style="margin-bottom:6px"><div dir="ltr" style="text-align:left;color:var(--text)"><b style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(parts[0])}</div>${parts.slice(1).map(p => `<div dir="rtl" style="text-align:right;color:var(--muted);margin-top:1px">${esc(p)}</div>`).join("")}</div>`; } const isAr = /[\u0600-\u06FF]/.test(String(wv||"")); return `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"};margin-bottom:3px"><b dir="ltr" style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(wv)}</div>`; }).join("")}
                     </div>` : ""}
-                  ${q.trap_ar ? `
-                    <div class="ar" style="margin-top:8px;padding:7px 9px;border-radius:9px;background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.38);font-size:12.2px">
-                      <b>⚠️ فخ الامتحان:</b> ${esc(q.trap_ar)}
+                  ${(q.trap_en || q.trap_ar) ? `
+                    <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.5);font-size:12.2px">
+                      <div style="font-weight:800;color:#fcd34d;margin-bottom:2px">⚠️ فخ الامتحان والتريكة (PEBC Trap &amp; Trick)</div>
+                      ${q.trap_en ? `<div dir="ltr" style="text-align:left;line-height:1.5;color:var(--text)">${esc(q.trap_en)}</div>` : ""}
+                      ${q.trap_ar ? `<div dir="rtl" style="text-align:right;line-height:1.56;color:#fde68a;margin-top:2px">${esc(q.trap_ar)}</div>` : ""}
                     </div>` : ""}
                   ${q.auditNote ? `
                     <div class="en" style="margin-top:7px;padding:6px 9px;border-radius:9px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.38);font-size:11.6px">
@@ -2252,9 +2261,29 @@
               </div>
               <div class="en" style="font-weight:700;margin:6px 0 8px">${esc(q.q)}</div>
               <div style="font-size:12.4px;margin-bottom:6px;direction:ltr;text-align:left"><b>✅ Answer ${esc(q.ans)}:</b> ${esc((q.opts||{})[q.ans]||"")}</div>
-              <div class="ar" style="font-size:12.5px"><b>الصح ليه:</b> ${esc(q.why_ar)}</div>
-              ${wrongEntries.length ? `<div class="ar" style="margin-top:6px;font-size:12px;color:var(--muted)">${wrongEntries.map(([wk,wv])=>{ const parts = String(wv||"").split("\n").map(x=>x.trim()).filter(Boolean); if (parts.length > 1) { return `<div style="margin-bottom:5px"><div dir="ltr" style="text-align:left;color:var(--text)"><b>${esc(wk)}.</b> ${esc(parts[0])}</div>${parts.slice(1).map(p => `<div dir="rtl" style="text-align:right;color:var(--muted)">${esc(p)}</div>`).join("")}</div>`; } const isAr = /[\u0600-\u06FF]/.test(String(wv||"")); return `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"}"><b dir="ltr">${esc(wk)}.</b> ${esc(wv)}</div>`; }).join("")}</div>` : ""}
-              ${q.trap_ar ? `<div class="ar" style="margin-top:6px;padding:6px 8px;border-radius:8px;background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.35);font-size:12px"><b>⚠️ فخ الامتحان:</b> ${esc(q.trap_ar)}</div>` : ""}
+              ${q.why_en ? `<div class="en" dir="ltr" style="font-size:12.3px;line-height:1.55;text-align:left;margin-bottom:4px"><b style="color:#6ee7b7">✅ Why ${esc(q.ans)} is right:</b> ${esc(q.why_en)}</div>` : ""}
+              <div class="ar" dir="rtl" style="font-size:12.5px;line-height:1.6;text-align:right"><b>الصح ليه:</b> ${esc(q.why_ar)}</div>
+              ${(q.rule_en || q.rule_ar) ? `
+                <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(20,184,166,0.12);border:1px solid rgba(20,184,166,0.42)">
+                  <div style="font-weight:800;color:#5eead4;font-size:12px;margin-bottom:3px">📘 القاعدة الأساسية المستفادة (Core Rule)</div>
+                  ${q.rule_en ? `<div dir="ltr" style="font-size:12px;line-height:1.5;text-align:left;color:var(--text)">${esc(q.rule_en)}</div>` : ""}
+                  ${q.rule_ar ? `<div dir="rtl" style="font-size:12.1px;line-height:1.56;text-align:right;color:var(--muted);margin-top:2px">${esc(q.rule_ar)}</div>` : ""}
+                </div>` : ""}
+              ${wrongEntries.length ? `
+                <div class="ar" style="margin-top:8px;padding-top:6px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted)">
+                  <div style="font-weight:800;color:#fca5a5;margin-bottom:4px">❌ ليه باقي الاختيارات غلط (Why Others Are Wrong):</div>
+                  ${wrongEntries.map(([wk,wv])=>{ const parts = String(wv||"").split("\n").map(x=>x.trim()).filter(Boolean); if (parts.length > 1) { return `<div style="margin-bottom:5px"><div dir="ltr" style="text-align:left;color:var(--text)"><b style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(parts[0])}</div>${parts.slice(1).map(p => `<div dir="rtl" style="text-align:right;color:var(--muted);margin-top:1px">${esc(p)}</div>`).join("")}</div>`; } const isAr = /[\u0600-\u06FF]/.test(String(wv||"")); return `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"};margin-bottom:3px"><b dir="ltr" style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(wv)}</div>`; }).join("")}
+                </div>` : ""}
+              ${(q.trap_en || q.trap_ar) ? `
+                <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.5);font-size:12px">
+                  <div style="font-weight:800;color:#fcd34d;margin-bottom:2px">⚠️ فخ الامتحان والتريكة (PEBC Trap &amp; Trick)</div>
+                  ${q.trap_en ? `<div dir="ltr" style="text-align:left;line-height:1.5;color:var(--text)">${esc(q.trap_en)}</div>` : ""}
+                  ${q.trap_ar ? `<div dir="rtl" style="text-align:right;line-height:1.56;color:#fde68a;margin-top:2px">${esc(q.trap_ar)}</div>` : ""}
+                </div>` : ""}
+              ${q.auditNote ? `
+                <div class="en" style="margin-top:7px;padding:6px 9px;border-radius:9px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.38);font-size:11.6px">
+                  <b>🩺 Canada 2026 Audit Note:</b> ${esc(q.auditNote)}
+                </div>` : ""}
             </article>`;
         }).join("") || `<div class="empty">🎉 ممتاز! مفيش أخطاء أو أسئلة مميزة حاليًا — كل إجاباتك صح!</div>`}
       </div>`;
