@@ -443,7 +443,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const LS_KEY = "pebc2026_v2_state_v1";
-  const defaultState = { learned: {}, starred: {}, fin05: {}, mocks: {}, mockStarred: {}, labQuiz: {}, labQuizStar: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
+  const defaultState = { learned: {}, starred: {}, fin05: {}, mocks: {}, mockStarred: {}, labQuiz: {}, labQuizStar: {}, rq: {}, rqStar: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
   let STATE = loadState();
   if (STATE.theme === "light") document.body.classList.add("light");
   updateThemeIcon();
@@ -461,6 +461,8 @@
         mockStarred: p.mockStarred || {},
         labQuiz: p.labQuiz || {},
         labQuizStar: p.labQuizStar || {},
+        rq: p.rq || {},
+        rqStar: p.rqStar || {},
         theme: p.theme || "dark",
         expandedPhases: p.expandedPhases || { 0: true, 1: true, 2: true }
       };
@@ -479,6 +481,9 @@
   let LABS_DATA = null;
   let LAB_QUIZ = null;
   let labQuizFilter = "ALL";
+  let RQ_CACHE = {}; // phaseIndex -> questions[]
+  let rqFilter = "ALL";
+  let rqPage = 0;
   let labSub = "cards"; // "cards" | "calc" | "abbr"
   let labCat = "ALL";
   let labQuery = "";
@@ -815,6 +820,7 @@
                   <span class="chip t2">T2: ${t.t2}</span>
                   ${t.t3 ? `<span class="chip t3">T3: ${t.t3}</span>` : ""}
                   <span class="chip teal">🔗 ${t.crossCount} مشتركة</span>
+                  ${t.recallCount ? `<span class="chip" style="border-color:rgba(56,189,248,0.5);color:#7dd3fc">🎯 ${t.recallCount} سؤال</span>` : ""}
                   ${(t.relatedP0 && t.relatedP0.length) ? `<span class="chip">+${t.relatedP0.length} مرتبطة</span>` : ""}
                 </div>` : ""}
             </button>`;
@@ -837,6 +843,8 @@
     currentPhaseIdx = phaseIdx;
     currentTopicCode = topicCode;
     readerFilter = "ALL";
+    rqFilter = "ALL";
+    rqPage = 0;
     $("topics-home").classList.add("hidden");
     $("phase-detail").classList.add("hidden");
     const box = $("topic-reader");
@@ -862,6 +870,148 @@
     }
 
     renderTopicReader(phase, topic);
+  }
+
+  async function loadAndRenderRecall(phase, topic) {
+    const box = $("readerRules");
+    if (!box) return;
+    if (!RQ_CACHE[phase.index]) {
+      try {
+        const vq = encodeURIComponent((TOPICS_DATA && TOPICS_DATA.version) || Date.now());
+        const d = await fetch(`./${phase.recallFile}?v=${vq}`).then(r => r.json());
+        RQ_CACHE[phase.index] = d.questions || [];
+      } catch (e) {
+        box.innerHTML = `<div class="empty">⚠️ تعذر تحميل أسئلة الريكول. تأكد من الاتصال ثم أعد المحاولة.<br><small>${esc(e.message)}</small></div>`;
+        return;
+      }
+    }
+    const allTopicQs = (RQ_CACHE[phase.index] || []).filter(q => q.topic === topic.code);
+    const ansStore = STATE.rq || (STATE.rq = {});
+    const starStore = STATE.rqStar || (STATE.rqStar = {});
+    const doneCount = allTopicQs.filter(q => ansStore[q.id]).length;
+    const rightCount = allTopicQs.filter(q => ansStore[q.id] === q.ans).length;
+    const wrongCount = doneCount - rightCount;
+    const pct = doneCount ? Math.round((rightCount / doneCount) * 100) : 0;
+    const flagCount = allTopicQs.filter(q => q.flag2026).length;
+    const starCount = allTopicQs.filter(q => starStore[q.id]).length;
+
+    const list = allTopicQs.filter(q => {
+      if (rqFilter === "TODO") return !ansStore[q.id];
+      if (rqFilter === "WRONG") return ansStore[q.id] && ansStore[q.id] !== q.ans;
+      if (rqFilter === "FLAG") return !!q.flag2026;
+      if (rqFilter === "STAR") return !!starStore[q.id];
+      return true;
+    });
+    const perPage = 20;
+    const pages = Math.max(1, Math.ceil(list.length / perPage));
+    if (rqPage >= pages) rqPage = 0;
+    const slice = list.slice(rqPage * perPage, (rqPage + 1) * perPage);
+
+    box.innerHTML = `
+      <div style="margin:4px 0 10px;padding:11px 12px;border-radius:14px;background:rgba(56,189,248,0.09);border:1px solid rgba(56,189,248,0.35)">
+        <div style="font-size:13px;font-weight:800;color:#7dd3fc;margin-bottom:6px">🎯 أسئلة الريكول لهذا الموضوع (${allTopicQs.length} سؤال) — مراجَعة كنديًا 2026</div>
+        <div style="font-size:12px;color:var(--muted);margin-bottom:8px">اضغط على أي اختيار يظهرلك فورًا: الصح ليه، وكل اختيار غلط غلط ليه، والفخ الامتحاني!</div>
+        <div class="chip-row">
+          <span class="chip teal">محلول: ${doneCount}/${allTopicQs.length}</span>
+          <span class="chip" style="border-color:rgba(16,185,129,0.5);color:#6ee7b7">✅ صح: ${rightCount}</span>
+          <span class="chip" style="border-color:rgba(239,68,68,0.5);color:#fca5a5">❌ خطأ: ${wrongCount}</span>
+          <span class="chip">الدقة: <span dir="ltr">${pct}%</span></span>
+        </div>
+      </div>
+      <div class="chip-row" style="margin-bottom:10px">
+        <button class="fbtn ${rqFilter==="ALL"?"active":""}" data-rqf="ALL">الكل (${allTopicQs.length})</button>
+        <button class="fbtn ${rqFilter==="TODO"?"active":""}" data-rqf="TODO">لم يُحل (${allTopicQs.length - doneCount})</button>
+        <button class="fbtn ${rqFilter==="WRONG"?"active":""}" data-rqf="WRONG">أخطائي (${wrongCount})</button>
+        ${flagCount ? `<button class="fbtn ${rqFilter==="FLAG"?"active":""}" data-rqf="FLAG">🩺 تحديث 2026 (${flagCount})</button>` : ""}
+        <button class="fbtn ${rqFilter==="STAR"?"active":""}" data-rqf="STAR">⭐ مميزة (${starCount})</button>
+        <button class="fbtn" id="resetTopicRqBtn" style="border-color:rgba(239,68,68,0.45);color:#fca5a5">🔄 تصفير</button>
+      </div>
+      <div>
+        ${slice.map(q => {
+          const picked = ansStore[q.id];
+          const isStar = !!starStore[q.id];
+          const isRight = picked && picked === q.ans;
+          const optKeys = Object.keys(q.opts || {}).sort();
+          const wrongEntries = Object.entries(q.wrong || {}).sort((a,b) => a[0].localeCompare(b[0]));
+          return `
+            <article class="lab-card" style="border-color:${picked ? (isRight ? "rgba(16,185,129,0.45)" : "rgba(239,68,68,0.45)") : "var(--line)"}">
+              <div class="lab-head">
+                <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center">
+                  <span class="chip teal" style="direction:ltr">${esc(q.id)}</span>
+                  ${q.flag2026 ? `<span class="chip" style="border-color:rgba(245,158,11,0.55);color:#fcd34d">⚠️ 2026</span>` : ""}
+                  ${q.source ? `<span class="chip" style="font-size:10.5px;direction:ltr">${esc(q.source)}</span>` : ""}
+                </div>
+                <button class="act-btn star ${isStar ? "on" : ""}" data-rqstar="${esc(q.id)}" style="padding:4px 9px;font-size:12px">${isStar ? "⭐ مميزة" : "☆ تمييز"}</button>
+              </div>
+              <div class="en" style="font-weight:700;margin:6px 0 10px">${esc(q.q)}</div>
+              <div style="display:flex;flex-direction:column;gap:6px;direction:ltr">
+                ${optKeys.map(k => {
+                  let cls = "";
+                  if (picked) {
+                    if (k === q.ans) cls = "correct";
+                    else if (k === picked) cls = "wrong";
+                  }
+                  return `<button class="opt-btn ${cls}" data-rqid="${esc(q.id)}" data-rqopt="${k}" style="direction:ltr;text-align:left;justify-content:flex-start"><span class="opt-key">${k}.</span><span>${esc(q.opts[k])}</span></button>`;
+                }).join("")}
+              </div>
+              ${picked ? `
+                <div style="margin-top:10px;border-radius:11px;padding:10px;background:${isRight ? "rgba(16,185,129,0.10)" : "rgba(239,68,68,0.10)"};border:1px solid ${isRight ? "rgba(16,185,129,0.38)" : "rgba(239,68,68,0.38)"}">
+                  <div style="font-weight:800;font-size:12.8px;margin-bottom:5px">${isRight ? "✅ إجابة صحيحة!" : `❌ الإجابة الصحيحة: ${q.ans}`}</div>
+                  <div class="ar" style="font-size:12.8px;line-height:1.6"><b>الصح ليه:</b> ${esc(q.why_ar)}</div>
+                  ${wrongEntries.length ? `
+                    <div class="ar" style="margin-top:8px;padding-top:7px;border-top:1px dashed var(--line);font-size:12.3px;line-height:1.58">
+                      <div style="font-weight:800;color:#fca5a5;margin-bottom:3px">❌ ليه الباقي غلط:</div>
+                      ${wrongEntries.map(([wk, wv]) => `<div style="margin-bottom:3px"><b dir="ltr" style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(wv)}</div>`).join("")}
+                    </div>` : ""}
+                  ${q.trap_ar ? `
+                    <div class="ar" style="margin-top:8px;padding:7px 9px;border-radius:9px;background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.38);font-size:12.2px">
+                      <b>⚠️ فخ الامتحان:</b> ${esc(q.trap_ar)}
+                    </div>` : ""}
+                  ${q.auditNote ? `
+                    <div class="en" style="margin-top:7px;padding:6px 9px;border-radius:9px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.38);font-size:11.6px">
+                      <b>🩺 Canada 2026 Audit Note:</b> ${esc(q.auditNote)}
+                    </div>` : ""}
+                </div>` : ""}
+            </article>`;
+        }).join("") || `<div class="empty">لا توجد أسئلة مطابقة لهذا الفلتر.</div>`}
+      </div>
+      ${pages > 1 ? `
+        <div class="pager">
+          <button class="back-btn" id="rqPrev" ${rqPage===0 ? "disabled" : ""}>السابق</button>
+          <span class="chip">${rqPage+1} / ${pages}</span>
+          <button class="back-btn" id="rqNext" ${rqPage>=pages-1 ? "disabled" : ""}>التالي</button>
+        </div>` : ""}`;
+
+    box.querySelectorAll("[data-rqf]").forEach(b => {
+      b.addEventListener("click", () => { rqFilter = b.dataset.rqf; rqPage = 0; loadAndRenderRecall(phase, topic); });
+    });
+    const rst = $("resetTopicRqBtn");
+    if (rst) rst.addEventListener("click", () => {
+      for (const q of allTopicQs) delete STATE.rq[q.id];
+      saveState();
+      rqFilter = "ALL"; rqPage = 0;
+      toast("تم تصفير أسئلة هذا الموضوع");
+      loadAndRenderRecall(phase, topic);
+    });
+    box.querySelectorAll("[data-rqstar]").forEach(b => {
+      b.addEventListener("click", () => {
+        const id = b.dataset.rqstar;
+        if (STATE.rqStar[id]) delete STATE.rqStar[id];
+        else STATE.rqStar[id] = 1;
+        saveState();
+        loadAndRenderRecall(phase, topic);
+      });
+    });
+    box.querySelectorAll("[data-rqid]").forEach(b => {
+      b.addEventListener("click", () => {
+        STATE.rq[b.dataset.rqid] = b.dataset.rqopt;
+        saveState();
+        loadAndRenderRecall(phase, topic);
+      });
+    });
+    const rp = $("rqPrev"), rn = $("rqNext");
+    if (rp) rp.addEventListener("click", () => { if (rqPage > 0) { rqPage--; loadAndRenderRecall(phase, topic); window.scrollTo(0, 0); } });
+    if (rn) rn.addEventListener("click", () => { if (rqPage < pages - 1) { rqPage++; loadAndRenderRecall(phase, topic); window.scrollTo(0, 0); } });
   }
 
   function renderTopicReader(phase, topic) {
@@ -912,8 +1062,9 @@
         ${[["ALL", `الكل (${rules.length})`], ["T1", `T1 (${topic.t1})`], ["T2", `T2 (${topic.t2})`], ...(topic.t3 ? [["T3", `T3 (${topic.t3})`]] : []), ["TODO", "غير محفوظة"], ["STAR", "مميزة"]].map(([k, lbl]) =>
           `<button class="fbtn ${readerFilter === k ? "active" : ""}" data-rf="${k}">${lbl}</button>`
         ).join("")}
+        ${topic.recallCount ? `<button class="fbtn ${readerFilter === "RECALL" ? "active" : ""}" id="openRecallTab" style="${readerFilter === "RECALL" ? "background:#0284c7;border-color:#0284c7;color:#fff" : "border-color:rgba(56,189,248,0.55);color:#7dd3fc"}">🎯 أسئلة الريكول (${topic.recallCount})</button>` : ""}
       </div>
-      <div id="readerRules">${filtered.length ? filtered.map(r => ruleCardHTML(r)).join("") : `<div class="empty">مفيش قواعد مطابقة للفلتر ده.</div>`}</div>
+      <div id="readerRules">${readerFilter === "RECALL" ? `<div class="empty">⏳ جاري تحميل أسئلة الريكول...</div>` : (filtered.length ? filtered.map(r => ruleCardHTML(r)).join("") : `<div class="empty">مفيش قواعد مطابقة للفلتر ده.</div>`)}</div>
       ${(topic.relatedP0 && topic.relatedP0.length) ? (() => {
         const relRules = topic.relatedP0.map(id => ALL_LOADED_RULES.find(x => x.id === id)).filter(Boolean);
         return relRules.length ? `
@@ -937,7 +1088,13 @@
     box.querySelectorAll("[data-rf]").forEach(b => {
       b.addEventListener("click", () => { readerFilter = b.dataset.rf; renderTopicReader(phase, topic); });
     });
-    wireRuleActions($("readerRules"));
+    const ort = $("openRecallTab");
+    if (ort) ort.addEventListener("click", () => { readerFilter = "RECALL"; rqFilter = "ALL"; rqPage = 0; renderTopicReader(phase, topic); });
+    if (readerFilter === "RECALL" && topic.recallCount) {
+      loadAndRenderRecall(phase, topic);
+    } else {
+      wireRuleActions($("readerRules"));
+    }
     const rp0 = $("relatedP0Box");
     if (rp0) wireRuleActions(rp0);
   }
