@@ -354,8 +354,9 @@
 <script src="../pebc_tts.js" defer></script>
 <script>
 (() => {
+  const $ = (id) => document.getElementById(id);
   const LS_KEY = "pebc2026_v2_state_v1";
-  const defaultState = { learned: {}, starred: {}, fin05: {}, theme: "dark", expandedPhases: { 0: true } };
+  const defaultState = { learned: {}, starred: {}, fin05: {}, theme: "dark", expandedPhases: { 0: true, 1: true } };
   let STATE = loadState();
   if (STATE.theme === "light") document.body.classList.add("light");
   updateThemeIcon();
@@ -370,7 +371,7 @@
         starred: p.starred || {},
         fin05: p.fin05 || {},
         theme: p.theme || "dark",
-        expandedPhases: p.expandedPhases || { 0: true }
+        expandedPhases: p.expandedPhases || { 0: true, 1: true }
       };
     } catch { return structuredClone(defaultState); }
   }
@@ -400,8 +401,6 @@
   let searchOnly = "ALL";
   let abbrQuery = "";
   let abbrPage = 0;
-
-  const $ = (id) => document.getElementById(id);
 
   function esc(s) {
     return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
