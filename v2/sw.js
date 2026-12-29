@@ -1,4 +1,4 @@
-const CACHE = "pebc2026-v2-topics-04";
+const CACHE = "pebc2026-v2-topics-05";
 const PRECACHE = [
   "./",
   "./index.html",
@@ -8,6 +8,7 @@ const PRECACHE = [
   "./v2_phase0.json",
   "./v2_phase1.json",
   "./v2_phase2.json",
+  "./v2_phase3.json",
   "./v2_cross.json",
   "./v2_abbrevs.json",
   "./v2_families.json",
@@ -51,7 +52,7 @@ self.addEventListener("fetch", (event) => {
           }
           return res;
         })
-        .catch(() => caches.match(req).then((r) => r || caches.match("./index.html")))
+        .catch(() => caches.match(req, { ignoreSearch: true }).then((r) => r || caches.match("./index.html")))
     );
     return;
   }

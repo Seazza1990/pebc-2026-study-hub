@@ -294,6 +294,36 @@
     background: #0f766e; color: #fff; padding: 8px 16px; border-radius: 999px;
     font-size: 12.5px; font-weight: 700; z-index: 90; box-shadow: var(--shadow);
   }
+  /* Phase Icon Grid (Level 1 Home) */
+  .phases-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  @media (min-width: 680px) { .phases-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; } }
+  .phase-tile {
+    border: 1px solid var(--line); background: var(--card); border-radius: 17px;
+    padding: 13px 12px; text-align: right; cursor: pointer;
+    display: flex; flex-direction: column; gap: 6px;
+    box-shadow: var(--shadow); transition: transform 0.1s, border-color 0.15s;
+    position: relative; overflow: hidden;
+  }
+  .phase-tile:active { transform: scale(0.985); }
+  .phase-tile.audited {
+    border-color: rgba(20, 184, 166, 0.45);
+    background: linear-gradient(155deg, rgba(20, 184, 166, 0.13), var(--card) 62%);
+  }
+  .phase-tile.pending { opacity: 0.84; }
+  .pt-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%; }
+  .pt-icon {
+    width: 40px; height: 40px; border-radius: 12px;
+    background: var(--card2); border: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 21px; flex-shrink: 0;
+  }
+  .phase-tile.audited .pt-icon { background: var(--accent-soft); border-color: rgba(45, 212, 191, 0.35); }
+  .pt-code { font-size: 11px; font-weight: 800; color: var(--accent-strong); direction: ltr; unicode-bidi: isolate; }
+  .pt-title-ar { font-size: 13.5px; font-weight: 800; line-height: 1.32; color: var(--text); }
+  .pt-title-en { font-size: 10.8px; color: var(--muted); direction: ltr; text-align: left; line-height: 1.25; }
+  .pt-stats { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; margin-top: auto; padding-top: 4px; }
+  .pt-bar { height: 5px; border-radius: 999px; background: rgba(148,163,184,0.18); overflow: hidden; margin-top: 4px; width: 100%; }
+  .pt-bar > i { display: block; height: 100%; background: linear-gradient(90deg, #0d9488, #2dd4bf); border-radius: 999px; }
 </style>
 </head>
 <body>
@@ -308,16 +338,17 @@
       </div>
     </div>
     <div class="top-actions">
-      <span class="pill teal" id="auditPill">25/107</span>
+      <span class="pill teal" id="auditPill">38/107</span>
       <button class="icon-btn" id="themeBtn" title="تغيير المظهر">☀️</button>
     </div>
   </div>
 </header>
 
 <main class="main">
-  <!-- TAB 1: 107 TOPICS -->
+  <!-- TAB 1: 107 TOPICS (3-level: Phases Grid -> Phase Topics -> Topic Reader) -->
   <section id="view-topics">
     <div id="topics-home"></div>
+    <div id="phase-detail" class="hidden"></div>
     <div id="topic-reader" class="hidden"></div>
   </section>
 
@@ -388,6 +419,7 @@
   let FIN05 = null;
 
   let activeTab = "topics";
+  let currentPhaseIdx = null;
   let currentTopicCode = null;
   let readerFilter = "ALL";
   let crossTag = "ALL";
@@ -444,21 +476,23 @@
 
   async function init() {
     try {
-      const [topics, cross, fam, abbrevs] = await Promise.all([
-        fetch("./v2_topics.json").then(r => r.json()),
-        fetch("./v2_cross.json").then(r => r.json()),
-        fetch("./v2_families.json").then(r => r.json()),
-        fetch("./v2_abbrevs.json").then(r => r.json()),
+      const cb = Date.now();
+      const topics = await fetch(`./v2_topics.json?cb=${cb}`, { cache: "no-store" }).then(r => r.json());
+      const vq = encodeURIComponent(topics.version || cb);
+      const [cross, fam, abbrevs] = await Promise.all([
+        fetch(`./v2_cross.json?v=${vq}`).then(r => r.json()),
+        fetch(`./v2_families.json?v=${vq}`).then(r => r.json()),
+        fetch(`./v2_abbrevs.json?v=${vq}`).then(r => r.json()),
       ]);
       TOPICS_DATA = topics;
       CROSS_DATA = cross;
       FAM_DATA = fam;
       ABBREVS = abbrevs;
 
-      // Dynamically load every audited phase JSON file (zero hardcoding for future phases!)
+      // Dynamically load every audited phase JSON file (version-busted!)
       const auditedPhases = (topics.phases || []).filter(p => p.auditedCount > 0);
       const uniqueFiles = [...new Set(auditedPhases.flatMap(p => p.topics.filter(t => t.dataFile).map(t => t.dataFile)))];
-      const loaded = await Promise.all(uniqueFiles.map(fn => fetch(`./${fn}`).then(r => r.json())));
+      const loaded = await Promise.all(uniqueFiles.map(fn => fetch(`./${fn}?v=${vq}`).then(r => r.json())));
       ALL_LOADED_RULES = [];
       for (const pd of loaded) {
         PHASE_CACHE[pd.phaseIndex] = pd.rules || [];
@@ -561,10 +595,29 @@
     });
   }
 
-  // -------------------- TAB 1: 107 TOPICS --------------------
+  // -------------------- TAB 1: 13 PHASES GRID -> PHASE TOPICS -> TOPIC READER --------------------
+  const PHASE_ICONS = ["🧭","❤️","🦋","🧠","🦠","🩹","🫁","🍽️","🌸","🫘","👶","🎗️","⚖️"];
+  const PHASE_SHORT_AR = [
+    "مهارات الامتحان والأدوية المشاغبة",
+    "القلب والأوعية الدموية",
+    "الغدد الصماء والسكري",
+    "العصبي والنفسية",
+    "الأمراض المعدية",
+    "الأمراض البسيطة OTC",
+    "الجهاز التنفسي",
+    "الجهاز الهضمي والكبد",
+    "صحة المرأة والحمل",
+    "الكلى والمسالك",
+    "الأطفال وكبار السن واللقاحات",
+    "الأورام والدم والروماتيزم",
+    "غير السريري (50%)"
+  ];
+
   function renderTopicsHome() {
     if (!TOPICS_DATA) return;
+    currentPhaseIdx = null;
     currentTopicCode = null;
+    $("phase-detail").classList.add("hidden");
     $("topic-reader").classList.add("hidden");
     $("topics-home").classList.remove("hidden");
 
@@ -574,14 +627,38 @@
     const learnedCount = ALL_LOADED_RULES.filter(r => STATE.learned[r.id]).length;
     const starredCount = ALL_LOADED_RULES.filter(r => STATE.starred[r.id]).length;
 
-    let html = `
+    const tilesHTML = TOPICS_DATA.phases.map(p => {
+      const isAud = p.auditedCount > 0;
+      const pRules = PHASE_CACHE[p.index] || [];
+      const pDone = pRules.filter(r => STATE.learned[r.id]).length;
+      const pPct = pRules.length ? Math.round((pDone / pRules.length) * 100) : 0;
+      const ico = PHASE_ICONS[p.index] || "📘";
+      const shortAr = PHASE_SHORT_AR[p.index] || p.titleAr;
+      return `
+        <button class="phase-tile ${isAud ? "audited" : "pending"}" data-openphase="${p.index}">
+          <div class="pt-top">
+            <div class="pt-icon">${ico}</div>
+            <span class="chip ${isAud ? "ok" : ""}">${isAud ? `✅ ${p.auditedCount}/${p.topicCount}` : `⏳ ${p.topicCount}`}</span>
+          </div>
+          <div class="pt-code">Phase ${p.index}</div>
+          <div class="pt-title-ar">${esc(shortAr)}</div>
+          <div class="pt-title-en">${esc(p.titleEn.replace(/^Phase \d+\s*[–-]\s*/i, ""))}</div>
+          <div class="pt-stats">
+            <span class="chip">${p.topicCount} موضوع</span>
+            ${isAud ? `<span class="chip teal">${p.ruleCount} قاعدة</span>` : `<span class="chip">قادم</span>`}
+          </div>
+          ${isAud ? `<div class="pt-bar"><i style="width:${pPct}%"></i></div>` : ""}
+        </button>`;
+    }).join("");
+
+    $("topics-home").innerHTML = `
       <div class="hero">
         <div class="hero-top">
           <div>
-            <h1>🗂️ نظام الـ 107 موضوع (النسخة المستقلة V2)</h1>
-            <p>مبني على التقسيمة الرسمية الكاملة (Phase 0 ← Phase 12) وبمراجعة طبية كندية 2026 واحدة بواحدة، والتطبيق القديم محفوظ زي ما هو كنسخة احتياطية.</p>
+            <h1>🗂️ نظام الـ 107 موضوع (V2)</h1>
+            <p>اختار المرحلة من الأيقونات تحت عشان تدخل على مواضيعها كلها في صفحة مرتبة وهادية — والتطبيق القديم محفوظ زي ما هو.</p>
           </div>
-          <a class="pill gold" href="../index.html">📦 فتح التطبيق القديم (v62)</a>
+          <a class="pill gold" href="../index.html">📦 القديم (v62)</a>
         </div>
         <div class="stats-grid">
           <div class="stat-box"><div class="stat-val">${audited}/${total}</div><div class="stat-lbl">مواضيع معتمدة</div></div>
@@ -590,69 +667,85 @@
           <div class="stat-box"><div class="stat-val">${starredCount}</div><div class="stat-lbl">مميزة بنجمة</div></div>
         </div>
         <div class="prog-bar"><div class="prog-fill" style="width:${Math.max(4, pct)}%"></div></div>
+      </div>
+      <div class="phases-grid">${tilesHTML}</div>`;
+
+    $("topics-home").querySelectorAll("[data-openphase]").forEach(b => {
+      b.addEventListener("click", () => openPhaseDetail(Number(b.dataset.openphase)));
+    });
+  }
+
+  function openPhaseDetail(phaseIdx) {
+    const p = TOPICS_DATA.phases.find(x => x.index === phaseIdx);
+    if (!p) return;
+    currentPhaseIdx = phaseIdx;
+    currentTopicCode = null;
+    $("topics-home").classList.add("hidden");
+    $("topic-reader").classList.add("hidden");
+    const box = $("phase-detail");
+    box.classList.remove("hidden");
+    window.scrollTo({ top: 0, behavior: "instant" });
+
+    const isAud = p.auditedCount > 0;
+    const pRules = PHASE_CACHE[p.index] || [];
+    const pDone = pRules.filter(r => STATE.learned[r.id]).length;
+    const pPct = pRules.length ? Math.round((pDone / pRules.length) * 100) : 0;
+    const prevP = phaseIdx > 0 ? TOPICS_DATA.phases[phaseIdx - 1] : null;
+    const nextP = phaseIdx < TOPICS_DATA.phases.length - 1 ? TOPICS_DATA.phases[phaseIdx + 1] : null;
+
+    box.innerHTML = `
+      <div class="reader-nav">
+        <button class="back-btn" id="backPhases">← رجوع للمراحل (13)</button>
+        <div style="display:flex;gap:6px">
+          ${prevP ? `<button class="back-btn" id="prevPhaseBtn">‹ P${prevP.index}</button>` : ""}
+          ${nextP ? `<button class="back-btn" id="nextPhaseBtn">P${nextP.index} ›</button>` : ""}
+        </div>
+      </div>
+      <div class="hero">
+        <div class="chip-row" style="margin-bottom:7px">
+          <span class="chip teal">${PHASE_ICONS[p.index] || "📘"} Phase ${p.index}</span>
+          ${isAud
+            ? `<span class="chip ok">✅ معتمد · ${p.auditedCount}/${p.topicCount} موضوع</span><span class="chip">${pDone}/${p.ruleCount} قاعدة محفوظة</span>`
+            : `<span class="chip">⏳ قادم (${p.topicCount} موضوع)</span>`}
+        </div>
+        <h1>${esc(p.titleAr)}</h1>
+        <p style="direction:ltr;text-align:left">${esc(p.titleEn)}</p>
+        ${isAud ? `<div class="prog-bar"><div class="prog-fill" style="width:${pPct}%"></div></div>` : `
+          <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="fbtn active" href="${esc(p.app1Link)}">📘 افتح تحديثات Phase ${p.index} في التطبيق الأول</a>
+          </div>`}
+      </div>
+      <div>
+        ${p.topics.map(t => {
+          const tRules = t.audited ? pRules.filter(r => r.primaryTopic === t.code) : [];
+          const tDone = tRules.filter(r => STATE.learned[r.id]).length;
+          return `
+            <button class="topic-btn ${t.audited ? "audited" : "pending"}" data-pidx="${p.index}" data-tcode="${esc(t.code)}">
+              <div class="topic-top">
+                <span class="topic-code">#${t.num} · ${esc(t.code)}</span>
+                ${t.audited
+                  ? `<span class="chip ok">✅ معتمد · ${tDone}/${t.ruleCount}</span>`
+                  : `<span class="chip">⏳ قادم</span>`}
+              </div>
+              <div class="topic-title-en">${esc(t.title)}</div>
+              <div class="topic-sum-ar">${esc(t.summaryAr)}</div>
+              ${t.audited ? `
+                <div class="chip-row">
+                  <span class="chip t1">T1: ${t.t1}</span>
+                  <span class="chip t2">T2: ${t.t2}</span>
+                  ${t.t3 ? `<span class="chip t3">T3: ${t.t3}</span>` : ""}
+                  <span class="chip teal">🔗 ${t.crossCount} مشتركة</span>
+                  ${(t.relatedP0 && t.relatedP0.length) ? `<span class="chip">+${t.relatedP0.length} مرتبطة</span>` : ""}
+                </div>` : ""}
+            </button>`;
+        }).join("")}
       </div>`;
 
-    for (const p of TOPICS_DATA.phases) {
-      const open = !!STATE.expandedPhases[p.index];
-      const isAud = p.auditedCount > 0;
-      const badge = isAud
-        ? `<span class="chip ok">✅ ${p.auditedCount}/${p.topicCount} · ${p.ruleCount} قاعدة</span>`
-        : `<span class="chip">⏳ 0/${p.topicCount} قادم</span>`;
-
-      html += `
-        <div class="phase-card ${isAud ? "audited" : ""}">
-          <button class="phase-hdr" data-pidx="${p.index}">
-            <div class="phase-hdr-main">
-              <div class="phase-title-ar">
-                <span>${esc(p.titleAr)}</span>
-                ${badge}
-              </div>
-              <div class="phase-title-en">${esc(p.titleEn)}</div>
-            </div>
-            <div class="phase-meta"><span style="font-size:16px">${open ? "▾" : "◂"}</span></div>
-          </button>
-          <div class="phase-body ${open ? "" : "hidden"}" id="pbody-${p.index}">
-            ${p.topics.map(t => {
-              const tRules = t.audited ? (PHASE_CACHE[p.index] || []).filter(r => r.primaryTopic === t.code) : [];
-              const tDone = tRules.filter(r => STATE.learned[r.id]).length;
-              return `
-                <button class="topic-btn ${t.audited ? "audited" : "pending"}" data-pidx="${p.index}" data-tcode="${esc(t.code)}">
-                  <div class="topic-top">
-                    <span class="topic-code">#${t.num} · ${esc(t.code)}</span>
-                    ${t.audited
-                      ? `<span class="chip ok">✅ معتمد · ${tDone}/${t.ruleCount}</span>`
-                      : `<span class="chip">⏳ قادم</span>`}
-                  </div>
-                  <div class="topic-title-en">${esc(t.title)}</div>
-                  <div class="topic-sum-ar">${esc(t.summaryAr)}</div>
-                  ${t.audited ? `
-                    <div class="chip-row">
-                      <span class="chip t1">T1: ${t.t1}</span>
-                      <span class="chip t2">T2: ${t.t2}</span>
-                      ${t.t3 ? `<span class="chip t3">T3: ${t.t3}</span>` : ""}
-                      <span class="chip teal">🔗 ${t.crossCount} مشتركة</span>
-                      ${(t.relatedP0 && t.relatedP0.length) ? `<span class="chip">+${t.relatedP0.length} مرتبطة</span>` : ""}
-                    </div>` : ""}
-                </button>`;
-            }).join("")}
-          </div>
-        </div>`;
-    }
-
-    $("topics-home").innerHTML = html;
-
-    $("topics-home").querySelectorAll(".phase-hdr").forEach(b => {
-      b.addEventListener("click", () => {
-        const pi = Number(b.dataset.pidx);
-        STATE.expandedPhases[pi] = !STATE.expandedPhases[pi];
-        saveState();
-        renderTopicsHome();
-      });
-    });
-    $("topics-home").querySelectorAll(".topic-btn").forEach(b => {
-      b.addEventListener("click", () => {
-        openTopic(Number(b.dataset.pidx), b.dataset.tcode);
-      });
+    $("backPhases").addEventListener("click", renderTopicsHome);
+    if (prevP) $("prevPhaseBtn").addEventListener("click", () => openPhaseDetail(prevP.index));
+    if (nextP) $("nextPhaseBtn").addEventListener("click", () => openPhaseDetail(nextP.index));
+    box.querySelectorAll(".topic-btn").forEach(b => {
+      b.addEventListener("click", () => openTopic(Number(b.dataset.pidx), b.dataset.tcode));
     });
   }
 
@@ -661,9 +754,11 @@
     const topic = phase?.topics.find(t => t.code === topicCode);
     if (!topic) return;
 
+    currentPhaseIdx = phaseIdx;
     currentTopicCode = topicCode;
     readerFilter = "ALL";
     $("topics-home").classList.add("hidden");
+    $("phase-detail").classList.add("hidden");
     const box = $("topic-reader");
     box.classList.remove("hidden");
     window.scrollTo({ top: 0, behavior: "instant" });
@@ -671,7 +766,7 @@
     if (!topic.audited) {
       box.innerHTML = `
         <div class="reader-nav">
-          <button class="back-btn" id="backTopics">← رجوع للـ 107 موضوع</button>
+          <button class="back-btn" id="backTopics">← رجوع لمواضيع Phase ${phase.index}</button>
         </div>
         <div class="hero">
           <span class="chip">#${topic.num} · ${esc(topic.code)}</span>
@@ -682,7 +777,7 @@
             <a class="fbtn" href="../deep_explorer.html">🔎 مستكشف الـ 2,263 قاعدة</a>
           </div>
         </div>`;
-      $("backTopics").addEventListener("click", renderTopicsHome);
+      $("backTopics").addEventListener("click", () => openPhaseDetail(phase.index));
       return;
     }
 
@@ -706,7 +801,7 @@
 
     box.innerHTML = `
       <div class="reader-nav">
-        <button class="back-btn" id="backTopics">← رجوع للـ 107 موضوع</button>
+        <button class="back-btn" id="backTopics">← مواضيع Phase ${phase.index}</button>
         <div style="display:flex;gap:6px">
           ${prevT ? `<button class="back-btn" id="prevTopic">‹ ${esc(prevT.code)}</button>` : ""}
           ${nextT ? `<button class="back-btn" id="nextTopic">${esc(nextT.code)} ›</button>` : ""}
@@ -737,7 +832,7 @@
           </details>` : "";
       })() : ""}`;
 
-    $("backTopics").addEventListener("click", renderTopicsHome);
+    $("backTopics").addEventListener("click", () => openPhaseDetail(phase.index));
     if (prevT) $("prevTopic").addEventListener("click", () => openTopic(phase.index, prevT.code));
     if (nextT) $("nextTopic").addEventListener("click", () => openTopic(phase.index, nextT.code));
     box.querySelectorAll("[data-rf]").forEach(b => {
@@ -1078,7 +1173,10 @@
     ["topics","cross","families","search","abbrevs"].forEach(k => {
       $(`view-${k}`).classList.toggle("hidden", k !== tab);
     });
-    if (tab === "topics" && !currentTopicCode) renderTopicsHome();
+    if (tab === "topics") {
+      if (currentTopicCode === null && currentPhaseIdx === null) renderTopicsHome();
+      else if (currentTopicCode === null && currentPhaseIdx !== null) openPhaseDetail(currentPhaseIdx);
+    }
     if (tab === "cross") {
       if (!$("cross-cases-pane").classList.contains("hidden")) renderFin05();
       else renderCrossRules();
