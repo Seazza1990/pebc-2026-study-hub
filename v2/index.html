@@ -833,6 +833,17 @@
         <p>${esc(topic.summaryAr)}</p>
         <div class="prog-bar"><div class="prog-fill" style="width:${rules.length ? Math.round((done/rules.length)*100) : 0}%"></div></div>
       </div>
+      ${(() => {
+        const linkedFams = (FAM_DATA && FAM_DATA.families || []).filter(f => (f.topics || []).includes(topic.code));
+        if (!linkedFams.length) return "";
+        return `
+          <div style="margin:0 0 10px;padding:9px 11px;border-radius:12px;background:rgba(20,184,166,0.08);border:1px solid rgba(20,184,166,0.30)">
+            <div style="font-size:12px;font-weight:700;color:var(--accent-strong);margin-bottom:6px">📋 كروت الملخص والعائلات المرتبطة (${linkedFams.length}) — اضغط لفتح الكارت مع سؤال PEBC:</div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap">
+              ${linkedFams.map(f => `<button class="chip" data-open-fam="${esc(f.name)}" style="cursor:pointer;border:1px solid ${f.suffix==="Disease Kit" ? "rgba(56,189,248,0.45)" : "var(--line)"};background:${f.suffix==="Disease Kit" ? "rgba(56,189,248,0.13)" : "rgba(255,255,255,0.06)"};color:var(--text);font-family:inherit;direction:ltr;text-align:left">${f.suffix==="Disease Kit" ? "🩺 " : "💊 "}${esc(f.name)} ↗</button>`).join("")}
+            </div>
+          </div>`;
+      })()}
       <div class="filter-bar">
         ${[["ALL", `الكل (${rules.length})`], ["T1", `T1 (${topic.t1})`], ["T2", `T2 (${topic.t2})`], ...(topic.t3 ? [["T3", `T3 (${topic.t3})`]] : []), ["TODO", "غير محفوظة"], ["STAR", "مميزة"]].map(([k, lbl]) =>
           `<button class="fbtn ${readerFilter === k ? "active" : ""}" data-rf="${k}">${lbl}</button>`
@@ -851,6 +862,14 @@
     $("backTopics").addEventListener("click", () => openPhaseDetail(phase.index));
     if (prevT) $("prevTopic").addEventListener("click", () => openTopic(phase.index, prevT.code));
     if (nextT) $("nextTopic").addEventListener("click", () => openTopic(phase.index, nextT.code));
+    box.querySelectorAll("[data-open-fam]").forEach(b => {
+      b.addEventListener("click", () => {
+        famCat = "ALL";
+        famQuery = b.dataset.openFam;
+        switchTab("families");
+        window.scrollTo({ top: 0, behavior: "instant" });
+      });
+    });
     box.querySelectorAll("[data-rf]").forEach(b => {
       b.addEventListener("click", () => { readerFilter = b.dataset.rf; renderTopicReader(phase, topic); });
     });
