@@ -268,13 +268,13 @@
     background: color-mix(in srgb, var(--bg2) 94%, transparent);
     backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
     border-top: 1px solid var(--line);
-    padding: 6px 6px calc(6px + var(--safe-bot));
-    display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px;
+    padding: 6px 4px calc(6px + var(--safe-bot));
+    display: grid; grid-template-columns: repeat(6, 1fr); gap: 2px;
   }
   .tab {
     border: 0; background: transparent; color: var(--muted);
     display: flex; flex-direction: column; align-items: center; gap: 2px;
-    padding: 5px 2px; border-radius: 11px; cursor: pointer; font-size: 10.5px; font-weight: 700;
+    padding: 5px 1px; border-radius: 11px; cursor: pointer; font-size: 9.8px; font-weight: 700;
   }
   .tab .ti { font-size: 18px; line-height: 1; }
   .tab.active { color: var(--accent-strong); background: var(--accent-soft); }
@@ -362,19 +362,23 @@
     <div id="cross-cases-pane" class="hidden"></div>
   </section>
 
-  <!-- TAB 3: DRUG FAMILIES & TOOLS -->
+  <!-- TAB 3: MOCK EXAMS HUB (690 Qs + FIN-05 + FIN-07) -->
+  <section id="view-mocks" class="hidden"></section>
+
+  <!-- TAB 4: DRUG FAMILIES & TOOLS -->
   <section id="view-families" class="hidden"></section>
 
-  <!-- TAB 4: GLOBAL SEARCH -->
+  <!-- TAB 5: GLOBAL SEARCH -->
   <section id="view-search" class="hidden"></section>
 
-  <!-- TAB 5: ABBREVIATIONS -->
+  <!-- TAB 6: ABBREVIATIONS -->
   <section id="view-abbrevs" class="hidden"></section>
 </main>
 
 <nav class="tabbar" aria-label="التنقل الرئيسي">
   <button class="tab active" data-tab="topics"><span class="ti">🗂️</span><span>107 موضوع</span></button>
   <button class="tab" data-tab="cross"><span class="ti">🔗</span><span>المشتركة</span></button>
+  <button class="tab" data-tab="mocks"><span class="ti">🧪</span><span>الامتحانات</span></button>
   <button class="tab" data-tab="families"><span class="ti">💊</span><span>العائلات</span></button>
   <button class="tab" data-tab="search"><span class="ti">🔍</span><span>بحث</span></button>
   <button class="tab" data-tab="abbrevs"><span class="ti">🔤</span><span>الاختصارات</span></button>
@@ -387,7 +391,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const LS_KEY = "pebc2026_v2_state_v1";
-  const defaultState = { learned: {}, starred: {}, fin05: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
+  const defaultState = { learned: {}, starred: {}, fin05: {}, mocks: {}, mockStarred: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
   let STATE = loadState();
   if (STATE.theme === "light") document.body.classList.add("light");
   updateThemeIcon();
@@ -401,6 +405,8 @@
         learned: p.learned || {},
         starred: p.starred || {},
         fin05: p.fin05 || {},
+        mocks: p.mocks || {},
+        mockStarred: p.mockStarred || {},
         theme: p.theme || "dark",
         expandedPhases: p.expandedPhases || { 0: true, 1: true, 2: true }
       };
@@ -417,6 +423,16 @@
   let FAM_DATA = null;
   let ABBREVS = null;
   let FIN05 = null;
+  let MOCKS_DATA = null;
+  let MOCK90_DATA = null;
+  let activeMockKey = null; // null | "mock1" | "mock2" | "mock3" | "mock90" | "fin05" | "fin07"
+  let mockFilter = "ALL";
+  let mockPart = 0; // 0 = all, 1..4 = 50-Q part
+  let mockPage = 0;
+  let mockMode = "practice"; // "practice" | "exam"
+  let mockExamSubmitted = false;
+  let mockTimerId = null;
+  let mockSecondsLeft = 0;
 
   let activeTab = "topics";
   let currentPhaseIdx = null;
@@ -894,15 +910,26 @@
     wireRuleActions($("crossList"));
   }
 
+  async function ensureMocksData() {
+    if (!MOCKS_DATA) {
+      const vq = (TOPICS_DATA && TOPICS_DATA.version) ? `?v=${encodeURIComponent(TOPICS_DATA.version)}` : "";
+      MOCKS_DATA = await fetch(`./v2_mocks.json${vq}`).then(r => r.json());
+      FIN05 = MOCKS_DATA.fin05 || [];
+    }
+    if (!MOCK90_DATA) {
+      const vq = (TOPICS_DATA && TOPICS_DATA.version) ? `?v=${encodeURIComponent(TOPICS_DATA.version)}` : "";
+      MOCK90_DATA = await fetch(`./v2_mock90.json${vq}`).then(r => r.json());
+    }
+  }
+
   async function ensureFin05() {
     if (FIN05) return;
     $("cross-cases-pane").innerHTML = `<div class="empty">⏳ جاري تحميل 44 حالة متعددة الأمراض (FIN-05)...</div>`;
     try {
-      const data = await fetch("../phase13_fin_data.json").then(r => r.json());
-      FIN05 = data.fin05 || [];
+      await ensureMocksData();
     } catch {
       FIN05 = [];
-      $("cross-cases-pane").innerHTML = `<div class="empty">⚠️ تعذر تحميل حالات FIN-05. <a href="../phase13_fin_hub.html">افتح صفحة Phase 13 مباشرة</a></div>`;
+      $("cross-cases-pane").innerHTML = `<div class="empty">⚠️ تعذر تحميل حالات FIN-05. تأكد من الاتصال وأعد المحاولة.</div>`;
     }
   }
 
@@ -1021,8 +1048,8 @@
         <a class="tool-tile" href="../labs_combos.html"><span class="ico">🧪</span><span class="ttl">التحاليل SI والتداخلات</span><span class="dsc">أهم أرقام التحاليل الكندية والتجميعات</span></a>
         <a class="tool-tile" href="../cheat_sheet.html"><span class="ico">⚡</span><span class="ttl">ورقة آخر أسبوع (100)</span><span class="dsc">الأرقام والفخاخ واستراتيجيات يوم الامتحان</span></a>
         <a class="tool-tile" href="../big_pillars.html"><span class="ico">🏛️</span><span class="ttl">الأعمدة الكبرى</span><span class="dsc">ملخص العائلات والصور الكبيرة</span></a>
-        <a class="tool-tile" href="../phase13_fin_hub.html"><span class="ico">🏆</span><span class="ttl">Phase 13 (644 حالة)</span><span class="dsc">3 امتحانات كاملة + FIN-05 + FIN-07</span></a>
-        <a class="tool-tile" href="../mock_exam.html"><span class="ico">⏱️</span><span class="ttl">امتحان مصغر (90 سؤال)</span><span class="dsc">مؤقت 117 دقيقة للتدريب السريع</span></a>
+        <button class="tool-tile" id="goMocksHub" style="cursor:pointer;font-family:inherit;text-align:right"><span class="ico">🏆</span><span class="ttl">الامتحانات التجريبية (644 حالة)</span><span class="dsc">مُدمَجة هنا: Mock 1/2/3 + FIN-05 + FIN-07</span></button>
+        <button class="tool-tile" id="goMock90" style="cursor:pointer;font-family:inherit;text-align:right"><span class="ico">⏱️</span><span class="ttl">امتحان 2026 المصغر (90 سؤال)</span><span class="dsc">مُدمَج هنا · مؤقت 120 دقيقة للتدريب السريع</span></button>
       </div>
       <details class="subs" style="margin-bottom:14px;padding:10px 12px;border-color:rgba(20,184,166,0.38)">
         <summary style="font-size:13.5px">📊 جدول Hypertension Canada 2025 (${(FAM_DATA.htnMatrix || []).length} حالة)</summary>
@@ -1079,6 +1106,10 @@
     $("view-families").querySelectorAll("[data-fcat]").forEach(b => {
       b.addEventListener("click", () => { famCat = b.dataset.fcat; renderFamilies(); });
     });
+    const gmHub = $("goMocksHub");
+    if (gmHub) gmHub.addEventListener("click", () => { activeMockKey = null; switchTab("mocks"); });
+    const gm90 = $("goMock90");
+    if (gm90) gm90.addEventListener("click", () => { switchTab("mocks"); openMock("mock90"); });
   }
 
   // -------------------- TAB 4: GLOBAL SEARCH --------------------
@@ -1166,11 +1197,342 @@
     $("aNext").addEventListener("click", () => { if (abbrPage < pages-1) { abbrPage++; renderAbbrevs(); window.scrollTo(0,0); }});
   }
 
+  // -------------------- TAB 3: NATIVE MOCK EXAMS HUB --------------------
+  const MOCK_META = [
+    { key: "mock1", code: "FIN-08", icon: "⏱️", title: "Mock Exam 1 — كامل (200 سؤال)", desc: "امتحان PEBC كامل مؤقت 270 دقيقة أو تدريب فوري مع شرح EN/AR.", count: 200, mins: 270, parts: 4 },
+    { key: "mock2", code: "FIN-09..13", icon: "📋", title: "Mock Exam 2 — حالات طويلة (200 سؤال)", desc: "4 أجزاء × 50 حالة طويلة أو امتحان موحّد مؤقت.", count: 200, mins: 270, parts: 4 },
+    { key: "mock3", code: "FIN-14..18", icon: "🩺", title: "Mock Exam 3 — حالات طويلة (200 سؤال)", desc: "4 أجزاء × 50 حالة طويلة أو امتحان موحّد مؤقت.", count: 200, mins: 270, parts: 4 },
+    { key: "mock90", code: "MOCK-90", icon: "🇨🇦", title: "امتحان 2026 + Phase 12A/B (90 سؤال)", desc: "أسئلة كندية محدثة 2026 (CSR, NAPRA, الحسابات, الأخلاقيات) · مؤقت 120 دقيقة.", count: 90, mins: 120, parts: 0 },
+    { key: "fin05", code: "FIN-05", icon: "🧬", title: "Multimorbidity Masterclass (44 حالة)", desc: "حالات متداخلة متعددة الأمراض (متزامنة مع تبويب المشتركة).", count: 44, mins: 60, parts: 0 },
+    { key: "fin07", code: "FIN-07", icon: "🧭", title: "استراتيجية يوم الامتحان (8 بطاقات)", desc: "تقسيم الوقت، البلوبرينت، الفخاخ، وإدارة التوتر.", count: 8, mins: 0, parts: 0 },
+  ];
+
+  function stopMockTimer() {
+    if (mockTimerId) { clearInterval(mockTimerId); mockTimerId = null; }
+  }
+
+  function formatTimer(sec) {
+    const s = Math.max(0, sec | 0);
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const r = s % 60;
+    const pad = (x) => String(x).padStart(2, "0");
+    return h > 0 ? `${h}:${pad(m)}:${pad(r)}` : `${pad(m)}:${pad(r)}`;
+  }
+
+  function getMockStore(key) {
+    if (key === "fin05") return STATE.fin05;
+    STATE.mocks[key] = STATE.mocks[key] || {};
+    return STATE.mocks[key];
+  }
+
+  function getMockItems(key) {
+    if (key === "mock90") {
+      return ((MOCK90_DATA && MOCK90_DATA.questions) || []).map(q => ({
+        id: `M90-${q.id}`,
+        u: q.cat || "2026",
+        t: q.theme || "",
+        s: "",
+        q: q.stem || "",
+        o: ["A","B","C","D","E"].map(L => (q.opts && q.opts[L]) || ""),
+        k: q.ans,
+        r: q.why || "",
+        ra: "",
+        w: "",
+        wa: "",
+        tr: "",
+        tra: "",
+        nx: "",
+        na: "",
+        wrongMap: (q.wrong && typeof q.wrong === "object") ? q.wrong : null,
+      }));
+    }
+    return (MOCKS_DATA && MOCKS_DATA[key]) || [];
+  }
+
+  async function renderMocksHome() {
+    stopMockTimer();
+    const box = $("view-mocks");
+    box.innerHTML = `<div class="empty">⏳ جاري تجهيز بنك الامتحانات التجريبية (690 سؤال، 44 حالة، 8 استراتيجيات)...</div>`;
+    try {
+      await ensureMocksData();
+    } catch {
+      box.innerHTML = `<div class="empty">⚠️ تعذر تحميل ملفات الامتحانات. تأكد من الاتصال وأعد المحاولة.</div>`;
+      return;
+    }
+
+    const totalDone = ["mock1","mock2","mock3","mock90","fin05"].reduce((acc, k) => acc + Object.keys(getMockStore(k)).length, 0);
+    const totalAll = 200 + 200 + 200 + 90 + 44;
+
+    box.innerHTML = `
+      <div class="hero">
+        <h1>🧪 الامتحانات التجريبية المدمجة</h1>
+        <p>كل امتحانات التطبيق الأول أصبحت مدمجة هنا أوفلاين بالكامل: <strong>3 امتحانات كاملة (600 سؤال)</strong> • <strong>امتحان 2026 المحدّث (90 سؤال)</strong> • <strong>44 حالة FIN-05</strong> • <strong>8 استراتيجيات FIN-07</strong>.</p>
+        <div class="stats-row">
+          <span class="chip teal">إجمالي الأسئلة: ${totalAll}</span>
+          <span class="chip">أجبت على: ${totalDone}</span>
+          <span class="chip t1">تم فحصها كنديًا 2026 ✓</span>
+        </div>
+      </div>
+      <div class="phases-grid">
+        ${MOCK_META.map(m => {
+          const items = m.key === "fin07" ? [] : getMockItems(m.key);
+          const store = m.key === "fin07" ? {} : getMockStore(m.key);
+          const done = m.key === "fin07" ? 0 : items.filter(c => store[c.id]).length;
+          const right = m.key === "fin07" ? 0 : items.filter(c => store[c.id] === c.k).length;
+          const pct = (m.key === "fin07" || !items.length) ? 0 : Math.round((done / items.length) * 100);
+          return `
+            <button class="phase-tile audited" data-mkey="${m.key}">
+              <div class="pt-top">
+                <div class="pt-icon">${m.icon}</div>
+                <span class="pt-code">${esc(m.code)}</span>
+              </div>
+              <div class="pt-title-ar">${esc(m.title)}</div>
+              <div class="pt-title-en" style="direction:rtl;text-align:right">${esc(m.desc)}</div>
+              <div class="pt-stats">
+                <span class="chip teal">${m.count} ${m.key === "fin07" ? "بطاقة" : "سؤال"}</span>
+                ${m.key !== "fin07" ? `<span class="chip">${done}/${m.count}</span>` : ""}
+                ${done > 0 ? `<span class="chip t2">${right} صح (${Math.round((right/done)*100)}%)</span>` : ""}
+              </div>
+              ${m.key !== "fin07" ? `<div class="pt-bar"><i style="width:${pct}%"></i></div>` : ""}
+            </button>`;
+        }).join("")}
+      </div>`;
+
+    box.querySelectorAll("[data-mkey]").forEach(btn => {
+      btn.addEventListener("click", () => openMock(btn.dataset.mkey));
+    });
+  }
+
+  async function openMock(key) {
+    activeMockKey = key;
+    mockFilter = "ALL";
+    mockPart = 0;
+    mockPage = 0;
+    mockMode = "practice";
+    mockExamSubmitted = false;
+    stopMockTimer();
+    try {
+      await ensureMocksData();
+    } catch {
+      renderMocksHome();
+      return;
+    }
+    if (key === "fin07") {
+      renderFin07();
+      return;
+    }
+    renderMockRunner();
+  }
+
+  function renderFin07() {
+    const tips = (MOCKS_DATA && MOCKS_DATA.fin07) || [];
+    $("view-mocks").innerHTML = `
+      <div class="reader-head">
+        <button class="back-btn" id="mBack">→ كل الامتحانات</button>
+        <span class="chip teal">FIN-07 · ${tips.length} بطاقات</span>
+      </div>
+      <div class="hero">
+        <h1>🧭 استراتيجية يوم الامتحان (PEBC Part I)</h1>
+        <p>ملخص توزيع الوقت، البلوبرينت الكندي، وقواعد التعامل مع الأسئلة الصعبة يوم الامتحان.</p>
+      </div>
+      <div>
+        ${tips.map((row, idx) => `
+          <article class="rule-card">
+            <div class="rule-badges" style="margin-bottom:6px">
+              <span class="chip teal">#${idx+1}</span>
+              <span class="chip">${esc(row[0] || "")}</span>
+            </div>
+            <h3 class="rule-title-en">${esc(row[1] || "")}</h3>
+            <div class="en-box" style="margin-bottom:6px">${fmt(row[2] || "")}</div>
+            <div class="ar-box" style="margin-bottom:0">${fmt(row[3] || "")}</div>
+          </article>`).join("")}
+      </div>`;
+    $("mBack").addEventListener("click", () => { activeMockKey = null; renderMocksHome(); window.scrollTo(0,0); });
+  }
+
+  function startMockTimer(mins) {
+    stopMockTimer();
+    mockSecondsLeft = mins * 60;
+    mockTimerId = setInterval(() => {
+      mockSecondsLeft--;
+      const el = $("mockTimer");
+      if (el) el.textContent = `⏱️ ${formatTimer(mockSecondsLeft)}`;
+      if (mockSecondsLeft <= 0) {
+        stopMockTimer();
+        mockExamSubmitted = true;
+        toast("⏰ انتهى الوقت! تم إظهار التصحيح.");
+        renderMockRunner();
+      }
+    }, 1000);
+  }
+
+  function renderMockRunner() {
+    const meta = MOCK_META.find(m => m.key === activeMockKey);
+    if (!meta) return renderMocksHome();
+    const allItems = getMockItems(activeMockKey);
+    const store = getMockStore(activeMockKey);
+
+    let scoped = allItems;
+    if (meta.parts > 0 && mockPart > 0) {
+      const start = (mockPart - 1) * 50;
+      scoped = allItems.slice(start, start + 50);
+    }
+
+    const answeredAll = scoped.filter(c => store[c.id]);
+    const rightAll = answeredAll.filter(c => store[c.id] === c.k).length;
+
+    const list = scoped.filter(c => {
+      if (mockFilter === "TODO") return !store[c.id];
+      if (mockFilter === "WRONG") return store[c.id] && store[c.id] !== c.k;
+      if (mockFilter === "STAR") return !!STATE.mockStarred[c.id];
+      return true;
+    });
+
+    const perPage = 10;
+    const pages = Math.max(1, Math.ceil(list.length / perPage));
+    if (mockPage >= pages) mockPage = 0;
+    const slice = list.slice(mockPage * perPage, (mockPage + 1) * perPage);
+    const showAnswers = (mockMode === "practice") || mockExamSubmitted;
+
+    $("view-mocks").innerHTML = `
+      <div class="reader-head">
+        <button class="back-btn" id="mBack">→ كل الامتحانات</button>
+        <span class="chip teal">${esc(meta.code)}</span>
+        ${mockMode === "exam" && !mockExamSubmitted ? `<span class="chip t1" id="mockTimer">⏱️ ${formatTimer(mockSecondsLeft)}</span>` : ""}
+      </div>
+      <div class="hero" style="padding:13px">
+        <h1 style="font-size:16.5px">${meta.icon} ${esc(meta.title)}</h1>
+        <div class="stats-row" style="margin-top:8px">
+          <span class="chip teal">تمت الإجابة: ${answeredAll.length}/${scoped.length}</span>
+          ${showAnswers && answeredAll.length > 0 ? `<span class="chip t2">النتيجة: ${rightAll}/${answeredAll.length} (${Math.round((rightAll/answeredAll.length)*100)}%)</span>` : ""}
+          <button class="fbtn ${mockMode==="practice"?"active":""}" id="mPractice">تدريب فوري</button>
+          <button class="fbtn ${mockMode==="exam"?"active":""}" id="mExam">امتحان مؤقت (${meta.mins} د)</button>
+          ${mockMode === "exam" && !mockExamSubmitted ? `<button class="fbtn" id="mSubmit" style="background:var(--accent);color:#fff;border-color:var(--accent)">إنهاء وتصحيح</button>` : ""}
+          <button class="fbtn" id="mReset" style="color:var(--t1)">إعادة ضبط</button>
+        </div>
+      </div>
+      ${meta.parts > 0 ? `
+        <div class="filter-bar" style="margin-bottom:8px">
+          <button class="fbtn ${mockPart===0?"active":""}" data-mp="0">الكل (200)</button>
+          <button class="fbtn ${mockPart===1?"active":""}" data-mp="1">جزء 1 (1–50)</button>
+          <button class="fbtn ${mockPart===2?"active":""}" data-mp="2">جزء 2 (51–100)</button>
+          <button class="fbtn ${mockPart===3?"active":""}" data-mp="3">جزء 3 (101–150)</button>
+          <button class="fbtn ${mockPart===4?"active":""}" data-mp="4">جزء 4 (151–200)</button>
+        </div>` : ""}
+      <div class="filter-bar">
+        ${[["ALL",`الكل (${scoped.length})`],["TODO","لم أجب"],["WRONG","إجابات خطأ"],["STAR","⭐ مميّزة"]].map(([k,l]) =>
+          `<button class="fbtn ${mockFilter===k ? "active" : ""}" data-mf="${k}">${l}</button>`).join("")}
+      </div>
+      <div id="mockList">
+        ${slice.map(c => {
+          const picked = store[c.id];
+          const revealed = showAnswers && !!picked;
+          const isStar = !!STATE.mockStarred[c.id];
+          const letters = ["A","B","C","D","E"];
+          return `
+            <article class="case-card">
+              <div class="case-meta">
+                <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+                  <span class="chip teal">${esc(c.id)}</span>
+                  <span class="chip">${esc(c.u || "")}</span>
+                  ${c.t ? `<span class="chip">${esc(c.t)}</span>` : ""}
+                </div>
+                <button class="star-btn ${isStar ? "active" : ""}" data-mstar="${esc(c.id)}" title="تمييز">${isStar ? "★" : "☆"}</button>
+              </div>
+              ${c.s ? `<div class="case-stem">${fmt(c.s)}</div>` : ""}
+              <div class="case-q">${fmt(c.q)}</div>
+              <div>
+                ${c.o.map((opt, idx) => {
+                  const L = letters[idx];
+                  let cls = "opt-btn";
+                  if (revealed) {
+                    if (L === c.k) cls += " right";
+                    else if (L === picked && picked !== c.k) cls += " wrong";
+                  } else if (picked === L) {
+                    cls += " active";
+                    return `<button class="${cls}" style="border-color:var(--accent-strong);background:var(--accent-soft)" data-mcid="${esc(c.id)}" data-mok="${L}"><strong>${L}.</strong> ${fmt(opt)}</button>`;
+                  }
+                  return `<button class="${cls}" data-mcid="${esc(c.id)}" data-mok="${L}"><strong>${L}.</strong> ${fmt(opt)}</button>`;
+                }).join("")}
+              </div>
+              ${revealed ? `
+                <div class="en-box" style="margin-top:8px">
+                  <strong>✅ Answer ${c.k}:</strong> ${fmt(c.r || "")}
+                  ${c.tr ? `<br><strong>⚠️ Trap:</strong> ${fmt(c.tr)}` : ""}
+                  ${c.nx ? `<br><strong>➡️ Next:</strong> ${fmt(c.nx)}` : ""}
+                </div>
+                ${(c.ra || c.tra || c.na) ? `
+                  <div class="ar-box" style="margin-top:6px;margin-bottom:0">
+                    ${c.ra ? fmt(c.ra) : ""}
+                    ${c.tra ? `<br><strong>فخ:</strong> ${fmt(c.tra)}` : ""}
+                    ${c.na ? `<br><strong>الخطوة التالية:</strong> ${fmt(c.na)}` : ""}
+                  </div>` : ""}
+                ${c.wrongMap ? `
+                  <details class="subs" style="margin-top:6px">
+                    <summary>❌ ليه باقي الاختيارات غلط؟</summary>
+                    <div class="sub-list">
+                      ${Object.entries(c.wrongMap).map(([WL, Wtxt]) => `<div class="sub-item"><div class="sub-ar"><strong>${esc(WL)}:</strong> ${fmt(Wtxt)}</div></div>`).join("")}
+                    </div>
+                  </details>` : ""}
+              ` : ""}
+            </article>`;
+        }).join("") || `<div class="empty">لا توجد أسئلة مطابقة لهذا الفلتر.</div>`}
+      </div>
+      <div class="pager">
+        <button class="back-btn" id="mPrev" ${mockPage===0 ? "disabled" : ""}>السابق</button>
+        <span class="chip">${mockPage+1} / ${pages}</span>
+        <button class="back-btn" id="mNext" ${mockPage>=pages-1 ? "disabled" : ""}>التالي</button>
+      </div>`;
+
+    $("mBack").addEventListener("click", () => { stopMockTimer(); activeMockKey = null; renderMocksHome(); window.scrollTo(0,0); });
+    $("mPractice").addEventListener("click", () => { stopMockTimer(); mockMode = "practice"; mockExamSubmitted = false; renderMockRunner(); });
+    $("mExam").addEventListener("click", () => {
+      mockMode = "exam";
+      mockExamSubmitted = false;
+      startMockTimer(meta.parts > 0 && mockPart > 0 ? 68 : meta.mins);
+      renderMockRunner();
+    });
+    const mSub = $("mSubmit");
+    if (mSub) mSub.addEventListener("click", () => { stopMockTimer(); mockExamSubmitted = true; toast("تم التصحيح!"); renderMockRunner(); });
+    $("mReset").addEventListener("click", () => {
+      if (confirm("هل تريد مسح إجابات هذا الامتحان للبدء من جديد؟")) {
+        scoped.forEach(c => delete store[c.id]);
+        saveState();
+        mockExamSubmitted = false;
+        stopMockTimer();
+        renderMockRunner();
+      }
+    });
+    $("view-mocks").querySelectorAll("[data-mp]").forEach(b => {
+      b.addEventListener("click", () => { mockPart = Number(b.dataset.mp); mockPage = 0; renderMockRunner(); });
+    });
+    $("view-mocks").querySelectorAll("[data-mf]").forEach(b => {
+      b.addEventListener("click", () => { mockFilter = b.dataset.mf; mockPage = 0; renderMockRunner(); });
+    });
+    $("view-mocks").querySelectorAll("[data-mstar]").forEach(b => {
+      b.addEventListener("click", () => {
+        const id = b.dataset.mstar;
+        if (STATE.mockStarred[id]) delete STATE.mockStarred[id]; else STATE.mockStarred[id] = 1;
+        saveState(); renderMockRunner();
+      });
+    });
+    $("mockList").querySelectorAll("[data-mcid]").forEach(b => {
+      b.addEventListener("click", () => {
+        store[b.dataset.mcid] = b.dataset.mok;
+        saveState();
+        renderMockRunner();
+      });
+    });
+    $("mPrev").addEventListener("click", () => { if (mockPage > 0) { mockPage--; renderMockRunner(); window.scrollTo(0,0); }});
+    $("mNext").addEventListener("click", () => { if (mockPage < pages-1) { mockPage++; renderMockRunner(); window.scrollTo(0,0); }});
+  }
+
   // -------------------- TAB SWITCHING --------------------
   function switchTab(tab) {
     activeTab = tab;
     document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.tab === tab));
-    ["topics","cross","families","search","abbrevs"].forEach(k => {
+    ["topics","cross","mocks","families","search","abbrevs"].forEach(k => {
       $(`view-${k}`).classList.toggle("hidden", k !== tab);
     });
     if (tab === "topics") {
@@ -1180,6 +1542,11 @@
     if (tab === "cross") {
       if (!$("cross-cases-pane").classList.contains("hidden")) renderFin05();
       else renderCrossRules();
+    }
+    if (tab === "mocks") {
+      if (!activeMockKey) renderMocksHome();
+      else if (activeMockKey === "fin07") renderFin07();
+      else renderMockRunner();
     }
     if (tab === "families") renderFamilies();
     if (tab === "search") renderSearch();
