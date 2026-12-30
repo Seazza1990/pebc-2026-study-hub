@@ -1,4 +1,4 @@
-const CACHE = "pebc2026-v2-topics-68";
+const CACHE = "pebc2026-v2-topics-69";
 const PRECACHE = [
   "./",
   "./index.html",
@@ -38,7 +38,15 @@ const PRECACHE = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE).then((cache) => cache.addAll(PRECACHE)).then(() => self.skipWaiting())
+    caches.open(CACHE)
+      .then((cache) => Promise.all(
+        PRECACHE.map((url) =>
+          fetch(new Request(url, { cache: "reload" }))
+            .then((res) => (res && res.ok ? cache.put(url, res) : null))
+            .catch(() => null)
+        )
+      ))
+      .then(() => self.skipWaiting())
   );
 });
 
@@ -60,10 +68,10 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for HTML & JSON updates inside /v2/ so new Phases arrive fast
+  // Network-first with no-store for HTML & JSON updates inside /v2/ (bypasses GitHub Pages 10-min HTTP cache!)
   if (url.pathname.includes("/v2/") && (url.pathname.endsWith(".html") || url.pathname.endsWith(".json") || url.pathname.endsWith("/v2/"))) {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: "no-store" })
         .then((res) => {
           if (res && res.status === 200) {
             const copy = res.clone();
