@@ -380,6 +380,7 @@
     </div>
     <div class="top-actions">
       <span class="pill teal" id="auditPill">107/107</span>
+      <button class="icon-btn" id="forceUpdateBtn" title="تحديث الكاش والبيانات">🔄</button>
       <button class="icon-btn" id="themeBtn" title="تغيير المظهر">☀️</button>
     </div>
   </div>
@@ -519,8 +520,8 @@
     return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
   }
   function fmt(s) {
-    // Safe HTML-escaped bold **text** renderer
-    return esc(s).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    // Safe HTML-escaped bold **text** + newline renderer
+    return esc(s).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>");
   }
   function toast(msg) {
     const el = $("toast");
@@ -594,19 +595,25 @@
   function updateHeader() {
     if (!TOPICS_DATA) return;
     const learnedCount = ALL_LOADED_RULES.filter(r => STATE.learned[r.id]).length;
+    const vShort = String(TOPICS_DATA.version || "").replace(/^\d{4}\.\d{2}\.\d{2}-/, "");
     $("auditPill").textContent = `${TOPICS_DATA.auditedTopics}/${TOPICS_DATA.totalTopics}`;
-    $("topSub").textContent = `تم اعتماد ${TOPICS_DATA.auditedTopics} موضوع · ${ALL_LOADED_RULES.length} قاعدة · حفظت ${learnedCount}`;
+    $("topSub").textContent = `تم اعتماد ${TOPICS_DATA.auditedTopics} موضوع · ${ALL_LOADED_RULES.length} قاعدة${vShort ? ` · ${vShort}` : ""} · حفظت ${learnedCount}`;
+  }
+
+  function isDiamondRule(r) {
+    return !!(r && String(r.auditNote || "").includes("Diamond-Standard"));
   }
 
   function ruleCardHTML(r, opts = {}) {
     const isL = !!STATE.learned[r.id];
     const isS = !!STATE.starred[r.id];
+    const isD = isDiamondRule(r);
     const tierCls = r.tier === "T1" ? "t1" : (r.tier === "T2" ? "t2" : "t3");
     const tags = (Array.isArray(r.crossCutting) ? r.crossCutting : []).map(t => `<span class="chip">${esc(t)}</span>`).join("");
     const subs = (r.subs || []);
     const subsHTML = subs.length ? `
-      <details class="subs">
-        <summary>📌 تفاصيل فرعية (${subs.length})</summary>
+      <details class="subs"${isD ? " open" : ""}>
+        <summary>📌 قواعد فرعية (${subs.length})</summary>
         ${subs.map(sp => `
           <div class="sub-item">
             <div class="sub-en">${fmt(sp[0])}</div>
@@ -617,22 +624,23 @@
     const whyHTML = (r.why_en || r.why_ar) ? `
       <div class="note-box why">
         ${r.why_en ? `<div class="en-line"><strong>Why:</strong> ${fmt(r.why_en)}</div>` : ""}
-        ${r.why_ar ? `<div class="ar-line"><strong>ليه مهمة:</strong> ${fmt(r.why_ar)}</div>` : ""}
+        ${r.why_ar ? `<div class="ar-line"><strong>السبب الطبي:</strong> ${fmt(r.why_ar)}</div>` : ""}
       </div>` : "";
 
     const excHTML = (r.exc_en || r.exc_ar) ? `
       <div class="note-box exc">
-        ${r.exc_en ? `<div class="en-line"><strong>Trap / Exception:</strong> ${fmt(r.exc_en)}</div>` : ""}
-        ${r.exc_ar ? `<div class="ar-line"><strong>فخ / استثناء:</strong> ${fmt(r.exc_ar)}</div>` : ""}
+        ${r.exc_en ? `<div class="en-line"><strong>Trap / Technique:</strong><br>${fmt(r.exc_en)}</div>` : ""}
+        ${r.exc_ar ? `<div class="ar-line"><strong>فخ وتكنيك الامتحان:</strong><br>${fmt(r.exc_ar)}</div>` : ""}
       </div>` : "";
 
     const topicChip = opts.showTopic ? `<span class="chip teal">${esc(r.primaryTopic)}</span>` : "";
 
     return `
-      <article class="rule-card ${isL ? "learned" : ""}" data-rid="${esc(r.id)}">
+      <article class="rule-card ${isL ? "learned" : ""}" data-rid="${esc(r.id)}"${isD && !isL ? ` style="border-color:rgba(56,189,248,0.48)"` : ""}>
         <div class="rule-head">
           <div class="rule-badges">
             <span class="rule-id">${esc(r.id)}</span>
+            ${isD ? `<span class="chip" style="border-color:rgba(56,189,248,0.55);background:rgba(56,189,248,0.14);color:#7dd3fc">💎 ماسي</span>` : ""}
             <span class="chip ${tierCls}">${esc(r.tier)}</span>
             ${topicChip}
             ${r.sourceBook ? `<span class="chip">${esc(r.sourceBook)}</span>` : ""}
@@ -643,8 +651,8 @@
         <div class="en-box">${fmt(r.en)}</div>
         <div class="ar-box">${fmt(r.ar)}</div>
         ${whyHTML}
-        ${excHTML}
         ${subsHTML}
+        ${excHTML}
         ${tags ? `<div class="chip-row" style="margin-top:8px">${tags}</div>` : ""}
         ${r.auditNote ? `<div class="audit-line">🔎 ${esc(r.auditNote)}</div>` : ""}
         <div class="rule-actions">
@@ -1070,8 +1078,11 @@
 
   function renderTopicReader(phase, topic) {
     const box = $("topic-reader");
-    const rules = (PHASE_CACHE[phase.index] || []).filter(r => r.primaryTopic === topic.code);
+    const rawRules = (PHASE_CACHE[phase.index] || []).filter(r => r.primaryTopic === topic.code);
+    const diamondCount = rawRules.filter(isDiamondRule).length;
+    const rules = diamondCount ? [...rawRules.filter(isDiamondRule), ...rawRules.filter(r => !isDiamondRule(r))] : rawRules;
     const filtered = rules.filter(r => {
+      if (readerFilter === "DIAMOND") return isDiamondRule(r);
       if (readerFilter === "T1" || readerFilter === "T2" || readerFilter === "T3") return r.tier === readerFilter;
       if (readerFilter === "TODO") return !STATE.learned[r.id];
       if (readerFilter === "STAR") return !!STATE.starred[r.id];
@@ -1113,8 +1124,8 @@
           </div>`;
       })()}
       <div class="filter-bar">
-        ${[["ALL", `الكل (${rules.length})`], ["T1", `T1 (${topic.t1})`], ["T2", `T2 (${topic.t2})`], ...(topic.t3 ? [["T3", `T3 (${topic.t3})`]] : []), ["TODO", "غير محفوظة"], ["STAR", "مميزة"]].map(([k, lbl]) =>
-          `<button class="fbtn ${readerFilter === k ? "active" : ""}" data-rf="${k}">${lbl}</button>`
+        ${[["ALL", `الكل (${rules.length})`], ...(diamondCount ? [["DIAMOND", `💎 ماسية (${diamondCount})`]] : []), ["T1", `T1 (${topic.t1})`], ["T2", `T2 (${topic.t2})`], ...(topic.t3 ? [["T3", `T3 (${topic.t3})`]] : []), ["TODO", "غير محفوظة"], ["STAR", "مميزة"]].map(([k, lbl]) =>
+          `<button class="fbtn ${readerFilter === k ? "active" : ""}" data-rf="${k}"${k === "DIAMOND" && readerFilter !== "DIAMOND" ? ` style="border-color:rgba(56,189,248,0.55);color:#7dd3fc"` : ""}>${lbl}</button>`
         ).join("")}
         ${topic.recallCount ? `<button class="fbtn ${readerFilter === "RECALL" ? "active" : ""}" id="openRecallTab" style="${readerFilter === "RECALL" ? "background:#0284c7;border-color:#0284c7;color:#fff" : "border-color:rgba(56,189,248,0.55);color:#7dd3fc"}">🎯 أسئلة الريكول (${topic.recallCount})</button>` : ""}
       </div>
@@ -2640,6 +2651,26 @@
     saveState();
     updateThemeIcon();
   });
+
+  const fuBtn = $("forceUpdateBtn");
+  if (fuBtn) {
+    fuBtn.addEventListener("click", async () => {
+      fuBtn.textContent = "⏳";
+      try {
+        if ("caches" in window) {
+          const keys = await caches.keys();
+          await Promise.all(keys.filter(k => k.startsWith("pebc2026-v2-")).map(k => caches.delete(k)));
+        }
+        if ("serviceWorker" in navigator) {
+          const regs = await navigator.serviceWorker.getRegistrations();
+          await Promise.all(regs.map(r => r.update().catch(() => {})));
+        }
+      } catch {}
+      const u = new URL(window.location.href);
+      u.searchParams.set("upd", String(Date.now()));
+      window.location.replace(u.toString());
+    });
+  }
 
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", () => {
