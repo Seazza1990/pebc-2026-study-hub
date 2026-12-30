@@ -4773,12 +4773,22 @@
         "E": "63 drops/min"
       },
       "ans": "A",
-      "why_ar": "1000 × 15 ÷ 360 min = 41.7 ≈ 42 drops/min. الوقت بالدقايق. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "B uses mL/h; D uses hours. Red points: R17",
+      "why_ar": "حوّل الساعات إلى دقائق أولاً: 6 ساعات × 60 = 360 دقيقة. إجمالي القطرات = 1,000 مل × 15 نقطة/مل = 15,000 نقطة. اقسم: 15,000 ÷ 360 = 41.67، وبالتقريب لأقرب نقطة = 42 نقطة/دقيقة!",
+      "wrong": {
+        "B": "167 is the pump rate in mL/HOUR (1,000 mL / 6 h = 166.7 mL/h), NOT drops/min!\n167 هو معدل المضخة بوحدة مل/ساعة وليس نقطة/دقيقة!",
+        "C": "28 drops/min results from mistakenly using a 10 drops/mL macrodrip set instead of 15 drops/mL.\n28 نقطة/دقيقة ناتج عن استخدام معامل 10 بدل 15.",
+        "D": "2.8 drops/min forgets to multiply by the 15 drops/mL drop factor (dividing 1,000 mL / 360 min = 2.78 mL/min).\n2.8 هو المعدل بوحدة مل/دقيقة لأنك نسيت الضرب في معامل التنقيط 15!",
+        "E": "63 drops/min is 1.5 times too high (confusing a 6-hour infusion with a 4-hour infusion!).\n63 نقطة/دقيقة ناتج عن القسمة على 4 ساعات بدل 6 ساعات."
+      },
+      "trap_ar": "فخ الامتحان: أكبر فخ في مسائل التنقيط إنك تختار معدل مل/ساعة (167) أو مل/دقيقة (2.8) بدل نقطة/دقيقة (42)! راجع الوحدة المطلوبة قبل ما تختار!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Convert hours to minutes FIRST: 6 h x 60 min/h = 360 min. Total drops = 1,000 mL x 15 drops/mL = 15,000 drops. Divide: 15,000 drops / 360 min = 41.67 drops/min, which rounds to 42 drops/min!",
+      "rule_en": "IV Drip Rate Formula: drops/min = (Total Volume in mL x Drop Factor in drops/mL) / (Time in MINUTES). Always round gravity drip rates to the nearest whole drop/min! (Quick shortcut for 15 gtt/mL: mL/h divided by 4 = gtt/min!)",
+      "rule_ar": "معادلة معدل التنقيط الوريدي: نقطة/دقيقة = (الحجم بالمل × معامل التنقيط) ÷ (الزمن بالدقائق). ودايماً قرّب لأقرب رقم صحيح! (اختصار سريع لمعامل 15: اقسم معدل مل/ساعة على 4 = 166.7 ÷ 4 ≈ 42!)",
+      "trap_en": "Exam Trap: The #1 IV drip trap on PEBC is picking mL/h (167) or mL/min (2.8) instead of gtt/min (42)! Check the final unit before clicking!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O02",
@@ -4792,12 +4802,22 @@
         "E": "2052 mOsm/L"
       },
       "ans": "B",
-      "why_ar": "30 g/L ÷ 58.5 × 2 × 1000 = 1026 mOsm/L. تلاتين جرام على ٥٨.٥ في اتنين في ألف. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A forgets 2 particles; E multiplies twice. Red points: R13",
+      "why_ar": "محلول 3% NaCl يعني 3 جم في 100 مل = 30 جم/لتر. المولارية = 30 ÷ 58.5 = 0.5128 مول/لتر = 513 مليمول/لتر. وبما إن NaCl يتفكك إلى أيونين (i = 2)، فالأسمولارية = 513 × 2 = 1,026 ملي أسمول/لتر!",
+      "wrong": {
+        "A": "513 mOsm/L is the MOLARITY (mmol/L) — classic trap forgetting to multiply by i = 2 ions for NaCl!\n513 هي المولارية فقط لأنك نسيت الضرب في عدد الأيونات (i = 2) لملح NaCl!",
+        "C": "308 mOsm/L is the osmolarity of 0.9% normal saline (isotonic NS), not 3% hypertonic saline.\n308 هي أسمولارية المحلول الملحي العادي 0.9% وليس 3%.",
+        "D": "154 mOsm/L is the molarity (mmol/L) of 0.9% normal saline (Na 154 mEq/L, forgetting i = 2 and using 0.9% instead of 3%).\n154 هي المولارية أو ملي مكافئ الصوديوم في 0.9% وليس 3%.",
+        "E": "2,052 mOsm/L doubles the answer by mistakenly multiplying by i = 4 instead of 2.\n2,052 ضعف الإجابة الصحيحة نتيجة الضرب الخطأ في 4."
+      },
+      "trap_ar": "فخ الامتحان: لا تنسَ أبداً الضرب في معامل التفكك (i = 2 للملح NaCl)! وركز إن 3% NaCl يتجاوز حد الوريد الطرفي (900 mOsm/L).",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "3% NaCl means 3 g per 100 mL = 30 g/L. Molarity = 30 g/L / 58.5 g/mol = 0.5128 mol/L = 513 mmol/L. Because NaCl dissociates completely into 2 ions (Na and Cl, i = 2), Osmolarity = 513 x 2 = 1,026 mOsm/L!",
+      "rule_en": "Osmolarity Formula (mOsm/L): (g/L divided by MW) x number of dissociating ions (i) x 1,000. Quick i anchors: dextrose/mannitol/urea = 1 | NaCl/KCl/MgSO4 = 2 | CaCl2/Na2SO4 = 3. Clinical threshold: peripheral IV max osmolarity <=900 mOsm/L (3% NaCl = 1,026 -> central line preferred except emergency!).",
+      "rule_ar": "قانون الأسمولارية: (جم/لتر ÷ الوزن الجزيئي MW) × عدد الأيونات (i) × 1,000. قيم i: ديكستروز ومانيتول = 1 | كلوريد الصوديوم أو البوتاسيوم أو كبريتات المغنيسيوم = 2 | كلوريد الكالسيوم = 3. (أقصى حد للوريد الطرفي ~900 mOsm/L!)",
+      "trap_en": "Exam Trap: Don't forget i (dissociation factor)! Also note 3% NaCl (1,026 mOsm/L) exceeds the 900 mOsm/L peripheral limit -> watch hyponatremia safety lines!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O03",
@@ -4811,12 +4831,22 @@
         "E": "0.54 g"
       },
       "ans": "D",
-      "why_ar": "NaCl needed 0.009 × 60 = 0.54 g; boric acid contributes 1.2 g × 0.52 = 0.624 g → negative → add none. البوريك بيدي أكتر من المطلوب فمتضيفش. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A/E ignore the drug contribution. Red points: R15",
+      "why_ar": "بطريقة معامل المكافئ E: (1) المطلوب لـ 60 مل متساوية التوتر = 60 × 0.009 = 0.54 جم (540 مجم NaCl). (2) حمض البوريك الموجود = 2% × 60 = 1.2 جم، ويعادل ملحاً بمقدار = 1.2 × 0.52 = 0.624 جم (624 مجم). (3) الباقي = 0.54 ناقص 0.624 = سالب! المحلول أصلاً فوق متساوي التوتر (Hypertonic)، فلا تضيف أي NaCl!",
+      "wrong": {
+        "A": "540 mg is the NaCl needed for 60 mL of pure WATER, ignoring the tonicity contributed by 2% boric acid.\n540 مجم هي كمية الملح للماء النقي فقط مع تجاهل حمض البوريك!",
+        "B": "84 mg ignores the NEGATIVE sign (0.624 - 0.540 = +0.084 g excess!) — adding 84 mg makes an already hypertonic eye drop even more irritating!\n84 مجم هي الزيادة الفعلية وليس النقص؛ إضافتها تجعل القطرة أكثر حرقاناً وفرط توتر!",
+        "C": "624 mg is the NaCl equivalent already contributed BY the boric acid, not the amount to add.\n624 مجم هي مكافئ حمض البوريك نفسه وليست المطلوب إضافته.",
+        "E": "0.54 g equals 540 mg — again ignoring the boric acid already in the bottle.\n0.54 جم تساوي 540 مجم مع تجاهل حمض البوريك."
+      },
+      "trap_ar": "فخ الامتحان: فخ الإشارة السالبة الشهير! لو طلع الناتج -84 مجم، إياك تقلب الإشارة وتضيف 84 مجم — الإجابة الصحيحة: لا تضف شيئاً!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Use the E-value method! Step 1: NaCl equivalent needed for 60 mL isotonicity = 60 mL x 0.009 g/mL = 0.54 g (540 mg). Step 2: Boric acid present = 2% x 60 mL = 1.2 g. NaCl contribution of boric acid = 1.2 g x E (0.52) = 0.624 g (624 mg). Step 3: 0.54 - 0.624 = -0.084 g (negative!). The solution is ALREADY HYPERTONIC — add NO NaCl!",
+      "rule_en": "Isotonicity (E-Value Method): NaCl to add = (Volume mL x 0.009) - sum(Drug grams x E_drug). If result is ZERO or NEGATIVE, the preparation is already isotonic or hypertonic -> add NO tonicity adjuster (dilute with water if strictly required to become isotonic)!",
+      "rule_ar": "طريقة معامل E لتساوي التوتر: كمية NaCl المطلوبة = (الحجم مل × 0.009) ناقص (وزن الدواء بالجم × E). لو الناتج صفر أو سالب ← المحلول أصلاً متساوٍ أو عالي التوتر، فلا تضف ملحاً!",
+      "trap_en": "Exam Trap: Classic PEBC sign-check trap! Always compute (Needed - Contributed) — if negative, NEVER flip the sign and add 84 mg!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O04",
@@ -4830,12 +4860,22 @@
         "E": "5 mL"
       },
       "ans": "C",
-      "why_ar": "1 mg/mL × V1 = 0.1 mg/mL × 10 mL → V1 = 1 mL (+ 9 mL diluent). مل واحد من المركز وتسعة مخفف. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A/D decimal slips. Red points: R5, R7",
+      "why_ar": "حوّل النسب لتركيز مجم/مل فوراً: 1:1,000 يعني 1 جم في 1,000 مل = 1 مجم/مل. 1:10,000 يعني 0.1 مجم/مل. طبّق C1V1 = C2V2: 1 × V1 = 0.1 × 10 ← V1 = 1 مل! (اسحب 1 مل من المركز وأضف 9 مل مخفف ليصبح المجموع 10 مل!)",
+      "wrong": {
+        "A": "0.1 mL gives only 1 mL of 1:10,000 (a 10-fold underdose when diluted to 10 mL = 1:100,000!).\n0.1 مل تعطي تركيزاً أقل بعشر مرات (1:100,000)!",
+        "B": "10 mL of 1:1,000 gives 10 mg total — a catastrophic 10-fold overdose!\n10 مل من المركز تعطي جرعة زائدة قاتلة بمقدار 10 أضعاف!",
+        "D": "0.01 mL is a 100-fold underdose.\n0.01 مل أقل بمائة ضعف من المطلوب.",
+        "E": "5 mL diluted to 10 mL yields 1:2,000 (0.5 mg/mL), 5-fold too concentrated.\n5 مل في 10 مل تعطي تركيز 1:2,000 وهو أقوى 5 أضعاف من المطلوب."
+      },
+      "trap_ar": "فخ الامتحان: فرّق بين 'لعمل 10 مل إجمالاً' (1 مل زائد 9 مل مخفف) وبين إضافة 10 مل مخفف!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Convert ratio strengths directly to mg/mL: 1:1,000 = 1 g/1,000 mL = 1 mg/mL. 1:10,000 = 1 g/10,000 mL = 0.1 mg/mL. Now use C1V1 = C2V2: (1 mg/mL) x V1 = (0.1 mg/mL) x 10 mL -> V1 = 1 mL! (Withdraw 1 mL of 1:1,000 and add 9 mL diluent to reach 10 mL total!)",
+      "rule_en": "Ratio Strength Conversions (HIGH-YIELD Life-Saving!): 1:1,000 = 1 mg/mL (0.1% — IM anaphylaxis!) | 1:10,000 = 0.1 mg/mL (0.01% — IV cardiac arrest!) | 1:100,000 = 0.01 mg/mL (0.001% — dental local anesthetic). Dilution: C1V1 = C2V2; diluent volume = V2 - V1.",
+      "rule_ar": "تحويل النسب المهم لإنقاذ الحياة: 1:1,000 = 1 مجم/مل (عضلي للحساسية المفرطة!) | 1:10,000 = 0.1 مجم/مل (وريدي لتوقف القلب!) | 1:100,000 = 0.01 مجم/مل (تخدير الأسنان!). ولا تنسَ: حجم المخفف = الحجم النهائي ناقص V1.",
+      "trap_en": "Exam Trap: Watch ratio vs percent vs mg/mL AND remember 'to make 10 mL' means add 9 mL diluent (NOT 10 mL diluent -> 11 mL total)!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O05",
@@ -4849,12 +4889,22 @@
         "E": "55.5 mL"
       },
       "ans": "B",
-      "why_ar": "Drug = 150 × 25 = 3750 mg; powder volume = 150 − 111 = 39 mL; new final = 3750 ÷ 50 = 75 mL; water = 75 − 39 = 36 mL. حجم البودرة ٣٩، النهائي ٧٥، الميه ٣٦. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A = final volume; D = powder volume; E = half the water. Red points: R16",
+      "why_ar": "مسألة إزاحة حجم البودرة الكلاسيكية! (1) إجمالي المادة الفعالة في الزجاجة = 150 × (125 ÷ 5) = 3,750 مجم. (2) حجم البودرة = النهائي 150 ناقص الماء 111 = 39 مل. (3) الحجم النهائي المطلوب لتركيز 250 مجم/5 مل (= 50 مجم/مل) = 3,750 ÷ 50 = 75 مل. (4) كمية الماء المطلوبة = 75 ناقص حجم البودرة 39 = 36 مل!",
+      "wrong": {
+        "A": "75 mL is the NEW FINAL total volume (powder + water) — classic trap forgetting to subtract the 39 mL powder displacement!\n75 مل هو الحجم النهائي الكلي لأنك نسيت تطرح حجم البودرة (39 مل)!",
+        "C": "111 mL is the original water volume for 125 mg/5 mL, not 250 mg/5 mL.\n111 مل هو حجم الماء الأصلي للتركيز الأقل.",
+        "D": "39 mL is the POWDER displacement volume itself, not the water to add (75 - 39 = 36 mL!).\n39 مل هو حجم البودرة نفسها وليس الماء المطلوب إضافته!",
+        "E": "55.5 mL simply halves the original 111 mL water — WRONG because it ignores constant 39 mL powder volume (would yield 94.5 mL total, diluting the drug!).\n55.5 مل خطأ شائع بقسمة الماء على 2 مباشرة متجاهلاً ثبات حجم البودرة (39 مل)!"
+      },
+      "trap_ar": "فخ الامتحان: إياك تقسم كمية الماء على 2 لما تضاعف التركيز! حجم البودرة ثابت — اطرحه دايماً!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Classic reconstitution powder-displacement problem! Step 1: Total active drug in bottle = 150 mL x (125 mg / 5 mL) = 150 x 25 = 3,750 mg. Step 2: Dry powder displacement volume = 150 mL final - 111 mL water = 39 mL. Step 3: New desired final volume for 250 mg/5 mL (= 50 mg/mL) = 3,750 / 50 = 75 mL. Step 4: Water to add = 75 mL new final - 39 mL powder volume = 36 mL!",
+      "rule_en": "Dry Powder Reconstitution (4-Step Blueprint): (1) Total mg = V_orig x C_orig. (2) Powder vol (PV) = V_orig - Water_orig. (3) V_new = Total mg / C_new. (4) Water_new = V_new - PV! (Powder volume stays CONSTANT in the same bottle!)",
+      "rule_ar": "خطوات مسائل إذابة البودرة الأربع: (1) إجمالي المجم = الحجم الأصلي × التركيز الأصلي. (2) حجم البودرة = الحجم النهائي ناقص الماء الأصلي. (3) الحجم النهائي الجديد = إجمالي المجم ÷ التركيز الجديد. (4) الماء الجديد = الحجم النهائي الجديد ناقص حجم البودرة!",
+      "trap_en": "Exam Trap: NEVER just halve the original water (111 / 2 = 55.5) when doubling suspension strength! Always subtract powder volume FIRST!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O06",
@@ -4868,12 +4918,22 @@
         "E": "48 mL/h"
       },
       "ans": "D",
-      "why_ar": "100 units/mL → 1200 ÷ 100 = 12 mL/h. التركيز مية وحدة في المل. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A/B decimal slips. Red points: R18",
+      "why_ar": "الخطوة 1: تركيز المحلول = 25,000 وحدة ÷ 250 مل = 100 وحدة/مل. الخطوة 2: معدل المضخة = 1,200 وحدة/ساعة ÷ 100 وحدة/مل = 12 مل/ساعة!",
+      "wrong": {
+        "A": "1.2 mL/h is a dangerous 10-fold decimal error (under-anticoagulation / thrombosis risk!).\n1.2 مل/ساعة خطأ عشر مرات بالناقص (خطر جلطة!).",
+        "B": "120 mL/h is a catastrophic 10-fold decimal error (12,000 units/h -> life-threatening bleeding!).\n120 مل/ساعة خطأ عشر مرات بالزيادة (نزيف قاتل!).",
+        "C": "24 mL/h doubles the ordered dose (2,400 units/h), assuming a 500 mL bag instead of 250 mL.\n24 مل/ساعة ضعف الجرعة المطلوبة (كأن الكيس 500 مل بدل 250 مل).",
+        "E": "48 mL/h is 4 times the ordered heparin rate (4,800 units/h).\n48 مل/ساعة أربعة أضعاف الجرعة المطلوبة."
+      },
+      "trap_ar": "فخ الامتحان: دايماً اعمل تحقق عكسي بعد ما تخلص: 100 وحدة/مل × 12 مل/ساعة = 1,200 وحدة/ساعة!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Step 1: Bag concentration = 25,000 units / 250 mL = 100 units/mL. Step 2: Pump rate = 1,200 units/h divided by 100 units/mL = 12 mL/h!",
+      "rule_en": "Infusion Pump Rate (mL/h): First compute exact bag concentration (units/mL or mg/mL), then divide ordered rate (units/h or mg/h) by concentration. Always double-check decimal zeros with high-alert anticoagulants like heparin!",
+      "rule_ar": "حساب معدل المضخة (مل/ساعة): احسب تركيز الكيس أولاً (وحدة/مل أو مجم/مل)، ثم اقسم الجرعة المطلوبة في الساعة على التركيز. راجع الأصفار مرتين مع الأدوية عالية الخطورة زي الهيبارين!",
+      "trap_en": "Exam Trap: High-alert heparin math puts 10-fold errors (1.2 and 120) right next to 12! Always verify units/mL x mL/h = units/h back-check (100 x 12 = 1,200!).",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O07",
@@ -4887,12 +4947,22 @@
         "E": "1.2 mL/h"
       },
       "ans": "A",
-      "why_ar": "20 milliunits/mL; 4 × 60 = 240 milliunits/h ÷ 20 = 12 mL/h. حوّل الوحدات لمللي وحدة. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "B forgets × 60. Red points: R3, R18",
+      "why_ar": "وحّد الوحدات أولاً! الكيس به 20 وحدة = 20,000 ملي وحدة في 1,000 مل = 20 ملي وحدة/مل. الطلب = 4 ملي وحدة/دقيقة × 60 = 240 ملي وحدة/ساعة. معدل المضخة = 240 ÷ 20 = 12 مل/ساعة!",
+      "wrong": {
+        "B": "0.2 mL/h forgets to multiply 4 mU/min by 60 min/h (4 / 20 = 0.2 mL/MIN, not mL/h!).\n0.2 هو المعدل بوحدة مل/دقيقة لأنك نسيت الضرب في 60!",
+        "C": "4 mL/h echoes the ordered dose number without converting units or time.\n4 مل/ساعة مجرد تكرار لرقم الجرعة بدون تحويل.",
+        "D": "20 mL/h echoes the bag concentration number (20 mU/mL) instead of dividing rate by concentration.\n20 هو رقم تركيز الكيس وليس معدل المضخة.",
+        "E": "1.2 mL/h is a 10-fold decimal error (confusing 200 mU/mL with 20 mU/mL!).\n1.2 مل/ساعة خطأ عشر مرات في الفاصلة العشرية."
+      },
+      "trap_ar": "فخ الامتحان: تأكد عكسياً: 12 مل/ساعة × 20 = 240 ملي وحدة/ساعة ÷ 60 = 4 ملي وحدة/دقيقة!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Match units FIRST! Bag = 20 units = 20,000 milliunits in 1,000 mL = 20 milliunits/mL. Order = 4 milliunits/min x 60 min/h = 240 milliunits/h. Pump rate = 240 / 20 = 12 mL/h!",
+      "rule_en": "Unit Conversion Chain (mU/min -> mL/h): 1 unit = 1,000 milliunits (mU). Step 1: mU/mL in bag. Step 2: mU/h = mU/min x 60. Step 3: mL/h = (mU/h) / (mU/mL). Never mix units with milliunits or minutes with hours!",
+      "rule_ar": "تحويل الوحدات (ملي وحدة/دقيقة ← مل/ساعة): الوحدة الواحدة = 1,000 ملي وحدة. احسب التركيز بـ mU/mL، ثم الطلب بالساعة (×60)، ثم اقسم الطلب على التركيز!",
+      "trap_en": "Exam Trap: Back-check oxytocin: 12 mL/h x 20 mU/mL = 240 mU/h divided by 60 = 4 mU/min! Zero chance of missing a factor of 60!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O08",
@@ -4906,12 +4976,22 @@
         "E": "66 kg"
       },
       "ans": "C",
-      "why_ar": "IBW = 50 + 2.3 × 10 = 73 kg; obese → 73 + 0.4 × 47 = 91.8 kg. المثالي ٧٣، والمعدّل ٩١.٨. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A = IBW; B = actual. Red points: R21",
+      "why_ar": "الخطوة 1: الوزن المثالي للرجل (IBW) = 50 زائد (2.3 × البوصات فوق 5 أقدام) = 50 زائد (2.3 × 10) = 73 كجم. الخطوة 2: 120 ÷ 73 = 164% من المثالي (>120% ← سمنة!). الخطوة 3: الوزن المعدّل للأمينوجليكوزيدات = 73 زائد 0.4 × (120 ناقص 73) = 73 زائد 18.8 = 91.8 كجم!",
+      "wrong": {
+        "A": "73 kg is the IBW alone — using IBW underdoses hydrophilic aminoglycosides in obesity because extra adipose tissue has some extracellular water (~40%).\n73 كجم هو الوزن المثالي فقط ويؤدي لجرعة أقل من المطلوب في السمنة.",
+        "B": "120 kg is total body weight (TBW), which markedly overdoses gentamicin (nephrotoxicity/ototoxicity!) in an obese patient.\n120 كجم هو الوزن الكلي ويسبب سمية خطيرة للكلى والأذن مع جينتاميسين!",
+        "D": "101 kg uses an incorrect 0.6 factor instead of the standard 0.4 factor for aminoglycoside ABW.\n101 كجم ناتج عن استخدام معامل خاطئ (0.6 بدل 0.4).",
+        "E": "66 kg is way below IBW — likely a height conversion error (using 7 inches instead of 10!).\n66 كجم أقل حتى من الوزن المثالي بسبب خطأ في حساب البوصات."
+      },
+      "trap_ar": "فخ الامتحان: معامل الوزن المعدّل للأمينوجليكوزيدات = 0.4! ولا تخلط بين ثابت الرجل (50) وثابت المرأة (45.5)!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Step 1: Male IBW (Devine) = 50 kg + 2.3 x (inches over 5 ft) = 50 + 2.3 x 10 = 73 kg. Step 2: Check obesity: 120 kg / 73 kg = 164% of IBW (clearly >120% -> obese!). Step 3: Aminoglycoside Adjusted Body Weight (ABW) = IBW + 0.4 x (TBW - IBW) = 73 + 0.4 x (120 - 73) = 73 + 18.8 = 91.8 kg!",
+      "rule_en": "Body Weight Formulas (PEBC Core!): IBW Male = 50 + 2.3 x (in > 60); Female = 45.5 + 2.3 x (in > 60). If TBW < IBW -> use TBW! If TBW > 120% of IBW (aminoglycosides/Cockcroft-Gault in obesity!) -> ABW = IBW + 0.4 x (TBW - IBW). (Reminder: 1 in = 2.54 cm; 5 ft = 60 in!)",
+      "rule_ar": "قوانين أوزان الجرعات: المثالي للرجل = 50 زائد 2.3×(بوصات فوق 60)؛ للمرأة = 45.5 زائد 2.3×(بوصات فوق 60). لو الفعلي أقل من المثالي ← استخدم الفعلي! لو الفعلي >120% من المثالي ← المعدّل ABW = المثالي زائد 0.4 × (الفعلي - المثالي)!",
+      "trap_en": "Exam Trap: Lock in 0.4 for aminoglycosides (gentamicin/tobramycin/amikacin) and Cockcroft-Gault ABW in obesity — and NEVER use the male 50 kg constant for a female (45.5 kg)!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O09",
@@ -4925,12 +5005,22 @@
         "E": "151 mg"
       },
       "ans": "E",
-      "why_ar": "BSA = √(180 × 81 ÷ 3600) = √4.05 = 2.01 m² → 151 mg. المساحة ٢.٠١ في ٧٥. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A forgets the square root. Red points: R23",
+      "why_ar": "استخدم معادلة موستيلر لمساحة سطح الجسم: BSA = الجذر التربيعي لـ (الطول سم × الوزن كجم ÷ 3,600) = جذر (180 × 81 ÷ 3,600) = جذر 4.05 = 2.012 م2. الجرعة = 75 × 2.012 = 150.9 ≈ 151 مجم!",
+      "wrong": {
+        "A": "304 mg forgets to take the square root of 4.05 (4.05 x 75 = 304 mg — double the real dose!).\n304 مجم ناتجة عن نسيان الجذر التربيعي (ضرب 4.05 × 75 مباشرة — ضعف الجرعة القاتل في الكيماوي!).",
+        "B": "6,075 mg multiplies weight (81 kg) x 75 mg/kg instead of using BSA (mg/m2) — lethal 40-fold chemo error!\n6,075 مجم خطأ فادح بضرب الجرعة في الوزن بالكجم بدل المساحة بالمتر المربع!",
+        "C": "113 mg uses an unrealistically small BSA (~1.5 m2).\n113 مجم تستخدم مساحة سطح جسم غير واقعية (~1.5 م2).",
+        "D": "75 mg omits multiplying by BSA (assuming BSA = 1.0 m2).\n75 مجم تجاهلت الضرب في مساحة سطح الجسم تماماً."
+      },
+      "trap_ar": "فخ الامتحان: دايماً تأكد إن BSA للبالغ حوالى 1.7–2.2 م2 قبل ما تضرب في الجرعة عشان ما تقعش في فخ نسيان الجذر (304 مجم)!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Use the Mosteller BSA formula: BSA (m2) = square root of [(height in cm x weight in kg) / 3,600] = sqrt[(180 x 81) / 3,600] = sqrt[14,580 / 3,600] = sqrt[4.05] = 2.012 m2. Dose = 75 mg/m2 x 2.012 m2 = 150.9 mg, rounding to 151 mg!",
+      "rule_en": "Mosteller BSA Equation: sqrt([ht(cm) x wt(kg)] / 3,600) — check your units! If inches/lbs are given: sqrt([ht(in) x wt(lb)] / 3,131). Typical adult BSA sanity check: 1.7–2.2 m2! If you get 4.05, you forgot the square root!",
+      "rule_ar": "معادلة Mosteller: الجذر التربيعي لـ (سم × كجم ÷ 3,600)! ولو المعطيات بالبوصة والرطل: اقسم على 3,131. تحقق منطقي: مساحة البالغ عادة بين 1.7 و2.2 م2 (لو طلعلك 4.05 تبقى نسيت الجذر التربيعي!).",
+      "trap_en": "Exam Trap: Notice how 304 mg (= forgetting square root) and 6,075 mg (= using kg instead of m2) are BOTH sitting in the options! Always sanity-check adult BSA ~1.7–2.2 m2!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O10",
@@ -4944,12 +5034,22 @@
         "E": "4"
       },
       "ans": "B",
-      "why_ar": "32 units/day × 90 = 2880 units ÷ 300 = 9.6 → 10 pens (each pen used up within its in-use period). اتنين وتلاتين في اليوم في تسعين على تلتمية = عشرة أقلام. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A ignores priming. Red points: R25, R28",
+      "why_ar": "لا تنسَ أبداً وحدات التحضير (Priming) اليومية! الاستهلاك اليومي = 30 وحدة جرعة زائد 2 وحدة priming = 32 وحدة/يوم. إجمالي 90 يوماً = 32 × 90 = 2,880 وحدة. القلم الواحد 3 مل × 100 وحدة/مل = 300 وحدة. عدد الأقلام = 2,880 ÷ 300 = 9.6 ← قرّب للأعلى لـ 10 أقلام كاملة! (كل قلم يخلص في ~9.4 أيام داخل حد 28 يوماً!)",
+      "wrong": {
+        "A": "9 pens (= 2,700 units) forgets the 2 units/day priming waste (30 x 90 = 2,700!) — leaving the patient short of insulin at day 84!\n9 أقلام (= 2,700 وحدة) تتجاهل وحدتي الـ Priming اليوميتين وتترك المريض بلا إنسولين قبل اليوم 90!",
+        "C": "12 pens over-dispenses by 2 extra pens beyond the 9.6 pens calculated.\n12 قلماً زيادة عن المطلوب (9.6 ← 10 أقلام فقط).",
+        "D": "3 pens supplies only 900 units (~28 days, 1 month instead of 3 months).\n3 أقلام تكفي ~28 يوماً فقط وليس 90 يوماً.",
+        "E": "4 pens supplies 1,200 units (~37 days), far short of 90 days.\n4 أقلام لا تكفي إلا نحو 37 يوماً فقط."
+      },
+      "trap_ar": "فخ الامتحان: فخ الـ 9 أقلام موجود عشان ينسيك الـ 2 وحدة priming! وأبداً لا تقرّب الأقلام للأسفل (9.6 ← 10)!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "ALWAYS include daily priming/air-shot units! Daily usage = 30 units dose + 2 units priming = 32 units/day. Total 90-day need = 32 x 90 = 2,880 units. Each 3 mL U-100 pen holds 3 x 100 = 300 units. Pens needed = 2,880 / 300 = 9.6 -> ROUND UP to 10 whole pens! (Each pen lasts 300/32 = 9.4 days, well under glargine's 28-day in-use limit!)",
+      "rule_en": "Insulin Pen Days-Supply / Quantity Rules: (1) Units/pen = mL x concentration (U-100 = 300 U per 3 mL pen; U-200 = 600 U; U-300 Toujeo = 450 U per 1.5 mL pen!). (2) Add priming units per injection! (3) Always verify each pen finishes BEFORE its room-temp in-use expiry (28 d most; 42 d detemir; 56 d degludec!) and round UP for whole pens dispensed!",
+      "rule_ar": "حساب أقلام الإنسولين: (1) وحدات القلم = مل × التركيز (3 مل U-100 = 300 وحدة!). (2) أضف وحدات الـ Priming لكل حقنة! (3) تأكد إن القلم يخلص قبل انتهاء صلاحيته بعد الفتح (28 يوماً للأغلبية؛ 42 ديتيمير؛ 56 ديجلوديك) وقرّب عدد الأقلام للأعلى!",
+      "trap_en": "Exam Trap: Don't fall for 30 x 90 = 2,700 / 300 = 9 pens! Always add priming (2 U/injection) AND round 9.6 UP to 10 whole pens!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O11",
@@ -4963,12 +5063,22 @@
         "E": "8 mg"
       },
       "ans": "D",
-      "why_ar": "40 × 0.75 ÷ 5 = 6 mg. أربعين في ٠.٧٥ على خمسة = ستة. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A uses methylprednisolone ratio. Red points: R29",
+      "why_ar": "استخدم جدول التكافؤ المضاد للالتهاب للكورتيزونات: كل 5 مجم بريدنيزون = 0.75 مجم ديكساميثازون! احسب: 40 × (0.75 ÷ 5) = 8 × 0.75 = 6 مجم ديكساميثازون يومياً!",
+      "wrong": {
+        "A": "30 mg accidentally multiplies 40 x 0.75 without dividing by 5 — a dangerous 5-fold overdose!\n30 مجم ضربت 40 × 0.75 دون القسمة على 5 (جرعة زائدة 5 أضعاف!).",
+        "B": "0.75 mg is only equivalent to 5 mg of prednisone, not 40 mg.\n0.75 مجم تعادل 5 مجم بريدنيزون فقط وليس 40 مجم.",
+        "C": "4 mg assumes 0.5 mg dexamethasone = 5 mg prednisone (underdoses by 33%).\n4 مجم تستخدم معاملاً خاطئاً (0.5 بدل 0.75).",
+        "E": "8 mg uses a 1:5 conversion ratio instead of 0.75:5 (closer to 53 mg prednisone!).\n8 مجم تعادل نحو 53 مجم بريدنيزون وليس 40 مجم."
+      },
+      "trap_ar": "فخ الامتحان: احفظ '20 - 5 - 4 - 0.75' عن ظهر قلب! وتذكّر إن ديكساميثازون بلا تأثير مينيرالوكورتيكويد تقريباً.",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Use the anti-inflammatory corticosteroid potency ratio: Prednisone 5 mg = Dexamethasone 0.75 mg! Set up the proportion: 40 mg prednisone x (0.75 mg dexa / 5 mg pred) = 8 x 0.75 = 6 mg dexamethasone daily!",
+      "rule_en": "Corticosteroid Anti-Inflammatory Equivalents (Memorize!): Hydrocortisone 20 mg = Cortisone 25 mg = Prednisone/Prednisolone 5 mg = Methylprednisolone 4 mg = Triamcinolone 4 mg = Dexamethasone 0.75 mg! (Short: H20 = P5 = M4 = D0.75!)",
+      "rule_ar": "جدول تكافؤ الكورتيزون: هيدروكورتيزون 20 = بريدنيزون 5 = ميثيل بريدنيزولون 4 = تريامسينولون 4 = ديكساميثازون 0.75 مجم! (احفظ: 20 - 5 - 4 - 0.75!)",
+      "trap_en": "Exam Trap: Lock in '20 - 5 - 4 - 0.75' (HC 20, Pred 5, Methylpred 4, Dexa 0.75) — and remember dexamethasone has virtually ZERO mineralocorticoid effect (don't use alone for adrenal crisis replacement!).",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O12",
@@ -4982,12 +5092,22 @@
         "E": "54 mg"
       },
       "ans": "E",
-      "why_ar": "360 mg codeine × 0.15 = 54 mg morphine/day. تلتمية وستين في ٠.١٥. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A = codeine total; B = q4h counted as 4 doses (240 × 0.15). Red points: R30",
+      "why_ar": "الخطوة 1: إجمالي الكوديين اليومي = 60 مجم × 6 جرعات (كل 4 ساعات) = 360 مجم/يوم. الخطوة 2: معامل تحويل الكوديين إلى المورفين الفموي في كندا = 0.15 (كل 200 مجم كوديين = 30 مجم مورفين فموي). الخطوة 3: 360 × 0.15 = 54 مجم مورفين فموي/يوم!",
+      "wrong": {
+        "A": "360 mg is total daily CODEINE without converting to morphine equivalents (6.7-fold overdose!).\n360 مجم هو إجمالي الكوديين بدون تحويل لمكافئ المورفين!",
+        "B": "36 mg uses factor 0.1 (tramadol), not codeine's 0.15 factor.\n36 مجم استخدمت معامل 0.1 بدل 0.15 الخاص بالكوديين.",
+        "C": "2,400 mg DIVIDES by 0.15 instead of multiplying (360 / 0.15 = 2,400 — catastrophic 44-fold error!).\n2,400 مجم قَسَمَت على 0.15 بدل الضرب (خطأ قاتل 44 ضعفاً!).",
+        "D": "90 mg uses a 0.25 factor instead of the Canadian 0.15 factor (codeine is weak!).\n90 مجم استخدمت معاملاً غير كندي (0.25 بدل 0.15)."
+      },
+      "trap_ar": "فخ الامتحان: فرّق بين 'الجرعة المكافئة' (حساب صافي = 54 مجم) و'جرعة البدء بعد التبديل' (تنخفض 25–50% لعدم اكتمال التحمل المتصالب!).",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Step 1: Total daily codeine = 60 mg x (24 h / 4 h = 6 doses/day) = 360 mg/day. Step 2: Apply Canadian oral morphine equivalent (MME) conversion factor for codeine: 0.15 (200 mg codeine = 30 mg oral morphine -> 30 / 200 = 0.15). Step 3: 360 mg x 0.15 = 54 mg/day oral morphine!",
+      "rule_en": "Canadian Opioid MME Factors (2017/2026 Canadian Guideline): Codeine = 0.15 (200 mg = 30 mg PO morphine) | Tramadol = 0.1 (some tables 0.2 — watch Canadian 0.1!) | Morphine PO = 1 | Oxycodone PO = 1.5 (20 mg = 30 mg) | Hydromorphone PO = 5 (6 mg = 30 mg; IV/SC = 2–3x more potent than PO!). Always reduce 25–50% for incomplete cross-tolerance when ROTATING opioids!",
+      "rule_ar": "معاملات المورفين الفموي في كندا (MME): كوديين = 0.15 | مورفين فموي = 1 | أوكسيكودون فموي = 1.5 | هيدرومورفون فموي = 5! (وعند التبديل الفعلي بين أفيون وآخر في مريض، اخفض الجرعة 25–50% لعدم اكتمال التحمل المتصالب!)",
+      "trap_en": "Exam Trap: Read carefully whether the stem asks 'equivalent morphine dose' (pure math = 54 mg) vs 'starting rotated dose' (apply 25–50% cross-tolerance reduction!).",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O13",
@@ -5001,12 +5121,22 @@
         "E": "345 mg"
       },
       "ans": "C",
-      "why_ar": "300 × 0.92 = 276 mg/day phenytoin (monitor levels). الكبسولة ٩٢٪ فينيتوين. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "B divides instead of multiplying. Red points: R31",
+      "why_ar": "معامل الملح (Salt Factor = S)! كبسولات الفينيتوين صوديوم تحتوي 92% فقط فينيتوين حر فعّال (S = 0.92). أما الشراب الفموي والأقراص القابلة للمضغ فتحتوي 100% فينيتوين حر (S = 1.0). الجرعة المكافئة = 300 × 0.92 = 276 مجم/يوم! (مع متابعة مستوى الدواء لأن حركيته غير خطية!)",
+      "wrong": {
+        "A": "300 mg ignores the 0.92 salt factor, giving 8.7% extra phenytoin free acid — dangerous in non-linear Michaelis-Menten kinetics!\n300 مجم تتجاهل معامل الملح وتزيد الجرعة في دواء غير خطي الحركية!",
+        "B": "326 mg divides by 0.92 instead of multiplying (300 / 0.92 = 326 — converting the wrong direction!).\n326 مجم قَسَمت على 0.92 بدل الضرب (عكس اتجاه التحويل!).",
+        "D": "250 mg subtracts too much (an approximate guess instead of exact 0.92 x 300 = 276 mg).\n250 مجم تقدير غير دقيق بدل الحساب المضبوط 276 مجم.",
+        "E": "345 mg overestimates the free-acid dose dramatically.\n345 مجم جرعة زائدة خطر جداً."
+      },
+      "trap_ar": "فخ الامتحان: الكبسول والوريد صوديوم (0.92) والشراب حمض حر (1.0) — وأي فرق صغير يقفز بمستوى الفينيتوين في الدم بسبب التشبّع الإنزيمي!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Salt factor (S)! Phenytoin SODIUM capsules (extended-release) contain 92% active phenytoin free acid (S = 0.92). Oral suspension and chewable tablets contain 100% phenytoin free acid (S = 1.0). Equivalent free-acid dose = 300 mg x 0.92 = 276 mg/day! (Wait: also monitor total/free levels because phenytoin has non-linear Michaelis-Menten kinetics!)",
+      "rule_en": "Drug Salt Factors (PEBC Classic!): Phenytoin: IV/Capsules (Na salt) S = 0.92 | Suspension/Chewable (free acid) S = 1.0 | Fosphenytoin = ordered in PE (phenytoin sodium equivalents — 1:1 with IV phenytoin Na!). Aminophylline = 0.8 theophylline. Formula: Dose_new = (Dose_old x S_old) / S_new.",
+      "rule_ar": "معاملات الملح المهمة للامتحان: فينيتوين كبسولات أو حقن (صوديوم) S = 0.92 | شراب أو أقراص مضغ (حمض حر) S = 1.0. المعادلة: الجرعة الجديدة = (القديمة × S القديم) ÷ S الجديد. (والأمينوفيللين = 0.8 ثيوفيللين!)",
+      "trap_en": "Exam Trap: Remember 'Capsules/IV = Na salt = 0.92; Suspension/Chewable = free acid = 1.0' — and even small 8% changes can jump phenytoin serum levels sharply due to saturable metabolism!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O14",
@@ -5020,12 +5150,22 @@
         "E": "0.50 g"
       },
       "ans": "D",
-      "why_ar": "(0.3 + x) ÷ (30 + x) = 0.025 → x = 0.46 g. المسحوق بيزود الوزن الكلي. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A ignores the added weight. Red points: R9",
+      "why_ar": "إضافة بودرة هيدروكورتيزون نقية (100%) تزوّد وزن الدواء والوزن الكلي للكريم معاً! الدواء الحالي = 30 × 0.01 = 0.30 جم. نفرض الوزن المضاف = x: (0.30 + x) ÷ (30 + x) = 0.025 ← 0.975x = 0.45 ← x = 0.46 جم! (بطريقة Alligation: 30 × 1.5 ÷ 97.5 = 0.46 جم!)",
+      "wrong": {
+        "A": "0.45 g ignores the '+ x' added to the denominator (0.75 - 0.30 = 0.45 g, leaving 30.45 g total = 2.46%).\n0.45 جم نسيت إضافة وزن البودرة x إلى الوزن الكلي في المقام!",
+        "B": "0.75 g is the TOTAL hydrocortisone needed in 30 g of 2.5% cream, forgetting the 0.30 g already present!\n0.75 جم تجاهلت الـ 0.30 جم الموجودة أصلاً داخل الكريم!",
+        "C": "0.30 g is the amount of hydrocortisone ALREADY in the 30 g of 1% cream.\n0.30 جم هي الكمية الموجودة أصلاً في الكريم.",
+        "E": "0.50 g over-rounds and exceeds 2.5% (0.80 / 30.50 = 2.62%).\n0.50 جم تقريب خاطئ يعطي تركيز 2.62%."
+      },
+      "trap_ar": "فخ الامتحان: لاحظ إن 0.45 جنب 0.46 مباشرةً! واضعو الامتحان بيحطوا إجابة 'نسيان +x في المقام' جنب الإجابة الصحيحة بالمللي!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Adding PURE hydrocortisone powder (100%) increases BOTH the drug mass AND the total cream weight! Current HC = 30 g x 0.01 = 0.30 g. Let x = grams of pure powder added. Equation: (0.30 + x) / (30 + x) = 0.025 -> 0.30 + x = 0.75 + 0.025x -> 0.975x = 0.45 -> x = 0.4615 ≈ 0.46 g! (Alligation check: 100 - 2.5 = 97.5 parts of 1% cream; 2.5 - 1 = 1.5 parts of 100% powder -> 30 x 1.5 / 97.5 = 0.46 g!)",
+      "rule_en": "Fortifying a Cream/Ointment with Pure Active Powder: (Drug_initial + x) / (Total_initial + x) = C_target (decimal) — OR Alligation Alternate using 100% as the high concentration! NEVER ignore '+ x' in the denominator!",
+      "rule_ar": "تقوية كريم ببودرة نقية (100%): (وزن الدواء الحالي زائد x) ÷ (الوزن الكلي زائد x) = التركيز المطلوب — أو بطريقة Alligation مع اعتبار البودرة 100%! ممنوع تنسى إضافة x في المقام!",
+      "trap_en": "Exam Trap: Notice 0.45 g sits right next to 0.46 g! PEBC loves putting the 'forgot + x in denominator' answer directly beside the exact answer!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O15",
@@ -5039,12 +5179,22 @@
         "E": "133%"
       },
       "ans": "B",
-      "why_ar": "(40 − 30) ÷ 40 = 25% (markup = 33%). الهامش على سعر البيع. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A is markup. Red points: R38",
+      "why_ar": "احفظ الفرق المحاسبي المهم في الصيدليات! الربح = سعر البيع (40) ناقص التكلفة (30) = 10 دولارات. هامش الربح الإجمالي (Gross Margin) يُقسم على سعر البيع: 10 ÷ 40 = 25%! (أما الزيادة السعرية Markup فتُقسم على التكلفة: 10 ÷ 30 = 33.3%!)",
+      "wrong": {
+        "A": "33% is the MARKUP ($10 / $30 cost = 33.3%), NOT the gross margin!\n33% هي نسبة المارك أب (على التكلفة 30) وليست هامش الربح (على البيع 40)!",
+        "C": "10% confuses the dollar profit ($10) with a percentage.\n10% تخلط بين مبلغ الربح (10 دولارات) والنسبة المئوية.",
+        "D": "75% is the cost-of-goods-sold ratio ($30 / $40 = 75%), the complement of gross margin (100% - 25%).\n75% هي نسبة التكلفة من سعر البيع وليست الربح.",
+        "E": "133% is the selling-price-to-cost ratio ($40 / $30 = 133.3%).\n133% هي نسبة البيع للتكلفة وليست هامش الربح."
+      },
+      "trap_ar": "فخ الامتحان: الهامش على سعر البيع، والمارك أب على التكلفة — لذلك المارك أب دايماً أكبر رقمياً من الهامش!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Know the exact pharmacy business distinction! Profit = Selling price ($40) - Cost ($30) = $10. GROSS MARGIN divides profit by SELLING PRICE: $10 / $40 = 25%! (By contrast, MARKUP divides profit by COST: $10 / $30 = 33.3%!)",
+      "rule_en": "Gross Margin vs Markup (PEBC Management Math!): Gross Margin % = (Sell - Cost) / SELL x 100 | Markup % = (Sell - Cost) / COST x 100. Memory trick: Margin denominator = Selling (Market/Money in); Markup is ALWAYS LARGER than Gross Margin for the same item!",
+      "rule_ar": "الهامش ضد المارك أب: هامش الربح (Gross Margin) = الربح ÷ سعر البيع × 100 | المارك أب (Markup) = الربح ÷ التكلفة × 100. تذكرة سريعة: المارك أب دايماً أكبر من الهامش لنفس المنتج (33% مقابل 25%)!",
+      "trap_en": "Exam Trap: Gross Margin (25%) vs Markup (33%) is guaranteed exam gold — Margin is on SELL, Markup is on COST, so Markup > Margin always!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O16",
@@ -5058,12 +5208,22 @@
         "E": "1800 mg/day"
       },
       "ans": "A",
-      "why_ar": "900 × 0.8 ÷ 0.6 = 1200 mg/day. نسبة وتناسب = ألف ميتين. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "D inverts the ratio. Red points: R36",
+      "why_ar": "الليثيوم يتبع حركية خطية من الدرجة الأولى (عكس الفينيتوين غير الخطي!). عند الثبات (Steady state)، التركيز في الدم يتناسب طردياً مع الجرعة: الجرعة الجديدة = 900 × (0.8 ÷ 0.6) = 1,200 مجم/يوم!",
+      "wrong": {
+        "B": "1,350 mg/day increases the dose by 50% (would yield ~0.9 mmol/L instead of 0.8 mmol/L).\n1,350 مجم تزوّد الجرعة 50% وتعطي تركيز 0.9 بدل 0.8.",
+        "C": "1,000 mg/day yields only ~0.67 mmol/L (insufficient boost).\n1,000 مجم تعطي تركيزاً أقل من الهدف (~0.67 مليمول/لتر).",
+        "D": "675 mg/day multiplies by 0.6 / 0.8 (inverted fraction — LOWERS level to 0.45 mmol/L!).\n675 مجم عكست الكسر فخفضت الجرعة بدل زيادتها!",
+        "E": "1,800 mg/day doubles the dose -> 1.2 mmol/L (lithium toxicity range!).\n1,800 مجم تضاعف الجرعة إلى 1.2 مليمول/لتر (نطاق سمية الليثيوم!)."
+      },
+      "trap_ar": "فخ الامتحان: تأكد إن الهدف أعلى من الحالي (0.8 > 0.6) يبقى الجرعة لازم تزيد! وتذكّر متابعة مستوى الليثيوم بعد 12 ساعة من الجرعة بعد 5–7 أيام.",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Lithium follows LINEAR first-order pharmacokinetics (unlike phenytoin!). At steady state, serum concentration is directly proportional to daily dose: New Dose = Old Dose x (Target Css / Current Css) = 900 mg/day x (0.8 / 0.6) = 1,200 mg/day!",
+      "rule_en": "Linear PK Dose Scaling (Lithium, Digoxin, Vancomycin, Aminoglycosides): Dose_new / Css_new = Dose_old / Css_old! (Assume steady state = 4–5 half-lives & unchanged renal function/adherence; recheck trough 12 h post-dose after ~5–7 days!) Do NOT use linear scaling for PHENYTOIN!",
+      "rule_ar": "التناسب الطردي للحركية الخطية (ليثيوم، ديجوكسين، فانكومايسين): الجرعة الجديدة = القديمة × (التركيز المطلوب ÷ الحالي)! وتذكّر: ممنوع التناسب الطردي مع الفينيتوين (حركيته غير خطية!).",
+      "trap_en": "Exam Trap: Linear proportion works for lithium (recheck 12-h trough in 5–7 d — watch NSAIDs, ACEi/ARBs, thiazides, dehydration!). Always check if target > current -> dose MUST go UP!",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O17",
@@ -5077,12 +5237,22 @@
         "E": "25"
       },
       "ans": "E",
-      "why_ar": "50 drops ÷ 2 per day = 25 days. خمسين نقطة على اتنين. Why the others are wrong /",
-      "wrong": {},
-      "trap_ar": "A counts one eye. Red points: R27",
+      "why_ar": "إجمالي القطرات = 2.5 مل × 20 نقطة/مل = 50 نقطة. الاستهلاك اليومي = نقطة × عينين × مرة واحدة يومياً = نقطتان/يوم. مدة كفاية الزجاجة = 50 ÷ 2 = 25 يوماً! (وهي أقل من صلاحية الزجاجة بعد الفتح.)",
+      "wrong": {
+        "A": "50 days forgets that 'both eyes' (OU) uses 2 drops/day, NOT 1 drop/day!\n50 يوماً نسيت إن القطرة في العينين معاً (نقطتان يومياً مش نقطة واحدة)!",
+        "B": "12 days assumes twice-daily dosing in both eyes (4 drops/day), which is wrong for QHS prostaglandin analogs!\n12 يوماً افترضت مرتين يومياً بدل مرة واحدة مساءً.",
+        "C": "30 days guesses a standard 1-month fill without calculating using 20 drops/mL.\n30 يوماً تخمين بدون حساب بالمعامل المعطى (20 نقطة/مل).",
+        "D": "100 days doubles the supply instead of halving it for two eyes.\n100 يوم ضاعفت المدة بدل قسمتها على عينين."
+      },
+      "trap_ar": "فخ الامتحان: ركز في OU (العينين = ×2) مقابل عين واحدة، واستخدم دايماً معامل القطرات اللي مديهولك السؤال (20 نقطة/مل)!",
       "source": "PEBC 2026 Original QB (NC-05, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-05 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Calculate total drops: 2.5 mL x 20 drops/mL = 50 drops total. Daily usage = 1 drop x 2 eyes x 1 dose/day (bedtime) = 2 drops/day. Days supply = 50 / 2 = 25 days! (Also fits comfortably within the typical 4–6 week open-bottle limit!)",
+      "rule_en": "Eye-Drop Days-Supply Formula: Days = (Bottle mL x drops/mL) / (drops per eye x number of eyes x doses per day). Unless stated otherwise on PEBC, use 20 drops/mL (or whatever drop factor the stem gives!). Compare against in-use expiry (usually 28 d after opening, or 6 wk for unrefrigerated Xalatan/latanoprost!).",
+      "rule_ar": "حساب مدة قطرات العين: الأيام = (حجم المل × عدد النقط في المل) ÷ (عدد النقط × عدد العينين × مرات اليوم). استخدم المعامل المكتوب في السؤال (20 نقطة/مل هنا)، وقارن الناتج بصلاحية الزجاجة بعد الفتح!",
+      "trap_en": "Exam Trap: Watch OU (both eyes = x2) vs OD/OS (one eye = x1), AND note the stem explicitly gave ~20 drops/mL (real bottles vary from ~20–35 drops/mL, so ALWAYS use the stem's number!).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-002",
@@ -8264,12 +8434,22 @@
         "E": "Paternalism"
       },
       "ans": "A",
-      "why_ar": "The informed patient chose. المريض اختار بعد ما فهم.",
-      "wrong": {},
-      "trap_ar": "Beneficence because the pharmacist advised.",
+      "why_ar": "شرح الخيارات العلاجية الثلاثة بمزاياها ومخاطرها بموضوعية ثم احترام اختيار المريض القادر (لصقات النيكوتين) يجسّد مبدأ الاستقلالية (Autonomy) — حق المريض في اتخاذ قراره بنفسه بعد معرفة المعلومات!",
+      "wrong": {
+        "B": "Beneficence is acting to promote the patient's well-being; while also present, specifically honoring the patient's informed CHOICE defines autonomy.\nالإحسان يعني فعل الخير للمريض، أما احترام قراره بعد الفهم فهو تحديداً الاستقلالية.",
+        "C": "Justice governs fair distribution of healthcare resources and non-discrimination, not individual option selection.\nالعدالة تخص التوزيع العادل للموارد وعدم التمييز.",
+        "D": "Fidelity refers to keeping promises, maintaining trust, and loyalty within the professional relationship.\nالوفاء/الأمانة يخص الالتزام بالوعود والثقة المهنية.",
+        "E": "Paternalism overrides a patient's choice 'for their own good' — the exact OPPOSITE of what the pharmacist did here!\nالأبوية هي فرض رأي الصيدلي على المريض، وهو عكس ما فعله الصيدلي هنا تماماً!"
+      },
+      "trap_ar": "فخ الامتحان: 'شرح الخيارات والمريض اختار' = استقلالية (Autonomy)! 'فرض عليه ما يراه أفضل' = أبوية (Paternalism)!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Presenting all reasonable options objectively with their benefits and risks, then honoring the capable patient's own choice (nicotine patches), directly upholds AUTONOMY — the patient's right to informed self-determination!",
+      "rule_en": "Core Bioethics Principles (PEBC Classics): Autonomy (informed self-choice, privacy/confidentiality) | Beneficence (acting for patient's good) | Non-maleficence ('do no harm') | Justice (fairness/equitable allocation of scarce drugs) | Fidelity (keeping promises/trust/loyalty) | Veracity (truth-telling, no deception) | Paternalism (overriding autonomy 'for their own good' — generally inappropriate for capable adults!).",
+      "rule_ar": "مبادئ الأخلاقيات الأساسية: الاستقلالية (Autonomy: قرار المريض المستنير) | الإحسان (Beneficence: فعل الخير) | عدم الإيذاء (Non-maleficence) | العدالة (Justice: توزيع عادل للموارد) | الأمانة/الوفاء (Fidelity) | الصدق (Veracity) | الأبوية (Paternalism: فرض قرار على مريض قادر!).",
+      "trap_en": "Exam Trap: 'Explained options -> patient chose' = AUTONOMY! 'Overrode patient's preference for their own good' = PATERNALISM!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O02",
@@ -8283,12 +8463,22 @@
         "E": "The provincial pharmacists' association"
       },
       "ans": "B",
-      "why_ar": "The regulator protects the public. الهيئة الإقليمية.",
-      "wrong": {},
-      "trap_ar": "Associations advocate for pharmacists.",
+      "why_ar": "نقابة/هيئة الصيادلة الإقليمية (Provincial College — مثل OCP أو CPBC أو ACP) هي الجهة التنظيمية التي مهمتها الأساسية حماية الجمهور من خلال ترخيص الصيادلة والفنيين، ووضع معايير الممارسة، والتفتيش، والتحقيق في الشكاوى والتأديب!",
+      "wrong": {
+        "A": "The Canadian Pharmacists Association (CPhA) is a national ADVOCACY association representing the profession (and publisher of CPS), NOT a regulator.\nجمعية الصيادلة الكندية (CPhA) جهة تمثيل ودعم للمهنة (وناشرة CPS)، وليست جهة رقابية لحماية الجمهور.",
+        "C": "NAPRA is an umbrella organization of regulators creating national MODEL standards/schedules; it does not register individuals or handle complaints.\nNAPRA مظلة تنسيقية تضع معايير نموذجية ولا ترخص الصيادلة أو تنظر الشكاوى.",
+        "D": "PEBC administers qualifying exams and verifies international pharmacy credentials — it does NOT license or discipline practitioners.\nPEBC تجري امتحانات الكفاءة وتقييم الشهادات فقط ولا تمنح تراخيص المزاولة.",
+        "E": "Provincial pharmacists' ASSOCIATIONS advocate for pharmacists' business/professional interests — distinct from the regulatory COLLEGE that protects the public!\nالجمعيات الإقليمية تدافع عن مصالح الصيادلة، بينما الهيئة التنظيمية (College) تحمي الجمهور!"
+      },
+      "trap_ar": "فخ الامتحان: College (هيئة تنظيمية) = حماية الجمهور! Association (جمعية) = دعم الصيادلة! لا تبدلهما أبداً!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "The PROVINCIAL COLLEGE of pharmacists (regulatory authority, e.g., OCP, CPBC, ACP, NAP) has the statutory mandate to PROTECT THE PUBLIC by registering/licensing pharmacists and technicians, setting practice standards, conducting inspections, and investigating complaints/discipline!",
+      "rule_en": "Canadian Pharmacy Bodies — Don't Confuse Them! Provincial College (Regulator) = PROTECTS PUBLIC (licensing, standards, complaints/discipline). Provincial/Canadian Pharmacists Association (CPhA, OPA, etc.) = ADVOCATES for pharmacists/profession! PEBC = national certification EXAM/assessment! NAPRA = national association of regulators (MODEL schedules & compounding standards, NO enforcement!).",
+      "rule_ar": "الجهات الصيدلانية في كندا: النقابة/الهيئة الإقليمية (College) = حماية الجمهور والترخيص والشكاوى! الجمعيات المهنية (CPhA وجمعيات المقاطعات) = تمثيل ودعم الصيادلة! PEBC = امتحانات الاعتماد الوطني! NAPRA = تنسيق المعايير والجداول النموذجية (بلا سلطة فرض قانوني!).",
+      "trap_en": "Exam Trap: COLLEGE = protects PUBLIC (regulator!). ASSOCIATION = advocates for PHARMACISTS! Never swap them on PEBC!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O03",
@@ -8302,12 +8492,22 @@
         "E": "Refuse and give no explanation"
       },
       "ans": "D",
-      "why_ar": "A capable minor controls her own information. القاصر الفاهمة صاحبة المعلومة.",
-      "wrong": {},
-      "trap_ar": "Partial disclosure still discloses.",
+      "why_ar": "في كندا، لا يوجد عمر ثابت عالمي للموافقة الطبية في معظم المقاطعات — الأهلية تعتمد على الفهم والنضج (قاعدة القاصر الواعي/Mature Minor)! فتاة عمرها 15 سنة فاهمة وواعية تتحكم في خصوصية معلوماتها الصحية بالكامل. لا تعطي الأم القائمة كاملة ولا حتى بدون وسيلة منع الحمل — وضّح بلطف إننا نحتاج موافقة ابنتها لمشاركة ملفها!",
+      "wrong": {
+        "A": "Being a parent/guardian does NOT override a capable mature minor's confidentiality right in Canada.\nكونها الأم/الوصي لا يلغي حق القاصر الواعية في سرية معلوماتها الصحية.",
+        "B": "Providing a selectively redacted medication list without consent STILL discloses her personal health information (isotretinoin!) and creates an unsafe, incomplete, deceptive list.\nإعطاء قائمة ناقصة بدون موافقتها ما زال يكشف معلوماتها الصحية ويصنع سجلاً مضللاً وغير آمن.",
+        "C": "The dermatologist does not replace the capable patient's own consent to disclose her pharmacy profile.\nطبيب الجلدية لا يملك التنازل عن حق المريضة القادرة في سرية معلوماتها.",
+        "E": "Refusing curtly without a respectful, clear explanation damages trust and misses an opportunity to explain privacy law professionally.\nالرفض الجاف بدون توضيح مهني يسيء للتواصل والثقة."
+      },
+      "trap_ar": "فخ الامتحان: لا تختار 'أعطها القائمة بدون منع الحمل'! حتى كشف الأيزوتريتينوين بدون موافقة البنت خرق للسرية وقائمة غير دقيقة!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "In Canada, there is NO universal fixed age for medical consent in most provinces — capacity depends on maturity and understanding (the 'mature minor' doctrine)! A 15-year-old who understands the risks/benefits of contraception and isotretinoin controls her OWN personal health information. Do NOT disclose her full list OR omit only the contraceptive (which could signal/mislead or still breach her privacy!) — politely explain that her daughter's consent is required!",
+      "rule_en": "Mature Minor & Confidentiality (Canada): Capacity = ability to understand the treatment/information & appreciate consequences (NOT age 18!). A capable minor controls BOTH consent AND confidentiality — even from parents! (Only breach confidentiality for statutory mandatory reporting like child abuse, imminent serious harm, or court order.)",
+      "rule_ar": "القاصر الواعي والسرية في كندا: الأهلية = القدرة على الفهم وإدراك العواقب (وليس بلوغ 18 سنة!). القاصر الواعي يتحكم في موافقته وسرية ملفه حتى عن والديه! (الاستثناء الوحيد: الإبلاغ الإلزامي كإساءة الأطفال، خطر جسيم وشيك، أو أمر قضائي.)",
+      "trap_en": "Exam Trap: Don't pick 'give the list without the contraceptive'! Even revealing isotretinoin without her consent breaches confidentiality AND hides a medication from her parent!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O04",
@@ -8321,12 +8521,22 @@
         "E": "Physician approval"
       },
       "ans": "E",
-      "why_ar": "Physician approval is not a privacy principle. موافقة الطبيب مش مبدأ.",
-      "wrong": {},
-      "trap_ar": "All others are real principles.",
+      "why_ar": "قانون الخصوصية الكندي الفيدرالي (PIPEDA) يقوم على 10 مبادئ للمعلومات العادلة: المساءلة، تحديد الغرض، الموافقة، تقليص الجمع، تقليص الاستخدام/الإفصاح/الاحتفاظ، الدقة، الحماية، الشفافية، حق وصول الفرد لبياناته، والطعن في الامتثال. 'موافقة الطبيب' ليست منها!",
+      "wrong": {
+        "A": "Consent (Principle 3) is a core PIPEDA principle governing knowledge and permission for personal information handling.\nالموافقة مبدأ أساسي في PIPEDA (المبدأ الثالث).",
+        "B": "Safeguards (Principle 7) requires protecting personal information against loss, theft, and unauthorized access.\nالحماية/التأمين مبدأ أساسي في PIPEDA (المبدأ السابع).",
+        "C": "Individual access (Principle 9) gives individuals the right to know about and access their personal information and request corrections.\nحق الفرد في الوصول لبياناته مبدأ أساسي في PIPEDA (المبدأ التاسع).",
+        "D": "Limiting collection (Principle 4) restricts gathering only the personal information necessary for the identified purpose.\nتقليص الجمع مبدأ أساسي في PIPEDA (المبدأ الرابع)."
+      },
+      "trap_ar": "فخ الامتحان: المريض يملك حق الوصول لبياناته دون الحاجة لإذن الطبيب!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "PIPEDA (Personal Information Protection and Electronic Documents Act) is built on 10 Fair Information Principles: Accountability, Identifying Purposes, Consent, Limiting Collection, Limiting Use/Disclosure/Retention, Accuracy, Safeguards, Openness, Individual Access, and Challenging Compliance. 'Physician approval' is NOT one of them!",
+      "rule_en": "10 PIPEDA Principles (Anchor List): 1) Accountability | 2) Identifying Purposes | 3) Consent | 4) Limiting Collection | 5) Limiting Use, Disclosure & Retention | 6) Accuracy | 7) Safeguards | 8) Openness | 9) Individual Access | 10) Challenging Compliance. (Note: health-sector provincial acts like ON PHIPA or AB HIA often apply alongside/instead of PIPEDA.)",
+      "rule_ar": "المبادئ العشرة في PIPEDA: المساءلة، تحديد الغرض، الموافقة، تقليص الجمع، تقليص الاستخدام والإفصاح والاحتفاظ، الدقة، الحماية، الشفافية، وصول الفرد، والطعن في الامتثال.",
+      "trap_en": "Exam Trap: Patients own access to their health information — they do NOT need 'physician approval' to invoke PIPEDA privacy rights!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O05",
@@ -8340,12 +8550,22 @@
         "E": "Notify individuals only if they ask"
       },
       "ans": "B",
-      "why_ar": "RROSH triggers reporting and notification; all breaches are recorded for 2 years. بلّغ المفوض والناس وسجّل.",
-      "wrong": {},
-      "trap_ar": "Records are kept 2 years for every breach.",
+      "why_ar": "تحت لائحة الإبلاغ الإلزامي في PIPEDA، عند حدوث خرق خصوصية يشكّل 'خطراً حقيقياً لضرر جسيم' (RROSH)، لازم الصيدلية: (1) تبلّغ مفوض الخصوصية الفيدرالي (OPC)، (2) تُخطِر الأفراد المتضررين في أقرب وقت ممكن، (3) تحتفظ بسجل لجميع الخروقات (حتى البسيطة غير المُبلَّغ عنها!) لمدة 24 شهراً (سنتين) على الأقل!",
+      "wrong": {
+        "A": "Recovering the information reduces probability of misuse, but if RROSH existed (e.g., viewed/copied sensitive HIV/psych records), you still must assess, report, notify, AND log the breach!\nاسترداد المعلومات لا يلغي واجب التقييم والتسجيل والإبلاغ عند وجود خطر ضرر جسيم.",
+        "C": "Notifying only the pharmacy college does NOT satisfy PIPEDA's mandatory reporting to the Privacy Commissioner and affected individuals.\nإبلاغ النقابة وحدها لا يعفي من إبلاغ مفوض الخصوصية والمرضى المتضررين.",
+        "D": "6 months is too short — federal PIPEDA requires retaining breach records for at least 24 months (2 years)!\n6 شهور غير كافية؛ المدة الفيدرالية 24 شهراً (سنتان)!",
+        "E": "Affected individuals must be proactively notified as soon as feasible — never wait until they ask!\nيجب إخطار المتضررين بمبادرة من الصيدلية في أقرب وقت، وليس فقط لو سألوا!"
+      },
+      "trap_ar": "فخ الامتحان: أي خرق — حتى لو بسيط بلا RROSH — يجب تسجيله داخلياً لمدة سنتين! فقط الـ RROSH هو اللي يوجب الإبلاغ لمفوض الخصوصية وإخطار الأفراد!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Under PIPEDA's mandatory Breach of Security Safeguards Regulations, when a privacy breach creates a Real Risk of Significant Harm (RROSH — e.g., bodily harm, humiliation, identity theft, reputational/financial harm), the organization MUST: (1) REPORT to the Office of the Privacy Commissioner (OPC), (2) NOTIFY affected individuals as soon as feasible, and (3) KEEP records of ALL breaches (even non-RROSH!) for at least 24 months (2 years)!",
+      "rule_en": "PIPEDA Privacy Breach Rule (Since Nov 2018): RROSH (based on sensitivity + probability of misuse!) -> (1) Report to OPC, (2) Notify affected individuals ASAP (+ any org that can mitigate harm), (3) Record EVERY breach >=2 years (24 months)! Note: Check provincial health privacy Commissioner duties too (e.g., ON IPC).",
+      "rule_ar": "قواعد خرق الخصوصية (PIPEDA): لو في خطر حقيقي لضرر جسيم (RROSH) ← بلّغ مفوض الخصوصية (OPC) وأخطر المتضررين فوراً وسجّل كل خرق (حتى غير المبلغ عنه) لمدة سنتين (24 شهراً) على الأقل!",
+      "trap_en": "Exam Trap: Even a TINY non-RROSH breach MUST still be recorded internally for 2 years (24 mo)! Only RROSH triggers mandatory OPC report + individual notification!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O06",
@@ -8359,12 +8579,22 @@
         "E": "Only the parents can decide"
       },
       "ans": "C",
-      "why_ar": "12–13: less than 2 years older; 17 is 4 years older. عند ١٣ الفرق لازم أقل من سنتين.",
-      "wrong": {},
-      "trap_ar": "Using the 5-year rule meant for 14–15.",
+      "why_ar": "تحت القانون الجنائي الكندي، سن الموافقة العام هو 16 سنة (و18 سنة لو في سلطة أو ثقة أو استغلال!). هناك استثناءان للتقارب العمري: عمر 12–13 سنة مع شريك أكبر بأقل من سنتين فقط؛ وعمر 14–15 سنة مع شريك أكبر بأقل من 5 سنوات فقط. شاب عمره 17 سنة أكبر بـ 4 سنوات من فتاة 13 سنة ← خارج الاستثناء تماماً! (يستلزم تقييم السلامة والإبلاغ لحماية الطفل!)",
+      "wrong": {
+        "A": "At age 13, sexual activity with a partner >=2 years older is a Criminal Code offence, NOT legal at any age difference.\nعند سن 13، أي فارق سنتين أو أكثر جريمة جنائية.",
+        "B": "Canada raised the general age of consent from 14 to 16 in 2008!\nرفعت كندا سن الموافقة العام من 14 إلى 16 سنة منذ عام 2008!",
+        "D": "The 'less than 5 years' close-in-age exception applies to 14–15-year-olds, NOT 12–13-year-olds!\nاستثناء أقل من 5 سنوات يخص عمر 14–15 سنة فقط، وليس 12–13 سنة!",
+        "E": "Parents cannot authorize illegal sexual activity outside Criminal Code age-of-consent law.\nالوالدان لا يملكان إجازة ما يجرمه القانون الجنائي."
+      },
+      "trap_ar": "فخ الامتحان: احفظ الزوجين بدقة: 12–13 سنة ← فرق أقل من سنتين | 14–15 سنة ← فرق أقل من 5 سنوات!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Under Canada's Criminal Code, the general age of consent for non-exploitative sexual activity is 16 years (18 years if position of trust/authority/exploitation!). There are two 'close-in-age' exceptions: ages 12–13 may consent ONLY to a partner LESS THAN 2 years older; ages 14–15 may consent ONLY to a partner LESS THAN 5 years older. A 17-year-old is 4 years older than a 13-year-old — OUTSIDE the 2-year exception! (Assess safety and mandatory child-protection reporting obligations!)",
+      "rule_en": "Canada Criminal Code Age of Consent: <12 y = NEVER | 12–13 y = close-in-age <2 y older ONLY | 14–15 y = close-in-age <5 y older ONLY | 16 y = general non-exploitative consent | 18 y = if relationship of trust, authority, dependency, or exploitation! (Always NO coercion/pressure!)",
+      "rule_ar": "سن الموافقة الجنسية في كندا: أقل من 12 = ممنوع تماماً | 12–13 = أقل من سنتين فرق فقط | 14–15 = أقل من 5 سنوات فرق فقط | 16 = السن العام | 18 = في حالة وجود سلطة/ثقة/استغلال!",
+      "trap_en": "Exam Trap: Lock in the exact pair: 12–13 y = <2 yr | 14–15 y = <5 yr! (AND here she also describes PRESSURE — never consent!)",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O07",
@@ -8378,12 +8608,22 @@
         "E": "Refuse to discuss it"
       },
       "ans": "D",
-      "why_ar": "Capable adult victims decide about reporting. البالغة تقرر.",
-      "wrong": {},
-      "trap_ar": "Mandatory reporting applies to children.",
+      "why_ar": "امرأة بالغة قادرة (30 سنة) تتعرض لعنف أسري ولا يوجد أطفال، تملك قرار الإبلاغ للشرطة بنفسها! كشف سرها بدون موافقتها قد يعرّضها لخطر أكبر وانتقام. أفضل رد هو الدعم والتعاطف، وتقديم موارد الأمان (خط ساخن، ملاجئ)، وترتيب متابعة — ولا نخرق السرية بدون موافقة إلا عند وجود خطر وشيك وجسيم بالقتل أو الأذى الخطير!",
+      "wrong": {
+        "A": "Calling police without a capable adult's consent in non-imminent IPV violates confidentiality and can heighten retaliatory danger.\nالاتصال بالشرطة ضد رغبة بالغة قادرة (دون خطر وشيك) يخرق السرية وقد يعرضها لخطر أشد.",
+        "B": "Calling her family compromises her privacy and could place her in greater physical danger.\nالاتصال بعائلتها ينتهك خصوصيتها وقد يزيد خطر العنف عليها.",
+        "C": "There are NO children involved, so child protection does not apply here.\nلا يوجد أطفال، لذا لا ينطبق بلاغ حماية الطفل.",
+        "E": "Refusing to discuss IPV abandons a vulnerable patient who trusted the pharmacist enough to disclose.\nرفض مناقشة الأمر تخلي عن المريضة في لحظة حرجة."
+      },
+      "trap_ar": "فخ الامتحان: فرّق بين وجود طفل (إبلاغ إلزامي لحماية الطفل!) وبالغة قادرة فقط بلا أطفال (دعم وموارد أمان واحترام قرارها!).",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "A capable 30-year-old adult experiencing intimate partner violence (IPV) with NO children involved retains autonomy over whether to report to police! Breaching confidentiality against her wishes can actually escalate danger. The BEST response is empathetic support, safety planning/resources (crisis lines, shelters), and scheduled follow-up — acting without consent ONLY if there is an imminent, serious risk of death or grievous bodily harm!",
+      "rule_en": "Mandatory Reporting vs Capable Adult Autonomy (Canada): Child abuse/neglect (varies by province up to <16–19 y) = MANDATORY report to Child Protection! Capable adult IPV (no children in danger) = NO mandatory police report (respect autonomy, offer safety resources, document, follow up!); break confidentiality ONLY for imminent serious risk of death/bodily harm (duty to warn/protect) or court order.",
+      "rule_ar": "الإبلاغ الإلزامي مقابل استقلالية البالغ: إساءة أو إهمال الأطفال = إبلاغ إلزامي فوراً لحماية الطفل! العنف ضد بالغ قادر (دون أطفال في خطر) = لا يوجد إبلاغ إلزامي للشرطة (احترم قرارها وقدّم الدعم والموارد ووثّق وتابع)، ولا يُخرَق السر إلا عند خطر جسيم ووشيك أو أمر قضائي!",
+      "trap_en": "Exam Trap: Contrast CHILD in home (mandatory Child Protection report!) vs CAPABLE ADULT ONLY (respect choice + safety plan/resources — NOT automatic police call!).",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O08",
@@ -8397,12 +8637,22 @@
         "E": "Ensuring timely access through an effective referral or transfer, without judgment"
       },
       "ans": "E",
-      "why_ar": "Access must be protected. لازم وصول في الوقت.",
-      "wrong": {},
-      "trap_ar": "Delay seems neutral but obstructs.",
+      "why_ar": "في معظم النقابات الكندية، الصيدلي الذي لديه اعتراض ضميري أو أخلاقي (زي حبوب منع الحمل الطارئ أو أدوية MAID) يحق له الامتناع الشخصي عن الصرف فقط بشرط ضمان حصول المريض على العلاج في الوقت المناسب وبدون أحكام أو إهانة عبر إحالة فعّالة أو تحويل لصيدلي/صيدلية أخرى متاحة!",
+      "wrong": {
+        "A": "Explaining or lecturing about personal moral/religious beliefs disrespects patient autonomy and constitutes unprofessional conduct.\nشرح المعتقدات الشخصية أو وعظ المريض مخالفة مهنية وانتهاك لاستقلاليته.",
+        "B": "Pressuring the patient to justify a lawful request is coercive and unethical.\nمطالبة المريض بتبرير طلب قانوني أمر غير أخلاقي.",
+        "C": "Lying that a product is unavailable violates veracity and blocks lawful patient access.\nالكذب بأن الدواء غير متوفر يخالف مبدأ الصدق (Veracity) ويمنع المريض من حقه.",
+        "D": "Delaying a time-sensitive medication until tomorrow harms patient access and efficacy (e.g., emergency contraception!).\nتأجيل الدواء للغد يضر بالوصول العلاجي (وخطر جداً في الأدوية المرتبطة بالوقت!)."
+      },
+      "trap_ar": "فخ الامتحان: الاعتراض الضميري يتطلب إحالة فعّالة وسريعة بلا أحكام — وممنوع تماماً الكذب أو الوعظ!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Across Canadian pharmacy regulators (OCP, CPBC, ACP, etc.), a pharmacist with a conscientious or moral objection (e.g., emergency contraception, MAID) may decline to personally dispense ONLY if they ensure timely, non-judgmental access through an effective referral or transfer to another accessible pharmacist/pharmacy — WITHOUT lecturing, judging, shaming, or delaying urgent care!",
+      "rule_en": "Conscientious Objection (Canada): MUST ensure (1) zero judgment/imposing personal beliefs, (2) zero misleading statements ('out of stock' lie!), (3) timely access via effective referral/transfer to a willing provider/pharmacy (especially time-sensitive EC like levonorgestrel!). Patient access trumps provider convenience.",
+      "rule_ar": "الاعتراض الضميري في كندا: يُشترط (1) عدم الحكم على المريض أو فرض المعتقدات، (2) عدم الكذب (ممنوع ادعاء عدم توفر الدواء)، (3) ضمان الوصول في الوقت المناسب بإحالة أو تحويل فعّال لصيدلي آخر!",
+      "trap_en": "Exam Trap: Conscientious objection = 'effective, timely, non-judgmental referral/transfer' — NEVER lying ('we're out of stock') or lecturing!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O09",
@@ -8416,12 +8666,22 @@
         "E": "A tourist not eligible for Canadian publicly funded health care"
       },
       "ans": "A",
-      "why_ar": "Meets all criteria. مستوفي كل الشروط.",
-      "wrong": {},
-      "trap_ar": "Mature minor and mental-illness-alone options.",
+      "why_ar": "بموجب قانون الموت الرحيم الطبي في كندا (MAID — ديسمبر 2026)، المؤهل لازم يكون: (1) 18 سنة فأكثر وقادراً على اتخاذ القرار، (2) مؤهلاً للرعاية الصحية الممولة حكومياً في كندا، (3) طلباً طوعياً وموافقة مستنيرة، (4) حالة طبية خطيرة وغير قابلة للشفاء مع تدهور لا رجعة فيه ومعاناة لا تُحتمل. أما المرض النفسي كسبب وحيد فما زال مستبعداً (مؤجل حتى 17 مارس 2027 مع مشروع قانون أكتوبر 2026 لإلغاء التوسع!).",
+      "wrong": {
+        "B": "Mature minors under 18 years are NOT eligible for MAID in Canada — minimum age is strictly 18 years!\nالقاصرون تحت 18 سنة (حتى لو ناضجون) غير مؤهلين لـ MAID؛ الحد الأدنى 18 سنة!",
+        "C": "Mental illness as the SOLE underlying condition remains excluded from MAID in Canada as of December 2026 (delayed to March 17, 2027, with Oct 2026 bill proposing permanent exclusion).\nالمرض النفسي كسبب وحيد ما زال مستبعداً من MAID في كندا حتى ديسمبر 2026!",
+        "D": "Substitute decision-makers/family CANNOT request MAID for an incapable adult in Canada (patient must be capable at the time of request/consent, noting Track 1 waiver of final consent rules).\nالأسرة لا تستطيع طلب MAID نيابة عن بالغ فاقد للأهلية.",
+        "E": "Tourists who are ineligible for publicly funded health services in Canada do NOT meet federal MAID eligibility.\nالسائح غير المؤهل للتغطية الصحية الكندية العامة غير مؤهل لـ MAID."
+      },
+      "trap_ar": "تحديث 2026: الاستبعادات الأربعة كلها في سؤال واحد: تحت 18 (لا)، مرض نفسي وحده (لا في ديسمبر 2026!)، فاقد أهلية/عائلة (لا)، سائح (لا)!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Under current Canadian MAID law (Criminal Code, Dec 2026), an eligible person must be (1) >=18 years old AND capable of making health decisions, (2) eligible for Canadian publicly funded health services, (3) making a voluntary request, (4) giving informed consent, AND (5) having a grievous and irremediable medical condition (serious/incurable illness, irreversible decline, intolerable suffering). Mental illness as the SOLE underlying condition remains EXCLUDED (delayed to March 17, 2027, and Oct 27, 2026 federal Safeguards Act proposes NOT proceeding with expansion!).",
+      "rule_en": "MAID Eligibility (Canada Dec 2026 — Criminal Code): >=18 y + capable + eligible for Canadian public healthcare + voluntary + informed consent + grievous/irremediable condition. STILL EXCLUDED: (a) mature minors (<18 y), (b) advance requests by family/incapable adults, (c) tourists/non-residents, (d) mental illness as SOLE underlying condition (Bill C-62 delayed to Mar 17, 2027; Oct 27, 2026 proposed Safeguards Act halts expansion!). Track 1 (RFND) vs Track 2 (non-RFND, 90-day assessment!).",
+      "rule_ar": "شروط MAID في كندا (ديسمبر 2026): >=18 سنة، قادر، مؤهل للتأمين العام الكندي، طوعي ومستنير، ومرض خطير لا يُشفى وتدهور لا رجعة فيه ومعاناة لا تُحتمل. غير مؤهلين: القاصر (<18)، فاقد الأهلية، السائح، والمرض النفسي وحده!",
+      "trap_en": "2026 LAW CHECK: All 4 classic exclusions tested in one question! (1) <18 y NO; (2) Mental illness alone NO (Dec 2026!); (3) Incapable/family NO; (4) Tourist NO!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O10",
@@ -8435,12 +8695,22 @@
         "E": "Report only if the drug is not used"
       },
       "ans": "C",
-      "why_ar": "SOR/2018-166: pharmacists and technicians report within 30 days. تلاتين يوم.",
-      "wrong": {},
-      "trap_ar": "Thinking only the prescriber reports.",
+      "why_ar": "تحت لوائح مراقبة الموت الرحيم الفيدرالية (SOR/2018-166)، الصيدلي أو فني الصيدلة الذي يصرف أدوية مرتبطة بـ MAID يجب أن يرفع تقريراً لجهة الرصد المعتمدة خلال 30 يوماً من تاريخ الصرف!",
+      "wrong": {
+        "A": "Pharmacists/pharmacy technicians have their OWN independent mandatory federal reporting duty — the physician's report does NOT cover the pharmacy!\nللصيدلي/الفني واجب إبلاغ مستقل ومُلزِم لا يُغني عنه تقرير الطبيب!",
+        "B": "The federal deadline is 30 days to the designated MAID monitoring body — NOT 10 days to the college (10 days is controlled-substance loss/theft!).\nالمدة الفيدرالية 30 يوماً لجهة الرصد — لا تخلطها مع 10 أيام لبلاغ فقد المواد المراقبة!",
+        "D": "MAID dispensing is a lawful clinical procedure and is NEVER reported to the police within 24 hours.\nصرف MAID إجراء طبي قانوني ولا يُبلَّغ للشرطة!",
+        "E": "Reporting is triggered by DISPENSING the MAID medication itself, regardless of whether the patient ultimately uses it.\nالالتزام بالإبلاغ يبدأ بمجرد الصرف سواء استُخدم الدواء أم لا."
+      },
+      "trap_ar": "فخ الامتحان: لا تخلط المدد الكندية! فقد المواد المراقبة = 10 أيام | صرف MAID = 30 يوماً | عرض جانبي خطير بالمستشفى (Vanessa's Law) = 30 يوماً!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Under Canada's federal Regulations for the Monitoring of Medical Assistance in Dying (SOR/2018-166, amended Jan 2023), pharmacists AND pharmacy technicians who dispense a substance in connection with MAID MUST report the required information to the federal/provincial designated monitoring recipient within 30 DAYS after dispensing!",
+      "rule_en": "MAID Pharmacy Reporting (SOR/2018-166): Pharmacists AND pharmacy technicians who dispense a substance for MAID must submit the mandatory monitoring report within 30 DAYS after dispensing (even if the substance is later unused/returned — note return/destruction protocols!). Retain documentation securely per provincial rules.",
+      "rule_ar": "إبلاغ الصيدلية في MAID (SOR/2018-166): الصيدلي وفني الصيدلة ملزمان بالإبلاغ خلال 30 يوماً من تاريخ الصرف إلى جهة الرصد الفيدرالية أو الإقليمية المعتمدة!",
+      "trap_en": "Exam Trap: Don't mix the Canadian day-counts! Controlled substance loss/theft = 10 days (Health Canada) | MAID dispensing report = 30 days (monitoring body) | Hospital serious ADR (Vanessa's Law) = 30 days!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O11",
@@ -8454,12 +8724,22 @@
         "E": "Two plus a lawyer"
       },
       "ans": "B",
-      "why_ar": "One independent witness since 2021. شاهد واحد.",
-      "wrong": {},
-      "trap_ar": "Two witnesses = outdated 2016 rule.",
+      "why_ar": "منذ تعديل القانون الجنائي الكندي (Bill C-7 في مارس 2021)، الطلب المكتوب لـ MAID يحتاج شاهداً مستقلاً واحداً فقط (تم تقليصه من شاهدين في قانون 2016 الأصلي!). ومقدم الرعاية المدفوع الأجر لم يعد ممنوعاً من الشهادة (مع استمرار منع الطبيب المقيم/المنفذ والمستفيد مالياً!).",
+      "wrong": {
+        "A": "A signed written MAID request still requires one independent witness to confirm authenticity and voluntariness.\nالطلب المكتوب لا يزال يشترط وجود شاهد مستقل واحد.",
+        "C": "TWO independent witnesses was the OLD 2016 Bill C-14 rule — lowered to ONE witness by Bill C-7 in March 2021!\nشاهدَان اثنان كانت القاعدة القديمة لعام 2016 وأُصبحت شاهداً واحداً منذ مارس 2021!",
+        "D": "Three witnesses has never been required under Canadian MAID legislation.\nلم يُشترط ثلاثة شهود أبداً.",
+        "E": "No lawyer is required to witness a written MAID request in Canada.\nلا يُشترط وجود محامٍ للشهادة على طلب MAID."
+      },
+      "trap_ar": "فخ الامتحان: بنوك الأسئلة القديمة بتقول 'شاهدين و10 أيام انتظار'! القانون الحالي = شاهد واحد وإلغاء الـ 10 أيام في المسار الأول (و90 يوماً للمسار الثاني)!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Since Bill C-7 amended Canada's Criminal Code in March 2021, a written request for MAID requires only ONE independent witness (reduced from the original 2016 requirement of two independent witnesses)! A paid health/personal care worker providing care to the patient MAY now serve as that witness (still excluding assessors/providers or beneficiaries).",
+      "rule_en": "MAID Request Safeguards (Post-Bill C-7, Mar 2021): 1) Written request signed before ONE independent witness. 2) TWO independent medical/NP assessments. 3) Track 1 (natural death reasonably foreseeable): 10-day reflection period REMOVED; waiver of final consent possible! 4) Track 2 (non-RFND): minimum 90-DAY assessment period + specialist expertise!",
+      "rule_ar": "ضمانات MAID بعد تحديث 2021 (Bill C-7): شاهد مستقل واحد فقط (بدل 2!) | تقييمان مستقلان | المسار الأول (الوفاة متوقعة): أُلغيت فترة الانتظار 10 أيام | المسار الثاني (الوفاة غير متوقعة): فترة تقييم 90 يوماً على الأقل!",
+      "trap_en": "Exam Trap: Old pre-2021 banks say '2 witnesses + 10-day wait'! Current Canadian law = 1 independent witness + 0-day wait (Track 1) / 90-day assessment (Track 2)!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O12",
@@ -8473,12 +8753,22 @@
         "E": "Altruism"
       },
       "ans": "D",
-      "why_ar": "Deception violates veracity and informed consent. الكدب.",
-      "wrong": {},
-      "trap_ar": "No harm → non-maleficence.",
+      "why_ar": "إعطاء مريضة حبوب سكر (بلاسيبو) مع كتابة أنها 'فيتامين جديد' بدون إخبارها ينتهك مباشرة مبدأ الصدق (Veracity) — ويهدم تماماً الموافقة المستنيرة وثقة المريضة!",
+      "wrong": {
+        "A": "Justice relates to fairness and resource distribution, not lying to an individual patient.\nالعدالة تخص الإنصاف وتوزيع الموارد وليس الخداع.",
+        "B": "Fidelity (keeping promises/trust) is indirectly damaged, but the MOST DIRECT principle violated by lying about what a pill contains is veracity!\nالأمانة تتأثر بشكل غير مباشر، لكن الانتهاك المباشر للكذب هو مبدأ الصدق (Veracity).",
+        "C": "Non-maleficence involves avoiding harm; even if a sugar pill is physically harmless, lying directly violates veracity.\nعدم الإيذاء يخص منع الضرر الجسدي، بينما الكذب المباشر ينتهك الصدق.",
+        "E": "Altruism is selfless concern for others' welfare — not relevant to deceptive placebo labelling.\nالإيثار لا علاقة له بخداع المريض."
+      },
+      "trap_ar": "فخ الامتحان: أي خداع أو كذب في المسمى أو المعلومة = انتهاك مباشر لمبدأ الصدق (Veracity)!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Giving a patient deceptive 'sugar pills' falsely labelled as a new vitamin directly violates VERACITY (the ethical duty to tell the truth and avoid deception) — and completely destroys informed consent and patient trust!",
+      "rule_en": "Veracity & Placebo Ethics: Deceptive placebo dispensing violates veracity, autonomy/informed consent, AND professional labelling laws (false/misleading label under Food and Drugs Act!). Always refuse deceptive labelling respectfully and discuss honest, evidence-based care with the prescriber.",
+      "rule_ar": "أخلاقيات الصدق (Veracity) والبلاسيبو: صرف بلاسيبو خادع تحت اسم فيتامين ينتهك الصدق والموافقة المستنيرة وقانون وسم الأدوية! ارفض بلطف وتناقش مهنياً مع الطبيب.",
+      "trap_en": "Exam Trap: 'Deception / lying / sugar pill labelled as vitamin' = VERACITY! (Even if the physician ordered it — never dispense a misleading label!)",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O13",
@@ -8492,12 +8782,22 @@
         "E": "Dispense half doses so the supply lasts"
       },
       "ans": "D",
-      "why_ar": "Legitimate coverage options only. حلول قانونية.",
-      "wrong": {},
-      "trap_ar": "All others are fraud or unsafe.",
+      "why_ar": "الفوترة على تأمين الزوج دون موافقته، أو تغيير تاريخ الصرف، أو وضع رقم DIN لدواء آخر كلها جرائم احتيال تأميني (Insurance fraud) ومخالفات تأديبية خطيرة! وصرف نصف الجرعة يضر بفعالية العلاج. التصرف القانوني الوحيد هو مساعدة الواصف في طلب التفويض الخاص (Special Authorization) ومراجعة برامج دعم المرضى!",
+      "wrong": {
+        "A": "Billing her husband's plan without consent violates privacy, consent, and insurance rules (fraud if not an eligible dependent!).\nالفوترة على خطة الزوج دون موافقة مخالفة خصوصية واحتيال تأميني.",
+        "B": "Backdating the date of service to trigger expired coverage is classic insurance fraud.\nتزوير تاريخ الصرف للاستفادة من تغطية منتهية احتيال تأميني صريح.",
+        "C": "Submitting a claim under a different covered drug's DIN is fraudulent misbilling AND corrupts the patient's medication history!\nاستخدام DIN دواء آخر احتيال ويفسد ملف المريض الدوائي!",
+        "E": "Unilaterally cutting biologic doses in half causes treatment failure, loss of response, and immunogenicity/antibodies!\nتقسيم جرعة البيولوجي للنصف يسبب فشل العلاج وتكوين أجسام مضادة!"
+      },
+      "trap_ar": "فخ الامتحان: حتى بنية مساعدة مريض فقير، ممنوع تزوير DIN أو تاريخ الصرف — اختر دايماً التفويض الخاص وبرامج الدعم!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Billing insurance under someone else's plan without consent, backdating the service date, or substituting a fake covered DIN are ALL insurance FRAUD (criminal/disciplinary offences!). Dispensing half doses compromises clinical efficacy. The ONLY ethical and legal path is helping the prescriber submit Special Authorization / Exceptional Access forms and exploring patient assistance programs!",
+      "rule_en": "Insurance Ethics (PEBC Zero-Tolerance Line): NEVER (1) alter service date/DIN/quantity/patient name, (2) bill wrong person/plan, or (3) routinely waive mandatory co-pays falsely if prohibited. Legitimate access tools: Special Authorization/Exceptional Access Program, manufacturer Patient Support Programs, therapeutic alternatives, or sample/bridge supply via prescriber.",
+      "rule_ar": "أخلاقيات التأمين الصحي: ممنوع منعاً باتاً تغيير التاريخ أو الـ DIN أو اسم المريض (احتيال تأميني!). الحلول القانونية: طلب تفويض خاص (Special Authorization)، برامج دعم المرضى من الشركة المصنعة، أو بديل علاجي مغطى بالتنسيق مع الطبيب.",
+      "trap_en": "Exam Trap: Even 'doing it to help a struggling patient afford a biologic' NEVER justifies altering a DIN or service date — ALWAYS choose Special Authorization + PSP!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O14",
@@ -8511,12 +8811,22 @@
         "E": "Beneficence"
       },
       "ans": "C",
-      "why_ar": "Unfair distribution of scarce re",
-      "wrong": {},
-      "trap_ar": "في نقص الأدوية، التخصيص العادل مبني على الحاجة السريرية القصوى (الأطفال هنا)، مش على قاعدة من يأتي أولاً أو الربح.",
+      "why_ar": "حجز آخر زجاجات مضاد حيوي ناقص لأطفال موظفي الصيدلية بدل توزيعها بعدالة حسب الحاجة الإكلينيكية ينتهك مباشرة مبدأ العدالة (Justice) — التوزيع العادل والمتكافئ للموارد الصحية النادرة!",
+      "wrong": {
+        "A": "Autonomy governs individual informed choice, not fair allocation of scarce stock across multiple patients.\nالاستقلالية تخص قرار المريض الفردي وليس عدالة توزيع المخزون.",
+        "B": "Veracity refers to truth-telling; here the core breach is unfair favouritism in scarce resource allocation.\nالصدق يخص قول الحقيقة، والمخالفة الأساسية هنا هي المحاباة غير العادلة.",
+        "D": "Fidelity refers to promise-keeping/loyalty to patients; distributive fairness of scarce drugs is specifically Justice.\nالأمانة تخص الالتزام بالوعود، بينما توزيع الدواء النادر بعدل هو العدالة (Justice).",
+        "E": "Beneficence is acting for a patient's good — favouring staff children harms fairness toward all other sick children needing care.\nالإحسان لا يبرر تفضيل أطفال الموظفين على بقية المرضى المحتاجين."
+      },
+      "trap_ar": "فخ الامتحان: أي سؤال فيه نقص دواء، موارد محدودة، أو تفضيل موظفين/أقارب ← الجواب المباشر: العدالة (Justice)!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Hoarding the last scarce bottles of amoxicillin suspension for employees' children instead of dispensing fairly based on clinical urgency/need directly violates JUSTICE (fair, equitable, non-discriminatory distribution of scarce healthcare resources)!",
+      "rule_en": "Distributive Justice in Drug Shortages: Allocate scarce medications equitably using transparent clinical criteria (severity, age/risk, lack of alternatives) — NEVER favouritism for staff, family, VIPs, or highest-paying customers!",
+      "rule_ar": "العدالة التوزيعية أثناء نقص الأدوية: نوزّع الدواء النادر بمعايير إكلينيكية شفافة وعادلة (شدة الحالة وعدم وجود بديل) — وممنوع محاباة الموظفين أو الأقارب أو الأثرياء!",
+      "trap_en": "Exam Trap: Whenever a stem mentions 'shortage / scarce drug / triage / staff perks / VIP patient', your alarm bell should ring: JUSTICE!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O15",
@@ -8530,12 +8840,22 @@
         "E": "Transfer her file and then accept"
       },
       "ans": "B",
-      "why_ar": "Personal or romantic relationships with patients cross professional boundaries. الحدود المهنية.",
-      "wrong": {},
-      "trap_ar": "Off-duty seems acceptable.",
+      "why_ar": "الدخول في علاقة شخصية أو عاطفية مع مريضة حالية أو تم تقديم استشارة لها مؤخراً يتجاوز الحدود المهنية (Professional boundaries) ويستغل علاقة الثقة والنفوذ! ارفض بلطف وحافظ على العلاقة مهنية بالكامل!",
+      "wrong": {
+        "A": "Being 'off duty' does NOT erase the pharmacist-patient professional relationship or power imbalance.\nكونك خارج أوقات العمل لا يلغي الحدود المهنية أو مسؤولية الثقة.",
+        "C": "Simply stopping counselling while keeping her as a patient does not resolve the boundary violation or power imbalance.\nمجرد التوقف عن الاستشارة لا يلغي خرق الحدود المهنية.",
+        "D": "A pharmacy manager has NO authority to approve a regulatory boundary violation.\nمدير الصيدلية لا يملك إعطاء إذن لتجاوز الحدود المهنية.",
+        "E": "Transferring a patient's file specifically to pursue a personal/romantic date still breaches regulatory rules and cooling-off expectations!\nتحويل ملفها بهدف المواعدة ما زال مخالفة أخلاقية وتنظيمية للحدود المهنية!"
+      },
+      "trap_ar": "فخ الامتحان: لا تختار 'حوّل ملفها ثم وافق'! النقابات الكندية تعتبر التحويل لغرض المواعدة التفافاً غير أخلاقي على الحدود المهنية!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Entering a personal or romantic relationship with a current or recently counselled patient crosses PROFESSIONAL BOUNDARIES, exploits power imbalance/trust, and risks professional misconduct (regulatory zero-tolerance standards!). Politely decline and keep the relationship strictly professional!",
+      "rule_en": "Professional Boundaries (Canadian Colleges): NO romantic/sexual relationships with current patients (and mandatory cooling-off period, often >=1 year, after formal termination of care in many provinces — sexual abuse rules carry mandatory revocation!). Transferring the file just to date someone is still a boundary breach!",
+      "rule_ar": "الحدود المهنية في كندا: ممنوع أي علاقة عاطفية مع مريض حالي (وفي معظم المقاطعات يُشترط مرور فترة انقطاع طويلة كسنة بعد إنهاء الرعاية!). تحويل الملف لمجرد المواعدة لا يبرر الأمر!",
+      "trap_en": "Exam Trap: Don't pick 'transfer her file and then accept' — Canadian colleges treat transferring a file strictly to date a patient as unethical boundary crossing!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O16",
@@ -8549,12 +8869,22 @@
         "E": "Do not fill: a veterinarian may prescribe only for animals; refer the client to a physician"
       },
       "ans": "E",
-      "why_ar": "Prescribers act only within their scope. الطبيب البيطري للحيوانات بس.",
-      "wrong": {},
-      "trap_ar": "“Practitioner” under federal law does not remove scope limits.",
+      "why_ar": "صحيح أن الطبيب البيطري معترف به كواصف في قانون CDSA/CSR، لكن صلاحيته مقصورة على علاج الحيوانات فقط — وليس البشر أبداً! ارفض صرف وصفة الترامادول (مخدر) المكتوبة لمالك الحيوان ووجّهه إلى طبيب بشري!",
+      "wrong": {
+        "A": "Veterinarians are practitioners for VETERINARY patients only — never for humans!\nالأطباء البيطريون مرخصون لوصف أدوية الحيوانات فقط وليس البشر!",
+        "B": "A 3-day supply is STILL illegal because the prescription is invalid from day 1.\nصرف 3 أيام ما زال غير قانوني لأن الوصفة باطلة من الأساس.",
+        "C": "A client's signed statement cannot make an out-of-scope veterinary prescription lawful.\nتوقيع المريض لا يجعل وصفة البيطري للبشر قانونية.",
+        "D": "A telephone confirmation from the vet does not confer authority to prescribe for humans.\nالاتصال الهاتفي بالطبيب البيطري لا يعطيه صلاحية علاج البشر."
+      },
+      "trap_ar": "فخ الامتحان: نفس الفخ لو طبيب أسنان كتب دواء ضغط أو طبيب بيطري كتب مسكناً للإنسان — خارج الصلاحية القانونية = ارفض بلطف ووجّه لطبيب بشري!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Although veterinarians ARE recognized practitioners under the CDSA/CSR, they may ONLY prescribe within their legal scope — strictly for ANIMALS, never for humans! Refuse to fill a tramadol (narcotic) prescription written by a vet for a human owner's back pain, and refer the client to a human physician!",
+      "rule_en": "Prescriber Scope Limits (Canada): Practitioners (MD, DDS, DVM, NP, midwife, podiatrist, optometrist) may ONLY prescribe within their regulated scope! Veterinarian (DVM) = ANIMALS ONLY! Dentist (DDS) = dental/oral conditions! Podiatrist = foot/lower limb! Midwife = pregnancy/birth/newborn! Never fill out-of-scope Rx.",
+      "rule_ar": "حدود صلاحيات الواصفين في كندا: الطبيب البيطري = للحيوانات فقط! طبيب الأسنان = لحالات الفم والأسنان فقط! القابلة = الحمل والولادة والمولود! ممنوع صرف أي وصفة خارج التخصص القانوني!",
+      "trap_en": "Exam Trap: Classic scope-of-practice trap! Same rule applies if a dentist prescribes antihypertensives or an optometrist prescribes oral diabetes meds!",
+      "gold": true
     },
     {
       "id": "QB-NC-06-O17",
@@ -8568,12 +8898,22 @@
         "E": "To report the patient"
       },
       "ans": "A",
-      "why_ar": "Documentation primarily supports patient care. استمرار الرعاية.",
-      "wrong": {},
-      "trap_ar": "Legal protection is secondary.",
+      "why_ar": "الهدف الأساسي الأول للتوثيق الإكلينيكي (بما فيه توثيق توصية رفضها المريض) هو ضمان استمرارية وجودة الرعاية الصحية للمريض (Continuity & quality of care) — حتى يعرف أي ممارس لاحق ما تم تقييمه ونصحه واتخاذه! أما الحماية القانونية فهي فائدة ثانوية وليست السبب الرئيسي.",
+      "wrong": {
+        "B": "Medico-legal protection is a secondary benefit of thorough records, NEVER the primary patient-centered reason!\nالحماية القانونية أمام المحكمة فائدة ثانوية وليست الهدف الأساسي!",
+        "C": "Billing claims are secondary administrative uses (and refused OTC recommendations rarely generate plan bills).\nالفوترة غرض إداري ثانوي وليس الهدف الأساسي.",
+        "D": "Employer policy implements professional standards; the true goal is patient care continuity.\nأوامر صاحب العمل ليست الغرض الجوهري من التوثيق.",
+        "E": "Refusing a recommendation is a capable patient's autonomous right — NOT something to 'report' the patient for!\nرفض المريض لتوصية حق مشروع وليس سبباً للإبلاغ ضده!"
+      },
+      "trap_ar": "فخ الامتحان: أي سؤال يسأل عن السبب الأساسي للتوثيق ← اختر دايماً 'استمرارية وجودة رعاية المريض' وليس 'حماية الصيدلي في المحكمة'!",
       "source": "PEBC 2026 Original QB (NC-06, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-06 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "The PRIMARY, overarching purpose of clinical documentation (including recording a pharmacist's recommendation that a patient declined) is to support CONTINUITY AND QUALITY OF CARE for the patient — ensuring future clinicians know what was assessed, advised, and decided! Legal protection is a secondary benefit, never the main reason.",
+      "rule_en": "Patient-Centered Documentation Principle: Primary purpose = continuity, safety & quality of patient care! ('If it wasn't documented, it wasn't done' — secondary: legal defence, quality audits, communication across circle of care, billing verification.)",
+      "rule_ar": "الهدف الأساسي للتوثيق الصيدلاني: استمرارية وسلامة وجودة رعاية المريض! الحماية القانونية والتدقيق أمور ثانوية لاحقة.",
+      "trap_en": "Exam Trap: Whenever PEBC asks 'MAIN/PRIMARY reason' for documentation, pick PATIENT CARE / CONTINUITY over 'protecting the pharmacist in court'!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-002",
@@ -10579,12 +10919,22 @@
         "E": "Document"
       },
       "ans": "D",
-      "why_ar": "Ask → Acquire → Appraise → Apply → Assess. بعد البحث التقييم النقدي.",
-      "wrong": {},
-      "trap_ar": "ترتيب الـ 5A في EBM: Ask → Acquire → Appraise → Apply → Assess؛ لا تقفز للتطبيق قبل تقييم جودة الدليل (Appraise)!",
+      "why_ar": "اتبع خطوات الطب المبني على الدليل (EBM — الخمسة A's) بالترتيب الصحيح: (1) اسأل سؤالاً محدداً (Ask / PICO)، (2) ابحث واجمع الدليل (Acquire)، (3) قيّم جودة الدليل نقدياً (Appraise)، (4) طبّقه على المريض (Apply)، (5) قيّم النتيجة (Assess)!",
+      "wrong": {
+        "A": "Ask (formulating the PICO question) is Step 1, BEFORE acquiring evidence.\nAsk هي الخطوة الأولى قبل البحث عن الدليل.",
+        "B": "Assess (evaluating the clinical outcome after implementation) is Step 5, the final step.\nAssess هي الخطوة الخامسة والأخيرة بعد التطبيق.",
+        "C": "Apply (integrating appraised evidence with patient values/context) is Step 4 — AFTER critical appraisal!\nApply تأتي رابعاً بعد التقييم النقدي للدليل.",
+        "E": "Documenting care is good clinical practice, not the named EBM step immediately after Acquire.\nالتوثيق ليس اسم الخطوة التالية مباشرة لـ Acquire."
+      },
+      "trap_ar": "فخ الامتحان: لا تبدّل بين Appraise (تقييم الدليل — الخطوة 3) وAssess (تقييم النتيجة — الخطوة 5)!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Follow the classic 5 A's of Evidence-Based Medicine (EBM) in exact order: (1) ASK a focused clinical question (PICO), (2) ACQUIRE the best evidence, (3) APPRAISE validity/results/applicability critically, (4) APPLY to the specific patient, and (5) ASSESS the outcome!",
+      "rule_en": "5 A's of EBM (Strict Order!): ASK -> ACQUIRE -> APPRAISE -> APPLY -> ASSESS! Never jump straight from acquiring a study to applying it without critical appraisal!",
+      "rule_ar": "ترتيب خطوات EBM الخمس: اسأل (Ask) ← احصل على الدليل (Acquire) ← قيّم نقدياً (Appraise) ← طبّق (Apply) ← قيّم النتيجة (Assess)!",
+      "trap_en": "Exam Trap: Don't swap APPRAISE (step 3, right after Acquire) with ASSESS (step 5, after Apply)!",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O02",
@@ -10598,17 +10948,22 @@
         "E": "Case series"
       },
       "ans": "C",
-      "why_ar": "Exposure and outcome measured at one time point → cross-sectional (prevalence). لقطة واحدة يبقى مقطعية.",
+      "why_ar": "قياس التعرّض (استخدام NSAIDs حالياً) والنتيجة (ارتفاع الضغط) في نفس اللحظة الزمنية الواحدة ('اليوم في نفس الزيارة') يُسمى دراسة مقطعية (Cross-sectional) — ممتازة لحساب الانتشار (Prevalence) ولكنها لا تثبت السببية أو الترتيب الزمني!",
       "wrong": {
-        "A": "needs follow-up over time",
-        "B": "starts from outcome",
-        "D": "no assignment",
-        "E": "no comparison."
+        "A": "A cohort study follows exposed vs unexposed groups FORWARD over time to measure new (incident) outcomes.\nدراسة الأتراب تتابع المجموعتين عبر الزمن لقياس الحالات الجديدة.",
+        "B": "A case-control study starts by selecting people WITH the disease (cases) and WITHOUT it (controls), then looks backward for past exposures.\nدراسة الحالات والشواهد تبدأ بالمرضى والأصحاء وتبحث للخلف عن التعرّض السابق.",
+        "D": "An RCT randomly assigns participants to an active intervention vs control; this study only observes current status.\nالتجربة العشوائية (RCT) تشترط توزيعاً عشوائياً للتدخل، وهو غير موجود هنا.",
+        "E": "A case series describes a small group of patients with a condition, without a non-user comparison group.\nسلسلة الحالات تصف مجموعة صغيرة دون مجموعة مقارنة."
       },
-      "trap_ar": "الدراسة التي تقيس التعرض والمرض في نفس اللحظة هي Cross-sectional (لقطة واحدة)، وليست Cohort أو Case-control لأنها لا تثبت الترتيب الزمني.",
+      "trap_ar": "فخ الامتحان: 'في نفس الزيارة/نفس اليوم' = دراسة مقطعية (Prevalence) ولا يمكن أن تثبت السببية!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Measuring BOTH exposure (current NSAID use) AND outcome (hypertension) simultaneously at ONE single point in time ('today at the same visit') is a CROSS-SECTIONAL study — ideal for estimating PREVALENCE, NOT incidence or temporality/causation!",
+      "rule_en": "Study Design Quick Matrix: Cross-sectional = snapshot (1 time point -> PREVALENCE; no temporality!) | Case-control = start w/ OUTCOME (disease vs no disease), look BACK at exposure (Odds Ratio; best for RARE diseases!) | Cohort = start w/ EXPOSURE, follow FORWARD for outcome (Relative Risk/Incidence!) | RCT = randomization (gold standard for causality!).",
+      "rule_ar": "تصميمات الدراسات: المقطعية (Cross-sectional) = لقطة واحدة (الانتشار Prevalence، لا تثبت السببية!) | الحالة والشاهد (Case-control) = نبدأ بالمرض ونرجع للخلف (OR، ممتازة للأمراض النادرة!) | الأتراب (Cohort) = نبدأ بالتعرّض ونتابع للأمام (RR وحدوث المرض!) | RCT = عشوائية (الأقوى للسببية!).",
+      "trap_en": "Exam Trap: One snapshot = Cross-sectional (PREVALENCE, chicken-or-egg problem!). Never claim a cross-sectional study proves causation!",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O03",
@@ -10622,12 +10977,22 @@
         "E": "Stroke"
       },
       "ans": "D",
-      "why_ar": "Bone mineral density is a marker expected to predict fractures. كثافة العظم مؤشر بديل.",
-      "wrong": {},
-      "trap_ar": "الـ surrogate endpoint (زي ضغط الدم أو A1C أو LDL) مقياس بديل؛ الامتحان يختبر التفرقة بينه وبين الـ clinical endpoint الحقيقي (زي الوفاة أو الجلطة).",
+      "why_ar": "المؤشر البديل (Surrogate endpoint) هو قياس معملي أو إشعاعي غير مباشر (زي كثافة العظام BMD، الكوليسترول الضار، التراكمي A1C، أو الضغط) يُتوقع أنه يتنبأ بالحدث السريري — وليس حدثاً يشعر به المريض أو يعيق حياته! أما الوفاة والدخول للمستشفى وكسر الورك والسكتة الدماغية فكلها نهايات سريرية حقيقية (Hard clinical endpoints).",
+      "wrong": {
+        "A": "All-cause mortality is the ultimate HARD clinical endpoint.\nالوفاة من جميع الأسباب أهم نهاية سريرية حقيقية.",
+        "B": "Hospitalization for heart failure is a tangible, patient-important clinical endpoint.\nالدخول للمستشفى بسبب فشل القلب حدث سريري حقيقي.",
+        "C": "Hip fracture is a true clinical event causing pain, disability, and mortality — BMD is only its surrogate!\nكسر الورك حدث سريري حقيقي، بينما كثافة العظم مجرد مؤشر بديل له!",
+        "E": "Stroke is a major hard clinical endpoint.\nالسكتة الدماغية نهاية سريرية حقيقية كبرى."
+      },
+      "trap_ar": "فخ الامتحان: تحسين المؤشر البديل لا يضمن دائماً منع الحدث الحقيقي (مثلاً: الفلورايد زوّد كثافة العظم بدون خفض الكسور!).",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "A SURROGATE endpoint is an indirect biomarker/lab/imaging measurement (such as bone mineral density, LDL-C, A1C, blood pressure, or viral load) expected to predict a true clinical event — NOT an outcome the patient actually feels, functions with, or dies from! Mortality, HF hospitalization, hip fracture, and stroke are all HARD clinical endpoints.",
+      "rule_en": "Surrogate vs Hard Clinical Endpoints: Surrogate = lab/imaging marker (BMD, LDL-C, A1C, BP, FEV1, serum K+, tumor shrinkage). Hard Clinical = patient-important event (death, MI, stroke, hip fracture, HF hospitalization, blindness, QOL).",
+      "rule_ar": "المؤشرات البديلة vs السريرية الحقيقية: بديلة (BMD، LDL-C، A1C، الضغط، FEV1) | حقيقية مهمة للمريض (الوفاة، الجلطة، السكتة، كسر الورك، دخول المستشفى لفشل القلب).",
+      "trap_en": "Exam Trap: Even great drugs can improve a surrogate WITHOUT improving hard outcomes (classic example: torcetrapib raised HDL but increased deaths; fluoride raised BMD without cutting fractures!).",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O04",
@@ -10641,17 +11006,22 @@
         "E": "Preclinical"
       },
       "ans": "A",
-      "why_ar": "Phase I = first in humans, safety and pharmacokinetics. المرحلة الأولى.",
+      "why_ar": "تجارب المرحلة الأولى (Phase I) هي أول اختبار للدواء في البشر، وتُجرى عادة على عدد صغير (20–100) من المتطوعين الأصحاء (باستثناء أدوية السرطان السامة حيث يُستخدم مرضى!) لقياس الأمان، والتحمّل، وحركية الدواء (PK/ADME).",
       "wrong": {
-        "B": "first in patients",
-        "C": "large comparative",
-        "D": "post-marketing",
-        "E": "animals/lab."
+        "B": "Phase II enrolls patients with the target disease to find optimal dosing and preliminary efficacy.\nالمرحلة الثانية تشمل مرضى لتحديد الجرعة وفعالية مبدئية.",
+        "C": "Phase III conducts large confirmatory randomized trials in hundreds to thousands of patients.\nالمرحلة الثالثة تجارب مقارنة كبيرة لإثبات الفعالية قبل الاعتماد.",
+        "D": "Phase IV occurs AFTER Health Canada marketing approval (post-marketing surveillance).\nالمرحلة الرابعة بعد طرح الدواء في السوق لمراقبة الأمان النادر.",
+        "E": "Preclinical studies are conducted in vitro and in animal models — NOT humans.\nالدراسات قبل السريرية تُجرى في المعمل والحيوانات وليس على البشر."
       },
-      "trap_ar": "Phase I تختبر السلامة والـ PK في متطوعين أصحاء (أول مرة في البشر)؛ Phase II تدرس الفعالية المبدئية والجرعة في المرضى، وPhase III تؤكد الفعالية.",
+      "trap_ar": "فخ الامتحان: استثناء مهم في المرحلة الأولى — أدوية السرطان السامة لا تُجرَّب على متطوعين أصحاء بل على مرضى!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Phase I clinical trials are the FIRST-in-human studies, typically enrolling a small group (20–100) of HEALTHY volunteers (exception: oncology cytotoxic drugs often use patients!) to assess safety, tolerability, maximum tolerated dose (MTD), and pharmacokinetics (ADME).",
+      "rule_en": "Clinical Trial Phases Summary: Preclinical (animals/in vitro) | Phase I (first-in-human, small healthy volunteers, safety/PK/MTD) | Phase II (small patients, dose-finding & proof-of-concept efficacy) | Phase III (large patients, RCT efficacy/common ADRs vs standard/placebo -> NDS!) | Phase IV (post-market PV: rare/delayed ADRs!).",
+      "rule_ar": "مراحل التجارب السريرية: قبل سريري (حيوانات) | المرحلة I (أول بشر — متطوعون أصحاء، أمان وPK) | الثانية II (مرضى، تحديد الجرعة وفعالية مبدئية) | الثالثة III (آلاف مرضى، مقارنة بقياسي ← اعتماد NDS) | الرابعة IV (ما بعد التسويق: الأعراض النادرة).",
+      "trap_en": "Exam Trap: Remember the Phase I exception — cytotoxic chemotherapy trials test Phase I in cancer patients (not healthy volunteers!) due to ethical toxicity concerns!",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O05",
@@ -10665,22 +11035,27 @@
         "E": "Observer bias"
       },
       "ans": "C",
-      "why_ar": "No allocation concealment → staff can choose who enters which group → selection bias. مفيش إخفاء للتوزيع يبقى تحيز اختيار.",
+      "why_ar": "عندما يستطيع الموظفون المسؤولون عن تسجيل المرضى رؤية المجموعة التالية على قائمة مطبوعة، فهذا يعني غياب إخفاء التخصيص (No allocation concealment)! وبالتالي يمكن توجيه المرضى الأشد أو الأخف مرضاً لمجموعة معينة ← مما يسبب تحيز الاختيار (Selection bias)!",
       "wrong": {
-        "A": "case-control memory",
-        "B": "literature",
-        "D": "dropouts",
-        "E": "outcome assessment."
+        "A": "Recall bias occurs in retrospective/case-control studies when cases remember past exposures differently than controls.\nتحيز التذكّر يحدث في الدراسات الاسترجاعية عندما يتذكر المرضى التعرض بدقة مختلفة عن الأصحاء.",
+        "B": "Publication bias occurs when positive trials are published more readily than negative/null studies.\nتحيز النشر يحدث عندما تُنشر الدراسات الإيجابية أكثر من السلبية.",
+        "D": "Attrition bias results from unequal or high dropouts/losses to follow-up between study arms.\nتحيز التسرّب (Attrition) ينتج عن انسحاب المرضى بنسب مختلفة بين المجموعتين.",
+        "E": "Observer/detection bias happens AFTER assignment when unblinded outcome assessors interpret subjective endpoints differently.\nتحيز الملاحظة يحدث بعد التوزيع عند تقييم النتائج دون تعمية."
       },
-      "trap_ar": "اطلاع الموظفين على الترتيب التالي هو فشل في allocation concealment (إخفاء التخصيص) وليس blinding؛ الاثنين مختلفان تماماً في الامتحان!",
+      "trap_ar": "فخ الامتحان: رؤية القائمة قبل تسجيل المريض = تحيز اختيار (Selection bias)! معرفة العلاج أثناء قياس النتيجة = تحيز ملاحظة (Observer bias)!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "When enrolling staff can see the upcoming treatment assignment on a printed list, there is NO ALLOCATION CONCEALMENT! Staff may consciously or subconsciously steer sicker or healthier patients into a preferred arm — introducing SELECTION BIAS!",
+      "rule_en": "Allocation Concealment vs Blinding (HUGE PEBC Distinction!): Allocation Concealment = hides NEXT assignment BEFORE/DURING enrollment (prevents SELECTION BIAS!) | Blinding (Masking) = hides treatment AFTER assignment during the trial (prevents PERFORMANCE & DETECTION/OBSERVER bias!).",
+      "rule_ar": "الفرق الجوهري بين إخفاء التخصيص والتعمية: إخفاء التخصيص (Allocation concealment) = يخفي المجموعة القادمة أثناء التسجيل (يمنع تحيز الاختيار Selection bias!) | التعمية (Blinding) = تخفي العلاج بعد التوزيع (تمنع تحيز الأداء والملاحظة!).",
+      "trap_en": "Exam Trap: Broken list/opaque envelopes = SELECTION BIAS (failed allocation concealment)! Unblinded assessor = OBSERVER/DETECTION BIAS (failed blinding)!",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O06",
       "topic": "NC-07",
-      "q": "Patients who stopped the study drug were analyzed in their",
+      "q": "Patients who stopped the study drug were analyzed in their originally assigned group. Which analysis is this?",
       "opts": {
         "A": "Per-protocol analysis",
         "B": "Interim analysis",
@@ -10689,12 +11064,22 @@
         "E": "Intention-to-treat analysis"
       },
       "ans": "E",
-      "why_ar": "Analyzed as randomized = ITT. حللناهم في مجموعتهم الأصلية.",
-      "wrong": {},
-      "trap_ar": "تحليل المرضى داخل المجموعة التي خُصصت لهم عشوائياً حتى لو توقفوا عن الدواء هو Intention-to-Treat (ITT) ويحافظ على العشوائية ويقلل التحيز.",
+      "why_ar": "تحليل كل المرضى العشوائيين داخل مجموعتهم الأصلية التي وُزِّعوا عليها — حتى لو أوقفوا الدواء أو لم يلتزموا أو انتقلوا لمجموعة أخرى — هو تحليل نية العلاج (Intention-to-Treat / ITT)! يحافظ على العشوائية ويعكس الفعالية الواقعية.",
+      "wrong": {
+        "A": "Per-protocol analysis EXCLUDES dropouts and non-adherent patients, analyzing only those who strictly followed the protocol.\nتحليل Per-protocol يستبعد المتوقفين وغير الملتزمين ولا يبقيهم في مجموعتهم الأصلية.",
+        "B": "Interim analysis is a planned early look at accumulating data before the trial finishes.\nالتحليل المرحلي هو فحص مبكر للنتائج قبل انتهاء الدراسة.",
+        "C": "Subgroup analysis examines outcomes within specific baseline strata (e.g., age >=65 y vs <65 y).\nتحليل المجموعات الفرعية يدرس النتائج داخل فئات عمرية أو سريرية محددة.",
+        "D": "Sensitivity analysis tests whether results stay robust under alternative statistical assumptions.\nتحليل الحساسية يختبر ثبات النتائج عند تغيير بعض الافتراضات الإحصائية."
+      },
+      "trap_ar": "فخ الامتحان: 'من دخل عشوائياً يُحلَّل في مجموعته دائماً' = ITT! (وفي تجارب عدم الدونية Non-inferiority نراجع ITT وPP معاً!).",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Analyzing ALL randomized participants inside their ORIGINALLY assigned group — regardless of whether they stopped the drug, were non-adherent, or crossed over — is Intention-to-Treat (ITT) analysis! It preserves randomization and mirrors real-world effectiveness (more conservative for superiority trials!).",
+      "rule_en": "ITT vs Per-Protocol (PP): ITT ('analyzed as randomized') = preserves randomization, reflects real-world effectiveness, preferred for SUPERIORITY trials! Per-Protocol (only fully adherent completers) = exaggerates efficacy, breaks randomization — useful as secondary check in NON-INFERIORITY trials (non-inferiority prefers showing BOTH ITT & PP agree!).",
+      "rule_ar": "ITT مقابل Per-Protocol: الـ ITT (يُحلَّل كما وُزِّع عشوائياً) يحافظ على العشوائية وهو المعيار الذهبي لتجارب الأفضلية! أما Per-Protocol (الملتزمون فقط) فيُبالغ في التأثير ويفقد العشوائية.",
+      "trap_en": "Exam Trap: 'Once randomized, always analyzed' = ITT! (Extra gold: in NON-inferiority trials, ITT alone can falsely make two drugs look similar via poor adherence — so check BOTH ITT & PP!)",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O07",
@@ -10708,17 +11093,22 @@
         "E": "Ordinal"
       },
       "ans": "E",
-      "why_ar": "Ordered categories with unequal intervals = ordinal. ترتيب من غير مسافات متساوية.",
+      "why_ar": "تصنيفات فشل القلب الوظيفية (NYHA I–IV) تمثّل فئات مرتّبة تصاعدياً في الشدة، لكن المسافة الفاصلة بين كل فئة والتي تليها ليست متساوية رياضياً — وهذا هو تعريف البيانات الترتيبية (Ordinal data)!",
       "wrong": {
-        "A": "Nominal data are unordered categories (e.g., blood group A/B/AB/O); NYHA classes I–IV have a clear severity rank.\nالبيانات الاسمية (Nominal) فئات بدون ترتيب (زي فصيلة الدم)، إنما NYHA ليها ترتيب شدة واضح.",
-        "B": "Interval data have equal mathematical gaps between units (e.g., °C temperature); the functional gap between NYHA II and III is not equal to I and II.\nالبيانات الفاصلية (Interval) مسافاتها متساوية زي الحرارة، إنما الفرق بين درجات NYHA مش متساوي رقمياً.",
-        "C": "Ratio data require equal intervals plus a true zero (e.g., weight, serum creatinine); NYHA I–IV lacks both.\nبيانات النسبة (Ratio) تحتاج مسافات متساوية وصفر حقيقي زي الوزن أو الكرياتينين.",
-        "D": "Continuous variables can take any decimal value on a scale (e.g., BP, A1C); NYHA has only four discrete ordered categories.\nالبيانات المستمرة بتقبل كسور عشرية زي الضغط، إنما NYHA 4 فئات منفصلة مرتبة فقط."
+        "A": "Nominal data has unordered categories (e.g., race, blood group, drug class) — NYHA classes are clearly ranked.\nالبيانات الاسمية بلا ترتيب كفصيلة الدم، بينما NYHA مرتّبة.",
+        "B": "Interval data has equal intervals between units (e.g., °C); the clinical jump from NYHA I to II does NOT equal III to IV.\nالبيانات الفترية لها مسافات متساوية رياضياً (زي درجة الحرارة المئوية).",
+        "C": "Ratio data requires both equal intervals AND a true zero (e.g., mg/dL, kg, heart rate).\nالبيانات النسبية تحتاج مسافات متساوية وصفراً حقيقياً.",
+        "D": "Continuous data takes infinite fractional values on a scale, whereas NYHA uses 4 discrete ranked categories.\nالبيانات المستمرة تأخذ قيماً عشرية متصلة، بينما NYHA 4 فئات منفصلة."
       },
-      "trap_ar": "تصنيف NYHA (I–IV) بيانات ترتيبية (ordinal) — لها ترتيب واضح لكن المسافات بين الفئات غير متساوية رقمياً.",
+      "trap_ar": "فخ الامتحان: البيانات الترتيبية (Ordinal) تُلخَّص بالوسيط (Median/IQR) وتُحلَّل باختبارات غير معلمية (Mann-Whitney U)!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "NYHA functional classes (I, II, III, IV) represent ORDERED categories (Class III is worse than II, which is worse than I), BUT the spacing/intervals between classes are NOT equal or mathematically uniform — that defines ORDINAL data!",
+      "rule_en": "4 Scales of Data (PEBC Biostats Anchor): Nominal (named categories, NO order: blood type, sex, alive/dead) | Ordinal (ordered, UNEQUAL gaps: NYHA I–IV, Likert pain mild/mod/severe, cancer stage I–IV) | Interval (equal gaps, NO true zero: Celsius temp!) | Ratio (equal gaps + TRUE zero: weight, BP, CrCl, drug level!).",
+      "rule_ar": "أنواع البيانات الأربعة: اسمية (Nominal: فصيلة دم، بدون ترتيب) | ترتيبية (Ordinal: NYHA I–IV، ترتيب بمسافات غير متساوية) | فترية (Interval: حرارة مئوية، صفر غير مطلق) | نسبية (Ratio: وزن، ضغط، صفر حقيقي).",
+      "trap_en": "Exam Trap: Ordinal data uses NON-parametric tests (median/IQR, Mann-Whitney U, Kruskal-Wallis) — NOT mean/SD or t-test/ANOVA!",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O08",
@@ -10732,12 +11122,22 @@
         "E": "99.7%"
       },
       "ans": "D",
-      "why_ar": "68–95–99.7 rule. تقريباً ٩٥٪.",
-      "wrong": {},
-      "trap_ar": "القاعدة التجريبية للتوزيع الطبيعي: 68% ضمن ±1 SD، و95% ضمن ±2 SD، و99.7% ضمن ±3 SD.",
+      "why_ar": "وفق القاعدة التجريبية (68-95-99.7) للتوزيع الطبيعي المتماثل (Normal distribution): حوالى 68% من القيم تقع ضمن انحراف معياري واحد (±1 SD)، و95% ضمن انحرافين معياريين (±2 SD)، و99.7% ضمن 3 انحرافات معيارية (±3 SD) من المتوسط!",
+      "wrong": {
+        "A": "50% of values lie within +/-0.67 SD (or between Q1 and Q3 — the interquartile range, IQR!).\n50% تقع داخل المدى الربيعي (IQR) وليس ±2 SD.",
+        "B": "68% corresponds to +/-1 standard deviation of the mean, NOT +/-2 SD.\n68% تخص ±1 انحراف معياري فقط.",
+        "C": "90% corresponds to approximately +/-1.645 standard deviations (90% CI).\n90% تخص نحو ±1.645 انحراف معياري.",
+        "E": "99.7% corresponds to +/-3 standard deviations of the mean, NOT +/-2 SD.\n99.7% تخص ±3 انحرافات معيارية."
+      },
+      "trap_ar": "فخ الامتحان: تذكّر الطرفين: 95% في الداخل ← يتبقى 2.5% فوق +2 SD و2.5% تحت -2 SD!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "By the Empirical Rule (68-95-99.7 rule) for a normal (Gaussian, symmetric bell-shaped) distribution: ~68% of values lie within +/-1 SD, ~95% within +/-2 SD (precisely 1.96 SD!), and ~99.7% within +/-3 SD of the mean!",
+      "rule_en": "Normal Distribution (68–95–99.7 Rule): Mean +/- 1 SD ≈ 68% | Mean +/- 2 SD (1.96 SD) ≈ 95% | Mean +/- 3 SD ≈ 99.7%! For SKEWED data, mean/SD are distorted by outliers -> report MEDIAN & IQR!",
+      "rule_ar": "قاعدة التوزيع الطبيعي (68–95–99.7): ±1 SD ≈ 68% | ±2 SD ≈ 95% | ±3 SD ≈ 99.7%! أما البيانات الملتوية (Skewed) فاستخدم الوسيط (Median) والمدى الربيعي (IQR)!",
+      "trap_en": "Exam Trap: Watch symmetric follow-up math! '2.5% lie ABOVE +2 SD and 2.5% lie BELOW -2 SD' (total 5% outside = 95% inside!).",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O09",
@@ -10751,17 +11151,22 @@
         "E": "A type II error occurred"
       },
       "ans": "A",
-      "why_ar": "Ratio CI excludes 1 → significant; RRR = 1 − 0.70 = 30%. الفترة مفيهاش واحد، والتقليل ٣٠٪.",
+      "why_ar": "الخطر النسبي RR = 0.70 بفترة ثقة 95% من 0.52 إلى 0.94! (1) الدلالة الإحصائية: للنسب (RR، OR، HR) قيمة العدم هي 1.0! بما إن الفترة (0.52–0.94) لا تحتوي على 1.0 فالنتيجة ذات دلالة إحصائية! (2) الانخفاض النسبي RRR = 1 ناقص 0.70 = 0.30 = انخفاض نسبي 30%!",
       "wrong": {
-        "B": "ratios use 1, not 0",
-        "C": "0.70 is the RR, not the reduction",
-        "D": "width alone does not decide",
-        "E": "a significant result cannot be a type II error."
+        "B": "Checking whether a ratio CI includes ZERO is the #1 biostats trap — RR/OR/HR check against 1.0, NOT 0!\nفحص الصفر مع RR فخ مشهور جداً! النسب (RR/OR/HR) تُقارن بالرقم 1.0 وليس الصفر!",
+        "C": "RR = 0.70 means 70% of the baseline risk REMAINS — the REDUCTION is 1 - 0.70 = 30%, NOT 70%!\n0.70 معناها بقاء 70% من الخطر، أي الانخفاض 30% فقط وليس 70%!",
+        "D": "Statistical significance is determined by whether the 95% CI excludes the null (1.0), not subjective CI width.\nالدلالة الإحصائية تُحدد باستبعاد الرقم 1.0 وليس بعرض الفترة.",
+        "E": "A Type II error (beta) is failing to reject a false null — here the null IS rejected significantly!\nالخطأ من النوع الثاني يحدث عند عدم اكتشاف فرق حقيقي، وهنا تم اكتشاف فرق دال إحصائياً!"
       },
-      "trap_ar": "طالما الـ 95% CI لـ RR (0.52–0.94) لا يعبر رقم 1، فالنتيجة ذات دلالة إحصائية (RR < 1 يعني انخفاض خطر نسبي 30%).",
+      "trap_ar": "فخ الامتحان: فخّان قاتلان في سؤال واحد: (B) فحص الصفر بدل الواحد، و(C) خلط RR (70%) مع RRR (30%)!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Relative Risk (RR) = 0.70 with 95% CI 0.52 to 0.94! Step 1: Significance -> for RATIOS (RR, OR, HR), the null value is 1.0! Since 0.52–0.94 does NOT cross 1.0, the result IS statistically significant (p < 0.05)! Step 2: Relative Risk Reduction (RRR) = 1 - RR = 1 - 0.70 = 0.30 = 30% relative risk reduction!",
+      "rule_en": "95% CI Null Value Trap: RATIOS (RR, OR, HR) -> null = 1.0 (significant if CI excludes 1.0!) | DIFFERENCES (ARR, mean diff, absolute risk diff) -> null = 0 (significant if CI excludes 0!). RRR = 1 - RR. Always check clinical significance (NNT = 1/ARR) separately from statistical significance!",
+      "rule_ar": "قيمة العدم في فترة الثقة 95%: النسب (RR، OR، HR) ← القيمة الفاصلة 1.0 (مهمة إحصائياً لو لم تعبر 1.0!) | الفروق (ARR، فرق المتوسطات) ← القيمة الفاصلة 0 (مهمة لو لم تعبر الصفر!). وRRR = 1 ناقص RR.",
+      "trap_en": "Exam Trap: TWO deadly distractors in one MCQ: B checks 0 instead of 1.0, and C reports RR (70%) instead of RRR (30%)! Master both!",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O10",
@@ -10775,12 +11180,22 @@
         "E": "Smaller true effect"
       },
       "ans": "A",
-      "why_ar": "Power rises with larger samples, larger effects, higher alpha and less variability. العينة الأكبر بتزود القوة.",
-      "wrong": {},
-      "trap_ar": "زيادة حجم العينة (sample size) أو رفع α أو زيادة حجم الأثر كلها ترفع القوة الإحصائية (power) وتقلل Type II error (β).",
+      "why_ar": "القوة الإحصائية (Power = 1 - beta) هي احتمال اكتشاف فرق حقيقي إذا كان موجوداً فعلاً (تجنب الخطأ من النوع الثاني). وتزداد القوة عند: (1) زيادة حجم العينة، (2) كِبر حجم الأثر الحقيقي، (3) تقليل التباين (SD أقل)، (4) زيادة قيمة ألفا (مثلاً 0.05 بدل 0.01)!",
+      "wrong": {
+        "B": "Lowering alpha from 0.05 to 0.01 makes rejecting the null HARDER, which DECREASES power (increases Type II error beta!).\nتخفيض ألفا إلى 0.01 يقلل القوة الإحصائية ويزيد خطر الخطأ من النوع الثاني!",
+        "C": "Higher outcome variability (more noise/SD) masks the signal and DECREASES power.\nزيادة التباين والتشتت تضعف القوة الإحصائية.",
+        "D": "A smaller sample size reduces precision and DECREASES power.\nتقليل حجم العينة يخفض القوة الإحصائية.",
+        "E": "A smaller true effect is harder to detect and DECREASES power.\nصغر حجم الأثر الحقيقي يصعّب اكتشافه ويخفض القوة."
+      },
+      "trap_ar": "فخ الامتحان: تشديد ألفا (p < 0.01) يقلل الإيجابي الكاذب لكنه يقلل القوة الإحصائية ويزود السلبي الكاذب!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Statistical POWER (1 - beta) is the probability of detecting a TRUE difference if one really exists (avoiding a Type II error). Power INCREASES with: (1) LARGER sample size (n), (2) larger true effect size, (3) less variability (smaller SD), and (4) higher alpha (e.g., 0.05 vs 0.01)!",
+      "rule_en": "Power = 1 - beta (Usually set >=80% or 90%): Goes UP with bigger sample size, bigger true difference, smaller SD/noise, higher alpha! Type I error (alpha) = false positive (wrongly rejecting true null); Type II error (beta) = false negative (missing real effect!).",
+      "rule_ar": "القوة الإحصائية (Power): تزيد بحجم عينة أكبر، أثر حقيقي أكبر، تباين أقل، وألفا أعلى! خطأ النوع الأول (α) = إيجابي كاذب؛ خطأ النوع الثاني (β) = سلبي كاذب!",
+      "trap_en": "Exam Trap: Trade-off rule: lowering alpha (stricter p < 0.01) protects against Type I error (false positive) BUT lowers power and raises Type II error (false negative)!",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O11",
@@ -10794,15 +11209,22 @@
         "E": "ANOVA"
       },
       "ans": "E",
-      "why_ar": "Means of ≥ 3 independent groups, continuous data → ANOVA. أربع مجموعات متوسطات يبقى تحليل التباين.",
+      "why_ar": "لمقارنة متوسطات متغير مستمر وطبيعي (ضغط الدم الانقباضي) بين 3 مجموعات مستقلة أو أكثر (4 أدوية ضغط مختلفة)، نستخدم تحليل التباين ANOVA! (ممنوع عمل اختبارات t متكررة لأنها تضاعف احتمال الخطأ من النوع الأول!)",
       "wrong": {
-        "A": "proportions; B/C – two groups",
-        "D": "ordinal, two groups."
+        "A": "Chi-square compares CATEGORICAL proportions (e.g., % achieving target BP yes/no), NOT continuous mean BP.\nاختبار Chi-square يقارن نسباً وفئات وليس متوسطات ضغط الدم.",
+        "B": "Paired t-test compares TWO correlated/before-and-after measurements in the same patients.\nPaired t-test لمجموعتين مترابطتين (قبل/بعد) في نفس المرضى فقط.",
+        "C": "Unpaired t-test compares means of EXACTLY TWO independent groups — using multiple t-tests across 4 groups inflates alpha/Type I error!\nUnpaired t-test لمجموعتين مستقلتين فقط وليس أربع مجموعات!",
+        "D": "Mann-Whitney U is the non-parametric test for TWO independent groups (skewed/ordinal data), not 4 normal means.\nMann-Whitney U غير معلمي لمجموعتين فقط وليس أربع مجموعات طبيعية."
       },
-      "trap_ar": "مقارنة متوسط مستمر بين 3 مجموعات أو أكثر = ANOVA (وليس t-test المخصص لمجموعتين فقط ولا chi-square للبيانات الفئوية).",
+      "trap_ar": "فخ الامتحان: 3 مجموعات مستقلة فأكثر مع متوسط مستمر = ANOVA! ولو طلع p < 0.05 نعمل اختباراً لاحقاً (Post-hoc) لمعرفة أي دواء يختلف عن الآخر!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Comparing the MEANS of a continuous, normally distributed outcome (systolic blood pressure) across 3 OR MORE independent groups (4 different antihypertensives) requires One-Way ANOVA (Analysis of Variance)! (Never run multiple repeated t-tests — that inflates Type I error!)",
+      "rule_en": "Biostats Test Picker (PEBC Cheat Sheet): Continuous Normal (2 groups): Unpaired t-test (indep) | Paired t-test (before/after). Continuous Normal (>=3 groups): ANOVA (repeated measures ANOVA if same patients!). Non-parametric / Ordinal / Skewed: Mann-Whitney U (2 indep) | Wilcoxon signed-rank (2 paired) | Kruskal-Wallis (>=3 indep). Categorical (% / proportions): Chi-square (or Fisher exact if expected cell <5!).",
+      "rule_ar": "اختيار الاختبار الإحصائي: مستمر طبيعي (مجموعتان) = t-test | (3 مجموعات فأكثر) = ANOVA! غير طبيعي أو ترتيبي = Mann-Whitney U (مجموعتان مستقلتان) | Wilcoxon (قبل وبعد) | Kruskal-Wallis (>=3 مجموعات)! فئوي/نسب = Chi-square!",
+      "trap_en": "Exam Trap: >=3 independent groups + mean continuous BP = ANOVA (and if p < 0.05, use a post-hoc test like Tukey/Bonferroni to see WHICH pair differs!).",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O12",
@@ -10816,17 +11238,22 @@
         "E": "60% of the variation is explained"
       },
       "ans": "B",
-      "why_ar": "Negative sign = inverse; r² = 0.36. علاقة عكسية، والتربيع ٣٦٪.",
+      "why_ar": "معامل الارتباط r = -0.6 يعني: (1) الإشارة السالبة = علاقة عكسية (كل ما زادت الرياضة انخفض A1C)؛ (2) القيمة 0.6 = ارتباط خطي متوسط؛ (3) معامل التحديد r تربيع = (-0.6)^2 = 0.36 ← أي أن 36% من التباين في A1C يُفسَّر بالرياضة! (والارتباط لا يثبت السببية!)",
       "wrong": {
-        "A": "correlation is not causation",
-        "C": "r is not 0",
-        "D": "sign is negative",
-        "E": "forgets to square."
+        "A": "Correlation alone NEVER proves causation — confounding factors (diet, meds, weight) could drive the link!\nالارتباط وحده لا يثبت أبداً السببية بسبب العوامل المتداخلة!",
+        "C": "r = 0 indicates no linear relationship; -0.60 is a meaningful moderate inverse correlation.\nانعدام العلاقة يكون عند r = 0 وليس -0.6.",
+        "D": "The negative sign strictly means INVERSE (negative), NOT positive.\nالإشارة السالبة تعني علاقة عكسية وليست طردية.",
+        "E": "60% forgets to square r! Variance explained = r squared = (-0.6)^2 = 0.36 = 36%!\n60% خطأ شائع بنسيان تربيع r — الصحيح (-0.6)^2 = 36%!"
       },
-      "trap_ar": "قيمة r = −0.6 تعني ارتباط عكسي متوسط (كلما زادت الرياضة انخفض A1C) — ولا تثبت السببية وحدها!",
+      "trap_ar": "فخ الامتحان: فخّان في السؤال — الارتباط لا يثبت السببية، ونسبة التباين المفسَّر هي مربع r (36%) وليس 60%!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "A Pearson correlation coefficient r = -0.60 means: (1) Negative sign -> INVERSE relationship (as exercise increases, A1C tends to fall); (2) Magnitude 0.60 -> moderate linear correlation; (3) Coefficient of determination r squared = (-0.60)^2 = 0.36 -> 36% of the variation in A1C is explained by exercise! (Remember: correlation NEVER proves causation!)",
+      "rule_en": "Correlation (r) vs Determination (r squared): r ranges -1 to +1 (sign = direction; 0 = none; 0.4–0.7 = moderate; >0.7 = strong). r squared = proportion of variance explained (square r!). NEVER infer causation from correlation alone!",
+      "rule_ar": "معامل الارتباط r من -1 إلى +1 (الإشارة للاتجاه)، ومعامل التحديد r تربيع (ربّع r!) يعطي نسبة التباين المُفسَّر! ولا يعني الارتباط وحده أبداً وجود سببية!",
+      "trap_en": "Exam Trap: Two traps in one MCQ — (A) correlation != causation; (E) variance explained is r SQUARED (36%), NOT |r| (60%)!",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O13",
@@ -10840,12 +11267,22 @@
         "E": "2.5"
       },
       "ans": "D",
-      "why_ar": "a = 30, b = 20, c = 20, d = 80 → OR = (30 × 80) ÷ (20 × 20) = 2400 ÷ 400 = 6.0. ضرب القطرين: ٢٤٠٠ على ٤٠٠ = ٦.",
-      "wrong": {},
-      "trap_ar": "في Case-control احسب Odds Ratio = (ad)/(bc) = (30×80)/(20×20) = 6 — ولا تحسب Relative Risk لأنك لا تعرف الـ incidence!",
+      "why_ar": "اعمل جدول 2×2 بدقة! الحالات (50): متعرّض a = 30، غير متعرّض c = 20. الضوابط (100): متعرّض b = 20، غير متعرّض d = 80. نسبة الأرجحية (OR) = (a × d) ÷ (b × c) = (30 × 80) ÷ (20 × 20) = 2,400 ÷ 400 = 6.0!",
+      "wrong": {
+        "A": "1.5 mistakenly compares raw counts of exposed cases vs exposed controls (30 / 20 = 1.5), ignoring total group sizes and unexposed cells!\n1.5 قسمت 30 على 20 مباشرةً متجاهلةً أحجام المجموعتين!",
+        "B": "3.0 computes the Relative Risk (incidence-proportion ratio: [30/50] / [20/100] = 0.60 / 0.20 = 3.0) — INVALID in a case-control study!\n3.0 حسبت RR ([30/50] ÷ [20/100]) وهذا غير صحيح في دراسة Case-control التي تتطلب OR!",
+        "C": "4.0 is an arithmetic/table-setup error.\n4.0 خطأ حسابي في ترتيب خانات الجدول.",
+        "E": "2.5 confuses the unexposed control-to-case ratio.\n2.5 خطأ في ترتيب البسط والمقام."
+      },
+      "trap_ar": "فخ الامتحان: لاحظ إن 3.0 هي فخ الـ RR! في أي دراسة حالات وشواهد (Case-control) احسب دايماً OR = (a×d)/(b×c)!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Build the 2x2 table carefully! Cases (total 50): exposed a = 30, unexposed c = 50 - 30 = 20. Controls (total 100): exposed b = 20, unexposed d = 100 - 20 = 80. Odds Ratio (cross-product) = (a x d) / (b x c) = (30 x 80) / (20 x 20) = 2,400 / 400 = 6.0!",
+      "rule_en": "Case-Control Odds Ratio (OR): OR = (a/c) divided by (b/d) = (a x d) / (b x c). REMEMBER: Case-control studies CANNOT compute incidence or true Relative Risk (RR) because you chose the ratio of cases to controls — use OR! (OR approximates RR only when the disease is RARE, <10%!)",
+      "rule_ar": "نسبة الأرجحية (OR) في دراسات الحالات والشواهد: OR = (a × d) ÷ (b × c)! وتذكّر: هذه الدراسات لا تحسب RR ولا معدل الحدوث — والـ OR يقارب RR فقط عندما يكون المرض نادراً (<10%)!",
+      "trap_en": "Exam Trap: Notice 3.0 is the trap RR formula ([30/50] / [20/100])! In a CASE-CONTROL study, ALWAYS compute OR = ad/bc = 6.0!",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O14",
@@ -10859,17 +11296,22 @@
         "E": "Means prevalence is high"
       },
       "ans": "B",
-      "why_ar": "High sensitivity → few false negatives → negative result rules out (SnNout). الحساسية العالية والسالب يستبعد.",
+      "why_ar": "طبّق القاعدة الذهبية: SnNout! الفحص ذو الحساسية العالية جداً (98%) يعطي عدداً ضئيلاً جداً من النتائج السلبية الكاذبة — لذا النتيجة السلبية تستبعد المرض بثقة عالية! (والعكس SpPin: النوعية العالية عند النتيجة الإيجابية تثبت المرض!)",
       "wrong": {
-        "A": "a negative cannot confirm",
-        "C": "it is valuable",
-        "D": "specificity is only 70%",
-        "E": "unrelated."
+        "A": "Confirming (ruling IN) requires high SPECIFICITY and a POSITIVE result (SpPin), not a negative sensitive test.\nإثبات المرض يحتاج نوعية عالية ونتيجة إيجابية (SpPin).",
+        "C": "A negative result on a 98%-sensitive test is clinically very valuable for excluding disease.\nالنتيجة السلبية لفحص حساسيته 98% ذات قيمة تشخيصية عالية جداً للاستبعاد.",
+        "D": "A sensitivity of 98% does not prove high specificity (here specificity is only modest at 70%).\nالحساسية العالية لا تعني نوعية عالية.",
+        "E": "Sensitivity and specificity are intrinsic properties of the test and do not indicate population prevalence.\nالحساسية والنوعية لا تقيسان معدل انتشار المرض."
       },
-      "trap_ar": "تذكر SNOut وSPIn: اختبار بحساسية عالية (98%) نتيجته السلبية تستبعد المرض (rules OUT)، وليس النوعية.",
+      "trap_ar": "فخ الامتحان: الحساسية العالية = استبعاد (SnNout)، النوعية العالية = إثبات (SpPin)، وانتشار المرض يغيّر PPV وNPV فقط وليس الحساسية/النوعية!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Apply the golden diagnostic mnemonic: SnNout! A test with very HIGH SENSITIVITY (98%) produces very few false negatives — so a NEGATIVE result rules OUT the disease with high confidence! (Conversely, SpPin: high specificity -> positive result rules IN the disease!)",
+      "rule_en": "Diagnostic Test Mnemonics (PEBC Staples!): SnNout (High SENSITIVITY + NEGATIVE result = rules OUT disease; best for SCREENING!) | SpPin (High SPECIFICITY + POSITIVE result = rules IN disease; best for CONFIRMATION!). Note: Sensitivity & Specificity are intrinsic to the test (do NOT change with prevalence); PPV & NPV DO change with prevalence!",
+      "rule_ar": "تذكرة الفحوصات التشخيصية: SnNout (حساسية عالية وسالب = يستبعد المرض، ممتاز للفحص المبدئي Screening!) | SpPin (نوعية عالية وموجب = يؤكد المرض!). الحساسية والنوعية ثابتتان ولا تتغيران بالانتشار، بينما PPV وNPV تتغيران بالانتشار!",
+      "trap_en": "Exam Trap: Lock in: High Sensitivity = Screening (SnNout); High Specificity = Confirmation (SpPin); Prevalence changes PPV/NPV, NOT Sn/Sp!",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O15",
@@ -10883,17 +11325,22 @@
         "E": "Budget impact"
       },
       "ans": "C",
-      "why_ar": "Outcomes in QALYs = cost-utility. سنين معدّلة بالجودة يبقى منفعة.",
+      "why_ar": "التعبير عن النتيجة بوحدة التكلفة لكل سنة حياة معدَّلة بالجودة ($85,000 / QALY) هو التعريف الدقيق لتحليل التكلفة والمنفعة (Cost-Utility Analysis / CUA)! وهو الأسلوب المفضل لدى وكالة الأدوية الكندية (CDA-AMC، سابقاً CADTH).",
       "wrong": {
-        "A": "assumes equal outcomes",
-        "B": "natural units like life-years",
-        "D": "outcomes in dollars",
-        "E": "affordability, not value."
+        "A": "Cost-minimization assumes identical clinical outcomes and simply picks the lowest-cost option.\nتحليل تقليل التكلفة يفترض تساوي النتائج ويختار الأرخص فقط.",
+        "B": "Cost-effectiveness uses natural clinical units (e.g., $/life-year gained, $/stroke prevented), NOT quality-adjusted QALYs.\nتحليل الفعالية يستخدم وحدات طبيعية، بينما QALY تخص Cost-utility!",
+        "D": "Cost-benefit converts ALL clinical outcomes into monetary dollars (e.g., $ benefit per $ spent).\nتحليل التكلفة-الفائدة (CBA) يحوّل حتى النتائج الصحية إلى دولارات!",
+        "E": "Budget impact analysis estimates total short-term financial impact on a drug plan's annual budget, not $/QALY.\nتحليل أثر الميزانية يقيس التكلفة الإجمالية السنوية على الخطة وليس $/QALY."
       },
-      "trap_ar": "التكلفة لكل QALY هي Cost-Utility Analysis (CUA)؛ أما التكلفة لكل سنة حياة/حدث سريري فهي CEA.",
+      "trap_ar": "فخ الامتحان: شفت QALY ← CUA! شفت دولار مقابل دولار ← CBA! شفت وحدة طبية طبيعية ← CEA! شفت نفس الفعالية ← CMA!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Reporting incremental cost per QALY gained (Quality-Adjusted Life Year — e.g., $85,000/QALY) is the defining feature of a Cost-UTILITY Analysis (CUA)! It is the preferred pharmacoeconomic method used by Canada's Drug Agency (CDA-AMC, formerly CADTH).",
+      "rule_en": "4 Pharmacoeconomic Analyses (PEBC Must-Know!): CMA (Cost-Minimization: equal outcomes -> cheapest drug wins!) | CEA (Cost-Effectiveness: natural clinical units like mmHg, life-years gained, strokes prevented) | CUA (Cost-Utility: QALYs or DALYs!) | CBA (Cost-Benefit: BOTH costs & outcomes in DOLLARS — net benefit / BCR!). (Plus BIA = Budget Impact Analysis: payer affordability!)",
+      "rule_ar": "تحليلات اقتصاديات الدواء الأربعة: CMA (تقليل التكلفة عند تساوي الفعالية) | CEA (الفعالية بوحدات طبيعية كـ mmHg أو سنوات حياة) | CUA (المنفعة بـ QALY!) | CBA (المنافع والنتائج الاتنين بالدولار!) | BIA (أثر الميزانية على الدافع).",
+      "trap_en": "Exam Trap: See 'QALY' -> CUA (Cost-Utility)! See 'both in dollars' -> CBA (Cost-Benefit)! See 'strokes prevented / mmHg' -> CEA! See 'identical efficacy' -> CMA!",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O16",
@@ -10907,17 +11354,22 @@
         "E": "INESSS"
       },
       "ans": "D",
-      "why_ar": "pCPA negotiates jointly for federal, provincial and territorial public plans. التحالف هو اللي بيتفاوض.",
+      "why_ar": "في مسار تسعير وتمويل الأدوية العامة في كندا، التحالف الصيدلاني الكندي الشامل (pCPA) هو الجهة التي تفاوض شركات الأدوية على السعر نيابة عن خطط التأمين الحكومية الفيدرالية والإقليمية — بعد صدور توصية التقييم من CDA-AMC (سابقاً CADTH) أو INESSS!",
       "wrong": {
-        "A": "approval",
-        "B": "value review",
-        "C": "excessive-price control",
-        "E": "Quebec reviews."
+        "A": "Health Canada evaluates safety, efficacy, and quality for market approval — it does NOT negotiate drug prices.\nHealth Canada تقرّ السلامة والفعالية فقط ولا تفاوض الأسعار.",
+        "B": "Canada's Drug Agency (CDA-AMC, formerly CADTH) conducts HTA reviews and makes formulary reimbursement RECOMMENDATIONS — pCPA conducts the price negotiation!\nCDA-AMC تقدّم التوصية الاقتصادية والسريرية، لكن pCPA هي التي تفاوض السعر!",
+        "C": "PMPRB regulates excessive ceiling prices of PATENTED medicines; it does not negotiate rebates for public drug plans.\nPMPRB تراقب السقف السعري للأدوية المحمية ببراءة ولا تفاوض نيابة عن الخطط العامة.",
+        "E": "INESSS performs health technology assessment and reimbursement advice specifically for QUEBEC (not pan-Canadian negotiation).\nINESSS جهة تقييم التكنولوجيا الصحية الخاصة بمقاطعة كيبيك فقط."
       },
-      "trap_ar": "المفاوضة على أسعار الأدوية للخطط العامة الكندية تتم عبر pCPA (pan-Canadian Pharmaceutical Alliance) — وليس CDA-AMC (تقييم) ولا PMPRB (سقف السعر).",
+      "trap_ar": "فخ الامتحان: لا تخلط التلاتة: CDA-AMC = توصي، pCPA = تفاوض السعر، PMPRB = تراقب الأسعار المبالغ فيها للمحمية ببراءة!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "In Canada's public drug-reimbursement pipeline, the pan-Canadian Pharmaceutical Alliance (pCPA) conducts joint confidential PRICE NEGOTIATIONS on behalf of federal, provincial, and territorial public drug plans — AFTER CDA-AMC (formerly CADTH) or INESSS issues an HTA reimbursement recommendation!",
+      "rule_en": "Canadian Drug Pipeline (Strict Order!): 1) Health Canada (safety/efficacy/quality -> NOC + DIN) | 2) PMPRB (sets non-excessive price ceiling for PATENTED drugs) | 3) CDA-AMC (formerly CADTH) / INESSS (QC) (HTA clinical & cost-effectiveness recommendation!) | 4) pCPA (negotiates actual public-plan price/rebate!) | 5) Each province/territory (decides final formulary listing!).",
+      "rule_ar": "مسار الدواء في كندا بالترتيب: (1) Health Canada (الأمان والفعالية: NOC وDIN) ← (2) PMPRB (مراقبة عدم المبالغة في أسعار المحمية ببراءة) ← (3) CDA-AMC وINESSS في كيبيك (تقييم الجدوى وتوصية التعويض) ← (4) pCPA (التفاوض على السعر للخطط العامة) ← (5) كل مقاطعة (قرار الإدراج النهائي!).",
+      "trap_en": "Exam Trap: Lock in the 3-letter trio: CDA-AMC = recommends (HTA); pCPA = negotiates price; PMPRB = polices excessive patented prices!",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O17",
@@ -10931,17 +11383,22 @@
         "E": "Notice of Compliance database"
       },
       "ans": "B",
-      "why_ar": "NPN products are listed in the LNHPD. رقم المنتج الطبيعي في قاعدة الطبيعي.",
+      "why_ar": "قاعدة بيانات المنتجات الصحية الطبيعية المرخصة (LNHPD) التابعة لـ Health Canada هي المصدر الرسمي للبحث والتحقق من ترخيص أي منتج طبيعي يحمل رقم NPN (أو DIN-HM) المكون من 8 أرقام ومعرفة مكوناته وتحذيراته وادعاءاته المعتمدة!",
       "wrong": {
-        "A": "DIN drugs",
-        "C": "adverse reactions",
-        "D": "devices",
-        "E": "drug authorizations."
+        "A": "The Drug Product Database (DPD) covers pharmaceutical drugs and biologics with a DIN, NOT NPN natural health products.\nقاعدة DPD خاصة بالأدوية التي تحمل DIN وليست للمنتجات الطبيعية NPN.",
+        "C": "Canada Vigilance is for suspected adverse drug reaction reports, not product licence verification.\nCanada Vigilance لرصد الأعراض الجانبية المشتبهة وليس للتحقق من الترخيص.",
+        "D": "MDALL lists licensed medical devices (Classes II–IV), not herbal sleep supplements.\nMDALL خاصة بالأجهزة الطبية فقط.",
+        "E": "The Notice of Compliance (NOC) database tracks drug approval notices (NDS/ANDS), not NPN natural health products.\nقاعدة NOC لقرارات اعتماد الأدوية وليس المنتجات الطبيعية."
       },
-      "trap_ar": "للتحقق من منتج طبيعي يحمل NPN (8 أرقام)، نرجع لقاعدة Health Canada المسماة LNHPD (وليس DPD المخصص للأدوية ذات DIN!).",
+      "trap_ar": "فخ الامتحان: ثبّت التلاتة: DIN ← DPD | NPN/DIN-HM ← LNHPD | جهاز طبي ← MDALL!",
       "source": "PEBC 2026 Original QB (NC-07, Dec 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines)."
+      "auditNote": "Added from Drive QB – NC-07 (Dec 2026 original PEBC-style Canadian MCQ; verified vs current federal law/guidelines).",
+      "why_en": "Health Canada's Licensed Natural Health Products Database (LNHPD) is the official searchable database to verify an 8-digit NPN (or DIN-HM) natural health product licence, authorized claims, ingredients, and warnings!",
+      "rule_en": "Health Canada Official Lookup Databases: DPD (Drug Product Database -> DIN drugs & biologics, Product Monographs!) | LNHPD (NPN & DIN-HM natural/homeopathic products!) | MDALL (Medical Devices Active Licence Listing!) | NOC Database (approval dates & NOC/c!) | Canada Vigilance (ADR reports!).",
+      "rule_ar": "قواعد بيانات Health Canada الرسمية: DPD (الأدوية ذات DIN ونشراتها) | LNHPD (المنتجات الطبيعية NPN وDIN-HM) | MDALL (الأجهزة الطبية) | NOC (تواريخ الاعتماد) | Canada Vigilance (تقارير الأعراض الجانبية).",
+      "trap_en": "Exam Trap: Memorize the 3-way Health Canada database match: DIN -> DPD | NPN/DIN-HM -> LNHPD | Device -> MDALL!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-001",
@@ -13571,17 +14028,22 @@
         "E": "“Why did your doctor give you this?”"
       },
       "ans": "A",
-      "why_ar": "An open prime question finds what the patient already knows. سؤال مفتوح يبدأ من معلومة المريض.",
+      "why_ar": "في الوصفة الجديدة، ابدأ بأول سؤال مفتوح من الأسئلة الثلاثة الذهبية (IHS Prime Questions): 'الطبيب قالك الدواء ده لإيه؟' ده بيكشف بلطف المريض فاهم إيه، ويمنع التكرار الممل، ويكشف أي فهم خاطئ من أول ثانية!",
       "wrong": {
-        "B": "closed",
-        "C": "leading",
-        "D": "closed and too late",
-        "E": "'why' can sound like blame."
+        "B": "'Do you know what this is for?' is a CLOSED yes/no question that invites a guarded 'yes' even when the patient is confused!\nسؤال مغلق إجابته نعم/لا وقد يدفع المريض يقول 'أيوه' وهو مش فاهم.",
+        "C": "A leading tag question ('...right?') pressures the patient to agree without revealing knowledge gaps.\nسؤال إيحائي يضغط على المريض ليوافق دون كشف ما يجهله.",
+        "D": "'Any questions?' is a weak closed closer that rarely surfaces confusion — use teach-back instead!\n'عندك أي أسئلة؟' سؤال مغلق ضعيف لا يكشف سوء الفهم.",
+        "E": "'Why did your doctor give you this?' sounds blunt or interrogative compared with the collaborative prime question.\n'ليه الطبيب ادّاك ده؟' صياغة حادة وقد تبدو كتحقيق."
       },
-      "trap_ar": "closed question",
+      "trap_ar": "فخ الامتحان: السؤال المفتوح 'الدكتور قالك إيه...' دايماً أفضل من نعم/لا ومن 'عندك أسئلة؟'!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "For a NEW prescription, start with the classic Indian Health Service (IHS) open-ended prime question: 'What did your doctor tell you this medication is for?' It warmly uncovers what the patient already knows, prevents repetitive lecturing, catches misunderstandings immediately, and invites dialogue!",
+      "rule_en": "3 IHS Prime Questions (New Rx): (1) 'What did your doctor tell you this medication is for?' | (2) 'How did your doctor tell you to take it?' | (3) 'What did your doctor tell you to expect?' Finish with TEACH-BACK ('Just to make sure I explained clearly, can you tell me in your own words how you will take this?'), NOT 'Any questions?'!",
+      "rule_ar": "الأسئلة الثلاثة المفتوحة للوصفة الجديدة: (1) الدكتور قالك الدواء ده لإيه؟ (2) قالك تاخده إزاي؟ (3) قالك تتوقع إيه؟ واختم بالتحقق (Teach-back) بدل سؤال 'عندك أسئلة؟'!",
+      "trap_en": "Exam Trap: Open prime question ('What did your doctor tell you...') ALWAYS beats yes/no ('Do you know...'), leading ('...right?'), and 'Any questions?'!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O02",
@@ -13595,15 +14057,22 @@
         "E": "“What have you heard about this medicine?”"
       },
       "ans": "C",
-      "why_ar": "Promising that nothing will happen dismisses the concern and may be untrue. وعد كداب بيقفل الكلام.",
+      "why_ar": "جملة 'ما تقلقش، مفيش حاجة وحشة هتحصل' هي مثال كلاسيكي للطمأنة الكاذبة (False reassurance) — بتعطي وعداً مستحيلاً، وتقلل من مشاعر قلق المريض، وتقفل الحوار، وتهدم الثقة لو ظهر أي عرض جانبي!",
       "wrong": {
-        "A": "reflection; B and E – open exploration",
-        "D": "normalizing, acceptable."
+        "A": "'It sounds like you are worried about the needle' is strong reflective empathy naming the emotion.\nهذا تعاطف انعكاسي ممتاز يصف شعور المريض بدقة.",
+        "B": "'Tell me more about what concerns you' is an open exploratory prompt inviting deeper dialogue.\nدعوة مفتوحة ممتازة لفهم مخاوف المريض.",
+        "D": "'Many people feel nervous the first time' normalizes the feeling gently without making a false guarantee.\nتطبيع لطيف للشعور بدون وعود كاذبة.",
+        "E": "'What have you heard about this medicine?' explores prior beliefs/fears collaboratively.\nسؤال مفتوح يستكشف مخاوف المريض ومعلوماته السابقة."
       },
-      "trap_ar": "kind-sounding phrase",
+      "trap_ar": "فخ الامتحان: ارفض فوراً أي عبارة توعد المريض إن 'مفيش حاجة وحشة هتحصل' أو 'ما تقلقش آمن 100%'!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "'Don't worry, nothing bad will happen' is classic FALSE REASSURANCE — it makes an impossible guarantee, brushes off the patient's legitimate anxiety, shuts down conversation, and destroys trust if an adverse effect does occur!",
+      "rule_en": "Empathy vs False Reassurance: EMPATHY validates emotion & invites dialogue ('It sounds like you're worried...', 'Tell me more...'). FALSE REASSURANCE dismisses worry with unrealistic promises ('Everything will be fine', 'Nothing bad will happen', 'You won't feel a thing').",
+      "rule_ar": "التعاطف vs الطمأنة الكاذبة: التعاطف يعترف بالمشاعر ويفتح الحوار ('يبدو إنك قلقان، احكيلي أكتر'). الطمأنة الكاذبة تعطي وعوداً غير واقعية ('مفيش حاجة وحشة هتحصل' أو 'كل شيء هيبقى تمام').",
+      "trap_en": "Exam Trap: Reject ANY option promising 'nothing bad will happen' or 'don't worry, it's totally safe' — zero guarantees in honest evidence-based counselling!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O03",
@@ -13617,17 +14086,22 @@
         "E": "Counsel by telephone later"
       },
       "ans": "B",
-      "why_ar": "Professional interpreter (including video); English may be her second language, so writing is only a backup. مترجم إشارة محترف أو الكتابة.",
+      "why_ar": "لمريضة صماء تستخدم لغة الإشارة الأمريكية (ASL)، المعيار الذهبي هو توفير مترجم لغة إشارة محترف (حضورياً أو عبر الفيديو VRI)! لاحظ إن لغة الإشارة لها قواعد مختلفة عن الإنجليزية، لذلك الكتابة وسيلة مساعدة فقط — وممنوع الاعتماد على صديقة أو قريب (خرق خصوصية وخطأ ترجمة!).",
       "wrong": {
-        "A": "volume does not help",
-        "C": "non-professional",
-        "D": "leaflet alone",
-        "E": "phone does not fit."
+        "A": "Speaking louder and slower does NOT help a Deaf patient hear — it is ineffective and condescending.\nرفع الصوت لا يساعد المريضة الصماء وهو سلوك غير لائق.",
+        "C": "Using a friend breaches confidentiality, risks inaccurate medical translation, and violates equity standards.\nالاستعانة بصديقة تنتهك السرية وتعرّض الدقة الطبية للخطر.",
+        "D": "Handing a leaflet alone fails to verify understanding, provide counselling, or accommodate ASL language barriers.\nالاكتفاء بالنشرة المكتوبة لا يحقق الاستشارة ولا التحقق من الفهم.",
+        "E": "Calling a Deaf patient by standard voice telephone later is obviously inaccessible and absurd.\nالاتصال الهاتفي الصوتي غير متاح لمريضة صماء!"
       },
-      "trap_ar": "speak louder",
+      "trap_ar": "فخ الامتحان: لا تختار 'خلّي صديقتها أو قريبها يترجم'! اختر دايماً مترجماً محترفاً (حضورياً أو فيديو)!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "For a Deaf patient who uses American Sign Language (ASL), the GOLD STANDARD communication accommodation is offering a PROFESSIONAL sign-language interpreter (in-person or Video Remote Interpreting / VRI)! Remember: ASL has its own grammar distinct from English, so written notes are only a backup/supplement — and NEVER rely on a friend/family member (privacy, accuracy, bias risks!).",
+      "rule_en": "Deaf / Limited-English Proficiency (LEP) Accessibility (Canada): Offer a PROFESSIONAL qualified interpreter (in-person or video/phone). NEVER use family/friends/children except in an immediate life-threatening emergency! Written English is a backup/supplement (not primary for many ASL users).",
+      "rule_ar": "التواصل مع الصم أو غير الناطقين بالإنجليزية في كندا: وفّر مترجماً محترفاً (حضورياً أو فيديو/هاتف). لا تعتمد على الأهل أو الأصدقاء أو الأطفال إلا في طارئ مهدد للحياة! الكتابة وسيلة احتياطية مساعدة فقط.",
+      "trap_en": "Exam Trap: Don't pick 'ask a family member/friend to interpret' (classic PEBC equity/privacy trap!) — ALWAYS choose a PROFESSIONAL interpreter (in-person or video)!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O04",
@@ -13641,12 +14115,22 @@
         "E": "Use blister packs with small print"
       },
       "ans": "A",
-      "why_ar": "Vision adaptations make the information usable by the patient himself. خط كبير وعلامات باللمس وملصقات بتتكلم.",
-      "wrong": {},
-      "trap_ar": "involve family only",
+      "why_ar": "المريض ضعيف البصر جداً (بسبب الجلوكوما) من حقه يدير أدويته باستقلالية وأمان! توفير ملصقات بخط كبير وتباين عالٍ، مع علامات باللمس أو ملصقات ناطقة، وقراءة التعليمات الأساسية بصوت واضح هو الحل الأمثل!",
+      "wrong": {
+        "B": "A detailed leaflet in standard tiny print is completely unusable for someone with very poor vision.\nنشرة بخط صغير عادي غير قابلة للقراءة لمريض ضعيف البصر.",
+        "C": "Requiring a chaperone each visit strips away independence and fails accessibility duty.\nإلزامه بإحضار مرافق كل مرة يسلب استقلاليته.",
+        "D": "Counselling only his wife excludes a capable patient from his own health care and risks privacy violation without consent.\nاستشارة الزوجة فقط تستبعد المريض القادر من رعايته الصحية.",
+        "E": "Small-print blister packs worsen confusion unless specifically adapted with large-print/tactile cues.\nأشرطة البليستر ذات الخط الصغير تزيد صعوبة التمييز."
+      },
+      "trap_ar": "فخ الامتحان: ادعم استقلالية المريض القادر بوسائل مساعدة بدل تحويل الاستشارة لزوجته أو مرافقه!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "Patients with severe low vision (e.g., advanced glaucoma) deserve INDEPENDENT, dignified medication management! Providing large-print high-contrast labels, tactile markers (e.g., rubber bands/raised dots/bump stickers) or talking/audio labels, AND reading key instructions aloud directly empowers safe self-administration!",
+      "rule_en": "Low-Vision Medication Accommodations: Large-print / high-contrast labels | Tactile markers (rubber bands, notch caps, Braille/raised dots) | Audio/talking labels (QR/voice devices) | Verbal reading + teach-back! Also keep bottle shapes/storage consistent — NEVER tell them 'just bring someone every time'!",
+      "rule_ar": "تسهيلات ضعف البصر في الصيدلية: ملصقات بخط كبير عالي التباين، علامات بارزة باللمس (أو برايل/أربطة مطاطية للتمييز)، ملصقات ناطقة، وقراءة التعليمات بصوت واضح مع التحقق!",
+      "trap_en": "Exam Trap: Always preserve a capable patient's INDEPENDENCE using assistive adaptations rather than offloading counselling onto a spouse!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O05",
@@ -13660,14 +14144,22 @@
         "E": "Patients with low literacy usually tell the pharmacist"
       },
       "ans": "C",
-      "why_ar": "Universal precautions: low health literacy is common and hidden, so use plain language with everyone. بسّط للكل.",
+      "why_ar": "مبدأ 'الاحتياطات الشاملة للثقافة الصحية' (Universal precautions) يعني أن ضعف الثقافة الصحية شائع ومخفي بين جميع الأعمار ومستويات التعليم، ونادراً ما يصرّح المريض به بسبب الخجل! لذلك يجب استخدام لغة بسيطة وواضحة ومباشرة (Plain language) مع جميع المرضى!",
       "wrong": {
-        "D": "written alone is not enough."
+        "A": "Even highly educated professionals can have low health literacy when stressed, ill, or facing unfamiliar medical jargon!\nحتى المتعلمين بدرجة عالية قد يواجهون صعوبة في الفهم الطبي وقت المرض والتوتر!",
+        "B": "Low health literacy affects all age groups, not solely older adults.\nضعف الثقافة الصحية يحدث في كل الأعمار وليس كبار السن فقط.",
+        "D": "Written leaflets alone do not solve low health literacy — verbal plain-language dialogue + teach-back are essential.\nالأوراق المكتوبة وحدها لا تحل المشكلة دون شرح لفظي بسيط وTeach-back.",
+        "E": "Most patients feel embarrassed and do NOT volunteer that they struggle to read or understand prescriptions.\nأغلب المرضى يشعرون بالحرج ولا يبادرون بالاعتراف بعدم الفهم."
       },
-      "trap_ar": "you can tell by looking",
+      "trap_ar": "فخ الامتحان: اللغة البسيطة للكل دائماً — حتى لو المريض مهندس أو محامي!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "Health literacy 'universal precautions' means low health literacy is widespread across ALL ages, backgrounds, and education levels — and patients rarely announce it due to shame/stigma! Therefore, use PLAIN LANGUAGE, short chunks, visual aids, and teach-back with EVERY patient!",
+      "rule_en": "Health Literacy Universal Precautions: (1) Assume ANY patient may struggle (cannot guess from age/education/job!). (2) Use plain, jargon-free language ('high blood pressure', not 'hypertension'). (3) Limit to 2–3 key points per chunk + visuals. (4) Confirm with TEACH-BACK!",
+      "rule_ar": "قواعد الثقافة الصحية الشاملة: لا تحكم من التعليم أو العمر! استخدم لغة بسيطة خالية من المصطلحات الطبية المعقدة، قسّم المعلومة لنقطتين أو ثلاث، واستخدم صوراً وTeach-back مع الجميع!",
+      "trap_en": "Exam Trap: 'Universal precautions' = plain language + teach-back for ALL patients — NEVER assume a lawyer or engineer understands medical jargon!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O06",
@@ -13681,14 +14173,22 @@
         "E": "Tell the son you cannot discuss her care and suggest he speak with his mother"
       },
       "ans": "E",
-      "why_ar": "A capable patient controls disclosure; even general information would confirm her treatment. هي القادرة صاحبة القرار، وحتى العام بيكشف.",
+      "why_ar": "سيدة بالغة قادرة (80 سنة) تملك السيطرة الكاملة على سرية معلوماتها الصحية — حتى تجاه ابنها! انتبه للفخ الخفي في الخيار C: مجرد إعطاء 'معلومات عامة عن الليتروزول' يؤكد للابن إنها بتاخد دواء سرطان ثدي! اعتذر بلطف عن مناقشة رعايتها وانصحه يتحدث مع والدته مباشرة!",
       "wrong": {
-        "D": "a POA for property/personal care does not override a capable patient's wishes."
+        "A": "Being a family member never grants automatic access to a capable adult's health records.\nصلة القرابة لا تمنح أبداً حق الاطلاع على ملف بالغ قادر.",
+        "B": "Revealing her breast cancer diagnosis explicitly violates her stated refusal and privacy law.\nإفشاء تشخيص السرطان رغم رفضها الصريح خرق خطير للسرية والخصوصية.",
+        "C": "Subtle breach trap! Offering 'general info about letrozole' implicitly confirms she takes letrozole and signals breast cancer!\nفخ دقيق: إعطاء معلومات عامة عن ليتروزول يؤكد ضمناً إنها تستخدمه لسرطان الثدي!",
+        "D": "A Power of Attorney (POA) for personal care takes effect ONLY when the patient becomes INCAPABLE — this woman is capable!\nالتوكيل الصحي لا يسري إلا عند فقدان الأهلية — وهذه السيدة قادرة!"
       },
-      "trap_ar": "general information",
+      "trap_ar": "فخ الامتحان: لا تقع في فخ 'معلومات عامة عن الدواء' أو 'اطلب توكيلاً' طالما السؤال قال بوضوح إنها قادرة (Capable)!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "A capable 80-year-old woman holds FULL legal control over her personal health information — even from her own son! Notice the subtle PEBC trap in option C: even giving 'general information about letrozole' confirms she IS taking letrozole (indirectly disclosing her breast cancer!). Politely decline to discuss her care and suggest he speak directly with his mother!",
+      "rule_en": "Third-Party Family Calls (Capable Adult): NEVER confirm or deny whether a person is a patient, what drug they take, or give 'general info' about a drug they asked about — unless explicit patient consent or active activated Power of Attorney (POA) for personal care (when patient is INCAPABLE!). Age 80 != incapable!",
+      "rule_ar": "مكالمات الأهل عن مريض بالغ قادر: ممنوع تأكيد أو نفي وجود الدواء أو إعطاء 'معلومات عامة' عنه بدون موافقة المريض! (التوكيل الصحي لا يعمل إلا لو المريض فاقد للأهلية!). عمر 80 سنة لا يعني فقدان الأهلية!",
+      "trap_en": "Exam Trap: Don't fall for 'general drug info' OR 'ask for POA' when the stem clearly says the patient is CAPABLE — both fail privacy law!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O07",
@@ -13702,17 +14202,22 @@
         "E": "“Call your doctor; I can't help with that.”"
       },
       "ans": "A",
-      "why_ar": "Acknowledge, give accurate expectations and a management tip, and explore her concern. معلومة صحيحة وحل عملي وسؤال عن قلقها.",
+      "why_ar": "الغثيان المبكر المؤقت هو السبب الأول لإيقاف مرضى الـ SSRI الدواء في الأسبوع الأول! أفضل رد يجمع كل المهارات: (1) تفهّم شكواها، (2) طمأنة واقعية (الغثيان يتحسن غالباً خلال أسبوع إلى أسبوعين)، (3) حل عملي (أخذه مع الأكل)، (4) سؤال مفتوح لاستكشاف قلقها!",
       "wrong": {
-        "B": "lecturing",
-        "C": "premature",
-        "D": "dismissive and wrong",
-        "E": "avoids the pharmacist's role."
+        "B": "Scolding ('You should never stop on your own') creates shame and defensiveness instead of solving the barrier.\nاللوم والتوبيخ يغلق باب التواصل ويدفع المريضة لعدم العودة.",
+        "C": "Pharmacists cannot unilaterally switch someone to a different antidepressant without prescriber authorization/assessment.\nلا يحق للصيدلي تغيير مضاد الاكتئاب لآخر من تلقاء نفسه بدون الطبيب.",
+        "D": "Dismissing nausea as 'not real' is factually WRONG and deeply alienates the patient.\nإنكار الغثيان خطأ علمي فادح ويفقد ثقة المريضة.",
+        "E": "Punting immediately ('can't help') abdicates the pharmacist's core drug-therapy management role!\nالتنصل من المساعدة يتخلى عن دور الصيدلي الأساسي!"
       },
-      "trap_ar": "lecture",
+      "trap_ar": "فخ الامتحان: الوصفة الرابحة في أسئلة التواصل = تعاطف زائد معلومة دقيقة زائد حل عملي زائد سؤال مفتوح!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "Early transient GI nausea is the #1 reason patients stop SSRIs in week 1! The BEST patient-centered response: (1) VALIDATE/acknowledge her experience, (2) give accurate expectations (nausea usually improves within 1–2 weeks!), (3) share a practical tip (take with food!), and (4) explore her concern openly ('What worried you most?') — collaboratively planning next steps with her prescriber!",
+      "rule_en": "Managing Early Transient Side Effects (e.g., SSRI nausea): Acknowledge -> Educate (expected timeline 1–2 wk) -> Practical mitigation (take w/ food) -> Explore concerns -> Shared plan / prescriber loop! (Note: SSRI full antidepressant response takes 4–6 weeks; never abruptly stop long-term SSRIs due to discontinuation syndrome!)",
+      "rule_ar": "التعامل مع الأعراض الجانبية المبكرة (زي غثيان SSRI): تفهّم ← اشرح المدة المتوقعة (1–2 أسبوع) ← حل عملي (مع الأكل) ← استكشف القلق ← خطة مشتركة مع المريض والطبيب!",
+      "trap_en": "Exam Trap: Winning PEBC counselling recipe = Empathy + Evidence + Practical Tip + Open Question!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O08",
@@ -13726,15 +14231,22 @@
         "E": "“Smoking at parties is fine as long as you don't buy cigarettes.”"
       },
       "ans": "D",
-      "why_ar": "A slip/relapse is a learning step: affirm progress, identify triggers, re-plan. زلة: نتعلم منها ونخطط ونشجعه.",
+      "why_ar": "تدخين سيجارتين بعد 4 شهور من الإقلاع يُسمى 'زلة' (Slip / Lapse) وليس فشلاً أو عودة للصفر! أثنِ على إنجاز الـ 4 شهور الرائع، حدّد المحفّز (حفلة/مناسبة اجتماعية)، وخطط معه للتعامل مع الموقف القادم!",
       "wrong": {
-        "C": "unjustified",
-        "E": "unsafe advice."
+        "A": "Telling him he is 'back to the start' erases 4 months of progress and crushes self-efficacy!\nقول 'رجعت للصفر' يحطم ثقته بنفسه ويهدر إنجاز 4 شهور!",
+        "B": "Questioning his readiness after 4 months smoke-free is discouraging and inaccurate.\nالتشكيك في استعداده بعد 4 شهور أمر محبط وغير صحيح.",
+        "C": "Doubling the nicotine patch dose for a 2-cigarette slip risks nicotine toxicity without clinical justification!\nمضاعفة لصقة النيكوتين بسبب سيجارتين يعرّضه لسمية النيكوتين بلا مبرر!",
+        "E": "Saying party smoking is 'fine' normalizes continued tobacco harm and undermines quit success.\nتشجيعه على التدخين في الحفلات يضر بصحته ويعيد الإدمان!"
       },
-      "trap_ar": "failure framing",
+      "trap_ar": "فخ الامتحان: امدح التقدم، حلل المحفّز، وخطط للمرة الجاية = روح المقابلة التحفيزية!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "In smoking cessation and motivational interviewing, smoking 2 cigarettes after 4 months smoke-free is a SLIP (lapse), NOT a total failure! Affirm the huge 4-month achievement, identify the trigger (party/social/alcohol), and collaboratively build a coping plan for next time!",
+      "rule_en": "Slip vs Relapse (Motivational Interviewing / Smoking Cessation): Most quitters need multiple attempts! Normalize a slip as learning data, affirm progress (4 months!), pinpoint triggers (alcohol, stress, party), adjust coping strategies/NRT PRN gum/lozenge if appropriate, and reinforce commitment!",
+      "rule_ar": "الزلة (Slip) مقابل الانتكاس (Relapse): الزلة خطوة تعلم طبيعية وليست فشلاً! امدح الإنجاز السابق (4 شهور!)، حدّد المحفّز (الحفلة)، وضَع خطة بديلة للمرة القادمة!",
+      "trap_en": "Exam Trap: Affirmation + trigger analysis + next-time plan = Motivational Interviewing gold! NEVER shame a slip or blindly double NRT patch dose!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O09",
@@ -13748,17 +14260,22 @@
         "E": "“Do you take your medicine?”"
       },
       "ans": "A",
-      "why_ar": "A normalizing, open, time-framed question reduces shame and gets honest answers. سؤال من غير لوم ومحدد بمدة.",
+      "why_ar": "للحصول على إجابة صادقة عن الالتزام بالدواء بدون إحراج المريض أو إعطائه إجابة دفاعية، استخدم سؤالاً طبيعياً بلا لوم، مفتوحاً، ومحدداً بإطار زمني: 'كثير من الناس يجدون صعوبة في أخذ الدواء يومياً. في الأسبوع الماضي، كام جرعة تقريباً فاتتك؟'",
       "wrong": {
-        "C": "leading",
-        "B": "blaming 'why'",
-        "D": "confrontational",
-        "E": "closed."
+        "B": "'Why are you missing doses?' sounds accusatory/judgmental and puts the patient on the defensive.\n'ليه بتفوّت الجرعات؟' سؤال اتهامي يدفع المريض للدفاع أو الكذب.",
+        "C": "'You take all your pills, right?' is a leading closed question strongly pressuring a false 'yes'.\nسؤال إيحائي يضغط على المريض ليقول 'نعم' حتى لو مش ملتزم.",
+        "D": "Confronting the patient with refill gaps harshly creates shame and destroys rapport (mention gaps gently AFTER opening neutrally!).\nمواجهته بسجل الصرف بلهجة حادة تسبب خجلاً وتدمر العلاقة.",
+        "E": "'Do you take your medicine?' is a vague closed yes/no question that massively overestimates true adherence.\nسؤال عام مغلق نعم/لا يخفي عدم الالتزام تماماً."
       },
-      "trap_ar": "closed yes/no",
+      "trap_ar": "فخ الامتحان: الثلاثي الذهبي للسؤال عن الالتزام: تطبيع زائد مدة محددة (الأسبوع الماضي) زائد 'كام جرعة فاتتك؟'!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "To get an HONEST adherence estimate without triggering guilt or defensive 'yes' answers, use a NORMALIZING, NON-JUDGMENTAL, OPEN, TIME-FRAMED question: 'Many people find it hard to take medicines every day. In the past week, how many doses have you missed?'",
+      "rule_en": "Asking About Adherence (PEBC Best Practice): Combine 3 magic elements: (1) Normalization ('Many people find it hard...'), (2) Open assumption (asks 'HOW MANY' missed, not 'did you miss?'), (3) Short specific time frame ('in the past 7 days / past week')! Avoid 'Why...' (accusatory!) and 'You take them all, right?' (leading!).",
+      "rule_ar": "صياغة السؤال الذهبي عن الالتزام: (1) تطبيع ('كثير من الناس...') + (2) افتراض لطيف مفتوح ('كام جرعة فاتتك؟') + (3) مدة زمنية قصيرة محددة ('الأسبوع اللي فات')! وتجنّب 'ليه بتفوّت؟' و'بتاخدهم كلهم صح؟'",
+      "trap_en": "Exam Trap: Lock in the winning trio: NORMALIZE + SPECIFIC TIME FRAME ('past week') + 'HOW MANY doses missed?'!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O10",
@@ -13772,17 +14289,22 @@
         "E": "“We cannot discuss errors until the investigation is over.”"
       },
       "ans": "C",
-      "why_ar": "Facts, apology, current actions and next steps – no speculation, no blame, no names. حقيقة، آسف، بنعمل إيه، والجاي.",
+      "why_ar": "طبقاً لإرشادات الإفصاح الكندية (CPSI / Healthcare Excellence Canada)، الإفصاح الأولي عن خطأ صرف وصل للمريض لازم يكون سريعاً وصادقاً ومتعاطفاً ومبنياً على الحقائق: (1) اعتذار صادق ('أنا آسف')، (2) الحقيقة الواضحة (صُرف تركيز خاطئ)، (3) ما نفعله الآن لحمايتك، (4) الخطوات القادمة — بدون لوم موظف معين أو تخمين أسباب أو تأجيل!",
       "wrong": {
-        "A": "names staff",
-        "B": "speculation",
-        "D": "minimizes",
-        "E": "disclosure must not wait for the analysis."
+        "A": "Blaming or naming an individual technician violates Just Culture, destroys team trust, and fails to reflect shared system accountability.\nإلقاء اللوم على الفني بالاسم يخالف ثقافة العدالة (Just Culture) والمسؤولية الجماعية للنظام.",
+        "B": "Speculating ('probably because we were busy') offers unverified excuses before system analysis is complete.\nالتخمين ('غالباً عشان كنا مشغولين') يقدّم تبريرات غير مهنية قبل التحقيق.",
+        "D": "Minimizing harm ('nothing would have happened anyway') invalidates the error and destroys patient trust.\nالتقليل من الخطأ يدمر الثقة تماماً.",
+        "E": "Withholding disclosure until an investigation concludes violates ethical transparency and patient safety guidelines!\nتأجيل إبلاغ المريض حتى ينتهي التحقيق مخالف لسلامة المريض والأخلاقيات!"
       },
-      "trap_ar": "speculation",
+      "trap_ar": "فخ الامتحان: الاعتذار الصادق محمي بقوانين الاعتذار في معظم المقاطعات الكندية ولا يُعد إقراراً بالتهمة القانونية! اعتذر بصدق واشرح الحقيقة والخطوة التالية فوراً!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "Under Canada's Canadian Disclosure Guidelines (CPSI / Healthcare Excellence Canada) and Just Culture principles, initial disclosure of an error that reached the patient MUST be prompt, transparent, compassionate, and factual: (1) Sincere apology ('I'm sorry'), (2) clear FACTS (wrong strength), (3) immediate clinical actions being taken, and (4) next steps/follow-up — with NO blaming individuals, NO speculating on causes, and NO hiding behind 'investigation'!",
+      "rule_en": "Initial Error Disclosure (Canada — CPSI): DO: apologize sincerely, state known facts plainly, address immediate patient safety/monitoring, explain next steps & promise updates, document & report incident (ISMP Canada!). DO NOT: blame/name a technician, speculate ('probably because we were busy'), minimize harm, or withhold disclosure pending investigation!",
+      "rule_ar": "الإفصاح عن الخطأ الدوائي في كندا: افعل: اعتذر بصدق، اذكر الحقيقة فقط، أمّن سلامة المريض فوراً، اشرح الخطوات القادمة، ووثّق وبلّغ (ISMP Canada!). لا تفعل: لا تلقِ اللوم على فني أو زميل، لا تخمّن أسباباً، لا تقلل من الحدث، ولا تؤجل الإفصاح لحين انتهاء التحقيق!",
+      "trap_en": "Exam Trap: Apology != admission of legal liability in most Canadian provinces (Apology Acts protect sincere apologies!) — ALWAYS apologize sincerely + state facts + immediate care + next steps!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O11",
@@ -13796,14 +14318,22 @@
         "E": "Recommendation"
       },
       "ans": "E",
-      "why_ar": "The proposed change is the Recommendation. التغيير المقترح هو التوصية.",
+      "why_ar": "في أداة التواصل بين الممارسين (SBAR): الموقف S = سبب الاتصال، الخلفية B = التاريخ والحساسيات، التقييم A = التحليل الإكلينيكي، التوصية R = الاقتراح المحدد ('أوصي بالتغيير إلى سيفاليكسين')!",
       "wrong": {
-        "D": "not part of SBAR."
+        "A": "Situation identifies the patient and states the brief reason for calling, not the proposed alternative drug.\nالموقف S يحدد المريض وسبب الاتصال فقط.",
+        "B": "Background provides relevant clinical history, allergies, and recent labs (e.g., eGFR 25 mL/min/1.73 m2).\nالخلفية B تشمل التاريخ الطبي والحساسيات والتحاليل.",
+        "C": "Assessment states the pharmacist's clinical judgment/problem interpretation (e.g., 'nitrofurantoin is unsafe/less effective at eGFR <30').\nالتقييم A هو الرأي الإكلينيكي حول المشكلة.",
+        "D": "'Response' is NOT a letter in SBAR — R stands for Recommendation!\nكلمة Response ليست جزءاً من SBAR؛ الحرف R يعني Recommendation!"
       },
-      "trap_ar": "Response vs Recommendation",
+      "trap_ar": "فخ الامتحان: انتبه للبدائل الوهمية لحرف R زي Response! الصحيح دائماً: Recommendation (التوصية)!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "In SBAR interprofessional communication: S (Situation) = concise problem statement ('calling about Ms. X, nitrofurantoin ordered with eGFR 25'); B (Background) = relevant history/allergies/culture; A (Assessment) = clinical judgment ('nitrofurantoin ineffective/higher AE risk at eGFR <30'); R (Recommendation) = specific proposed action ('I recommend changing to cephalexin')!",
+      "rule_en": "SBAR Framework (Interprofessional Calls): S = Situation (who & why calling) | B = Background (allergies, labs, meds, history) | A = Assessment (what you think is happening) | R = Recommendation (exact clear action you propose!). (Bonus clinical check: cephalexin needs renal check too if severe CKD — eGFR 25 mL/min!)",
+      "rule_ar": "نموذج SBAR: الموقف S (المشكلة الحالية) | الخلفية B (التاريخ والتحاليل والحساسيات) | التقييم A (تحليلك الطبي) | التوصية R (الحل المقترح بوضوح!).",
+      "trap_en": "Exam Trap: Watch fake SBAR letters ('Response' for R!) — lock in Situation, Background, Assessment, Recommendation!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O12",
@@ -13817,17 +14347,22 @@
         "E": "Post a new rule on the staff board"
       },
       "ans": "D",
-      "why_ar": "Private, two-sided conflict resolution focused on solutions. مكان خاص، تسمع الاتنين، وحل متفق عليه.",
+      "why_ar": "الشجار العلني أمام المرضى يضر بسلامة المرضى وخصوصيتهم وثقتهم في الصيدلية! أول خطوة صحيحة للمدير هي تهدئة الموقف فوراً ونقل الطرفين إلى مكان خاص بعيداً عن المرضى، والاستماع بحيادية لكليهما، والاتفاق على حل عملي!",
       "wrong": {
-        "A": "avoidance",
-        "B": "bias",
-        "C": "punitive",
-        "E": "impersonal."
+        "A": "Ignoring loud conflict at the dispensary damages patient trust and elevates dispensing-error distraction risk!\nتجاهل الخلاف العلني يرفع خطر أخطاء الصرف ويفقد ثقة المرضى.",
+        "B": "Siding immediately with the senior staff member is biased and worsens resentment and team dysfunction.\nالانحياز للأقدم غير مهني ويفاقم التوتر.",
+        "C": "Sending both staff home abruptly creates dangerous understaffing and punishes before hearing facts.\nطرد الاثنين للمنزل يعطّل العمل ويخلق نقصاً خطراً دون سماع الحقائق.",
+        "E": "Posting a generic notice avoids addressing the acute live conflict and misses root-cause listening.\nتعليق لائحة لا يحل الخلاف الفوري المشتعل."
       },
-      "trap_ar": "authority",
+      "trap_ar": "فخ الامتحان: أي خلاف موظفين أمام المرضى ← أول خطوة دايماً: مكان خاص، استماع للطرفين، وحل مشترك!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "Public shouting between staff undermines patient safety, confidentiality, and trust! The FIRST action by the manager is to immediately defuse the scene by moving BOTH staff to a PRIVATE area away from patients, listen neutrally to BOTH sides, and collaborate on a practical solution!",
+      "rule_en": "Workplace Conflict Resolution: (1) Immediate patient safety & privacy -> move privately away from counter! (2) Listen actively & neutrally to BOTH parties (no premature sides!). (3) Focus on the ISSUE/process (workload), not personal attacks. (4) Agree on concrete solution + follow up!",
+      "rule_ar": "حل الخلافات المهنية: (1) انقل النقاش فوراً لمكان خاص بعيداً عن المرضى! (2) استمع للطرفين بحياد! (3) ركّز على المشكلة لا الأشخاص! (4) اتفق على حل عملي وتابعه!",
+      "trap_en": "Exam Trap: In ANY staff conflict stem 'in front of patients', Step 1 is ALWAYS: move to a PRIVATE space first, listen to BOTH sides!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O13",
@@ -13841,15 +14376,22 @@
         "E": "Ask his partner for permission"
       },
       "ans": "D",
-      "why_ar": "Information goes to other providers only with consent or legal authority; explain the clinical relevance. بنشارك اللي هو يوافق عليه بس ونشرح السبب.",
+      "why_ar": "تُشارك المعلومات الصحية مع طبيب آخر بموافقة المريض فقط — وبمجرد ما يطلب مريض قادر صراحةً عدم كتابة تشخيص الإيدز لطبيب الأسنان، لازم تحترم رغبته وتشارك فقط ما وافق عليه، مع توضيح أي سبب أمان طبي مهم (مثل التفاعلات الدوائية) إن وجد!",
       "wrong": {
-        "C": "punitive",
-        "E": "not the decision-maker."
+        "A": "Overriding a capable patient's explicit refusal violates privacy legislation (e.g., PHIPA lockbox / PIPEDA).\nتجاهل رفضه الصريح ينتهك قانون الخصوصية وحق المريض.",
+        "B": "Disclosing the restricted diagnosis by telephone instead of writing is STILL an unlawful privacy breach!\nإخبار طبيب الأسنان هاتفياً بدلاً من الكتابة ما زال خرقاً غير قانوني للسرية!",
+        "C": "Refusing to dispense essential HIV therapy (bictegravir/FTC/TAF) harms the patient and is discriminatory/unethical.\nرفض صرف دواء الإيدز الحيوي تصرف تمييزي ويضر بصحة المريض.",
+        "E": "Asking the patient's partner breaches confidentiality a SECOND time!\nسؤال شريكه ينتهك الخصوصية مرة ثانية!"
       },
-      "trap_ar": "relevance overrides consent",
+      "trap_ar": "فخ الامتحان: الكشف بالهاتف يساوي الكشف بالكتابة — الالتفاف على رفض المريض بالتليفون يظل خرقاً للسرية!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "Personal health information is shared with another provider (even within the circle of care) ONLY with implied/explicit consent — once a capable patient EXPRESSLY WITHHOLDS consent to share his HIV diagnosis with his dentist, you MUST RESPECT his lockbox/privacy directive, share only what he authorizes, and politely explain any genuine clinical safety rationale (e.g., drug interactions like ritonavir/cobicistat or oral care — note bictegravir/FTC/TAF has minimal dental interaction except divalent cations!)!",
+      "rule_en": "Circle-of-Care Consent Directive ('Lockbox'): A capable patient may restrict sharing specific diagnoses (especially stigmatized conditions like HIV/mental health) with another provider! Respect the directive, share only consented details, explain any concrete safety/interaction reason neutrally, and document the discussion!",
+      "rule_ar": "تقييد مشاركة المعلومات (Lockbox): للمريض القادر الحق في منع مشاركة تشخيص محدد (كالإيدز أو الأمراض النفسية) مع ممارس آخر! احترم قراره، واشرح أي سبب أمان طبي بوضوح وموضوعية، ووثّق ذلك!",
+      "trap_en": "Exam Trap: Remember 'tel disclosure = written disclosure' — bypassing a patient's privacy refusal via phone is STILL a privacy violation!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O14",
@@ -13863,12 +14405,22 @@
         "E": "Reconcile the list and communicate the change to the patient (with teach-back), the community pharmacy and the family physician"
       },
       "ans": "E",
-      "why_ar": "Medication reconciliation with communication to every part of the circle of care. مطابقة وتوصيل التغيير للكل.",
-      "wrong": {},
-      "trap_ar": "one recipient",
+      "why_ar": "مرحلة الخروج من المستشفى للمنزل هي السبب الأول لأخطاء الوارفارين الخطيرة! أقوى طريقة لمنع الخطأ هي المطابقة الدوائية الكاملة (MedRec) وتبليغ تغيير الجرعة (من 5 مجم إلى 3 مجم) لكل أطراف الرعاية: المريض (مع Teach-back والتنبيه بعدم استخدام عبوة الـ 5 القديمة!)، والصيدلية المجتمعية، وطبيب الأسرة!",
+      "wrong": {
+        "A": "Telling the patient alone risks home confusion if the community pharmacy keeps auto-refilling the old 5 mg Rx!\nإبلاغ المريض وحده قد يترك الصيدلية تصرف الـ 5 مجم القديمة تلقائياً!",
+        "B": "Faxing the community pharmacy alone leaves the patient and family doctor uninformed (patient may keep taking old 5 mg pills at home!).\nإرسال فاكس للصيدلية فقط قد يترك المريض يأخذ العبوة القديمة في البيت!",
+        "C": "Placing the full communication burden on a recovering discharged patient invites dropped details and severe bleeding.\nتحميل المريض وحده مسؤولية إبلاغ الجميع يعرّضه لنزيف خطير بسبب سوء التواصل.",
+        "D": "Writing the new dose on a bottle alone omits profile reconciliation, pharmacy/MD communication, and teach-back!\nالكتابة على العبوة وحدها لا تمنع تكرار الصرف القديم أو التداخل."
+      },
+      "trap_ar": "فخ الامتحان: عند تغيير جرعة الخروج من المستشفى ← اختر دايماً الخيار اللي يبلغ التلاتة: المريض (Teach-back) زائد الصيدلية المجتمعية زائد طبيب الأسرة!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "Transitions of care (hospital discharge -> home!) are the #1 source of high-alert warfarin errors! The BEST error-prevention strategy is full MEDICATION RECONCILIATION plus clear communication of the 5 mg -> 3 mg dose change across the ENTIRE circle of care: patient (with teach-back, plus discard/stop old 5 mg bottle!), community pharmacy (cancel old 5 mg refills!), AND family physician!",
+      "rule_en": "Best Possible Transition-of-Care Safety (ISMP Canada): High-alert med dose change at discharge (warfarin, insulin, opioids) -> Reconcile full med list + educate patient w/ TEACH-BACK (stop old bottle!) + notify community pharmacy (inactivate old Rx!) + notify primary care physician (+ schedule INR follow-up!).",
+      "rule_ar": "سلامة الخروج من المستشفى (ISMP Canada): عند تغيير جرعة دواء عالي الخطورة (وارفارين، إنسولين، أفيون) ← مطابقة القائمة الكاملة، تعليم المريض بـ Teach-back (إيقاف العبوة القديمة!)، وإبلاغ الصيدلية المجتمعية وطبيب الأسرة!",
+      "trap_en": "Exam Trap: Discharge dose change -> pick the option closing ALL 3 loops: PATIENT (teach-back) + COMMUNITY PHARMACY + FAMILY PHYSICIAN!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O15",
@@ -13882,14 +14434,22 @@
         "E": "“Everyone with your cholesterol must take it.”"
       },
       "ans": "D",
-      "why_ar": "Absolute change with same denominator and time frame. رقم مطلق ومدة.",
+      "why_ar": "عند شرح فائدة الدواء للمريض، الأرقام المطلقة بنفس المقام (مثلاً من كل 100 شخص) مع المدة الزمنية ('خلال 5 سنوات، بدلاً من 9 سيصاب 6 فقط — أي 3 أقل') أوضح وأكثر أمانة علمياً بكثير من النسب النسبية ('يقلل الخطر بالثلث'!) أو الوعود المطلقة ('سيمنع الجلطة')!",
       "wrong": {
-        "A": "relative only; B, C, E – misleading or paternalistic."
+        "A": "Relative risk ('cuts your risk by a third' = 33% RRR) exaggerates perceived benefit dramatically without stating baseline risk!\nالنسبة النسبية (يقلل الخطر بالثلث) تضخّم الفائدة في ذهن المريض بدون ذكر الخطر الأساسي!",
+        "B": "'It will prevent your heart attack' is an impossible false guarantee (94% of treated patients have no event, 91% didn't anyway!).\n'سيمنع الجلطة' وعد مطلق كاذب غير علمي!",
+        "C": "'Strongest statin' is vague marketing language that gives zero meaningful risk-reduction information.\n'أقوى ستاتين' عبارة تسويقية غامضة لا تعطي المريض فائدة رقمية.",
+        "E": "'Everyone with your cholesterol must take it' ignores individualized shared decision-making and patient values.\n'الجميع لازم ياخده' ينتهك القرار المشترك واحترام قيم المريض."
       },
-      "trap_ar": "relative risk",
+      "trap_ar": "فخ الامتحان: النسبة النسبية (33%) تبدو ضخمة مقارنة بالرقم المطلق (9 ← 6 لكل 100 خلال 5 سنوات)! PEBC تختار دايماً الأرقام المطلقة الشفافة!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "When explaining risk reduction to patients, ABSOLUTE frequencies with a common denominator (e.g., 100 people) and explicit time frame ('over 5 years, from 9 to 6 -> about 3 fewer') are FAR clearer and less misleading than relative percentages ('cuts risk by a third'!), absolute guarantees ('will prevent'), or vague marketing labels ('strongest')!",
+      "rule_en": "Risk Communication Best Practice (Patients): ALWAYS use (1) NATURAL FREQUENCIES / Absolute Risk (out of 100 or 1,000 people — NOT relative risk alone!), (2) SAME denominator for both groups, (3) EXACT time frame (e.g., 5 years), (4) baseline + treated risk (9 -> 6, 3 fewer!). (Here ARR = 3%, so NNT = 33 over 5 yr!)",
+      "rule_ar": "أفضل طريقة لشرح الفائدة والخطر للمريض: استخدم التكرارات الطبيعية/الخطر المطلق (من كل 100 شخص)، نفس المقام، المدة الزمنية المحددة، والرقم قبل وبعد (من 9 إلى 6 أي أقل بـ 3 أشخاص!).",
+      "trap_en": "Exam Trap: Relative risk ('cuts by 33%') sounds huge compared with absolute risk ('from 9 to 6 per 100 over 5 years')! PEBC ALWAYS rewards transparent absolute frequencies!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O16",
@@ -13903,15 +14463,22 @@
         "E": "Refuse to refill his other diabetes medications"
       },
       "ans": "D",
-      "why_ar": "Autonomy of a capable, informed patient; document and follow up. نحترم قراره ونوثق ونتابع.",
+      "why_ar": "المريض البالغ القادر والمُطَّلع على المخاطر والفوائد له الحق الكامل قانوناً وأخلاقياً في رفض أي علاج — حتى الإنسولين! الصيدلي يحترم قراره (بدون تخويف أو إجبار أو الاتصال بزوجته/طبيبه لتخطيه)، ويوثّق الرفض المستنير، ويتفق على موعد متابعة، ويكمل صرف بقية أدويته بدون تخلي عنه!",
       "wrong": {
-        "A": "scare tactic; B and C – override autonomy",
-        "E": "punitive."
+        "A": "Threatening 'you will lose your feet' uses coercive fear tactics that destroy trust and rapport.\nالتخويف ('هتفقد رجليك') أسلوب ضغط غير مهني يدمر الثقة.",
+        "B": "A physician CANNOT override a capable adult's informed refusal of treatment!\nحتى الطبيب لا يملك فرض علاج على مريض بالغ قادر رفضه بعد علم!",
+        "C": "Recruiting his wife without consent violates autonomy and confidentiality.\nالاستعانة بزوجته للضغط عليه انتهاك للاستقلالية والسرية.",
+        "E": "Refusing to refill his other diabetes medications is punitive abandonment and harms patient safety!\nرفض تجديد أدويته الأخرى عقاب غير أخلاقي وتخلٍ عن المريض!"
       },
-      "trap_ar": "beneficence over autonomy",
+      "trap_ar": "فخ الامتحان: رفض الإنسولين لا يعني فقدان الأهلية! احترم، وثّق، حدد موعد متابعة، واستمر في صرف باقي أدويته!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "A capable, informed adult has the absolute ethical and legal right to REFUSE any medical treatment — even insulin! The pharmacist respects his autonomy (no fear tactics, coercion, or overriding via physician/spouse), DOCUMENTS the informed refusal, agrees on a clear follow-up date (e.g., A1C/home glucose check), and keeps the door open without abandoning care!",
+      "rule_en": "Informed Refusal by Capable Adult: Respect autonomy | Do NOT coerce, scare, or enlist family/MD to override | Document discussion + refusal | Establish safety plan & follow-up date | Continue supporting all other care (NO abandonment!).",
+      "rule_ar": "رفض العلاج من بالغ قادر ومستنير: احترم الاستقلالية، لا تخوّف ولا تجبر ولا تلجأ للأهل أو الطبيب لتخطيه، وثّق النقاش والرفض، اتفق على متابعة واضحة، واستمر في رعايته بدون عقاب أو تخلي!",
+      "trap_en": "Exam Trap: Refusing insulin != losing capacity! Respect + document + follow-up + keep other meds going!",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O17",
@@ -13925,14 +14492,22 @@
         "E": "Assume understanding if there are no questions"
       },
       "ans": "B",
-      "why_ar": "Phone: verify identity, compensate for missing visual cues with teach-back, then document. تأكد من الهوية والفهم ووثّق.",
+      "why_ar": "في الاستشارة الهاتفية، نفتقد لغة الجسد وتعبيرات الوجه التي تكشف عدم الفهم! لذلك أهم خطوتين هما: (1) التأكد من هوية المريض (بمعرّفين كالاسم وتاريخ الميلاد لحماية الخصوصية!)، (2) التحقق من الفهم بأسلوب Teach-back، ثم التوثيق!",
       "wrong": {
-        "C": "must be documented."
+        "A": "Rushing through a phone consult increases missed instructions and medication errors.\nالتسرع يزيد أخطاء الاستخدام وسوء الفهم.",
+        "C": "Telephone counselling carries the exact same professional documentation requirement as in-person counselling.\nالاستشارة الهاتفية لازم تتوثق في الملف تماماً كالاستشارة المباشرة.",
+        "D": "Using technical medical jargon undermines comprehension — use plain language!\nالمصطلحات الطبية المعقدة تضعف الفهم؛ استخدم لغة بسيطة!",
+        "E": "Silence or 'no questions' NEVER proves comprehension — especially over the phone without visual cues!\nالسكوت أو قول 'لا أسئلة' لا يثبت الفهم أبداً — استخدم Teach-back!"
       },
-      "trap_ar": "no visual cues",
+      "trap_ar": "فخ الامتحان: الهاتف بلا لغة جسد ← تأكد من الهوية (سرية!) مع Teach-back (فهم!) وتوثيق!",
       "source": "PEBC 2026 Original QB (NC-08, Dec 23, 2026)",
       "flag2026": true,
-      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ)."
+      "auditNote": "Added from Drive QB – NC-08 (Dec 23, 2026 original PEBC-style Canadian MCQ).",
+      "why_en": "During telephone counselling, visual cues (body language, confused face) are missing! Therefore, the MOST important steps are: (1) CONFIRM the patient's identity (usually 2 identifiers — e.g., name + DOB/address — protecting privacy!), (2) use plain language + CHECK UNDERSTANDING with TEACH-BACK, and (3) DOCUMENT the counselling!",
+      "rule_en": "Telephone Counselling Protocol (Canada): 1) Verify identity (2 identifiers — e.g., full name + DOB/address) before sharing PHI! 2) Check private environment/good time to talk. 3) Plain language, chunking, compensate for no visual cues with TEACH-BACK! 4) Offer written follow-up & document counselling in profile!",
+      "rule_ar": "بروتوكول الاستشارة الهاتفية: (1) تحقق من الهوية (بمعرفين كالاسم وتاريخ الميلاد لحماية السرية) ← (2) لغة بسيطة وتقسيم المعلومة ← (3) Teach-back لتعويض غياب تعبيرات الوجه ← (4) توثيق الاستشارة في الملف!",
+      "trap_en": "Exam Trap: Phone = NO visual cues -> 2 identifiers (privacy!) + TEACH-BACK (comprehension!) + document!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-131",
@@ -23178,5 +23753,5 @@
       "auditNote": ""
     }
   ],
-  "goldEnrichedCount": 68
+  "goldEnrichedCount": 136
 }
