@@ -516,7 +516,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const LS_KEY = "pebc2026_v2_state_v1";
-  const defaultState = { learned: {}, starred: {}, fin05: {}, mocks: {}, mockStarred: {}, labQuiz: {}, labQuizStar: {}, rq: {}, rqStar: {}, srs: {}, trapsDone: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
+  const defaultState = { learned: {}, starred: {}, fin05: {}, mocks: {}, mockStarred: {}, labQuiz: {}, labQuizStar: {}, rq: {}, rqStar: {}, mistakes: {}, srs: {}, trapsDone: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
   let STATE = loadState();
   if (STATE.theme === "light") document.body.classList.add("light");
   updateThemeIcon();
@@ -536,6 +536,7 @@
         labQuizStar: p.labQuizStar || {},
         rq: p.rq || {},
         rqStar: p.rqStar || {},
+        mistakes: p.mistakes || {},
         srs: p.srs || {},
         trapsDone: p.trapsDone || {},
         theme: p.theme || "dark",
@@ -1244,8 +1245,12 @@
     });
     box.querySelectorAll("[data-rqid]").forEach(b => {
       b.addEventListener("click", () => {
-        STATE.rq[b.dataset.rqid] = b.dataset.rqopt;
+        const qid = b.dataset.rqid, opt = b.dataset.rqopt;
+        STATE.rq[qid] = opt;
+        const qObj = allTopicQs.find(x => x.id === qid);
+        const added = qObj && recordMistakeIfWrong("rq", qid, opt, qObj.ans, { topic: qObj.topic || topic.code, src: `Phase ${phase.index}` });
         saveState();
+        if (added) toast("📌 اتنقل السؤال تلقائيًا لبنك الأخطاء بكل اختياراته وشرحه!");
         loadAndRenderRecall(phase, topic);
       });
     });
@@ -2075,9 +2080,12 @@
     });
     box.querySelectorAll("[data-lqid]").forEach(b => {
       b.addEventListener("click", () => {
-        const id = b.dataset.lqid;
-        STATE.labQuiz[id] = b.dataset.lqopt;
+        const id = b.dataset.lqid, opt = b.dataset.lqopt;
+        STATE.labQuiz[id] = opt;
+        const qObj = qs.find(x => x.id === id);
+        const added = qObj && recordMistakeIfWrong("labQuiz", id, opt, qObj.ans, { topic: qObj.cat || "Labs / SI", src: "Lab Quiz" });
         saveState();
+        if (added) toast("📌 اتنقل السؤال تلقائيًا لبنك الأخطاء بكل اختياراته وشرحه!");
         renderLabQuiz();
       });
     });
@@ -2380,7 +2388,7 @@
         o: ["A","B","C","D","E"].map(L => (q.opts && q.opts[L]) || ""),
         k: q.ans,
         r: q.why || "",
-        ra: "",
+        ra: q.why_ar || "",
         w: "",
         wa: "",
         tr: "",
@@ -2625,7 +2633,9 @@
       if (mockSecondsLeft <= 0) {
         stopMockTimer();
         mockExamSubmitted = true;
-        toast("⏰ انتهى الوقت! تم إظهار التصحيح.");
+        const n = syncMockMistakes(activeMockKey, getMockItems(activeMockKey), getMockStore(activeMockKey));
+        saveState();
+        toast(n ? `⏰ انتهى الوقت! تم ترحيل ${n} سؤال غلط تلقائيًا لبنك الأخطاء!` : "⏰ انتهى الوقت! تم إظهار التصحيح.");
         renderMockRunner();
       }
     }, 1000);
@@ -2758,7 +2768,14 @@
       renderMockRunner();
     });
     const mSub = $("mSubmit");
-    if (mSub) mSub.addEventListener("click", () => { stopMockTimer(); mockExamSubmitted = true; toast("تم التصحيح!"); renderMockRunner(); });
+    if (mSub) mSub.addEventListener("click", () => {
+      stopMockTimer();
+      mockExamSubmitted = true;
+      const n = syncMockMistakes(activeMockKey, scoped, store);
+      saveState();
+      toast(n ? `تم التصحيح! وتم ترحيل ${n} سؤال غلط تلقائيًا لبنك الأخطاء بكل اختياراته وشرحه!` : "تم التصحيح! ممتاز مفيش أخطاء 🎉");
+      renderMockRunner();
+    });
     $("mReset").addEventListener("click", () => {
       if (confirm("هل تريد مسح إجابات هذا الامتحان للبدء من جديد؟")) {
         scoped.forEach(c => delete store[c.id]);
@@ -2783,8 +2800,15 @@
     });
     $("mockList").querySelectorAll("[data-mcid]").forEach(b => {
       b.addEventListener("click", () => {
-        store[b.dataset.mcid] = b.dataset.mok;
+        const cid = b.dataset.mcid, opt = b.dataset.mok;
+        store[cid] = opt;
+        let added = false;
+        if (mockMode !== "exam" || mockExamSubmitted) {
+          const item = allItems.find(x => x.id === cid);
+          added = item && recordMistakeIfWrong(activeMockKey, cid, opt, item.k, { topic: item.u || activeMockKey.toUpperCase(), src: activeMockKey.toUpperCase() });
+        }
         saveState();
+        if (added) toast("📌 اتنقل السؤال تلقائيًا لبنك الأخطاء بكل اختياراته وشرحه!");
         renderMockRunner();
       });
     });
@@ -2825,31 +2849,65 @@
     const now = Date.now();
     return Object.values(s).filter(x => x && x.due <= now).length;
   }
+  function mistakeUid(store, id) { return `${store}:${id}`; }
+  function refreshMistakeBadge() {
+    const el = $("shErrStat");
+    if (el) el.textContent = `${countQuickMistakes()} خطأ مسجّل`;
+  }
+  function recordMistakeIfWrong(store, id, picked, ans, meta) {
+    if (!picked || !ans || picked === ans) return false;
+    STATE.mistakes = STATE.mistakes || {};
+    const uid = mistakeUid(store, id);
+    const prev = STATE.mistakes[uid];
+    STATE.mistakes[uid] = {
+      store,
+      id,
+      picked,
+      at: Date.now(),
+      count: (prev && prev.count ? prev.count : 0) + 1,
+      topic: (meta && meta.topic) || (prev && prev.topic) || "",
+      src: (meta && meta.src) || (prev && prev.src) || store
+    };
+    refreshMistakeBadge();
+    return true;
+  }
+  function syncMockMistakes(storeKey, items, ansStore) {
+    if (!storeKey || !Array.isArray(items) || !ansStore) return 0;
+    let added = 0;
+    items.forEach(item => {
+      const pk = ansStore[item.id];
+      if (pk && pk !== item.k) {
+        if (recordMistakeIfWrong(storeKey, item.id, pk, item.k, { topic: item.u || storeKey.toUpperCase(), src: storeKey.toUpperCase() })) added++;
+      }
+    });
+    return added;
+  }
   function countQuickMistakes() {
-    let n = 0;
+    const seen = new Set(Object.keys(STATE.mistakes || {}));
     if (typeof FIN05 !== "undefined" && Array.isArray(FIN05)) {
-      n += FIN05.filter(c => STATE.fin05 && STATE.fin05[c.id] && STATE.fin05[c.id] !== c.k).length;
+      FIN05.forEach(c => { if (STATE.fin05 && STATE.fin05[c.id] && STATE.fin05[c.id] !== c.k) seen.add(mistakeUid("fin05", c.id)); });
     }
     if (typeof LAB_QUIZ !== "undefined" && LAB_QUIZ && Array.isArray(LAB_QUIZ.questions)) {
-      n += LAB_QUIZ.questions.filter(q => STATE.labQuiz && STATE.labQuiz[q.id] && STATE.labQuiz[q.id] !== q.ans).length;
+      LAB_QUIZ.questions.forEach(q => { if (STATE.labQuiz && STATE.labQuiz[q.id] && STATE.labQuiz[q.id] !== q.ans) seen.add(mistakeUid("labQuiz", q.id)); });
     }
     Object.values(RQ_CACHE || {}).forEach(arr => {
-      if (Array.isArray(arr)) n += arr.filter(q => STATE.rq && STATE.rq[q.id] && STATE.rq[q.id] !== q.ans).length;
+      if (Array.isArray(arr)) arr.forEach(q => { if (STATE.rq && STATE.rq[q.id] && STATE.rq[q.id] !== q.ans) seen.add(mistakeUid("rq", q.id)); });
     });
     if (typeof MOCKS_DATA !== "undefined" && MOCKS_DATA) {
       ["mock1","mock2","mock3"].forEach(k => {
         const st = STATE.mocks && STATE.mocks[k];
         if (!st || !Array.isArray(MOCKS_DATA[k])) return;
-        n += MOCKS_DATA[k].filter(q => st[q.id] && st[q.id] !== q.k).length;
+        MOCKS_DATA[k].forEach(q => { if (st[q.id] && st[q.id] !== q.k) seen.add(mistakeUid(k, q.id)); });
       });
     }
     if (typeof MOCK90_DATA !== "undefined" && MOCK90_DATA && Array.isArray(MOCK90_DATA.questions) && STATE.mocks && STATE.mocks.mock90) {
-      n += MOCK90_DATA.questions.filter(q => {
-        const pk = STATE.mocks.mock90[`M90-${q.id}`];
-        return pk && pk !== q.ans;
-      }).length;
+      MOCK90_DATA.questions.forEach(q => {
+        const mid = `M90-${q.id}`;
+        const pk = STATE.mocks.mock90[mid];
+        if (pk && pk !== q.ans) seen.add(mistakeUid("mock90", mid));
+      });
     }
-    return n;
+    return seen.size;
   }
 
   async function ensureTrapsLoaded() {
@@ -2981,146 +3039,498 @@
     wireRuleActions(el);
   }
 
-  async function renderMistakesView() {
-    const el = $("view-mistakes");
-    el.innerHTML = `<div class="hero"><h2>🎯 جاري تجميع بنك الأخطاء وتحليل نقط الضعف...</h2></div>`;
-    // Ensure phase Q banks are loaded lazily only for phases that have answers in STATE.rq
-    try {
-      const answeredIds = Object.keys(STATE.rq || {});
-      if (answeredIds.length > 0 && Object.keys(RQ_CACHE || {}).length < 13) {
-        await Promise.all([...Array(13).keys()].map(async p => {
-          if (RQ_CACHE[p]) return;
-          try {
-            const res = await fetch(`./v2_q_phase${p}.json?v=${Date.now()}`, { cache: "no-store" });
-            if (res.ok) { const j = await res.json(); RQ_CACHE[p] = j.questions || []; }
-          } catch {}
-        }));
-      }
-      if (typeof MOCKS_DATA === "undefined" || !MOCKS_DATA) {
+  let mistFilter = "ALL";
+  let mistTopic = "";
+  let mistQuery = "";
+  let mistPage = 0;
+  let mistRetry = {}; // uid -> "OPEN" | "A".."E"
+  let mistLoadedOnce = false;
+
+  function renderWrongBreakdownHTML(wrongMap, pickedKey) {
+    const entries = Object.entries(wrongMap || {}).sort((a, b) => a[0].localeCompare(b[0]));
+    if (!entries.length) return "";
+    return `
+      <div style="margin-top:8px;padding-top:7px;border-top:1px dashed var(--line);font-size:12.3px;line-height:1.56">
+        <div style="font-weight:800;color:#fca5a5;margin-bottom:5px">❌ ليه باقي الاختيارات غلط (Why Others Are Wrong):</div>
+        ${entries.map(([wk, wv]) => {
+          const isPicked = wk === pickedKey;
+          const parts = String(wv || "").split("\n").map(x => x.trim()).filter(Boolean);
+          let body = "";
+          if (parts.length > 1) {
+            body = `<div dir="ltr" style="text-align:left;color:var(--text)"><b style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(parts[0])}</div>` +
+                   parts.slice(1).map(p => `<div dir="rtl" style="text-align:right;color:var(--muted);margin-top:1px">${esc(p)}</div>`).join("");
+          } else {
+            const isAr = /[\u0600-\u06FF]/.test(String(wv || ""));
+            body = `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"}"><b dir="ltr" style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(wv)}</div>`;
+          }
+          return `<div class="mist-wrong-row ${isPicked ? "picked" : ""}">${isPicked ? `<div dir="rtl" style="font-size:10.5px;font-weight:800;color:#f87171;margin-bottom:2px">⚠️ ده الاختيار اللي انت اخترته غلط:</div>` : ""}${body}</div>`;
+        }).join("")}
+      </div>`;
+  }
+
+  function splitMock90Why(whyRaw, whyArExplicit) {
+    const raw = String(whyRaw || "").trim();
+    let en = raw, ar = String(whyArExplicit || "").trim();
+    const m = raw.match(/\s*بالعربي\s*:\s*/);
+    if (m) {
+      en = raw.slice(0, m.index).trim();
+      const splitAr = raw.slice(m.index + m[0].length).trim();
+      if (!ar) ar = splitAr;
+      else if (splitAr && !ar.includes(splitAr.slice(0, 20))) ar = `${splitAr}\n${ar}`;
+    }
+    return { en, ar };
+  }
+
+  async function ensureMistakeSourcesLoaded() {
+    const mistEntries = Object.values(STATE.mistakes || {});
+    const needRq = Object.keys(STATE.rq || {}).length > 0 || mistEntries.some(m => m && m.store === "rq");
+    const needMocks = (STATE.mocks && ["mock1","mock2","mock3"].some(k => Object.keys(STATE.mocks[k] || {}).length > 0))
+      || Object.keys(STATE.fin05 || {}).length > 0
+      || mistEntries.some(m => m && ["mock1","mock2","mock3","fin05"].includes(m.store));
+    const needM90 = (STATE.mocks && STATE.mocks.mock90 && Object.keys(STATE.mocks.mock90).length > 0)
+      || mistEntries.some(m => m && m.store === "mock90");
+
+    const tasks = [];
+    if (needRq && Object.keys(RQ_CACHE || {}).length < 13) {
+      tasks.push(Promise.all([...Array(13).keys()].map(async p => {
+        if (RQ_CACHE[p]) return;
+        try {
+          const res = await fetch(`./v2_q_phase${p}.json?v=${Date.now()}`, { cache: "no-store" });
+          if (res.ok) { const j = await res.json(); RQ_CACHE[p] = j.questions || []; }
+        } catch {}
+      })));
+    }
+    if (needMocks && (typeof MOCKS_DATA === "undefined" || !MOCKS_DATA) && !window._tmpMocks) {
+      tasks.push((async () => {
         try {
           const res = await fetch(`./v2_mocks.json?v=${Date.now()}`, { cache: "no-store" });
           if (res.ok) window._tmpMocks = await res.json();
         } catch {}
-      }
-      if ((typeof MOCK90_DATA === "undefined" || !MOCK90_DATA) && STATE.mocks && STATE.mocks.mock90 && Object.keys(STATE.mocks.mock90).length > 0) {
+      })());
+    }
+    if (needM90 && (typeof MOCK90_DATA === "undefined" || !MOCK90_DATA) && !window._tmpMock90) {
+      tasks.push((async () => {
         try {
           const res = await fetch(`./v2_mock90.json?v=${Date.now()}`, { cache: "no-store" });
           if (res.ok) window._tmpMock90 = await res.json();
         } catch {}
-      }
-    } catch {}
+      })());
+    }
+    if (tasks.length) await Promise.all(tasks);
+    mistLoadedOnce = true;
+  }
 
-    const mistakes = [];
-    const byTopic = {};
-    const addM = (src, id, topic, qText, picked, ans, whyEn, whyAr, clearFn) => {
-      mistakes.push({ src, id, topic, qText, picked, ans, whyEn, whyAr, clearFn });
-      const key = topic || src;
-      byTopic[key] = (byTopic[key] || 0) + 1;
+  function buildHydratedMistakes() {
+    STATE.mistakes = STATE.mistakes || {};
+    const byUid = new Map();
+    const put = (item) => {
+      const saved = STATE.mistakes[item.uid];
+      item.count = (saved && saved.count) || 1;
+      item.at = (saved && saved.at) || 0;
+      if (saved && saved.picked && !item.picked) item.picked = saved.picked;
+      byUid.set(item.uid, item);
     };
 
+    const optsFromArr = (arr) => {
+      const letters = ["A","B","C","D","E"];
+      const o = {};
+      (arr || []).forEach((txt, i) => { if (letters[i] && String(txt || "").trim()) o[letters[i]] = txt; });
+      return o;
+    };
+
+    // 1. Recall Quizzes (Phase 0..12)
     Object.entries(RQ_CACHE || {}).forEach(([p, arr]) => {
       (arr || []).forEach(q => {
-        const picked = STATE.rq && STATE.rq[q.id];
-        if (picked && picked !== q.ans) {
-          addM(`Phase ${p}`, q.id, q.topic || `P${p}`, q.q, picked, q.ans, q.why_en || "", q.why_ar || "", "rq");
-        }
+        const uid = mistakeUid("rq", q.id);
+        const livePk = STATE.rq && STATE.rq[q.id];
+        const saved = STATE.mistakes[uid];
+        const picked = (livePk && livePk !== q.ans) ? livePk : (saved ? saved.picked : null);
+        if (!picked || picked === q.ans) return;
+        put({
+          uid, store: "rq", srcKey: "RQ", src: `Phase ${p}`, id: q.id, topic: q.topic || `P${p}`,
+          flag2026: !!q.flag2026, sourceLabel: q.source || "",
+          vignette: "", stem: q.q || "", opts: q.opts || {}, ans: q.ans, picked,
+          whyEn: q.why_en || "", whyAr: q.why_ar || "",
+          ruleEn: q.rule_en || "", ruleAr: q.rule_ar || "",
+          extraEn: "", extraAr: "", nextEn: "", nextAr: "",
+          wrongMap: q.wrong || null,
+          trapEn: q.trap_en || "", trapAr: q.trap_ar || "",
+          auditNote: q.auditNote || ""
+        });
       });
     });
+
+    // 2. Mocks 1/2/3 & FIN-05
     const mData = (typeof MOCKS_DATA !== "undefined" && MOCKS_DATA) ? MOCKS_DATA : window._tmpMocks;
     if (mData) {
       ["mock1","mock2","mock3"].forEach(mk => {
         const st = (STATE.mocks && STATE.mocks[mk]) || {};
         (mData[mk] || []).forEach(q => {
-          if (st[q.id] && st[q.id] !== q.k) {
-            addM(mk.toUpperCase(), q.id, q.t || q.u || mk.toUpperCase(), q.q, st[q.id], q.k, q.r || "", q.ra || "", mk);
-          }
+          const uid = mistakeUid(mk, q.id);
+          const livePk = st[q.id];
+          const saved = STATE.mistakes[uid];
+          const picked = (livePk && livePk !== q.k) ? livePk : (saved ? saved.picked : null);
+          if (!picked || picked === q.k) return;
+          put({
+            uid, store: mk, srcKey: mk.toUpperCase(), src: mk.toUpperCase(), id: q.id, topic: q.u || mk.toUpperCase(),
+            flag2026: false, sourceLabel: q.t || "",
+            vignette: q.s || "", stem: q.q || "", opts: optsFromArr(q.o), ans: q.k, picked,
+            whyEn: q.r || "", whyAr: q.ra || "",
+            ruleEn: "", ruleAr: "",
+            extraEn: q.w || "", extraAr: q.wa || "",
+            nextEn: q.nx || "", nextAr: q.na || "",
+            wrongMap: null,
+            trapEn: q.tr || "", trapAr: q.tra || "",
+            auditNote: ""
+          });
         });
       });
       if (Array.isArray(mData.fin05)) {
         mData.fin05.forEach(c => {
-          const pk = STATE.fin05 && STATE.fin05[c.id];
-          if (pk && pk !== c.k) addM("FIN-05", c.id, "Clinical Case", c.q, pk, c.k, c.r || "", c.ra || "", "fin05");
+          const uid = mistakeUid("fin05", c.id);
+          const livePk = STATE.fin05 && STATE.fin05[c.id];
+          const saved = STATE.mistakes[uid];
+          const picked = (livePk && livePk !== c.k) ? livePk : (saved ? saved.picked : null);
+          if (!picked || picked === c.k) return;
+          put({
+            uid, store: "fin05", srcKey: "FIN-05", src: "FIN-05", id: c.id, topic: c.t || "Clinical Case",
+            flag2026: false, sourceLabel: "FIN-05 Case",
+            vignette: c.s || "", stem: c.q || "", opts: optsFromArr(c.o), ans: c.k, picked,
+            whyEn: c.r || "", whyAr: c.ra || "",
+            ruleEn: "", ruleAr: "",
+            extraEn: c.w || "", extraAr: c.wa || "",
+            nextEn: c.nx || "", nextAr: c.na || "",
+            wrongMap: null,
+            trapEn: c.tr || "", trapAr: c.tra || "",
+            auditNote: ""
+          });
         });
       }
     }
+
+    // 3. MOCK-90
     const m90Obj = (typeof MOCK90_DATA !== "undefined" && MOCK90_DATA) ? MOCK90_DATA : window._tmpMock90;
     const m90 = (m90Obj && Array.isArray(m90Obj.questions)) ? m90Obj.questions : null;
-    if (m90 && STATE.mocks && STATE.mocks.mock90) {
+    if (m90) {
       m90.forEach(q => {
         const mid = `M90-${q.id}`;
-        const pk = STATE.mocks.mock90[mid];
-        if (pk && pk !== q.ans) addM("MOCK-90", mid, q.cat || "2026", q.stem || "", pk, q.ans, q.why || "", q.why_ar || "", "mock90");
-      });
-    }
-    if (typeof LAB_QUIZ !== "undefined" && LAB_QUIZ && Array.isArray(LAB_QUIZ.questions)) {
-      LAB_QUIZ.questions.forEach(q => {
-        const pk = STATE.labQuiz && STATE.labQuiz[q.id];
-        if (pk && pk !== q.ans) addM("Lab Quiz", q.id, q.cat || "Labs / SI", q.stem || q.q || "", pk, q.ans, q.re || q.why_en || "", q.ra || q.why_ar || "", "labQuiz");
+        const uid = mistakeUid("mock90", mid);
+        const livePk = STATE.mocks && STATE.mocks.mock90 && STATE.mocks.mock90[mid];
+        const saved = STATE.mistakes[uid];
+        const picked = (livePk && livePk !== q.ans) ? livePk : (saved ? saved.picked : null);
+        if (!picked || picked === q.ans) return;
+        const sp = splitMock90Why(q.why, q.why_ar);
+        put({
+          uid, store: "mock90", srcKey: "MOCK-90", src: "MOCK-90", id: mid, topic: q.cat || "2026",
+          flag2026: !!q.updated2026, sourceLabel: q.theme || "2026 Update",
+          vignette: "", stem: q.stem || "", opts: q.opts || {}, ans: q.ans, picked,
+          whyEn: sp.en, whyAr: sp.ar,
+          ruleEn: "", ruleAr: "", extraEn: "", extraAr: "", nextEn: "", nextAr: "",
+          wrongMap: (q.wrong && typeof q.wrong === "object") ? q.wrong : null,
+          trapEn: "", trapAr: "", auditNote: ""
+        });
       });
     }
 
-    const sortedTopics = Object.entries(byTopic).sort((a,b) => b[1] - a[1]);
+    // 4. Lab Quiz
+    if (typeof LAB_QUIZ !== "undefined" && LAB_QUIZ && Array.isArray(LAB_QUIZ.questions)) {
+      LAB_QUIZ.questions.forEach(q => {
+        const uid = mistakeUid("labQuiz", q.id);
+        const livePk = STATE.labQuiz && STATE.labQuiz[q.id];
+        const saved = STATE.mistakes[uid];
+        const picked = (livePk && livePk !== q.ans) ? livePk : (saved ? saved.picked : null);
+        if (!picked || picked === q.ans) return;
+        put({
+          uid, store: "labQuiz", srcKey: "LAB", src: "Lab Quiz", id: q.id, topic: q.cat || "Labs / SI",
+          flag2026: false, sourceLabel: q.isCalc ? "CALC SI" : "Labs SI",
+          vignette: "", stem: q.stem || q.q || "", opts: q.opts || {}, ans: q.ans, picked,
+          whyEn: q.re || q.why_en || "", whyAr: q.ra || q.why_ar || "",
+          ruleEn: "", ruleAr: "", extraEn: "", extraAr: "", nextEn: "", nextAr: "",
+          wrongMap: null, trapEn: "", trapAr: "", auditNote: ""
+        });
+      });
+    }
+
+    return [...byUid.values()].sort((a, b) => (b.at - a.at) || (b.count - a.count));
+  }
+
+  function renderMistakeFullCard(m) {
+    const rState = mistRetry[m.uid]; // undefined | "OPEN" | "A".."E"
+    const isHiding = rState === "OPEN";
+    const retryPicked = (rState && rState !== "OPEN") ? rState : null;
+    const shownPick = retryPicked || m.picked;
+    const retrySolvedRight = retryPicked && retryPicked === m.ans;
+    const optKeys = Object.keys(m.opts || {}).sort();
+
+    return `
+      <article class="mist-card ${retrySolvedRight ? "retry-ok" : ""}">
+        <div class="trap-hdr">
+          <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center">
+            <span class="chip teal" style="direction:ltr">${esc(m.src)}</span>
+            <span class="chip" style="direction:ltr">${esc(m.topic)}</span>
+            <span class="chip" style="direction:ltr">${esc(m.id)}</span>
+            ${m.flag2026 ? `<span class="chip" style="border-color:rgba(245,158,11,0.55);color:#fcd34d">⚠️ 2026</span>` : ""}
+            ${m.sourceLabel ? `<span class="chip" style="font-size:10.5px;direction:ltr">${esc(m.sourceLabel)}</span>` : ""}
+            ${m.count > 1 ? `<span class="chip" style="border-color:rgba(239,68,68,0.55);color:#fca5a5">غلطت فيها ${m.count}x</span>` : ""}
+          </div>
+        </div>
+
+        ${m.vignette ? `<div class="case-stem" style="margin:6px 0">${fmt(m.vignette)}</div>` : ""}
+        <div class="en" dir="ltr" style="font-weight:700;font-size:13.3px;line-height:1.52;text-align:left;margin:6px 0 9px">${fmt(m.stem)}</div>
+
+        <div style="display:flex;flex-direction:column;gap:6px">
+          ${optKeys.map(k => {
+            let cls = "mist-opt";
+            let tag = "";
+            if (isHiding) {
+              cls += " interactive";
+              return `<button class="${cls}" data-mretry-pick="${esc(m.uid)}" data-mretry-opt="${k}"><div style="flex:1"><strong style="color:var(--accent-strong)">${k}.</strong> ${fmt(m.opts[k])}</div></button>`;
+            }
+            if (k === m.ans) {
+              cls += " correct";
+              tag = `<span class="mist-tag ok">✅ الصح</span>`;
+            } else if (k === shownPick) {
+              cls += " wrong";
+              tag = `<span class="mist-tag bad">❌ اختيارك</span>`;
+            }
+            return `<div class="${cls}"><div style="flex:1"><strong>${k}.</strong> ${fmt(m.opts[k])}</div>${tag}</div>`;
+          }).join("")}
+        </div>
+
+        ${!isHiding ? `
+          <div style="margin-top:10px;border-radius:11px;padding:10px;background:${retrySolvedRight ? "rgba(16,185,129,0.11)" : "rgba(239,68,68,0.09)"};border:1px solid ${retrySolvedRight ? "rgba(16,185,129,0.42)" : "rgba(239,68,68,0.34)"}">
+            <div style="font-weight:800;font-size:12.8px;margin-bottom:6px;color:${retrySolvedRight ? "#6ee7b7" : "var(--text)"}">
+              ${retrySolvedRight
+                ? `🎉 ممتاز! جبتها صح المرة دي (${esc(m.ans)})!`
+                : `❌ اختيارك: <span style="color:#f87171">${esc(shownPick)}</span> &nbsp;|&nbsp; ✅ الإجابة الصحيحة: <span style="color:#22c55e">${esc(m.ans)}</span>`}
+            </div>
+            ${m.whyEn ? `<div class="en" dir="ltr" style="font-size:12.6px;line-height:1.58;text-align:left;margin-bottom:4px"><b style="color:#6ee7b7">✅ Why ${esc(m.ans)} is right:</b> ${fmt(m.whyEn)}</div>` : ""}
+            ${m.whyAr ? `<div class="ar" dir="rtl" style="font-size:12.8px;line-height:1.62;text-align:right"><b>الصح ليه:</b> ${fmt(m.whyAr)}</div>` : ""}
+
+            ${(m.extraEn || m.extraAr) ? `
+              <div style="margin-top:7px;padding:7px 9px;border-radius:9px;background:rgba(56,189,248,0.09);border:1px solid rgba(56,189,248,0.3)">
+                ${m.extraEn ? `<div dir="ltr" style="font-size:12.2px;line-height:1.5;text-align:left"><b>Clinical takeaway:</b> ${fmt(m.extraEn)}</div>` : ""}
+                ${m.extraAr ? `<div dir="rtl" style="font-size:12.3px;line-height:1.55;text-align:right;color:var(--muted);margin-top:2px">${fmt(m.extraAr)}</div>` : ""}
+              </div>` : ""}
+
+            ${(m.ruleEn || m.ruleAr) ? `
+              <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(20,184,166,0.12);border:1px solid rgba(20,184,166,0.42)">
+                <div style="font-weight:800;color:#5eead4;font-size:12px;margin-bottom:3px">📘 القاعدة الأساسية المستفادة (Core Rule)</div>
+                ${m.ruleEn ? `<div dir="ltr" style="font-size:12.2px;line-height:1.52;text-align:left;color:var(--text)">${fmt(m.ruleEn)}</div>` : ""}
+                ${m.ruleAr ? `<div dir="rtl" style="font-size:12.3px;line-height:1.58;text-align:right;color:var(--muted);margin-top:2px">${fmt(m.ruleAr)}</div>` : ""}
+              </div>` : ""}
+
+            ${(m.nextEn || m.nextAr) ? `
+              <div style="margin-top:8px;padding:7px 9px;border-radius:9px;background:rgba(20,184,166,0.10);border:1px solid rgba(20,184,166,0.36)">
+                ${m.nextEn ? `<div dir="ltr" style="font-size:12.2px;line-height:1.5;text-align:left"><b>➡️ Rule / Next Step:</b> ${fmt(m.nextEn)}</div>` : ""}
+                ${m.nextAr ? `<div dir="rtl" style="font-size:12.3px;line-height:1.55;text-align:right;color:var(--muted);margin-top:2px"><b>الخطوة التالية:</b> ${fmt(m.nextAr)}</div>` : ""}
+              </div>` : ""}
+
+            ${renderWrongBreakdownHTML(m.wrongMap, shownPick)}
+
+            ${(m.trapEn || m.trapAr) ? `
+              <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.5);font-size:12.2px">
+                <div style="font-weight:800;color:#fcd34d;margin-bottom:2px">⚠️ فخ الامتحان والتريكة (PEBC Trap &amp; Trick)</div>
+                ${m.trapEn ? `<div dir="ltr" style="text-align:left;line-height:1.5;color:var(--text)">${fmt(m.trapEn)}</div>` : ""}
+                ${m.trapAr ? `<div dir="rtl" style="text-align:right;line-height:1.56;color:#fde68a;margin-top:2px">${fmt(m.trapAr)}</div>` : ""}
+              </div>` : ""}
+
+            ${m.auditNote ? `
+              <div class="en" dir="ltr" style="margin-top:7px;padding:6px 9px;border-radius:9px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.38);font-size:11.6px;text-align:left">
+                <b>🩺 Canada 2026 Audit Note:</b> ${fmt(m.auditNote)}
+              </div>` : ""}
+          </div>` : `
+          <div style="margin-top:8px;font-size:12px;color:var(--muted);text-align:center">👆 اختار إجابتك عشان يظهر التصحيح والشرح الكامل!</div>`}
+
+        <div class="mist-actions">
+          ${isHiding
+            ? `<button class="act-btn" data-mretry-cancel="${esc(m.uid)}">👁️ إظهار الشرح والإجابة</button>`
+            : `<button class="act-btn" data-mretry-start="${esc(m.uid)}">🙈 اختبر نفسك تاني هنا</button>`}
+          ${retrySolvedRight
+            ? `<button class="act-btn on" style="border-color:rgba(34,197,94,0.6);color:#6ee7b7" data-mist-master="${esc(m.uid)}" data-mist-store="${esc(m.store)}" data-mist-id="${esc(m.id)}" data-mist-ans="${esc(m.ans)}">✅ أتقنتها — شيلها من بنك الأخطاء</button>`
+            : `<button class="act-btn" data-clrm="${esc(m.store)}" data-clrid="${esc(m.id)}" data-clruid="${esc(m.uid)}">🧹 مسح من البنك وإعادة الحل</button>`}
+        </div>
+      </article>`;
+  }
+
+  function hasMissingMistakeSources() {
+    const mistEntries = Object.values(STATE.mistakes || {});
+    const needRq = Object.keys(STATE.rq || {}).length > 0 || mistEntries.some(m => m && m.store === "rq");
+    const needMocks = (STATE.mocks && ["mock1","mock2","mock3"].some(k => Object.keys(STATE.mocks[k] || {}).length > 0))
+      || Object.keys(STATE.fin05 || {}).length > 0
+      || mistEntries.some(m => m && ["mock1","mock2","mock3","fin05"].includes(m.store));
+    const needM90 = (STATE.mocks && STATE.mocks.mock90 && Object.keys(STATE.mocks.mock90).length > 0)
+      || mistEntries.some(m => m && m.store === "mock90");
+    if (needRq && Object.keys(RQ_CACHE || {}).length < 13) return true;
+    if (needMocks && (typeof MOCKS_DATA === "undefined" || !MOCKS_DATA) && !window._tmpMocks) return true;
+    if (needM90 && (typeof MOCK90_DATA === "undefined" || !MOCK90_DATA) && !window._tmpMock90) return true;
+    return false;
+  }
+
+  async function renderMistakesView() {
+    const el = $("view-mistakes");
+    if (hasMissingMistakeSources()) {
+      el.innerHTML = `<div class="hero"><h2>🎯 جاري تجميع بنك الأخطاء بكل الأسئلة والاختيارات والشرح...</h2></div>`;
+      await ensureMistakeSourcesLoaded();
+    }
+
+    const allMistakes = buildHydratedMistakes();
+    const byTopic = {};
+    const bySrc = {};
+    allMistakes.forEach(m => {
+      const tk = m.topic || m.src;
+      byTopic[tk] = (byTopic[tk] || 0) + 1;
+      bySrc[m.srcKey] = (bySrc[m.srcKey] || 0) + 1;
+    });
+
+    const qLower = mistQuery.trim().toLowerCase();
+    const filtered = allMistakes.filter(m => {
+      if (mistFilter !== "ALL" && m.srcKey !== mistFilter) return false;
+      if (mistTopic && m.topic !== mistTopic) return false;
+      if (qLower) {
+        const hay = `${m.id} ${m.src} ${m.topic} ${m.vignette} ${m.stem} ${Object.values(m.opts||{}).join(" ")} ${m.whyEn} ${m.whyAr} ${m.ruleEn} ${m.ruleAr} ${m.trapEn} ${m.trapAr}`.toLowerCase();
+        if (!hay.includes(qLower)) return false;
+      }
+      return true;
+    });
+
+    const perPage = 15;
+    const pages = Math.max(1, Math.ceil(filtered.length / perPage));
+    if (mistPage >= pages) mistPage = 0;
+    const slice = filtered.slice(mistPage * perPage, (mistPage + 1) * perPage);
+
+    const sortedTopics = Object.entries(byTopic).sort((a, b) => b[1] - a[1]);
     const maxC = sortedTopics.length ? sortedTopics[0][1] : 1;
     const bpHTML = `
       <div class="trap-card" style="margin-bottom:10px">
         <div style="font-weight:800;font-size:13px;margin-bottom:6px">📊 أوزان امتحان PEBC الرسمية (مايو 2026) — ركّز أخطاءك حسب الوزن!</div>
         <div style="font-size:12px;color:var(--muted);line-height:1.6">
           • <strong>Clinical Care: 50%</strong> &nbsp;|&nbsp; <strong>Distribution: 20%</strong> &nbsp;(معًا = 70% من الامتحان!)<br>
-          • <strong>Professionalism: 12%</strong> &nbsp;|&nbsp; <strong>Knowledge & EBM: 11%</strong> &nbsp;|&nbsp; <strong>Comm: 4%</strong> &nbsp;|&nbsp; <strong>Leadership: 3%</strong>
+          • <strong>Professionalism: 12%</strong> &nbsp;|&nbsp; <strong>Knowledge &amp; EBM: 11%</strong> &nbsp;|&nbsp; <strong>Comm: 4%</strong> &nbsp;|&nbsp; <strong>Leadership: 3%</strong>
         </div>
       </div>`;
 
     const radarHTML = sortedTopics.length
-      ? `<div style="margin-bottom:12px"><div style="font-weight:800;font-size:13px;margin-bottom:6px">🔥 أكثر المواضيع اللي غلطت فيها (${sortedTopics.length})</div>` +
+      ? `<div style="margin-bottom:12px"><div style="font-weight:800;font-size:13px;margin-bottom:6px">🔥 أكثر المواضيع اللي غلطت فيها (${sortedTopics.length}) — اضغط على أي موضوع للفلترة</div>` +
         sortedTopics.slice(0, 10).map(([k, v]) => `
-          <div class="bp-bar-row">
+          <button class="bp-bar-row clickable ${mistTopic === k ? "active" : ""}" data-mtopic="${esc(k)}">
             <div class="bp-top"><span>${esc(k)}</span><span style="color:#f87171">${v} خطأ</span></div>
-            <div class="bp-track"><div class="bp-fill" style="width:${Math.round(v*100/maxC)}%"></div></div>
-          </div>`).join("") + `</div>`
+            <div class="bp-track"><div class="bp-fill" style="width:${Math.round(v * 100 / maxC)}%"></div></div>
+          </button>`).join("") + `</div>`
       : "";
 
-    const listHTML = mistakes.length
-      ? mistakes.slice(0, 60).map(m => `
-        <article class="trap-card">
-          <div class="trap-hdr">
-            <span class="chip" style="border-color:rgba(239,68,68,0.45);color:#f87171">${esc(m.src)} · ${esc(m.topic)} · ${esc(m.id)}</span>
-            <button class="act-btn" data-clrm="${esc(m.clearFn)}" data-clrid="${esc(m.id)}">🧹 مسح لإعادة الحل</button>
-          </div>
-          <div dir="ltr" style="font-size:13px;font-weight:700;text-align:left;line-height:1.5;margin-bottom:6px">${esc(m.qText)}</div>
-          <div style="font-size:12px;margin-bottom:5px"><span style="color:#f87171">إجابتك: <strong>${esc(m.picked)}</strong></span> &nbsp;|&nbsp; <span style="color:#22c55e">الصح: <strong>${esc(m.ans)}</strong></span></div>
-          ${m.whyEn ? `<div dir="ltr" class="trap-blk ok"><div class="en-t">${esc(m.whyEn)}</div></div>` : ""}
-          ${m.whyAr ? `<div dir="rtl" class="trap-blk why"><div class="ar-t">${esc(m.whyAr)}</div></div>` : ""}
-        </article>`).join("")
-      : `<div class="hero"><p style="font-size:13.5px;line-height:1.6">🎉 ممتاز! مفيش أخطاء مسجّلة دلوقتي! أي سؤال تغلط فيه في الكويزات أو الامتحانات التجريبية هيظهر هنا تلقائيًا متصنّف بالموضوع.</p></div>`;
+    const srcOrder = [["ALL","الكل"],["RQ","أسئلة المواضيع"],["MOCK1","MOCK 1"],["MOCK2","MOCK 2"],["MOCK3","MOCK 3"],["MOCK-90","MOCK-90"],["FIN-05","FIN-05"],["LAB","Lab Quiz"]];
+    const srcChips = srcOrder.map(([k, lbl]) => {
+      const cnt = k === "ALL" ? allMistakes.length : (bySrc[k] || 0);
+      if (k !== "ALL" && cnt === 0) return "";
+      return `<button class="fbtn ${mistFilter === k ? "on" : ""}" data-msrc="${k}">${lbl} (${cnt})</button>`;
+    }).join("");
+
+    const listHTML = slice.length
+      ? slice.map(m => renderMistakeFullCard(m)).join("")
+      : `<div class="hero"><p style="font-size:13.5px;line-height:1.6">${allMistakes.length ? "مفيش أخطاء مطابقة للفلتر ده." : "🎉 ممتاز! مفيش أخطاء مسجّلة دلوقتي! أي سؤال تغلط فيه في الكويزات أو الموكس أو تدريب التحاليل هيترحّل هنا تلقائيًا <strong>بنفس السؤال وكل الاختيارات واختيارك والإجابة الصح والشرح الكامل ليه الصح وليه الغلط والفخ</strong>!"}</p></div>`;
 
     el.innerHTML = `
       <div class="hero">
         <div class="hero-top">
           <div>
-            <h1>🎯 بنك الأخطاء ونقط الضعف</h1>
-            <p>بيجمع كل الأسئلة اللي غلطت فيها تلقائيًا من الكويزات والموكس ويرتّبها لك عشان تقفل ثغراتك.</p>
+            <h1>🎯 بنك الأخطاء الكامل ونقط الضعف</h1>
+            <p>أي سؤال تغلط فيه بيترحّل هنا تلقائيًا <strong>بالسؤال كامل، وكل الاختيارات، واختيارك، والصح، والشرح الكامل ليه الصح وليه الغلط والفخ</strong>.</p>
           </div>
           <button class="pill" id="mistBackBtn">↩️ المواضيع</button>
         </div>
-        <div class="stats-grid" style="grid-template-columns:repeat(2,1fr)">
-          <div class="stat-box"><div class="stat-val">${mistakes.length}</div><div class="stat-lbl">إجمالي الأخطاء</div></div>
-          <div class="stat-box"><div class="stat-val">${sortedTopics.length}</div><div class="stat-lbl">مواضيع محتاجة مراجعة</div></div>
+        <div class="stats-grid" style="grid-template-columns:repeat(3,1fr)">
+          <div class="stat-box"><div class="stat-val">${allMistakes.length}</div><div class="stat-lbl">إجمالي الأخطاء</div></div>
+          <div class="stat-box"><div class="stat-val">${sortedTopics.length}</div><div class="stat-lbl">مواضيع للتركيز</div></div>
+          <div class="stat-box"><div class="stat-val">${filtered.length}</div><div class="stat-lbl">معروضة الآن</div></div>
         </div>
       </div>
       ${bpHTML}
       ${radarHTML}
-      ${listHTML}`;
+      ${allMistakes.length ? `
+        <div style="display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap;align-items:center">
+          <input id="mistSearchInp" value="${esc(mistQuery)}" placeholder="ابحث جوه أخطائك (سؤال، اختيار، دواء، موضوع، EN/عربي)..." style="flex:1;min-width:190px;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:13px">
+          ${mistTopic ? `<button class="fbtn on" id="mistClrTopic">الموضوع: ${esc(mistTopic)} ✕</button>` : ""}
+        </div>
+        <div class="chip-row" style="margin-bottom:10px;gap:6px;flex-wrap:wrap">${srcChips}</div>` : ""}
+      ${listHTML}
+      ${pages > 1 ? `
+        <div class="pager">
+          <button class="back-btn" id="mistPrev" ${mistPage === 0 ? "disabled" : ""}>السابق</button>
+          <span class="chip">${mistPage + 1} / ${pages}</span>
+          <button class="back-btn" id="mistNext" ${mistPage >= pages - 1 ? "disabled" : ""}>التالي</button>
+        </div>` : ""}`;
 
+    refreshMistakeBadge();
     $("mistBackBtn").addEventListener("click", () => switchTab("topics"));
+    const mct = $("mistClrTopic");
+    if (mct) mct.addEventListener("click", () => { mistTopic = ""; mistPage = 0; renderMistakesView(); });
+    el.querySelectorAll("[data-mtopic]").forEach(b => b.addEventListener("click", () => {
+      const t = b.dataset.mtopic;
+      mistTopic = (mistTopic === t) ? "" : t;
+      mistPage = 0;
+      renderMistakesView();
+    }));
+    el.querySelectorAll("[data-msrc]").forEach(b => b.addEventListener("click", () => {
+      mistFilter = b.dataset.msrc;
+      mistPage = 0;
+      renderMistakesView();
+    }));
+    const msi = $("mistSearchInp");
+    if (msi) msi.addEventListener("input", (e) => {
+      mistQuery = e.target.value;
+      mistPage = 0;
+      const pos = e.target.selectionStart;
+      renderMistakesView().then(() => { const ni = $("mistSearchInp"); if (ni) { ni.focus(); ni.setSelectionRange(pos, pos); } });
+    });
+    el.querySelectorAll("[data-mretry-start]").forEach(b => b.addEventListener("click", () => {
+      mistRetry[b.dataset.mretryStart] = "OPEN";
+      renderMistakesView();
+    }));
+    el.querySelectorAll("[data-mretry-cancel]").forEach(b => b.addEventListener("click", () => {
+      delete mistRetry[b.dataset.mretryCancel];
+      renderMistakesView();
+    }));
+    el.querySelectorAll("[data-mretry-pick]").forEach(b => b.addEventListener("click", () => {
+      const uid = b.dataset.mretryPick, opt = b.dataset.mretryOpt;
+      mistRetry[uid] = opt;
+      const item = allMistakes.find(x => x.uid === uid);
+      if (item && opt !== item.ans) {
+        recordMistakeIfWrong(item.store, item.id, opt, item.ans, { topic: item.topic, src: item.src });
+        saveState();
+        toast("لسه غلط — راجع الشرح الكامل تحت وجرّب تاني!");
+      } else if (item) {
+        toast("🎉 ممتاز! جبتها صح المرة دي!");
+      }
+      renderMistakesView();
+    }));
+    el.querySelectorAll("[data-mist-master]").forEach(b => b.addEventListener("click", () => {
+      const uid = b.dataset.mistMaster, store = b.dataset.mistStore, id = b.dataset.mistId, ans = b.dataset.mistAns;
+      delete STATE.mistakes[uid];
+      delete mistRetry[uid];
+      if (store === "rq") STATE.rq[id] = ans;
+      else if (store === "fin05") STATE.fin05[id] = ans;
+      else if (store === "labQuiz") STATE.labQuiz[id] = ans;
+      else if (STATE.mocks && STATE.mocks[store]) STATE.mocks[store][id] = ans;
+      saveState();
+      renderMistakesView();
+      toast("✅ اتشالت من بنك الأخطاء واتسجلت صح!");
+    }));
     el.querySelectorAll("[data-clrm]").forEach(b => b.addEventListener("click", () => {
-      const store = b.dataset.clrm, id = b.dataset.clrid;
+      const store = b.dataset.clrm, id = b.dataset.clrid, uid = b.dataset.clruid;
+      delete STATE.mistakes[uid];
+      delete mistRetry[uid];
       if (store === "rq") delete STATE.rq[id];
       else if (store === "fin05") delete STATE.fin05[id];
       else if (store === "labQuiz") delete STATE.labQuiz[id];
       else if (STATE.mocks && STATE.mocks[store]) delete STATE.mocks[store][id];
-      saveState(); renderMistakesView();
-      toast("🧹 تم مسح الإجابة — جاهزة لإعادة الحل!");
+      saveState();
+      renderMistakesView();
+      toast("🧹 تم مسحها من بنك الأخطاء وجاهزة لإعادة الحل!");
     }));
+    const mp = $("mistPrev"), mn = $("mistNext");
+    if (mp) mp.addEventListener("click", () => { if (mistPage > 0) { mistPage--; renderMistakesView(); window.scrollTo(0, 0); } });
+    if (mn) mn.addEventListener("click", () => { if (mistPage < pages - 1) { mistPage++; renderMistakesView(); window.scrollTo(0, 0); } });
   }
 
 
