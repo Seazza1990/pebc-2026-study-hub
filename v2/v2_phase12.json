@@ -543,54 +543,54 @@
       "primaryTopic": "NC-05",
       "tier": "T1",
       "title_en": "Dopamine / Vasopressor (mcg/kg/min → mL/h)",
-      "en": "Convert **mcg/kg/min** to **mL/h**: mL/h = [(mcg/kg/min) × wt (kg) × 60] ÷ conc (mcg/mL) — always convert bag mg → **mcg (×1000)** before dividing! [IV Math].",
-      "ar": "للتحويل من جرعة الدوبامين أو أدوية رفع الضغط (mcg/kg/min) لمعدل المضخة (mL/h): المعادلة هي [(mcg/kg/min) × الوزن بالكجم × 60] مقسوماً على تركيز الكيس بوحدة mcg/mL. ولازم دايماً تحوّل المجم المكتوب على الكيس إلى ميكروجرام (بالضرب × 1000) قبل ما تقسم!",
-      "why_en": "Matches numerator units (mcg/h after multiplying min by 60) with denominator concentration (mcg/mL) so critical vasoactive drugs are infused safely.",
-      "why_ar": "لأن أدوية الضغط خطيرة جداً، لازم توحّد الوحدات: تضرب في 60 عشان تحول الدقيقة لساعة، وتضرب الكيس في 1000 عشان تحول المجم لميكروجرام، كده يطلع الناتج mL/h مضبوط.",
-      "exc_en": "Trap: Leaving bag concentration in mg/mL (1000-fold overdose!) or forgetting the ×60 factor (60-fold underdose!) when converting from min to h.",
-      "exc_ar": "غلطة الألف ضعف! لو قسمت على تركيز الكيس بالـ mg/mL بدل mcg/mL هتدي المريض 1000 ضعف الجرعة. ولو نسيت تضرب في 60 هتدي 1/60 من الجرعة والضغط هيقع.",
+      "en": "**Converting mcg/kg/min to Pump Rate (mL/h)! (IV Math):** **Universal critical-care formula (dopamine, norepinephrine, dobutamine, nitroglycerin!):** **mL/h = [ordered (mcg/kg/min) × weight (kg) × 60] ÷ bag concentration (mcg/mL)**! **MANDATORY UNIT CHECK:** **Convert bag drug from mg → mcg (multiply × 1,000!) BEFORE dividing** (*example: **400 mg in 250 mL** = **400,000 mcg ÷ 250 mL = 1,600 mcg/mL**!*). **Worked example:** 70 kg patient on dopamine **5 mcg/kg/min** (1,600 mcg/mL): (5 × 70 × 60) ÷ 1,600 = **13.1 mL/h**!",
+      "ar": "**تحويل جرعة mcg/kg/min إلى سرعة المضخة (mL/h)! (IV Math):** **المعادلة الذهبية للعناية المركزة (دوبامين، نورإبينفرين، دوبيوتامين، نيتروجليسرين):** **mL/h = [الجرعة (mcg/kg/min) × الوزن (كجم) × 60] ÷ تركيز الكيس (mcg/mL)**! **فحص الوحدات الإلزامي:** **حوّل الدواء في الكيس من mg إلى mcg (اضرب × 1,000!) قبل القسمة** (*مثال: **400 مجم في 250 مل** = **400,000 mcg ÷ 250 = 1,600 mcg/mL**!*). **مثال محلول:** مريض 70 كجم على دوبامين **5 mcg/kg/min**: (5 × 70 × 60) ÷ 1,600 = **13.1 مل/ساعة**!",
+      "why_en": "Two classic traps break critical-care infusion math: forgetting × 60 (minutes to hours!) and forgetting × 1,000 (bag mg to mcg!) — together they produce 60× or 1,000× lethal errors on vasoactive drips!",
+      "why_ar": "غلطة واحدة هنا بتودي المريض في داهية (60 مرة أو 1,000 مرة غلط!): دايماً افتكر الضرب في **60** (من دقيقة لساعة)، وتحويل كيس المحلول من **mg لـ mcg (× 1,000)** قبل ما تقسم! راجع دايماً هل الرقم النهائي منطقي لمضخة وريدية!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **75 kg patient ordered dopamine 10 mcg/kg/min using bag '400 mg / 250 mL D5W' (= 1,600 mcg/mL) — rate = (10 × 75 × 60) ÷ 1,600 = 28.1 mL/h!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Forgetting × 60 (calculating mL/min instead of mL/h!)**, **dividing mcg by mg/mL (1,000× overdose!)**, OR **skipping the patient weight (kg)!**\n**Right Pick & Exact Reason:**\n• **mL/h = [mcg/kg/min × wt (kg) × 60] ÷ bag (mcg/mL)!** **Convert bag mg × 1,000 → mcg FIRST!** **Check pump-rate plausibility!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **مريض 75 كجم موصوفله دوبامين 10 mcg/kg/min من كيس 400 مجم في 250 مل (= 1,600 mcg/mL) — السرعة = 28.1 مل/ساعة!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **نسيان الضرب في 60 (حساب مل/دقيقة بدل ساعة!)**، **قسمة mcg على mg/mL (خطأ 1,000×!)**، أو **إهمال وزن المريض!**\n**الصح إيه وليه بالتفصيل:**\n• **mL/h = (mcg/kg/min × الوزن × 60) ÷ تركيز الكيس بـ mcg/mL!** **حوّل الكيس لـ mcg (× 1,000) أولاً!**",
       "subs": [
         [
-          "mL/h = (mcg/kg/min × wt kg × 60) ÷ (mcg/mL)",
-          "مل/ساعة = (الجرعة × الوزن × 60) ÷ تركيز الكيس mcg/mL"
+          "mL/h = [mcg/kg/min × wt × 60] ÷ (mcg/mL)",
+          "مل/ساعة = (mcg/kg/min × وزن × 60) ÷ التركيز"
         ],
         [
-          "Convert bag: mg × 1000 = mcg",
-          "حوّل تركيز الكيس: المجم × 1000 = ميكروجرام"
+          "Convert bag mg → mcg (× 1,000) FIRST!",
+          "حوّل الكيس من mg إلى mcg (× 1,000) أولاً"
         ],
         [
-          "Verify: mcg/h ÷ mcg/mL = mL/h",
-          "تأكد من الوحدات: mcg/h ÷ mcg/mL = mL/h"
+          "Forgetting × 60 or × 1,000 = fatal IV error",
+          "نسيان × 60 أو × 1,000 خطأ وريدي قاتل"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-022",
       "primaryTopic": "NC-05",
       "tier": "T1",
       "title_en": "Insulin & Magnesium Continuous Drips",
-      "en": "Convert ordered **units/h** (insulin) or **g/h** (MgSO4) directly via concentration: mL/h = ordered rate ÷ bag conc per mL; check double-check flag for high-alert infusions [ISMP Canada].",
-      "ar": "لتحويل تسريب مستمر مطلوب بوحدة units/h (زي الإنسولين الوريدي) أو بوحدة g/h (زي كبريتات الماغنيسيوم MgSO4) مباشرة لمعدل المضخة mL/h: اقسم المعدل المطلوب على تركيز الكيس لكل 1 مل. وافتكر إن المحاليل دي عالية الخطورة (high-alert) ولازم تتراجع مرتين بشكل مستقل (double-check) حسب توصيات ISMP Canada.",
-      "why_en": "Cancelling dose units directly with bag concentration per mL delivers the exact pump rate, while mandatory independent double-checks catch fatal decimal or bag-selection errors.",
-      "why_ar": "لما تختصر وحدة الجرعة فوق وتحت بيطلعلك معدل المضخة mL/h مباشرة، وبما إن الإنسولين والماغنيسيوم من الأدوية عالية الخطورة فالمراجعة المزدوجة بتمنع أي غلطة قاتلة.",
-      "exc_en": "Trap: Using total bag amount (e.g., 4 g MgSO4 in 100 mL) instead of concentration per mL (0.04 g/mL), or forgetting MgSO4 loading vs maintenance rates.",
-      "exc_ar": "أوعى تقسم على إجمالي الدواء اللي في الكيس (مثلاً 4 جرام) وتنسى حجم الكيس (100 مل)! لازم تحسب التركيز لكل 1 مل الأول، وخلي بالك لو فيه خطأ في تركيز الكيس اللي تم اختياره.",
+      "en": "**Direct Infusion Rates — Insulin (units/h) & MgSO4 (g/h) + ISMP Double-Check! (ISMP Canada):** **No weight factor needed when ordered directly as units/h or g/h!** **Formula:** **mL/h = ordered rate ÷ bag concentration (per mL)**! *(Example 1: **regular insulin 6 units/h** using **100 units / 100 mL NS [1 unit/mL]** → **6 mL/h**! Example 2: **MgSO4 2 g/h** using **20 g / 500 mL [0.04 g/mL]** → 2 ÷ 0.04 = **50 mL/h**!)* **ISMP Canada High-Alert Safety:** **IV insulin, IV heparin, & IV MgSO4** require an **INDEPENDENT DOUBLE-CHECK** (*both drug/conc/rate/pump programming!*) & smart-pump DERS guardrails!",
+      "ar": "**معدلات الضخ المباشر — الإنسولين (وحدة/ساعة) والمغنيسيوم (جم/ساعة) مع التحقق المزدوج! (ISMP Canada):** **بدون وزن لما الأمر ييجي مباشرة بوحدة/ساعة أو جم/ساعة!** **المعادلة:** **mL/h = السرعة المطلوبة ÷ تركيز الكيس في المل الواحد**! *(مثال 1: **إنسولين 6 وحدات/ساعة** من كيس **100 وحدة / 100 مل [1 وحدة/مل]** ← **6 مل/ساعة**! مثال 2: **MgSO4 بمعدل 2 جم/ساعة** من كيس **20 جم / 500 مل [0.04 جم/مل]** ← **50 مل/ساعة**!)* **قاعدة ISMP Canada:** الأدوية عالية الخطورة (**الإنسولين والهيبارين وMgSO4 الوريدي**) تحتاج **تحقق مزدوج مستقل (independent double-check)!**",
+      "why_en": "Watch unit traps on magnesium (grams vs mg vs mmol!) and insulin (NEVER write 'U' — write 'units' per ISMP Canada May 2025!) — plus always pair high-alert IV infusions with an independent double-check!",
+      "why_ar": "تلات نقاط أمان مهمة جداً: (1) اقسم المعدل المطلوب على تركيز المل الواحد بنفس الوحدة (وحدة على وحدة، أو جم على جم)! (2) **ممنوع كتابة حرف 'U' للإنسولين** — اكتب **units** كاملة (ISMP Canada مايو 2025)! (3) **التحقق المزدوج المستقل** إجباري مع الإنسولين والهيبارين وMgSO4 الوريدي!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **DKA order reads 'regular insulin 5 units/h' (bag 100 units / 250 mL = 0.4 units/mL) → rate = 12.5 mL/h — plus asks mandatory ISMP step (independent double-check!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Dividing 5 units/h by 250 mL directly**, **using banned abbreviation 'U' instead of 'units'**, OR **skipping independent double-check on high-alert IV insulin/MgSO4!**\n**Right Pick & Exact Reason:**\n• **mL/h = ordered rate ÷ bag conc (same units/mL)!** **ISMP May 2025: write 'units' (NOT 'U'!) & independent double-check for high-alert IV infusions!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **أمر DKA: 'إنسولين 5 وحدات/ساعة' من كيس 100 وحدة في 250 مل (= 0.4 وحدة/مل) ← السرعة 12.5 مل/ساعة مع تحقق مزدوج مستقل!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **القسمة على 250 مباشرة**، **استخدام الاختصار المحظور 'U' بدل 'units'**، أو **تخطي التحقق المزدوج للأدوية عالية الخطورة!**\n**الصح إيه وليه بالتفصيل:**\n• **mL/h = المعدل المطلوب ÷ تركيز المل الواحد!** **اكتب units كاملة (ممنوع U) مع تحقق مزدوج مستقل!**",
       "subs": [
         [
-          "mL/h = ordered rate ÷ bag conc per mL",
-          "مل/ساعة = المعدل المطلوب ÷ تركيز الكيس لكل 1 مل"
+          "mL/h = ordered rate ÷ bag conc (per mL)",
+          "مل/ساعة = المعدل المطلوب ÷ تركيز المل الواحد"
         ],
         [
-          "Insulin: (units/h) ÷ (units/mL) = mL/h",
-          "إنسولين: (وحدة/ساعة) ÷ (وحدة/مل) = مل/ساعة"
+          "Match units (g/g, units/units); BAN letter U!",
+          "وحّد الوحدات وامنع اختصار U تماماً (ISMP)"
         ],
         [
-          "High-alert (ISMP): independent double-check",
-          "أدوية عالية الخطورة: مراجعة مزدوجة مستقلة"
+          "High-alert IVs: independent double-check!",
+          "الأدوية عالية الخطورة: تحقق مزدوج مستقل"
         ]
       ],
       "sourceBook": "CAL",
@@ -599,211 +599,211 @@
         "END"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-023",
       "primaryTopic": "NC-05",
       "tier": "T1",
       "title_en": "Percentage Strengths (% w/v, % v/v, % w/w)",
-      "en": "**% w/v** = g/100 mL (**1% = 10 mg/mL**); **% v/v** = mL/100 mL; **% w/w** = g/100 g; remember % always means **parts per 100** (e.g., 0.9% NaCl = 0.9 g/100 mL = 9 mg/mL) [Calc Core].",
-      "ar": "النسب المئوية الصيدلانية دايماً بتعني أجزاء لكل 100: نسبة % w/v يعني جرام في كل 100 مل (يعني 1% = 10 مجم/مل)، و % v/v يعني مل في كل 100 مل، و % w/w يعني جرام في كل 100 جرام. مثلاً محلول الملح 0.9% NaCl بيساوي 0.9 جرام في 100 مل يعني 9 مجم/مل.",
-      "why_en": "Provides an instant conversion factor (1% w/v = 10 mg/mL) used across nearly every compounding, IV, ophthalmic, and pediatric dosing calculation.",
-      "why_ar": "معرفة إن 1% w/v بتساوي 10 مجم/مل ده اختصار ذهبي بيوفر عليك نص الوقت في الامتحان وبيخليك تحول أي تركيز كريم أو أمبول أو محلول في ثانيتين.",
-      "exc_en": "Trap: Treating % w/w as g/100 mL without specific gravity for liquids (wrong when SG ≠ 1), or forgetting to move the decimal one place when going % → mg/mL.",
-      "exc_ar": "أوعى تعامل % w/w زي % w/v في السوايل إلا لو الكثافة النوعية 1 (زي المية)! وبالنسبة للتحويل السريع: اضرب رقم النسبة المئوية × 10 تطلعلك mg/mL علطول (مثلاً 2% = 20 مجم/مل).",
+      "en": "**Percentage Strengths (% w/v, % v/v, % w/w) & the Golden 1% = 10 mg/mL Rule! (Calc Core):** **Every % means 'parts per 100'!** **(1) % w/v (weight-in-volume):** **grams per 100 mL** → **FASTEST SHORTCUT: 1% w/v = 10 mg/mL**! (*Multiply % by 10 to get mg/mL instantly:* **0.9% NaCl = 9 mg/mL**; **2% lidocaine = 20 mg/mL**; **0.5% Timolol = 5 mg/mL**; **5% dextrose = 50 mg/mL**!) **(2) % v/v (liquid-in-liquid):** **mL per 100 mL**! **(3) % w/w (solid-in-solid / creams / ointments):** **grams per 100 g**! *(Never mix % w/w with mL without specific gravity!)*",
+      "ar": "**النسب المئوية (% w/v و% v/v و% w/w) وقاعدة 1% = 10 mg/mL الذهبية! (Calc Core):** **أي % معناها 'جزء من 100'!** **(1) % w/v (وزن في حجم):** **جرام لكل 100 مل** ← **أسرع اختصار في الامتحان: 1% w/v = 10 mg/mL!** (*اضرب % × 10 مباشرة:* **0.9% NaCl = 9 مجم/مل**؛ **2% ليدوكايين = 20 مجم/مل**؛ **0.5% تيمولول = 5 مجم/مل**؛ **5% دكستروز = 50 مجم/مل**!) **(2) % v/v:** مل لكل 100 مل! **(3) % w/w (كريمات/مراهم):** جرام لكل 100 جرام!",
+      "why_en": "The shortcut '1% w/v = 10 mg/mL' solves lidocaine max-dose, eye-drop, and IV-dextrose problems in seconds — remembering that 1 g ÷ 100 mL = 1,000 mg ÷ 100 mL = 10 mg/mL!",
+      "why_ar": "أسرع اختصار هيوفرلك نص وقت مسائل التركيزات في PEBC: **اضرب % × 10 يطلعلك mg/mL فوراً!** ليدوكايين 2% = 20 مجم/مل! دكستروز 5% = 50 مجم/مل! محلول ملح 0.9% = 9 مجم/مل! وبلاش تخلط % w/w بالمل من غير الكثافة النوعية (SG)!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Max lidocaine 4.5 mg/kg for 70 kg patient (= 315 mg) using 2% lidocaine (20 mg/mL!) → max volume = 315 ÷ 20 = 15.75 mL!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Calling 1% = 1 mg/mL (10× error!)**, **calling 0.9% NaCl = 0.9 mg/mL**, OR **treating 50% dextrose as 50 mg/mL (it is 500 mg/mL!)!**\n**Right Pick & Exact Reason:**\n• **1% w/v = 1 g/100 mL = 10 mg/mL (multiply % × 10)!** **% v/v = mL/100 mL | % w/w = g/100 g!** **Check 2% = 20 mg/mL!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **أقصى ليدوكايين 4.5 مجم/كجم لمريض 70 كجم (= 315 مجم) من ليدوكايين 2% (20 مجم/مل!) ← أقصى حجم = 15.75 مل!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **اعتبار 1% = 1 مجم/مل (خطأ 10×!)**، **حساب 0.9% = 0.9 مجم/مل**، أو **اعتبار دكستروز 50% = 50 مجم/مل (الصح 500!)!**\n**الصح إيه وليه بالتفصيل:**\n• **1% w/v = 1 جم/100 مل = 10 مجم/مل (اضرب % × 10)!** **% v/v = مل/100 مل | % w/w = جم/100 جم!**",
       "subs": [
         [
-          "% w/v = g/100 mL → 1% = 10 mg/mL",
-          "% w/v = جم/100 مل → يعني 1% = 10 مجم/مل"
+          "% w/v = g/100 mL → ALWAYS 1% = 10 mg/mL!",
+          "% w/v = جم/100 مل ← دايماً 1% = 10 مجم/مل"
+        ],
+        [
+          "0.9% NaCl = 9 mg/mL | 2% lido = 20 mg/mL",
+          "ملح 0.9% = 9 مجم/مل | ليدوكايين 2% = 20 مجم/مل"
         ],
         [
           "% v/v = mL/100 mL | % w/w = g/100 g",
           "% v/v = مل/100 مل | % w/w = جم/100 جم"
-        ],
-        [
-          "Shortcut: multiply % w/v × 10 for mg/mL",
-          "اختصار: اضرب رقم % × 10 تجيب mg/mL"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-025",
       "primaryTopic": "NC-05",
       "tier": "T1",
       "title_en": "Parts Per Million (ppm)",
-      "en": "**1 ppm** = 1 g / 1,000,000 mL = **1 mg/L** = **0.0001%** (e.g., 5 ppm fluoride = 5 mg/L; 1:200,000 epi in local anesthetic = 5 mcg/mL) [Calc Core].",
-      "ar": "وحدة جزء في المليون (1 ppm) معناها 1 جرام لكل 1,000,000 مل (أو جرام)، وده بيساوي 1 مجم/لتر (mg/L) أو 0.0001%. أمثلة: 5 ppm فلورايد يعني 5 مجم فلورايد لكل لتر مية، ومحلول إبينيفرين 1:200,000 جوه المخدر الموضعي بيساوي 5 mcg/mL (يعني 5 ppm).",
-      "why_en": "Provides a clean way to express ultra-dilute concentrations (fluoride, chlorhexidine, trace additives, epinephrine in local anesthetics) without long leading zeros.",
-      "why_ar": "لما التركيزات تكون صغيرة جداً زي الفلورايد في المية أو الإبينيفرين مع البنج الموضعي، استخدام ppm بيخلي الأرقام سهلة القراءة وبيمنع أخطاء الأصفار العشرية الكتير.",
-      "exc_en": "Trap: Confusing 1 ppm (1 mg/L = 1 mcg/mL) with 1 mg/mL (which is actually 1000 ppm!), or shifting the decimal incorrectly when converting % ↔ ppm (1% = 10,000 ppm).",
-      "exc_ar": "خلي بالك من الأصفار! كل 1% بتساوي 10,000 ppm، و 1 ppm بتساوي 1 mcg/mL أو 1 mg/L مش 1 mg/mL (دي تبقى 1000 ppm!).",
+      "en": "**Ratio Strength (1:X) & Parts Per Million (ppm) — Classic Epinephrine Trap! (Calc Core):** **1) 1 ppm (part per million)** = **1 g per 1,000,000 mL** = **1 mg/L** = **1 mcg/mL** = **0.0001%**! **2) Ratio Strength (1:X w/v):** **1 gram per X mL**! **Must-know PEBC epinephrine strengths:** **(a) 1:1,000 (1 mg/mL)** = **IM anaphylaxis** (*0.3–0.5 mg = 0.3–0.5 mL!*); **(b) 1:10,000 (0.1 mg/mL = 100 mcg/mL)** = **IV cardiac arrest** (*1 mg = 10 mL!*); **(c) 1:100,000 (10 mcg/mL)** & **1:200,000 (5 mcg/mL)** = **added to local anesthetics!**",
+      "ar": "**التركيز النسبي (1:X) وأجزاء المليون (ppm) — فخ الإبينفرين الشهير! (Calc Core):** **(1) 1 ppm** = **1 جم لكل 1,000,000 مل** = **1 مجم/لتر** = **1 مكجم/مل** = **0.0001%**! **(2) التركيز النسبي (1:X):** **1 جرام لكل X مل**! **أشهر تركيزات الإبينفرين في الامتحان:** **(أ) 1:1,000 (1 مجم/مل)** = **عضلي للحساسية المفرطة** (*0.3–0.5 مل*)؛ **(ب) 1:10,000 (0.1 مجم/مل = 100 مكجم/مل)** = **وريدي للإنعاش القلبي**؛ **(ج) 1:100,000 (10 مكجم/مل)** و**1:200,000 (5 مكجم/مل)** = **مع المخدرات الموضعية!**",
+      "why_en": "Confusing 1:1,000 (1 mg/mL, IM anaphylaxis!) with 1:10,000 (0.1 mg/mL, IV code!) is a classic 10-fold fatal error — and ppm converts effortlessly because 1 ppm = 1 mg/L = 1 mcg/mL!",
+      "why_ar": "تحويلة سريعة وفخ قاتل مع بعض: **1 ppm = 1 mg/L = 1 mcg/mL = 0.0001%**! وفي الإبينفرين احفظ: **1:1,000 = 1 مجم/مل (عضلي IM للحساسية!)**، **1:10,000 = 0.1 مجم/مل (وريدي للإنعاش!)**، **1:200,000 = 5 مكجم/مل (مع المخدر الموضعي!)** — أوعى تخلطهم فتضاعف الجرعة 10 مرات!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **How many mcg of epinephrine are in 20 mL of 1% lidocaine w/ 1:200,000 epinephrine? (1:200,000 = 5 mcg/mL × 20 mL = 100 mcg!)**\n**Common Wrong Pick & Why People Fall for It:**\n• **Confusing 1:1,000 (1 mg/mL) w/ 1:10,000 (0.1 mg/mL — 10× error!)**, **calling 1 ppm = 0.001% (it's 0.0001%!)**, OR **forgetting ratio = g/mL!**\n**Right Pick & Exact Reason:**\n• **1 ppm = 1 mg/L = 1 mcg/mL = 0.0001%!** **Ratio 1:X = 1 g per X mL!** **Epi: 1:1,000 = 1 mg/mL | 1:10,000 = 0.1 mg/mL | 1:200,000 = 5 mcg/mL!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **كام ميكروجرام إبينفرين في 20 مل من ليدوكايين 1% مع إبينفرين 1:200,000؟ (1:200,000 = 5 مكجم/مل × 20 = 100 مكجم!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **خلط 1:1,000 بـ 1:10,000 (خطأ 10 أضعاف!)**، **اعتبار 1 ppm = 0.001% (الصح 0.0001%!)**، أو **نسيان إن النسبة جم/مل!**\n**الصح إيه وليه بالتفصيل:**\n• **1 ppm = 1 مجم/لتر = 1 مكجم/مل = 0.0001%!** **إبينفرين: 1:1,000 = 1 مجم/مل | 1:10,000 = 0.1 | 1:200,000 = 5 مكجم/مل!**",
       "subs": [
         [
-          "1 ppm = 1 g / 1,000,000 mL = 1 mg/L",
-          "1 ppm = 1 جرام في مليون مل = 1 مجم/لتر"
+          "1 ppm = 1 mg/L = 1 mcg/mL = 0.0001%",
+          "1 ppm = 1 مجم/لتر = 1 مكجم/مل = 0.0001%"
         ],
         [
-          "1 ppm = 1 mcg/mL = 0.0001%",
-          "1 ppm = 1 ميكروجرام/مل = 0.0001%"
+          "Ratio 1:X w/v = 1 g per X mL",
+          "النسبة 1:X تعني 1 جرام لكل X مل"
         ],
         [
-          "Epi 1:200,000 = 5 mcg/mL = 5 ppm",
-          "إبينيفرين 1:200,000 = 5 ميكروجرام/مل = 5 ppm"
+          "Epi: 1:1k=1 mg/mL | 1:10k=0.1 | 1:200k=5 mcg",
+          "إبينفرين: 1:1000=1 مجم | 1:10k=0.1 | 1:200k=5"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-026",
       "primaryTopic": "NC-05",
       "tier": "T1",
       "title_en": "Simple Dilution (C1V1 = C2V2)",
-      "en": "Use **C1 × V1 = C2 × V2** (same units on both sides!) for diluting ONE stock solution with diluent (water = 0%); remember V_diluent = V2 − V1 [Calc Core].",
-      "ar": "قانون التخفيف البسيط (C1 × V1 = C2 × V2): لازم توحّد نفس الوحدات على الطرفين. بنستخدمه لما نخفف محلول واحد مركز (stock solution) بمذيب تركيزه صفر (زي المية). وافتكر دايماً إن حجم المذيب اللي هتضيفه (V_diluent) بيساوي V2 ناقص V1.",
-      "why_en": "Total amount of active solute remains conserved before and after adding pure diluent; only the total volume increases while concentration decreases proportionally.",
-      "why_ar": "كمية المادة الفعالة جوة الكوباية مبتتغيرش لما نزود عليها مية، بس الحجم بيكبر والتركيز بيقل بنفس النسبة، فالقانون ده بيضمن توازن الكمية قبل وبعد التخفيف.",
-      "exc_en": "Trap: Using C1V1 = C2V2 when mixing two non-zero strengths (must use alligation instead!), or answering V1 when the question asks for volume of water/diluent to ADD (V2 − V1).",
-      "exc_ar": "فخين مشهورين: أولاً أوعى تستخدم القانون ده لو بتخلط تركيزين غير الصفر (لازم Alligation). ثانياً اقرأ السؤال عايز حجم المحلول المركز (V1) ولا حجم المية اللي هتضيفها (V2 − V1)!",
+      "en": "**Simple Dilution — C1 × V1 = C2 × V2 (Single Stock + Diluent)! (Calc Core):** **Use C1 × V1 = C2 × V2 when diluting ONE concentrated stock solution with a drug-free diluent (water/NS = 0%)!** **Two golden rules:** **(1) Units MUST match on BOTH sides** (*% with %, mg/mL with mg/mL, mL with mL!*). **(2) Read what the question asks!** **Volume of stock needed = V1**; **Volume of diluent to add = V2 − V1!** *(Example: prepare **500 mL of 10% alcohol** from **95% stock** → V1 = (10 × 500) ÷ 95 = **52.6 mL** stock; **water to add = 500 − 52.6 = 447.4 mL**!)*",
+      "ar": "**التخفيف البسيط — معادلة C1 × V1 = C2 × V2 (محلول واحد ومذيب صفر%)! (Calc Core):** **تُستخدم عند تخفيف محلول مركز واحد بمذيب خالٍ من الدواء (ماء أو ملح = 0%)!** **قاعدتين ذهبيتين:** **(1) وحّد الوحدات على الطرفين** (*% مع %، مل مع مل!*). **(2) اقرأ المطلوب بالظبط!** لو طلب **حجم المحلول المركز = V1**؛ ولو طلب **حجم المذيب المضاف = V2 − V1**! *(مثال: تحضير **500 مل كحول 10%** من **95%** ← V1 = 52.6 مل محلول مركز؛ والماء المضاف = 500 − 52.6 = **447.4 مل**!)*",
+      "why_en": "The single most common C1V1 = C2V2 trap is solving for V1 (stock volume!) and stopping — when the question specifically asks 'how much WATER/DILUENT must be added?' (= V2 − V1)!",
+      "why_ar": "أشهر فخ في أسهل معادلة في المنهج (C1V1 = C2V2): الطالب يحسب V1 (حجم المركز) ويختاره علطول، بينما السؤال بيقول **'كمية الماء/المذيب المضاف؟'** (= V2 − V1)! وكمان خلي بالك لو المحلولين ليهم تركيز غير الصفر ← ساعتها استخدم **Alligation** مش C1V1!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Prepare 250 mL of 1:2,000 (0.05%) benzalkonium Cl from 10% stock — asks mL of WATER to add! (V1 = 1.25 mL; water = 248.75 mL!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Picking V1 (1.25 mL) when question asks diluent (248.75 mL!)**, **mixing % with ratio strength without converting first**, OR **using C1V1 when diluting into a non-zero % base!**\n**Right Pick & Exact Reason:**\n• **C1 × V1 = C2 × V2 (match units BOTH sides; diluent = 0%!)** **Stock = V1 | Diluent added = V2 − V1!** **Two non-zero strengths → Alligation!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **حضّر 250 مل تركيز 0.05% من محلول 10% — طالب حجم الماء المضاف! (V1 = 1.25 مل؛ الماء = 248.75 مل!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **اختيار V1 (1.25 مل) بينما المطلوب المذيب (248.75 مل!)**، **خلط % مع نسبة 1:X بدون توحيد**، أو **استخدامها مع محلول تاني غير صفر%!**\n**الصح إيه وليه بالتفصيل:**\n• **C1×V1 = C2×V2 (وحّد الوحدات؛ المذيب = 0%!)** **المركز = V1 | المذيب = V2 − V1!** **تركيزين غير صفر ← Alligation!**",
       "subs": [
         [
-          "C1 × V1 = C2 × V2 (match units both sides)",
-          "C1 × V1 = C2 × V2 (نفس الوحدات على الجنبين)"
+          "C1 × V1 = C2 × V2 (diluent MUST be 0%!)",
+          "C1 × V1 = C2 × V2 (المذيب يجب أن يكون 0%)"
         ],
         [
-          "Only for ONE stock + 0% diluent (e.g., water)",
-          "فقط لمحلول واحد مركز ومذيب تركيزه 0%"
+          "Stock needed = V1 | Diluent to add = V2 − V1",
+          "حجم المركز V1 | حجم المذيب المضاف = V2 − V1"
         ],
         [
-          "Volume of diluent to add = V2 − V1",
-          "حجم المذيب المضاف = V2 ناقص V1"
+          "Convert ratios (1:X) → % FIRST to match units",
+          "وحّد الوحدات بتحويل 1:X إلى % قبل الحساب"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-027",
       "primaryTopic": "NC-05",
       "tier": "T1",
       "title_en": "Alligation Alternate (Mixing Two Strengths)",
-      "en": "Place **higher %** (top-left), **lower %** (bottom-left), **desired %** (center); subtract diagonally for **parts** (**no negative numbers!**); use when *both* starting concentrations are non-zero [Compounding Math].",
-      "ar": "طريقة الـ Alligation Alternate لما تخلط تركيزين مختلفين عشان تحصل على تركيز وسط: اكتب التركيز الأعلى فوق على الشمال، والأقل تحت على الشمال، والتركيز المطلوب في النص. اطرح بالقطر عشان تطلع الأجزاء (بدون أي علامة سالب أبداً!). وبتستخدم الطريقة دي لما يكون التركيزين الاتنين أكبر من صفر.",
-      "why_en": "Determines the exact mixing ratio of two non-zero starting strengths needed to achieve an intermediate target concentration without algebraic errors.",
-      "why_ar": "الطريقة القطرية دي بتعملك حساب المعادلتين في خطوة واحدة سريعة جداً بتحدد بيها كام جزء من القوي وكام جزء من الضعيف عشان توصل للتركيز اللي في النص بالظبط.",
-      "exc_en": "Trap: Mixing up which parts belong to which strength (top-right parts belong to top-left HIGHER %, bottom-right parts belong to bottom-left LOWER %), or forgetting to divide by TOTAL parts.",
-      "exc_ar": "فخ دايم: الأجزاء اللي بتطلع فوق على اليمين تخص التركيز الأعلى اللي فوق على الشمال، واللي تحت يخص الأقل! ومتنساش تقسم على مجموع الأجزاء الكلي مش على رقم واحد.",
+      "en": "**Alligation Alternate — Mixing Two Non-Zero Strengths! (Compounding Math):** **Use when mixing TWO starting strengths (HIGH% and LOW%, BOTH non-zero!) to reach a middle DESIRED%!** **Tic-tac-toe grid:** **(1)** Top-left = **HIGH%**, bottom-left = **LOW%**, center = **DESIRED%**; **(2)** Subtract **diagonally** (**always bigger − smaller — NO negative numbers!**): **top-right parts = DESIRED − LOW** (*for HIGH!*); **bottom-right parts = HIGH − DESIRED** (*for LOW!*); **(3)** **Sum total parts** → multiply fraction (parts ÷ total parts) × final volume/weight!",
+      "ar": "**طريقة Alligation Alternate (المقص) — خلط تركيزين مختلفين غير صفر! (Compounding Math):** **استخدمها لما تخلط تركيزين (عالي وقليل) عشان توصل لتركيز مطلوب في النص:** **(1)** فوق شمال = **العالي**، تحت شمال = **القليل**، في النص = **المطلوب**؛ **(2)** اطرح **بالقطر** (**الكبير − الصغير دايماً، ممنوع سالب!**): الأجزاء فوق يمين = **(المطلوب − القليل)** للعالي! الأجزاء تحت يمين = **(العالي − المطلوب)** للقليل! **(3)** **اجمع الأجزاء** واضرب **(جزء ÷ الإجمالي) × الحجم/الوزن النهائي!**",
+      "why_en": "The #1 alligation mistake is swapping which parts belong to the higher vs lower strength — remember: read horizontally across the grid (top-right parts ALWAYS go to top-left HIGH strength; bottom-right ALWAYS go to bottom-left LOW strength)!",
+      "why_ar": "أشهر غلطة في المقص (Alligation): إنك تعكس أنهي أجزاء تروح للعالي وأنهي للقليل! القاعدة البسيطة: **اطرح بالقطر، واقرأ بالعرض!** الأجزاء اللي فوق يمين هي بتاعة التركيز العالي (اللي جنبها فوق شمال!)، واللي تحت يمين هي بتاعة القليل!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Mix 70% alcohol (top-left) & 20% alcohol (bottom-left) to make 500 mL of 50% alcohol: top-right 30 parts (70%) & bottom-right 20 parts (20%) → 300 mL of 70% & 200 mL of 20%!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Swapping the 300 mL and 200 mL horizontally**, **getting negative numbers by subtracting wrong way**, OR **forgetting D5W/SWFI = 0% (D50W + D5W = 50% & 5%!)!**\n**Right Pick & Exact Reason:**\n• **HIGH (TL), LOW (BL), DESIRED (C) → subtract diagonally (NO negatives!) → read across horizontally → parts ÷ total × final qty!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **اخلط 70% و20% لعمل 500 مل تركيز 50%: فوق يمين 30 جزء (للـ 70%) وتحت يمين 20 جزء (للـ 20%) ← 300 مل من 70% و200 مل من 20%!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **عكس الـ 300 و200 مل**، **طرح غلط يطلع أرقام سالبة**، أو **الافتراض إن D5W صفر% (هو 5%!)!**\n**الصح إيه وليه بالتفصيل:**\n• **عالي فوق، قليل تحت، مطلوب بالنص ← اطرح بالقطر بلا سالب ← اقرأ بالعرض ← (الجزء ÷ الإجمالي) × الكمية!**",
       "subs": [
         [
-          "Top-left: high % | Bottom-left: low % | Center: target",
-          "فوق شمال: أعلى % | تحت شمال: أقل % | النص: المطلوب"
+          "Subtract diagonally: ALWAYS bigger − smaller",
+          "اطرح بالقطر: الكبير − الصغير دايماً بلا سالب"
         ],
         [
-          "Subtract diagonally → parts (NO negatives)",
-          "اطرح بالقطر → تطلع الأجزاء (بدون إشارات سالب)"
+          "Read HORIZONTALLY for which strength gets qty",
+          "اقرأ أفقياً لمعرفة كمية كل تركيز بالظبط"
         ],
         [
-          "Volume of each = (its parts ÷ total parts) × V_total",
-          "الكمية = (أجزائه ÷ مجموع الأجزاء) × الحجم الكلي"
+          "D50W + D5W: D5W is 5% (NOT 0%!), use grid!",
+          "D50W مع D5W: الثاني 5% ليس صفراً فاستخدم المقص"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-028",
       "primaryTopic": "NC-05",
       "tier": "T2",
       "title_en": "Alligation Medial (Weighted Average)",
-      "en": "**Alligation medial** finds the *resulting concentration* when mixing known volumes/weights of multiple strengths: C_mix = Σ(Qᵢ × Cᵢ) ÷ ΣQᵢ [Compounding Math].",
-      "ar": "طريقة الـ Alligation Medial (المتوسط المرجح) بتطلعلك التركيز النهائي الناتج لما تخلط كميات (أحجام أو أوزان) معروفة من كذا تركيز مختلف. المعادلة هي: التركيز النهائي (C_mix) بيساوي مجموع (كمية كل محلول Qi × تركيزه Ci) مقسوماً على مجموع الكميات الكلية (ΣQi).",
-      "why_en": "Calculates the exact weighted-average concentration of a finished mixture before dispensing, checking whether it matches a prescribed or safe target strength.",
-      "why_ar": "لما تخلط كميات مش متساوية بتركيزات مختلفة، مينفعش تاخد المتوسط العادي؛ لازم تضرب كل كمية في تركيزها الأول وتقسم على الإجمالي عشان تعرف التركيز الحقيقي للخلطة.",
-      "exc_en": "Trap: Taking a simple arithmetic mean of percentages (ignores differing volumes/weights!), or mixing % w/w with % w/v without accounting for specific gravity.",
-      "exc_ar": "أوعى تجمع التركيزين وتقسم على 2 إلا لو الكميات متساوية بالظبط! غير كده لازم تستخدم المتوسط المرجح وتوحد الوحدات (مل مع مل أو جم مع جم).",
+      "en": "**Alligation Medial — Weighted Average of Multiple Mixed Strengths! (Compounding Math):** **Use when asked: 'If I mix X mL of A% WITH Y mL of B% (and Z mL of 0% diluent!), what is the FINAL resulting %?'** **Formula:** **C_mix = [Σ(Qᵢ × Cᵢ)] ÷ [ΣQᵢ]** (*weighted average — **NOT** simple average (A + B) ÷ 2 unless equal volumes!*). **Worked example:** Mix **200 mL of 10%** + **300 mL of 20%** + **500 mL of water (0%)**: [(200×10) + (300×20) + (500×0)] ÷ (200+300+500) = 8,000 ÷ 1,000 = **8%**!",
+      "ar": "**Alligation Medial (المتوسط المرجّح) — تركيز الخليط النهائي! (Compounding Math):** **تُستخدم لما يسأل: 'لو خلطت كمية X من تركيز A% مع كمية Y من B% (ومعاهم ماء 0% مثلاً)، التركيز النهائي يبقى كام؟'** **المعادلة:** **C_mix = مجموع (الكمية × التركيز) ÷ مجموع الكميات!** *(متوسط مرجّح — **مش** (A+B)÷2 إلا لو الكميات متساوية!)* **مثال:** **200 مل من 10%** مع **300 مل من 20%** مع **500 مل ماء (0%)**: (2,000 مع 6,000 مع 0) ÷ 1,000 = **8%**!",
+      "why_en": "The classic distractor in alligation medial ignores the volume of plain water/base (0%) in the denominator — ALWAYS include every component's quantity in total ΣQᵢ even when its concentration is 0%!",
+      "why_ar": "أشهر فخ في مسائل المتوسط المرجّح (Alligation Medial): لو ضاف ماء أو قاعدة مرهم (0%)، الطالب بيهملها في المقام! **لازم تحط حجم الماء (0%) في المجموع اللي في المقام تحت!** وممنوع تاخد متوسط بسيط (10+20)/2 لما الكميات تكون مختلفة!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Compounding ointment: 30 g of 1% hydrocortisone mixed with 60 g of 2.5% hydrocortisone + 10 g plain petrolatum (0%): (30+150+0) ÷ 100 = 1.8%!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Omitting the 10 g plain base (0%) from the denominator (dividing by 90 → 2.0%!)**, **taking simple average (1.75%)**, OR **mixing % w/w with % w/v!**\n**Right Pick & Exact Reason:**\n• **C_mix = Σ(Qᵢ × Cᵢ) ÷ ΣQᵢ!** **ALWAYS include plain base/water (0%) volume in the denominator ΣQᵢ!** **Check answer lies between min & max %!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **خلط 30 جم هيدروكورتيزون 1% مع 60 جم من 2.5% مع 10 جم فازلين (0%): (30 مع 150 مع 0) ÷ 100 = 1.8%!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **إهمال الـ 10 جم فازلين (0%) من المقام (قسمة على 90 = 2%!)**، **أخذ متوسط بسيط (1.75%)**، أو **خلط وحدات مختلفة!**\n**الصح إيه وليه بالتفصيل:**\n• **C_mix = مجموع (الكمية × التركيز) ÷ مجموع الكميات!** **لازم تحط المذيب 0% في المقام تحت!**",
       "subs": [
         [
-          "C_mix = Σ(Qi × Ci) ÷ ΣQi",
-          "المعادلة: مجموع (الكمية × التركيز) ÷ مجموع الكميات"
+          "C_mix = Σ(Qᵢ × Cᵢ) ÷ ΣQᵢ (weighted average!)",
+          "التركيز النهائي = مجموع(كمية×تركيز) ÷ مجموع الكميات"
         ],
         [
-          "Use when volumes/weights & % are all known",
-          "تستخدم لما الكميات والتركيزات تكون كلها معروفة"
+          "Include plain water/base (0%) in denominator!",
+          "أدخل حجم الماء أو القاعدة (0%) في المقام دائماً"
         ],
         [
-          "Check result lies between lowest & highest %",
-          "تأكد إن الناتج بين أقل تركيز وأعلى تركيز"
+          "Never use (A+B)/2 unless equal quantities!",
+          "لا تأخذ متوسطاً بسيطاً إلا لو الكميات متساوية"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-029",
       "primaryTopic": "NC-05",
       "tier": "T2",
       "title_en": "Specific Gravity (SG) Conversions",
-      "en": "SG = mass (g) ÷ volume (mL) (water SG = 1.0; glycerin 1.25; ethanol 0.81); **must multiply mL × SG to get grams** before converting % w/w ↔ % w/v! [Calc Core].",
-      "ar": "الكثافة النوعية (SG) بتساوي الكتلة بالجرام مقسومة على الحجم بالمل (SG للمية = 1.0، وللجليسرين = 1.25، وللإيثانول = 0.81). لازم دايماً تضرب الحجم (mL) في الكثافة النوعية (SG) عشان تجيب الجرامات قبل ما تحوّل بين % w/w و % w/v!",
-      "why_en": "Relates mass to volume for liquids denser or lighter than water so compounding recipes expressed by weight can be accurately measured by volume (or vice versa).",
-      "why_ar": "المية بس هي اللي 1 مل منها بيساوي 1 جرام، لكن سوايل زي الجليسرين أتقل والكحول أخف، فالكثافة النوعية هي الكوبري اللي بيحوّل من جرام لمل والعكس بدقة.",
-      "exc_en": "Trap: Dividing instead of multiplying when finding grams (remember: grams = mL × SG, so mL = grams ÷ SG), and note % w/v = (% w/w) × SG.",
-      "exc_ar": "ناس كتير بتتلخبط تضرب ولا تقسم! احفظها كده: الجليسرين تقيل (1.25)، فـ 100 مل منه وزنهم 125 جم (أكتر!) يعني الجرامات = المل × SG. والعكس: المل = الجرام ÷ SG.",
+      "en": "**Specific Gravity (SG) — Converting Volume (mL) ↔ Mass (g)! (Calc Core):** **Formula:** **SG = mass (g) ÷ volume (mL)** → **Grams = mL × SG** | **mL = Grams ÷ SG**! **Memorize standard SGs:** **water = 1.00** | **glycerin = 1.25** (*heavier than water!*) | **ethanol / mineral oil ≈ 0.81–0.88** (*lighter than water!*). **When REQUIRED:** **whenever converting % w/w ↔ % w/v** OR weighing a liquid (*e.g., **100 mL glycerin = 100 × 1.25 = 125 g**; **500 g ethanol [SG 0.8] = 500 ÷ 0.8 = 625 mL**!*).",
+      "ar": "**الكثافة النوعية (Specific Gravity — SG) — التحويل بين المل والجرام! (Calc Core):** **المعادلة:** **SG = الكتلة (جم) ÷ الحجم (مل)** ← **الجرام = مل × SG** | **المل = جم ÷ SG**! **احفظ الكثافات المشهورة:** **الماء = 1.00** | **الجلسرين = 1.25** (*أتقل من الماء!*) | **الإيثانول والزيت المعدني ≈ 0.81–0.88** (*أخف من الماء!*). **متى تستخدمها؟** **عند التحويل بين % w/w و% w/v** أو عند وزن سائل (*مثلاً **100 مل جلسرين = 125 جم**؛ **500 جم إيثانول [0.8] = 625 مل**!*).",
+      "why_en": "Students routinely invert multiplication and division with SG — use a 1-second reality check: glycerin (SG 1.25) is THICK/HEAVY (grams must be BIGGER than mL!), while alcohol (SG 0.81) is LIGHT (mL must be BIGGER than grams!).",
+      "why_ar": "أسهل خدعة عشان ما تعكسش الضرب والقسمة أبداً: الجلسرين تقيل (**SG 1.25**) ← فعدد **الجرامات لازم أكبر من المل**! والكحول خفيف (**SG 0.81**) ← فعدد **المل لازم أكبر من الجرامات**! دايماً راجع المنطق في ثانية بعد ما تحسب!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Formula asks for 250 g of glycerin (SG 1.25) — how many mL? (250 ÷ 1.25 = 200 mL — smaller than 250 g because glycerin is dense!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Multiplying 250 × 1.25 (= 312.5 mL — impossible!)**, **assuming 1 mL = 1 g for oils/syrups/glycerin**, OR **forgetting SG when converting % w/w ↔ % w/v!**\n**Right Pick & Exact Reason:**\n• **SG = g ÷ mL → g = mL × SG | mL = g ÷ SG!** **Reality check: glycerin (1.25) g > mL (more than mL); ethanol (0.81) mL > g (more than g)!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **مطلوب 250 جم جلسرين (SG = 1.25) — كام مل؟ (250 ÷ 1.25 = 200 مل — أقل من 250 جم لأن الجلسرين أتقل من الماء!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **الضرب 250 × 1.25 (= 312.5 مل غلط!)**، **افتراض 1 مل = 1 جم للزيوت والجلسرين**، أو **نسيان SG عند تحويل % w/w ↔ % w/v!**\n**الصح إيه وليه بالتفصيل:**\n• **SG = جم ÷ مل ← جم = مل × SG | مل = جم ÷ SG!** **جلسرين أتقل (جم أكثر)؛ كحول أخف (مل أكثر)!**",
       "subs": [
         [
-          "SG = mass (g) ÷ volume (mL)",
-          "الكثافة النوعية = الكتلة (جم) ÷ الحجم (مل)"
+          "SG = g ÷ mL → g = mL × SG | mL = g ÷ SG",
+          "SG = جم ÷ مل ← جم = مل×SG | مل = جم÷SG"
         ],
         [
           "Water = 1.0 | Glycerin = 1.25 | Ethanol = 0.81",
-          "المية = 1.0 | الجليسرين = 1.25 | الإيثانول = 0.81"
+          "ماء = 1.0 | جلسرين = 1.25 | إيثانول = 0.81"
         ],
         [
-          "g = mL × SG | mL = g ÷ SG",
-          "جم = مل × SG | مل = جم ÷ SG"
+          "ALWAYS required to convert % w/w ↔ % w/v!",
+          "ضرورية دايماً للتحويل بين % w/w و% w/v"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-031",
       "primaryTopic": "NC-05",
       "tier": "T1",
       "title_en": "Millimoles (mmol) Formula",
-      "en": "mmol = mg ÷ MW (g/mol) (**ignores valence!**) — note 1 mmol KCl = 1 mEq K+, whereas **1 mmol CaCl2 = 2 mEq Ca2+**, and **1 mmol MgSO4 = 2 mEq Mg2+** [Electrolytes].",
-      "ar": "قانون الملي مول (mmol) بيساوي الوزن بالمجم مقسوماً على الوزن الجزيئي (MW بوحدة g/mol) وبيتجاهل التكافؤ تماماً! لاحظ الفرق: 1 mmol من KCl بيساوي 1 mEq بوتاسيوم (K+)، إنما 1 mmol من CaCl2 بيساوي 2 mEq كالسيوم (Ca2+)، و 1 mmol من MgSO4 بيساوي 2 mEq ماغنيسيوم (Mg2+).",
-      "why_en": "Canada/SI hospital practice prefers mmol for reporting serum electrolytes and ordering phosphate/calcium/magnesium, avoiding charge confusion across polyvalent salts.",
-      "why_ar": "المستشفيات الكندية بتفضل وحدة mmol لأنها بتحسب عدد الجزيئات مباشرة من غير ما تعتمد على التكافؤ، بس لازم تعرف تحوّل بينها وبين mEq لما تصرف محاليل أو تقرأ مراجع أمريكية.",
-      "exc_en": "Trap: Treating mmol and mEq as 1:1 for divalent ions (Ca2+, Mg2+) — confusing 10 mmol MgSO4 (20 mEq ≈ 2.5 g) with 10 mEq doubles or halves the dose!",
-      "exc_ar": "أوعى تعتبر mmol = mEq مع الأيونات ثنائية التكافؤ زي الكالسيوم والماغنيسيوم! الـ 1 mmol منهم دايماً = 2 mEq، أما الصوديوم والبوتاسيوم (أحادية) فهما اللي 1:1.",
+      "en": "**Electrolytes: mmol vs mEq — Valence Rule! (Electrolytes):** **Two formulas side by side:** **(1) mmol = mg ÷ MW (g/mol)** — **IGNORES valence!** *(e.g., 1 mmol KCl = 74.5 mg; 1 mmol NaCl = 58.5 mg!)* **(2) mEq = mmol × valence** — **MULTIPLIES by ion charge!** **Must-know Canadian pairs:** **(a) Monovalent (valence = 1):** **1 mmol KCl = 1 mEq K⁺**; **1 mmol NaCl = 1 mEq Na⁺**; **1 mmol NaHCO₃ = 1 mEq Na⁺**! **(b) Divalent (valence = 2):** **1 mmol CaCl₂ = 2 mEq Ca²⁺** (*MW ≈ 147 dihydrate*); **1 mmol MgSO₄ = 2 mEq Mg²⁺** (*MW ≈ 246 heptahydrate* — **Canada IV MgSO₄ often labelled in grams & mmol**!).",
+      "ar": "**الأملاح والإلكترولايتس: الفرق بين mmol وmEq (التكافؤ Valence)! (Electrolytes):** **معادلتين جنب بعض:** **(1) mmol = mg ÷ الوزن الجزيئي MW** — **تتجاهل التكافؤ!** **(2) mEq = mmol × التكافؤ (valence)**! **أشهر الأزواج الكندية:** **(أ) أحادي التكافؤ (1):** **1 mmol KCl = 1 mEq K⁺**؛ **1 mmol NaCl = 1 mEq Na⁺**؛ **1 mmol NaHCO₃ = 1 mEq Na⁺**! **(ب) ثنائي التكافؤ (2):** **1 mmol CaCl₂ = 2 mEq Ca²⁺**؛ **1 mmol MgSO₄ = 2 mEq Mg²⁺** (*كبريتات المغنيسيوم بكندا بتتكتب أحياناً بـ mmol أو جرام — انتبه!*)!",
+      "why_en": "Canadian hospitals report electrolytes in mmol/L (SI!), whereas older/US orders sometimes use mEq — knowing valence = 1 for Na+/K+ vs valence = 2 for Ca2+/Mg2+ prevents instant 2-fold dosing disasters!",
+      "why_ar": "كندا بتشتغل بـ **mmol** (وحدة SI) إنما أحياناً السؤال يطلب **mEq**! القاعدة الذهبية: **mEq = mmol × التكافؤ** — يعني للصوديوم والبوتاسيوم (**تكافؤ 1**) الرقمين زي بعض، أما للكالسيوم والمغنيسيوم (**تكافؤ 2**) اضرب في 2! **غلطة ثنائي التكافؤ بتديك نص أو ضعف الجرعة!**",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **How many mEq of Mg2+ are in 20 mmol of MgSO4? (= 20 × 2 = 40 mEq!) — vs 20 mmol of KCl (= 20 × 1 = 20 mEq K+!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Assuming 1 mmol = 1 mEq for Ca2+ or Mg2+ (2× error!)**, **using anhydrous MW instead of dihydrate/heptahydrate salt MW given in stem**, OR **forgetting KCl = 74.5 mg/mmol!**\n**Right Pick & Exact Reason:**\n• **mmol = mg ÷ MW (ignores valence)!** **mEq = mmol × valence (Na+/K+ = ×1; Ca2+/Mg2+ = ×2)!** **Always use the exact hydrated salt MW given!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **كام mEq مغنيسيوم في 20 mmol من MgSO4؟ (= 20 × 2 = 40 mEq!) — مقابل 20 mmol من KCl (= 20 × 1 = 20 mEq!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **افتراض 1 mmol = 1 mEq للكالسيوم أو المغنيسيوم (خطأ 2×!)**، **استخدام وزن جزيئي غير مائي**، أو **نسيان إن KCl = 74.5!**\n**الصح إيه وليه بالتفصيل:**\n• **mmol = mg ÷ MW!** **mEq = mmol × التكافؤ (Na/K ×1؛ Ca/Mg ×2)!** **استخدم الوزن الجزيئي للملح المائي المذكور بالسؤال!**",
       "subs": [
         [
-          "mmol = mg ÷ MW (ignores valence)",
-          "mmol = مجم ÷ الوزن الجزيئي (بدون تكافؤ)"
+          "mmol = mg ÷ MW (IGNORES ionic valence!)",
+          "mmol = المجم ÷ الوزن الجزيئي (يتجاهل التكافؤ)"
         ],
         [
-          "Monovalent: 1 mmol KCl = 1 mEq K+",
-          "أحادي: 1 mmol KCl = 1 mEq K+"
+          "mEq = mmol × valence (Na/K=1; Ca/Mg=2!)",
+          "mEq = mmol × التكافؤ (Na/K=1؛ Ca/Mg=2)"
         ],
         [
-          "Divalent: 1 mmol Ca2+ or Mg2+ = 2 mEq",
-          "ثنائي: 1 mmol كالسيوم أو ماغنيسيوم = 2 mEq"
+          "Use EXACT hydrated salt MW listed in stem",
+          "استخدم الوزن الجزيئي للملح المائي المذكور"
         ]
       ],
       "sourceBook": "CAL",
@@ -811,189 +811,181 @@
         "REN"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-033",
       "primaryTopic": "NC-05",
       "tier": "T1",
       "title_en": "Normal Plasma Osmolarity & Dextrose/NaCl Check",
-      "en": "Normal serum osmolarity ≈ **275–295 mOsm/L** (0.9% NaCl = **308 mOsm/L**, D5W = **252–278 mOsm/L**, LR ≈ **273 mOsm/L**); **>900 mOsm/L** parenteral solutions require a **central line** (NOT peripheral IV!) [ASPEN; IV Core].",
-      "ar": "أسمولارية مصل الدم الطبيعية تقريباً 275–295 mOsm/L (ومحلول الملح 0.9% NaCl = 308 mOsm/L، و D5W = 252–278 mOsm/L، ورينجر لاكتات LR ≈ 273 mOsm/L). المحاليل الوريدية اللي أسمولاريتها أعلى من 900 mOsm/L لازم تتاخد في خط وريدي مركزي (central line) مش في وريد طرفي (peripheral IV) حسب توصيات ASPEN!",
-      "why_en": "Hyperosmolar fluids (>900 mOsm/L) rapidly damage fragile peripheral venous endothelium, causing painful phlebitis, sclerosis, thrombosis, and extravasation.",
-      "why_ar": "الأوردة الطرفية الرفيعة مبتتحملش المحاليل شديدة التركيز وبتلتهب أو تتجلط بسرعة، لكن الوريد المركزي الكبير فيه دم غزير بيخفف المحلول فور دخوله فبيحمي جدار الوعاء.",
-      "exc_en": "Trap: Confusing the old 600 mOsm/L threshold with the current ASPEN 900 mOsm/L limit for peripheral PN, or checking only dextrose % without calculating total mOsm/L (including amino acids/electrolytes).",
-      "exc_ar": "انتبه: معيار ASPEN الحالي بيمنع إعطاء محاليل التغذية فوق 900 mOsm/L في الوريد الطرفي ولازم تروح لخط مركزي، ولازم تحسب أسمولارية كل المكونات مع بعض مش السكر بس.",
+      "en": "**Osmolarity, IV Fluids & > 900 mOsm/L Central-Line Rule! (ASPEN; IV Core):** **Formula:** **mOsm/L = [(mg/L or g/L × 1,000) ÷ MW] × # of particles (i)**! *(NaCl **i = 2**; KCl **i = 2**; CaCl₂ **i = 3**; dextrose **i = 1** [non-electrolyte!]!)* **Memorize reference osmolarities:** **Normal serum = 275–295 mOsm/L** | **0.9% NaCl (NS) = 308 mOsm/L** | **D5W = 252–278 mOsm/L** | **Lactated Ringer's (LR) ≈ 273 mOsm/L** | **3% NaCl = 1,027 mOsm/L**! **CRITICAL ASPEN IV ACCESS RULE:** Parenteral solutions **> 900 mOsm/L (more than 900 mOsm/L)** **MUST be infused via a CENTRAL venous line** (*NOT peripheral IV — severe thrombophlebitis & tissue necrosis!*).",
+      "ar": "**الأوزمولاريتي والمحاليل الوريدية وقاعدة الخط المركزي > 900 mOsm/L (أكثر من 900)! (ASPEN؛ IV Core):** **المعادلة:** **mOsm/L = [(جم/لتر × 1,000) ÷ MW] × عدد الأيونات (i)**! *(NaCl وKCl **i = 2**؛ CaCl₂ **i = 3**؛ الدكستروز **i = 1** لا يتأين!)* **الأرقام المرجعية:** **الدم الطبيعي = 275–295** | **محلول ملح 0.9% = 308** | **D5W = 252–278** | **رينجر لاكتات ≈ 273** | **ملح 3% = 1,027 mOsm/L**! **قاعدة ASPEN الحرجة:** أي محلول وريدي **> 900 mOsm/L (أكثر من 900 mOsm/L)** **لازم يتاخد عبر خط وريدي مركزي (Central Line)** — **ممنوع طرفي** (*خطر التهاب الأوردة والنخر!*).",
+      "why_en": "Memorizing i (dextrose = 1, NaCl/KCl = 2, CaCl2 = 3!) plus ASPEN's 900 mOsm/L central-line threshold scores instant marks on both parenteral-nutrition and hypertonic-saline MCQs!",
+      "why_ar": "تلات نقاط في الأوزمولاريتي: (1) عدد الجسيمات i: دكستروز = **1** (مش بيتأين!)، NaCl/KCl = **2**، CaCl₂ = **3**! (2) الدم الطبيعي **275–295** وملح 0.9% = **308 mOsm/L**! (3) **أي محلول > 900 mOsm/L (أكثر من 900) ← خط مركزي Central Line إلزامي!**",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **TPN formula calculates to 1,180 mOsm/L — asks safest venous access route (central venous catheter, NOT peripheral IV!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Setting i = 2 for dextrose (it's non-ionizing, i = 1!)**, **infusing 1,180 mOsm/L TPN or 3% NaCl peripherally**, OR **using 600 mOsm/L as modern ASPEN cutoff (900!)!**\n**Right Pick & Exact Reason:**\n• **mOsm/L = (g/L × 1,000 ÷ MW) × i (dext=1, NaCl=2, CaCl2=3)!** **Serum 275–295 | NS 308 | > 900 mOsm/L (more than 900) → CENTRAL line!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **تركيبة تغذية وريدية TPN طلعت 1,180 mOsm/L — السؤال: أنهي وريد آمن؟ (الخط المركزي Central Line مش الطرفي!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **اعتبار i للدكستروز = 2 (الصح 1 لأنه غير متأين!)**، **ضخ محلول 1,180 أو ملح 3% في وريد طرفي**، أو **نسيان عتبة ASPEN (900)!**\n**الصح إيه وليه بالتفصيل:**\n• **mOsm/L = (جم/لتر × 1,000 ÷ MW) × i!** **> 900 mOsm/L (أكثر من 900) ← خط مركزي إلزامي!**",
       "subs": [
         [
-          "Normal plasma: 275–295 mOsm/L",
-          "أسمولارية الدم الطبيعية: 275–295 mOsm/L"
+          "i-value: dextrose=1, NaCl/KCl=2, CaCl2=3",
+          "عدد الجسيمات i: دكستروز=1، NaCl=2، CaCl2=3"
         ],
         [
-          "0.9% NaCl = 308 | D5W = 252–278 | LR ≈ 273",
-          "محلول ملح 0.9% = 308 | D5W = 252–278 | رينجر ≈ 273"
+          "Serum 275–295 | NS 308 | LR ~273 mOsm/L",
+          "الدم 275–295 | ملح 0.9%=308 | رينجر≈273"
         ],
         [
-          ">900 mOsm/L → CENTRAL line only (ASPEN)",
-          "أعلى من 900 mOsm/L → خط مركزي فقط (ASPEN)"
+          "ASPEN: > 900 (more than 900) → CENTRAL line!",
+          "ASPEN: أكثر من 900 mOsm/L ← خط مركزي فقط"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-034",
       "primaryTopic": "NC-05",
       "tier": "T1",
       "title_en": "Isotonicity — NaCl Equivalent (E-value) Method",
-      "en": "Target **0.9% NaCl** (0.009 g/mL × total mL); calculate drug's NaCl contribution = grams drug × E; **NaCl needed** = target NaCl − Σ(drug g × E). (If negative, solution is already **hypertonic**!) [Pharmaceutics].",
-      "ar": "طريقة مكافئ كلوريد الصوديوم (E-value) لضبط التوترية (isotonicity): أولاً احسب كمية الـ NaCl المطلوبة عشان تخلي المحلول كله 0.9% (0.009 جم/مل × الحجم الكلي بالمل). ثانياً احسب مساهمة الدواء = (جرامات الدواء × E-value بتاعه). تالتاً: كمية الملح اللي هتضيفها = الـ NaCl المطلوب ناقص مجموع مساهمات الأدوية. (لو طلع الرقم بالسالب فالمحلول أصلاً مفرط التوتر hypertonic!).",
-      "why_en": "Quantifies the osmotic equivalence of each drug in terms of NaCl grams so ophthalmic, nasal, or IV preparations match blood/tear tonicity without stinging or hemolysis.",
-      "why_ar": "الطريقة دي بتحوّل كل دواء في التحضيرة لـ «قد إيه ملح يعادله»، عشان تكمل الباقي لحد 0.9% ملح بالظبط، فالتحضيرة تبقى مريحة على العين ومتكسرش كرات الدم الحمراء.",
-      "exc_en": "Trap: Using mg instead of grams in the 0.009 g/mL calculation, forgetting to multiply E by total grams of EACH drug in a combination formula, or trying to add negative NaCl (dilute with water instead if hypertonic!).",
-      "exc_ar": "فخ متكرر: لو طلع الناتج بالسالب أوعى تتلخبط، ده معناه إن المحلول أصلاً أعلى من التعادل (hypertonic) ومش محتاج تضيفله أي ملح! وكمان اتأكد إنك بتستخدم جرامات الدواء مع 0.009.",
+      "en": "**Isotonicity Calculations — Sodium Chloride Equivalent (E-Value)! (Pharmaceutics):** **Exact 3-step method to make ophthalmic/nasal/IV solutions isotonic (0.9% NaCl equivalent!):** **(1) Target NaCl** = 0.009 g/mL × total final mL! *(e.g., 60 mL → 0.54 g!)* **(2) Drug's NaCl contribution** = Σ(grams of each drug × its E-value)! **(3) NaCl to ADD** = Target NaCl − Drug NaCl contribution! **CRITICAL TRAP:** If the result is **negative (< 0 [less than 0])**, the solution is **ALREADY HYPERTONIC** — **do NOT add NaCl** (*add water only if diluting back to isotonicity!*).",
+      "ar": "**حسابات التساوي الأوزموزي (Isotonicity) — معامل مكافئ الملح (E-Value)! (Pharmaceutics):** **3 خطوات ثابتة لجعل قطرة العين أو المحلول الوريدي متساوي الضغط مع الدم (0.9% NaCl):** **(1) الملح المطلوب** = 0.009 × الحجم الكلي بالمل! *(مثلاً 60 مل ← 0.54 جم!)* **(2) مساهمة الدواء بالملح** = مجموع (جرام الدواء × قيمة E)! **(3) الملح المضاف** = المطلوب − مساهمة الدواء! **فخ مهم:** لو الناتج طلع **سالب (< 0 أقل من صفر)** ← المحلول أصلاً **Hypertonic** وممنوع تضيف ملح!",
+      "why_en": "E-value converts ANY drug's osmotic strength directly into grams of NaCl — making isotonicity questions fast, clean subtraction against 0.9% NaCl (0.009 × total mL)!",
+      "why_ar": "الطريقة السحرية لمسائل قطرات العين: اضرب الحجم الكلي × 0.009 عشان تجيب الملح اللي يكافئ 0.9%، وبعدين اطرح منه (جرامات الدواء × E)! **انتبه لفخين:** (1) لو الدواء بـ % حوّله الأول لجرامات! (2) لو النتيجة سالبة (أقل من 0) ← المحلول **Hypertonic** أصلاً ما تضيفش ملح!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Make 30 mL of 1% atropine sulfate (E = 0.13) isotonic w/ NaCl: Target = 0.27 g; drug = 0.3 g × 0.13 = 0.039 g; NaCl = 0.231 g!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Multiplying % directly instead of grams of drug**, **forgetting 0.009 (using 0.09 — 10× error!)**, OR **still adding NaCl when drug contribution > target (more than target)!**\n**Right Pick & Exact Reason:**\n• **Target = 0.009 × mL | NaCl needed = Target − Σ(g drug × E)!** **If negative (< 0, less than 0) → ALREADY hypertonic!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **اجعل 30 مل أتروبين 1% (E = 0.13) isotonic بـ NaCl: المطلوب 0.27 جم؛ الدواء 0.3 × 0.13 = 0.039 جم؛ الملح = 0.231 جم!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **الضرب في % بدل جرامات الدواء**، **استخدام 0.09 بدل 0.009 (خطأ 10×!)**، أو **إضافة ملح لمحلول أصلاً Hypertonic!**\n**الصح إيه وليه بالتفصيل:**\n• **المطلوب = 0.009 × مل | الملح المضاف = المطلوب − (جرام × E)!** **لو سالب (< 0 أقل من صفر) ← Hypertonic أصلاً!**",
       "subs": [
         [
           "Target NaCl = 0.009 × total volume (mL)",
-          "المطلوب = 0.009 × الحجم الكلي (مل)"
+          "الملح المطلوب = 0.009 × الحجم الكلي بالمل"
         ],
         [
-          "Drug contribution = drug (g) × E-value",
-          "مساهمة الدواء = وزن الدواء (جم) × قيمة E"
+          "Subtract Σ(grams drug × E-value) from target",
+          "اطرح مجموع (جرامات الدواء × E) من المطلوب"
         ],
         [
-          "NaCl to add = target − Σ(g × E); if <0 → hypertonic",
-          "الملح المضاف = المطلوب − المساهمة (سالب = hypertonic)"
+          "Negative (< 0, less than) = already hypertonic!",
+          "ناتج سالب (أقل من صفر) = المحلول Hypertonic"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-035",
       "primaryTopic": "NC-05",
       "tier": "T2",
       "title_en": "Isotonicity — Freezing-Point Depression (-0.52°C)",
-      "en": "Blood plasma & tears freeze at **-0.52°C**; any ophthalmic/IV solution with ΔTf = 0.52°C is **isotonic** (e.g., 1% NaCl freezes at -0.58°C, so 0.9% NaCl freezes at **-0.52°C**) [Pharmaceutics].",
-      "ar": "نقطة تجمد بلازما الدم والدموع هي -0.52 درجة مئوية (-0.52°C). أي محلول للعين أو للوريد يعمل انخفاض في نقطة التجمد (ΔTf) قدره 0.52°C بيكون متعادل التوتر (isotonic). مثلاً محلول 1% NaCl بيتجمد عند -0.58°C، عشان كده 0.9% NaCl بيتجمد عند -0.52°C بالظبط.",
-      "why_en": "Freezing-point depression is a colligative property directly proportional to total osmolal particle concentration, making −0.52°C a universal benchmark for isotonicity.",
-      "why_ar": "انخفاض درجة التجمد بيتناسب طردياً مع عدد الجزيئات المذابة، وبما إن الدم والدموع بيتجمدوا عند -0.52°C، فده معيار سهل نختبر بيه أي قطرة أو محلول وريدي قبل الصرف.",
-      "exc_en": "Trap: Confusing 1% NaCl (−0.58°C, slightly hypertonic) with 0.9% NaCl (−0.52°C, isotonic), or forgetting the proportion rule: missing ΔTf = 0.52°C − Σ(drug ΔTf).",
-      "exc_ar": "خلي بالك من الرقم الدقيق: 1% NaCl درجته -0.58°C (يعني مفرط التوتر سنة)، إنما المتعادل عند -0.52°C هو 0.9% NaCl بالظبط.",
+      "en": "**Freezing-Point Depression (ΔTf = −0.52°C) — Isotonicity Check! (Pharmaceutics):** **Physical pharmacy anchor:** **Human blood plasma & normal tears BOTH freeze at −0.52°C!** Therefore, **ANY ophthalmic or IV solution with a freezing-point depression (ΔTf) of 0.52°C (freezing point = −0.52°C) is ISOTONIC!** *(Reference: **1% NaCl freezes at −0.58°C**, so **0.9% NaCl = 0.9 × 0.58 = 0.52°C → freezes at −0.52°C!**)* **Quick formula for % NaCl needed:** **% NaCl = (0.52 − ΔTf_drug) ÷ 0.58**! *(Works in seconds on PEBC when ΔTf¹% is given instead of E-value!)*",
+      "ar": "**انخفاض درجة التجمد (ΔTf = −0.52°C) — فحص التساوي الأوزموزي! (Pharmaceutics):** **قاعدة فيزياء صيدلانية ثابتة:** **بلازما الدم والدموع الطبيعية الاتنين بيتجمدوا عند −0.52° مئوية!** أي قطرة عين أو محلول وريدي درجة تجمّده **−0.52°C** (انخفاض 0.52°) يبقى **Isotonic!** *(المرجع: **1% NaCl يتجمد عند −0.58°**، عشان كده **0.9% NaCl = −0.52°C**!)* **المعادلة السريعة:** **% NaCl المطلوبة = (0.52 − ΔTf للدواء) ÷ 0.58!**",
+      "why_en": "Don't memorize long tables — remember −0.52°C (blood/tears) and 0.58°C (1% NaCl) and the single formula (0.52 − ΔTf_drug) ÷ 0.58 solves every freezing-point isotonicity problem!",
+      "why_ar": "رقمين صغيرين بيحلوا أي مسألة تجمد (Freezing Point Depression): الدم والدموع بيتجمدوا عند **−0.52°C**، و**1% NaCl** بيخفضها **0.58°C**! فالمعادلة السحرية: **% NaCl = (0.52 − ΔTf للدواء) ÷ 0.58**! ولو طلع الناتج سالب ← المحلول Hypertonic أصلاً!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **2% drug solution has ΔTf = 0.24°C — % NaCl to make isotonic = (0.52 − 0.24) ÷ 0.58 = 0.48% NaCl (= 0.48 g per 100 mL)!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Mixing up 0.52 (blood/tears) and 0.58 (1% NaCl)**, **forgetting to multiply ΔTf(1%) by actual drug %**, OR **calling −0.10°C hypertonic (it is HYPOTONIC!)!**\n**Right Pick & Exact Reason:**\n• **Blood & tears freeze at −0.52°C! (1% NaCl ΔTf = 0.58°C!)** **% NaCl = (0.52 − ΔTf_drug) ÷ 0.58!** **−0.10°C = hypotonic; −0.90°C = hypertonic!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **محلول دواء 2% انخفاض تجمده 0.24°C — نسبة الملح المطلوبة = (0.52 − 0.24) ÷ 0.58 = 0.48% NaCl!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **عكس 0.52 و0.58**، **نسيان ضرب ΔTf(1%) في نسبة الدواء الفعلية**، أو **تسمية محلول تجمده −0.10°C Hypertonic (هو Hypotonic!)!**\n**الصح إيه وليه بالتفصيل:**\n• **الدم والدموع: −0.52°C (1% NaCl = 0.58°)!** **% NaCl = (0.52 − ΔTf للدواء) ÷ 0.58!**",
       "subs": [
         [
-          "Blood & tears freezing point: −0.52°C",
-          "نقطة تجمد الدم والدموع: -0.52 درجة مئوية"
+          "Plasma & tears BOTH freeze at −0.52°C!",
+          "بلازما الدم والدموع تتجمد عند −0.52° مئوية"
         ],
         [
-          "1% NaCl = −0.58°C | 0.9% NaCl = −0.52°C",
-          "1% NaCl = -0.58°C | 0.9% NaCl = -0.52°C"
+          "1% NaCl ΔTf = 0.58°C (so 0.9% = 0.52°C!)",
+          "1% NaCl يخفض 0.58° (لذلك 0.9% = 0.52°)"
         ],
         [
-          "Missing ΔTf = 0.52 − Σ(drug ΔTf)",
-          "الانخفاض الناقص = 0.52 ناقص مساهمة الدواء"
+          "% NaCl = (0.52 − ΔTf_drug) ÷ 0.58!",
+          "% NaCl = (0.52 − ΔTf للدواء) ÷ 0.58"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-036",
       "primaryTopic": "NC-05",
       "tier": "T2",
       "title_en": "Osmolarity vs Tonicity Trap",
-      "en": "**Osmolarity** counts *all* solutes (penetrating + non-penetrating); **tonicity** counts only *non-penetrating* solutes affecting cell water shift (D5W is isotonic *in the bag*, **hypotonic in vivo** once dextrose metabolizes!) [Physiology].",
-      "ar": "فرق جوهري في الامتحان: الأسمولارية (Osmolarity) بتحسب كل الجزيئات المذابة في المحلول (سواء بتعدي غشاء الخلية أو مبتعديش). أما التوترية (Tonicity) فبتحسب فقط الجزيئات اللي مبتعديش الغشاء وبتأثر على حركة المية جوه أو بره الخلية. عشان كده محلول D5W متعادل (isotonic) جوه الكيس، لكنه بيبقى منخفض التوتر (hypotonic) جوه الجسم بعد ما الخلايا تحرق السكر!",
-      "why_en": "Explains why D5W cannot reliably expand intravascular volume in hypotension — once dextrose is metabolized, only free water remains, shifting into cells.",
-      "why_ar": "الفرق ده بيفهمك ليه مينفعش ندي D5W لواحد ضغطه واطي ومحتاج يعوّض سوائل في الأوعية؛ لأن بعد ما الجسم يحرق الجلوكوز مبيبقاش غير مية صافية بتهرب لداخل الخلايا.",
-      "exc_en": "Trap: Calling D5W isotonic in vivo or assuming urea (a penetrating solute) prevents RBC lysis in water — urea enters cells freely, making its solution functionally hypotonic.",
-      "exc_ar": "فخ شهير: لو السؤال سأل عن D5W جوه الجسم (in vivo) يبقى hypotonic مش isotonic! ونفس الكلام مع اليوريا لأنها بتعدي الغشاء بحرية زي السكر.",
+      "en": "**Osmolarity vs Tonicity — Why D5W Is Isotonic in Bag & Hypotonic in Body! (Physiology):** **Crystal-clear exam contrast:** **(1) OSMOLARITY:** counts **ALL dissolved solutes** (*BOTH penetrating AND non-penetrating!*) measured in the bag/beaker (**mOsm/L**). **(2) TONICITY:** counts **ONLY non-penetrating solutes** that exert lasting osmotic force across cell membranes (**determines RBC swelling/shrinking!**). **Classic #1 PEBC example:** **D5W (5% dextrose in water):** **osmolarity ≈ 252–278 mOsm/L** (**ISOTONIC in the bag!**) → **once infused, dextrose rapidly enters cells & metabolizes**, leaving **FREE WATER** (**HYPOTONIC *in vivo*!** — shifts water INTO cells!).",
+      "ar": "**الأوزمولاريتي مقابل التونيسيتي — ليه D5W متساوي الضغط بالكيس وخافض للضغط بالجسم! (Physiology):** **فرق جوهري في الامتحان:** **(1) الأوزمولاريتي (Osmolarity):** تحسب **كل الجسيمات الذائبة** (*النافذة وغير النافذة*) في الكيس (**mOsm/L**). **(2) التونيسيتي (Tonicity):** تحسب **فقط الجسيمات غير النافذة** اللي بتسحب الماء عبر غشاء الخلية (**بتحدد انتفاخ أو انكماش كريات الدم الحمراء!**). **أشهر مثال في PEBC:** محلول **D5W:** **متساوي الضغط في الكيس (252–278 mOsm/L)** ← **لكن جوه الجسم الدكستروز بيتحرق بسرعة** ويفضل **ماء حر** ← فيصبح **Hypotonic جوه الجسم!**",
+      "why_en": "Because dextrose (and urea!) rapidly cross cell membranes/metabolize, D5W behaves like pure free water inside the body — NEVER choose D5W to resuscitate hypovolemic shock or in cerebral edema/elevated ICP!",
+      "why_ar": "تريكة فسيولوجيا وسريريات في منتهى الذكاء: محلول **D5W** في الكيس **Isotonic** (مناسب تذوّب فيه أدوية!)، بس أول ما يدخل الجسم السكر بيتحرق فوراً ويسيب **ماء صافي** ← فيبقى **Hypotonic جوه الجسم!** عشان كده **ممنوع** تعوض بيه النزيف/الصدمة أو تديّه لمريض تورم المخ!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Patient with increased intracranial pressure (ICP) or acute hyponatremia/hypovolemic shock — exam asks physiologic tonicity of D5W once infused (HYPOTONIC in vivo!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Calling D5W isotonic IN VIVO because bag osmolarity is ~252–278**, **using D5W for hypovolemic resuscitation**, OR **forgetting urea is penetrating!**\n**Right Pick & Exact Reason:**\n• **Osmolarity = ALL solutes (bag) | Tonicity = non-penetrating only (cell shift)!** **D5W: isotonic IN BAG → HYPOTONIC IN VIVO (free water!)**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **مريض عنده ارتفاع ضغط المخ أو صدمة نقص سوائل — السؤال بيسأل عن طبيعة D5W جوه الجسم بعد الحقن (Hypotonic!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **اعتبار D5W متساوي الضغط جوه الجسم**، **استخدامه لتعويض صدمة النزيف**، أو **نسيان إن اليوريا مادة نافذة!**\n**الصح إيه وليه بالتفصيل:**\n• **الأوزمولاريتي = كل المواد بالكيس | التونيسيتي = غير النافذة فقط!** **D5W: Isotonic بالكيس ← Hypotonic بالجسم!**",
       "subs": [
         [
-          "Osmolarity = ALL solutes (penetrating + non)",
-          "الأسمولارية = كل الجزيئات (بتعدي أو مبتعديش)"
+          "Osmolarity = ALL solutes; Tonicity = non-penetr",
+          "الأوزمولاريتي: الكل | التونيسيتي: غير النافذ فقط"
         ],
         [
-          "Tonicity = ONLY non-penetrating solutes",
-          "التوترية = الجزيئات اللي مبتعديش الغشاء فقط"
+          "D5W: isotonic in bag → HYPOTONIC in vivo!",
+          "D5W: متساوي بالكيس ← Hypotonic داخل الجسم"
         ],
         [
-          "D5W: isotonic in bag → hypotonic in vivo",
-          "D5W: متعادل في الكيس → hypotonic جوه الجسم"
+          "Avoid D5W in cerebral edema & shock resusc.!",
+          "تجنب D5W في تورم المخ وصدمة نقص السوائل"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-037",
       "primaryTopic": "NC-05",
       "tier": "T2",
       "title_en": "Total Parenteral Nutrition (TPN) Calories",
-      "en": "**IV Parenteral Nutrition (TPN) kcal:** **hydrated IV dextrose = 3.4 kcal/g** (e.g., **D10W 1 L = 100 g = 340 kcal** — **NOT 4 kcal/g!**), **amino acids/protein = 4 kcal/g**, **IV lipid 10% = 1.1 kcal/mL**, **20% = 2.0 kcal/mL**, **30% = 3.0 kcal/mL**. Contrast **oral nutrition:** carbs **4**, protein **4**, fat **9**, alcohol **7 kcal/g**. [CSPEN/ASPEN; PEBC]",
-      "ar": "**سعرات التغذية الوريدية TPN:** **الدكستروز الوريدي المائي = 3.4 سعر/جم** (مثال: **لتر D10W = 100 جم = 340 سعر** — **مش 4!**)، **البروتين/الأحماض الأمينية = 4 سعر/جم**، **دهون 10% = 1.1 سعر/مل**، **20% = 2.0 سعر/مل**، **30% = 3.0 سعر/مل**. بينما **التغذية الفموية:** كربوهيدرات 4، بروتين 4، دهون 9، كحول 7 سعر/جم!",
-      "why_en": "Accurate kcal calculation prevents overfeeding (hyperglycemia, hepatic steatosis, excess CO2) and underfeeding in critically ill patients receiving parenteral nutrition.",
-      "why_ar": "حساب السعرات بالظبط في TPN مهم جداً عشان منسببش زيادة سكر أو كبد دهني لو أفرطنا، أو سوء تغذية لو نقصنا، خصوصاً في مرضى العناية المركزة.",
-      "exc_en": "Trap: Using 4 kcal/g (dietary anhydrous carbohydrate) instead of 3.4 kcal/g (IV dextrose monohydrate), or multiplying lipid volume by 9 kcal/g instead of 1.1/2.0/3.0 kcal/mL (forgetting glycerol calories!).",
-      "exc_ar": "أشهر غلطتين في الامتحان: إنك تضرب الدكستروز الوريدي في 4 بدل 3.4! والتانية إنك تضرب جرامات الدهون في 9 وتنسى سعرات الجليسرول المضافة؛ احفظها بالملي أسهل: 10%=1.1، 20%=2.0، 30%=3.0.",
+      "en": "**TPN Calories (IV) vs Oral Nutrition — 3.4 kcal/g Dextrose Trap! (CSPEN/ASPEN; PEBC):** **IV Parenteral Nutrition (TPN) kcal values:** **(1) Hydrated IV dextrose (monohydrate):** **3.4 kcal/g** (*e.g., **1 L D10W = 100 g = 340 kcal** — **NOT 400 kcal!!***); **(2) Amino acids / protein:** **4.0 kcal/g**; **(3) IV lipid emulsions (*remember: per mL, NOT per g!*):** **10% = 1.1 kcal/mL | 20% = 2.0 kcal/mL | 30% = 3.0 kcal/mL!** **Contrast ORAL / enteral nutrition:** carbs **4 kcal/g**, protein **4 kcal/g**, fat **9 kcal/g**, alcohol **7 kcal/g**!",
+      "ar": "**سعرات التغذية الوريدية (TPN) مقابل الأكل الفموي — فخ الدكستروز 3.4 kcal/g! (ASPEN؛ PEBC):** **السعرات في التغذية الوريدية (TPN):** **(1) دكستروز وريدي مائي:** **3.4 kcal/g** (*مثال: **1 لتر D10W = 100 جم = 340 سعرة — مش 400!**!*); **(2) أحماض أمينية/بروتين:** **4.0 kcal/g**؛ **(3) دهون وريدية (لكل مل مش جم!):** **10% = 1.1 kcal/mL | 20% = 2.0 kcal/mL | 30% = 3.0 kcal/mL!** **قارن مع الفموي:** كربوهيدرات **4**، بروتين **4**، دهون **9**، كحول **7 kcal/g!**",
+      "why_en": "Every PEBC TPN calorie question plants TWO traps simultaneously: using 4 kcal/g instead of 3.4 kcal/g for hydrated IV dextrose, and using 9 kcal/g instead of 2.0 kcal/mL for 20% IV lipid emulsion (glycerol adds extra kcal!)!",
+      "why_ar": "تريكتين متكررتين في كل سؤال حساب سعرات TPN: (1) الدكستروز الوريدي **3.4 kcal/g** (مش 4 بتاع الأكل لأنه monohydrate فيه مية!)؛ (2) دهون الوريد **بالمل**: 10% = **1.1**، 20% = **2.0**، 30% = **3.0 kcal/mL** (أعلى شوية من 9×جم عشان الجلسرين!)!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **TPN bag contains 1,000 mL D20W (200 g × 3.4 = 680 kcal) + 500 mL 10% AA (50 g × 4 = 200 kcal) + 250 mL 20% lipid (250 × 2.0 = 500 kcal) → TOTAL = 1,380 kcal!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Using 4 kcal/g for IV dextrose (800 instead of 680!)**, **using 9 kcal/g for IV fat emulsion**, OR **calculating 10% lipid as 1.0 kcal/mL instead of 1.1!**\n**Right Pick & Exact Reason:**\n• **IV TPN: Dextrose = 3.4 kcal/g | AA = 4 kcal/g | Lipid 10%=1.1, 20%=2.0, 30%=3.0 kcal/mL!** **Oral: carb 4, prot 4, fat 9, EtOH 7!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **كيس TPN فيه لتر D20W (200×3.4=680) مع 500 مل أحماض أمينية 10% (50×4=200) مع 250 مل دهون 20% (250×2=500) ← الإجمالي = 1,380 سعرة!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **استخدام 4 kcal/g للدكستروز الوريدي (800 بدل 680!)**، **استخدام 9 kcal/g لدهون الوريد**، أو **حساب دهون 10% = 1.0 بدل 1.1!**\n**الصح إيه وليه بالتفصيل:**\n• **وريدي TPN: دكستروز 3.4 | بروتين 4 | دهون 10%=1.1، 20%=2.0، 30%=3.0 kcal/mL!** **فموي: 4 / 4 / 9 / 7!**",
       "subs": [
         [
-          "IV dextrose monohydrate = 3.4 kcal/g (NOT 4 kcal/g!)",
-          "دكستروز وريدي = 3.4 سعر/جم (احذر فخ 4 سعر!)"
+          "IV dextrose = 3.4 kcal/g (NOT 4 kcal/g oral!)",
+          "دكستروز وريدي = 3.4 سعرة/جم (ليس 4 فموي)"
         ],
         [
-          "Example: D10W 1 L = 100 g dextrose = 340 kcal",
-          "مثال: لتر D10W فيه 100 جم دكستروز = 340 سعر حراري"
+          "IV AA = 4 | Lipid: 10%=1.1, 20%=2.0, 30%=3.0",
+          "بروتين 4 | دهون: 10%=1.1 و20%=2.0 و30%=3.0"
         ],
         [
-          "Amino acids (protein) = 4 kcal/g | 20% lipid = 2 kcal/mL",
-          "بروتين = 4 سعر/جم | دهون 20% = 2 سعر/مل"
-        ],
-        [
-          "Oral contrast: carb 4, protein 4, fat 9, alcohol 7 kcal/g",
-          "التغذية بالفم: كربوهيدرات 4، بروتين 4، دهون 9، كحول 7"
+          "Oral: carb 4, protein 4, fat 9, EtOH 7 kcal/g",
+          "فموي: كربو 4، بروتين 4، دهون 9، كحول 7"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-039",
       "primaryTopic": "NC-05",
       "tier": "T1",
       "title_en": "Henderson-Hasselbalch (Weak Acid vs Weak Base)",
-      "en": "**Weak acid (HA)**: pH = pKa + log([A⁻]/[HA]) = pKa + log([ionized]/[unionized]); **Weak base (B)**: pH = pKa + log([B]/[BH⁺]) = pKa + log([unionized]/[ionized]) [Pharmaceutics]. **Polymorphism & IV precipitation pearl:** the **most stable crystalline polymorph** has the **LOWEST solubility** (amorphous dissolves fastest!). **Phenytoin IV** precipitates in **D5W** → dilute in **0.9% NaCl (NS) ONLY**!",
-      "ar": "معادلة هندرسون-هاسلبالخ (Henderson-Hasselbalch): للحمض الضعيف (HA)، الـ pH بتساوي pKa + log([A−] ÷ [HA])، يعني الأيوني (ionized) فوق وغير الأيوني (unionized) تحت. وللقاعدة الضعيفة (B)، الـ pH بتساوي pKa + log([B] ÷ [BH+])، يعني غير الأيوني (unionized) فوق والأيوني (ionized) تحت. **تعدد الأشكال البلورية وترسب المحاليل:** أثبت شكل بلوري هو **الأقل ذوباناً** (وغير المتبلور أسرع!). و**الفينيتوين الوريدي** يترسب في **D5W** ← يتخفف في **محلول ملح فقط!**",
-      "why_en": "Predicts the ratio of ionized (water-soluble) to unionized (lipid-soluble, membrane-crossing) drug forms across physiological compartments like stomach, blood, and urine.",
-      "why_ar": "المعادلة دي بتحدد قد إيه من الدواء متأين (يدوب في المية ويطرد في البول) وقد إيه مش متأين (يدوب في الدهون ويعدي الأغشية للدم أو المخ) حسب درجة حموضة المكان.",
-      "exc_en": "Trap: Flipping the numerator/denominator between weak acid and weak base! Quick sanity check: acid stays unionized in acid (pH < pKa), base stays unionized in base (pH > pKa).",
-      "exc_ar": "أشهر لخبطة هي قلب البسط والمقام! افتكرها بالبلدي: «الشبيه يحفظ شبيهه» — الحمض في وسط حمضي بيكون غير متأين (يمتص)، والقاعدة في وسط قاعدي بتكون غير متأينة (تمتص).",
+      "en": "**Henderson-Hasselbalch Equation, Polymorphism & Phenytoin NS-Only! (Pharmaceutics):** **1) Weak Acid (HA):** **pH = pKa + log([A⁻] ÷ [HA])** = **pKa + log([ionized] ÷ [unionized])**! **2) Weak Base (B):** **pH = pKa + log([B] ÷ [BH⁺])** = **pKa + log([unionized] ÷ [ionized])**! *(Quick check: **ratio ALWAYS has conjugate base on top!** — A⁻ for acid, B for base!)* **3) Polymorphism pearl:** the **most thermodynamically STABLE crystalline polymorph** has the **LOWEST solubility & slowest dissolution** (*amorphous = FASTEST dissolving!*). **4) Classic IV precipitation:** **phenytoin IV** (*strongly alkaline!*) **PRECIPITATES in D5W** → dilute in **0.9% NaCl (NS) ONLY** (*use inline filter!*).",
+      "ar": "**معادلة Henderson-Hasselbalch وتعدد الأشكال البلورية وترسيب الفينيتوين! (Pharmaceutics):** **(1) حمض ضعيف (HA):** **pH = pKa مع log([الأيون A⁻] ÷ [غير المتأين HA])**! **(2) قاعدة ضعيفة (B):** **pH = pKa مع log([غير المتأين B] ÷ [الأيون BH⁺])**! *(قاعدة سهلة: **فوق دايماً الصورة القاعدية** — A⁻ للحمض وB للقاعدة!)* **(3) تعدد الأشكال (Polymorphism):** **الشكل البلوري الأكثر ثباتاً** هو **الأقل ذوبانية** (*واللا بلوري Amorphous أسرع ذوباناً!*). **(4) فينيتوين الوريدي:** **يترسب فوراً في D5W** ← يُخفَّف في **0.9% NaCl (NS) فقط!**",
+      "why_en": "One unified rule locks Henderson-Hasselbalch forever: 'conjugate base ALWAYS on top' (A- / HA for acids, B / BH+ for bases) — plus amorphous drugs dissolve faster than stable polymorphs, and IV phenytoin MUST use 0.9% NaCl (never D5W)!",
+      "why_ar": "قاعدة تحفظك Henderson-Hasselbalch طول عمرك: **الصورة القاعدية دايماً فوق في البسط** (A⁻ للحمض = المتأين فوق؛ B للقاعدة = غير المتأين فوق)! وكمان معلومتين مضمونتين: **الشكل الأكثر ثباتاً = أقل ذوبانية**؛ و**فينيتوين الوريدي في محلول ملح 0.9% فقط (بيترسب في D5W)!**",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Exam tests acid vs base HH setup (A⁻/HA vs B/BH⁺!), which polymorph dissolves slowest (most stable!), & which IV fluid precipitates phenytoin (D5W!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Flipping ionized/unionized numerator for weak bases**, **saying most stable polymorph dissolves fastest (opposite!)**, OR **diluting IV phenytoin in D5W!**\n**Right Pick & Exact Reason:**\n• **Acid: pH = pKa + log(ion/union) | Base: pH = pKa + log(union/ion)!** **Most stable polymorph = LOWEST solubility!** **IV phenytoin → NS ONLY!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **السؤال بيختبر بسط معادلة الحمض مقابل القاعدة، أنهي شكل بلوري أبطأ ذوباناً (الأكثر ثباتاً!)، وأنهي محلول بيرسّب الفينيتوين (D5W!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **عكس البسط والمقام للقاعدة الضعيفة**، **قول الشكل الأكثر ثباتاً أسرع ذوباناً (العكس!)**، أو **تخفيف فينيتوين في D5W!**\n**الصح إيه وليه بالتفصيل:**\n• **حمض: متأين فوق | قاعدة: غير متأين فوق!** **الأكثر ثباتاً = أقل ذوبانية!** **فينيتوين الوريدي: ملح NS فقط!**",
       "subs": [
         [
-          "Weak acid: pH = pKa + log([ionized]/[unionized])",
-          "حمض ضعيف: الأيوني [A−] فوق وغير الأيوني [HA] تحت"
+          "Acid: pH = pKa + log(I/U) | Base: log(U/I)",
+          "حمض: متأين فوق | قاعدة: غير متأين فوق"
         ],
         [
-          "Weak base: pH = pKa + log([unionized]/[ionized])",
-          "قاعدة ضعيفة: غير الأيوني [B] فوق والأيوني [BH+] تحت"
+          "Most stable polymorph = LOWEST solubility!",
+          "الأكثر ثباتاً بلورياً = الأقل ذوبانية دائماً"
         ],
         [
-          "Like dissolves like: acid unionized in low pH",
-          "الحمض غير متأين في الحموضة والقاعدة في القاعدية"
-        ],
-        [
-          "Most stable polymorph = least soluble; phenytoin IV in NS ONLY",
-          "أثبت بلور أقل ذوباناً؛ وفينيتوين وريدي في محلول ملح فقط."
+          "IV phenytoin precipitates in D5W → NS ONLY!",
+          "فينيتوين وريدي يترسب بـ D5W ← ملح NS فقط"
         ]
       ],
       "sourceBook": "CAL",
@@ -1001,67 +993,67 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-040",
       "primaryTopic": "NC-05",
       "tier": "T1",
       "title_en": "The 50% / 90% / 99% Ionization Rule",
-      "en": "At **pH = pKa**, drug is **50% ionized / 50% unionized**. Each **1 pH unit** shift changes the ratio by **10-fold** (±1 unit → **91% : 9%**; ±2 units → **99% : 1%**) [Pharmaceutics].",
-      "ar": "قاعدة التأين 50% / 90% / 99%: عند تساوي pH مع pKa الدواء بيكون 50% متأين و 50% غير متأين. وكل فرق درجة pH واحدة بيغير النسبة 10 أضعاف (يعني فرق ±1 درجة → تقريباً 91% إلى 9%، وفرق ±2 درجة → تقريباً 99% إلى 1%).",
-      "why_en": "Lets you estimate % ionization mentally in seconds during exams (e.g., for urine alkalinization in salicylate toxicity) without solving logs or antilogs.",
-      "why_ar": "القاعدة دي بتخليك تحسب نسبة تأين الدواء في دماغك في ثانيتين من غير آلة حاسبة، ودي بتفسر مثلاً ليه قلوية البول بالبيكربونات بتساعد على طرد الأسبرين بسرعة في حالات التسمم.",
-      "exc_en": "Trap: Knowing the 91:9 or 99:1 split but picking the wrong form as the 91%/99% majority — always check whether the drug is an acid or base and whether pH is above or below pKa.",
-      "exc_ar": "كتير من الطلبة بيطلعوا الرقم صح (91% أو 99%) بس بيختاروا عكس الصفة (أيوني بدل غير أيوني)! اتأكد الأول الدواء حمض ولا قاعدة والوسط أعلى ولا أقل من pKa.",
+      "en": "**Magic pH–pKa Mental Shortcut — 50:50, 91:9, & 99:1! (Pharmaceutics):** **Solve ionization % MCQs in 3 seconds WITHOUT a calculator!** **(1) pH = pKa:** **50% ionized : 50% unionized**! **(2) |pH − pKa| = 1 unit:** **10 : 1 ratio → 91% : 9%** (*rounded 90.9% : 9.1%!*). **(3) |pH − pKa| = 2 units:** **100 : 1 ratio → 99% : 1%**! **(4) |pH − pKa| = 3 units:** **1,000 : 1 ratio → 99.9% : 0.1%**! *(Determine WHICH side is 91%/99%: **acid in high pH = IONIZED**; **base in high pH = UNIONIZED** — 'like likes like' for unionized form!*)",
+      "ar": "**الاختصار الذهني السحري لـ pH مقابل pKa — نسب 50:50 و91:9 و99:1! (Pharmaceutics):** **حل مسائل نسبة التأيّن في 3 ثواني بدون آلة حاسبة!** **(1) فرق صفر (pH = pKa):** **50% : 50%**! **(2) فرق 1 وحدة:** نسبة 10:1 ← **91% : 9%**! **(3) فرق 2 وحدة:** نسبة 100:1 ← **99% : 1%**! **(4) فرق 3 وحدات:** نسبة 1,000:1 ← **99.9% : 0.1%**! *(أنهي صورة تاخد الـ 91% أو 99%؟ **الشبيه يفضّل شبيهه للـ غير متأين**: حمض في وسط حمضي = غير متأين؛ قاعدة في وسط قاعدي = غير متأين!)*",
+      "why_en": "Memorizing 50/91/99/99.9% turns intimidating logarithm questions into instant mental math — just count the pH units away from pKa and check 'acid in base = ionized, base in acid = ionized'!",
+      "why_ar": "أسرع اختصار في الكيمياء الصيدلانية بدون آلة حاسبة: فرق **0** = 50%؛ فرق **1** = **91%**؛ فرق **2** = **99%**؛ فرق **3** = **99.9%**! وبعدين اسأل نفسك: الدواء في وسط **عكسه** (حمض في قلوي أو قاعدة في حمضي) ← يبقى **متأين!** في وسط **شبيهه** ← **غير متأين!**",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Weak acid (ASA, pKa = 3.5) in stomach pH 1.5 (diff = 2 units, SAME acidic side!) → 99% UNIONIZED (rapidly crosses lipid membrane!)!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Saying diff = 1 gives 90% instead of 90.9% (~91%)**, **confusing ionized vs unionized in 'opposite' pH**, OR **wasting 3 min punching antilogs!**\n**Right Pick & Exact Reason:**\n• **ΔpH = 0 → 50% | ΔpH = 1 → 91%:9% | ΔpH = 2 → 99%:1% | ΔpH = 3 → 99.9%:0.1%!** **Like pH = UNIONIZED; opposite pH = IONIZED!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **أسبرين (حمض ضعيف pKa 3.5) في المعدة pH 1.5 (فرق 2 وحدة، نفس الوسط الحمضي!) ← 99% غير متأين (يمر عبر الغشاء بسهولة!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **قول فرق 1 يعطي 100% أو خلط نسبة المتأين بغير المتأين**، أو **تضييع وقت الامتحان في اللوغاريتمات!**\n**الصح إيه وليه بالتفصيل:**\n• **فرق 0 = 50% | فرق 1 = 91:9 | فرق 2 = 99:1 | فرق 3 = 99.9:0.1!** **الوسط الشبيه = غير متأين؛ العكسي = متأين!**",
       "subs": [
         [
-          "pH = pKa → 50% : 50% split",
-          "عند pH = pKa → النسبة 50% : 50%"
+          "pH = pKa → 50% ionized / 50% unionized",
+          "عند pH = pKa: 50% متأين و50% غير متأين"
         ],
         [
-          "±1 pH unit → 10:1 ratio (~91% : 9%)",
-          "فرق ±1 وحدة pH → نسبة 10:1 (~91% : 9%)"
+          "±1 unit → 91:9 | ±2 units → 99:1 | ±3 → 99.9",
+          "±1 وحدة: 91:9 | ±2: 99:1 | ±3: 99.9:0.1"
         ],
         [
-          "±2 pH units → 100:1 ratio (~99% : 1%)",
-          "فرق ±2 وحدة pH → نسبة 100:1 (~99% : 1%)"
+          "Like pH = UNIONIZED | Opposite = IONIZED!",
+          "وسط شبيه = غير متأين | وسط عكسي = متأين"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-041",
       "primaryTopic": "NC-05",
       "tier": "T1",
       "title_en": "Ionization & Membrane Absorption",
-      "en": "Only the **unionized (lipid-soluble)** form crosses biological membranes passively: **weak acids** are unionized (better absorbed) in **acidic media**; **weak bases** are unionized in **alkaline media** (yet intestine wins overall due to huge surface area!) [Biopharmaceutics].",
-      "ar": "الشكل غير المتأين (unionized، اللي بيدوب في الدهون) هو بس اللي بيعدي الأغشية الحيوية بالانتشار البسيط: الأحماض الضعيفة بتكون غير متأينة (فبتمتص أحسن) في الوسط الحمضي، والقواعد الضعيفة بتكون غير متأينة في الوسط القاعدي. ومع ذلك الأمعاء الدقيقة بتفوز في الامتصاص الإجمالي لأغلب الأدوية (حتى الأحماض!) بسبب مساحة سطحها الضخمة.",
-      "why_en": "Lipid-soluble unionized molecules diffuse through phospholipid bilayers readily, while charged ions are repelled; intestinal surface area (villi/microvilli) usually dominates total absorption.",
-      "why_ar": "الغشاء الخلوي دهني، فبيعدّي الجزيئات غير المشحونة بس ويمنع الأيونات، بس عملياً مساحة سطح الأمعاء الهائلة بتخلي أغلب الامتصاص يحصل هناك حتى للأدوية الحمضية زي الأسبرين.",
-      "exc_en": "Trap: Answering «weak acids are absorbed primarily in the stomach» on an exam — stomach favors ionization state, yes, but the small intestine still accounts for most total absorption.",
-      "exc_ar": "فخ مشهور جداً: لما يقولك الدواء الحمضي بيمتص أكتر في المعدة ولا الأمعاء؟ نظرياً المعدة بتساعد عدم التأين، لكن عملياً الأمعاء الدقيقة هي مكان الامتصاص الرئيسي عشان مساحتها العملاقة.",
+      "en": "**Passive Diffusion, Ion Trapping & The Small-Intestine Absorption Winner! (Biopharmaceutics):** **Only the UNIONIZED (uncharged, lipid-soluble!) fraction crosses biological membranes passively!** **(1) Weak acids** (*ASA, NSAIDs, phenobarbital!*): unionized in **acidic media** (*stomach!*). **(2) Weak bases** (*morphine, amphetamines!*): unionized in **alkaline media** (*intestine / alkaline urine!*). **#1 PEBC TRAP:** Even weak acids (*like ASA!*) are **absorbed PRIMARILY in the SMALL INTESTINE** overall — because of its **massive surface area (villi/microvilli) & blood flow**! *(Clinical **ion trapping** application: **alkalinize urine w/ NaHCO₃** to trap/excrete **salicylate/ASA**; **acidify** for weak bases!)*",
+      "ar": "**الانتشار السلبي واحتجاز الأيونات (Ion Trapping) وفخ امتصاص الأمعاء الدقيقة! (Biopharmaceutics):** **فقط الصورة غير المتأينة (الذائبة في الدهون!) هي التي تعبر الأغشية!** **(1) الأحماض الضعيفة (أسبرين):** غير متأينة بالوسط الحمضي. **(2) القواعد الضعيفة (مورفين/أمفيتامين):** غير متأينة بالوسط القلوي. **أشهر فخ في PEBC:** حتى الأحماض الضعيفة زي الأسبرين **تُمتص أساساً بكمية أكبر في الأمعاء الدقيقة** — مش المعدة — بسبب **مساحة السطح الضخمة (الخملات) والتروية الدموية العالية!** *(التطبيق السريري: **قلونة البول بـ NaHCO₃** لطرد الأسبرين؛ **تحميض البول** للقواعد الضعيفة!)*",
+      "why_en": "Don't confuse WHERE ionization favours absorption (weak acid → stomach pH!) with WHERE the MOST drug is actually absorbed (small intestine ALWAYS wins due to ~200 m² surface area!) — plus NaHCO3 urine alkalinization traps/clears weak acids (ASA, phenobarbital)!",
+      "why_ar": "فخ بيتكرر كل سنة تقريباً: لو سألك 'أنهي وسط يخلي الأسبرين غير متأين؟' ← **المعدة (حمضي)!** إنما لو سألك 'أين يُمتص معظم الأسبرين فعلياً؟' ← **الأمعاء الدقيقة** بسبب مساحة السطح الضخمة! وفي التسمم: **قلونة البول بـ NaHCO₃ بتطرد الأحماض الضعيفة (أسبرين وفينوباربيتال)!**",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Exam asks where MOST aspirin (weak acid, pKa 3.5) is absorbed overall (small intestine — surface area!), AND how NaHCO3 clears ASA OD (ion trapping!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Answering 'stomach' for total ASA absorbed**, **saying ionized form crosses membranes faster passively**, OR **using NaHCO3 to clear weak bases (opposite — acids!)!**\n**Right Pick & Exact Reason:**\n• **UNIONIZED crosses membranes! Weak acid = unionized in acid (yet SMALL INTESTINE absorbs most via surface area!).** **NaHCO3 alkalinizes urine → traps/excretes ASA!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **السؤال: أين يُمتص معظم الأسبرين فعلياً (الأمعاء الدقيقة لمساحة السطح!)، وإزاي NaHCO₃ يطرد تسمم الأسبرين (احتجاز الأيونات بالبول!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **اختيار 'المعدة' كمكان معظم الامتصاص**، **قول المتأين يعبر الأغشية أسرع**، أو **استخدام NaHCO₃ لطرد القواعد الضعيفة!**\n**الصح إيه وليه بالتفصيل:**\n• **غير المتأين يعبر الأغشية!** **حتى الأحماض معظم امتصاصها بالأمعاء الدقيقة (مساحة السطح)!** **NaHCO₃ لطرد الأسبرين بالبول!**",
       "subs": [
         [
-          "Unionized (lipid-soluble) crosses membranes",
-          "غير المتأين (ذائب في الدهون) هو اللي بيعدي الغشاء"
+          "ONLY unionized (lipid-soluble) crosses passively",
+          "فقط غير المتأين الذائب بالدهون يعبر الأغشية"
         ],
         [
-          "Weak acid → unionized in acid | Base → unionized in base",
-          "حمض → غير متأين في حمضي | قاعدة → في قاعدي"
+          "Small intestine absorbs MOST (even weak acids!)",
+          "الأمعاء الدقيقة تمتص المعظم لمساحة سطحها"
         ],
         [
-          "Clinical winner: small intestine (huge surface area)",
-          "الأمعاء الدقيقة بتغلب عملياً بسبب مساحة سطحها"
+          "NaHCO3 urine alkalinization → traps/clears ASA",
+          "قلونة البول بـ NaHCO3 تحبس وتطرد الأسبرين"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-05) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: ASPEN 900 mOsm/L / ISMP Canada May 2025 / SI mEq-mmol / Henderson-Hasselbalch)"
     },
     {
       "id": "CAL-042",
