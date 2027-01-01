@@ -2777,238 +2777,234 @@
       "primaryTopic": "NC-07",
       "tier": "T2",
       "title_en": "Coefficient of Variation (CV%)",
-      "en": "CV (%) = (SD ÷ Mean) × 100; dimensionless measure allowing variability comparison across **different units/scales** (e.g., assay precision <5–10%) [Lab/Biostats].",
-      "ar": "معامل التباين (CV % — Coefficient of Variation): بيساوي (SD ÷ المتوسط Mean) × 100. ده مقياس بلا وحدات بيسمحلك تقارن درجة التشتت بين مجموعات بيانات بوحدات أو مقاييس مختلفة تماماً (زي دقة تحاليل المعمل: CV أقل من 5–10% يعني تحليل دقيق!).",
-      "why_en": "Standardizing spread relative to the mean lets labs and analysts fairly compare variability between variables measured on vastly different scales (e.g., mg vs g or weight vs serum level).",
-      "why_ar": "لو قارنت SD بتاع الوزن مع SD بتاع الطول مش هتستفيد لأن الوحدات مختلفة، بس لما تقسم كل واحد على متوسطه (CV%) بيطلعلك نسبة مئوية تقارن بيها دقة أي جهاز أو تحليل بسهولة.",
-      "exc_en": "Trap: Comparing raw SDs of two assays with different magnitudes/units, or using CV% on interval scales with arbitrary zero (like °C) or when the mean is near zero!",
-      "exc_ar": "مثال: لو SD = 10 على متوسط 1000 فده ممتاز (CV = 1%)، أما لو SD = 10 على متوسط 20 فده تشتت فظيع (CV = 50%)! وأوعى تستخدم CV مع درجات حرارة مئوية أو متوسط قريب من الصفر.",
+      "en": "**Coefficient of Variation (CV %) — Comparing Spread Across Different Units! (Lab/Biostats):** **Exact formula:** **CV (%) = (SD ÷ Mean) × 100!** **Why dimensionless matters:** CV strips away units (**mg vs mmol vs cm**!), letting you compare **relative variability / assay precision** across **COMPLETELY DIFFERENT scales or means!** *(Example: lab glucometer SD = 0.4 mmol/L at mean 5.0 → **CV = 8%**; assay precision targets typically **< 5–10% [less than 5–10%]** — lower CV = MORE precise/consistent!)*",
+      "ar": "**معامل التباين (CV %) — مقارنة التشتت عبر وحدات أو متوسطات مختلفة! (Lab/Biostats):** **المعادلة:** **CV (%) = (الانحراف المعياري SD ÷ المتوسط Mean) × 100!** **أهميته:** إنه **بلا وحدات** — فيسمح تقارن **دقة/تشتت** اختبارين بـ **وحدات مختلفة أو متوسطات بعيدة** (*مثلاً جهاز سكر SD = 0.4 عند متوسط 5.0 ← **CV = 8%***؛ الدقة المقبولة معملياً غالباً **< 5–10% أقل من 5–10%** — **كل ما قلّ CV كل ما زادت الدقة!**).",
+      "why_en": "Raw SD cannot compare variability between serum sodium (mean 140) and serum creatinine (mean 80) or different units (mg/dL vs mmol/L) — CV% normalizes spread relative to the mean!",
+      "why_ar": "لما السؤال يديك جهازين أو تحليلين **بوحدات مختلفة أو متوسطات بعيدة جداً** ويقولك 'مين أدق/أقل تشتتاً؟' ← أوعى تقارن SD خام! احسب **CV% = (SD ÷ Mean) × 100** — واللي **CV بتاعه أصغر** يبقى **الأدق والأكثر ثباتاً!**",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Assay A (mean 100, SD 5 → CV = 5%!) vs Assay B (mean 10, SD 1 → CV = 10%!) — asks which assay is more precise (Assay A, despite larger raw SD!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Comparing raw SD alone across different means/units**, **inverting formula (Mean ÷ SD)**, OR **picking higher CV% as 'more precise'!**\n**Right Pick & Exact Reason:**\n• **CV% = (SD ÷ Mean) × 100 (dimensionless!)** **Compares precision across different units/means!** **LOWER CV% = MORE precise (< 5–10% [less than])!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **جهاز A (متوسط 100 وSD = 5 ← CV = 5%!) مقابل جهاز B (متوسط 10 وSD = 1 ← CV = 10%!) — مين الأدق؟ (A رغم إن SD بتاعه أكبر!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **مقارنة SD خام لوحدات أو متوسطات مختلفة**، **عكس المعادلة (Mean ÷ SD)**، أو **اختيار CV الأعلى كأدق!**\n**الصح إيه وليه بالتفصيل:**\n• **CV% = (SD ÷ المتوسط) × 100 (بلا وحدات)!** **يقارن الدقة عبر وحدات مختلفة!** **CV الأقل = الأدق!**",
       "subs": [
         [
-          "CV (%) = (SD ÷ Mean) × 100",
-          "المعادلة: (الانحراف المعياري ÷ المتوسط) × 100"
+          "CV% = (SD ÷ Mean) × 100 (unitless!)",
+          "CV% = (SD ÷ المتوسط) × 100 بلا وحدات"
         ],
         [
-          "Dimensionless → compares across different units",
-          "بلا وحدات ← يقارن تشتت مقاييس مختلفة"
+          "Compares spread across diff units or means",
+          "يقارن التشتت بين وحدات أو متوسطات مختلفة"
         ],
         [
-          "Assay precision goal: typically CV <5–10%",
-          "دقة المعمل عادةً: CV أقل من 5–10%"
+          "LOWER CV% = HIGHER precision (< 5–10% less than)",
+          "CV% الأقل يعني دقة أعلى (أقل من 5–10%)"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-107",
       "primaryTopic": "NC-07",
       "tier": "T2",
       "title_en": "One-Tailed vs Two-Tailed Tests",
-      "en": "**Two-tailed** tests differences in *either* direction (standard, harder to reject H0, **safer default!**); **one-tailed** tests only one direction (easier significance, increases Type I risk — rarely justified unless pre-specified!) [Biostats].",
-      "ar": "الاختبار أحادي الذيل (One-Tailed) مقابل ثنائي الذيل (Two-Tailed): ثنائي الذيل بيختبر وجود فرق في أي اتجاه (أحسن أو أسوأ — وده المعيار الأساسي، أصعب يرفض H0، والاختيار الأكثر أماناً!). أحادي الذيل بيختبر اتجاه واحد بس (أسهل يجيب دلالة إحصائية بس بيزوّد خطر الخطأ الأول، ونادراً ما يكون مبرراً إلا لو متحدد مسبقاً!).",
-      "why_en": "A drug could unexpectedly cause harm as well as benefit; two-tailed testing preserves scientific skepticism and prevents gaming significance by halving the p-value.",
-      "why_ar": "في الأبحاث الطبية الدواء ممكن ينفع أو يضر، فعشان نكون أمناء علمياً بنختبر الاتجاهين (two-tailed). اللي بيجري يعمل one-tailed من غير سبب مسبق غالباً بيحاول «يزوّق» الـ p-value عشان تنزل تحت 0.05!",
-      "exc_en": "Trap: Switching from two-tailed (p = 0.08) to one-tailed (p = 0.04) AFTER seeing the results — that is unacceptable p-hacking!",
-      "exc_ar": "أوعى تفتكر إن one-tailed أحسن عشان بتطلع p-value أصغر! ده بيبقى غش علمي لو اتعمل بعد ما شفت النتائج، دايماً الافتراضي الآمن في الطب هو Two-tailed.",
+      "en": "**Two-Tailed vs One-Tailed Hypothesis Tests! (Biostats):** **1) TWO-tailed test (*DEFAULT & SAFER standard!*):** checks whether a new drug is **EITHER better OR worse** than control (*splits α = 0.05 into **0.025 on EACH tail**!* — **harder to reject H₀**, protects against missing unexpected harm!). **2) ONE-tailed test:** checks **ONLY one direction** (*puts full α = 0.05 in ONE tail!* — **easier to achieve 'p < 0.05' [less than 0.05]**, **increases Type I (α) false-positive risk** in that direction & BLIND to harm in the opposite direction! — **rarely justified** unless strictly **pre-specified**!).",
+      "ar": "**الاختبار ذو الذيلين (Two-Tailed) مقابل ذيل واحد (One-Tailed)! (Biostats):** **(1) ذو الذيلين (المعيار الأضمن والأشهر!):** يختبر لو الدواء **أفضل أو أسوأ** (*يوزع α = 0.05 على الطرفين: **0.025 لكل طرف*** — أصعب في رفض فرضية العدم وأكثر أماناً!). **(2) ذو الذيل الواحد:** يختبر **اتجاهاً واحداً فقط** (*يحط 0.05 كلها في طرف واحد* — يسهّل الحصول على دلالة إحصائية ويرفع خطر الخطأ النوع الأول **Type I** ويعميك عن الضرر العكسي! — نادراً ما يُبرَّر إلا إذا حُدد مسبقاً!).",
+      "why_en": "Drug sponsors occasionally switch to a one-tailed test post-hoc to squeeze a borderline p = 0.07 down to p = 0.035 — ALWAYS prefer pre-specified two-tailed tests because drugs can harm OR help!",
+      "why_ar": "تريكة إحصائية خبيثة في نقد الأوراق البحثية: **الاختبار ذو الذيل الواحد (one-tailed)** أسهل يطلع p < 0.05 (أقل من 0.05) لأنه بيركّز كل الـ α في طرف واحد — فبيزوّد **خطر الإيجابية الكاذبة (Type I)**! عشان كده **two-tailed** هو المعيار الأساسي الآمن لأنه بيكشف الفائدة **والضرر**!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Paper reports 'p = 0.04 using a one-tailed test' (implies two-tailed p = 0.08 — NOT significant!) — asks critique (risk of Type I error; prefer two-tailed!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Accepting an unjustified one-tailed p = 0.04 as strong proof**, **claiming two-tailed inflates Type I error (opposite!)**, OR **forgetting one-tailed doubles single-side α!**\n**Right Pick & Exact Reason:**\n• **Two-tailed = DEFAULT safer standard (detects better OR worse)!** **One-tailed = easier p < 0.05 (less than 0.05), HIGHER Type I risk, misses opposite harm!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **ورقة بحثية أعلنت 'p = 0.04 باختبار ذيل واحد' (يعني بالذيلين p = 0.08 — غير دالة!) — النقد: خطر خطأ Type I والأفضل two-tailed!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **قبول اختبار ذيل واحد غير مبرر كدليل قوي**، **قول إن ذو الذيلين يرفع Type I (العكس!)**، أو **نسيان أن الذيل الواحد يعمي عن الضرر!**\n**الصح إيه وليه بالتفصيل:**\n• **Two-tailed هو المعيار الآمن (يكشف الفائدة والضرر)!** **One-tailed يسهّل الدلالة ويرفع خطأ Type I!**",
       "subs": [
         [
-          "Two-tailed: either direction (safe standard)",
-          "ثنائي الذيل: بيختبر الاتجاهين (المعيار الآمن)"
+          "Two-tailed = SAFER default (checks both sides)",
+          "ذو الذيلين: المعيار الأضمن (فائدة وضرر)"
         ],
         [
-          "One-tailed: one direction only (easier sig.)",
-          "أحادي الذيل: اتجاه واحد (أسهل للـ p < 0.05)"
+          "One-tailed = easier p < 0.05 (less than 0.05)",
+          "ذو الذيل الواحد: يسهّل أقل من 0.05 ظاهرياً"
         ],
         [
-          "One-tailed must be pre-specified & justified",
-          "أحادي الذيل لا يقبل إلا لو محدد ومبرر مسبقاً"
+          "One-tailed risks Type I & misses harm!",
+          "ذو الذيل الواحد يرفع Type I ويغفل الضرر"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-108",
       "primaryTopic": "NC-07",
       "tier": "T2",
       "title_en": "Kaplan-Meier Survival Curve & Log-Rank Test",
-      "en": "**Kaplan-Meier curves** display **cumulative survival / event-free probability** over time accounting for **censored patients** (lost to follow-up); compare two curves using the **log-rank test** [Biostats].",
-      "ar": "منحنى كابلان-ماير للبقاء (Kaplan-Meier Survival Curve) واختبار Log-Rank: منحنيات كابلان-ماير بتعرض الاحتمال التراكمي للبقاء أو عدم حدوث المرض مع الوقت مع حساب المرضى المستبعدين/المفقودين في المتابعة (censored patients، بيظهروا كشرطة صغيرة). ومقارنة منحنيين ببعض بتتم باختبار Log-Rank!",
-      "why_en": "Incorporates variable follow-up times and censored subjects without discarding incomplete data, allowing valid survival comparisons across drug arms.",
-      "why_ar": "في الدراسات الطويلة فيه مرضى بتسافر أو الدراسة بتخلص قبل ما يموتوا؛ المنحنى ده مبيضيّعش بياناتهم (بيعملهم censoring) ويقدر يقارن منحنى البقاء بين دوائين باختبار Log-rank.",
-      "exc_en": "Trap: Using Chi-square to compare survival curves (ignores timing and censoring!) — use Log-rank test to compare curves and Cox regression to get adjusted Hazard Ratio (HR)!",
-      "exc_ar": "الفرق في الامتحان: لو عايز تقارن منحنيين كابلان-ماير ← اختبار Log-rank. ولو عايز تحسب نسبة الخطر المعدّلة (HR) ← انحدار Cox.",
+      "en": "**Kaplan-Meier Survival Curves, Censoring & Log-Rank Test! (Biostats):** **What a Kaplan-Meier (KM) curve shows:** **cumulative survival / event-free probability OVER TIME** (*step-down graph — every vertical drop = an event, e.g., death/MI/relapse!*). **Tick marks on the curve = CENSORED patients** (*lost to follow-up, withdrew, or reached study end event-free — STILL counted up until censoring!*). **Statistical test comparing TWO KM survival curves:** **LOG-RANK test** (*non-parametric — evaluates difference across the ENTIRE follow-up period!* **Effect size = Hazard Ratio HR from Cox regression!**).",
+      "ar": "**منحنى كابلان-ماير (Kaplan-Meier) والرقابة (Censoring) واختبار Log-Rank! (Biostats):** **ماذا يعرض؟** **احتمالية البقاء أو عدم حدوث المشكلة عبر الزمن** (*كل نزلة سلمية = حدوث الحدث!*). **الشرط الصغيرة على المنحنى = مرضى Censored** (*انقطعوا عن المتابعة أو انتهت الدراسة بدون الحدث — بيظلوا محسوبين لحد لحظة خروجهم!*). **الاختبار اللي بيقارن منحنيين مع بعض:** **اختبار Log-Rank!** *(ومقياس التأثير عبر الزمن هو **Hazard Ratio — HR** من نموذج Cox!)*",
+      "why_en": "Whenever you see 'survival curves', 'time-to-event', or 'censored observations' on PEBC, instantly pair Kaplan-Meier + Log-Rank test + Hazard Ratio (HR)!",
+      "why_ar": "تلات كلمات مربوطة ببعض طول الامتحان: أول ما تشوف **منحنى بقاء / time-to-event / مرضى انقطعوا عن المتابعة (censored)** ← المنحنى = **Kaplan-Meier** | المقارنة بين المنحنيين = **Log-Rank test** | مقياس التأثير = **Hazard Ratio (HR)**!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Oncology RCT plots overall survival over 5 years with tick marks for drop-outs — asks test comparing the 2 arms (LOG-RANK test!) & meaning of ticks (censoring!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Using t-test or chi-square to compare censored survival curves**, **deleting censored patients completely (causes bias!)**, OR **calling tick marks 'deaths'!**\n**Right Pick & Exact Reason:**\n• **KM curve = survival/time-to-event (ticks = censored, NOT deaths!)!** **Compare 2 curves → LOG-RANK test!** **Measure effect → Hazard Ratio (HR)!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **تجربة أورام رسمت منحنى البقاء 5 سنين مع علامات صغيرة للمنسحبين — اختبار المقارنة = Log-Rank! ومعنى العلامات = Censored (ليسوا وفيات!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **استخدام t-test أو chi-square لمقارنة منحنيات البقاء**، **حذف المرضى المقطوعين**، أو **اعتبار العلامات الصغيرة وفيات!**\n**الصح إيه وليه بالتفصيل:**\n• **كابلان-ماير (الشرط = censored) ← مقارنة المنحنيين بـ Log-Rank! ومقياس التأثير = HR!**",
       "subs": [
         [
-          "Shows cumulative survival / event-free probability",
-          "يعرض احتمال البقاء التراكمي مع الوقت"
+          "KM curve = cumulative survival over time",
+          "منحنى KM يعرض احتمالية البقاء عبر الزمن"
         ],
         [
-          "Tick marks = censored (lost to follow-up / ended)",
-          "الشرط الصغيرة = مرضى censored (مفقودين/انتهت متابعتهم)"
+          "Tick marks = CENSORED (lost/alive at end!)",
+          "العلامات = مرضى censored (ليسوا وفيات!)"
         ],
         [
-          "Compare two curves using Log-rank test",
-          "مقارنة المنحنيين تتم باختبار Log-rank"
+          "Compare 2 curves: LOG-RANK test (+ Cox HR)",
+          "مقارنة منحنيين: اختبار Log-Rank مع HR"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-109",
       "primaryTopic": "NC-07",
       "tier": "T3",
       "title_en": "Post-Hoc Subgroup Analysis Caution",
-      "en": "Unplanned **post-hoc subgroup findings** are **hypothesis-generating ONLY** (high false-positive risk); trust subgroup effects only if **pre-specified**, biologically plausible, and significant **interaction p-value** [EBM].",
-      "ar": "الحذر من تحليل المجموعات الفرعية بعد انتهاء الدراسة (Post-Hoc Subgroup Analysis): أي نتيجة بتطلع بالصدفة من تقسيم غير مخطط له مسبقاً بتكون لتوليد فرضيات جديدة فقط (hypothesis-generating ONLY — خطر عالي جداً للإيجابيات الكاذبة!). متثقش فيها إلا لو كانت محددة مسبقاً (pre-specified)، وليها تفسير بيولوجي منطقي، وقيمة p-value للتفاعل (interaction p-value) دالة!",
-      "why_en": "Slicing a negative trial into dozens of unplanned subgroups almost guarantees spurious «significant» findings by pure chance.",
-      "why_ar": "لو دراسة كبيرة طلعت فاشلة بس الباحث قعد يقسمها لرجالة فوق 60، ستات عندهم سكر... أكيد واحدة منهم هتضرب معاه بالصدفة! فمبنصدقش الكلام ده غير لو كان متخطط ليه من الأول ومثبت بـ interaction p-value.",
-      "exc_en": "Trap: Changing clinical guidelines based on an exploratory subgroup from a failed RCT — treat it as hypothesis-generating until confirmed by a dedicated prospective trial!",
-      "exc_ar": "أوعى تغيّر علاج مريض بناءً على تحليل subgroup طلع بعد نهاية الدراسة (post-hoc)! لازم ييجي بحث جديد مخصوص يأكد الكلام ده، وحتى قبل كده بص على الـ interaction p-value.",
+      "en": "**Subgroup Analyses — Pre-Specified vs Post-Hoc Fishing! (EBM):** **Unplanned (post-hoc) subgroup findings** (*e.g., slicing data after seeing overall negative trial results: 'worked in left-handed men > 65 yr [over 65]!'*): **HYPOTHESIS-GENERATING ONLY** (*high risk of **Type I false-positive error** from **multiple testing / data dredging**!* — **do NOT change clinical guidelines from post-hoc alone!**). **When a subgroup effect IS trustworthy (needs ALL 3!):** **(1) Pre-specified in the protocol BEFORE unblinding**, **(2) Biologically plausible**, AND **(3) Statistically significant test of INTERACTION p-value** (*NOT just 'p < 0.05 [less than 0.05] in one group and p = 0.2 in the other'!*)!",
+      "ar": "**تحليل المجموعات الفرعية (Subgroups) — المحدد مسبقاً مقابل البحث بعد النتيجة (Post-hoc)! (EBM):** **النتائج غير المخطط لها (post-hoc)** (*مثلاً الدراسة كلها فشلت، فالشركة دوّرت لحد ما لقت فايدة في سن معيّن!*): **مجرد فرضية لدراسة جديدة فقط!** (*خطر عالٍ جداً للإيجابية الكاذبة **Type I** بسبب كثرة الاختبارات!*). **متى تثق في المجموعة الفرعية؟** بشرط **الثلاثة معاً:** **(1) محددة مسبقاً قبل فك التعمية**، **(2) معقولة بيولوجياً**، و**(3) دلالة إحصائية لاختبار التفاعل (Interaction p-value)!**",
+      "why_en": "Testing 20 subgroups at α = 0.05 virtually guarantees 1 spurious 'significant' result by pure chance (64% probability!) — always demand pre-specification AND a significant interaction p-value!",
+      "why_ar": "تريكة إحصائية بتتكرر كتير في أسئلة نقد الدراسات: لو دراسة فشلت عموماً (p = 0.30) وبعدين لقوا بالصدفة بعد ما خلصوا (**post-hoc**) إن الدواء نجح في مجموعة صغيرة ← **دي فرضية بس (hypothesis-generating)** مش دليل يغيّر العلاج! لازم تكون **محددة مسبقاً** ومعها **منطقية بيولوجياً** و**interaction p-value دالة!**",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Overall neutral RCT (p = 0.28) highlights a positive unplanned post-hoc subgroup (p = 0.03) — asks clinical action (hypothesis-generating ONLY; do NOT treat!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Changing standard practice based on unplanned post-hoc subgroup**, **trusting 'p=0.03 in women vs p=0.40 in men' w/o interaction test**, OR **ignoring multiple-testing risk!**\n**Right Pick & Exact Reason:**\n• **Post-hoc subgroup = HYPOTHESIS-GENERATING ONLY (high Type I risk)!** **Trust ONLY if pre-specified + biologically plausible + significant interaction p-value!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **تجربة محايدة (p = 0.28) أظهرت فائدة في مجموعة فرعية غير مخطط لها (p = 0.03) — القرار: مجرد فرضية لدراسة أخرى لا تغيّر العلاج!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **تغيير العلاج بناءً على تحليل post-hoc غير مخطط له**، **الاعتماد بلا اختبار interaction**، أو **تجاهل خطر كثرة الاختبارات!**\n**الصح إيه وليه بالتفصيل:**\n• **Post-hoc = فرضية فقط (خطر Type I عالٍ)!** **تُصدَّق فقط لو محددة مسبقاً ومنطقية مع interaction p-value دالة!**",
       "subs": [
         [
-          "Post-hoc subgroups = hypothesis-generating ONLY",
-          "غير مخطط له = لتوليد فرضيات فقط مش دليل قطعي"
+          "Post-hoc subgroup = hypothesis-generating!",
+          "مجموعة post-hoc = فرضية فقط لدراسة قادمة"
         ],
         [
-          "High risk of false-positive chance findings",
-          "خطر عالي لنتائج إيجابية بالصدفة"
+          "Needs: pre-specified + biological plausibility",
+          "يلزم: محددة مسبقاً مع منطقية بيولوجية واضحة"
         ],
         [
-          "Trust only if: pre-specified + plausible + interaction p",
-          "ثق فقط لو: محدد مسبقاً ومنطقي وinteraction p دالة"
+          "MUST show significant INTERACTION p-value!",
+          "إلزامي: دلالة اختبار التفاعل (interaction p)"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-110",
       "primaryTopic": "NC-07",
       "tier": "T3",
       "title_en": "Kappa (κ) Inter-Rater Agreement",
-      "en": "**Cohen's kappa (κ)** measures agreement beyond chance: <0.20 poor, 0.21–0.40 fair, 0.41–0.60 moderate, **0.61–0.80 substantial**, **0.81–1.00 almost perfect** [EBM].",
-      "ar": "معامل كابا (Cohen's Kappa — κ) لقياس التوافق بين مقيِّمَين: بيقيس مدى الاتفاق اللي بيتجاوز مجرد الصدفة: أقل من 0.20 ضعيف (poor)، 0.21–0.40 مقبول (fair)، 0.41–0.60 متوسط (moderate)، 0.61–0.80 قوي جداً/جوهري (substantial)، ومن 0.81–1.00 شبه مثالي (almost perfect).",
-      "why_en": "Corrects raw percentage agreement for the chance agreement that occurs randomly between two independent raters (e.g., two clinicians grading ADR causality).",
-      "why_ar": "لو اتنين صيادلة قيموا نفس الحالة، ممكن يتفقوا بالصدفة أحياناً؛ فمعامل كابا بيطرح احتمال الصدفة وبيقولك التوافق الحقيقي قوي قد إيه.",
-      "exc_en": "Trap: Relying on raw % agreement alone when a condition is very rare (raters can agree 95% by chance just by saying «no»!), producing a surprisingly low κ.",
-      "exc_ar": "خلي بالك: 0.61–0.80 معناه substantial (توافق قوي) ومن أول 0.81 شبه مثالي. وممكن تلاقي اتفاق خام 95% ومع ذلك κ قليل لو الحدث نادر جداً!",
+      "en": "**Cohen's Kappa (κ) — Inter-Rater Agreement Beyond Chance! (EBM):** **Why NOT just % agreement?** Two judges guessing randomly agree some % of the time! **Cohen's kappa (κ)** measures **agreement BEYOND CHANCE alone** (*scale: **−1 to +1**; 0 = pure chance; 1.0 = perfect agreement!*). **Standard Landis & Koch interpretation cutoffs:** **< 0.20 (less than 0.20)** = poor | **0.21–0.40** = fair | **0.41–0.60** = moderate | **0.61–0.80** = **SUBSTANTIAL** | **0.81–1.00** = **ALMOST PERFECT!**",
+      "ar": "**معامل كوهين كابا (Cohen's Kappa — κ) — الاتفاق بين مقيِّمين بعد استبعاد الصدفة! (EBM):** **ليه مش نسبة الاتفاق العادية؟** لأن أي اتنين ممكن يتفقوا بالصدفة! **معامل κ** يقيس **الاتفاق الفعلي بعد طرح الصدفة!** (*0 = صدفة بحتة؛ 1.0 = اتفاق مثالي!*). **احفظ التدريج القياسي:** **< 0.20 (أقل من 0.20)** = ضعيف | **0.21–0.40** = مقبول | **0.41–0.60** = متوسط | **0.61–0.80** = **قوي/جوهري (Substantial)** | **0.81–1.00** = **شبه مثالي (Almost perfect)!**",
+      "why_en": "Bookmark κ = 0.61–0.80 (substantial!) and 0.81–1.00 (almost perfect!) — also remember κ = 0 means agreement is NO better than random coin flips (not 'opposite'!).",
+      "why_ar": "سؤال تعريف سريع ومضمون: **Cohen's kappa (κ)** يقيس **الاتفاق بين مقيِّمين (inter-rater agreement) بعد استبعاد الصدفة**! احفظ العتبات: **< 0.20 (أقل من 0.20)** ضعيف | **0.41–0.60** متوسط | **0.61–0.80 جوهري (substantial)** | **0.81–1.00 شبه مثالي!**",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Two pharmacists independently grade medication errors and achieve κ = 0.74 — asks strength of agreement (SUBSTANTIAL: 0.61–0.80!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Confusing κ = 0.74 w/ Pearson correlation (r)**, **calling κ = 0.0 'perfect disagreement' (it is chance alone!)**, OR **calling 0.74 'moderate' (0.41–0.60)!**\n**Right Pick & Exact Reason:**\n• **κ = agreement BEYOND chance (0 = chance; 1 = perfect)!** **<0.20 (less than 0.20) poor | 0.21–0.40 fair | 0.41–0.60 mod | 0.61–0.80 SUBSTANTIAL | 0.81–1.00 almost perfect!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **صيدليان قيّما أخطاء دوائية بشكل مستقل وحققا κ = 0.74 — قوة الاتفاق؟ (جوهري Substantial بين 0.61 و0.80!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **خلط κ بمعامل ارتباط بيرسون (r)**، **اعتبار κ = 0 عكس الاتفاق (ده صدفة!)**، أو **تسمية 0.74 متوسطاً!**\n**الصح إيه وليه بالتفصيل:**\n• **κ = اتفاق بعد طرح الصدفة!** **< 0.20 (أقل من 0.20) ضعيف | 0.41–0.60 متوسط | 0.61–0.80 جوهري | 0.81–1.00 شبه مثالي!**",
       "subs": [
         [
-          "Measures agreement BEYOND chance",
-          "يقيس التوافق اللي بيتخطى مجرد الصدفة"
+          "κ = inter-rater agreement BEYOND chance!",
+          "κ يقيس الاتفاق بين مقيِّمين بعد طرح الصدفة"
         ],
         [
-          "<0.20 poor | 0.21–0.40 fair | 0.41–0.60 moderate",
-          "<0.20 ضعيف | 0.21–0.40 مقبول | 0.41–0.60 متوسط"
+          "0 = pure chance | 0.61–0.80 = SUBSTANTIAL!",
+          "0=صدفة بحتة | 0.61–0.80 = اتفاق جوهري"
         ],
         [
-          "0.61–0.80 substantial | 0.81–1.00 almost perfect",
-          "0.61–0.80 قوي | 0.81–1.00 شبه مثالي"
+          "0.81–1.00 almost perfect (<0.20 less than=poor)",
+          "0.81–1.00 شبه مثالي (أقل من 0.20 ضعيف)"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-111",
       "primaryTopic": "NC-07",
       "tier": "T1",
       "title_en": "ARR, RRR & NNT Formulas",
-      "en": "CER = control event rate; EER = experimental event rate. **ARR = CER − EER**; **RRR = ARR ÷ CER (= 1 − RR)**; **NNT = 1 ÷ ARR** (use decimals! e.g., ARR = 0.04 → NNT = 25). **CRITICAL:** **ALWAYS include the exact study timeframe** (e.g., 8% vs 4% over 2 years → **treat 25 patients FOR 2 YEARS**, NOT 'per year'!). [CMAJ EBM Tips]",
-      "ar": "CER معدل الحدث في المقارنة؛ EER في مجموعة الدواء. **ARR = CER − EER**؛ **RRR = ARR ÷ CER (= 1 − RR)**؛ **NNT = 1 ÷ ARR** (بالأرقام العشرية!). **مهم جداً:** **لازم تذكر المدة الزمنية للدراسة بالظبط!** (مثال: 8% مقابل 4% خلال سنتين ← **علاج 25 مريض لمدة سنتين**، مش «في السنة»!).",
-      "why_en": "Translates trial event percentages into practical bedside clinical impact — how many patients must receive therapy for one extra patient to benefit.",
-      "why_ar": "دي أهم 3 معادلات في قراءة الأبحاث الطبية! بتحول نسب الدراسة الصماء لرقم عملي يفهمه الصيدلي والمريض: «محتاج أعالج كام عيان عشان أنقذ واحد زيادة؟».",
-      "exc_en": "Trap: Plugging percentage (e.g., 4) instead of decimal (0.04) into 1/ARR — or remember 100 ÷ ARR(%)! Also remember NNH = 1 ÷ ARI (EER − CER) for adverse events.",
-      "exc_ar": "يا تستخدم كسور عشرية (1 ÷ 0.04 = 25) يا تستخدم 100 ÷ النسبة المئوية (100 ÷ 4 = 25) — أوعى تقسم 1 ÷ 4 وتطلع NNT = 0.25! ولو الحدث ضار (أثر جانبي) بنسميها ARI و NNH.",
+      "en": "**Core EBM Quartet: CER, EER, ARR, RRR & NNT (+ TIMEFRAME!)! (CMAJ EBM Tips):** **Master formulas (*keep decimals consistent — NEVER mix % and decimals!*):** **(1) ARR = CER − EER** (*Control minus Experimental!*); **(2) RRR = ARR ÷ CER = 1 − RR**; **(3) NNT = 1 ÷ ARR** (*decimal!*) OR **100 ÷ ARR%** (*percent!*) — e.g., **8% vs 4% over 2 yr** → **ARR = 4% (0.04)**, **RRR = 50%**, **NNT = 1 ÷ 0.04 = 25!** **#1 CMAJ/PEBC TRAP:** **ALWAYS attach the exact study TIMEFRAME!** → **'Treat 25 patients FOR 2 YEARS to prevent 1 event'** (*NEVER say 'per year' when trial ran 2 years!*).",
+      "ar": "**الرباعي الذهبي في EBM: ARR وRRR وNNT (مع المدة الزمنية!)! (CMAJ EBM Tips):** **المعادلات (وحّد الكسر العشري أو %!):** **(1) ARR = CER − EER**! **(2) RRR = ARR ÷ CER = 1 − RR**! **(3) NNT = 1 ÷ ARR (بالعشري)** أو **100 ÷ ARR% (بالنسبة!)** — *(مثال: **8% مقابل 4% خلال سنتين** ← **ARR = 4%**، **RRR = 50%**، **NNT = 25**!)* **أشهر فخ في PEBC/CMAJ:** **لازم تذكر مدة الدراسة بالظبط!** ← **'نعالج 25 مريضاً لمدة سنتين لمنع حالة واحدة'** — **مش 'في السنة'!**",
+      "why_en": "Omitting the study duration makes an NNT clinically meaningless — treating 25 patients for 2 years is vastly different from treating 25 patients for 5 years!",
+      "why_ar": "تريكة بتفرّق الطالب المحترف في أسئلة EBM: بعد ما تحسب **ARR = CER − EER** و**NNT = 100 ÷ ARR%**، **اقرأ مدة الدراسة!** لو التجربة استمرت **سنتين** ← الجواب **'25 مريضاً لمدة سنتين'** (أوعى تختار 'لمدة سنة' لو الدراسة سنتين أو 5 سنين!).",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **5-year statin RCT: MI drops from 10% (CER) to 6% (EER) → ARR = 4%, RRR = 40%, NNT = 25 FOR 5 YEARS (NOT '25/year'!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Calculating RRR = ARR ÷ EER (wrong denominator!)**, **computing 1 ÷ 4 = 0.25 instead of 100 ÷ 4 = 25**, OR **dropping the 'for 5 years' timeframe!**\n**Right Pick & Exact Reason:**\n• **ARR = CER − EER | RRR = ARR ÷ CER (=1−RR) | NNT = 1÷ARR (or 100÷ARR%)!** **ALWAYS state exact trial TIMEFRAME!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **تجربة ستاتين 5 سنوات: الجلطة نزلت من 10% إلى 6% ← ARR = 4%، RRR = 40%، NNT = 25 مريضاً لمدة 5 سنوات (مش في السنة!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **قسمة ARR على EER (مقام غلط!)**، **قسمة 1 ÷ 4 بدل 100 ÷ 4**، أو **نسيان ذكر مدة الدراسة (5 سنوات)!**\n**الصح إيه وليه بالتفصيل:**\n• **ARR = CER − EER | RRR = ARR ÷ CER | NNT = 100 ÷ ARR%!** **اذكر المدة الزمنية للدراسة دايماً!**",
       "subs": [
         [
-          "ARR = CER − EER | RRR = ARR ÷ CER = 1 − RR",
-          "ARR = الفرق المطلق | RRR = ARR ÷ CER (= 1 − RR)"
+          "ARR = CER − EER | RRR = ARR ÷ CER (=1−RR)",
+          "ARR=CER−EER | RRR=ARR÷CER (=1−RR)"
         ],
         [
-          "NNT = 1 ÷ ARR (always use decimals: 0.04 → 25!)",
-          "NNT = 1 ÷ ARR بالرقم العشري (0.04 ← 25)"
+          "NNT = 1 ÷ ARR (dec) OR 100 ÷ ARR% (percent)",
+          "NNT = 1 ÷ ARR عشري أو 100 ÷ ARR%"
         ],
         [
-          "ALWAYS include exact study duration ('for 2 years'!)",
-          "لازم تذكر مدة الدراسة (مثال: لمدة سنتين — مش في السنة!)"
-        ],
-        [
-          "Rounding rule: round NNT UP; round NNH DOWN",
-          "قاعدة التقريب: NNT لأعلى، وNNH لأسفل"
+          "ALWAYS include exact trial timeframe!",
+          "اذكر المدة الزمنية للدراسة دائماً مع NNT"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-112",
       "primaryTopic": "NC-07",
       "tier": "T1",
       "title_en": "Rounding Rule — NNT UP, NNH DOWN!",
-      "en": "Always **round NNT UP** to the next whole patient (e.g., 12.1 → 13 so you don't overpromise efficacy!), and **round NNH DOWN** (e.g., 24.8 → 24 so you don't understate harm!) [EBM Core].",
-      "ar": "قاعدة التقريب الصارمة لـ NNT و NNH: دايماً قرّب الـ NNT للأعلى لأقرب مريض صحيح (مثلاً 12.1 ← 13 عشان متبالغش في الوعد بفعالية الدواء!). ودايماً قرّب الـ NNH للأسفل (مثلاً 24.8 ← 24 عشان متقللش من خطر الضرر!).",
-      "why_en": "Conservative rounding avoids overstating a drug's benefit (NNT) and avoids understating its risk of harm (NNH) during evidence-based clinical counseling.",
-      "why_ar": "القاعدة الأخلاقية في الطب إنك تكون حذر: لما توصف الفايدة قرّب NNT لفوق (12.1 تبقى 13) عشان متبيعش وهم، ولما توصف الضرر قرّب NNH لتحت (24.8 تبقى 24) عشان متهوّنش الخطر!",
-      "exc_en": "Trap: Applying normal arithmetic rounding (rounding 12.1 down to 12 for NNT, or 24.8 up to 25 for NNH) — PEBC exams intentionally put BOTH rounded options as choices!",
-      "exc_ar": "فخ ثابت في PEBC: الامتحان بيحطلك 12 و 13 مع بعض في الاختيارات! افتكر القاعدة: «ارفع الفايدة (NNT ↑) ونزّل الضرر (NNH ↓)» — مهما كان الرقم العشري صغير!",
+      "en": "**Conservative Rounding Rule: NNT UP, NNH DOWN! (EBM Core):** **Always err on the conservative, patient-protective side — NEVER round normally (.5)!** **(1) Round NNT UP to the next whole integer** (*e.g., **12.1 → 13**! Why? So you **NEVER overpromise efficacy** — 12 patients isn't quite enough to prevent 1 event!*). **(2) Round NNH DOWN to the next whole integer** (*e.g., **24.8 → 24**! Why? So you **NEVER understate harm** — be conservative & warn earlier about side effects!*).",
+      "ar": "**قاعدة التقريب المحافِظ: NNT للأعلى وNNH للأسفل! (EBM Core):** **ممنوع تقرّب تقريب رياضي عادي (0.5)!** **(1) NNT يُقرَّب دائماً للأعلى لأقرب عدد صحيح** (*مثلاً **12.1 ← 13!** حتى **لا تبالغ في الفعالية** — 12 مريض لا يكفون لمنع حالة كاملة!*). **(2) NNH يُقرَّب دائماً للأسفل لأقرب عدد صحيح** (*مثلاً **24.8 ← 24!** حتى **لا تقلّل من خطورة الضرر** — كن أكثر حذراً!*).",
+      "why_en": "NNT UP (never overpromise benefit!) and NNH DOWN (never understate harm!) is a 10-second conservative EBM rule tested directly on PEBC — and remember to apply it BEFORE quoting patient-facing benefit-risk numbers like LHH = NNH ÷ NNT!",
+      "why_ar": "قاعدة ثابتة ومضمونة لصالح أمان المريض: **NNT = فائدة ← قرّب للأعلى** (12.1 ← 13 عشان ما توعدش المريض بأكتر من الحقيقة!). **NNH = ضرر ← قرّب للأسفل** (24.8 ← 24 عشان ما تستهينش بالخطر!). **ممنوع التقريب الرياضي العادي (0.5) هنا!** وافتكر كمان لو السؤال سألك عن **LHH = NNH ÷ NNT** يبقى لازم تستخدم الأرقام المقرّبة بحذر!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Drug prevents stroke w/ NNT = 18.2 (→ 19!) & causes major GI bleed w/ NNH = 41.9 (→ 41!) — distractors give standard rounding 18 & 42!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Using standard rounding (18.2 → 18; 41.9 → 42)**, **rounding NNT down**, OR **rounding NNH up (understates risk of harm!)!**\n**Right Pick & Exact Reason:**\n• **NNT → ALWAYS round UP (12.1 → 13; never overpromise!)**; **NNH → ALWAYS round DOWN (24.8 → 24; never understate harm!)!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **دواء بيمنع جلطة بـ NNT = 18.2 (← 19!) وبيسبب نزيف بـ NNH = 41.9 (← 41!) — المشتتات بتحط 18 و42 بالتقريب العادي!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **استخدام التقريب العادي (18 و42)**، **تقريب NNT للأسفل**، أو **تقريب NNH للأعلى (يقلل خطورة الضرر!)!**\n**الصح إيه وليه بالتفصيل:**\n• **NNT ← قرّب للأعلى دايماً!** **NNH ← قرّب للأسفل دايماً!** **(تحفّظ لصالح أمان المريض!)**",
       "subs": [
         [
-          "NNT: ALWAYS round UP (12.1 → 13)",
-          "NNT: قرّب للأعلى دايماً (12.1 ← 13)"
+          "ALWAYS round NNT UP (12.1 → 13!)",
+          "قرّب NNT للأعلى دائماً (12.1 ← 13)"
         ],
         [
-          "NNH: ALWAYS round DOWN (24.8 → 24)",
-          "NNH: قرّب للأسفل دايماً (24.8 ← 24)"
+          "ALWAYS round NNH DOWN (24.8 → 24!)",
+          "قرّب NNH للأسفل دائماً (24.8 ← 24)"
         ],
         [
-          "Rationale: never overpromise benefit or hide harm",
-          "السبب: متبالغش في الفايدة ومتقللش من الخطر"
+          "Don't overpromise benefit or hide harm!",
+          "لا تبالغ بالفائدة ولا تقلّل من الضرر"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-113",
       "primaryTopic": "NC-07",
       "tier": "T1",
       "title_en": "RRR Framing Trap (Misleading Headlines!)",
-      "en": "Drug ads love huge **RRR** (e.g., *\"50% reduction in stroke!\"*) when absolute risk drops from **2% → 1%** (ARR = 1%, **NNT = 100**!). **Always calculate ARR & NNT!** [EBM Core].",
-      "ar": "فخ عرض الـ RRR (عناوين الأخبار المضللة!): إعلانات شركات الأدوية بتعشق رقم RRR الضخم (مثلاً «انخفاض 50% في الجلطات!») مع إن الخطر المطلق نزل بس من 2% إلى 1% (يعني ARR = 1% و NNT = 100 مريض!). دايماً احسب الـ ARR والـ NNT بنفسك!",
-      "why_en": "Relative risk reductions look dramatically large whenever baseline event rates are low, masking modest absolute benefits and encouraging unnecessary prescribing.",
-      "why_ar": "لو الخطر نزل من 2 من كل مية لـ 1 من كل مية، الشركة هتصرخ وتقولك «قلل الخطر للنص 50%!»، بس في الحقيقة 99 مريض مأخدوش فايدة زيادة؛ عشان كده دايماً دور على ARR و NNT!",
-      "exc_en": "Trap: Relying on RRR alone without checking baseline risk (CER) — the exact same 50% RRR gives NNT = 100 when CER is 2%, vs NNT = 10 when CER is 20%!",
-      "exc_ar": "نفس الـ 50% RRR بتبقى ممتازة جداً مع مريض خطر إصابته عالي (20% ← 10%، يعني NNT = 10!) وتكون ضعيفة مع مريض خطر إصابته واطي (2% ← 1%، يعني NNT = 100). احسب ARR دايماً!",
+      "en": "**Marketing Framing Trap — Huge RRR vs Tiny ARR & Huge NNT! (EBM Core):** **Classic pharma-ad & patient-misinformation trap:** Advertisements trumpet **big Relative Risk Reduction (RRR)** — e.g., **'Cuts stroke risk by 50%!!'** — while **hiding tiny baseline risk** (*e.g., **2% → 1%***)! **Calculate the truth:** **ARR = 2% − 1% = 1% (0.01)** → **NNT = 1 ÷ 0.01 = 100 patients treated** to help **1 single person** (*99 get zero added benefit yet face side effects & cost!*). **ALWAYS demand ARR + NNT + baseline risk (CER) before judging clinical value!**",
+      "ar": "**فخ الإعلانات الدوائية — RRR ضخم مقابل ARR صغير وNNT كبير! (EBM Core):** **أشهر خدعة في إعلانات شركات الأدوية:** الإعلان بيكتُب بالخط العريض **'يقلل خطر الجلطة بنسبة 50%!' (RRR)** — ويخفي إن الخطر الأصلي أصلاً قليل (*نزل من **2% إلى 1%** بس!*) **احسب الحقيقة:** **ARR = 1%** ← **NNT = 100 مريض** لازم يتعالجوا عشان يستفيد **مريض واحد فقط!** (*و99 يتعرضوا للتكلفة والأعراض الجانبية بلا فائدة إضافية!*). **دايماً اطلب ARR مع NNT مع الخطر الأساسي (CER)!**",
+      "why_en": "Whenever a brochure quotes ONLY RRR (e.g., '50% reduction!'), treat it as a red flag for reporting bias/framing — converting to ARR and NNT reveals real-world patient impact instantly!",
+      "why_ar": "تريكة بتيجي كسؤال نقد إعلان دوائي: أول ما تشوف بروشور كاتب **'يقلل الخطر 50%!'** من غير ما يذكر **CER أو ARR أو NNT** ← ده **framing bias**! لما تحسب هتلاقي **2% ← 1%** يعني **ARR = 1% وNNT = 100**!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Brochure boasts 'Drug X slashes fracture risk by 50%!' (trial: 0.4% → 0.2% over 3 yr) — truth: ARR = 0.2%, NNT = 500 for 3 yr!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Telling patients 'you have a 50% lower chance' without baseline risk**, **confusing RRR 50% w/ ARR 50%**, OR **ignoring adverse-event NNH!**\n**Right Pick & Exact Reason:**\n• **Big RRR hides tiny baseline risk (framing bias!) → ALWAYS calculate ARR, NNT (w/ timeframe!), & compare vs NNH!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **بروشور بيقول 'الدواء يخفض الكسر 50%!' (التجربة: 0.4% إلى 0.2% خلال 3 سنين) — الحقيقة: ARR = 0.2% وNNT = 500 لمدة 3 سنين!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **إخبار المريض بنسبة 50% بدون الخطر الأساسي**، **خلط RRR بـ ARR**، أو **تجاهل مقارنة NNT بـ NNH!**\n**الصح إيه وليه بالتفصيل:**\n• **RRR الضخم يخفي خطراً أساسياً صغيراً ← احسب دايماً ARR وNNT مع المدة وقارن بـ NNH!**",
       "subs": [
         [
-          "Ads hype huge RRR (e.g., 50% stroke drop)",
-          "الإعلانات بتبروز RRR الضخم (مثلاً 50%!)"
+          "Ads hype RRR ('50% cut!') & hide tiny CER",
+          "الإعلانات تضخم RRR وتخفي الخطر الأساسي"
         ],
         [
-          "If 2% → 1%: ARR = 1% → NNT = 100 patients!",
-          "لو 2% ← 1%: ARR = 1% ← NNT = 100 مريض"
+          "2% → 1%: RRR=50% yet ARR=1% (NNT=100!)",
+          "2%←1%: RRR 50% لكن ARR 1% (NNT=100!)"
         ],
         [
-          "Always evaluate ARR & NNT with baseline risk",
-          "احسب ARR و NNT دايماً حسب خطورة المريض"
+          "ALWAYS compute ARR, NNT (+ time) vs NNH!",
+          "احسب دايماً ARR وNNT مع المدة مقابل NNH"
         ]
       ],
       "sourceBook": "CAL",
@@ -3016,255 +3012,247 @@
         "CVS"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-114",
       "primaryTopic": "NC-07",
       "tier": "T1",
       "title_en": "Relative Risk (RR) vs Odds Ratio (OR) vs Hazard Ratio (HR)",
-      "en": "**RR** (EER/CER) is used in **RCTs & cohorts**; **OR** (ad/bc) is used in **case-control** (approximates RR only when disease prevalence is **rare <10%**, otherwise **exaggerates**!); **HR** compares **instantaneous event rates over time** [EBM Core].",
-      "ar": "الخطر النسبي (RR) مقابل نسبة الأرجحية (OR) مقابل نسبة المخاطر (HR): الخطر النسبي RR (EER ÷ CER) بيستخدم في التجارب السريرية RCTs ودراسات Cohort. نسبة الأرجحية OR (ad ÷ bc) بتستخدم في دراسات Case-Control (وبتقرّب من RR فقط لما المرض يكون نادر أقل من 10%، غير كده بتبالغ في الرقم!). ونسبة المخاطر HR بتقارن معدلات الحدوث اللحظية مع مرور الوقت.",
-      "why_en": "Each measure matches a specific study design; misusing OR as if it were RR for common outcomes (>10%) substantially overstates true risk.",
-      "why_ar": "في دراسات Case-Control مش بنعرف نطلع نسبة الحدوث الحقيقية لأننا احنا اللي اخترنا عدد المرضى والأصحاء، فبنحسب OR. وطول ما المرض نادر (<10%) فالـ OR قريب من RR، إنما لو شائع بيبالغ!",
-      "exc_en": "Trap: Reporting OR from a Case-Control study of a common disease (e.g., hypertension, 30%) as «relative risk» — when prevalence ≥10%, OR always exaggerates the effect further away from 1.0 than RR!",
-      "exc_ar": "فخ امتحان شهير: لو OR = 4 في مرض شائع (30%)، أوعى تترجمها إن الخطر «4 أضعاف»! الـ OR بتساوي RR بس في الأمراض النادرة (<10%)، وغير كده بتكبر الرقم أبعد عن 1.",
+      "en": "**Effect Measures Compared: RR vs OR (Rare < 10%!) vs HR! (EBM Core):** **Match EVERY measure to its exact study design:** **(1) Relative Risk (RR = EER ÷ CER):** **RCTs & prospective COHORT studies** (*incidence known!*). **(2) Odds Ratio (OR = ad ÷ bc):** **CASE-CONTROL studies** (*& logistic regression!*) — **#1 TRAP:** **OR approximates RR ONLY when disease prevalence is RARE (< 10% [less than 10%])**; when common (> 10% [more than 10%]), **OR EXAGGERATES the effect away from 1.0!** **(3) Hazard Ratio (HR):** **survival / time-to-event data** (*Cox regression — compares instantaneous event rates OVER TIME!*).",
+      "ar": "**مقارنة مقاييس التأثير: RR مقابل OR (قاعدة الـ 10%!) مقابل HR! (EBM Core):** **اربط كل مقياس بتصميم الدراسة الصحيح:** **(1) الخطر النسبي (RR = EER ÷ CER):** في **RCTs ودراسات Cohort** (*نسبة الحدوث معروفة!*). **(2) نسبة الأرجحية (OR = ad ÷ bc):** في **دراسات Case-Control** — **الفخ رقم 1:** **OR يساوي RR تقريباً فقط لو المرض نادر (< 10% أقل من 10%)**؛ لو شائع (> 10% أكثر من 10%) **OR يضخّم التأثير بعيداً عن 1.0!** **(3) نسبة المخاطرة (HR):** في **تحليل البقاء والزمن للحدث** (*Cox regression!*).",
+      "why_en": "Two classic traps: using RR directly in a case-control study (impossible — incidence unknown; use OR!), and trusting OR as equal to RR when the outcome happens in 30–50% of patients (OR grossly inflates the effect!)!",
+      "why_ar": "ثلاث اختصارات مضمونة: **RCT / Cohort ← RR** | **Case-Control ← OR** (**ولا يقارب RR إلا لو المرض نادر < 10% أقل من 10%** — لو شائع يضخّمه!) | **البقاء والزمن ← HR**!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Case-control study finds OR = 3.0 for a common outcome (40% prevalence) — asks if RR is ~3.0 (NO — OR exaggerates when common; ≥10% [at least 10%]!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Computing RR in a case-control study (cannot — no incidence!)**, **equating OR = RR when prevalence is 30%**, OR **using OR for time-to-event survival!**\n**Right Pick & Exact Reason:**\n• **RR = RCT/cohort | OR = case-control (≈RR ONLY if <10% [less than 10%]; else exaggerates!) | HR = instantaneous rate over time!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **دراسة Case-Control وجدت OR = 3.0 لمرض شائع (40%) — هل RR ≈ 3.0؟ (لأ — OR يضخّم التأثير لما المرض ≥ 10% على الأقل!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **حساب RR في دراسة Case-Control**، **مساواة OR بـ RR في مرض شائع (30%)**، أو **استخدام OR لمنحنى البقاء!**\n**الصح إيه وليه بالتفصيل:**\n• **RR = RCT/Cohort | OR = Case-Control (≈RR لو < 10% أقل من 10% فقط!) | HR = المعدل عبر الزمن!**",
       "subs": [
         [
-          "RR (EER/CER): RCTs & cohort studies",
-          "RR: في التجارب السريرية ودراسات الـ Cohort"
+          "RR: RCTs & cohorts | HR: survival over time",
+          "RR: RCT وCohort | HR: البقاء عبر الزمن"
         ],
         [
-          "OR (ad/bc): case-control (≈RR only if rare <10%)",
-          "OR: في Case-Control (قريب من RR لو المرض <10%)"
+          "OR (ad÷bc): case-control (no incidence!)",
+          "OR (ad÷bc): لدراسات Case-Control فقط"
         ],
         [
-          "HR: event rate over time (survival/Cox)",
-          "HR: مقارنة معدل حدوث الحدث مع الزمن (Cox)"
+          "OR ≈ RR ONLY if <10% (less than 10%)!",
+          "OR ≈ RR فقط لو أقل من 10% وإلا يضخّمه"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-115",
       "primaryTopic": "NC-07",
       "tier": "T1",
       "title_en": "Sensitivity (SnNOut) vs Specificity (SpPIn)",
-      "en": "**Sensitivity** = TP / (TP + FN) (catches the sick; high Sens → **Negative test rules OUT** — **SnNOut**!). **Specificity** = TN / (TN + FP) (identifies the healthy; high Spec → **Positive test rules IN** — **SpPIn**!) [Diagnostics].",
-      "ar": "الحساسية (Sensitivity — SnNOut) مقابل النوعية (Specificity — SpPIn): الحساسية = TP ÷ (TP + FN) ودي بتلقط المرضى (حساسية عالية ← النتيجة السالبة تستبعد المرض: SnNOut!). النوعية = TN ÷ (TN + FP) ودي بتحدد الأصحاء (نوعية عالية ← النتيجة الموجبة تؤكد المرض: SpPIn!).",
-      "why_en": "Highly sensitive tests minimize false negatives (ideal for screening), whereas highly specific tests minimize false positives (ideal for confirming a diagnosis).",
-      "why_ar": "اختبار المسح الأولي (screening) لازم حساسيته تبقى عالية عشان ميفوّتش ولا مريض (ولو طلع سالب تطمّن)، واختبار التأكيد (confirmatory) لازم نوعيته عالية عشان ميتهمش سليم إنه عيان!",
-      "exc_en": "Trap: Mixing up the denominators — Sensitivity divides by all TRUE SICK (TP + FN), whereas Specificity divides by all TRUE HEALTHY (TN + FP)!",
-      "exc_ar": "احفظ الاختصارين الذهبيين: SnNOut (حساسية عالية ← Negative يخرّج/يستبعد المرض)، و SpPIn (نوعية عالية ← Positive يدخّل/يؤكد المرض)!",
+      "en": "**Sensitivity (SnNOut!) vs Specificity (SpPIn!) — 2×2 Table Mastery! (Diagnostics):** **Memorize BOTH formulas & acronyms cold:** **(1) Sensitivity = TP ÷ (TP + FN)** — catches **TRUE SICK patients!** (*Denominator = ALL diseased!*) → **HIGH Sensitivity: Negative test rules OUT disease (SnNOut!)** (*best for **SCREENING** dangerous/treatable conditions — e.g., HIV, D-dimer!*). **(2) Specificity = TN ÷ (TN + FP)** — identifies **TRUE HEALTHY patients!** (*Denominator = ALL healthy!*) → **HIGH Specificity: Positive test rules IN disease (SpPIn!)** (*best for **CONFIRMATION** — e.g., Western blot/confirmatory test!*).",
+      "ar": "**الحساسية (SnNOut!) مقابل النوعية (SpPIn!) — إتقان جدول 2×2! (Diagnostics):** **احفظ المعادلتين والاختصارين:** **(1) Sensitivity = TP ÷ (TP مع FN)** — تصطاد **المرضى الحقيقيين!** ← حساسية عالية: **النتيجة السلبية تستبعد المرض (SnNOut)** (*ممتازة للفحص المبدئي **Screening**!*). **(2) Specificity = TN ÷ (TN مع FP)** — تتعرف على **الأصحاء الحقيقيين!** ← نوعية عالية: **النتيجة الإيجابية تؤكد المرض (SpPIn)** (*ممتازة للتأكيد **Confirmation**!*).",
+      "why_en": "If a test has 99% Sensitivity (virtually zero false negatives!), a NEGATIVE result practically guarantees the patient is disease-free (SnNOut — rule OUT!). If 99% Specificity, a POSITIVE result confirms it (SpPIn — rule IN!).",
+      "why_ar": "اختصارين مستحيل تتلخبط فيهم: **SnNOut** = **حساسية عالية مع سلبي ← استبعد المرض!** (زي D-dimer لاستبعاد الجلطة!). **SpPIn** = **نوعية عالية مع إيجابي ← أكّد المرض!** (للفحص التأكيدي!). وتأكد من المقام: الحساسية ÷ كل المرضى؛ النوعية ÷ كل الأصحاء!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **D-dimer has 96% sensitivity & 45% specificity — negative result rules OUT PE (SnNOut!), positive result does NOT confirm PE!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Using a high-Sensitivity/low-Specificity test to confirm disease**, **mixing FP into Sensitivity denominator (that's PPV!)**, OR **swapping SnNOut & SpPIn!**\n**Right Pick & Exact Reason:**\n• **Sens = TP÷(TP+FN) → high Sens, Neg rules OUT (SnNOut, screening)!** **Spec = TN÷(TN+FP) → high Spec, Pos rules IN (SpPIn, confirm)!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **تحليل D-dimer حساسيته 96% ونوعيته 45% — النتيجة السلبية تستبعد الجلطة (SnNOut!)، والإيجابية لا تؤكدها!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **استخدام اختبار عالي الحساسية ومنخفض النوعية للتأكيد**، **وضع FP في مقام الحساسية**، أو **عكس SnNOut وSpPIn!**\n**الصح إيه وليه بالتفصيل:**\n• **حساسية = TP ÷ (TP مع FN) ← SnNOut (سلبي يستبعد)!** **نوعية = TN ÷ (TN مع FP) ← SpPIn (إيجابي يؤكد)!**",
       "subs": [
         [
-          "Sensitivity = TP/(TP+FN) → high: Negative Rules OUT",
-          "الحساسية (SnNOut): عالية ← السالب يستبعد المرض"
+          "Sens = TP÷(TP+FN) → SnNOut (Neg rules OUT)",
+          "حساسية = TP÷(TP مع FN) ← سلبي يستبعد"
         ],
         [
-          "Specificity = TN/(TN+FP) → high: Positive Rules IN",
-          "النوعية (SpPIn): عالية ← الموجب يؤكد المرض"
+          "Spec = TN÷(TN+FP) → SpPIn (Pos rules IN)",
+          "نوعية = TN÷(TN مع FP) ← إيجابي يؤكد"
         ],
         [
-          "Screening = high Sens | Confirm = high Spec",
-          "المسح = حساسية عالية | التأكيد = نوعية عالية"
+          "High Sens = screening | High Spec = confirm",
+          "حساسية للفحص المبدئي | نوعية للتأكيد"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-116",
       "primaryTopic": "NC-07",
       "tier": "T1",
       "title_en": "PPV & NPV Depend on Prevalence!",
-      "en": "**Sensitivity & Specificity are intrinsic to the test** (unchanged by prevalence!). **PPV = TP/(TP+FP) increases** when prevalence rises; **NPV = TN/(TN+FN) decreases** when prevalence rises! [Diagnostics].",
-      "ar": "القيمة التنبؤية الموجبة (PPV) والسالبة (NPV) وتأثرهم بنسبة انتشار المرض (Prevalence): الحساسية والنوعية صفتين ثابتتين جوه التحليل نفسه (مبيتغيروش بانتشار المرض!). إنما PPV = TP ÷ (TP + FP) بتزيد لما انتشار المرض يزيد، و NPV = TN ÷ (TN + FN) بتقل لما انتشار المرض يزيد!",
-      "why_en": "Testing low-risk populations produces many more false positives relative to true positives, driving PPV down even when using an excellent diagnostic assay.",
-      "why_ar": "لو عملت تحليل لملايين الأصحاء في مجتمع المرض فيه نادر جداً، شوية الإيجابيات الكاذبة هتغطي على الحالات الحقيقية فـ PPV هتقع! العكس تماماً لو عملته جوه عيادة متخصصة المرض فيها منتشر.",
-      "exc_en": "Trap: Claiming Sensitivity or Specificity shifts when prevalence increases — FALSE! Only PPV (rises) and NPV (falls) depend on pre-test probability / prevalence!",
-      "exc_ar": "سؤال مضمون في PEBC: «لو انتشار المرض زاد في المجتمع إيه اللي يحصل؟» Sens و Spec ثابتين ميتغيروش! إنما PPV بتزيد و NPV بتقل!",
+      "en": "**Effect of Disease Prevalence — Sens/Spec FIXED vs PPV/NPV SHIFT! (Diagnostics):** **#1 diagnostic-test PEBC trap:** **(1) Sensitivity & Specificity:** **INTRINSIC** to the test itself — **UNCHANGED when disease prevalence rises or falls!** **(2) PPV = TP ÷ (TP + FP) (Positive Predictive Value):** **RISES when prevalence rises** (*falls sharply in low-prevalence general screening → more false positives!*). **(3) NPV = TN ÷ (TN + FN) (Negative Predictive Value):** **FALLS when prevalence rises** (*rises in low-prevalence populations!*).",
+      "ar": "**تأثير انتشار المرض (Prevalence) — ثبات الحساسية والنوعية وتغيّر PPV وNPV! (Diagnostics):** **أشهر فخ في أسئلة التشخيص:** **(1) الحساسية والنوعية:** خصائص **ذاتية داخل الاختبار نفسه** — **لا تتغير أبداً بتغيّر انتشار المرض!** **(2) PPV = TP ÷ (TP مع FP):** **يزيد** لما انتشار المرض **يزيد** (*ويقل جداً في الفحص العام النادر بسبب كثرة الإيجابيات الكاذبة!*). **(3) NPV = TN ÷ (TN مع FN):** **يقل** لما انتشار المرض **يزيد!**",
+      "why_en": "Memory hook: Prevalence goes UP → PPV goes UP (both start with 'P'!) and NPV goes DOWN — while Sensitivity and Specificity stay rock-solid constant!",
+      "why_ar": "خدعة تحفظك السؤال في ثانية: **لما Prevalence يزيد ← PPV يزيد (الاتنين بيبدؤوا بحرف P!) وNPV يقل!** أما **الحساسية والنوعية (Sens & Spec) ← ثابتين مش بيتأثروا أبداً بانتشار المرض!**",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Same rapid HIV test moved from general low-risk screening (0.1%) to a high-risk STI clinic (20%) → Sens/Spec UNCHANGED, PPV UP, NPV DOWN!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Saying Sensitivity or Specificity increases in higher-prevalence clinics**, **saying PPV falls when prevalence rises**, OR **swapping PPV & NPV directions!**\n**Right Pick & Exact Reason:**\n• **Prevalence UP → Sens & Spec UNCHANGED! | PPV UP (P = P!) | NPV DOWN!** **Low prevalence → high false-positive rate (low PPV)!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **نفس اختبار HIV السريع انتقل من فحص عام (0.1%) لعيادة أمراض جنسية (20%) ← الحساسية والنوعية ثابتين، PPV يزيد، وNPV يقل!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **القول إن الحساسية أو النوعية تتغير بزيادة الانتشار**، **قول إن PPV يقل**، أو **عكس اتجاهي PPV وNPV!**\n**الصح إيه وليه بالتفصيل:**\n• **زيادة الانتشار ← Sens/Spec ثابتين! | PPV يزيد (P مع P!) | NPV يقل!**",
       "subs": [
         [
-          "Sens & Spec: fixed test traits (ignore prevalence)",
-          "الحساسية والنوعية: ثابتة جوه الاختبار (لا تتأثر بالانتشار)"
+          "Sens & Spec = INTRINSIC (unchanged by prev!)",
+          "الحساسية والنوعية ثابتتان مع أي انتشار"
         ],
         [
-          "PPV = TP/(TP+FP): RISES as prevalence ↑",
-          "PPV: بتزيد لما انتشار المرض يزيد"
+          "Prevalence ↑ → PPV ↑ (both start with P!)",
+          "الانتشار يزيد ← PPV يزيد (كلاهما يبدأ بـ P)"
         ],
         [
-          "NPV = TN/(TN+FN): FALLS as prevalence ↑",
-          "NPV: بتقل لما انتشار المرض يزيد"
+          "Prevalence ↑ → NPV ↓ (opposite direction!)",
+          "الانتشار يزيد ← NPV يقل (عكس الاتجاه)"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-117",
       "primaryTopic": "NC-07",
       "tier": "T1",
       "title_en": "Likelihood Ratios (LR+ & LR−)",
-      "en": "**LR+ = Sens / (1 − Spec)** (>10 strong rule-in!); **LR− = (1 − Sens) / Spec** (<0.1 strong rule-out!); LR = 1 = useless test [Diagnostics].",
-      "ar": "نسب الاحتمالية (Likelihood Ratios — LR+ و LR−): LR+ بتساوي Sens ÷ (1 − Spec) (ولو أكبر من 10 ← تأكيد قوي جداً للمرض!). LR− بتساوي (1 − Sens) ÷ Spec (ولو أقل من 0.1 ← استبعاد قوي جداً للمرض!). ولو LR = 1 معناها تحليل عديم الفائدة تماماً!",
-      "why_en": "Combines sensitivity and specificity into single multipliers that convert pre-test probability directly into post-test probability regardless of disease prevalence.",
-      "why_ar": "المعادلة دي بتجمع الحساسية والنوعية في رقم واحد بيقولك التحليل ده هيغيّر شكّك الإكلينيكي قد إيه! لو LR+ فوق 10 أو LR− تحت 0.1 ده تحليل ممتاز وقاطع، ولو 1 يبقى ملوش لازمة.",
-      "exc_en": "Trap: Forgetting to express Sensitivity and Specificity as decimals (0–1) inside (1 − Spec) and (1 − Sens) — never subtract % from 1!",
-      "exc_ar": "تأكد إنك تحوّل النسب المئوية لأرقام عشرية (مثلاً 90% تبقى 0.9) قبل ما تطرح من 1! واحفظ الأرقام السحرية: LR+ > 10 يؤكد، LR− < 0.1 يستبعد، LR = 1 فاشل.",
+      "en": "**Likelihood Ratios (LR+ & LR−) — Independent of Prevalence! (Diagnostics):** **Convert test Sens & Spec into instant clinical rule-in / rule-out power (*NOT affected by prevalence!*):** **(1) LR+ = Sens ÷ (1 − Spec)** → **how strongly a positive test rules IN disease!** (**LR+ > 10 [more than 10]** = **STRONG rule-in!**). **(2) LR− = (1 − Sens) ÷ Spec** → **how strongly a negative test rules OUT disease!** (**LR− < 0.1 [less than 0.1]** = **STRONG rule-out!**). **(3) LR = 1.0:** **completely USELESS test** (*no shift in post-test probability!*).",
+      "ar": "**نسب الاحتمالية (LR+ وLR−) — مستقلة عن انتشار المرض! (Diagnostics):** **أداة قوية تحوّل الحساسية والنوعية لقدرة تأكيد واستبعاد (بلا تأثر بالانتشار!):** **(1) LR+ = الحساسية ÷ (1 − النوعية)** ← **LR+ > 10 (أكثر من 10) = تأكيد قوي جداً!** **(2) LR− = (1 − الحساسية) ÷ النوعية** ← **LR− < 0.1 (أقل من 0.1) = استبعاد قوي جداً!** **(3) LR = 1.0:** **اختبار عديم الفائدة تماماً!**",
+      "why_en": "Check LR formulas with decimals (e.g., 0.90, NOT 90%!) — LR+ > 10 (greater than 10) multiplies pre-test odds drastically upward (rule-in!), while LR− < 0.1 (less than 0.1) crushes odds downward (rule-out!).",
+      "why_ar": "احفظ العتبتين الذهبيتين لنسب الاحتمالية: **LR+ > 10 (أكثر من 10) = تأكيد قوي!** | **LR− < 0.1 (أقل من 0.1) = استبعاد قوي!** | **LR = 1 = اختبار فاشل لا يغيّر الاحتمال!** *(وخلي بالك: عوض بالكسر العشري 0.90 مش 90!)*",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Diagnostic test has Sens = 0.90, Spec = 0.95 → LR+ = 0.90 ÷ 0.05 = 18 (>10 [more than 10], STRONG rule-in!); LR− = 0.10 ÷ 0.95 = 0.11!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Plugging percentages (90 ÷ 1−95) instead of decimals**, **calling LR = 1.0 'good diagnostic accuracy'**, OR **mixing up >10 (greater than 10) and <0.1 (less than 0.1) thresholds!**\n**Right Pick & Exact Reason:**\n• **LR+ = Sens ÷ (1−Spec) (>10 [more than 10] = strong rule-in!)**; **LR− = (1−Sens) ÷ Spec (<0.1 [less than 0.1] = strong rule-out!)**; **LR = 1 = useless!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **اختبار حساسيته 0.90 ونوعيته 0.95 ← LR+ = 0.90 ÷ 0.05 = 18 (أكثر من 10 — تأكيد قوي!) وLR− = 0.11!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **التعويض بنسبة مئوية بدل العشري**، **اعتبار LR = 1.0 اختباراً جيداً**، أو **عكس عتبتي 10 و0.1!**\n**الصح إيه وليه بالتفصيل:**\n• **LR+ > 10 (أكثر من 10) = تأكيد قوي! LR− < 0.1 (أقل من 0.1) = استبعاد قوي! LR = 1 = عديم الفائدة!**",
       "subs": [
         [
-          "LR+ = Sens ÷ (1 − Spec) → >10 strong rule-in",
-          "LR+: فوق 10 ← يؤكد المرض بقوة"
+          "LR+ = Sens÷(1−Spec): >10 (more than 10) in",
+          "LR+ أكثر من 10: تأكيد قوي للمرض"
         ],
         [
-          "LR− = (1 − Sens) ÷ Spec → <0.1 strong rule-out",
-          "LR−: أقل من 0.1 ← يستبعد المرض بقوة"
+          "LR− = (1−Sens)÷Spec: <0.1 (less than 0.1) out",
+          "LR− أقل من 0.1: استبعاد قوي للمرض"
         ],
         [
-          "LR = 1 → useless test (no probability change)",
-          "LR = 1 ← تحليل عديم الفائدة"
+          "LR = 1.0 = useless test (zero shift!)",
+          "LR = 1.0 اختبار عديم الفائدة تماماً"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-118",
       "primaryTopic": "NC-07",
       "tier": "T1",
       "title_en": "Hierarchy of Evidence (Strongest → Weakest)",
-      "en": "**Therapy hierarchy:** **Systematic Review / Meta-Analysis of RCTs** > **Individual RCT** > **Cohort** (prospective > retrospective) > **Case-Control** > **Cross-Sectional** > **Case Series/Report** > **Expert Opinion / Animal Data**. Under **GRADE**, RCTs start **High** and are downgraded for **5 domains**: **risk of bias, inconsistency, indirectness, imprecision, and publication bias**. [GRADE; EBM Core]",
-      "ar": "**هرم الأدلة للعلاج:** **مراجعة منهجية/تحليل تلوي لتجارب عشوائية** > **RCT منفردة** > **أترابية Cohort** > **حالات وشواهد Case-Control** > **مقطعية** > **تقرير حالة** > **رأي خبير**. تحت **GRADE** تبدأ RCT بدرجة عالية وتنخفض بسبب **5 عوامل**: خطر التحيّز، عدم الاتساق، عدم المباشرة، عدم الدقة، وتحيّز النشر!",
-      "why_en": "Ranks study designs by their ability to minimize bias and confounding, guiding clinicians to prioritize higher-tier evidence when making therapy decisions.",
-      "why_ar": "الهرم ده بيساعدك لو لقيت دراستين مختلفين على دواء معين: دايماً تمشي ورا اللي أعلى في الهرم لأنها أقل عرضة للتحيز والصدفة والأخطاء المنهجية.",
-      "exc_en": "Trap: Putting Case-Control above Cohort, or assuming every Meta-Analysis is automatically strong — a meta-analysis of poor observational studies can still suffer from «garbage in, garbage out»!",
-      "exc_ar": "أوعى تنسى إن Cohort أقوى من Case-Control! وخلي بالك إن مش أي Meta-Analysis تبقى أقوى من RCT كبيرة لو الدراسات المتجمعة جواها ضعيفة أو فيها تحيز.",
+      "en": "**Evidence Hierarchy & GRADE 5 Downgrade Domains! (GRADE; EBM Core):** **1) Therapy evidence pyramid (*strongest → weakest!*):** **Systematic Review / Meta-Analysis of RCTs** → **Individual RCT** → **Cohort** (*prospective > retrospective [beats]*) → **Case-Control** → **Cross-Sectional** → **Case Series / Report** → **Expert Opinion / Animal Data!** **2) GRADE certainty rating:** **RCTs start HIGH**, **observational start LOW**! **5 domains that DOWNGRADE certainty:** **(1) Risk of bias**, **(2) Inconsistency** (*heterogeneity I²!*), **(3) Indirectness** (*wrong PICO!*), **(4) Imprecision** (*wide CI crossing 1.0!*), & **(5) Publication bias** (*funnel-plot asymmetry!*).",
+      "ar": "**هرم الأدلة السريرية ومجالات خفض الثقة الخمسة في GRADE! (GRADE؛ EBM):** **(1) هرم أدلة العلاج (من الأقوى للأضعف):** **مراجعة منهجية/تحليل تلوي لـ RCTs** ← **RCT منفردة** ← **Cohort** (*أمامية أقوى من خلفية!*) ← **Case-Control** ← **Cross-Sectional** ← **سلسلة/تقرير حالات** ← **رأي الخبراء/حيوانات!** **(2) نظام GRADE:** التجارب العشوائية تبدأ **عالية (High)** والرصدية **منخفضة (Low)**! **المجالات الـ 5 اللي تخفّض الثقة:** **(1) خطر التحيز**، **(2) عدم الاتساق (I²)**، **(3) عدم المباشرة (PICO)**، **(4) عدم الدقة (CI واسع)**، و**(5) تحيز النشر!**",
+      "why_en": "Don't forget: a meta-analysis of poor observational studies does NOT automatically beat one huge, clean, low-bias RCT! And GRADE's 5 downgrade domains appear constantly on Canadian guidelines!",
+      "why_ar": "معلومتين مضمونتين في كل دليل كندي: (1) **ترتيب هرم الأدلة** من المراجعة المنهجية لـ RCTs لحد رأي الخبراء! (2) **نظام GRADE**: RCT تبدأ **High**، وتنزل بسبب **الـ 5 مجالات** (**التحيز، التباين I²، عدم المباشرة، عدم الدقة/CI واسع، وتحيز النشر**!).",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Guideline grades an RCT-based recommendation as 'Moderate' due to wide 95% CI crossing null — asks GRADE downgrade domain (IMPRECISION!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Placing cross-sectional above cohort/case-control**, **forgetting observational studies start LOW in GRADE**, OR **confusing inconsistency (I²) w/ imprecision (wide CI)!**\n**Right Pick & Exact Reason:**\n• **SR/MA of RCTs → RCT → Cohort → Case-Control → Cross-Sectional → Case Report → Expert (strongest to weakest)!** **GRADE down: bias, inconsistency, indirectness, imprecision, pub bias!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **الدليل خفّض تصنيف تجربة RCT إلى 'متوسط' لأن 95% CI واسعة وتعبر الصفر — السبب في GRADE = عدم الدقة (Imprecision)!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **وضع الدراسة المقطعية فوق الـ Cohort**، **الظن إن الدراسات الرصدية تبدأ High**، أو **خلط عدم الاتساق بعدم الدقة!**\n**الصح إيه وليه بالتفصيل:**\n• **الهرم: SR/MA ← RCT ← Cohort ← Case-Control ← مقطعية ← تقرير ← خبراء!** **GRADE ينزل بالـ 5 مجالات!**",
       "subs": [
         [
-          "SR/MA of RCTs > RCT > Cohort > Case-Control > Cross-Sectional",
-          "مراجعة/تحليل تلوي > RCT > أترابية > حالات وشواهد > مقطعية"
+          "SR/MA (RCTs) beats RCT, Cohort, Case-Control",
+          "مراجعة RCTs أقوى من RCT ثم Cohort ثم CC"
         ],
         [
-          "Weakest: Case series/report > Expert opinion / Animal data",
-          "الأضعف: تقارير الحالات > رأي الخبير أو تجارب الحيوانات"
+          "GRADE: RCT starts HIGH; observational = LOW",
+          "GRADE: RCT تبدأ عالية والرصدية منخفضة"
         ],
         [
-          "GRADE downgrades: bias, inconsistency, indirectness",
-          "عوامل خفض GRADE: التحيّز، عدم الاتساق، عدم المباشرة"
-        ],
-        [
-          "GRADE downgrades (cont.): imprecision & publication bias",
-          "وتكملة خفض GRADE: عدم الدقة وتحيّز النشر"
+          "5 downgrades: bias, I², indirect, CI, pub bias",
+          "5 خفض: تحيز، تباين، غير مباشر، CI، نشر"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-119",
       "primaryTopic": "NC-07",
       "tier": "T1",
       "title_en": "Study Designs — Direction in Time",
-      "en": "**Cohort:** start with **exposure → follow forward for outcome** (incidence & RR). **Case-Control:** start with **outcome (sick vs well) → look backward for exposure** (best for **rare diseases**, gives OR!). **Cross-Sectional:** **snapshot** (prevalence only!) [EBM Core].",
-      "ar": "تصميمات الدراسات واتجاه الزمن فيها: Cohort: نبدأ بالتعرض (Exposure) ← نتابع للمستقبل نشوف النتيجة (بتطلع معدل الحدوث incidence و RR). Case-Control: نبدأ بالنتيجة (مريض مقابل سليم) ← نرجع بالزمن لورا ندور على التعرض (ممتازة للأمراض النادرة وبتطلع OR!). Cross-Sectional: لقطة واحدة في نفس اللحظة (بتطلع معدل الانتشار prevalence بس!).",
-      "why_en": "Matching directionality in time clarifies which measure of association is mathematically calculable and why cross-sectional studies cannot prove temporal causation.",
-      "why_ar": "عشان تعرف نوع الدراسة في الامتحان بسرعة، اسأل نفسك سؤال واحد: «الباحث بدأ منين؟» بدأ من السبب/الدواء ومشي لقدام = Cohort. بدأ من المرضى ورجع لورا = Case-Control. قاس الاتنين في نفس اليوم = Cross-Sectional.",
-      "exc_en": "Trap: Picking Cohort for an ultra-rare cancer with a 20-year latency (too slow/expensive — pick Case-Control!) or claiming a Cross-Sectional study calculates incidence or RR!",
-      "exc_ar": "فخ شهير: للمرض النادر جداً أو اللي بيظهر بعد 20 سنة، أحسن دراسة هي Case-Control مش Cohort! والدراسة المقطعية بتقيس انتشار المرض (prevalence) بس، ومينفعش تحدد مين جه الأول.",
+      "en": "**Observational Designs: Cohort vs Case-Control vs Cross-Sectional! (EBM Core):** **Spot the study design in 2 seconds by looking at the STARTING POINT:** **(1) COHORT:** start w/ **EXPOSURE (exposed vs unexposed)** → follow **FORWARD** in time for outcome → measures **INCIDENCE & RR** (*good for **rare exposures**!*). **(2) CASE-CONTROL:** start w/ **OUTCOME (sick vs healthy)** → look **BACKWARD** for past exposure → measures **OR** (*NO incidence! Best for **rare diseases** or long latency — watch **recall bias**!*). **(3) CROSS-SECTIONAL:** **single time SNAPSHOT** → measures **PREVALENCE ONLY** (*cannot prove causation/temporality!*).",
+      "ar": "**التصميمات الرصدية: Cohort مقابل Case-Control مقابل Cross-Sectional! (EBM Core):** **اعرف نوع الدراسة في ثانيتين من 'نقطة البداية':** **(1) Cohort (الأتراب):** ابدأ بـ **التعرّض (exposed vs unexposed)** ← تابع **للأمام** للنتيجة ← تعطيك **الحدوث وRR** (*ممتازة للتعرّض النادر!*). **(2) Case-Control:** ابدأ بـ **المرض/النتيجة (مرضى مقابل أصحاء)** ← ابحث **للخلف** عن التعرّض ← تعطيك **OR** (*مفيش حدوث! ممتازة للأمراض النادرة — انتبه لـ **recall bias**!*). **(3) Cross-Sectional (مقطعية):** **لقطة زمنية واحدة** ← تعطيك **الانتشار فقط (Prevalence)** (*لا تثبت السببية!*).",
+      "why_en": "The single fastest diagnostic rule: Rare DISEASE → Case-Control (OR, recall bias); Rare EXPOSURE → Cohort (RR, incidence); Snapshot → Cross-Sectional (prevalence only, no temporality!).",
+      "why_ar": "أسرع مفتاح للتفرقة بين الثلاثة: **مرض نادر جداً** (ابدأ من المرضى وارجع للخلف!) ← **Case-Control** (**OR** وخطر recall bias). **تعرّض نادر** (ابدأ من المعرضين وتابع لقدام!) ← **Cohort** (**RR** وحدوث). **لقطة واحدة في لحظة** ← **Cross-Sectional** (**انتشار فقط**!).",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Researchers recruit 50 adults w/ ultra-rare drug-induced liver failure & 200 healthy controls, asking about past herbal use → CASE-CONTROL (OR, recall bias!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Picking Cohort for an ultra-rare outcome (inefficient!)**, **calculating RR or incidence from Case-Control**, OR **claiming causation from Cross-Sectional!**\n**Right Pick & Exact Reason:**\n• **Cohort = exposure→forward (RR/incidence) | Case-Control = outcome→backward (rare dz, OR, recall bias!) | Cross-Sectional = snapshot (prevalence only)!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **باحثون جمعوا 50 مصاباً بفشل كبدي نادر و200 سليم وسألوهم عن استخدام أعشاب سابقاً ← دراسة Case-Control (OR وخطر recall bias!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **اختيار Cohort لمرض نادر جداً**، **حساب RR أو حدوث من Case-Control**، أو **استنتاج سببية من دراسة مقطعية!**\n**الصح إيه وليه بالتفصيل:**\n• **Cohort = تعرّض←للأمام (RR) | Case-Control = نتيجة←للخلف (نادر، OR) | مقطعية = لقطة (انتشار فقط)!**",
       "subs": [
         [
-          "Cohort: Exposure → forward → Outcome (RR, incidence)",
-          "Cohort: من التعرض ← للنتيجة (RR وحدوث)"
+          "Cohort: exposure→forward (RR + incidence!)",
+          "Cohort: من التعرّض للأمام (RR وحدوث)"
         ],
         [
-          "Case-Control: Outcome → back → Exposure (rare; OR)",
-          "Case-Control: من المرض ← لورا (نادر؛ OR)"
+          "Case-Control: outcome→back (rare dz, OR!)",
+          "Case-Control: من النتيجة للخلف (نادر وOR)"
         ],
         [
-          "Cross-Sectional: snapshot (prevalence ONLY)",
-          "مقطعية: لقطة لحظية (الانتشار فقط)"
+          "Cross-Sectional: snapshot (prevalence only)",
+          "مقطعية: لقطة زمنية (انتشار فقط بلا سببية)"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-120",
       "primaryTopic": "NC-07",
       "tier": "T1",
       "title_en": "RCT Gold Standard Features",
-      "en": "Minimize bias in RCTs via: **(1) randomization** (balances known & unknown confounders!), **(2) allocation concealment** (prevents predicting next assignment!), **(3) double-blinding** (patient & investigator/assessor). **2025 Reporting Update:** **CONSORT 2025** (Apr 14, 2025 — **30-item checklist + Open Science section!**; CONSORT-C 2026 for pediatrics) guides **REPORTING, NOT quality scoring** — assess bias with **Cochrane RoB 2**! [CONSORT 2025; RoB 2]",
-      "ar": "تقليل التحيّز في التجارب العشوائية يتم عبر: **(1) العشوائية** (توزيع المتغيرات المعروفة وغير المعروفة)، **(2) إخفاء التخصيص** (منع توقع المجموعة القادمة)، و**(3) التعمية المزدوجة**. **تحديث 2025:** بيان **CONSORT 2025** (**30 بند مع قسم Open Science**) هو **دليل للتبليغ وليس مقياس جودة** — لتقييم خطر التحيّز استخدم **Cochrane RoB 2**!",
-      "why_en": "Each safeguard prevents a distinct bias: randomization removes selection confounding, concealment stops enrollment tampering, and blinding reduces placebo/observer bias.",
-      "why_ar": "التلات خطوات دول بيخلوا المجموعتين زي بعض بالظبط ما عدا الدواء، فلو طلع فرق نبقى واثقين إنه بسبب الدواء نفسه مش عشان الطبيب أو المريض كانوا عارفين أو متحيزين.",
-      "exc_en": "Trap: Confusing allocation concealment (happens BEFORE/AT enrollment so recruiters cannot steer patients) with blinding (happens AFTER enrollment during treatment/assessment)!",
-      "exc_ar": "أشهر لخبطة في PEBC: الفرق بين إخفاء التوزيع والتعمية! إخفاء التوزيع (allocation concealment) بيحصل «قبل» توزيع المريض عشان الدكتور ميختارش مين ياخد إيه، أما التعمية (blinding) فبتحصل «أثناء» العلاج والتقييم.",
+      "en": "**Minimizing RCT Bias + CONSORT 2025 & SPIRIT 2025 Updates! (BMJ Apr 2025; RoB 2):** **3 pillars controlling RCT bias:** **(1) Randomization** (*balances BOTH known AND unknown confounders!*); **(2) Allocation concealment** (*prevents investigators predicting next group assignment — **reduces selection bias!**!*); **(3) Double-blinding** (*patient & investigator/assessor — **reduces performance & detection bias!**!*). **UPDATED 2025 REPORTING GUIDELINES:** **CONSORT 2025** (*BMJ **Apr 14, 2025** — **30-item checklist + new Open Science section!** + participant flow diagram*) for RCT **results**; **SPIRIT 2025** (*BMJ **Apr 28, 2025** — **34-item checklist***) for trial **protocols**! **TRAP:** **CONSORT guides REPORTING, NOT quality/bias scoring** — assess bias with **Cochrane RoB 2!**",
+      "ar": "**تقليل التحيز في التجارب العشوائية وتحديثات CONSORT 2025 وSPIRIT 2025! (BMJ أبريل 2025؛ RoB 2):** **الأركان الثلاثة لضبط التحيز:** **(1) العشوائية (Randomization):** توازن العوامل المربكة المعروفة وغير المعروفة! **(2) إخفاء التخصيص (Allocation concealment):** يمنع توقّع المجموعة التالية (**يقلل selection bias!**). **(3) التعمية المزدوجة (Double-blinding):** المريض والباحث (**يقلل performance وdetection bias!**). **تحديثات 2025:** **CONSORT 2025** (*14 أبريل 2025 — **30 بنداً مع قسم Open Science جديد!***) لكتابة **نتائج التجربة**؛ **SPIRIT 2025** (*28 أبريل 2025 — **34 بنداً***) لـ **البروتوكول**! **الفخ:** **CONSORT لأمانة التقرير وليس لتقييم الجودة** — قيّم التحيز بـ **Cochrane RoB 2!**",
+      "why_en": "Don't confuse randomization (assigns groups fairly) with allocation concealment (hides sequence BEFORE enrolment!) — AND remember CONSORT 2025 (30 items, Apr 14, 2025) is a REPORTING checklist, NOT a bias-scoring tool (use RoB 2!).",
+      "why_ar": "تحديثات **أبريل 2025** من مجلة BMJ: **CONSORT 2025** بقت **30 بنداً** وفيها قسم **Open Science** جديد (نتائج RCT!)، و**SPIRIT 2025** بقت **34 بنداً** (بروتوكول RCT!). والفخ الكلاسيكي: **CONSORT للتقرير فقط مش لقياس الجودة** — الجودة والتحيز بيتقاسوا بـ **Cochrane RoB 2**!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Exam asks which step prevents recruiting team from steering sick patients to placebo (allocation concealment!) & purpose of CONSORT 2025 (reporting, NOT RoB scoring!).**\n**Common Wrong Pick & Why People Fall for It:**\n• **Confusing allocation concealment w/ blinding**, **calling CONSORT 2025 a risk-of-bias scoring tool (that's RoB 2!)**, OR **saying randomization removes all attrition bias!**\n**Right Pick & Exact Reason:**\n• **Randomization (confounders) + Allocation concealment (selection bias) + Blinding (performance/detection)!** **CONSORT 2025 (30 items) = reporting; RoB 2 = bias!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **السؤال: إيه اللي يمنع فريق البحث من توجيه مريض لمجموعة معينة قبل التسجيل؟ (Allocation concealment!) والغرض من CONSORT 2025 (التقرير لا التحيز!)**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **خلط إخفاء التخصيص بالتعمية**، **استخدام CONSORT كأداة قياس تحيز (دي RoB 2!)**، أو **القول إن العشوائية تلغي تحيز الانسحاب!**\n**الصح إيه وليه بالتفصيل:**\n• **عشوائية (مربكات) مع إخفاء التخصيص (selection) مع تعمية!** **CONSORT 2025 (30 بنداً) للتقرير؛ RoB 2 للتحيز!**",
       "subs": [
         [
-          "Randomization balances known & unknown confounders",
-          "العشوائية توزع العوامل المربكة المعروفة وغير المعروفة"
+          "Randomization + allocation conceal + blinding",
+          "عشوائية مع إخفاء التخصيص مع تعمية مزدوجة"
         ],
         [
-          "Allocation concealment stops predicting next assignment",
-          "إخفاء التخصيص يمنع معرفة المجموعة الجاية"
+          "CONSORT 2025 (Apr): 30 items + Open Science",
+          "CONSORT 2025: 30 بنداً مع قسم Open Science"
         ],
         [
-          "CONSORT 2025 (Apr 2025): 30 items + Open Science section",
-          "بيان CONSORT 2025: 30 بند مع قسم العلم المفتوح"
-        ],
-        [
-          "CONSORT = reporting only; use Cochrane RoB 2 for bias!",
-          "CONSORT للتبليغ فقط؛ التحيّز يتقيّم بأداة RoB 2"
+          "CONSORT = REPORTING; RoB 2 = risk of bias!",
+          "CONSORT للتقرير فقط؛ RoB 2 لتقييم التحيز"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-121",
       "primaryTopic": "NC-07",
       "tier": "T1",
       "title_en": "Intention-to-Treat (ITT) vs Per-Protocol (PP)",
-      "en": "**ITT** analyzes *all randomized patients in their originally assigned group* (preserves randomization, reflects real-world, **more conservative**!). **PP** includes only fully adherent completers (**overestimates efficacy**, introduces attrition bias!) [EBM Core].",
-      "ar": "تحليل نية العلاج (ITT — Intention-to-Treat) مقابل تحليل المتابعة بالبروتوكول (PP — Per-Protocol): تحليل ITT بيحلّل كل المرضى اللي اتوزعوا عشوائياً في مجموعتهم الأصلية اللي اتعيّنوا فيها (بيحافظ على العشوائية، بيعكس الواقع العملي، وأكثر تحفظاً!). أما تحليل PP فبيشمل فقط المرضى اللي التزموا تماماً وكملوا الدراسة (بيبالغ في إظهار الفعالية وبيدخّل تحيز الانسحاب attrition bias!).",
-      "why_en": "ITT reflects real-world effectiveness where patients miss doses, switch, or drop out, whereas PP isolates ideal efficacy among perfect adherers.",
-      "why_ar": "في الحقيقة في العيادة فيه مرضى بتنسى الدواء أو بتوقفه بسبب آثار جانبية؛ فـ ITT بيحافظ على العشوائية ويديك صورة صادقة للنتيجة الواقعية، إنما PP بيوريك أقصى مفعول لو المريض التزم 100%.",
-      "exc_en": "Trap: Preferring Per-Protocol in a standard superiority RCT because its p-value looks better — always trust ITT first in superiority trials (unlike non-inferiority trials where BOTH matter!).",
-      "exc_ar": "في تجارب التفوق العادية (superiority RCT)، دايماً صدّق نتيجة ITT الأول مش PP! لأن PP بتستبعد الناس اللي سابوا الدراسة بسبب آثار جانبية فبتجمّل شكل الدواء.",
+      "en": "**Intention-to-Treat (ITT) vs Per-Protocol (PP) Analysis! (EBM Core):** **1) ITT (*gold standard for SUPERIORITY RCTs!*):** analyzes **ALL randomized patients strictly inside their ORIGINALLY assigned group** — *even if they dropped out, switched arms, or missed doses!* **Why best?** **Preserves randomization**, **reflects real-world effectiveness**, & gives a **more CONSERVATIVE estimate** (*less hype!*). **2) PP (*per-protocol*):** analyzes **ONLY fully adherent completers** → **introduces attrition/selection bias** & **OVERESTIMATES real-world efficacy!** *(**BONUS TRAP:** In **NON-INFERIORITY trials**, analyze **BOTH ITT AND PP** because ITT can falsely make an inferior drug look 'similar'!)*",
+      "ar": "**تحليل نية العلاج (ITT) مقابل تحليل الالتزام بالبروتوكول (PP)! (EBM Core):** **(1) ITT (المعيار الذهبي لتجارب التفوّق Superiority!):** يحلّل **كل المرضى الموزّعين عشوائياً في مجموعتهم الأصلية** — حتى لو انسحبوا أو غيّروا أو ما التزموش! **الميزة:** **يحافظ على العشوائية**، يعكس **الواقع العملي**، ويعطي نتيجة **أكثر تحفّظاً ومصداقية!** **(2) PP (Per-Protocol):** يحسب **اللي التزموا وكمّلوا فقط** ← يسبّب **تحيز الانسحاب** و**يبالغ في الفعالية!** *(**فخ إضافي مهم:** في تجارب **عدم الدونية Non-inferiority** لازم نقرأ **الاتنين ITT وPP معاً!**)*",
+      "why_en": "ITT is conservative for superiority trials (real-world noise dilutes the effect!), whereas in NON-INFERIORITY trials sloppy adherence biases ITT toward 'no difference' — so regulators demand BOTH ITT and PP!",
+      "why_ar": "تريكة امتحانية رهيبة: في تجارب التفوّق العادية (**Superiority**)، **ITT هو البطل** (محافظ ويحمي العشوائية!). لكن في تجارب **عدم الدونية (Non-inferiority)**، **ITT ممكن يخدعك ويبيّن الدواء الأضعف 'زي بعض'!** فعشان كده لازم نشوف **ITT مع PP الاتنين!**",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• **Drug trial reports 'superior efficacy ONLY in PP analysis (p=0.04); ITT was p=0.14' — critique: PP exaggerates efficacy via attrition bias!**\n**Common Wrong Pick & Why People Fall for It:**\n• **Trusting PP over ITT in a superiority RCT**, **dropping non-adherent patients from primary ITT analysis**, OR **using ITT alone in a non-inferiority trial!**\n**Right Pick & Exact Reason:**\n• **Superiority RCT → ITT (preserves randomization, conservative)!** **PP = overestimates efficacy (attrition bias)!** **Non-inferiority → check BOTH ITT & PP!**",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• **تجربة أعلنت 'نجاح الدواء في PP فقط (p=0.04) بينما ITT طلعت p=0.14!' — النقد: PP تبالغ في الفعالية بسبب تحيز الانسحاب!**\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• **تفضيل PP على ITT في تجربة تفوّق**، **حذف غير الملتزمين من تحليل ITT**، أو **الاكتفاء بـ ITT فقط في عدم الدونية!**\n**الصح إيه وليه بالتفصيل:**\n• **التفوّق ← ITT (محافظ ويحمي العشوائية)!** **PP تبالغ في الفعالية!** **عدم الدونية ← لازم الاتنين ITT وPP!**",
       "subs": [
         [
-          "ITT: all randomized in original arm (real-world)",
-          "ITT: كل المرضى في مجموعتهم الأصلية (واقعي ومتحفظ)"
+          "ITT: analyze ALL in original randomized arm",
+          "ITT: كل المرضى في مجموعتهم الأصلية"
         ],
         [
-          "PP: compliant completers only (inflates efficacy)",
-          "PP: الملتزمين بس (بيبالغ في الفعالية وفيه تحيز)"
+          "PP: completers only → exaggerates efficacy!",
+          "PP: الملتزمون فقط ← تبالغ في الفعالية"
         ],
         [
-          "Superiority RCTs: ITT is primary standard",
-          "تجارب التفوق: تحليل ITT هو المعيار الأساسي"
+          "Non-inferiority trials: need BOTH ITT + PP!",
+          "تجارب عدم الدونية: نحتاج ITT وPP معاً"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-07) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: CONSORT 2025 Apr 14 / SPIRIT 2025 Apr 28 / RoB 2 / GRADE / CMAJ EBM Tips)"
     },
     {
       "id": "CAL-122",
