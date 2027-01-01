@@ -1,6 +1,6 @@
 {
   "phaseIndex": 12,
-  "verifiedDate": "2026-12-30",
+  "verifiedDate": "2027-01-01",
   "rules": [
     {
       "id": "CAL-002",
@@ -18334,6 +18334,196 @@
       ],
       "verified2026": true,
       "auditNote": "NEW Platinum rule — Analogous PEBC ISMP hierarchy of effectiveness"
+    },
+    {
+      "id": "HID-076",
+      "primaryTopic": "NC-05",
+      "tier": "T1",
+      "title_en": "Official PEBC Part I Reference Sheet — PK & Renal Unit Trap Guide (FormulasQual.pdf)",
+      "en": "**Official PEBC Part I Reference Sheet (FormulasQual.pdf, Mar 1, 2024) — Exact Formulas & SI Unit Traps:** PEBC gives you the equations on exam day, so the real exam trap is **UNITS & VARIABLES:** **(1) t½ = 0.693 / ke** (*if ke is h⁻¹, t½ is in h!*); **(2) Css = R0 / (ke · Vd)** (*continuous infusion: R0 in mg/h, Vd in L, ke in h⁻¹ → Css in mg/L!*); **(3) Cpk = D / [Vd · (1 − e^(−ke · τ))]** (*multiple IV bolus peak at steady state; τ = dosing interval!*); **(4) C1 = C0 · e^(−ke · t)** (*first-order decay over elapsed time t!*); **(5) Cockcroft-Gault CrCl (SI units!):** Male = **[(140 − age) × actual body weight (kg) × 1.2] / SCr (µmol/L)**; Female = **0.85 × Male CrCl** (*constant **1.02**!*); **(6) BMI = weight (kg) / height (m)²** (*convert cm to m FIRST!*). **Instant exam check:** if SCr is given in µmol/L, use **1.2 / 1.02** — NEVER the US 72-denominator formula unless SCr is in mg/dL!",
+      "ar": "**الورقة الرسمية لمعادلات PEBC الجزء الأول (FormulasQual.pdf — مارس 2024) ودليل فخاخ الوحدات:** الامتحان بيدّيك المعادلات فعلًا، فالفخ الحقيقي في **الوحدات والمتغيرات**: **(1) عمر النصف:** t½ = 0.693 ÷ ke (*لو ke بالساعة⁻¹ يبقى الناتج بالساعات!*)؛ **(2) تركيز الثبات بالتنقيط المستمر:** Css = R0 ÷ (ke × Vd) (*R0 بـ mg/h، وVd باللتر L، وke بالساعة⁻¹، يبقى الناتج mg/L!*)؛ **(3) قمة التركيز بالجرعات المتكررة الوريدية:** Cpk = D ÷ [Vd × (1 − e^(−ke × τ))] (*τ هو الفاصل الزمني بين الجرعات!*)؛ **(4) التحلل من الدرجة الأولى:** C1 = C0 × e^(−ke × t) (*t هو الوقت المنقضي!*)؛ **(5) كوكروفت-جولت بالوحدات الكندية SI:** للرجل = **[(140 − العمر) × الوزن الفعلي (kg) × 1.2] ÷ SCr (µmol/L)**؛ وللسيدة = **0.85 × نتيجة الرجل** (*ثابت **1.02**!*)؛ **(6) مؤشر كتلة الجسم:** BMI = الوزن (kg) ÷ الطول (m)² (*حوّل cm إلى m الأول!*). **فحص فوري:** لو الكرياتينين بـ µmol/L استخدم **1.2 و1.02**، ومتستخدمش معادلة 72 الأمريكية إلا لو mg/dL!",
+      "why_en": "Almost all PEBC PK calculation errors come from mismatched units (e.g., mg/min vs mg/h, cm vs m, µmol/L vs mg/dL, or plugging ideal weight when PEBC explicitly specifies actual weight in its formula sheet).",
+      "why_ar": "معظم أخطاء مسائل PK في الامتحان بتحصل بسبب عدم توحيد الوحدات (دقيقة بدل ساعة، سنتيمتر بدل متر، أو mg/dL بدل µmol/L).",
+      "exc_en": "Follow PEBC's provided sheet formula literally unless a question specifically instructs you to use IBW/ABW (e.g., obese patient with specific clinical TDM guidance) or reports SCr in non-SI units.",
+      "exc_ar": "التزم بمعادلة الورقة الرسمية للـ PEBC حرفيًا إلا لو السؤال نفسه طلب استخدام الوزن المثالي أو المعدّل أو عطاك SCr بوحدة غير SI.",
+      "subs": [
+        [
+          "Unit match rule: convert height (cm → m), rate (mg/min → mg/h), & time (min → h) BEFORE plugging numbers!",
+          "قاعدة توحيد الوحدات: حوّل الطول من cm إلى m والمعدل إلى mg/h والوقت إلى ساعات قبل التعويض!"
+        ],
+        [
+          "PEBC CrCl constants for SCr in µmol/L: Male = 1.2 | Female = 1.02 (0.85 × 1.2)!",
+          "ثوابت CrCl الرسمية مع SCr بـ µmol/L: للرجل 1.2 وللسيدة 1.02!"
+        ],
+        [
+          "Rapid steady-state rule: ≈ 4–5 half-lives (94–97% of Css); doubling R0 doubles Css; time to Css depends ONLY on t½!",
+          "قاعدة الثبات: 4–5 أعمار نصف (94–97% من Css)؛ مضاعفة R0 تضاعف Css، لكن زمن الوصول يعتمد على t½ فقط!"
+        ],
+        [
+          "Exam shortcut: for loading dose (LD) = Css × Vd (adjusted by F for PO and S for salt factor!), independent of renal clearance!",
+          "اختصار امتحان: جرعة التحميل LD = Css × Vd (مع التعديل بـ F وS)، ولا تعتمد على وظيفة الكلى!"
+        ]
+      ],
+      "sourceBook": "PEBC Part I Reference Sheet (FormulasQual.pdf, 01-Mar-2024)",
+      "crossCutting": [
+        "NC-05",
+        "NC-10",
+        "P0-01"
+      ],
+      "verified2026": true,
+      "auditNote": "NEW Platinum rule — Official PEBC FormulasQual.pdf PK unit & trap sheet"
+    },
+    {
+      "id": "HID-077",
+      "primaryTopic": "NC-02",
+      "tier": "T1",
+      "title_en": "Canada vs US Controlled Scheduling Quick Trap Table (2025–2026 Updates)",
+      "en": "**Canada vs US Scheduling Trap Table (PEBC Federal Scope — Updated to Dec 2026!):** **(1) Modafinil:** **CA = PDL (Rx-only, NOT CDSA!)** vs **US = DEA Sch IV**! **(2) Zopiclone vs Zolpidem:** **Zopiclone CA = PDL (NOT federally CDSA!** *some provinces monitor in PMP!*) vs **Zolpidem CA = CDSA Sch IV / CSR Sch 3 Targeted!** **(3) Tramadol:** **CA = CDSA Sch I / CSR Sch 1 Narcotic** (*since **March 31, 2022**, SOR/2021-44!*)! **(4) Fiorinal® vs Fiorinal-C®:** **Fiorinal® plain (butalbital, no codeine) = CDSA Sch IV / CSR Sch 2**; **Fiorinal-C¼ / C½ (adds codeine!) = CDSA Sch I / CSR Sch 1 Narcotic** (*strictest ingredient rules!*)! **(5) Carisoprodol (*Soma®*):** **CA = temp CDSA Sch V (Apr 14, 2025) → PERMANENT CDSA Sch IV / CSR Sch 3 Targeted (SOR/2025-221, Dec 19, 2025!)**! **(6) Zuranolone:** **CA = CDSA Sch IV / CSR Sch 3 Targeted (Dec 16, 2026!)**! **(7) ADHD drugs:** **Amphetamine = CDSA Sch I** | **Methylphenidate = CDSA Sch III** (*both US DEA Sch II!*) | **Atomoxetine = PDL (NOT controlled!)**!",
+      "ar": "**جدول فخاخ جداول الأدوية: كندا مقابل أمريكا (محدّث حتى ديسمبر 2026!):** **(1) Modafinil:** في **كندا PDL (روشتة عادية، غير مُدرج في CDSA!)** مقابل **أمريكا DEA Sch IV**! **(2) Zopiclone مقابل Zolpidem:** **Zopiclone في كندا PDL (غير خاضع لـ CDSA فيدراليًا!** *بعض المقاطعات بتتابعه في PMP!*) بينما **Zolpidem خاضع لـ CDSA Sch IV وCSR Sch 3!** **(3) Tramadol:** في كندا **مخدّر CDSA Sch I وCSR Sch 1** (*من **31 مارس 2022**، SOR/2021-44!*)! **(4) Fiorinal® مقابل Fiorinal-C®:** العادي **Fiorinal® (butalbital فقط)** = **CDSA Sch IV وCSR Sch 2**؛ أما **Fiorinal-C¼ / C½ (فيه codeine!)** = **مخدّر CDSA Sch I وCSR Sch 1** (*العبرة بالمادة الأشد تقييدًا!*)! **(5) Carisoprodol:** كان **CDSA Sch V مؤقتًا (14 أبريل 2025)** ثم صار **دائمًا CDSA Sch IV وCSR Sch 3 (SOR/2025-221، 19 ديسمبر 2025!)**! **(6) Zuranolone:** **CDSA Sch IV وCSR Sch 3 (16 ديسمبر 2026!)**! **(7) أدوية ADHD:** **Amphetamine = CDSA Sch I** | **Methylphenidate = CDSA Sch III** (*الاثنين في أمريكا Sch II!*) | **Atomoxetine = PDL غير مراقَب!**",
+      "why_en": "International graduates and candidates using US study banks routinely pick US DEA schedules on PEBC — losing easy Canadian law marks on modafinil, zopiclone, methylphenidate, and recent 2025–2026 CDSA additions.",
+      "why_ar": "الخريجين الدوليين أو اللي بيذاكروا من بنوك أسئلة أمريكية بيقعوا كتير في فخ جداول أمريكا DEA بدل الجداول الكندية CDSA وCSR.",
+      "exc_en": "Always check BOTH federal CDSA/CSR status AND whether a **provincial PMP** adds stricter local monitoring (e.g., zopiclone or gabapentinoids in select provinces); federal PEBC questions follow federal CDSA/CSR + PDL!",
+      "exc_ar": "فرّق دايمًا بين القانون الفيدرالي (CDSA/CSR وPDL) وبين برامج المراقبة الإقليمية PMP؛ أسئلة PEBC الفيدرالية بتمشي على القانون الفيدرالي!",
+      "subs": [
+        [
+          "PDL NOT CDSA federally: modafinil, zopiclone, atomoxetine, pregabalin/gabapentin (check provincial PMP!).",
+          "روشتة عادية PDL مش CDSA فيدراليًا: modafinil وzopiclone وatomoxetine وpregabalin/gabapentin!"
+        ],
+        [
+          "Strictest-ingredient rule: adding codeine to Fiorinal® bumps it from CSR Sch 2 Controlled to CSR Sch 1 Narcotic!",
+          "قاعدة المادة الأشد: إضافة codeine لـ Fiorinal® تنقله من Sch 2 مراقَب إلى Sch 1 مخدّر!"
+        ],
+        [
+          "Tramadol effective date trap: CDSA Sch I / Narcotic since March 31, 2022 (SOR/2021-44) — NOT 2024!",
+          "فخ تاريخ tramadol: دخل جدول المخدرات يوم 31 مارس 2022 (SOR/2021-44) مش 2024!"
+        ],
+        [
+          "2025–2026 CSR additions: carisoprodol (Dec 19, 2025) & zuranolone (Dec 16, 2026) → BOTH CDSA Sch IV / CSR Sch 3!",
+          "إضافات 2025–2026: carisoprodol (ديسمبر 2025) وzuranolone (ديسمبر 2026) الاثنين CDSA Sch IV وCSR Sch 3!"
+        ]
+      ],
+      "sourceBook": "Health Canada CDSA; CSR SOR/2025-242; SOR/2025-221; SOR/2021-44; PDL",
+      "crossCutting": [
+        "NC-02",
+        "NC-01",
+        "P0-01"
+      ],
+      "verified2026": true,
+      "auditNote": "NEW Platinum rule — Canada vs US DEA scheduling side-by-side trap table"
+    },
+    {
+      "id": "HID-078",
+      "primaryTopic": "NC-04",
+      "tier": "T1",
+      "title_en": "Cold-Chain Storage, Excursion Caps & No-Return Rules (Biologics & Room-Temp Traps)",
+      "en": "**Cold-Chain Storage & Excursion Rules (PEBC Pharmacy Practice & Biologics Pattern):** **(1) Refrigerate 2–8°C (NEVER freeze!):** most biologics, vaccines, unopened insulins, & **glatiramer acetate (*Copaxone® / Glatect®*)** (*may stay at **room temperature ≤ 25°C for up to 1 month / 30 days ONCE** — then discard!*), **etanercept (*Enbrel®* prefilled syringe/autoinjector)** (*2–8°C; **up to 30 days at ≤ 25°C**, **multi-dose vial up to 14 days**, **DO NOT re-refrigerate!**).* **(2) Room-Temp Traps (DO NOT refrigerate!):** **DMPA (*Depo-Provera®*)**, **EpiPen®**, **sumatriptan**, **dimenhydrinate (*Gravol®*)**, & **oral nitroglycerin/phenytoin** (*keep tightly closed, cool dry 15–30°C — bathroom cabinets are too humid!*). **(3) Never Accept Returns into Stock:** **NEVER put patient-returned refrigerated or dispensed meds back into pharmacy inventory** (unverified cold chain/tampering → destroy safely!). **(4) Diagnostic Clue:** a **potency failure or recall cluster in ONE city/clinic/pharmacy only** points to a **local cold-chain break**, NOT a national manufacturing defect!",
+      "ar": "**سلسلة التبريد، حدود الخروج عن الثلاجة، ومنع إرجاع الأدوية (نمط PEBC المتكرر):** **(1) تُحفظ في الثلاجة 2–8°C (ممنوع التجميد!):** معظم البيولوجيكس واللقاحات والإنسولين غير المفتوح، و**glatiramer acetate** (*يمكن حفظه بدرجة حرارة الغرفة حتى **شهر واحد / 30 يوم مرة واحدة** ثم يُتلف!*)، و**etanercept (Enbrel®)** (*الحقنة الجاهزة/القلم: **حتى 30 يوم في ≤ 25°C**، والفيال متعدد الجرعات **14 يوم**، و**ممنوع إرجاعه للثلاجة تاني!**).* **(2) فخاخ حرارة الغرفة (متحطهاش في الثلاجة!):** **Depo-Provera® (DMPA)** و**EpiPen®** و**sumatriptan** و**Gravol®** (*تُحفظ جافة بعيدًا عن رطوبة الحمام في 15–30°C!*). **(3) قاعدة الإرجاع:** **ممنوع تمامًا إرجاع أي دواء (خصوصًا أدوية الثلاجة) من المريض للمخزون** لعدم ضمان سلامة التبريد أو العبث — مصيره الإتلاف الآمن! **(4) لغز التحقيق:** لو فشل دواء أو حدثت شكاوى في **مدينة أو عيادة واحدة فقط** فده غالبًا **عطل محلي في سلسلة التبريد**، مش عيب تصنيع وطني!",
+      "why_en": "Freezing denatures proteins/vaccines irreversibly, and re-refrigerating or reselling returned biologics creates unmonitored stability hazards that can cause severe therapeutic failure (e.g., RA flare, MS relapse, or vaccine failure).",
+      "why_ar": "التجميد بيخرّب البروتينات واللقاحات نهائيًا، وإعادة استخدام أدوية راجعة من البيت أو برّه الثلاجة بيهدد فاعلية العلاج وسلامة المريض.",
+      "exc_en": "Always verify the **specific Canadian Product Monograph** (and brand/biosimilar differences!) for exact room-temperature excursion caps — e.g., **unopened insulin vs in-use pens**, and **glatiramer prefilled syringe (30 d) vs powder vial (7 d)**!",
+      "exc_ar": "راجع دايمًا **نشرة المنتج الكندية الرسمية** لكل براند أو بديل حيوي لأن حدود حرارة الغرفة بتفرق (مثلًا إنسولين غير مفتوح مقابل القلم المستخدم، أو glatiramer جاهز 30 يوم مقابل بودرة 7 أيام)!",
+      "subs": [
+        [
+          "Excursion caps: glatiramer syringe ≤ 1 mo RT once | etanercept prefilled ≤ 30 d (≤ 25°C, NO re-refrigeration) | multi-dose vial ≤ 14 d!",
+          "حدود الغرفة: glatiramer جاهز حتى شهر واحد مرة واحدة | etanercept قلم حتى 30 يوم بدون إعادة تبريد | فيال 14 يوم!"
+        ],
+        [
+          "Room-temp classics (NOT fridge!): Depo-Provera®, EpiPen®, sumatriptan, & Gravol® — avoid humid bathrooms!",
+          "أدوية حرارة الغرفة (مش الثلاجة): Depo-Provera® وEpiPen® وsumatriptan وGravol® — وابعدها عن الحمام!"
+        ],
+        [
+          "Returned stock rule: patient-returned meds (especially cold-chain!) are DESTROYED, NEVER re-dispensed!",
+          "ممنوع إعادة صرف أي دواء رجّعه المريض (خصوصًا المبرّد) — لازم يتلف بأمان!"
+        ],
+        [
+          "Single-city failure clue: potency loss restricted to 1 clinic/pharmacy = local cold-chain excursion, NOT national batch recall!",
+          "لو المشكلة في مدينة أو عيادة واحدة فقط: فكّر في عطل تبريد محلي مش سحب تصنيع وطني!"
+        ]
+      ],
+      "sourceBook": "Health Canada Product Monographs (Copaxone, Glatect, Enbrel); NACI Cold Chain; NAPRA",
+      "crossCutting": [
+        "NC-04",
+        "NC-11",
+        "SP-03"
+      ],
+      "verified2026": true,
+      "auditNote": "NEW Platinum rule — Cold-chain excursion caps & single-site failure clue"
+    },
+    {
+      "id": "HID-079",
+      "primaryTopic": "NC-03",
+      "tier": "T1",
+      "title_en": "Dispensing Law Quick Shield — No Substitution, Capable Minor Privacy, POCT & Safety Bans",
+      "en": "**Everyday Canadian Dispensing Law Shield (4 Classic PEBC Exam Traps):** **(1) 'No Substitution' / Brand-Specific Rx:** pharmacist **cannot interchange to a generic** without contacting the prescriber — *check provincial exception rules & document prescriber consent before changing!* **(2) Capable Minor Privacy (*Mature Minor*):** in Canada, consent/confidentiality is based on **capacity (ability to understand risks/benefits), NOT a fixed age**! Do **NOT disclose** a capable minor's contraception, STI, or mental-health Rx to parents **without consent** — *unless imminent risk of severe harm/mandatory reporting!* **(3) Point-of-Care Testing (*POCT*) Scope:** pharmacists may perform/interpret approved screening tests (e.g., INR, A1C, strep/COVID rapid tests per province) to **guide monitoring/referrals/authorized prescribing**, **NOT to independently diagnose complex/non-authorized medical conditions!** **(4) Safety Counter-Traps:** **do NOT place cytotoxic/teratogenic/hormone-blocking OTC look-alikes or hazardous Rx meds (*e.g., anastrozole!*) in public reach**; counsel patients wearing **metallic-backing transdermal patches** (*e.g., fentanyl, nicotine, clonidine, rivastigmine, nitroglycerin — check backing!*) to **remove BEFORE MRI to prevent thermal skin burns!**",
+      "ar": "**درع قوانين الصرف اليومية في كندا (4 فخاخ متكررة في PEBC):** **(1) عبارة No Substitution:** الصيدلي **ممنوع يصرف البديل الجنيس** من غير الرجوع للطبيب وتوثيق موافقته (حسب قواعد المقاطعة)! **(2) سرية القاصر القادر (*Mature Minor*):** في كندا الموافقة والسرية بتعتمد على **الأهلية والفهم مش رقم عمر ثابت**! **ممنوع تبلّغ الأهل** عن موانع حمل أو عدوى جنسية أو دواء نفسي لقاصر فاهم بدون إذنه (*إلا في خطر وشيك جسيم أو بلاغ إلزامي!*). **(3) اختبارات POCT:** الصيدلي يستخدمها للمتابعة والتحويل أو الوصف المصرّح به (حسب المقاطعة) — **مش لتشخيص أمراض معقّدة خارج الصلاحية!** **(4) فخاخ أمان يومية:** الأدوية الخطرة أو الماسخة للأجنة أو الهرمونية (مثل **anastrozole**) **تُبعد تمامًا عن متناول الجمهور**؛ واللصقات الجلدية التي تحتوي **ظهرًا معدنيًا** (مثل بعض لصقات fentanyl والنيكوتين والنيتروجلسرين) **لازم تتشال قبل أشعة MRI لمنع الحروق!**",
+      "why_en": "PEBC tests everyday Canadian legal boundaries where well-meaning shortcuts (telling worried parents, casually overriding 'No Substitution', or forgetting metallic patch MRI warnings) directly breach law or injure patients.",
+      "why_ar": "الامتحان بيركز على أخطاء الصرف اليومية اللي ممكن تحصل بحسن نية (إبلاغ الأهل، تجاهل No Substitution، أو نسيان تحذير MRI مع اللصقات المعدنية).",
+      "exc_en": "For capable minors, **encourage** safe family support when helpful — but **never breach confidentiality** against their wish unless a legal exception applies (e.g., child abuse, acute self-harm/imminent danger).",
+      "exc_ar": "مع القاصر القادر، شجّعه بلطف يشارك أهله لو مناسب، لكن ممنوع تكسر سريته ضد رغبته إلا لو فيه استثناء قانوني واضح (إيذاء أو خطر وشيك).",
+      "subs": [
+        [
+          "'No Substitution' written by prescriber: MUST dispense brand OR obtain & document prescriber authorization to switch!",
+          "عبارة No Substitution من الطبيب: اصرف البراند أو خُد موافقة الطبيب الموثقة قبل التبديل!"
+        ],
+        [
+          "Mature minor rule: privacy & consent follow DECISIONAL CAPACITY (not age 16/18!) — no parental disclosure without consent!",
+          "قاعدة القاصر القادر: الخصوصية بتتبع القدرة على الفهم مش رقم عمر ثابت — ممنوع إبلاغ الأهل بدون إذن!"
+        ],
+        [
+          "POCT boundary: screen, monitor, refer, or prescribe authorized minor ailments — do NOT exceed diagnostic scope!",
+          "حدود POCT: فحص ومتابعة وتحويل ووصف مصرّح به فقط — مش تشخيص مستقل خارج النطاق!"
+        ],
+        [
+          "MRI patch burn trap: advise patients to check & remove metallic-backing transdermal patches BEFORE MRI scans!",
+          "فخ MRI: انصح المريض يفحص ويشيل اللصقات ذات الظهر المعدني قبل أشعة الرنين لمنع الحروق!"
+        ]
+      ],
+      "sourceBook": "NAPRA Standards; Provincial Privacy Acts; Health Canada MRI Patch Safety Notice",
+      "crossCutting": [
+        "NC-03",
+        "NC-06",
+        "NC-08"
+      ],
+      "verified2026": true,
+      "auditNote": "NEW Platinum rule — Everyday dispensing law & MRI metallic patch shield"
+    },
+    {
+      "id": "HID-080",
+      "primaryTopic": "NC-09",
+      "tier": "T1",
+      "title_en": "Controlled Destruction (CSR), Recall Types I/II/III & Canada Vigilance Scope",
+      "en": "**Pharmacy Security, Destruction, Recall Types & Post-Market Reporting (Health Canada CSR Oct 2026):** **(1) Expired / Unserviceable Controlled Substances (*Community Pharmacist!*):** under **CSR (Oct 2026)**, a community pharmacist **CAN destroy locally WITH a witness** (*NO prior Health Canada approval needed!* — unlike licensed dealers who MUST get prior approval!) using irreversible denaturation so consumption is impossible; **keep destruction records for ≥ 2 years!** **(2) Loss/Theft/Forgery Clock:** **community pharmacy = report to Health Canada OCS within 10 DAYS** of awareness (*licensed dealer = 72 h HC & 24 h police!*). **(3) Health Canada Recall Types:** **Type I** = *reasonable probability of **serious adverse health consequences or death*** | **Type II** = *temporary/medically reversible harm (or remote serious risk)* | **Type III** = *unlikely to cause adverse health harm (e.g., minor labelling/packaging error)*. **(4) Canada Vigilance / Vanessa's Law Scope:** **Canada Vigilance** monitors **POST-MARKET** drug/NHP adverse events (*NOT pre-market clinical trials!*); **Vanessa's Law** requires **hospitals** to report **serious ADRs & medical-device incidents within 30 calendar days**!",
+      "ar": "**أمان الصيدلية، إتلاف المراقَبات (CSR 2026)، تصنيف السحب، ونطاق Canada Vigilance:** **(1) إتلاف الأدوية المراقَبة المنتهية (صيدلية مجتمعية):** تحت **CSR (أكتوبر 2026)** الصيدلي المجتمعي **يقدر يتلفها محليًا بحضور شاهد** (*بدون موافقة مسبقة من Health Canada!* — عكس المصنع/الوكيل المرخّص!) بطريقة تمنع استهلاكها نهائيًا، مع **حفظ السجلات لمدة ≥ سنتين!** **(2) مهلة الإبلاغ عن الفقد أو السرقة أو التزوير:** الصيدلية المجتمعية **10 أيام** لـ Health Canada (*أما الوكيل المرخّص: 72 ساعة و24 ساعة للشرطة!*). **(3) أنواع السحب الدوائي (Recall):** **Type I** = *خطر جسيم أو وفاة* | **Type II** = *ضرر مؤقت أو قابل للعلاج* | **Type III** = *غالبًا لا يسبب ضررًا صحيًا (مثل خطأ بسيط في الملصق)*. **(4) نطاق Canada Vigilance وVanessa's Law:** **Canada Vigilance** يرصد الأعراض الجانبية **بعد التسويق (Post-market)** فقط (مش تجارب ما قبل الترخيص!)، وقانون **Vanessa's Law** يُلزم **المستشفيات** بالإبلاغ عن **الأعراض الجانبية الخطيرة وحوادث الأجهزة خلال 30 يوم تقويمي!**",
+      "why_en": "PEBC loves pairing CSR 2026 community-vs-dealer distinctions with recall triage (Type I vs II vs III) and Canada Vigilance post-market scope — students routinely pick 'wait for Health Canada approval before destroying' or 'pre-market trials' by mistake.",
+      "why_ar": "الامتحان دايمًا بيختبر الفرق بين الصيدلي المجتمعي والوكيل المرخّص في الإتلاف والسرقة، والفرق بين Type I وII وIII، ونطاق Canada Vigilance.",
+      "exc_en": "Note **provincial variations** may ask for specific witness qualifications (e.g., licensed pharmacist/pharmacy technician/police) or longer retention periods (e.g., > 2 yr for financial/PHI logs) — **always follow the stricter requirement!**",
+      "exc_ar": "بعض المقاطعات بتشترط مواصفات إضافية للشاهد (صيدلي/فني مرخّص) أو مدة حفظ أطول من سنتين لسجلات المرضى — دايمًا طبّق الشرط الأشد!",
+      "subs": [
+        [
+          "Community Rx destruction (CSR Oct 2026): destroy locally WITH a witness (NO prior HC approval!) + keep logs ≥ 2 yr!",
+          "إتلاف المراقَبات في الصيدلية: محليًا بحضور شاهد بدون موافقة مسبقة من Health Canada، وحفظ السجل ≥ سنتين!"
+        ],
+        [
+          "Loss/theft clock: community pharmacy = 10 days to HC (vs licensed dealer = 72 h HC & 24 h police)!",
+          "مهلة الفقد/السرقة: الصيدلية المجتمعية 10 أيام لـ HC (أما الوكيل المرخّص: 72 ساعة HC و24 ساعة شرطة)!"
+        ],
+        [
+          "Recall severity: Type I = serious/death | Type II = temporary/reversible | Type III = unlikely health harm!",
+          "درجات السحب: Type I خطير أو مميت | Type II ضرر مؤقت قابل للعلاج | Type III بدون ضرر صحي غالبًا!"
+        ],
+        [
+          "Canada Vigilance = POST-MARKET safety ONLY; Vanessa's Law = hospitals report serious ADRs/MDIs in 30 calendar days!",
+          "Canada Vigilance لمراقبة ما بعد التسويق فقط؛ وVanessa's Law يُلزم المستشفيات بالإبلاغ خلال 30 يوم تقويمي!"
+        ]
+      ],
+      "sourceBook": "Health Canada CSR Guidance (CS-GD-022, Oct 15, 2026); GUI-0039; Vanessa's Law",
+      "crossCutting": [
+        "NC-09",
+        "NC-02",
+        "NC-14"
+      ],
+      "verified2026": true,
+      "auditNote": "NEW Platinum rule — CSR Oct 2026 destruction, Recall I/II/III & Canada Vigilance"
     }
   ],
   "relatedPrev": {

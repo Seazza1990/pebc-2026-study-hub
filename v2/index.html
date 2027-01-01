@@ -939,8 +939,8 @@
       <div class="smart-hub">
         <button class="shub-btn hot" id="openTrapsBtn">
           <span class="sh-ic">🔥</span>
-          <span class="sh-t">170 فخ قاتل</span>
-          <span class="sh-s" id="shTrapsStat">${Object.keys(STATE.trapsDone||{}).length}/170 متقَن</span>
+          <span class="sh-t">175 فخ قاتل</span>
+          <span class="sh-s" id="shTrapsStat">${Object.keys(STATE.trapsDone||{}).length}/175 متقَن</span>
         </button>
         <button class="shub-btn srs" id="openSrsBtn">
           <span class="sh-ic">🔁</span>
@@ -2936,7 +2936,7 @@
   async function renderTrapsView() {
     const el = $("view-traps");
     if (!TRAPS_DATA) {
-      el.innerHTML = `<div class="hero"><h2>🔥 جاري تحميل الـ 170 فخ قاتل...</h2></div>`;
+      el.innerHTML = `<div class="hero"><h2>🔥 جاري تحميل الـ 175 فخ قاتل...</h2></div>`;
     }
     try {
       const data = await ensureTrapsLoaded();
@@ -2998,7 +2998,7 @@
           <div class="prog-bar"><div class="prog-fill" style="width:${Math.max(3, Math.round(doneCount*100/(all.length||1)))}%"></div></div>
         </div>
         <div style="display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap;align-items:center">
-          <input id="trapsSearchInp" value="${esc(trapsQuery)}" placeholder="ابحث جوه الـ 170 فخ (EN أو عربي)..." style="flex:1;min-width:190px;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:13px">
+          <input id="trapsSearchInp" value="${esc(trapsQuery)}" placeholder="ابحث جوه الـ 175 فخ (EN أو عربي)..." style="flex:1;min-width:190px;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:13px">
           <button class="fbtn ${trapsOnlyTodo?"on":""}" id="trapsTodoBtn">غير المتقَنة فقط</button>
         </div>
         <div class="chip-row" style="margin-bottom:10px;gap:6px;flex-wrap:wrap">${catChips}</div>
