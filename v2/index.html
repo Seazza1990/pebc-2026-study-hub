@@ -33,6 +33,14 @@
     --green: #22c55e;
     --green-soft: rgba(34, 197, 94, 0.14);
     --purple: #a78bfa;
+    --trap-bg: rgba(245, 158, 11, 0.15);
+    --trap-bd: rgba(245, 158, 11, 0.58);
+    --trap-title: #fcd34d;
+    --trap-ar: #fef3c7;
+    --ok-text: #6ee7b7;
+    --bad-text: #fca5a5;
+    --teal-text: #5eead4;
+    --sky-text: #7dd3fc;
     --shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
     --safe-top: env(safe-area-inset-top, 0px);
     --safe-bot: env(safe-area-inset-bottom, 0px);
@@ -56,6 +64,14 @@
     --blue-soft: rgba(56, 189, 248, 0.14);
     --green: #15803d;
     --green-soft: rgba(34, 197, 94, 0.12);
+    --trap-bg: #fffbeb;
+    --trap-bd: #d97706;
+    --trap-title: #92400e;
+    --trap-ar: #78350f;
+    --ok-text: #047857;
+    --bad-text: #b91c1c;
+    --teal-text: #0f766e;
+    --sky-text: #0369a1;
     --shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -1141,12 +1157,12 @@
 
     box.innerHTML = `
       <div style="margin:4px 0 10px;padding:11px 12px;border-radius:14px;background:rgba(56,189,248,0.09);border:1px solid rgba(56,189,248,0.35)">
-        <div style="font-size:13px;font-weight:800;color:#7dd3fc;margin-bottom:6px">🎯 أسئلة الريكول لهذا الموضوع (${allTopicQs.length} سؤال) — مراجَعة كنديًا 2026</div>
+        <div style="font-size:13px;font-weight:800;color:var(--sky-text);margin-bottom:6px">🎯 أسئلة الريكول لهذا الموضوع (${allTopicQs.length} سؤال) — مراجَعة كنديًا 2026</div>
         <div style="font-size:12px;color:var(--muted);margin-bottom:8px">اضغط على أي اختيار يظهرلك فورًا: الصح ليه، وكل اختيار غلط غلط ليه، والفخ الامتحاني!</div>
         <div class="chip-row">
           <span class="chip teal">محلول: ${doneCount}/${allTopicQs.length}</span>
-          <span class="chip" style="border-color:rgba(16,185,129,0.5);color:#6ee7b7">✅ صح: ${rightCount}</span>
-          <span class="chip" style="border-color:rgba(239,68,68,0.5);color:#fca5a5">❌ خطأ: ${wrongCount}</span>
+          <span class="chip" style="border-color:rgba(16,185,129,0.5);color:var(--ok-text)">✅ صح: ${rightCount}</span>
+          <span class="chip" style="border-color:rgba(239,68,68,0.5);color:var(--bad-text)">❌ خطأ: ${wrongCount}</span>
           <span class="chip">الدقة: <span dir="ltr">${pct}%</span></span>
         </div>
       </div>
@@ -1156,7 +1172,7 @@
         <button class="fbtn ${rqFilter==="WRONG"?"active":""}" data-rqf="WRONG">أخطائي (${wrongCount})</button>
         ${flagCount ? `<button class="fbtn ${rqFilter==="FLAG"?"active":""}" data-rqf="FLAG">🩺 تحديث 2026 (${flagCount})</button>` : ""}
         <button class="fbtn ${rqFilter==="STAR"?"active":""}" data-rqf="STAR">⭐ مميزة (${starCount})</button>
-        <button class="fbtn" id="resetTopicRqBtn" style="border-color:rgba(239,68,68,0.45);color:#fca5a5">🔄 تصفير</button>
+        <button class="fbtn" id="resetTopicRqBtn" style="border-color:rgba(239,68,68,0.45);color:var(--bad-text)">🔄 تصفير</button>
       </div>
       <div>
         ${slice.map(q => {
@@ -1170,7 +1186,7 @@
               <div class="lab-head">
                 <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center">
                   <span class="chip teal" style="direction:ltr">${esc(q.id)}</span>
-                  ${q.flag2026 ? `<span class="chip" style="border-color:rgba(245,158,11,0.55);color:#fcd34d">⚠️ 2026</span>` : ""}
+                  ${q.flag2026 ? `<span class="chip" style="border-color:var(--trap-bd);background:var(--trap-bg);color:var(--trap-title)">⚠️ 2026</span>` : ""}
                   ${q.source ? `<span class="chip" style="font-size:10.5px;direction:ltr">${esc(q.source)}</span>` : ""}
                 </div>
                 <button class="act-btn star ${isStar ? "on" : ""}" data-rqstar="${esc(q.id)}" style="padding:4px 9px;font-size:12px">${isStar ? "⭐ مميزة" : "☆ تمييز"}</button>
@@ -1189,24 +1205,24 @@
               ${picked ? `
                 <div style="margin-top:10px;border-radius:11px;padding:10px;background:${isRight ? "rgba(16,185,129,0.10)" : "rgba(239,68,68,0.10)"};border:1px solid ${isRight ? "rgba(16,185,129,0.38)" : "rgba(239,68,68,0.38)"}">
                   <div style="font-weight:800;font-size:12.8px;margin-bottom:6px">${isRight ? "✅ إجابة صحيحة!" : `❌ الإجابة الصحيحة: ${q.ans}`}</div>
-                  ${q.why_en ? `<div class="en" dir="ltr" style="font-size:12.6px;line-height:1.58;text-align:left;margin-bottom:4px"><b style="color:#6ee7b7">✅ Why ${esc(q.ans)} is right:</b> ${esc(q.why_en)}</div>` : ""}
+                  ${q.why_en ? `<div class="en" dir="ltr" style="font-size:12.6px;line-height:1.58;text-align:left;margin-bottom:4px"><b style="color:var(--ok-text)">✅ Why ${esc(q.ans)} is right:</b> ${esc(q.why_en)}</div>` : ""}
                   <div class="ar" dir="rtl" style="font-size:12.8px;line-height:1.62;text-align:right"><b>الصح ليه:</b> ${esc(q.why_ar)}</div>
                   ${(q.rule_en || q.rule_ar) ? `
                     <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(20,184,166,0.12);border:1px solid rgba(20,184,166,0.42)">
-                      <div style="font-weight:800;color:#5eead4;font-size:12px;margin-bottom:3px">📘 القاعدة الأساسية المستفادة (Core Rule)</div>
+                      <div style="font-weight:800;color:var(--teal-text);font-size:12px;margin-bottom:3px">📘 القاعدة الأساسية المستفادة (Core Rule)</div>
                       ${q.rule_en ? `<div dir="ltr" style="font-size:12.2px;line-height:1.52;text-align:left;color:var(--text)">${esc(q.rule_en)}</div>` : ""}
                       ${q.rule_ar ? `<div dir="rtl" style="font-size:12.3px;line-height:1.58;text-align:right;color:var(--muted);margin-top:2px">${esc(q.rule_ar)}</div>` : ""}
                     </div>` : ""}
                   ${wrongEntries.length ? `
                     <div class="ar" style="margin-top:8px;padding-top:7px;border-top:1px dashed var(--line);font-size:12.3px;line-height:1.58">
-                      <div style="font-weight:800;color:#fca5a5;margin-bottom:4px">❌ ليه باقي الاختيارات غلط (Why Others Are Wrong):</div>
+                      <div style="font-weight:800;color:var(--bad-text);margin-bottom:4px">❌ ليه باقي الاختيارات غلط (Why Others Are Wrong):</div>
                       ${wrongEntries.map(([wk, wv]) => { const parts = String(wv||"").split("\n").map(x=>x.trim()).filter(Boolean); if (parts.length > 1) { return `<div style="margin-bottom:6px"><div dir="ltr" style="text-align:left;color:var(--text)"><b style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(parts[0])}</div>${parts.slice(1).map(p => `<div dir="rtl" style="text-align:right;color:var(--muted);margin-top:1px">${esc(p)}</div>`).join("")}</div>`; } const isAr = /[\u0600-\u06FF]/.test(String(wv||"")); return `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"};margin-bottom:3px"><b dir="ltr" style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(wv)}</div>`; }).join("")}
                     </div>` : ""}
                   ${(q.trap_en || q.trap_ar) ? `
-                    <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.5);font-size:12.2px">
-                      <div style="font-weight:800;color:#fcd34d;margin-bottom:2px">⚠️ فخ الامتحان والتريكة (PEBC Trap &amp; Trick)</div>
+                    <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:var(--trap-bg);border:1px solid var(--trap-bd);font-size:12.2px">
+                      <div style="font-weight:800;color:var(--trap-title);margin-bottom:2px">⚠️ فخ الامتحان والتريكة (PEBC Trap &amp; Trick)</div>
                       ${q.trap_en ? `<div dir="ltr" style="text-align:left;line-height:1.5;color:var(--text)">${esc(q.trap_en)}</div>` : ""}
-                      ${q.trap_ar ? `<div dir="rtl" style="text-align:right;line-height:1.56;color:#fde68a;margin-top:2px">${esc(q.trap_ar)}</div>` : ""}
+                      ${q.trap_ar ? `<div dir="rtl" style="text-align:right;line-height:1.56;color:var(--trap-ar);margin-top:2px;font-weight:600">${esc(q.trap_ar)}</div>` : ""}
                     </div>` : ""}
                   ${q.auditNote ? `
                     <div class="en" style="margin-top:7px;padding:6px 9px;border-radius:9px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.38);font-size:11.6px">
@@ -2009,8 +2025,8 @@
         <p>حالات امتحانية أصلية بنفس أسلوب PEBC الكندي: CrCl، Apixaban، الكالسيوم والصوديوم والفينيتوين المصححين، INR/4F-PCC، البوتاسيوم، DKA، كلوزابين، Hy's Law، الباراسيتامول، وAnion Gap — مع تصحيح فوري وشرح إنجليزي ومصري.</p>
         <div class="stats-row">
           <span class="chip teal">محلول: ${doneCount}/${qs.length}</span>
-          <span class="chip" style="border-color:rgba(16,185,129,0.5);color:#6ee7b7">✅ صح: ${rightCount}</span>
-          <span class="chip" style="border-color:rgba(239,68,68,0.5);color:#fca5a5">❌ خطأ: ${wrongCount}</span>
+          <span class="chip" style="border-color:rgba(16,185,129,0.5);color:var(--ok-text)">✅ صح: ${rightCount}</span>
+          <span class="chip" style="border-color:rgba(239,68,68,0.5);color:var(--bad-text)">❌ خطأ: ${wrongCount}</span>
           <span class="chip">الدقة: <span dir="ltr">${pct}%</span></span>
         </div>
       </div>
@@ -2020,7 +2036,7 @@
         <button class="fbtn ${labQuizFilter==="UNSOLVED"?"active":""}" data-lqf="UNSOLVED">لم يُحل (${qs.length - doneCount})</button>
         <button class="fbtn ${labQuizFilter==="WRONG"?"active":""}" data-lqf="WRONG">أخطائي (${wrongCount})</button>
         <button class="fbtn ${labQuizFilter==="STAR"?"active":""}" data-lqf="STAR">⭐ مميزة (${starCount})</button>
-        <button class="fbtn" id="resetLabQuizBtn" style="border-color:rgba(239,68,68,0.45);color:#fca5a5">🔄 تصفير</button>
+        <button class="fbtn" id="resetLabQuizBtn" style="border-color:rgba(239,68,68,0.45);color:var(--bad-text)">🔄 تصفير</button>
       </div>
       <div>
         ${list.map(q => {
@@ -2438,8 +2454,8 @@
         <h1>📓 دفتر أخطائي ومميزاتي (${list.length} سؤال)</h1>
         <p>مجمّعة تلقائيًا من كل مراحل الـ <b>${TOPICS_DATA.totalRecallQuestions||3391}</b> سؤال ريكول عشان تراجع نقط ضعفك قبل الامتحان مباشرة.</p>
         <div class="stats-row">
-          <span class="chip" style="border-color:rgba(239,68,68,0.5);color:#fca5a5">❌ أخطائي: ${wrongs.length}</span>
-          <span class="chip" style="border-color:rgba(245,158,11,0.5);color:#fcd34d">⭐ مميزة: ${stars.length}</span>
+          <span class="chip" style="border-color:rgba(239,68,68,0.5);color:var(--bad-text)">❌ أخطائي: ${wrongs.length}</span>
+          <span class="chip" style="border-color:var(--trap-bd);background:var(--trap-bg);color:var(--trap-title)">⭐ مميزة: ${stars.length}</span>
         </div>
       </div>
       <div>
@@ -2448,7 +2464,7 @@
           const isRight = picked && picked === q.ans;
           const wrongEntries = Object.entries(q.wrong || {}).sort((a,b)=>a[0].localeCompare(b[0]));
           return `
-            <article class="lab-card" style="border-color:${isRight ? "rgba(16,185,129,0.45)" : (picked ? "rgba(239,68,68,0.45)" : "rgba(245,158,11,0.45)")}">
+            <article class="lab-card" style="border-color:${isRight ? "rgba(16,185,129,0.45)" : (picked ? "rgba(239,68,68,0.45)" : "var(--trap-bd)")}">
               <div class="lab-head">
                 <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center">
                   <span class="chip teal" style="direction:ltr">${esc(q.id)}</span>
@@ -2458,24 +2474,24 @@
               </div>
               <div class="en" style="font-weight:700;margin:6px 0 8px">${esc(q.q)}</div>
               <div style="font-size:12.4px;margin-bottom:6px;direction:ltr;text-align:left"><b>✅ Answer ${esc(q.ans)}:</b> ${esc((q.opts||{})[q.ans]||"")}</div>
-              ${q.why_en ? `<div class="en" dir="ltr" style="font-size:12.3px;line-height:1.55;text-align:left;margin-bottom:4px"><b style="color:#6ee7b7">✅ Why ${esc(q.ans)} is right:</b> ${esc(q.why_en)}</div>` : ""}
+              ${q.why_en ? `<div class="en" dir="ltr" style="font-size:12.3px;line-height:1.55;text-align:left;margin-bottom:4px"><b style="color:var(--ok-text)">✅ Why ${esc(q.ans)} is right:</b> ${esc(q.why_en)}</div>` : ""}
               <div class="ar" dir="rtl" style="font-size:12.5px;line-height:1.6;text-align:right"><b>الصح ليه:</b> ${esc(q.why_ar)}</div>
               ${(q.rule_en || q.rule_ar) ? `
                 <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(20,184,166,0.12);border:1px solid rgba(20,184,166,0.42)">
-                  <div style="font-weight:800;color:#5eead4;font-size:12px;margin-bottom:3px">📘 القاعدة الأساسية المستفادة (Core Rule)</div>
+                  <div style="font-weight:800;color:var(--teal-text);font-size:12px;margin-bottom:3px">📘 القاعدة الأساسية المستفادة (Core Rule)</div>
                   ${q.rule_en ? `<div dir="ltr" style="font-size:12px;line-height:1.5;text-align:left;color:var(--text)">${esc(q.rule_en)}</div>` : ""}
                   ${q.rule_ar ? `<div dir="rtl" style="font-size:12.1px;line-height:1.56;text-align:right;color:var(--muted);margin-top:2px">${esc(q.rule_ar)}</div>` : ""}
                 </div>` : ""}
               ${wrongEntries.length ? `
                 <div class="ar" style="margin-top:8px;padding-top:6px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted)">
-                  <div style="font-weight:800;color:#fca5a5;margin-bottom:4px">❌ ليه باقي الاختيارات غلط (Why Others Are Wrong):</div>
+                  <div style="font-weight:800;color:var(--bad-text);margin-bottom:4px">❌ ليه باقي الاختيارات غلط (Why Others Are Wrong):</div>
                   ${wrongEntries.map(([wk,wv])=>{ const parts = String(wv||"").split("\n").map(x=>x.trim()).filter(Boolean); if (parts.length > 1) { return `<div style="margin-bottom:5px"><div dir="ltr" style="text-align:left;color:var(--text)"><b style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(parts[0])}</div>${parts.slice(1).map(p => `<div dir="rtl" style="text-align:right;color:var(--muted);margin-top:1px">${esc(p)}</div>`).join("")}</div>`; } const isAr = /[\u0600-\u06FF]/.test(String(wv||"")); return `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"};margin-bottom:3px"><b dir="ltr" style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(wv)}</div>`; }).join("")}
                 </div>` : ""}
               ${(q.trap_en || q.trap_ar) ? `
-                <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.5);font-size:12px">
-                  <div style="font-weight:800;color:#fcd34d;margin-bottom:2px">⚠️ فخ الامتحان والتريكة (PEBC Trap &amp; Trick)</div>
+                <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:var(--trap-bg);border:1px solid var(--trap-bd);font-size:12px">
+                  <div style="font-weight:800;color:var(--trap-title);margin-bottom:2px">⚠️ فخ الامتحان والتريكة (PEBC Trap &amp; Trick)</div>
                   ${q.trap_en ? `<div dir="ltr" style="text-align:left;line-height:1.5;color:var(--text)">${esc(q.trap_en)}</div>` : ""}
-                  ${q.trap_ar ? `<div dir="rtl" style="text-align:right;line-height:1.56;color:#fde68a;margin-top:2px">${esc(q.trap_ar)}</div>` : ""}
+                  ${q.trap_ar ? `<div dir="rtl" style="text-align:right;line-height:1.56;color:var(--trap-ar);margin-top:2px;font-weight:600">${esc(q.trap_ar)}</div>` : ""}
                 </div>` : ""}
               ${q.auditNote ? `
                 <div class="en" style="margin-top:7px;padding:6px 9px;border-radius:9px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.38);font-size:11.6px">
@@ -3043,7 +3059,8 @@
   let mistTopic = "";
   let mistQuery = "";
   let mistPage = 0;
-  let mistRetry = {}; // uid -> "OPEN" | "A".."E"
+  let mistDefaultMode = "QUIZ"; // "QUIZ" (unanswered fresh retry) | "REVIEW" (all answers shown)
+  let mistRetry = {}; // uid -> "OPEN" | "SHOWN" | "A".."E"
   let mistLoadedOnce = false;
 
   function renderWrongBreakdownHTML(wrongMap, pickedKey) {
@@ -3051,7 +3068,7 @@
     if (!entries.length) return "";
     return `
       <div style="margin-top:8px;padding-top:7px;border-top:1px dashed var(--line);font-size:12.3px;line-height:1.56">
-        <div style="font-weight:800;color:#fca5a5;margin-bottom:5px">❌ ليه باقي الاختيارات غلط (Why Others Are Wrong):</div>
+        <div style="font-weight:800;color:var(--bad-text);margin-bottom:5px">❌ ليه باقي الاختيارات غلط (Why Others Are Wrong):</div>
         ${entries.map(([wk, wv]) => {
           const isPicked = wk === pickedKey;
           const parts = String(wv || "").split("\n").map(x => x.trim()).filter(Boolean);
@@ -3063,7 +3080,7 @@
             const isAr = /[\u0600-\u06FF]/.test(String(wv || ""));
             body = `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"}"><b dir="ltr" style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(wv)}</div>`;
           }
-          return `<div class="mist-wrong-row ${isPicked ? "picked" : ""}">${isPicked ? `<div dir="rtl" style="font-size:10.5px;font-weight:800;color:#f87171;margin-bottom:2px">⚠️ ده الاختيار اللي انت اخترته غلط:</div>` : ""}${body}</div>`;
+          return `<div class="mist-wrong-row ${isPicked ? "picked" : ""}">${isPicked ? `<div dir="rtl" style="font-size:10.5px;font-weight:800;color:var(--bad-text);margin-bottom:2px">⚠️ ده الاختيار اللي انت اخترته غلط:</div>` : ""}${body}</div>`;
         }).join("")}
       </div>`;
   }
@@ -3255,9 +3272,9 @@
   }
 
   function renderMistakeFullCard(m) {
-    const rState = mistRetry[m.uid]; // undefined | "OPEN" | "A".."E"
-    const isHiding = rState === "OPEN";
-    const retryPicked = (rState && rState !== "OPEN") ? rState : null;
+    const rState = mistRetry[m.uid]; // undefined | "OPEN" | "SHOWN" | "A".."E"
+    const isHiding = rState === "OPEN" || (!rState && mistDefaultMode === "QUIZ");
+    const retryPicked = (rState && rState !== "OPEN" && rState !== "SHOWN") ? rState : null;
     const shownPick = retryPicked || m.picked;
     const retrySolvedRight = retryPicked && retryPicked === m.ans;
     const optKeys = Object.keys(m.opts || {}).sort();
@@ -3269,9 +3286,9 @@
             <span class="chip teal" style="direction:ltr">${esc(m.src)}</span>
             <span class="chip" style="direction:ltr">${esc(m.topic)}</span>
             <span class="chip" style="direction:ltr">${esc(m.id)}</span>
-            ${m.flag2026 ? `<span class="chip" style="border-color:rgba(245,158,11,0.55);color:#fcd34d">⚠️ 2026</span>` : ""}
+            ${m.flag2026 ? `<span class="chip" style="border-color:var(--trap-bd);background:var(--trap-bg);color:var(--trap-title)">⚠️ 2026</span>` : ""}
             ${m.sourceLabel ? `<span class="chip" style="font-size:10.5px;direction:ltr">${esc(m.sourceLabel)}</span>` : ""}
-            ${m.count > 1 ? `<span class="chip" style="border-color:rgba(239,68,68,0.55);color:#fca5a5">غلطت فيها ${m.count}x</span>` : ""}
+            ${m.count > 1 ? `<span class="chip" style="border-color:rgba(239,68,68,0.55);color:var(--bad-text)">غلطت فيها ${m.count}x</span>` : ""}
           </div>
         </div>
 
@@ -3299,44 +3316,44 @@
 
         ${!isHiding ? `
           <div style="margin-top:10px;border-radius:11px;padding:10px;background:${retrySolvedRight ? "rgba(16,185,129,0.11)" : "rgba(239,68,68,0.09)"};border:1px solid ${retrySolvedRight ? "rgba(16,185,129,0.42)" : "rgba(239,68,68,0.34)"}">
-            <div style="font-weight:800;font-size:12.8px;margin-bottom:6px;color:${retrySolvedRight ? "#6ee7b7" : "var(--text)"}">
+            <div style="font-weight:800;font-size:12.8px;margin-bottom:6px;color:${retrySolvedRight ? "var(--ok-text)" : "var(--text)"}">
               ${retrySolvedRight
                 ? `🎉 ممتاز! جبتها صح المرة دي (${esc(m.ans)})!`
-                : `❌ اختيارك: <span style="color:#f87171">${esc(shownPick)}</span> &nbsp;|&nbsp; ✅ الإجابة الصحيحة: <span style="color:#22c55e">${esc(m.ans)}</span>`}
+                : `❌ اختيارك: <span style="color:var(--bad-text)">${esc(shownPick)}</span> &nbsp;|&nbsp; ✅ الإجابة الصحيحة: <span style="color:var(--ok-text)">${esc(m.ans)}</span>`}
             </div>
-            ${m.whyEn ? `<div class="en" dir="ltr" style="font-size:12.6px;line-height:1.58;text-align:left;margin-bottom:4px"><b style="color:#6ee7b7">✅ Why ${esc(m.ans)} is right:</b> ${fmt(m.whyEn)}</div>` : ""}
+            ${m.whyEn ? `<div class="en" dir="ltr" style="font-size:12.6px;line-height:1.58;text-align:left;margin-bottom:4px"><b style="color:var(--ok-text)">✅ Why ${esc(m.ans)} is right:</b> ${fmt(m.whyEn)}</div>` : ""}
             ${m.whyAr ? `<div class="ar" dir="rtl" style="font-size:12.8px;line-height:1.62;text-align:right"><b>الصح ليه:</b> ${fmt(m.whyAr)}</div>` : ""}
 
             ${(m.extraEn || m.extraAr) ? `
-              <div style="margin-top:7px;padding:7px 9px;border-radius:9px;background:rgba(56,189,248,0.09);border:1px solid rgba(56,189,248,0.3)">
-                ${m.extraEn ? `<div dir="ltr" style="font-size:12.2px;line-height:1.5;text-align:left"><b>Clinical takeaway:</b> ${fmt(m.extraEn)}</div>` : ""}
+              <div style="margin-top:7px;padding:7px 9px;border-radius:9px;background:rgba(56,189,248,0.09);border:1px solid rgba(56,189,248,0.32)">
+                ${m.extraEn ? `<div dir="ltr" style="font-size:12.2px;line-height:1.5;text-align:left;color:var(--text)"><b>Clinical takeaway:</b> ${fmt(m.extraEn)}</div>` : ""}
                 ${m.extraAr ? `<div dir="rtl" style="font-size:12.3px;line-height:1.55;text-align:right;color:var(--muted);margin-top:2px">${fmt(m.extraAr)}</div>` : ""}
               </div>` : ""}
 
             ${(m.ruleEn || m.ruleAr) ? `
               <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(20,184,166,0.12);border:1px solid rgba(20,184,166,0.42)">
-                <div style="font-weight:800;color:#5eead4;font-size:12px;margin-bottom:3px">📘 القاعدة الأساسية المستفادة (Core Rule)</div>
+                <div style="font-weight:800;color:var(--teal-text);font-size:12px;margin-bottom:3px">📘 القاعدة الأساسية المستفادة (Core Rule)</div>
                 ${m.ruleEn ? `<div dir="ltr" style="font-size:12.2px;line-height:1.52;text-align:left;color:var(--text)">${fmt(m.ruleEn)}</div>` : ""}
                 ${m.ruleAr ? `<div dir="rtl" style="font-size:12.3px;line-height:1.58;text-align:right;color:var(--muted);margin-top:2px">${fmt(m.ruleAr)}</div>` : ""}
               </div>` : ""}
 
             ${(m.nextEn || m.nextAr) ? `
               <div style="margin-top:8px;padding:7px 9px;border-radius:9px;background:rgba(20,184,166,0.10);border:1px solid rgba(20,184,166,0.36)">
-                ${m.nextEn ? `<div dir="ltr" style="font-size:12.2px;line-height:1.5;text-align:left"><b>➡️ Rule / Next Step:</b> ${fmt(m.nextEn)}</div>` : ""}
+                ${m.nextEn ? `<div dir="ltr" style="font-size:12.2px;line-height:1.5;text-align:left;color:var(--text)"><b>➡️ Rule / Next Step:</b> ${fmt(m.nextEn)}</div>` : ""}
                 ${m.nextAr ? `<div dir="rtl" style="font-size:12.3px;line-height:1.55;text-align:right;color:var(--muted);margin-top:2px"><b>الخطوة التالية:</b> ${fmt(m.nextAr)}</div>` : ""}
               </div>` : ""}
 
             ${renderWrongBreakdownHTML(m.wrongMap, shownPick)}
 
             ${(m.trapEn || m.trapAr) ? `
-              <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.5);font-size:12.2px">
-                <div style="font-weight:800;color:#fcd34d;margin-bottom:2px">⚠️ فخ الامتحان والتريكة (PEBC Trap &amp; Trick)</div>
+              <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:var(--trap-bg);border:1px solid var(--trap-bd);font-size:12.2px">
+                <div style="font-weight:800;color:var(--trap-title);margin-bottom:2px">⚠️ فخ الامتحان والتريكة (PEBC Trap &amp; Trick)</div>
                 ${m.trapEn ? `<div dir="ltr" style="text-align:left;line-height:1.5;color:var(--text)">${fmt(m.trapEn)}</div>` : ""}
-                ${m.trapAr ? `<div dir="rtl" style="text-align:right;line-height:1.56;color:#fde68a;margin-top:2px">${fmt(m.trapAr)}</div>` : ""}
+                ${m.trapAr ? `<div dir="rtl" style="text-align:right;line-height:1.56;color:var(--trap-ar);margin-top:2px;font-weight:600">${fmt(m.trapAr)}</div>` : ""}
               </div>` : ""}
 
             ${m.auditNote ? `
-              <div class="en" dir="ltr" style="margin-top:7px;padding:6px 9px;border-radius:9px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.38);font-size:11.6px;text-align:left">
+              <div class="en" dir="ltr" style="margin-top:7px;padding:6px 9px;border-radius:9px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.38);font-size:11.6px;text-align:left;color:var(--text)">
                 <b>🩺 Canada 2026 Audit Note:</b> ${fmt(m.auditNote)}
               </div>` : ""}
           </div>` : `
@@ -3345,9 +3362,9 @@
         <div class="mist-actions">
           ${isHiding
             ? `<button class="act-btn" data-mretry-cancel="${esc(m.uid)}">👁️ إظهار الشرح والإجابة</button>`
-            : `<button class="act-btn" data-mretry-start="${esc(m.uid)}">🙈 اختبر نفسك تاني هنا</button>`}
+            : `<button class="act-btn" data-mretry-start="${esc(m.uid)}">🙈 إخفاء الإجابة لإعادة الحل</button>`}
           ${retrySolvedRight
-            ? `<button class="act-btn on" style="border-color:rgba(34,197,94,0.6);color:#6ee7b7" data-mist-master="${esc(m.uid)}" data-mist-store="${esc(m.store)}" data-mist-id="${esc(m.id)}" data-mist-ans="${esc(m.ans)}">✅ أتقنتها — شيلها من بنك الأخطاء</button>`
+            ? `<button class="act-btn on" style="border-color:rgba(34,197,94,0.6);color:var(--ok-text)" data-mist-master="${esc(m.uid)}" data-mist-store="${esc(m.store)}" data-mist-id="${esc(m.id)}" data-mist-ans="${esc(m.ans)}">✅ أتقنتها — شيلها من بنك الأخطاء</button>`
             : `<button class="act-btn" data-clrm="${esc(m.store)}" data-clrid="${esc(m.id)}" data-clruid="${esc(m.uid)}">🧹 مسح من البنك وإعادة الحل</button>`}
         </div>
       </article>`;
@@ -3414,7 +3431,7 @@
       ? `<div style="margin-bottom:12px"><div style="font-weight:800;font-size:13px;margin-bottom:6px">🔥 أكثر المواضيع اللي غلطت فيها (${sortedTopics.length}) — اضغط على أي موضوع للفلترة</div>` +
         sortedTopics.slice(0, 10).map(([k, v]) => `
           <button class="bp-bar-row clickable ${mistTopic === k ? "active" : ""}" data-mtopic="${esc(k)}">
-            <div class="bp-top"><span>${esc(k)}</span><span style="color:#f87171">${v} خطأ</span></div>
+            <div class="bp-top"><span>${esc(k)}</span><span style="color:var(--bad-text)">${v} خطأ</span></div>
             <div class="bp-track"><div class="bp-fill" style="width:${Math.round(v * 100 / maxC)}%"></div></div>
           </button>`).join("") + `</div>`
       : "";
@@ -3428,14 +3445,14 @@
 
     const listHTML = slice.length
       ? slice.map(m => renderMistakeFullCard(m)).join("")
-      : `<div class="hero"><p style="font-size:13.5px;line-height:1.6">${allMistakes.length ? "مفيش أخطاء مطابقة للفلتر ده." : "🎉 ممتاز! مفيش أخطاء مسجّلة دلوقتي! أي سؤال تغلط فيه في الكويزات أو الموكس أو تدريب التحاليل هيترحّل هنا تلقائيًا <strong>بنفس السؤال وكل الاختيارات واختيارك والإجابة الصح والشرح الكامل ليه الصح وليه الغلط والفخ</strong>!"}</p></div>`;
+      : `<div class="hero"><p style="font-size:13.5px;line-height:1.6">${allMistakes.length ? "مفيش أخطاء مطابقة للفلتر ده." : "🎉 ممتاز! مفيش أخطاء مسجّلة دلوقتي! أي سؤال تغلط فيه في الكويزات أو الموكس أو تدريب التحاليل هيترحّل هنا تلقائيًا <strong>بنفس السؤال وكل الاختيارات، وتقدر تختار من جديد وتظهرلك الإجابة الصح والشرح الكامل ليه الصح وليه الغلط والفخ</strong>!"}</p></div>`;
 
     el.innerHTML = `
       <div class="hero">
         <div class="hero-top">
           <div>
             <h1>🎯 بنك الأخطاء الكامل ونقط الضعف</h1>
-            <p>أي سؤال تغلط فيه بيترحّل هنا تلقائيًا <strong>بالسؤال كامل، وكل الاختيارات، واختيارك، والصح، والشرح الكامل ليه الصح وليه الغلط والفخ</strong>.</p>
+            <p>أي سؤال تغلط فيه بيترحّل هنا تلقائيًا <strong>بالسؤال كامل وكل الاختيارات</strong> — افتحه في <strong>وضع التدريب (بدون إجابة)</strong> تختار من أول وجديد، أو بدّل لـ <strong>إظهار كل الإجابات</strong> للمراجعة السريعة.</p>
           </div>
           <button class="pill" id="mistBackBtn">↩️ المواضيع</button>
         </div>
@@ -3443,6 +3460,10 @@
           <div class="stat-box"><div class="stat-val">${allMistakes.length}</div><div class="stat-lbl">إجمالي الأخطاء</div></div>
           <div class="stat-box"><div class="stat-val">${sortedTopics.length}</div><div class="stat-lbl">مواضيع للتركيز</div></div>
           <div class="stat-box"><div class="stat-val">${filtered.length}</div><div class="stat-lbl">معروضة الآن</div></div>
+        </div>
+        <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+          <button class="fbtn ${mistDefaultMode==="QUIZ"?"active":""}" id="mistModeQuiz" style="flex:1;justify-content:center;padding:8px 10px">🙈 بدون إجابة (اختبر نفسك)</button>
+          <button class="fbtn ${mistDefaultMode==="REVIEW"?"active":""}" id="mistModeReview" style="flex:1;justify-content:center;padding:8px 10px">👁️ إظهار كل الإجابات</button>
         </div>
       </div>
       ${bpHTML}
@@ -3463,6 +3484,9 @@
 
     refreshMistakeBadge();
     $("mistBackBtn").addEventListener("click", () => switchTab("topics"));
+    const mmq = $("mistModeQuiz"), mmr = $("mistModeReview");
+    if (mmq) mmq.addEventListener("click", () => { mistDefaultMode = "QUIZ"; mistRetry = {}; renderMistakesView(); });
+    if (mmr) mmr.addEventListener("click", () => { mistDefaultMode = "REVIEW"; mistRetry = {}; renderMistakesView(); });
     const mct = $("mistClrTopic");
     if (mct) mct.addEventListener("click", () => { mistTopic = ""; mistPage = 0; renderMistakesView(); });
     el.querySelectorAll("[data-mtopic]").forEach(b => b.addEventListener("click", () => {
@@ -3488,7 +3512,7 @@
       renderMistakesView();
     }));
     el.querySelectorAll("[data-mretry-cancel]").forEach(b => b.addEventListener("click", () => {
-      delete mistRetry[b.dataset.mretryCancel];
+      mistRetry[b.dataset.mretryCancel] = "SHOWN";
       renderMistakesView();
     }));
     el.querySelectorAll("[data-mretry-pick]").forEach(b => b.addEventListener("click", () => {
