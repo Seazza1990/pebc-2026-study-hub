@@ -2362,17 +2362,21 @@
         "E": "Take another tadalafil"
       },
       "ans": "A",
-      "why_ar": "nitrate ممنوع خلال 48 ساعة من tadalafil (24 لـsildenafil). ASA ممنوع (anaphylaxis).",
+      "why_ar": "النترات ممنوعة تمامًا خلال 48 ساعة من tadalafil (هبوط ضغط قاتل)، وASA ممنوع بسبب anaphylaxis. اتصل بـ 911 فورًا من غير ما تدي لا ده ولا ده.",
       "wrong": {
-        "B": "ألم صدر مستمر = اشتباه ACS؛ كل دقيقة تأخير بتضر القلب.",
-        "C": "عنده anaphylaxis من الأسبرين.",
-        "D": "أخد PDE5 inhibitor (tadalafil) → النيترو يعمل هبوط ضغط خطير.",
-        "E": "هيزود هبوط الضغط ومالوش علاقة بالعلاج."
+        "B": "Ongoing chest pain requires immediate 911 activation — waiting 1 h risks myocardial death.\nتأخير ساعة مع ألم صدر خطر جدًا على عضلة القلب.",
+        "C": "ASA is contraindicated due to documented anaphylaxis.\nممنوع بسبب حساسية ASA الشديدة (anaphylaxis).",
+        "D": "Nitroglycerin within 48 h of tadalafil causes life-threatening hypotension.\nالنترات خلال 48 ساعة من tadalafil بتعمل هبوط ضغط قاتل.",
+        "E": "Another tadalafil dose worsens hypotension and does not treat ACS.\nتزوّد هبوط الضغط ومالهاش دور في ACS."
       },
-      "trap_ar": "تدي nitro.",
+      "trap_ar": "إعطاء البخاخ أو الأسبرين تلقائيًا مع ألم الصدر ونسيان tadalafil من 12 ساعة وحساسية ASA.",
       "source": "CCS / PDE5i monographs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Nitrates are strictly contraindicated within 48 hours of tadalafil (fatal refractory hypotension), and ASA is contraindicated due to anaphylaxis. Call 911 immediately without giving either nitroglycerin or ASA.",
+      "rule_en": "PDE5i–nitrate washout: sildenafil/vardenafil = 24 h | tadalafil = 48 h. Severe ASA anaphylaxis = DO NOT give ASA in suspected ACS; call 911 immediately.",
+      "rule_ar": "فاصل PDE5i مع النترات: sildenafil وvardenafil = 24 ساعة | tadalafil = 48 ساعة. ومع حساسية ASA الشديدة ممنوع إعطاؤه — اتصل بـ 911 فورًا.",
+      "trap_en": "Reflexively giving SL nitroglycerin for chest pain without noticing 'took tadalafil 12 h ago' and 'ASA anaphylaxis'."
     },
     {
       "id": "RQ-CVS-055",
@@ -2440,17 +2444,21 @@
         "E": "Drive to hospital"
       },
       "ans": "A",
-      "why_ar": "اتصل مع NTG.",
+      "why_ar": "ألم صدر شديد (8/10) = اتصل بـ 911 فورًا وخد nitroglycerin (مفيش PDE5i)، وتجنّب ASA بسبب الحساسية.",
       "wrong": {
-        "B": "NSAID مش علاج وخطر.",
-        "C": "عنده حساسية أسبرين.",
-        "D": "تأخير خطير؛ لو مافيش تحسن بعد 5 دقايق 911.",
-        "E": "لازم 911 مش يسوق بنفسه."
+        "B": "NSAIDs like ibuprofen do not treat ACS and worsen cardiovascular/ischemic risk.\nibuprofen مش علاج ويزوّد خطر القلب.",
+        "C": "Documented ASA allergy contraindicates chewing ASA.\nممنوع بسبب حساسية ASA.",
+        "D": "Waiting 30 minutes wastes critical time during possible acute MI.\nتأخير 30 دقيقة خطر جدًا.",
+        "E": "Never self-drive during acute chest pain — EMS provides defibrillation and immediate care.\nممنوع يسوق بنفسه؛ لازم إسعاف 911."
       },
-      "trap_ar": "ASA.",
+      "trap_ar": "نسيان حساسية الأسبرين أو اقتراح إنه يسوق بنفسه للمستشفى.",
       "source": "HSF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Severe chest pain (8/10) requires calling 911 immediately. With no PDE5 inhibitor exposure, he may use SL nitroglycerin — but avoid ASA because of documented ASA allergy.",
+      "rule_en": "Acute chest pain triage: call 911 immediately (never self-drive!); give SL nitroglycerin (unless PDE5i/hypotension/RV MI) + chewed ASA (unless true ASA allergy).",
+      "rule_ar": "في ألم الصدر الحاد: 911 فورًا (ممنوع يسوق بنفسه!)، مع nitroglycerin (لو مفيش PDE5i)، وبدون ASA لو فيه حساسية.",
+      "trap_en": "Automatically telling him to chew ASA or drive himself to the hospital."
     },
     {
       "id": "RQ-CVS-090",
@@ -2464,17 +2472,21 @@
         "E": "Tell him to separate doses by 2 hours"
       },
       "ans": "D",
-      "why_ar": "PDE5i + nitrate = هبوط ضغط شديد → ممنوع. وكمان خصوصية الاستشارة.",
+      "why_ar": "كل مثبطات PDE5 ممنوعة مع النترات (هبوط ضغط خطير). اشرحله في مكان خاص (حفاظًا على خصوصية المريضين) وناقش معاه بدائل آمنة عبر طبيبه.",
       "wrong": {
-        "A": "الجرعة مش بتفرق.",
-        "B": "لازم نشرح الخطر.",
-        "C": "نفس المنع؛ كل PDE5 ممنوعة مع النيترات.",
-        "E": "الفصل لازم 24 ساعة (sildenafil) أو 48 (tadalafil) وبعلم الطبيب."
+        "A": "Even the lowest sildenafil dose remains strictly contraindicated with nitrates.\nحتى أقل جرعة ممنوعة مع النترات.",
+        "B": "Refusing without clear clinical explanation misses patient education and safety.\nلازم تشرحله السبب والخطر بوضوح.",
+        "C": "Tadalafil shares the exact same absolute contraindication (48-h washout).\ntadalafil ممنوع بنفس الدرجة (فاصل 48 ساعة).",
+        "E": "A 2-hour gap is dangerously inadequate — washout is 24 h (sildenafil) or 48 h (tadalafil).\nفاصل ساعتين قاتل؛ المطلوب 24 أو 48 ساعة."
       },
-      "trap_ar": "tadalafil.",
+      "trap_ar": "اختيار tadalafil كبديل آمن أو الرفض الجاف من غير شرح ولا خصوصية.",
       "source": "Viagra Canadian PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "All PDE5 inhibitors are contraindicated with regular or PRN nitrates due to severe synergistic hypotension. Address his question privately (protecting both patients' confidentiality) and advise discussing alternative ED options with his physician.",
+      "rule_en": "Two PEBC checks at once: (1) PDE5i + nitrate = ABSOLUTE contraindication (sildenafil/vardenafil 24 h; tadalafil 48 h); (2) move sensitive discussions to a private consultation area.",
+      "rule_ar": "سؤال مزدوج: (1) ممنوع جمع أي PDE5i مع النترات؛ (2) الخصوصية واجبة بنقل النقاش لمكان استشارة خاص.",
+      "trap_en": "Thinking tadalafil is safe instead of sildenafil, or refusing bluntly without explaining or protecting privacy."
     },
     {
       "id": "RQ-CVS-112",
@@ -2488,17 +2500,21 @@
         "E": "ASA low dose"
       },
       "ans": "A",
-      "why_ar": "BB → unopposed alpha → spasm أسوأ. العلاج CCB ± nitrates.",
+      "why_ar": "البيتا بلوكر (خصوصًا غير الانتقائية) ممكن تزوّد انقباض الشرايين في ذبحة Prinzmetal بسبب unopposed alpha؛ العلاج الأساسي CCB مع أو بدون نترات.",
       "wrong": {
-        "B": "علاج.",
-        "C": "هي العلاج الأساسي.",
-        "D": "مش ممنوع.",
-        "E": "مش ممنوع."
+        "B": "Nitrates relax coronary spasm and treat acute/recurrent vasospastic angina.\nالنترات علاج فعّال لتقلص الشرايين.",
+        "C": "Calcium channel blockers are first-line therapy for Prinzmetal angina.\nCCBs هي خط أول للعلاج.",
+        "D": "Statins help endothelial function and are not contraindicated.\nالستاتين مش ممنوع.",
+        "E": "Low-dose ASA is not strictly contraindicated (used with caution in vasospastic CAD; avoid high-dose ASA).\nالجرعة المنخفضة من ASA مش ممنوعة."
       },
-      "trap_ar": "CCB.",
+      "trap_ar": "اختيار CCB بالغلط — الـ CCB هي العلاج الأساسي هنا.",
       "source": "CCS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Beta-blockers (especially non-selective agents) can worsen coronary vasospasm in Prinzmetal (vasospastic) angina via unopposed alpha-adrenergic vasoconstriction — avoid them and treat with CCBs ± nitrates.",
+      "rule_en": "Prinzmetal (vasospastic) angina: AVOID beta-blockers (and sumatriptan/ergots/cocaine/smoking). First-line = CCBs (amlodipine/diltiazem) + nitrates.",
+      "rule_ar": "ذبحة Prinzmetal: ممنوع بيتا بلوكر (وممنوع triptans والتدخين). خط أول = CCB مع نترات.",
+      "trap_en": "Choosing CCBs because they're remembered as 'avoided in HFrEF' instead of first-line in vasospastic angina."
     },
     {
       "id": "RQ-CVS-120",
@@ -2539,17 +2555,21 @@
         "E": "Add amlodipine"
       },
       "ans": "A",
-      "why_ar": "النترات لازم يكون فيها فترة راحة 10–12 ساعة كل يوم عشان ما يحصلش tolerance؛ الـ patch 24 ساعة بتلغي الفايدة. الإضافة الصح: beta-blocker أو CCB.",
+      "why_ar": "استخدام لصقة النترات 24 ساعة متواصل بيعمل nitrate tolerance ويلغي الفايدة. لازم فترة راحة 10–12 ساعة يوميًا؛ الحل تظبيط الجرعات أو إضافة beta-blocker أو CCB.",
       "wrong": {
-        "B": "مش ده: ضبط الجرعات الحالية خطوة منطقية قبل أو مع الإضافة.",
-        "C": "مش ده: metoprolol (beta-blocker) أول خط في الذبحة وإضافته منطقية.",
-        "D": "مش ده: diltiazem بديل للـ beta-blocker لو مش ماخده (مع الحذر من الجمع).",
-        "E": "مش ده: amlodipine (CCB) إضافة منطقية لتحسين الأعراض."
+        "B": "Optimizing existing antianginal doses is an appropriate next step.\nضبط الجرعات الحالية خطوة منطقية.",
+        "C": "Metoprolol (beta-blocker) is first-line antianginal add-on therapy.\nmetoprolol خط أول فعّال للذبحة.",
+        "D": "Diltiazem is a reasonable alternative/option when no beta-blocker is used.\ndiltiazem خيار مناسب عند عدم وجود beta-blocker.",
+        "E": "Amlodipine (DHP-CCB) is an effective antianginal add-on.\namlodipine إضافة مناسبة للذبحة."
       },
-      "trap_ar": "افتكار إن زيادة ساعات النترات = مفعول أكتر.",
+      "trap_ar": "افتكار إن لبس اللصقة 24 ساعة يدي حماية أقوى؛ بالعكس بيضيع الفعالية.",
       "source": "CCS stable ischemic heart disease guidance · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Continuous 24-hour nitrate patches rapidly induce nitrate tolerance and eliminate antianginal benefit. A daily 10–12 h nitrate-free interval (12 h on / 12 h off) is mandatory; optimize current therapy or add a beta-blocker/CCB instead.",
+      "rule_en": "Prevent nitrate tolerance: 10–12 h nitrate-free interval daily (apply AM, remove bedtime). For uncontrolled angina, add BB or CCB rather than removing the free interval.",
+      "rule_ar": "منع nitrate tolerance: فترة راحة يومية 10–12 ساعة بدون نترات؛ وللسيطرة على الذبحة ضيف BB أو CCB.",
+      "trap_en": "Assuming longer patch wear (24 h) provides stronger 24-hour protection — it actually causes loss of efficacy."
     },
     {
       "id": "RQ-CVS-245",
@@ -2563,17 +2583,21 @@
         "E": "Ask how he is applying and removing the patch (site, timing, patch-free interval)"
       },
       "ans": "E",
-      "why_ar": "أول خطوة دايماً: تقييم الاستخدام والالتزام قبل ما نغير أو نزود. ممكن يكون حاططها غلط أو مش شايلها 10–12 ساعة (tolerance).",
+      "why_ar": "قبل ما تغيّر أو تزوّد الدواء، أول خطوة دايمًا هي تقييم طريقة الاستخدام والالتزام (مكان اللصق، التوقيت، وهل بياخد فترة راحة 10–12 ساعة ولا لأ).",
       "wrong": {
-        "A": "غلط: لبسها 24 ساعة بيعمل tolerance وبيلغي فايدتها.",
-        "B": "غلط: إضافة دوا قبل التأكد من طريقة الاستخدام قفز للنتيجة.",
-        "C": "غلط: إضافة beta-blocker قرار علاجي قبل تقييم المشكلة الأساسية.",
-        "D": "غلط: نقوله يكمل من غير ما نعرف السبب تجاهل لمشكلة علاجية."
+        "A": "24-hour continuous wear causes nitrate tolerance and worsens lack of efficacy.\nلبسها 24 ساعة يعمل tolerance ويضيع مفعولها.",
+        "B": "Adding amlodipine before checking technique skips basic clinical assessment.\nقفز للنتائج قبل تقييم الاستخدام.",
+        "C": "Recommending a beta-blocker before verifying adherence/technique is premature.\nبدري قبل ما تتأكد من طريقة الاستخدام.",
+        "D": "Telling him to 'just continue' ignores potential improper use and ongoing angina risk.\nتجاهل للمشكلة وخطر استمرار الذبحة."
       },
-      "trap_ar": "القفز لتعديل العلاج قبل تقييم الاستخدام.",
+      "trap_ar": "القفز فورًا لإضافة دواء تاني قبل التأكد من طريقة استخدام اللصقة.",
       "source": "NAPRA Model Standards (patient assessment); nitroglycerin patch monograph · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Before escalating or switching therapy, FIRST assess adherence and administration technique — improper application, poor site rotation, or failing to remove the patch for 10–12 h/day (nitrate tolerance) explains apparent failure.",
+      "rule_en": "PEBC clinical-reasoning rule: apparent 'treatment failure' → ALWAYS assess adherence & device/patch technique FIRST before modifying the regimen.",
+      "rule_ar": "قاعدة تفكير PEBC: عند فشل العلاج ظاهريًا ← قيّم الالتزام وطريقة الاستخدام أولًا قبل أي تعديل.",
+      "trap_en": "Jumping straight to prescribing a second drug (amlodipine/beta-blocker) or recommending 24-h wear."
     },
     {
       "id": "RQ-CVS-257",
@@ -2587,17 +2611,21 @@
         "E": "Flushing"
       },
       "ans": "D",
-      "why_ar": "النترات بتوسع الأوعية → صداع (الأشهر)، دوخة، هبوط ضغط، احمرار، وreflex tachycardia (مش bradycardia).",
+      "why_ar": "النترات بتوسع الأوعية فتسبب صداع (الأشهر)، احمرار وجه، دوخة/هبوط ضغط، وتسارع نبض انعكاسي (reflex tachycardia) — مش bradycardia.",
       "wrong": {
-        "A": "مش ده: الصداع أشهر عرض للنترات.",
-        "B": "مش ده: هبوط الضغط بيعمل تسارع انعكاسي في القلب.",
-        "C": "مش ده: الدوخة وهبوط الضغط من الأعراض المعروفة (يقعد وهو بياخدها).",
-        "E": "مش ده: احمرار الوش من توسع الأوعية."
+        "A": "Headache is the #1 most common adverse effect of nitroglycerin.\nالصداع أشهر عرض جانبي للنترات.",
+        "B": "Reflex tachycardia occurs in response to nitrate-induced vasodilation.\nالتسارع الانعكاسي يحدث نتيجة توسع الأوعية.",
+        "C": "Dizziness and hypotension are classic — patients should sit before using SL doses.\nالدوخة وهبوط الضغط معروفان جدًا.",
+        "E": "Flushing is a common direct vasodilatory adverse effect.\nاحمرار الوجه عرض شائع لتوسع الأوعية."
       },
-      "trap_ar": "نسيان إن الـ reflex بيعمل tachycardia.",
+      "trap_ar": "تفويت كلمة EXCEPT أو الخلط بين تسارع النبض الانعكاسي وتباطئه.",
       "source": "Nitroglycerin product monograph · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Nitroglycerin causes vasodilation leading to headache (most common), flushing, hypotension/dizziness, and REFLEX tachycardia — NOT bradycardia.",
+      "rule_en": "Nitroglycerin adverse effects: headache, flushing, orthostatic hypotension/dizziness, reflex tachycardia (NOT bradycardia!).",
+      "rule_ar": "آثار النترات الجانبية: صداع واحمرار وهبوط ضغط وreflex tachycardia (مش تباطؤ قلب).",
+      "trap_en": "Missing the word EXCEPT or flipping reflex tachycardia into bradycardia."
     },
     {
       "id": "RQ-CVS-297",
@@ -2611,17 +2639,21 @@
         "E": "Remove the patch while showering"
       },
       "ans": "D",
-      "why_ar": "الـ nitrate tolerance بتحصل مع التعرض المستمر، فلازم فترة 10–12 ساعة من غير نترات يومياً (حط الصبح وشيل بالليل). غيّر مكان اللزق، ومفيش مشكلة في الاستحمام بيه. الـ SL nitroglycerin للنوبات.",
+      "why_ar": "تركيب اللصقة الصبح وإزالتها بالليل بيدي فترة راحة 10–12 ساعة بدون نترات كل يوم، وده أهم نصيحة لمنع nitrate tolerance.",
       "wrong": {
-        "A": "زيادة الـ patches مش علاج النوبة؛ استخدم SL nitroglycerin.",
-        "B": "احمرار بسيط في مكان اللزق عادي؛ غيّر المكان بس.",
-        "C": "اللزق 24 ساعة بيعمل tolerance والدوا يفقد تأثيره.",
-        "E": "الـ patch بيفضل في مكانه وقت الاستحمام، مش لازم يتشال."
+        "A": "Acute chest pain requires SL nitroglycerin (not stacking extra patches).\nالنوبة الحادة تعالج بـ SL NTG مش بلصقة تانية.",
+        "B": "Mild local redness is common — simply rotate application sites rather than stopping abruptly.\nاحمرار بسيط عادي — بدّل مكان اللصق فقط.",
+        "C": "24-hour continuous wear rapidly causes nitrate tolerance.\nلبسها 24 ساعة يعمل tolerance سريعًا.",
+        "E": "Patients can shower normally with the patch in place.\nعادي الاستحمام واللصقة موجودة."
       },
-      "trap_ar": "\"24 ساعة أحسن\"؛ لأ، فترة راحة 10–12 ساعة.",
+      "trap_ar": "افتكار إن لبسها 24 ساعة أفضل أو خلعها وقت الاستحمام.",
       "source": "Nitrates · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Applying the patch in the morning and removing it at night provides the mandatory 10–12 hour nitrate-free interval daily to prevent nitrate tolerance.",
+      "rule_en": "Transdermal NTG patch counseling: 12 h ON / 12 h OFF (10–12 h free interval), rotate application sites daily, may shower with patch on, use SL NTG (not extra patches) for acute angina.",
+      "rule_ar": "تعليمات لصقة النترات: 12 ساعة على الجلد و12 ساعة راحة، بدّل مكان اللصق، عادي الاستحمام، والنوبة الحادة بـ SL NTG.",
+      "trap_en": "Thinking 24-h continuous wear is better or telling patients to remove the patch while showering."
     },
     {
       "id": "RQ-CVS-298",
@@ -2635,17 +2667,21 @@
         "E": "Sit down before taking a dose because it may cause dizziness"
       },
       "ans": "B",
-      "why_ar": "الإحساس بالحرقان مش اختبار موثوق للفعالية. التعليمات الصح: اقعد، حط قرص تحت اللسان، لو الألم ما اتحسنش بعد 5 دقايق اتصل بالإسعاف وخد جرعة تانية (لحد 3 جرعات)، خزّن في العبوة الزجاجية الأصلية، وممنوع مع sildenafil/tadalafil.",
+      "why_ar": "الإحساس بالحرقان أو التنميل تحت اللسان مش اختبار موثوق لفعالية أقراص النترات (المعيار هو تاريخ الصلاحية والحفظ الصح).",
       "wrong": {
-        "A": "مش ده: الإرشاد الكندي الحالي: بعد 5 دقايق من غير تحسن اتصل بالإسعاف.",
-        "C": "مش ده: النترات مع PDE5 inhibitors بتعمل هبوط ضغط خطير.",
-        "D": "مش ده: العبوة الزجاجية المقفولة بتحمي الأقراص من الرطوبة والتطاير.",
-        "E": "مش ده: الجلوس مهم لأن النترات بتسبب دوخة وهبوط ضغط."
+        "A": "Correct current Canadian guidance: call 911 if pain persists/worsens 5 min after first dose.\nتوجيه كندي صحيح تمامًا.",
+        "C": "Correct: nitrates + PDE5 inhibitors cause life-threatening hypotension.\nصحيح: التفاعل ممنوع وخطير جدًا.",
+        "D": "Correct: tablets lose potency in plastic/heat/moisture — keep in original glass bottle.\nصحيح: لازم تفضل في عبوتها الزجاجية الأصلية.",
+        "E": "Correct: sitting prevents falls/syncope from sudden hypotension.\nصحيح: الجلوس يمنع الإغماء والسقوط."
       },
-      "trap_ar": "\"burning = potency\" معلومة قديمة ومش موثوقة.",
+      "trap_ar": "تديق المعلومة القديمة إن الحرقان تحت اللسان يعني إن القرص شغال.",
       "source": "Nitroglycerin SL · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A burning or tingling sensation under the tongue is NOT a reliable test of SL nitroglycerin potency (tablet expiry/proper storage is). All other counseling statements match Canadian Heart & Stroke Foundation guidance.",
+      "rule_en": "SL NTG counseling (HSF Canada): sit down, 1 dose q5min × 3 max; call 911 if pain NOT improved or worse 5 min after dose 1; keep tablets in original tightly closed amber glass bottle; NO PDE5i; tingling ≠ potency!",
+      "rule_ar": "نصائح SL NTG (HSF كندا): اقعد، لو الألم متحسنش بعد 5 دقايق اتصل بـ 911 ثم جرعة تانية (أقصى 3 جرعات)، العبوة الزجاجية الأصلية، ممنوع مع PDE5i، والحرقان مش دليل فعالية!",
+      "trap_en": "Believing the old pharmacy myth that 'tingling/burning confirms potent tablets'."
     },
     {
       "id": "RQ-CVS-324",
@@ -2659,17 +2695,21 @@
         "E": "Dispense and document only"
       },
       "ans": "A",
-      "why_ar": "النترات مع الـ PDE5 inhibitors = contraindication (هبوط ضغط شديد). لازم تتواصل مع الطبيب قبل الصرف. لو ألم صدر بعد sildenafil: ممنوع نيترو لمدة 24 ساعة (48 مع tadalafil) واتصل بـ 911.",
+      "why_ar": "حتى استخدام بخاخ النيترو عند اللزوم (PRN) بيخلي صرف sildenafil ممنوع تمامًا لخطر هبوط الضغط القاتل — لازم تتواصل مع الطبيب قبل الصرف.",
       "wrong": {
-        "B": "تقليل الجرعة مش بيلغي الـ contraindication.",
-        "C": "وقف النيترو من غير الطبيب ممكن يسيب المريض من غير علاج للذبحة.",
-        "D": "الفصل بساعتين مش كفاية، التفاعل ممنوع وخطير.",
-        "E": "التوثيق بس من غير منع التفاعل مش بيحمي المريض."
+        "B": "Halving the sildenafil dose does NOT eliminate the severe hypotension contraindication.\nتقليل الجرعة مبيمنعش الخطر.",
+        "C": "Stopping nitroglycerin unilaterally leaves the patient unprotected during angina.\nممنوع توقف النيترو بدون الطبيب.",
+        "D": "2-hour separation is completely unsafe (minimum 24 h after sildenafil; 48 h after tadalafil).\nفاصل ساعتين غير آمن إطلاقًا.",
+        "E": "Documenting alone without intervening fails to prevent patient harm.\nالتوثيق بدون منع التفاعل لا يحمي المريض."
       },
-      "trap_ar": "الاكتفاء بالـ counselling بدل التواصل مع الطبيب.",
+      "trap_ar": "الاكتفاء بالتوجيه الشفهي أو الفصل ساعتين (المطلوب 24 ساعة بعد sildenafil!).",
       "source": "CCS / Product monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Even PRN nitroglycerin spray creates an absolute contraindication with sildenafil due to life-threatening hypotension — contact the prescriber BEFORE dispensing to address the conflict.",
+      "rule_en": "Active PRN nitrate on profile + new PDE5i Rx → HOLD dispensing and contact prescriber! Never rely on 'space by 2 h' or 'half dose'.",
+      "rule_ar": "وجود نيترو PRN في ملف المريض مع روشتة PDE5i جديدة ← وقف الصرف وتواصل مع الطبيب فورًا.",
+      "trap_en": "Dispensing with a counseling note or telling the patient to separate doses by 2 hours (24 h needed after sildenafil!)."
     },
     {
       "id": "RQ-CVS-023",
@@ -2683,17 +2723,21 @@
         "E": "≥5.0"
       },
       "ans": "B",
-      "why_ar": "threshold 1.8.",
+      "why_ar": "حسب CCS 2021، بعد متلازمة الشريان التاجي الحادة (ACS) بنضاعف/نكثّف العلاج لو LDL-C لسه ≥ 1.8 mmol/L (أو non-HDL ≥ 2.4 أو ApoB ≥ 0.7).",
       "wrong": {
-        "A": "رقم قديم؛ CCS 2021 = 1.8.",
-        "C": "رقم قديم؛ CCS 2021 = 1.8.",
-        "D": "CCS 2021 حط threshold واضح: LDL ≥1.8 → نزود العلاج.",
-        "E": "ده حد تشخيص FH مش التكثيف بعد ACS."
+        "A": "3.5 mmol/L is the general primary-prevention statin-consideration threshold, not post-ACS intensification.\nحد مرتفع جدًا مش للـ ACS.",
+        "C": "2.6 mmol/L is an outdated/non-Canadian threshold — CCS 2021 uses 1.8 mmol/L.\nرقم قديم مش معيار CCS 2021.",
+        "D": "CCS 2021 explicitly defines numeric intensification thresholds (1.8/2.4/0.7).\nفي عتبات رقمية واضحة في CCS 2021.",
+        "E": "≥ 5.0 mmol/L is the severe LDL/familial hypercholesterolemia diagnostic trigger.\nده حد تشخيص FH مش التكثيف بعد ACS."
       },
-      "trap_ar": "target قديم 2.0.",
+      "trap_ar": "اختيار الأرقام القديمة (2.0 أو 2.6) أو رقم FH (5.0).",
       "source": "CCS 2021",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under CCS 2021 Dyslipidemia Guidelines, secondary-prevention post-ACS patients qualify for therapy intensification (ezetimibe / PCSK9i) when LDL-C remains ≥ 1.8 mmol/L (or non-HDL ≥ 2.4 or ApoB ≥ 0.7 mmol/L/g/L).",
+      "rule_en": "CCS 2021 ASCVD intensification thresholds: LDL ≥ 1.8 mmol/L | non-HDL ≥ 2.4 mmol/L | ApoB ≥ 0.7 g/L (note: ≥ 5.0 mmol/L = FH threshold!).",
+      "rule_ar": "عتبات تكثيف العلاج بعد ACS (CCS 2021): LDL ≥ 1.8 | non-HDL ≥ 2.4 | ApoB ≥ 0.7 (≥ 5.0 ده حد FH!).",
+      "trap_en": "Remembering outdated targets (2.0 or 2.6 mmol/L) or mixing up FH threshold (5.0 mmol/L)."
     },
     {
       "id": "RQ-CVS-025",
@@ -2707,17 +2751,21 @@
         "E": "Clopidogrel"
       },
       "ans": "E",
-      "why_ar": "clopidogrel.",
+      "why_ar": "لو المريض محتاج مضاد صفائح للوقاية الثانوية وعنده حساسية حقيقية من ASA، البديل المعتمد هو clopidogrel 75 mg يوميًا.",
       "wrong": {
-        "A": "secondary prevention لازم؛ البديل clopidogrel.",
-        "B": "مش antiplatelet.",
-        "C": "NSAID مش مضاد صفائح للوقاية وفيه حساسية متقاطعة.",
-        "D": "ضعيف لوحده ومش موصى بيه."
+        "A": "Leaving secondary-prevention patients off antiplatelets raises recurrent MI/stroke risk.\nممنوع تسيبه بدون حماية من الجلطات.",
+        "B": "Warfarin is an anticoagulant (AF/VTE/mechanical valve), not a substitute for ASA antiplatelet therapy.\nwarfarin مضاد تجلط مش مضاد صفائح.",
+        "C": "Ibuprofen lacks cardioprotection and carries NSAID/ASA cross-reactivity.\nibuprofen مش للوقاية وفيه حساسية متقاطعة.",
+        "D": "Dipyridamole alone has weak efficacy and is not recommended.\ndipyridamole لوحده ضعيف وغير موصى به."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "اختيار warfarin (مضاد تجلط مش صفائح!) أو ibuprofen.",
       "source": "CCS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When a patient requiring antiplatelet secondary prevention has a true ASA allergy, clopidogrel 75 mg daily is the guideline-recommended single-antiplatelet alternative.",
+      "rule_en": "True ASA allergy in secondary CV prevention (CAD/PAD/non-cardioembolic stroke) → switch to clopidogrel 75 mg daily.",
+      "rule_ar": "حساسية ASA الحقيقية في الوقاية الثانوية ← clopidogrel 75 mg يوميًا.",
+      "trap_en": "Choosing warfarin (anticoagulant, not antiplatelet!) or ibuprofen (cross-reactive NSAID with no CV protection)."
     },
     {
       "id": "RQ-CVS-077",
@@ -2731,17 +2779,21 @@
         "E": "3"
       },
       "ans": "D",
-      "why_ar": "HTN + DM = 2 (MI مش فيه، العمر <75).",
+      "why_ar": "مقياس CHADS2 بيدي نقطة لكل من: CHF وHTN وسن ≥ 75 وDM، ونقطتين لـ Stroke/TIA. المريض ده 73 سنة وعنده ضغط (1) وسكر (1) = 2 (والجلطة القلبية MI مش محسوبة هنا!).",
       "wrong": {
-        "A": "سن ≥75؟ لأ؛ HTN+DM = 2.",
-        "B": "MI مش جزء من CHADS2.",
-        "C": "عنده HTN وDM.",
-        "E": "الـ MI مش من عوامل CHADS2؛ HTN 1 + DM 1 = 2."
+        "A": "He has BOTH hypertension (1) and diabetes (1) = 2 points, not 1.\nعنده ضغط وسكر = 2 مش 1.",
+        "B": "4 grossly overcounts by adding MI and age inaccurately.\nالرقم مبالغ فيه جدًا.",
+        "C": "He has two CHADS2 risk factors (HTN + DM).\nعنده عاملين (ضغط وسكر).",
+        "E": "Prior MI does NOT add a point in CHADS2 (only in CHA2DS2-VASc).\nالـ MI مش بيتحسب في CHADS2."
       },
-      "trap_ar": "MI.",
+      "trap_ar": "حساب نقطة للـ MI (خلط مع CHA2DS2-VASc) أو اعتبار 73 فوق 75!",
       "source": "CHADS2",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "CHADS2 assigns 1 point each for CHF, Hypertension, Age ≥ 75, Diabetes, and 2 points for prior Stroke/TIA. This 73-year-old has HTN (1) + DM (1) = 2 (prior MI and age 73 score 0 in CHADS2!).",
+      "rule_en": "CHADS2 (CCS AF — CHADS-65!): C=1, H=1, A≥75=1, D=1, S2=2. Note: MI/vascular disease counts in CHA2DS2-VASc, NOT CHADS2! (CCS treats age ≥ 65 with OAC anyway!)",
+      "rule_ar": "CHADS2: CHF نقطة، ضغط نقطة، سن ≥ 75 نقطة، سكري نقطة، سكتة/TIA نقطتين. الـ MI مش في CHADS2 (موجود في CHA2DS2-VASc فقط).",
+      "trap_en": "Adding 1 point for prior MI (mixing up CHA2DS2-VASc with CHADS2!) or scoring age 73 as ≥ 75."
     },
     {
       "id": "RQ-CVS-125",
@@ -2755,17 +2807,21 @@
         "E": "Patient with mild seasonal allergies"
       },
       "ans": "A",
-      "why_ar": "tachycardia مستمرة عند كبير = ممكن AF/مرض.",
+      "why_ar": "تسارع نبض مستمر وقت الراحة (110 نبضة/دقيقة لعدة أيام) في مريض 70 سنة علامة خطر تستوجب الطوارئ لاستبعاد AF أو فشل قلب أو جلطة رئة أو إنتان.",
       "wrong": {
-        "B": "مش طوارئ.",
-        "C": "نزيف خفيف متوقع مع DAPT.",
-        "D": "أثر جانبي خفيف شائع.",
-        "E": "مش طوارئ."
+        "B": "A stable chronic cough needs routine outpatient review, not emergency care.\nكحة مزمنة مستقرة مش طوارئ.",
+        "C": "Occasional minor self-limited epistaxis is common on DAPT (educate on red-flag bleeding instead).\nنزيف أنف بسيط متوقع مع DAPT ومش طوارئ.",
+        "D": "Mild nausea with normal glucose is a common metformin GI side effect.\nغثيان بسيط شائع مع metformin.",
+        "E": "Mild seasonal allergic rhinitis is managed outpatient/OTC.\nحساسية موسمية بسيطة مش طوارئ."
       },
-      "trap_ar": "النزيف البسيط.",
+      "trap_ar": "الهلع من نزيف أنف بسيط على DAPT وتجاهل تسارع النبض المستمر في مريض 70 سنة.",
       "source": "Triage",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Persistent resting tachycardia (HR 110 bpm for several days) in a 70-year-old warrants urgent emergency evaluation to rule out atrial fibrillation, HF decompensation, PE, infection/sepsis, or ischemia.",
+      "rule_en": "Sustained unexplained resting tachycardia (≥ 100–110 bpm) in older adults = red flag requiring prompt/ED assessment.",
+      "rule_ar": "تسارع النبض المستمر وقت الراحة في كبار السن علامة خطر وتحتاج تقييم عاجل/طوارئ.",
+      "trap_en": "Overreacting to occasional minor nosebleeds on DAPT while overlooking sustained tachycardia in an older adult."
     },
     {
       "id": "RQ-CVS-141",
@@ -2779,17 +2835,21 @@
         "E": "Cough"
       },
       "ans": "A",
-      "why_ar": "ticagrelor بيعمل dyspnea (adenosine) غالباً خفيف.",
+      "why_ar": "ticagrelor مشهور إنه بيعمل ضيق نفس خفيف ومؤقت (بسبب تأثير adenosine) — نبّه المريض من البداية عشان ميوقفوش فجأة ويعرّض نفسه لجلطة الدعامة!",
       "wrong": {
-        "B": "أثر CCB/phenytoin مش ticagrelor.",
-        "C": "مش من آثار ticagrelor.",
-        "D": "أثر CCB.",
-        "E": "أثر ACEi."
+        "B": "Gingival hyperplasia is classic for phenytoin, cyclosporine, and CCBs.\nأثر CCB وphenytoin مش ticagrelor.",
+        "C": "Ticagrelor does not characteristically cause hyperkalemia.\nمش من آثار ticagrelor.",
+        "D": "Ankle edema is classic for DHP-CCBs (amlodipine).\nأثر DHP-CCB.",
+        "E": "Dry cough is classic for ACE inhibitors (bradykinin).\nأثر ACEi."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الخلط بين ضيق نفس ticagrelor وكحة ACEi.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ticagrelor commonly causes benign, usually transient dyspnea (~14% of patients) via adenosine-reuptake inhibition — counsel upfront so patients do not abruptly stop it and risk stent thrombosis!",
+      "rule_en": "Ticagrelor counseling essentials: (1) mild dyspnea (adenosine-mediated — evaluate to rule out HF/PE if severe!), (2) MAX ASA ≤ 100 mg/day (81 mg), (3) 90 mg BID strict adherence (reversible binding!).",
+      "rule_ar": "أساسيات ticagrelor: ضيق نفس خفيف، أقصى ASA 100 mg/يوم (81 mg)، وجرعة مرتين يوميًا بانتظام.",
+      "trap_en": "Confusing ticagrelor dyspnea with ACEi cough or stopping ticagrelor prematurely without ruling out cardiac causes."
     },
     {
       "id": "RQ-CVS-179",
@@ -2803,17 +2863,21 @@
         "E": "Prasugrel 10 mg daily without load"
       },
       "ans": "D",
-      "why_ar": "التحويل من ticagrelor لـ clopidogrel (de-escalation): loading 600 mg بعد 24 ساعة من آخر جرعة. prasugrel ممنوع لو stroke/TIA قبل كده ويتجنب ≥75 سنة أو <60 كجم.",
+      "why_ar": "عند التحويل من ticagrelor إلى clopidogrel: ادي جرعة تحميل clopidogrel 600 mg بعد 24 ساعة من آخر جرعة ticagrelor، ثم 75 mg يوميًا.",
       "wrong": {
-        "A": "غلط؛ مش antiplatelet.",
-        "B": "غلط؛ خطر stent thrombosis.",
-        "C": "غلط؛ مش لـ ACS.",
-        "E": "غلط؛ ممكن في بعض المرضى بس محتاج load ومراجعة موانع."
+        "A": "Warfarin is an anticoagulant, not a P2Y12 antiplatelet replacement post-ACS.\nwarfarin مش بديل مضاد صفائح.",
+        "B": "Stopping P2Y12 therapy post-ACS risks catastrophic acute stent thrombosis.\nالإيقاف خطر جلطة حادة في الدعامة.",
+        "C": "ASA + dipyridamole is for secondary stroke prevention, NOT post-ACS.\nده للوقاية من السكتة مش بعد ACS.",
+        "E": "Prasugrel requires a load and has major contraindications (prior stroke/TIA, age ≥ 75, weight < 60 kg).\nprasugrel محتاج load وموانعه كتير."
       },
-      "trap_ar": "prasugrel لأنه \"أقوى\" — موانعه كتير.",
+      "trap_ar": "اختيار prasugrel لأنه أقوى من غير مراعاة موانعه أو نسيان جرعة التحميل 600 mg.",
       "source": "CCS Antiplatelet 2018 / 2023 focused update · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When de-escalating/switching from ticagrelor (reversible P2Y12) to clopidogrel (irreversible prodrug), load clopidogrel 600 mg 24 hours after the last ticagrelor dose, then 75 mg daily so ticagrelor clears from the receptor.",
+      "rule_en": "P2Y12 switch (acute/CCS 2023): ticagrelor → clopidogrel = 600 mg LOAD at 24 h post last ticagrelor! Prasugrel is CI in prior stroke/TIA and avoided if ≥ 75 y or < 60 kg.",
+      "rule_ar": "التحويل من ticagrelor لـ clopidogrel = تحميل 600 mg بعد 24 ساعة من آخر جرعة. وprasugrel ممنوع لو فيه stroke/TIA سابق.",
+      "trap_en": "Picking prasugrel 'because it's stronger' without checking its heavy contraindications/loading requirement, or omitting clopidogrel's 600 mg load."
     },
     {
       "id": "RQ-CVS-180",
@@ -2827,17 +2891,21 @@
         "E": "3 months"
       },
       "ans": "C",
-      "why_ar": "CCS: بعد ACS → DAPT سنة (ticagrelor أو prasugrel مفضلين). بعد كده ASA مدى الحياة. لو high bleeding risk → ممكن 1–3 شهور.",
+      "why_ar": "بعد ACS وتركيب دعامة DES (ومفيش خطر نزيف عالي)، توصية CCS هي DAPT لمدة 12 شهرًا (ASA مع ticagrelor أو prasugrel)، وبعدها ASA مدى الحياة.",
       "wrong": {
-        "A": "غلط؛ اللي مدى الحياة ASA بس.",
-        "B": "غلط؛ stable CAD elective PCI.",
-        "D": "غلط؛ ده لـ HBR.",
-        "E": "لمرضى خطر النزيف العالي بس."
+        "A": "Only ASA is typically lifelong; routine DAPT is not lifelong.\nالمتواصل مدى الحياة هو ASA لوحده.",
+        "B": "6 months applies to elective PCI in stable CAD, not recent NSTEMI/ACS.\n6 شهور لـ elective PCI مش ACS.",
+        "D": "1 month is reserved for very high bleeding-risk patients.\nشهر واحد لخطر النزيف العالي جدًا.",
+        "E": "3 months is used for high bleeding-risk patients, not standard non-HBR ACS.\n3 شهور لخطر النزيف العالي فقط."
       },
-      "trap_ar": "6 months = elective PCI في stable CAD مش ACS.",
+      "trap_ar": "اختيار 6 شهور (دي للدعامة المخططة في CAD المستقر، مش ACS!).",
       "source": "CCS Antiplatelet Guidelines · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For ACS treated with a drug-eluting stent in a patient NOT at high bleeding risk, CCS Antiplatelet guidelines recommend 12 months of DAPT (low-dose ASA + ticagrelor or prasugrel preferred), then lifelong ASA monotherapy.",
+      "rule_en": "CCS DAPT duration: ACS (non-HBR) = 12 mo | ACS (high bleeding risk) = 1–3 mo | Elective PCI stable CAD = 6 mo (1–3 mo if HBR).",
+      "rule_ar": "مدة DAPT (CCS): بعد ACS عادي = 12 شهر | مع خطر نزيف عالي = 1–3 شهور | دعامة مخططة (stable CAD) = 6 شهور.",
+      "trap_en": "Choosing 6 months (that's elective PCI for stable CAD, NOT ACS!) or 'lifelong' (only ASA is lifelong)."
     },
     {
       "id": "RQ-CVS-208",
@@ -2851,17 +2919,21 @@
         "E": "Perindopril (ACE inhibitor)"
       },
       "ans": "E",
-      "why_ar": "بعد الـ MI ومع السكر: الـ ACEI بيقلل الوفيات والأحداث ويحمي الكلى، فهو الإضافة الأساسية (ومعاه beta-blocker وstatin). الـ terazosin مش علاج ضغط مثبت يقلل الأحداث.",
+      "why_ar": "بعد NSTEMI ومع الضغط والسكري، الـ ACEi (perindopril) بيقلل الوفيات ويحمي القلب والكلى ويظبّط الضغط.",
       "wrong": {
-        "A": "غلط: hydralazine مش خط أول بعد الـ MI ولا في السكر.",
-        "B": "غلط: tamsulosin للبروستاتا، والمريض عنده terazosin أصلاً (تكرار alpha-blocker).",
-        "C": "غلط: clonidine مش خط أول ومش بيقلل الأحداث، وبيعمل rebound لو اتوقف.",
-        "D": "غلط: amlodipine بيخفض الضغط بس ما بيقللش الوفيات بعد الـ MI زي الـ ACEI."
+        "A": "Hydralazine is not first-line post-MI or in diabetes.\nمش خط أول بعد MI ولا مع السكري.",
+        "B": "Tamsulosin treats BPH and duplicates terazosin (no mortality benefit post-MI).\nتكرار لعلاج البروستاتا ومش بعد MI.",
+        "C": "Clonidine lacks CV mortality benefit and causes rebound hypertension.\nمبيقللش الوفيات وفيه rebound hypertension.",
+        "D": "Amlodipine lowers BP/angina but lacks post-MI mortality/remodelling benefit vs ACEi.\nمبيقللش الوفيات زي ACEi."
       },
-      "trap_ar": "اختيار دوا بيخفض الضغط بس من غير فايدة إثبات بعد الـ MI.",
+      "trap_ar": "اختيار amlodipine لمجرد خفض الضغط، أو tamsulosin مع وجود terazosin أصلًا.",
       "source": "CCS ACS guidance; Hypertension Canada; Diabetes Canada · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Post-NSTEMI with hypertension and type 2 diabetes, an ACE inhibitor (perindopril) lowers CV mortality, prevents LV remodelling, protects the kidneys, and controls BP — whereas terazosin is only for BPH/symptom relief.",
+      "rule_en": "Post-MI foundational meds: ASA + P2Y12 + high-intensity statin + ACEi (or ARB) + beta-blocker (± MRA if EF ≤ 40%).",
+      "rule_ar": "أدوية ما بعد الجلطة الأساسية: ASA وP2Y12 وستاتين عالي وACEi وبيتا بلوكر.",
+      "trap_en": "Picking amlodipine just for BP lowering or adding tamsulosin (duplicates terazosin for BPH!)."
     },
     {
       "id": "RQ-CVS-214",
@@ -2875,17 +2947,21 @@
         "E": "Niacin"
       },
       "ans": "D",
-      "why_ar": "كل مريض بعد الـ ACS ياخد statin عالي الشدة بغض النظر عن الـ LDL، والهدف LDL أقل من 1.8 (أو non-HDL أقل من 2.4)، ونضيف ezetimibe/PCSK9i لو ما وصلناش.",
+      "why_ar": "كل مريض بعد جلطة قلبية حادة (ACS) ياخد ستاتين عالي الشدة (atorvastatin 40–80 mg أو rosuvastatin 20–40 mg) فورًا بغض النظر عن رقم LDL الابتدائي.",
       "wrong": {
-        "A": "غلط: الجرعة القليلة أقل فايدة بعد الـ MI.",
-        "B": "غلط: الـ omega-3 لوحده مش بديل للـ statin بعد الـ MI.",
-        "C": "غلط: الـ fibrates مش أساس الوقاية بعد الـ MI.",
-        "E": "غلط: niacin ما قللش الأحداث في التجارب وبيعمل أعراض."
+        "A": "Low-dose statin is inadequate for secondary prevention post-MI.\nالجرعة القليلة غير كافية بعد الجلطة.",
+        "B": "Omega-3 does not replace high-intensity statin therapy post-MI.\nمش بديل للستاتين.",
+        "C": "Fibrates are not routine secondary prevention post-MI.\nمش أساس الوقاية بعد MI.",
+        "E": "Niacin lacks CV outcome benefit and adds side effects.\nمالوش فايدة قلبية مثبتة."
       },
-      "trap_ar": "اختيار جرعة قليلة \"علشان الأعراض\".",
+      "trap_ar": "اختيار جرعة قليلة بحجة تجنب الأعراض الجانبية.",
       "source": "CCS Dyslipidemia Guidelines 2021 · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "ALL post-MI/ACS patients should receive a high-intensity statin (atorvastatin 40–80 mg or rosuvastatin 20–40 mg) immediately regardless of baseline LDL (CCS 2021 threshold ≥ 1.8 mmol/L).",
+      "rule_en": "Post-MI lipid rule: high-intensity statin (atorvastatin 40–80 or rosuvastatin 20–40 mg) for ALL; intensify with ezetimibe/PCSK9i if LDL ≥ 1.8 mmol/L.",
+      "rule_ar": "بعد MI: ستاتين عالي الشدة للجميع (atorvastatin 40–80 أو rosuvastatin 20–40 mg)، ونضيف ezetimibe/PCSK9i لو LDL ≥ 1.8.",
+      "trap_en": "Picking low-dose atorvastatin 'to avoid side effects' — high-intensity statin is proven mortality protection post-MI."
     },
     {
       "id": "RQ-CVS-228",
@@ -2899,17 +2975,21 @@
         "E": "Myoglobin"
       },
       "ans": "A",
-      "why_ar": "علامات تلف عضلة القلب: troponin (الأهم)، CK-MB، myoglobin (قديم وأقل تخصص). الكرياتينين لوظيفة الكلى (مهم لجرعات الأدوية والصبغة).",
+      "why_ar": "الكرياتينين بيقيس وظيفة الكلى، ومش علامة لتلف عضلة القلب (بعكس troponin وCK-MB وmyoglobin).",
       "wrong": {
-        "B": "مش ده: troponin أهم وأدق علامة لتلف القلب.",
-        "C": "مش ده: CK-MB علامة لتلف القلب (أقدم من troponin).",
-        "D": "مش ده: hs-troponin المستخدم دلوقتي في كندا.",
-        "E": "مش ده: myoglobin علامة مبكرة بس مش متخصصة."
+        "B": "Troponin I/T IS the gold-standard cardiac injury biomarker.\nأهم وأدق علامة لتلف القلب.",
+        "C": "CK-MB IS a cardiac injury marker (useful historically for reinfarction).\nعلامة تلف قلب قديمة.",
+        "D": "High-sensitivity troponin IS the modern Canadian standard for ACS.\nالمعيار الحديث في كندا.",
+        "E": "Myoglobin IS an early (though non-specific) marker of myocardial injury.\nعلامة مبكرة لكن غير متخصصة."
       },
-      "trap_ar": "CK (عام) vs creatinine.",
+      "trap_ar": "الخلط بين CK-MB وcreatinine.",
       "source": "CCS ACS guideline · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Serum creatinine evaluates renal function (for contrast safety and renally cleared drug dosing) — it is NOT a cardiac biomarker of myocardial injury.",
+      "rule_en": "Myocardial injury markers: hs-troponin / troponin I & T (gold standard!), CK-MB, myoglobin (legacy, non-specific). Creatinine = kidney function.",
+      "rule_ar": "علامات تلف القلب: troponin (الأدق)، CK-MB، وmyoglobin. الكرياتينين للكلى فقط.",
+      "trap_en": "Confusing 'CK-MB' (cardiac muscle enzyme) with 'creatinine' (renal clearance waste product)."
     },
     {
       "id": "RQ-CVS-229",
@@ -2923,17 +3003,21 @@
         "E": "Clopidogrel alone"
       },
       "ans": "C",
-      "why_ar": "ASA مضغ فوراً (لو مفيش حساسية). بعده P2Y12 (ticagrelor/prasugrel/clopidogrel) حسب الخطة. ticlopidine مش مستخدم (سمية الدم).",
+      "why_ar": "عند الاشتباه في ACS (بدون حساسية)، أول دواء فورًا هو ASA 160–325 mg مضغ (غير مغلّف) لسرعة الامتصاص وتثبيط الصفائح.",
       "wrong": {
-        "A": "غلط: ticlopidine قديم وبيعمل neutropenia وTTP.",
-        "B": "غلط: warfarin مش علاج ACS الحاد.",
-        "D": "غلط: الـ patch للوقاية مش للحاد؛ NTG تحت اللسان للألم.",
-        "E": "غلط: clopidogrel بيتضاف لـ ASA مش بديل أول."
+        "A": "Ticlopidine is obsolete due to severe neutropenia and TTP.\nticlopidine قديم وخطر على الدم.",
+        "B": "Warfarin has no role as initial emergency therapy in suspected ACS.\nمش علاج ACS الحاد.",
+        "D": "Transdermal NTG patches have slow onset and are for chronic prophylaxis, not acute ACS.\nاللصقة للوقاية مش للحالة الحادة.",
+        "E": "Clopidogrel is added to ASA (or used if ASA-allergic), not preferred ahead of ASA.\nبيتضاف لـ ASA مش بديل أول."
       },
-      "trap_ar": "اختيار P2Y12 أولاً.",
+      "trap_ar": "اختيار clopidogrel لوحده أو لصقة النترات (للوقاية مش للطوارئ!).",
       "source": "CCS ACS/antiplatelet guideline · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For suspected ACS (absent true allergy), chewed non-enteric-coated ASA 160–325 mg is the immediate first-line antiplatelet to inhibit platelets within minutes.",
+      "rule_en": "Immediate ACS drug: CHEWED non-EC ASA 160–325 mg (faster absorption than swallowed/EC!). Then add P2Y12 inhibitor (ticagrelor/prasugrel/clopidogrel).",
+      "rule_ar": "أول دواء في ACS: أسبرين 160–325 mg مضغ غير مغلّف (أسرع امتصاصًا)، وبعده P2Y12.",
+      "trap_en": "Picking clopidogrel alone or a nitroglycerin patch (patches are for prevention, NOT acute ACS!)."
     },
     {
       "id": "RQ-CVS-236",
@@ -2947,17 +3031,21 @@
         "E": "Beta-blocker"
       },
       "ans": "A",
-      "why_ar": "بعد MI: ASA، P2Y12، statin عالي، ACEi، beta-blocker (وMRA لو EF واطي). diltiazem/verapamil بيزودوا الوفاة لو فيه HF/LV dysfunction.",
+      "why_ar": "حاصرات الكالسيوم non-DHP (زي diltiazem وverapamil) بتضعف انقباض القلب وبتزود الوفيات لو فيه ضعف في البطين الأيسر بعد الجلطة.",
       "wrong": {
-        "B": "مش ده: ACEi خصوصاً مع EF واطي أو سكر.",
-        "C": "مش ده: statin عالي الشدة لكل مرضى ACS.",
-        "D": "مش ده: ASA أساس الوقاية الثانوية مدى الحياة.",
-        "E": "مش ده: beta-blocker مهم بعد MI."
+        "B": "ACE inhibitors reduce remodelling and mortality post-MI.\nACEi يقلل الوفيات ويحمي البطين.",
+        "C": "High-intensity statins are mandatory post-MI for all patients.\nستاتين عالي الشدة أساسي بعد MI.",
+        "D": "Low-dose ASA is lifelong foundational secondary prevention.\nASA أساسي مدى الحياة.",
+        "E": "Beta-blockers reduce mortality and recurrent ischemia post-MI.\nبيتا بلوكر يقلل الوفيات بعد MI."
       },
-      "trap_ar": "افتكار إن كل خافضات الضغط مفيدة بعد MI.",
+      "trap_ar": "تفويت كلمة NOT أو افتراض إن كل خافضات الضغط مفيدة بعد الجلطة.",
       "source": "CCS ACS guideline · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Non-DHP CCBs (diltiazem and verapamil) have negative inotropic effects and worsen heart failure/mortality in post-MI patients with reduced LV function — avoid them for routine post-MI prevention.",
+      "rule_en": "Post-MI secondary prevention = ASA, P2Y12, high-intensity statin, ACEi/ARB, beta-blocker. AVOID diltiazem/verapamil in HFrEF / LV dysfunction!",
+      "rule_ar": "ممنوع diltiazem وverapamil بعد جلطة قلبية فيها ضعف بطين أيسر أو HFrEF.",
+      "trap_en": "Assuming every antihypertensive is beneficial post-MI or missing the word NOT."
     },
     {
       "id": "RQ-CVS-256",
@@ -2971,17 +3059,21 @@
         "E": "Sildenafil + trimethoprim-sulfamethoxazole"
       },
       "ans": "C",
-      "why_ar": "omeprazole/esomeprazole بيثبطوا CYP2C19 → يقللوا تحويل clopidogrel لشكله النشط. لو محتاج PPI: pantoprazole أفضل (Health Canada advisory).",
+      "why_ar": "omeprazole (وesomeprazole) بيثبط CYP2C19 فيمنع تحويل clopidogrel لشكله الفعّال — توصية Health Canada استخدام pantoprazole بدلًا منه.",
       "wrong": {
-        "A": "غلط: الكالسيوم بيتداخل مع quinolones وtetracyclines مش metronidazole.",
-        "B": "غلط: acetaminophen مالوش تداخل مهم مع clopidogrel.",
-        "D": "غلط: omeprazole مش بيأثر بشكل مهم على sildenafil.",
-        "E": "غلط: مفيش تداخل مهم إكلينيكياً بين sildenafil وTMP-SMX."
+        "A": "Calcium chelates fluoroquinolones and tetracyclines — not metronidazole.\nالكالسيوم بيتداخل مع FQ وtetracycline مش metronidazole.",
+        "B": "Acetaminophen has no clinically meaningful interaction with clopidogrel.\nمفيش تفاعل مهم.",
+        "D": "Omeprazole does not significantly interact with sildenafil.\nمفيش تفاعل مهم.",
+        "E": "TMP-SMX does not significantly interact with sildenafil.\nمفيش تفاعل مهم."
       },
-      "trap_ar": "افتكار إن كل الـ PPIs زي بعض مع clopidogrel.",
+      "trap_ar": "افتراض إن كل الـ PPIs زي بعض مع clopidogrel.",
       "source": "Health Canada clopidogrel/PPI advisory · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Omeprazole (and esomeprazole) inhibits CYP2C19, blocking conversion of the prodrug clopidogrel to its active antiplatelet metabolite — Health Canada advises avoiding this pairing and using pantoprazole instead.",
+      "rule_en": "Clopidogrel (CYP2C19 prodrug!) + PPI: AVOID omeprazole & esomeprazole; PREFER pantoprazole (minimal CYP2C19 inhibition).",
+      "rule_ar": "clopidogrel مع PPI: تجنّب omeprazole وesomeprazole، وفضّل pantoprazole.",
+      "trap_en": "Assuming all PPIs are identical with clopidogrel or mixing up calcium chelation (FQs/tetracyclines, not metronidazole)."
     },
     {
       "id": "RQ-CVS-263",
@@ -2995,17 +3087,21 @@
         "E": "Bupropion is contraindicated in coronary disease"
       },
       "ans": "A",
-      "why_ar": "CAN-ADAPTT وCCS: الإقلاع أهم حاجة بعد MI. bupropion وvarenicline آمنين في CVD. NRT آمن في CVD المستقر، وبعد حدث حاد مباشرة يتستخدم بإشراف طبي. التدخين نفسه أخطر بكتير من النيكوتين الطبي.",
+      "why_ar": "حسب إرشادات كندا (CAN-ADAPTT وCCS): bupropion وvarenicline آمنين بعد MI، وNRT آمن في CVD المستقر (وبإشراف طبي بدري بعد الجلطة الحادة). التدخين أخطر بكتير من النيكوتين الطبي.",
       "wrong": {
-        "B": "غلط: الأدوية التلاتة ليها دليل أمان في أمراض القلب.",
-        "C": "غلط: السجاير الإلكترونية مش first line ومفيش دليل كافي.",
-        "D": "غلط: NRT مش ممنوع سنة؛ هو أأمن بكتير من الاستمرار في التدخين.",
-        "E": "غلط: bupropion مش ممنوع في أمراض القلب؛ ممنوع في التشنجات واضطرابات الأكل."
+        "B": "All three first-line cessation therapies have established cardiovascular safety.\nالأدوية التلاتة ليها دليل أمان قلبي.",
+        "C": "E-cigarettes are NOT first-line therapy for smoking cessation.\nالسجائر الإلكترونية مش خط أول.",
+        "D": "NRT is NOT absolutely contraindicated for 1 year post-MI; continued smoking is far riskier.\nمش ممنوع سنة كاملة.",
+        "E": "Bupropion is contraindicated in seizure/eating disorders — NOT coronary disease.\nموانعه التشنجات مش أمراض القلب."
       },
-      "trap_ar": "افتراض إن النيكوتين في NRT خطر على القلب زي التدخين.",
+      "trap_ar": "الظن إن NRT ممنوع سنة كاملة أو الخلط بين موانع bupropion وأمراض القلب.",
       "source": "CAN-ADAPTT; CCS · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Canadian smoking-cessation guidance (CAN-ADAPTT/CCS), bupropion and varenicline are safe after MI, and NRT is safe in stable CVD (use with medical guidance early post-acute MI). Continued smoking is far more hazardous than medicinal nicotine.",
+      "rule_en": "Post-MI smoking cessation: ALL 3 first-line options (NRT, varenicline, bupropion) are usable and vastly safer than smoking (bupropion CI = seizures/eating disorders, NOT CAD!).",
+      "rule_ar": "الإقلاع بعد الجلطة: التلات خيارات (NRT وvarenicline وbupropion) أأمن بكتير من التدخين (موانع bupropion هي التشنجات واضطرابات الأكل، مش القلب!).",
+      "trap_en": "Fearing NRT is strictly contraindicated for 1 year post-MI or confusing bupropion's seizure CI with CAD."
     },
     {
       "id": "RQ-CVS-314",
@@ -3019,17 +3115,21 @@
         "E": "To reduce angina frequency"
       },
       "ans": "C",
-      "why_ar": "الـ ACEi بعد الـ MI (خصوصاً anterior أو EF منخفض أو HF أو سكر) بيمنع الـ remodelling وضعف البطين ويقلل الوفيات، حتى لو الضغط طبيعي.",
+      "why_ar": "حتى لو الضغط طبيعي، بدء ACEi خلال 24 ساعة بعد جلطة القلب الأمامية بيمنع تدهور وتغيّر شكل البطين الأيسر (remodelling) ويقلل الوفيات.",
       "wrong": {
-        "A": "منع انسداد الـ stent دور الـ DAPT، مش الـ ACEi.",
-        "B": "الضغط طبيعي، فالهدف مش خفض الضغط.",
-        "D": "مفيش دليل على مشكلة كلى في الحالة.",
-        "E": "الـ ACEi مش علاج للذبحة؛ الـ BB والنترات للذبحة."
+        "A": "Preventing stent re-occlusion/thrombosis is the role of DAPT, not ACEi.\nده دور DAPT مش ACEi.",
+        "B": "His BP is explicitly normal; lowering BP further is not the goal.\nضغطه طبيعي أصلًا.",
+        "D": "No renal dysfunction is described in the vignette.\nمفيش مشكلة كلى في الحالة.",
+        "E": "ACE inhibitors are not direct antianginal agents (BBs/nitrates/CCBs treat angina).\nمش علاج للذبحة."
       },
-      "trap_ar": "\"to lower BP\"؛ بعد MI = remodelling/LV function.",
+      "trap_ar": "اختيار خفض الضغط مع إن السؤال موضّح إن ضغطه طبيعي!",
       "source": "Post-MI therapy · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Even when BP is normal, initiating an ACE inhibitor within 24 hours after an acute anterior MI prevents maladaptive left ventricular remodelling/dysfunction and reduces mortality.",
+      "rule_en": "Post-MI ACEi rationale (esp. anterior MI, EF ≤ 40%, HF, DM): prevents LV remodelling & lowers mortality — independent of baseline hypertension.",
+      "rule_ar": "دور ACEi بعد MI (خصوصًا الأمامي أو EF منخفض): منع remodelling وخفض الوفيات، حتى لو الضغط طبيعي.",
+      "trap_en": "Choosing 'to lower blood pressure' even though the stem explicitly tells you his BP is normal."
     },
     {
       "id": "RQ-CVS-002",
