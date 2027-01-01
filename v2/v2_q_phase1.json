@@ -5069,17 +5069,21 @@
         "E": "DOAC"
       },
       "ans": "B",
-      "why_ar": "CHADS2 = 0 (الـMI مش في CHADS2). CCS: <65 مع مفيش CHADS2 مع فيه CAD → ASA. لو ≥65 أو أي CHADS2 → OAC (DOAC مفضل).",
+      "why_ar": "المريض ده عمره 55 سنة وعنده رجفان أذيني مع جلطة قلبية سابقة فقط (لا ضغط ولا سكري ولا فشل قلب ولا سكتة). نقاط CHADS2 تساوي صفر (الجلطة القلبية مش في CHADS2)، وعشان كده حسب قاعدة CCS CHADS-65 بنختار ASA لوحده بسبب وجود مرض بالشرايين التاجية.",
       "wrong": {
-        "A": "عنده CAD فلازم ASA.",
-        "C": "DAPT مدى الحياة نزيف عالي ومش مُوصى بيه لـ MI قديم مستقر.",
-        "D": "CHADS-65 = صفر وسنه أقل من 65، ومعاه مرض شرايين فقط → ASA، مش مضاد تجلط.",
-        "E": "مش محتاج مضاد تجلط بالفم؛ مفيش عامل خطر CHADS2 وسنه أقل من 65."
+        "A": "With established coronary artery disease (prior MI), ASA alone is recommended rather than no therapy.\nلأنه عنده مرض شرايين تاجية، التوصية هي ASA لوحده مش بدون علاج.",
+        "C": "Lifelong dual antiplatelet therapy is not indicated for chronic stable AF/CAD.\nمش موصى بعلاج مزدوج للصفائح مدى الحياة.",
+        "D": "Oral anticoagulation is not indicated with CHADS2 0 and age under 65.\nمضاد التجلط غير مطلوب طالما السن أقل من 65 وCHADS2 صفر.",
+        "E": "A DOAC is reserved for CHADS-65 positive patients.\nDOAC بيتعطى فقط لو CHADS-65 موجب."
       },
-      "trap_ar": "تحسب MI ضمن CHADS2.",
+      "trap_ar": "حساب نقطة للجلطة القلبية بالغلط (ده في CHA2DS2-VASc مش CHADS2) مما يؤدي لاختيار مضاد تجلط بدون داعي.",
       "source": "CCS AF guideline 2020",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "This 55-year-old has atrial fibrillation and prior MI only (no HTN, HF, diabetes, or stroke). His CHADS2 score is 0 (MI is NOT in CHADS2) and age is under 65, so per the CCS CHADS-65 algorithm, ASA alone is recommended because of established coronary disease.",
+      "rule_en": "CCS CHADS-65 algorithm for AF: (1) If age is 65 or older, OR any CHADS2 factor is present (CHF, HTN, DM, prior stroke/TIA), give an oral anticoagulant (DOAC preferred). (2) If age is under 65 with NO CHADS2 factor AND established CAD/arterial disease, give ASA alone. (3) If age is under 65 with NO CHADS2 and NO arterial disease, give NO antithrombotic therapy.",
+      "rule_ar": "قاعدة CCS CHADS-65 في الرجفان الأذيني: (1) لو السن 65 أو أكتر أو عنده أي عامل CHADS2 (فشل قلب، ضغط، سكري، سكتة/TIA) نعطيه مضاد تجلط فموي ويفضل DOAC. (2) لو أقل من 65 وبدون CHADS2 لكن عنده مرض شرايين تاجية نعطيه ASA فقط. (3) لو أقل من 65 وبدون أي عامل وبدون مرض شرايين لا يحتاج علاج.",
+      "trap_en": "Adding a point for prior MI by mixing up CHADS2 with CHA2DS2-VASc, leading to unnecessary oral anticoagulation."
     },
     {
       "id": "RQ-CVS-008",
@@ -5093,17 +5097,21 @@
         "E": "Dabigatran"
       },
       "ans": "E",
-      "why_ar": "dabigatran ممنوع CrCl <30 (كلوي 80%). warfarin مناسب.",
+      "why_ar": "دواء dabigatran بيخرج 80% عن طريق الكلى بدون تغيير، عشان كده ممنوع في كندا لو تصفية الكلى CrCl أقل من 30 (هنا 29). البدائل المتاحة بتكون warfarin أو DOAC تاني بجرعة معدّلة حسب الكلى.",
       "wrong": {
-        "A": "rivaroxaban 15 mg مسموح مع CrCl 15–49.",
-        "B": "مسموح بجرعة 30 mg في CrCl 15–50؛ مش هو اللي يتجنب.",
-        "C": "warfarin مش بيعتمد على الكلى فمناسب.",
-        "D": "apixaban أقل اعتماد على الكلى وينفع بحذر."
+        "A": "Rivaroxaban 15 mg daily with food is an accepted renal dose down to CrCl 15 to 49 mL/min.\nrivaroxaban 15 mg مع الأكل مسموح لـ CrCl 15 إلى 49.",
+        "B": "Edoxaban 30 mg daily is acceptable for CrCl 15 to 50 mL/min.\nedoxaban 30 mg مسموح لـ CrCl 15 إلى 50.",
+        "C": "Warfarin is safe and unaffected by renal clearance down to severe CKD/dialysis.\nwarfarin مناسب وآمن مع ضعف الكلى.",
+        "D": "Apixaban has minimal renal elimination and may be used cautiously down to CrCl 15 mL/min.\napixaban الأقل اعتمادًا على الكلى وممكن بحذر."
       },
-      "trap_ar": "كل DOACs ممنوعة.",
+      "trap_ar": "عدم الانتباه إن CrCl 29 تحت حد المنع الكندي لـ dabigatran (وهو 30).",
       "source": "Dabigatran monograph; CCS AF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dabigatran is 80% renally cleared unchanged and is contraindicated in Canada when CrCl is below 30 mL/min (here CrCl is 29 mL/min). Warfarin and appropriately adjusted alternatives may be used instead.",
+      "rule_en": "Canadian DOAC renal cutoffs for AF: (1) Dabigatran is contraindicated if CrCl is under 30 mL/min. (2) Edoxaban is not recommended if CrCl is under 15 or above 95 mL/min. (3) Rivaroxaban 15 mg can be used down to CrCl 15 mL/min with caution. (4) Apixaban can be used with caution down to CrCl 15 mL/min (dose reduction criteria apply).",
+      "rule_ar": "حدود الكلى لـ DOACs في كندا: (1) dabigatran ممنوع تحت CrCl 30. (2) edoxaban لا ينصح به تحت 15 أو فوق 95. (3) rivaroxaban بجرعة 15 mg يمكن استخدامه حتى CrCl 15 بحذر. (4) apixaban ممكن بحذر حتى 15 مع مراجعة شروط تقليل الجرعة.",
+      "trap_en": "Missing that CrCl 29 is just below the strict Canadian dabigatran cutoff of 30 mL/min."
     },
     {
       "id": "RQ-CVS-018",
@@ -5117,17 +5125,21 @@
         "E": "1 day before"
       },
       "ans": "A",
-      "why_ar": "3 قبل + 4 بعد (أو TEE).",
+      "why_ar": "قبل عمل صدمة قلب كهربائية اختيارية للرجفان الأذيني اللي استمر أكتر من 48 ساعة، لازم المريض ياخد مضاد تجلط مظبوط لمدة 3 أسابيع على الأقل قبلها و4 أسابيع على الأقل بعدها (إلا لو عملنا TEE واستبعدنا الجلطة).",
       "wrong": {
-        "B": "خطر سكتة من الجلطة اللي في الأذين.",
-        "C": "لكل المرضى بغض النظر عن CHADS2 قبل وبعد الـ cardioversion.",
-        "D": "لازم 3 أسابيع قبل كمان، علشان الجلطة اللي ممكن تكون في الأذين.",
-        "E": "قليل؛ لازم 3 أسابيع قبل و4 بعد."
+        "B": "Without anticoagulation, cardioversion risks dislodging a left-atrial clot and causing stroke.\nبدون مضاد تجلط فيه خطر سكتة دماغية عالٍ.",
+        "C": "Peri-cardioversion anticoagulation is required for AF > 48 h regardless of CHADS2 score.\nمطلوبة بغض النظر عن نقاط CHADS2.",
+        "D": "Anticoagulation is needed both BEFORE and AFTER cardioversion to prevent clot formation/embolism.\nلازم قبلها وبعدها مش بعدها فقط.",
+        "E": "1 day before does not allow existing atrial thrombi to resolve safely.\nيوم واحد قبلها غير كافٍ إطلاقًا."
       },
-      "trap_ar": "CHADS2.",
+      "trap_ar": "عكس الـ 3 والـ 4 أسابيع، أو ظن إن CHADS2 قليل يلغي الحاجة لمضاد التجلط حول الصدمة الكهربائية.",
       "source": "CCS AF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Before elective cardioversion of atrial fibrillation lasting longer than 48 hours (or unknown duration), patients need therapeutic anticoagulation for at least 3 weeks BEFORE and at least 4 weeks AFTER cardioversion (unless TEE rules out thrombus beforehand).",
+      "rule_en": "Elective cardioversion rule (AF > 48 h or unknown): memorize '3 weeks before, 4 weeks after'. After 4 weeks, continue long-term anticoagulation based on CHADS-65 risk score regardless of rhythm success.",
+      "rule_ar": "قاعدة الصدمة الكهربائية الاختيارية (AF أكتر من 48 ساعة): احفظها '3 قبل و4 بعد'. وبعد الـ 4 أسابيع قرار الاستمرار يعتمد على CHADS-65.",
+      "trap_en": "Swapping 3 and 4 weeks, or assuming low CHADS2 waives peri-cardioversion anticoagulation."
     },
     {
       "id": "RQ-CVS-027",
@@ -5141,17 +5153,21 @@
         "E": "Rivaroxaban"
       },
       "ans": "D",
-      "why_ar": "فتح كبسول dabigatran يزود الامتصاص 75%.",
+      "why_ar": "كبسولات dabigatran ممنوع تمامًا تتفتح أو تتكسر أو تتاخد في أنبوب تغذية، لأن فتحها بيزوّد الامتصاص بحوالي 75% وده بيؤدي إلى خطر نزيف خطير.",
       "wrong": {
-        "A": "ينفع يتفتح/يتسحق ويدّى في الأنبوب.",
-        "B": "ينفع يتفتح/يتسحق ويدّى في الأنبوب.",
-        "C": "ينفع يتفتح/يتسحق ويدّى في الأنبوب.",
-        "E": "ينفع يتفتح/يتسحق ويدّى في الأنبوب."
+        "A": "Edoxaban tablets can be crushed and mixed in water or applesauce per monograph.\nedoxaban يمكن طحنه عند الحاجة.",
+        "B": "Apixaban tablets can be crushed and suspended in water/D5W for NG tube dosing.\napixaban يمكن طحنه لـ NG tube.",
+        "C": "Warfarin tablets may be crushed for feeding-tube administration (monitor INR closely).\nwarfarin يمكن طحنه مع متابعة INR.",
+        "E": "Rivaroxaban tablets may be crushed and mixed with water/applesauce for NG administration.\nrivaroxaban يمكن طحنه لـ NG tube."
       },
-      "trap_ar": "كل DOACs.",
+      "trap_ar": "افتراض إن كل الـ DOACs ينفع تتفتح وتتعطى في الأنبوب.",
       "source": "Dabigatran",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dabigatran capsules must NEVER be opened, crushed, or given via a feeding tube because removing the capsule shell increases oral bioavailability by roughly 75%, causing a major bleeding risk.",
+      "rule_en": "Do-NOT-open/crush oral anticoagulant rule: dabigatran capsules MUST be swallowed whole. Apixaban, rivaroxaban, edoxaban, and warfarin may be crushed/administered via feeding tubes when needed per monograph instructions.",
+      "rule_ar": "ممنوع فتح أو طحن كبسولات dabigatran نهائيًا. بينما apixaban وrivaroxaban وedoxaban وwarfarin ممكن تتطحن وتتعطى بأنبوب تغذية حسب النشرة.",
+      "trap_en": "Assuming all oral DOACs can be crushed equally for feeding tubes."
     },
     {
       "id": "RQ-CVS-028",
@@ -5165,17 +5181,21 @@
         "E": "Refrigerate"
       },
       "ans": "C",
-      "why_ar": "رطوبة بتبوظه.",
+      "why_ar": "كبسولات dabigatran حساسة جدًا للرطوبة، عشان كده لازم تفضل في العبوة الأصلية وتُستخدم خلال 4 شهور من فتحها، وتُبلع كاملة بدون فتح، ومع مية وأكل لو عملت حرقان.",
       "wrong": {
-        "A": "فتح الكبسولة بيزود الامتصاص والنزيف.",
-        "B": "الرطوبة بتبوظه؛ في العبوة الأصلية.",
-        "D": "مالوش علاقة؛ dabigatran مش CYP3A4.",
-        "E": "بيتخزن في درجة الغرفة في العبوة الأصلية (الرطوبة بتبوّظه)."
+        "A": "Never crush or open dabigatran (raises absorption by ~75% and causes bleeding).\nممنوع الطحن أو الفتح تمامًا.",
+        "B": "Never transfer dabigatran to a pill organizer because moisture degrades the product.\nممنوع منظم الأدوية بسبب الرطوبة.",
+        "D": "Grapefruit is not the key interaction concern for dabigatran (it is a P-gp substrate, not CYP3A4).\nالجريب فروت مش المشكلة الأساسية مع dabigatran.",
+        "E": "Store at room temperature, NOT in the refrigerator.\nتُحفظ في حرارة الغرفة مش الثلاجة."
       },
-      "trap_ar": "pill organizer.",
+      "trap_ar": "وضع dabigatran في منظم الأدوية الأسبوعي؛ الرطوبة بتبوّظ الكبسولات.",
       "source": "Dabigatran",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dabigatran capsules are moisture-sensitive and must stay in the ORIGINAL manufacturer bottle/blister (discard 4 months after opening the bottle), be swallowed whole without opening, and be taken with water (plus food if dyspepsia occurs).",
+      "rule_en": "Dabigatran counseling trio: (1) Swallow whole — never open or crush. (2) Keep in original bottle/blister — NO weekly pillboxes or dosettes — and discard 4 months after opening the bottle. (3) Take with food if dyspepsia occurs.",
+      "rule_ar": "تعليمات dabigatran التلاتة: (1) تُبلع كاملة بدون فتح. (2) تفضل في العبوة الأصلية (ممنوع علبة الدواء الأسبوعية) وتُرمى بعد 4 شهور من الفتح. (3) لو سببت حرقان خدها مع الأكل.",
+      "trap_en": "Putting dabigatran into a weekly pill organizer — humidity degrades the pellets and reduces efficacy."
     },
     {
       "id": "RQ-CVS-030",
@@ -5189,17 +5209,21 @@
         "E": "Dyspepsia"
       },
       "ans": "E",
-      "why_ar": "tartaric acid → dyspepsia.",
+      "why_ar": "عسر الهضم وحرقة المعدة (dyspepsia) عرض جانبي شهير جدًا مع dabigatran لأن الكبسولة فيها نواة tartaric acid عشان تزود الامتصاص.",
       "wrong": {
-        "A": "تضخم اللثة أثر CCB/phenytoin.",
-        "B": "مش من آثار dabigatran.",
-        "C": "الكحة أثر ACEi.",
-        "D": "مش من آثار dabigatran."
+        "A": "Gingival hyperplasia is classic for DHP-CCBs, phenytoin, and cyclosporine.\nأثر CCB وphenytoin.",
+        "B": "Hair loss is not a hallmark adverse effect of dabigatran.\nمش عرض مميز لـ dabigatran.",
+        "C": "Dry cough is classic for ACE inhibitors.\nأثر ACEi.",
+        "D": "Hyperkalemia is classic for ACEi, ARB, ARNI, and MRAs.\nأثر أدوية RAAS مش dabigatran."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "الخلط بين آثار dabigatran الهضمية وآثار أدوية القلب التانية.",
       "source": "Dabigatran",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dyspepsia (heartburn, epigastric pain, gastritis-like upset) is a classic, common adverse effect of dabigatran because its capsule pellets contain a tartaric acid core to enhance absorption.",
+      "rule_en": "If dabigatran causes dyspepsia: (1) Advise taking with a meal and a full glass of water. (2) Consider a PPI if persistent. (3) Consider switching to apixaban/rivaroxaban/edoxaban if intolerable.",
+      "rule_ar": "لو dabigatran عمل عسر هضم: (1) يُؤخذ مع الأكل وكوب مية كامل. (2) لو مستمر نناقش PPI. (3) لو غير محتمل نحوّل إلى DOAC تاني.",
+      "trap_en": "Confusing dyspepsia with cough (ACEi) or gingival hyperplasia (CCB/phenytoin)."
     },
     {
       "id": "RQ-CVS-040",
@@ -5213,17 +5237,21 @@
         "E": "When INR >3"
       },
       "ans": "B",
-      "why_ar": "monograph.",
+      "why_ar": "عند التحويل من warfarin إلى DOAC، بنوقف warfarin الأول ونتابع INR: نبدأ rivaroxaban لما INR ينزل إلى 2.5 أو أقل، ونبدأ apixaban أو dabigatran لما INR ينزل تحت 2.0.",
       "wrong": {
-        "A": "ده للتحويل من LMWH لوارفارين.",
-        "C": "فجوة طويلة = خطر جلطة.",
-        "D": "INR لسه عالي فيبقى في تداخل = نزيف.",
-        "E": "INR عالي = خطر نزيف."
+        "A": "5-day overlap is used when bridging TO warfarin (slow onset), not when stopping warfarin.\nالتداخل 5 أيام عند التحويل إلى warfarin مش منه.",
+        "C": "Waiting 7 days off warfarin without checking INR risks stroke or unnecessary delay.\n7 أيام عشوائيًا بدون فحص INR غلط.",
+        "D": "Starting immediately while INR is therapeutic or high markedly increases bleeding risk.\nالبدء الفوري مع INR عالي يسبب نزيف.",
+        "E": "An INR above 3.0 is supratherapeutic and contraindicates starting a DOAC.\nINR فوق 3 خطر نزيف شديد."
       },
-      "trap_ar": "overlap.",
+      "trap_ar": "تداخل 5 أيام بين الاتنين (القاعدة دي بالعكس فقط: من DOAC إلى warfarin!).",
       "source": "Rivaroxaban",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When switching from warfarin to a DOAC, stop warfarin and check INR before starting: start rivaroxaban when INR is 2.5 or below (for AF; 3.0 or below in VTE per Health Canada PM differs, check specific indication — 2.5 or below for rivaroxaban AF), and start apixaban or dabigatran when INR is below 2.0.",
+      "rule_en": "Warfarin-to-DOAC transition (AF): (1) Stop warfarin — NEVER overlap routinely for 5 days. (2) Check INR regularly. (3) Start dabigatran or apixaban when INR < 2.0; start rivaroxaban when INR ≤ 2.5 (or ≤ 3.0 for VTE); start edoxaban when INR ≤ 2.5.",
+      "rule_ar": "التحويل من warfarin إلى DOAC في AF: (1) أوقف warfarin بدون تداخل 5 أيام. (2) تابع INR. (3) ابدأ dabigatran أو apixaban لما INR أقل من 2.0، وrivaroxaban أو edoxaban لما INR 2.5 أو أقل.",
+      "trap_en": "Overlapping warfarin and a DOAC for 5 days (that bridging rule applies only in REVERSE: DOAC to warfarin!)."
     },
     {
       "id": "RQ-CVS-056",
@@ -5237,17 +5265,21 @@
         "E": "Amiodarone first"
       },
       "ans": "D",
-      "why_ar": "BB/diltiazem/verapamil.",
+      "why_ar": "للسيطرة على سرعة النبض (rate control) في الرجفان الأذيني بدون فشل قلب، الخط الأول هو بيتا بلوكر أو حاصر كالسيوم non-DHP (diltiazem أو verapamil).",
       "wrong": {
-        "A": "rhythm control ومش أول خط.",
-        "B": "DHP-CCB مش بيبطّئ النبض.",
-        "C": "ضعيف لوحده ومش بيتحكم في النبض وقت المجهود.",
-        "E": "ده rhythm control وآثاره كتير."
+        "A": "Dronedarone is a rhythm-control drug, not first-line rate control.\ndronedarone للتحكم في النظم مش خط أول للنبض.",
+        "B": "Amlodipine does NOT slow AV node conduction and cannot control AF rate.\namlodipine مش بيبطّأ توصيل AV node.",
+        "C": "Digoxin alone is poorly effective during exertion and reserved for sedentary or HF adjunct use.\ndigoxin لوحده ضعيف مع المجهود.",
+        "E": "Amiodarone is reserved as last-line rate control due to systemic toxicities.\namiodarone آخر اختيار بسبب آثاره الجانبية."
       },
-      "trap_ar": "digoxin.",
+      "trap_ar": "اختيار amlodipine (مش بيبطّأ النبض) أو amiodarone كخط أول.",
       "source": "CCS AF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For AF rate control in a patient WITHOUT heart failure, first-line therapy is a beta-blocker (e.g., metoprolol, bisoprolol) OR a non-dihydropyridine CCB (diltiazem or verapamil).",
+      "rule_en": "AF rate-control choices (CCS AF): (1) No HF (preserved EF): beta-blocker OR diltiazem/verapamil. (2) With HFrEF: beta-blocker (and/or digoxin) — AVOID diltiazem/verapamil!",
+      "rule_ar": "أدوية تهدئة نبض AF: (1) بدون فشل قلب: بيتا بلوكر أو diltiazem أو verapamil. (2) مع HFrEF: بيتا بلوكر أو digoxin وممنوع diltiazem وverapamil.",
+      "trap_en": "Picking amlodipine (vascular selective — does NOT slow AV nodal conduction) or amiodarone first-line."
     },
     {
       "id": "RQ-CVS-057",
@@ -5261,17 +5293,21 @@
         "E": "Clopidogrel"
       },
       "ans": "C",
-      "why_ar": "CHADS-65: ≥65 = OAC.",
+      "why_ar": "حسب قاعدة CCS CHADS-65، المريض ده عمره 67 سنة (يعني 65 أو أكتر) ومعاه ضغط، عشان كده محتاج مضاد تجلط فموي ويفضّل DOAC على warfarin في الرجفان الأذيني غير الصمامي.",
       "wrong": {
-        "A": "أقل فعالية من مضاد التجلط بالفم.",
-        "B": "ضعيف لمنع السكتة في AF.",
-        "D": "CHADS-65: ≥65 = OAC.",
-        "E": "مضاد صفائح مش كفاية."
+        "A": "Dual antiplatelet therapy causes similar bleeding to OAC with far weaker stroke protection.\nأقل حماية من السكتة مع نفس خطر النزيف تقريبًا.",
+        "B": "ASA alone provides inadequate stroke prevention in CHADS-65 positive AF.\nASA لوحده غير كافٍ نهائيًا.",
+        "D": "Withholding anticoagulation exposes a 67-year-old with HTN to substantial stroke risk.\nبدون علاج خطر السكتة عالٍ جدًا.",
+        "E": "Clopidogrel alone is not appropriate for AF stroke prevention.\nclopidogrel لوحده مش مناسب للوقاية في AF."
       },
-      "trap_ar": "ASA.",
+      "trap_ar": "اختيار ASA أو ASA مع clopidogrel؛ مضادات الصفائح مش بديل للوقاية من السكتة في AF.",
       "source": "CCS AF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under the CCS CHADS-65 algorithm, this 67-year-old has age ≥ 65 (and hypertension), so oral anticoagulation is recommended — with a DOAC preferred over warfarin for non-valvular AF.",
+      "rule_en": "CCS CHADS-65: age ≥ 65 OR any CHADS2 factor triggers oral anticoagulation (DOAC preferred over warfarin unless mechanical valve or moderate-to-severe mitral stenosis).",
+      "rule_ar": "قاعدة CHADS-65: السن 65 أو أكتر أو أي عامل CHADS2 يستوجب مضاد تجلط فموي (DOAC مفضّل إلا مع صمام ميكانيكي أو ضيق ميترالي متوسط/شديد).",
+      "trap_en": "Choosing ASA or ASA plus clopidogrel — antiplatelets are inferior and NOT substitutes for OAC in AF stroke prevention."
     },
     {
       "id": "RQ-CVS-059",
@@ -5285,17 +5321,21 @@
         "E": "Phenytoin (long-term)"
       },
       "ans": "A",
-      "why_ar": "inhibitors بيرفعوا؛ inducers بيقللوا.",
+      "why_ar": "دواء fluconazole بيثبط بقوة إنزيم CYP2C9 (و3A4)، فبيوقف تكسير S-warfarin القوي، وده بيؤدي إلى ارتفاع حاد في INR وخطر نزيف.",
       "wrong": {
-        "B": "محفّز إنزيمات بيقلل INR.",
-        "C": "محفّز إنزيمات بيقلل INR.",
-        "D": "محفّز إنزيمات بيقلل INR.",
-        "E": "على المدى الطويل محفّز فبيقلل INR غالبًا."
+        "B": "Carbamazepine is a CYP inducer that DECREASES INR.\ncarbamazepine محفز إنزيمات فبينزل INR.",
+        "C": "St. John's wort is a CYP inducer that DECREASES INR.\nSt. John's wort بتنزل INR.",
+        "D": "Rifampin is a potent CYP inducer that markedly DECREASES INR.\nrifampin محفز قوي فبينزل INR.",
+        "E": "Long-term phenytoin induces metabolism and DECREASES INR (initial acute displacement may briefly raise INR).\nphenytoin على المدى الطويل بينزل INR."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "الخلط بين المثبطات اللي بترفع INR والمحفزات اللي بتنزله.",
       "source": "Warfarin interactions",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Fluconazole strongly inhibits CYP2C9 (and CYP3A4), blocking metabolism of the more potent S-warfarin enantiomer — which raises INR and bleeding risk dramatically.",
+      "rule_en": "Key warfarin CYP rule: (1) Inhibitors (fluconazole, metronidazole, TMP-SMX, amiodarone, clarithromycin) RAISE INR and bleeding risk. (2) Inducers (rifampin, carbamazepine, phenobarbital, St. John's wort, long-term phenytoin) LOWER INR and raise clot risk.",
+      "rule_ar": "قاعدة تفاعلات warfarin: (1) المثبطات (زي fluconazole وmetronidazole وTMP-SMX وamiodarone) بترفع INR وتزود النزيف. (2) المحفزات (زي rifampin وcarbamazepine وSt. John's wort) بتنزل INR وتزود الجلطات.",
+      "trap_en": "Mixing up CYP enzyme inhibitors (raise INR) with enzyme inducers (lower INR)."
     },
     {
       "id": "RQ-CVS-072",
@@ -5309,17 +5349,21 @@
         "E": "Acute alcohol intake (inhibits warfarin metabolism)"
       },
       "ans": "E",
-      "why_ar": "ASA/ginkgo نزيف بس مش INR.",
+      "why_ar": "شرب الكحول الحاد بيثبط تكسير warfarin في الكبد فبيرفع INR مباشرة (هنا وصل 4.0). أما ASA وginkgo فبيزودوا النزيف عن طريق الصفائح من غير ما يرفعوا INR.",
       "wrong": {
-        "A": "بيقلل INR.",
-        "B": "بيزود النزيف بس مش بيرفع INR.",
-        "C": "تأخير الجرعة مش بيرفع INR.",
-        "D": "بيزود النزيف بس مش بيرفع INR."
+        "A": "Vitamin K-rich foods antagonize warfarin and LOWER INR.\nأطعمة فيتامين K بتنزل INR مش بترفعه.",
+        "B": "Ginkgo increases bleeding risk via platelet inhibition without raising INR.\nginkgo بيزود النزيف مش بيرفع INR.",
+        "C": "A late/missed dose would lower INR rather than elevate it to 4.0.\nنسيان أو تأخير الجرعة بينزل INR.",
+        "D": "ASA increases bleeding risk pharmacodynamically without directly raising INR.\nASA بيزود النزيف مش بيرفع رقم INR."
       },
-      "trap_ar": "ASA.",
+      "trap_ar": "اختيار ASA أو ginkgo لأنهم بيعملوا نزيف، مع إن السؤال بيسأل عن سبب ارتفاع رقم INR تحديدًا.",
       "source": "Warfarin",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Acute alcohol intake inhibits hepatic warfarin metabolism and directly elevates the INR (here to 4.0). ASA and ginkgo increase bleeding risk via antiplatelet effects, NOT by raising INR.",
+      "rule_en": "Differentiate bleeding risk vs INR change on warfarin: (1) Acute binge alcohol raises INR (inhibition). (2) Chronic heavy daily alcohol lowers INR (enzyme induction). (3) ASA, NSAIDs, and ginkgo raise BLEEDING risk pharmacodynamically without meaningfully changing INR.",
+      "rule_ar": "فرّق بين النزيف ورقم INR: (1) الكحول الحاد بيرفع INR. (2) الكحول المزمن اليومي بينزل INR. (3) ASA وNSAIDs وginkgo بيزودوا خطر النزيف من غير ما يرفعوا INR.",
+      "trap_en": "Picking ASA or ginkgo because both are famous bleeding risks — notice the question specifically asks what raised the INR."
     },
     {
       "id": "RQ-CVS-074",
@@ -5333,17 +5377,21 @@
         "E": "Hydroxyurea"
       },
       "ans": "D",
-      "why_ar": "dabigatran ↑ absorption؛ hydroxyurea/dutasteride hazardous.",
+      "why_ar": "كبسولة clindamycin ممكن تتفتح بأمان لأنبوب التغذية. باقي الاختيارات ممنوع فتحها: dabigatran بيزود الامتصاص 75%، وdutasteride وhydroxyurea خطر على الحامل ولمس الجلد، وomeprazole محتاج تحضير خاص عشان الحمض.",
       "wrong": {
-        "A": "محتاج طريقة خاصة.",
-        "B": "فتحه بيزود الامتصاص 75%.",
-        "C": "خطر على الحوامل ولازم يتبلع كامل.",
-        "E": "دوا خطر (hazardous)؛ ماينفعش يتفتح."
+        "A": "Omeprazole delayed-release granules degrade in stomach acid unless given in an appropriate acidic juice or buffered vehicle.\nحبيبات omeprazole بتبوظ في الحمض من غير وسط مناسب.",
+        "B": "Opening dabigatran raises absorption ~75% and risks severe bleeding.\nفتح dabigatran بيرفع الامتصاص 75% وخطر نزيف.",
+        "C": "Dutasteride is a teratogen absorbed through skin — NEVER open.\ndutasteride ماسخ للأجنة وممنوع فتحه.",
+        "E": "Hydroxyurea is a hazardous cytotoxic agent — NEVER open.\nhydroxyurea دواء كيماوي خطر وممنوع فتحه."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "اختيار dutasteride أو hydroxyurea ونسيان خطر التعرض للمادة الفعالة.",
       "source": "Feeding tubes",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clindamycin capsules can safely be opened and dispersed for feeding-tube administration. All other choices must NOT be opened/crushed (dabigatran +75% absorption; dutasteride/hydroxyurea hazardous teratogenic/cytotoxic exposure; omeprazole pellets need specific enteric protection).",
+      "rule_en": "Never-open/crush high-risk capsules: (1) Dabigatran (bleeding from ~75% higher absorption). (2) Hazardous/teratogenic/cytotoxic drugs (hydroxyurea, dutasteride, finasteride, methotrexate). (3) Unprotected enteric-coated pellets without proper bicarbonate/acidic suspension.",
+      "rule_ar": "كبسولات ممنوع فتحها: (1) dabigatran (يزود الامتصاص 75%). (2) الأدوية الخطرة والماسخة للأجنة (hydroxyurea وdutasteride). (3) حبيبات omeprazole المغلّفة بدون وسط مناسب.",
+      "trap_en": "Picking dutasteride or hydroxyurea, forgetting teratogenic/cytotoxic dust exposure risk to caregivers."
     },
     {
       "id": "RQ-CVS-079",
@@ -5357,17 +5405,21 @@
         "E": "Lab error"
       },
       "ans": "A",
-      "why_ar": "hyperthyroid state → INR يعلى.",
+      "why_ar": "زيادة هرمون الغدة الدرقية بعد رفع جرعة levothyroxine بتسرّع تكسير عوامل التجلط في الجسم، وده بيزوّد مفعول warfarin ويرفع INR إلى 4.5.",
       "wrong": {
-        "B": "هيقلل INR مش يرفعه.",
-        "C": "مفيش binding؛ الآلية زيادة تكسير عوامل التجلط.",
-        "D": "العكس.",
-        "E": "فيه تفسير دوائي."
+        "B": "Excess vitamin K would LOWER INR, not raise it to 4.5.\nزيادة فيتامين K بتنزل INR.",
+        "C": "Levothyroxine does not bind warfarin to raise INR (iron/calcium bind levothyroxine).\nمفيش تداخل ربط هنا.",
+        "D": "Decreased warfarin absorption would lower INR.\nقلة الامتصاص بتنزل INR.",
+        "E": "A physiologic thyroid-warfarin interaction clearly explains the rise.\nفي سبب فسيولوجي حقيقي مش خطأ معمل."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "ظن إن levothyroxine بيتفاعل في المعدة أو إنها غلطة معمل.",
       "source": "Warfarin",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Rising thyroid hormone levels (after increasing levothyroxine) accelerate the catabolism of vitamin K-dependent clotting factors, potentiating warfarin and driving INR up to 4.5.",
+      "rule_en": "Thyroid status and warfarin INR: (1) Hyperthyroidism or increasing levothyroxine speeds clotting-factor breakdown, which RAISES INR. (2) Hypothyroidism slows breakdown, which LOWERS INR. Recheck INR after thyroid dose changes.",
+      "rule_ar": "الغدة الدرقية وINR: (1) زيادة الغدة أو رفع جرعة levothyroxine بيسرع تكسير عوامل التجلط فيرفع INR. (2) كسل الغدة بينزل INR.",
+      "trap_en": "Thinking levothyroxine binds warfarin in the GI tract or guessing lab error."
     },
     {
       "id": "RQ-CVS-082",
@@ -5381,17 +5433,21 @@
         "E": "Apixaban + clopidogrel; ASA only short-term (≤30 days) if high ischemic risk"
       },
       "ans": "E",
-      "why_ar": "CCS: dual pathway (OAC + clopidogrel).",
+      "why_ar": "حسب إرشادات CCS 2023 بعد PCI لمريض AF بياخد apixaban: بنمشي على علاج ثنائي من apixaban مع clopidogrel، ولو خطر الجلطات عالي بنضيف ASA لفترة قصيرة فقط (حتى 30 يومًا) عشان نتجنّب النزيف الناتج عن العلاج الثلاثي الطويل.",
       "wrong": {
-        "A": "مش بيمنع السكتة في AF.",
-        "B": "prasugrel مع مضاد تجلط = نزيف.",
-        "C": "هيزود خطر السكتة.",
-        "D": "علاج ثلاثي سنة = نزيف عالي."
+        "A": "Stopping OAC leaves the patient unprotected against AF-related cardioembolic stroke.\nإيقاف apixaban يعرّضه لسكتة دماغية.",
+        "B": "Warfarin plus prasugrel is NOT recommended (high bleeding; DOAC preferred over warfarin).\nممنوع بسبب النزيف العالي.",
+        "C": "Stopping apixaban exposes him to acute AF stroke.\nإيقاف مضاد التجلط خطر سكتة.",
+        "D": "12 months of triple therapy with ticagrelor causes severe major bleeding.\nعلاج ثلاثي سنة كاملة خطر نزيف خطير جدًا."
       },
-      "trap_ar": "triple 12 شهر.",
+      "trap_ar": "اختيار علاج ثلاثي لمدة 12 شهر (خصوصًا مع ticagrelor أو prasugrel) لأنه بيزود النزيف الخطير جدًا.",
       "source": "CCS antiplatelet 2023",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per CCS 2023 Antiplatelet/AF-PCI guidance, use dual-pathway therapy with the DOAC (apixaban) plus clopidogrel (preferred P2Y12 with OAC), keeping ASA strictly short-term (up to 30 days, often 1 to 7 days) only when high ischemic risk justifies it — avoiding prolonged triple therapy.",
+      "rule_en": "AF plus PCI/ACS (CCS 2023): (1) Preferred P2Y12 with an OAC is CLOPIDOGREL (avoid prasugrel/ticagrelor triple therapy due to bleeding). (2) Limit triple therapy (OAC, ASA, clopidogrel) to hospital discharge or up to 30 days only for high ischemic risk. (3) Continue OAC plus clopidogrel up to 12 months, then OAC alone.",
+      "rule_ar": "AF مع دعامة/ACS (CCS 2023): (1) مثبط P2Y12 المفضل مع مضاد التجلط هو clopidogrel. (2) العلاج الثلاثي يكون قصير جدًا (حتى 30 يوم فقط لو خطر الجلطات عالٍ). (3) بعدها نكمل OAC مع clopidogrel ثم OAC لوحده.",
+      "trap_en": "Choosing 12 months of triple therapy (apixaban, ASA, ticagrelor) — this causes unacceptably high major bleeding."
     },
     {
       "id": "RQ-CVS-085",
@@ -5405,17 +5461,21 @@
         "E": "ASA + clopidogrel"
       },
       "ans": "A",
-      "why_ar": "CCS 'CHADS-65': سن ≥65 أو أي عامل CHADS2 (HTN) → OAC، والـ DOAC مفضل.",
+      "why_ar": "رغم إن المريض عمره 60 سنة (أقل من 65)، وجود ضغط دم بيديله نقطة في CHADS2. وحسب قاعدة CCS CHADS-65، أي نقطة CHADS2 تستوجب مضاد تجلط فموي ويفضّل DOAC.",
       "wrong": {
-        "B": "مفيش شرط سن؛ والـ DOAC مفضل.",
-        "C": "ASA مش كفاية لمنع الجلطة في AF.",
-        "D": "عنده HTN = عامل خطر.",
-        "E": "أضعف من OAC وبنزيف."
+        "B": "Warfarin is not limited to age ≥ 75, and DOACs are preferred over warfarin.\nغير صحيح وDOAC مفضل.",
+        "C": "ASA alone is inferior to OAC for AF with hypertension.\nASA غير كافٍ للوقاية في AF.",
+        "D": "No therapy is reserved for age < 65 with zero CHADS2 factors and no arterial disease.\nعنده ضغط فمحتاج مضاد تجلط.",
+        "E": "ASA plus clopidogrel is inferior to DOACs for stroke prevention.\nأضعف من DOAC في منع السكتة."
       },
-      "trap_ar": "'سن 60 = مفيش علاج' (CHA2DS2-VASc الأمريكي).",
+      "trap_ar": "التركيز على رقم 60 (أقل من 65) ونسيان وجود عامل الضغط (HTN).",
       "source": "CCS AF 2020",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Even though this patient is only 60 years old, having hypertension gives a CHADS2 score of 1. Per CCS CHADS-65, ANY CHADS2 risk factor warrants oral anticoagulation, with a DOAC preferred over warfarin.",
+      "rule_en": "CCS CHADS-65 check: treat with OAC (DOAC preferred) if age ≥ 65 OR if CHF, HTN, DM, or prior stroke/TIA is present — even when age is below 65.",
+      "rule_ar": "قاعدة CHADS-65: نعطي مضاد تجلط فموي لو السن 65 أو أكتر، أو لو فيه أي عامل CHADS2 زي الضغط حتى لو السن أقل من 65.",
+      "trap_en": "Thinking CHADS-65 only treats patients aged 65 and older, overlooking the hypertension risk factor."
     },
     {
       "id": "RQ-CVS-087",
@@ -5429,17 +5489,21 @@
         "E": "Starting a multivitamin with vitamin K"
       },
       "ans": "C",
-      "why_ar": "binge drinking حاد بيثبط استقلاب warfarin → INR يعلى. الشرب المزمن بالعكس (induction).",
+      "why_ar": "الشرب الكحولي الثقيل الحاد في مناسبة (binge drinking) بيثبط تكسير warfarin في الكبد فبيرفع INR فجأة (هنا 4.5).",
       "wrong": {
-        "A": "بيقلل INR.",
-        "B": "فيتامين K بيقلل INR.",
-        "D": "induction → بيقلل INR.",
-        "E": "بيقلل INR."
+        "A": "Missing doses would lower the INR below target.\nتفويت الجرعات بينزل INR.",
+        "B": "Leafy greens contain vitamin K and lower INR.\nالخضروات الورقية فيها فيتامين K وبتنزل INR.",
+        "D": "Chronic steady drinking induces enzymes and lowers INR (unlike acute binge).\nالشرب المزمن بينزل INR.",
+        "E": "A multivitamin containing vitamin K antagonizes warfarin and lowers INR.\nفيتامين K بينزل INR."
       },
-      "trap_ar": "الخلط بين الحاد والمزمن.",
+      "trap_ar": "الخلط بين الشرب الحاد (يرفع INR) والمزمن (ينزل INR).",
       "source": "Warfarin interactions",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Acute heavy (binge) alcohol drinking over a weekend inhibits hepatic warfarin metabolism, causing a sudden spike in INR (here to 4.5).",
+      "rule_en": "Alcohol direction trap on warfarin: (1) Acute binge alcohol inhibits metabolism, causing INR to RISE (bleeding). (2) Chronic daily heavy alcohol induces metabolism, causing INR to FALL (clotting).",
+      "rule_ar": "تأثير الكحول على warfarin: (1) الشرب الحاد المفاجئ بيرفع INR (خطر نزيف). (2) الشرب المزمن اليومي بينزل INR (خطر جلطة).",
+      "trap_en": "Confusing acute binge drinking (raises INR) with chronic heavy drinking (lowers INR) or missing doses."
     },
     {
       "id": "RQ-CVS-089",
@@ -5453,17 +5517,21 @@
         "E": "Clopidogrel 75 mg daily"
       },
       "ans": "E",
-      "why_ar": "لو حساسية ASA → clopidogrel. الـ DOAC بس لو AF.",
+      "why_ar": "في الوقاية بعد TIA غير قلبية المنشأ لمريض عنده حساسية حقيقية من ASA، البديل المعتمد هو clopidogrel 75 mg يوميًا.",
       "wrong": {
-        "A": "مضاد تجلط لـ AF؛ هنا مش cardioembolic.",
-        "B": "مش AF.",
-        "C": "مش القياسي.",
-        "D": "فيه أسبرين وهو عنده حساسية."
+        "A": "Apixaban is for cardioembolic stroke/AF, not non-cardioembolic TIA.\napixaban لـ AF مش للـ TIA العادية.",
+        "B": "Warfarin is not preferred for non-cardioembolic TIA.\nwarfarin مش للـ TIA غير القلبية.",
+        "C": "Long-term ticagrelor monotherapy is not standard first-line replacement here.\nمش الخيار القياسي طويل المدى.",
+        "D": "Dipyridamole ER/ASA contains aspirin and is contraindicated in true ASA allergy.\nيحتوي على أسبرين فممنوع مع الحساسية."
       },
-      "trap_ar": "Aggrenox (فيه ASA).",
+      "trap_ar": "اختيار dipyridamole ER/ASA (فيه أسبرين!) أو apixaban (ده لـ AF فقط!).",
       "source": "Canadian Stroke Best Practices",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For secondary prevention after a non-cardioembolic TIA in a patient with true ASA allergy, clopidogrel 75 mg daily is the antiplatelet of choice.",
+      "rule_en": "Non-cardioembolic TIA/stroke: antiplatelets (NOT anticoagulants) are standard. If true ASA allergy exists, use clopidogrel 75 mg daily (avoid ASA-containing combos like dipyridamole ER/ASA).",
+      "rule_ar": "بعد TIA غير قلبية: نستخدم مضادات الصفائح مش مضادات التجلط. لو فيه حساسية ASA ندي clopidogrel 75 mg يوميًا.",
+      "trap_en": "Picking dipyridamole ER/ASA (contains ASA!) or apixaban (only for cardioembolic AF!)."
     },
     {
       "id": "RQ-CVS-091",
@@ -5477,17 +5545,21 @@
         "E": "Take with grapefruit juice"
       },
       "ans": "A",
-      "why_ar": "15 و 20 mg لازم مع الأكل (الامتصاص)، 10 mg مع أو من غير.",
+      "why_ar": "جرعات rivaroxaban العالية (15 mg و20 mg) لازم تتاخد مع الأكل (عادة وجبة العشاء) عشان الامتصاص يوصل تقريبًا 100% بدل 66% فقط على معدة فاضية.",
       "wrong": {
-        "B": "مش شرط؛ المهم مع الأكل.",
-        "C": "ممكن يتسحق بس ده مش التعليمة الأساسية.",
-        "D": "بيقلل الامتصاص.",
-        "E": "تداخل CYP3A4."
+        "B": "Timing with an evening meal (food), not bedtime fasting, drives absorption.\nالمهم وجبة أكل مش وقت النوم على معدة فاضية.",
+        "C": "Crushing into juice alone omits food needed for bioavailability.\nالمهم وجود وجبة أكل.",
+        "D": "Empty stomach drops rivaroxaban 20 mg bioavailability sharply (~66%), raising stroke risk.\nالمعدة الفاضية تقلل الامتصاص وترفع خطر الجلطة.",
+        "E": "Grapefruit is a CYP3A4/P-gp inhibitor and should NOT be recommended with rivaroxaban.\nالجريب فروت يتداخل مع CYP3A4 وP-gp."
       },
-      "trap_ar": "'كل DOAC زي بعض'.",
+      "trap_ar": "ظن إن كل تركيزات rivaroxaban تنفع على معدة فاضية.",
       "source": "Xarelto Canadian PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Rivaroxaban 15 mg and 20 mg doses MUST be taken with food (usually the evening meal) to achieve adequate oral bioavailability (~100% vs only ~66% fasting).",
+      "rule_en": "Rivaroxaban food rule: (1) 2.5 mg and 10 mg may be taken WITH or WITHOUT food. (2) 15 mg and 20 mg MUST be taken WITH food for proper absorption and stroke protection.",
+      "rule_ar": "قاعدة الأكل مع rivaroxaban: (1) جرعات 2.5 و10 mg مع أو بدون أكل. (2) جرعات 15 و20 mg لازم مع الأكل لضمان الامتصاص الكامل.",
+      "trap_en": "Assuming all rivaroxaban strengths can be taken on an empty stomach."
     },
     {
       "id": "RQ-CVS-102",
@@ -5501,17 +5573,21 @@
         "E": "Vitamin K needed"
       },
       "ans": "B",
-      "why_ar": "thyroid بيزود تكسير clotting factors → INR يعلى.",
+      "why_ar": "بداية levothyroxine بتزيد نشاط هرمون الغدة الدرقية وده بيسرّع تكسير عوامل التجلط، عشان كده INR مع warfarin بيرتفع.",
       "wrong": {
-        "A": "فيه تأثير.",
-        "C": "نتابع INR ونعدّل.",
-        "D": "العكس.",
-        "E": "مش محتاج؛ نتابع INR ونعدل الجرعة."
+        "A": "INR changes significantly when thyroid status shifts.\nالـ INR بيتأثر بتغير هرمون الغدة.",
+        "C": "Warfarin should be adjusted based on INR, not stopped completely.\nبنعدل الجرعة حسب INR مش بنوقفه.",
+        "D": "Decreased INR occurs in untreated hypothyroidism, not levothyroxine initiation.\nانخفاض INR بيحصل مع كسل الغدة مش علاجها.",
+        "E": "Routine vitamin K is not given without severe INR elevation or bleeding.\nفيتامين K مش بيتعطى روتينيًا."
       },
-      "trap_ar": "INR يقل.",
+      "trap_ar": "عكس الاتجاه وتخمين إن INR هينزل.",
       "source": "Warfarin interactions",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Starting levothyroxine increases thyroid hormone activity, which speeds up catabolism of vitamin K-dependent clotting factors — causing warfarin INR to INCREASE.",
+      "rule_en": "Recheck INR shortly after initiating or adjusting levothyroxine in any warfarin patient (higher thyroid hormone = higher INR; lower thyroid = lower INR).",
+      "rule_ar": "عيد تحليل INR بعد بداية أو تعديل جرعة levothyroxine عند مرضى warfarin (زيادة الغدة بترفع INR).",
+      "trap_en": "Reversing the direction and guessing INR decreases."
     },
     {
       "id": "RQ-CVS-115",
@@ -5525,17 +5601,21 @@
         "E": "ASA + clopidogrel for 1 year"
       },
       "ans": "A",
-      "why_ar": "DAPT 21 يوم ثم واحد.",
+      "why_ar": "حسب توصيات السكتة الكندية، بعد السكتة البسيطة أو TIA عالية الخطورة بدون رجفان أذيني، بنعطي ASA مع clopidogrel لمدة 21 يومًا فقط، وبعدها بنكمل بمضاد صفائح واحد.",
       "wrong": {
-        "B": "مش AF.",
-        "C": "مش AF.",
-        "D": "خطر سكتة متكررة عالي؛ DAPT 21 يوم.",
-        "E": "DAPT سنة بعد السكتة = نزيف من غير فايدة؛ 21 يوم بس."
+        "B": "Warfarin is not indicated for non-cardioembolic minor stroke/TIA.\nwarfarin مش للـ TIA غير القلبية.",
+        "C": "Apixaban is for atrial fibrillation/cardioembolic stroke, not non-AF TIA.\napixaban لـ AF فقط.",
+        "D": "Withholding antiplatelet therapy risks early recurrent stroke.\nبدون مضاد صفائح خطر تكرار السكتة عالٍ.",
+        "E": "1-year DAPT applies to ACS, NOT minor stroke/TIA (excess bleeding!).\nسنة كاملة للقلب (ACS) مش للـ TIA وبتزود النزيف."
       },
-      "trap_ar": "سنة (ده للـ stent).",
+      "trap_ar": "اختيار سنة كاملة DAPT (دي للجلطة القلبية ACS مش للسكتة البسيطة أو TIA).",
       "source": "Canadian Stroke Best Practices",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Canadian Stroke Best Practice Recommendations (CHANCE/POINT trials), after a minor ischemic stroke or high-risk TIA without AF, give short-term DAPT (ASA plus clopidogrel) for 21 days, then step down to single antiplatelet therapy.",
+      "rule_en": "Minor stroke or high-risk TIA (no AF): DAPT (ASA plus clopidogrel) for 21 days ONLY, then single antiplatelet long-term. Longer DAPT increases bleeding without added stroke protection.",
+      "rule_ar": "سكتة بسيطة أو TIA عالية الخطورة بدون AF: علاج مزدوج ASA مع clopidogrel لمدة 21 يومًا فقط، وبعدها دواء واحد مدى الحياة.",
+      "trap_en": "Choosing 12 months of DAPT (that duration is for ACS, NOT minor stroke/TIA!)."
     },
     {
       "id": "RQ-CVS-116",
@@ -5549,17 +5629,21 @@
         "E": "IV diltiazem"
       },
       "ans": "B",
-      "why_ar": "unstable → cardioversion فورًا.",
+      "why_ar": "الرجفان الأذيني مع عدم استقرار الدورة الدموية (هبوط ضغط شديد) محتاج صدمة كهربائية متزامنة فورية مش أدوية تبطئة النبض أو الانتظار.",
       "wrong": {
-        "A": "بينزّل الضغط أكتر في مريض هابط.",
-        "C": "بطيء جدًا ومش للمريض غير المستقر.",
-        "D": "مش وقته؛ المريض غير مستقر ومحتاج صدمة كهربائية.",
-        "E": "بينزّل الضغط أكتر."
+        "A": "IV metoprolol can precipitate cardiovascular collapse in a hypotensive patient.\nبيزود هبوط الضغط والصدمة.",
+        "C": "Home oral amiodarone loading is dangerously inappropriate for unstable AF.\nخطير جدًا ومش للطوارئ.",
+        "D": "Starting a DOAC and waiting leaves a hypotensive patient unstable.\nتأخير خطير لحالة غير مستقرة.",
+        "E": "IV diltiazem lowers BP further and is unsafe in hypotension.\nبيزود الهبوط وممنوع مع الصدمة."
       },
-      "trap_ar": "rate control.",
+      "trap_ar": "إعطاء metoprolol أو diltiazem لمريض ضغطه واطي جدًا، وده بيزوّد الصدمة.",
       "source": "CCS AF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Atrial fibrillation with hemodynamic instability (hypotension, shock, acute ischemia, pulmonary edema) requires IMMEDIATE synchronized electrical cardioversion rather than waiting for rate-control drugs.",
+      "rule_en": "AF acute triage: (1) Unstable (hypotension, shock, chest pain, acute HF, confusion) requires IMMEDIATE electrical cardioversion. (2) Stable patients receive rate control (BB or non-DHP CCB) plus anticoagulation assessment.",
+      "rule_ar": "فرز AF الحاد: (1) لو غير مستقر (هبوط ضغط/صدمة/ألم صدر/فشل قلب حاد) يحتاج صدمة كهربائية فورية. (2) لو مستقر نتحكم بالنبض ونقيم مضاد التجلط.",
+      "trap_en": "Giving IV metoprolol or IV diltiazem to a hypotensive patient, which worsens shock."
     },
     {
       "id": "RQ-CVS-133",
@@ -5573,17 +5657,21 @@
         "E": "No OAC if HAS-BLED ≥3"
       },
       "ans": "C",
-      "why_ar": "CCS.",
+      "why_ar": "قاعدة CCS CHADS-65: نعطي مضاد تجلط فموي لو السن 65 أو أكتر أو فيه أي عامل CHADS2. ومقياس HAS-BLED بيتستخدم عشان نصلّح أسباب النزيف القابلة للتعديل، مش عشان نمنع مضاد التجلط.",
       "wrong": {
-        "A": "الـ DOAC هو المفضل في كندا.",
-        "B": "ASA مش كفاية لمنع السكتة في AF.",
-        "D": "ده مش النظام الكندي.",
-        "E": "HAS-BLED لتصليح عوامل النزيف مش لمنع OAC."
+        "A": "DOACs are preferred over warfarin for non-valvular AF.\nDOACs مفضلة على warfarin.",
+        "B": "Aspirin is NOT recommended for AF patients aged ≥ 65.\nالأسبرين مش مناسب للوقاية فوق 65.",
+        "D": "Canada uses CHADS-65, not a CHA2DS2-VASc ≥ 4 cutoff.\nكندا بتستخدم CHADS-65 مش CHA2DS2-VASc ≥ 4.",
+        "E": "High HAS-BLED guides risk reduction rather than withholding OAC.\nHAS-BLED مش لمنع مضاد التجلط."
       },
-      "trap_ar": "HAS-BLED withhold.",
+      "trap_ar": "اختيار منع مضاد التجلط لو HAS-BLED 3 أو أكتر — أشهر فخ في أسئلة AF.",
       "source": "CCS AF 2020",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "CCS CHADS-65 advises oral anticoagulation (DOAC preferred) if age ≥ 65 OR any CHADS2 factor is present. HAS-BLED is used to identify and modify reversible bleeding risk factors — NOT to withhold anticoagulation.",
+      "rule_en": "CCS AF rule on HAS-BLED: a score of 3 or higher flags high bleeding risk and prompts fixing modifiable factors (uncontrolled BP, NSAIDs/ASA, alcohol, labile INR) — it is NOT a reason to stop or withhold OAC.",
+      "rule_ar": "استخدام HAS-BLED في كندا: الدرجة العالية (3 أو أكتر) معناها نصلّح أسباب النزيف (الضغط، المسكنات، الكحول، INR المتذبذب) ومش مبرر لمنع مضاد التجلط.",
+      "trap_en": "Picking 'no OAC if HAS-BLED ≥ 3' — one of the most common PEBC anticoagulation traps."
     },
     {
       "id": "RQ-CVS-136",
@@ -5597,17 +5685,21 @@
         "E": "Take on empty stomach"
       },
       "ans": "B",
-      "why_ar": "15/20 mg with food.",
+      "why_ar": "دواء rivaroxaban 20 mg مرة يوميًا لازم يتاخد مع الأكل (يفضّل وجبة العشاء) لضمان الامتصاص الكامل والوقاية من السكتة.",
       "wrong": {
-        "A": "مش مطلوب.",
-        "C": "ممكن يتسحق للي مش قادر يبلع، بس مش التعليمة الأساسية.",
-        "D": "مش مطلوب.",
-        "E": "العكس: الأكل بيزود امتصاص جرعة 15/20 mg."
+        "A": "Photosensitivity is not the primary counseling priority for rivaroxaban.\nمش النصيحة الأساسية.",
+        "C": "Tablets should be swallowed whole (or crushed only when needed for feeding tube).\nالأصل البلع كاملًا مش المضغ.",
+        "D": "Taking with antacids is unnecessary.\nمفيش داعي لمضادات حموضة.",
+        "E": "Taking 20 mg fasting substantially cuts absorption (~34% drop).\nالمعدة الفاضية بتقلل الامتصاص جدًا."
       },
-      "trap_ar": "empty stomach.",
+      "trap_ar": "نصيحة أخذه على معدة فاضية أو مع مضادات الحموضة.",
       "source": "Xarelto PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Rivaroxaban 20 mg once daily MUST be taken with food (evening meal) to ensure full bioavailability and reliable stroke prevention.",
+      "rule_en": "Rivaroxaban dosing with food: 15 mg and 20 mg REQUIRE food; 2.5 mg and 10 mg do not.",
+      "rule_ar": "جرعات 15 و20 mg من rivaroxaban لازم تتاخد مع الأكل، بينما 2.5 و10 mg عادي مع أو بدون أكل.",
+      "trap_en": "Advising empty stomach or antacid co-administration."
     },
     {
       "id": "RQ-CVS-139",
@@ -5621,17 +5713,21 @@
         "E": "Flecainide or propafenone single dose + an AV-nodal blocker (beta-blocker or non-DHP CCB)"
       },
       "ans": "E",
-      "why_ar": "PIP.",
+      "why_ar": "في نوبات الرجفان الأذيني المتقطعة لمريض قلبه سليم بنيويًا، طريقة pill-in-the-pocket بتستخدم جرعة واحدة من flecainide أو propafenone مع دواء قافل لـ AV node (بيتا بلوكر أو non-DHP CCB).",
       "wrong": {
-        "A": "يومي بسمية عالية لنوبات نادرة.",
-        "B": "مش بيتاخد PRN.",
-        "C": "مش للـpill-in-pocket.",
-        "D": "مش بيتاخد PRN."
+        "A": "Daily amiodarone is long-term therapy with systemic toxicity, not PRN pill-in-the-pocket.\nمش للـ pill-in-the-pocket.",
+        "B": "Dronedarone is not a pill-in-the-pocket PRN agent.\nمش للـ pill-in-the-pocket.",
+        "C": "Digoxin does not reliably convert AF to sinus rhythm.\ndigoxin مش بيحوّل النظم.",
+        "D": "Sotalol is not used PRN as pill-in-the-pocket (QT risk).\nsotalol مش PRN."
       },
-      "trap_ar": "amiodarone.",
+      "trap_ar": "نسيان دواء قفل AV node أو إعطاء flecainide لمريض قلبه ضعيف.",
       "source": "CCS AF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For infrequent symptomatic paroxysmal AF in a patient with NO structural heart disease, the pill-in-the-pocket approach uses a single oral dose of flecainide or propafenone paired with an AV-nodal blocker (beta-blocker or non-DHP CCB).",
+      "rule_en": "Pill-in-the-pocket criteria: (1) Infrequent paroxysmal AF. (2) NO structural heart disease / no HF / no CAD. (3) Combine flecainide or propafenone with a beta-blocker or non-DHP CCB to prevent rapid 1:1 atrial flutter. (4) First dose MUST be observed in a monitored medical setting.",
+      "rule_ar": "شروط pill-in-the-pocket: (1) نوبات متباعدة. (2) قلب سليم بنيويًا بدون فشل قلب أو شرايين تاجية. (3) flecainide أو propafenone مع بيتا بلوكر أو non-DHP CCB لمنع تحوله لرفرفة أذينية سريعة. (4) أول جرعة تحت إشراف طبي.",
+      "trap_en": "Omitting the AV-nodal blocker or using Class IC drugs in structural heart disease."
     },
     {
       "id": "RQ-CVS-146",
@@ -5645,17 +5741,21 @@
         "E": "CHADS2 = 2; ASA"
       },
       "ans": "D",
-      "why_ar": "CCS بيستخدم CHADS-65: أي حد ≥65 ياخد OAC بغض النظر عن CHADS2.",
+      "why_ar": "مريض عمره 72 سنة وعنده ضغط فقط: نقاط CHADS2 هي 1 (للضغط فقط، لأن السن أقل من 75). لكن حسب قاعدة CCS CHADS-65، لأنه 65 أو أكتر لازم ياخد مضاد تجلط فموي ويفضّل DOAC.",
       "wrong": {
-        "A": "الحساب غلط؛ وDOAC مفضّل على warfarin.",
-        "B": "ASA مش موصى به في AF؛ سن ≥65 = DOAC.",
-        "C": "الضغط = 1 نقطة، والسن ≥65 لوحده = OAC في CHADS-65.",
-        "E": "CHADS2 هنا 1 (الضغط بس)، وASA مش كفاية للوقاية في AF."
+        "A": "CHADS2 is 1 (HTN only), not 3; and DOAC is preferred over warfarin.\nالنقاط 1 مش 3، وDOAC مفضل.",
+        "B": "ASA is NOT recommended for AF at age 72.\nASA غير مناسب في سن 72.",
+        "C": "Hypertension adds 1 CHADS2 point, and age 72 warrants OAC.\nعنده ضغط وسنه 72 فمحتاج OAC.",
+        "E": "CHADS2 is 1 (not 2), and ASA is inadequate.\nالنقاط 1 ومحتاج OAC مش ASA."
       },
-      "trap_ar": "ASA.",
+      "trap_ar": "اختيار ASA عشان CHADS2 = 1 أو احتساب سن 72 جوه CHADS2.",
       "source": "CCS AF 2020",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A 72-year-old with hypertension only has CHADS2 = 1 (HTN = 1; age 72 is under 75 so 0). However, under CCS CHADS-65, being aged ≥ 65 independently qualifies him for an oral anticoagulant (DOAC preferred).",
+      "rule_en": "CHADS2 scores age at 75+, whereas Canada's CHADS-65 algorithm lowers the anticoagulation age trigger to 65+ (always DOAC preferred over warfarin when non-valvular).",
+      "rule_ar": "CHADS2 بيحسب نقطة السن من 75، لكن كندا (CHADS-65) بتبدأ مضاد التجلط من سن 65 (DOAC مفضّل).",
+      "trap_en": "Giving ASA because CHADS2 = 1 or scoring age 72 as 1 point in CHADS2."
     },
     {
       "id": "RQ-CVS-152",
@@ -5669,17 +5769,21 @@
         "E": "Atorvastatin → LDL drops → dose reduced"
       },
       "ans": "D",
-      "why_ar": "prescribing cascade = ADR يتفسر على إنه مرض جديد ويتعالج بدواء تاني. أمثلة: CCB→edema→diuretic، ChEI→incontinence→anticholinergic، metoclopramide→parkinsonism→levodopa.",
+      "why_ar": "التسلسل الدوائي الخاطئ (prescribing cascade) بيحصل لما عرض جانبي من دواء يتفسّر إنه مرض جديد فيتعالج بدواء تاني — زي amlodipine يعمل تورم كاحل، فيضيفوله furosemide بالغلط.",
       "wrong": {
-        "A": "ده متابعة روتينية مش prescribing cascade (مفيش دوا اتضاف لعلاج أثر جانبي).",
-        "B": "ده متابعة روتينية مش prescribing cascade (مفيش دوا اتضاف لعلاج أثر جانبي).",
-        "C": "ده متابعة روتينية مش prescribing cascade (مفيش دوا اتضاف لعلاج أثر جانبي).",
-        "E": "مفيش أثر جانبي اتعالج بدوا جديد."
+        "A": "Checking INR on warfarin is appropriate safety monitoring, not a prescribing cascade.\nمتابعة تحاليل صحية مش cascade.",
+        "B": "Checking B12 on metformin is appropriate monitoring.\nمتابعة تحاليل صحية.",
+        "C": "Checking potassium on an ACEi is appropriate monitoring.\nمتابعة تحاليل صحية.",
+        "E": "Lowering statin dose for very low LDL is a clinical titration, not a cascade.\nتعديل جرعة طبيعي مش cascade."
       },
-      "trap_ar": "الـ recall الأصلي كان فيه donepezil→constipation (غلط: donepezil بيعمل إسهال).",
+      "trap_ar": "الخلط بين متابعة التحاليل الطبيعية والتسلسل الدوائي الخاطئ.",
       "source": "Beers / TC · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A prescribing cascade occurs when a drug adverse effect is misdiagnosed as a new medical condition and treated with a second drug — classically amlodipine causing ankle edema, which leads to furosemide being added.",
+      "rule_en": "Classic PEBC prescribing cascades: (1) CCB causes ankle edema, leading to unnecessary loop diuretic. (2) Cholinesterase inhibitor causes urinary incontinence, leading to anticholinergic (worsens cognition!). (3) Metoclopramide causes parkinsonism, leading to levodopa. (4) ACEi causes dry cough, leading to antibiotics/antitussives.",
+      "rule_ar": "أشهر أمثلة prescribing cascade: (1) CCB يعمل تورم فيدّوا مدر بول. (2) أدوية الزهايمر تعمل سلس بول فيدّوا anticholinergic. (3) metoclopramide يعمل أعراض باركنسون فيدّوا levodopa. (4) ACEi يعمل كحة فيدّوا مضاد حيوي.",
+      "trap_en": "Confusing routine lab monitoring (INR, potassium, B12) with a prescribing cascade."
     },
     {
       "id": "RQ-CVS-153",
@@ -5693,17 +5797,21 @@
         "E": "CHADS2 = 0; no therapy"
       },
       "ans": "A",
-      "why_ar": "CHADS2: HTN=1 (العمر < 75 = صفر). بس CCS: أي حد ≥ 65 → OAC بغض النظر.",
+      "why_ar": "السن 68 (أقل من 75 = صفر) والضغط (نقطة واحدة) يعني CHADS2 = 1. وحسب CHADS-65 في كندا، لأنه ≥ 65 ياخد مضاد تجلط فموي ويفضّل DOAC.",
       "wrong": {
-        "B": "العد غلط (= 1)، والـ DOAC مفضل.",
-        "C": "العد غلط؛ وASA مش بديل.",
-        "D": "ASA مش بديل للـ OAC في AF.",
-        "E": "عنده HTN = 1، وسنه ≥65."
+        "B": "CHADS2 is 1 (not 3), and DOAC is preferred over warfarin.\nالنقاط 1 مش 3 وDOAC مفضل.",
+        "C": "CHADS2 is 1 (not 2), and ASA is inadequate.\nالنقاط 1 وASA غير كافٍ.",
+        "D": "ASA alone is inadequate for a 68-year-old with AF and HTN.\nمحتاج مضاد تجلط فموي مش ASA.",
+        "E": "Hypertension adds 1 CHADS2 point.\nالضغط بيدي نقطة واحدة."
       },
-      "trap_ar": "يحسب العمر نقطة في CHADS2 (ده ≥75).",
+      "trap_ar": "حساب سن 68 جوه CHADS2 أو اختيار ASA فقط.",
       "source": "CCS AF 2020 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Age 68 is below 75 (0 points) plus hypertension (1 point) gives CHADS2 = 1. Under CCS CHADS-65, age ≥ 65 triggers oral anticoagulation with a DOAC preferred.",
+      "rule_en": "Remember both numbers together: report CHADS2 score accurately (age cutoff 75), then apply Canada's CHADS-65 recommendation (OAC cutoff 65).",
+      "rule_ar": "احسب CHADS2 صح (السن من 75) وبعدين طبّق توصية كندا CHADS-65 (مضاد التجلط من 65).",
+      "trap_en": "Adding a point for age 68 inside CHADS2 or recommending ASA alone."
     },
     {
       "id": "RQ-CVS-154",
@@ -5717,17 +5825,21 @@
         "E": "Amiodarone"
       },
       "ans": "E",
-      "why_ar": "في HFrEF: amiodarone (أو dofetilide مش متاح). dronedarone ممنوع في HF شديدة؛ sotalol بيتراكم في الكلى مع QT؛ class IC ممنوع مع structural heart disease.",
+      "why_ar": "في مريض AF مع فشل قلب (EF 30%) وضعف كلى ومحتاج تحكم في النظم، الخيار الأنسب هو amiodarone لأنه آمن على عضلة القلب ومش بيتراكم في الكلى.",
       "wrong": {
-        "A": "contraindicated مع HFrEF.",
-        "B": "renal + proarrhythmia.",
-        "C": "class IC ممنوع في HFrEF/structural disease.",
-        "D": "structural disease."
+        "A": "Dronedarone increases mortality in HFrEF/decompensated HF.\nبيزود الوفيات في فشل القلب.",
+        "B": "Sotalol accumulates in renal impairment, causing high torsades de pointes risk.\nبيتراكم في الكلى ويطوّل QT.",
+        "C": "Propafenone (Class IC) is contraindicated in structural heart disease/HFrEF.\nممنوع في ضعف عضلة القلب.",
+        "D": "Flecainide (Class IC) is contraindicated in structural heart disease/HFrEF.\nممنوع في ضعف عضلة القلب."
       },
-      "trap_ar": "digoxin = rate مش rhythm.",
+      "trap_ar": "استبعاد amiodarone خوفًا من آثاره مع إن كل الخيارات التانية أخطر بكتير هنا.",
       "source": "CCS AF 2020 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In a patient with HFrEF (EF 30%) and renal impairment needing rhythm control for AF, amiodarone is the antiarrhythmic of choice (neutral on HF mortality and no renal dose adjustment).",
+      "rule_en": "Why the others fail in HFrEF + CKD: (1) Class IC (flecainide, propafenone) increases mortality in structural heart disease. (2) Dronedarone increases mortality in severe/recent HF. (3) Sotalol accumulates renally and prolongs QT.",
+      "rule_ar": "ليه الباقي ممنوع مع HFrEF والكلى: (1) flecainide وpropafenone بيزودوا الوفيات في القلب المريض. (2) dronedarone ممنوع في HF الشديد. (3) sotalol بيتراكم في الكلى ويطول QT.",
+      "trap_en": "Avoiding amiodarone due to organ toxicity fears when every other listed option is genuinely dangerous here."
     },
     {
       "id": "RQ-CVS-155",
@@ -5741,17 +5853,21 @@
         "E": "Oral anticoagulant: warfarin or an appropriately dosed DOAC per CrCl (e.g. apixaban); antiplatelets are not alternatives"
       },
       "ans": "E",
-      "why_ar": "في AF الوقاية = OAC. لو CrCl < 15 أو dialysis: warfarin (أو apixaban بحذر). الـ antiplatelets مش بديل.",
+      "why_ar": "للوقاية من السكتة في AF مع ضعف كلى شديد (CrCl ~20)، لازم مضاد تجلط فموي: إما warfarin أو DOAC مناسب للكلى زي apixaban بحذر. مضادات الصفائح مش بديل.",
       "wrong": {
-        "A": "لـ ACS بس.",
-        "B": "مضاد صفايح مش بيمنع سكتة AF.",
-        "C": "مش بديل في CCS.",
-        "D": "لـ ACS بس."
+        "A": "Ticagrelor does not replace OAC for AF stroke prevention.\nمش بديل لمضاد التجلط.",
+        "B": "Clopidogrel alone is inadequate for AF stroke prevention.\nمش بديل كافٍ.",
+        "C": "ASA 81 mg is inferior and not an alternative to OAC in AF.\nمش بديل لمضاد التجلط.",
+        "D": "Prasugrel is for ACS/PCI, not AF stroke prevention.\nمش لـ AF."
       },
-      "trap_ar": "كل الاختيارات القديمة antiplatelets ما عدا warfarin → warfarin.",
+      "trap_ar": "اختيار ASA أو clopidogrel خوفًا من ضعف الكلى.",
       "source": "CCS AF · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For stroke prevention in AF with severe CKD (CrCl ~20 mL/min), use an oral anticoagulant — warfarin or a renally appropriate DOAC such as apixaban (with caution per criteria). Antiplatelets are NOT alternatives.",
+      "rule_en": "AF stroke prevention at CrCl 15 to 29 mL/min: warfarin works at any CrCl; apixaban may be used cautiously (dose-adjust per age ≥ 80, weight ≤ 60 kg, SCr ≥ 133 µmol/L). Avoid dabigatran (< 30).",
+      "rule_ar": "في CrCl بين 15 و29: warfarin مناسب، وapixaban بحذر مع مراجعة شروط تقليل الجرعة (السن ≥ 80، الوزن ≤ 60 kg، الكرياتينين ≥ 133 µmol/L). وتجنب dabigatran تحت 30.",
+      "trap_en": "Switching to ASA or clopidogrel because kidney function is low."
     },
     {
       "id": "RQ-CVS-171",
@@ -5765,17 +5881,21 @@
         "E": "CYP2C9 (and 1A2)"
       },
       "ans": "E",
-      "why_ar": "S-warfarin بيتكسر بـ 2C9.",
+      "why_ar": "دواء fluvoxamine بيرفع INR مع warfarin لأنه بيثبط إنزيم CYP2C9 (المسؤول عن تكسير S-warfarin القوي) وCYP1A2.",
       "wrong": {
-        "A": "مش طريق warfarin الأساسي.",
-        "B": "R-warfarin جزئي.",
-        "C": "warfarin مش P-gp substrate مهم.",
-        "D": "S-warfarin بيتكسر بـ 2C9 مش 2D6."
+        "A": "UGT is not the primary metabolic driver of this interaction.\nمش المسار الأساسي هنا.",
+        "B": "CYP3A4 alone misses the potent S-warfarin CYP2C9 inhibition.\nالإنزيم الأهم هو CYP2C9.",
+        "C": "P-gp is not the main mechanism for warfarin-fluvoxamine.\nمش آلية التفاعل هنا.",
+        "D": "CYP2D6 does not metabolize warfarin.\nCYP2D6 مش بيكسر warfarin."
       },
-      "trap_ar": "2D6 (fluoxetine/paroxetine).",
+      "trap_ar": "اختيار CYP2D6 أو CYP3A4 فقط بدل CYP2C9.",
       "source": "CPS · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Fluvoxamine raises warfarin INR primarily by strongly inhibiting CYP2C9 (and CYP1A2), blocking clearance of the more active S-warfarin enantiomer (CYP2C9) and R-warfarin (CYP1A2).",
+      "rule_en": "Warfarin enantiomer metabolism: S-warfarin (more potent) is cleared by CYP2C9; R-warfarin is cleared by CYP1A2 and CYP3A4. Fluvoxamine inhibits CYP2C9 and CYP1A2.",
+      "rule_ar": "تكسير warfarin: الشكل الأقوى S-warfarin بيتكسر بـ CYP2C9، وR-warfarin بـ CYP1A2 و3A4. ودواء fluvoxamine بيثبط CYP2C9 و1A2.",
+      "trap_en": "Picking CYP2D6 (that's fluoxetine/paroxetine's hallmark enzyme) or CYP3A4 alone."
     },
     {
       "id": "RQ-CVS-185",
@@ -5789,17 +5909,21 @@
         "E": "Refuse to serve him"
       },
       "ans": "C",
-      "why_ar": "autonomy + continued education (shared decision-making).",
+      "why_ar": "احترم استقلالية المريض (autonomy) بعد الشرح الكافي: اسمع مخاوفه الحقيقية (زي الخوف من النزيف أو التكلفة)، وثّق النقاش، وتابع معاه بلطف في الزيارات الجاية.",
       "wrong": {
-        "A": "غلط؛ فقدان فرصة.",
-        "B": "غلط؛ غير أخلاقي.",
-        "D": "غلط؛ breach of confidentiality.",
-        "E": "رفض الخدمة عقاب وبيقطع العلاقة اللي ممكن تقنعه بعدين."
+        "A": "Never discussing it again misses future chances as trust and insight evolve.\nعدم فتح الموضوع تاني يضيع فرص حماية المريض.",
+        "B": "Dispensing without informing violates informed consent completely.\nمخالف تمامًا لموافقة المريض.",
+        "D": "Involving family without consent breaches confidentiality.\nانتهاك لسرية المريض.",
+        "E": "Refusing service for declining a therapy is unprofessional and unethical.\nتصرف غير مهني."
       },
-      "trap_ar": "\"leave him\".",
+      "trap_ar": "إبلاغ العائلة بدون إذن (انتهاك خصوصية) أو اليأس وعدم المتابعة للأبد.",
       "source": "NAPRA / CCS AF · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Respect patient autonomy after informed counseling: explore his specific concerns (bleeding fears, monitoring burden, cost), document the discussion clearly, and keep revisiting the decision empathetically over time.",
+      "rule_en": "Patient refusing high-value preventive therapy (e.g., OAC in AF): (1) Explore reasons empathetically. (2) Clarify absolute stroke vs bleeding risks. (3) Respect autonomy and document. (4) Re-engage periodically — never abandon or breach privacy.",
+      "rule_ar": "لو المريض رفض علاج وقائي مهم: (1) افهم أسبابه بتعاطف. (2) وضّح له فرق خطر السكتة مقابل النزيف. (3) احترم قراره ووثّقه. (4) ارجع افتح الموضوع بلطف لاحقًا.",
+      "trap_en": "Contacting family without consent (privacy breach!) or giving up permanently after one refusal."
     },
     {
       "id": "RQ-CVS-191",
@@ -5813,17 +5937,21 @@
         "E": "Clopidogrel"
       },
       "ans": "C",
-      "why_ar": "CCS AF: DOAC مفضّل عن warfarin.",
+      "why_ar": "في الرجفان الأذيني غير الصمامي مع CHADS-65 موجب وكلى كويسة (CrCl 60)، CCS بتفضّل DOAC (زي rivaroxaban أو غيره) على warfarin.",
       "wrong": {
-        "A": "غلط؛ warfarin مقبول لكن DOAC مفضّل (أقل نزيف مخ).",
-        "B": "غلط؛ ASA مش كفاية للوقاية من stroke في AF.",
-        "D": "غلط؛ DAPT أضعف من OAC وبنفس النزيف تقريباً.",
-        "E": "غلط؛ clopidogrel مش بديل anticoagulant."
+        "A": "Warfarin is second-line to DOACs for non-valvular AF.\nwarfarin خط ثاني بعد DOACs.",
+        "B": "ASA is ineffective compared with OAC in AF.\nASA غير كافٍ.",
+        "D": "ASA plus clopidogrel is inferior to DOACs with similar bleeding risk.\nأقل حماية مع نفس خطر النزيف.",
+        "E": "Clopidogrel alone is inappropriate for AF stroke prevention.\nغير مناسب لـ AF."
       },
-      "trap_ar": "ASA.",
+      "trap_ar": "اختيار warfarin كخط أول أو مضادات الصفائح.",
       "source": "CCS AF 2020 · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For non-valvular AF with CHADS-65 positive status and good renal function (CrCl 60 mL/min), CCS recommends a DOAC (such as rivaroxaban, apixaban, edoxaban, or dabigatran) over warfarin.",
+      "rule_en": "DOACs beat warfarin in non-valvular AF (similar or better stroke prevention, ~50% lower intracranial hemorrhage, no routine INR). Use warfarin instead for mechanical valves or moderate-to-severe mitral stenosis.",
+      "rule_ar": "الـ DOACs مفضلة على warfarin في AF غير الصمامي (حماية ممتازة ونزيف مخ أقل بكتير وبدون INR). نستخدم warfarin فقط في الصمام الميكانيكي أو ضيق الميترالي المتوسط/الشديد.",
+      "trap_en": "Choosing warfarin first-line out of habit or picking antiplatelet regimens."
     },
     {
       "id": "RQ-CVS-195",
@@ -5837,17 +5965,21 @@
         "E": "Hypothyroidism"
       },
       "ans": "B",
-      "why_ar": "dronedarone زاد الوفيات في HF شديد أو غير مستقر (ANDROMEDA) وفي permanent AF (PALLAS)؛ فهو ممنوع في HF ده. مالوش اليود اللي في amiodarone فمش مشكلته الغدة.",
+      "why_ar": "دواء dronedarone ممنوع تمامًا في فشل القلب الشديد أو غير المستقر حديثًا لأن دراسة ANDROMEDA أثبتت إنه بيضاعف الوفيات.",
       "wrong": {
-        "A": "غلط: السن لوحده مش contraindication.",
-        "C": "غلط: الضغط العالي مش مانع؛ بالعكس ممكن يتاخد في AF مع ضغط عالي.",
-        "D": "غلط: القصور الكلوي البسيط مش contraindication؛ وdronedarone ممكن يرفع الكرياتينين شوية من غير ضرر حقيقي.",
-        "E": "غلط: الغدة الدرقية مشكلة amiodarone (فيه يود)، مش dronedarone."
+        "A": "Age over 60 alone does not contraindicate dronedarone.\nالسن مش مانع.",
+        "C": "Hypertension does not contraindicate dronedarone.\nالضغط مش مانع.",
+        "D": "Mild renal impairment is not a contraindication.\nالضعف البسيط في الكلى مش مانع.",
+        "E": "Dronedarone lacks iodine, so hypothyroidism is NOT its contraindication.\nمفيهوش يود فمش ده المانع."
       },
-      "trap_ar": "اختيار hypothyroidism لأنك بتفتكر amiodarone؛ dronedarone = ممنوع في HF والـ permanent AF.",
+      "trap_ar": "اختيار كسل الغدة الدرقية؛ ده يخص amiodarone مش dronedarone.",
       "source": "Dronedarone (Multaq) product monograph; CCS AF guideline 2020 · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dronedarone is strictly contraindicated in patients with NYHA IV or recently decompensated heart failure / reduced EF because ANDROMEDA showed doubled mortality.",
+      "rule_en": "Dronedarone contraindications: NYHA IV or recently decompensated HF, permanent AF, severe liver impairment, pregnancy, strong CYP3A4 inhibitors.",
+      "rule_ar": "موانع dronedarone: فشل القلب الشديد/غير المستقر حديثًا، الرجفان الأذيني الدائم، قصور الكبد الشديد، ومثبطات CYP3A4 القوية.",
+      "trap_en": "Picking hypothyroidism — that concern applies to iodine-containing amiodarone, NOT dronedarone."
     },
     {
       "id": "RQ-CVS-222",
@@ -5861,17 +5993,21 @@
         "E": "Store capsules in a pill organizer for 1 month"
       },
       "ans": "C",
-      "why_ar": "فتح كبسولة dabigatran بيزوّد الامتصاص لحد 75% وخطر النزيف. وكمان لازم تفضل في العبوة الأصلية (حساسة للرطوبة)، ومع الأكل لو عملت حرقان.",
+      "why_ar": "كبسولات dabigatran لازم تتبلع كاملة من غير فتح أو مضغ أو كسر لأن فتحها بيزود الامتصاص لحد 75% ويعرض المريض لنزيف خطير.",
       "wrong": {
-        "A": "غلط: ممكن يتاخد مع الأكل أو من غيره، والأكل بيقلّل عسر الهضم.",
-        "B": "غلط: الخضار الورقي (فيتامين K) بيأثر على warfarin بس.",
-        "D": "غلط: مفيش متابعة INR مع dabigatran؛ ده لـ warfarin بس.",
-        "E": "غلط: الكبسولات حساسة للرطوبة ولازم تفضل في عبوتها الأصلية."
+        "A": "May be taken with or without food (with food helps dyspepsia).\nمع أو بدون أكل.",
+        "B": "Green leafy vegetables/vitamin K do NOT affect dabigatran.\nفيتامين K مبيأثرش عليه.",
+        "D": "DOACs do NOT require routine weekly INR monitoring.\nمش محتاج تحليل INR.",
+        "E": "Never store in a pill organizer — moisture degrades dabigatran.\nممنوع في منظم الأدوية."
       },
-      "trap_ar": "نقل نصايح warfarin لكل مضادات التجلط.",
+      "trap_ar": "تطبيق قواعد warfarin (الخضروات الورقية أو INR) على DOAC.",
       "source": "Pradaxa monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dabigatran capsules must be swallowed whole — opening, chewing, or crushing increases absorption up to 75% and raises severe bleeding risk.",
+      "rule_en": "Dabigatran safety points: swallow whole, keep in original container (discard 4 mo after opening bottle), take with food if dyspepsia, NO routine INR monitoring.",
+      "rule_ar": "سلامة dabigatran: تُبلع كاملة، تفضل في عبوتها الأصلية (وتُرمى بعد 4 شهور من الفتح)، مع الأكل لو فيه حرقان، ومش محتاجة INR.",
+      "trap_en": "Applying warfarin rules (green leafy vegetables, weekly INR) to a DOAC."
     },
     {
       "id": "RQ-CVS-239",
@@ -5885,17 +6021,21 @@
         "E": "CHADS-65"
       },
       "ans": "A",
-      "why_ar": "NYHA: I بدون أعراض مع المجهود العادي، II أعراض مع مجهود عادي، III مع مجهود أقل من العادي، IV أعراض في الراحة.",
+      "why_ar": "تصنيف NYHA (من I إلى IV) بيصف شدة أعراض فشل القلب بناءً على قدرة المريض على المجهود البدني.",
       "wrong": {
-        "B": "غلط: CURB-65 لشدة الالتهاب الرئوي.",
-        "C": "غلط: FEV1 لقياس وظيفة الرئة (ربو/COPD).",
-        "D": "غلط: رسم القلب بيساعد في التشخيص بس مش تصنيف شدة الأعراض.",
-        "E": "غلط: CHADS-65 لقرار منع الجلطات في AF."
+        "B": "CURB-65 grades community-acquired pneumonia severity.\nCURB-65 للالتهاب الرئوي.",
+        "C": "FEV1 measures airflow obstruction in COPD/asthma.\nFEV1 لـ COPD والربو.",
+        "D": "ECG assesses cardiac rhythm/ischemia, not functional HF class.\nECG للتخطيط مش لتصنيف الأعراض.",
+        "E": "CHADS-65 estimates stroke risk in atrial fibrillation.\nCHADS-65 للرجفان الأذيني."
       },
-      "trap_ar": "الخلط بين أدوات التقييم المختلفة.",
+      "trap_ar": "الخلط بين NYHA وCHADS-65 أو CURB-65.",
       "source": "CCS HF guideline · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The NYHA functional classification (Classes I to IV) grades the severity of heart failure symptoms based on physical exertion tolerance.",
+      "rule_en": "Know your Canadian CV scores: NYHA (I–IV) = HF symptom severity; CHADS-65 = AF stroke risk; CURB-65 = pneumonia severity.",
+      "rule_ar": "فرّق بين المقاييس: NYHA لشدة أعراض فشل القلب، CHADS-65 لخطر السكتة في AF، وCURB-65 لشدة الالتهاب الرئوي.",
+      "trap_en": "Confusing CHADS-65 (AF stroke) or CURB-65 (pneumonia) with NYHA (HF symptoms)."
     },
     {
       "id": "RQ-CVS-261",
@@ -5909,17 +6049,21 @@
         "E": "Chest X-ray / pulmonary function"
       },
       "ans": "C",
-      "why_ar": "amiodarone بيتابع: TSH (hypo/hyper)، LFTs، صدر (pulmonary fibrosis)، عين (corneal deposits/optic neuropathy)، ECG، وجلد (photosensitivity/blue-grey). الدم الخفي في البراز مالوش علاقة.",
+      "why_ar": "تحليل الدم الخفي في البراز مش من متابعات amiodarone الروتينية. المتابعة تشمل: الغدة (TSH)، الكبد، الرئة، العين، والـ ECG.",
       "wrong": {
-        "A": "مش ده: amiodarone فيه يود وبيعمل hypo أو hyperthyroidism، فـ TSH لازم يتابع.",
-        "B": "مش ده: بيعمل hepatotoxicity فالـ LFTs بتتابع، فده صح.",
-        "D": "مش ده: corneal microdeposits وoptic neuropathy بيستدعوا فحص عين، فده صح.",
-        "E": "مش ده: pulmonary fibrosis أخطر سمية، فالصدر بيتابع، فده صح."
+        "A": "TSH every 6 months detects amiodarone-induced hypo- or hyperthyroidism.\nلازم متابعة TSH كل 6 شهور.",
+        "B": "LFTs every 6 months monitor for hepatotoxicity.\nلازم متابعة وظائف الكبد.",
+        "D": "Eye exams monitor corneal deposits and rare optic neuropathy.\nفحص العين مهم.",
+        "E": "Chest X-ray/PFTs screen for serious pulmonary fibrosis.\nأشعة الصدر ووظائف التنفس مهمة."
       },
-      "trap_ar": "كلمة EXCEPT؛ افتكر الـ TLC-SEE: Thyroid, Liver, Chest, Skin, Eye, ECG.",
+      "trap_ar": "تفويت كلمة EXCEPT في آخر السؤال.",
       "source": "CPS amiodarone; CCS AF guideline · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Fecal occult blood testing is NOT part of routine amiodarone toxicity monitoring. Routine surveillance covers thyroid (TSH), liver (AST/ALT), lungs (CXR/PFTs), eyes (corneal deposits/optic neuropathy), and ECG.",
+      "rule_en": "Amiodarone monitoring schedule: (1) Baseline: TSH, LFTs, CXR, PFTs, ECG, eye exam. (2) Ongoing: TSH and LFTs every 6 months, plus periodic CXR/eye/ECG and sun-protection advice (photosensitivity, blue-grey skin).",
+      "rule_ar": "متابعة amiodarone: (1) قبل البداية: TSH والكبد وأشعة صدر ووظائف تنفس وعين وECG. (2) بعدها: TSH والكبد كل 6 شهور، مع واقي شمس.",
+      "trap_en": "Missing the word EXCEPT."
     },
     {
       "id": "RQ-CVS-270",
@@ -5933,17 +6077,21 @@
         "E": "Clopidogrel"
       },
       "ans": "B",
-      "why_ar": "CCS: DOACs مفضلة على warfarin في AF غير الصمامي ومش محتاجة INR. antiplatelets مش كفاية للوقاية من السكتة في AF.",
+      "why_ar": "لو مريض AF غير الصمامي مش منتظم على تحليل INR مع warfarin، التحويل لـ DOAC بيلغي الحاجة لمتابعة INR وبيحافظ على حماية ممتازة من السكتة.",
       "wrong": {
-        "A": "غلط: prasugrel للـ ACS مع PCI، ومش بيمنع سكتة الـ AF.",
-        "C": "غلط: ASA مش موصى بيه للوقاية من السكتة في AF.",
-        "D": "غلط: ASA/dipyridamole للسكتة غير المرتبطة بـ AF.",
-        "E": "غلط: clopidogrel لوحده ضعيف جداً للوقاية من السكتة في AF."
+        "A": "Prasugrel is not for AF stroke prevention.\nمش للـ AF.",
+        "C": "ASA is markedly inferior to OAC for AF stroke prevention.\nأضعف بكتير من مضاد التجلط.",
+        "D": "ASA/dipyridamole is for non-cardioembolic stroke, not AF.\nمش للرجفان الأذيني.",
+        "E": "Clopidogrel alone is inadequate for AF stroke prevention.\nغير كافٍ للوقاية في AF."
       },
-      "trap_ar": "الالتزام كمان مهم مع DOACs (نص عمر قصير)؛ نعلمه ميفوتش جرعات.",
+      "trap_ar": "التحويل إلى ASA أو clopidogrel لمجرد إن المريض مبيعملش INR.",
       "source": "CCS AF guidelines 2020+ · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a patient with non-valvular AF who struggles to adhere to INR monitoring on warfarin, switching to a DOAC (apixaban, rivaroxaban, edoxaban, or dabigatran) removes the INR burden while maintaining or improving stroke protection.",
+      "rule_en": "Poor TTR or poor INR adherence on warfarin (non-valvular AF) is a prime reason to switch to a DOAC — counsel that daily adherence to DOACs is still crucial because of their shorter half-life.",
+      "rule_ar": "عدم الانتظام في INR سبب ممتاز للتحويل إلى DOAC، مع التنبيه إن الالتزام اليومي مهم جدًا لأن عمر نصفه قصير.",
+      "trap_en": "Stepping down to ASA or clopidogrel when INR monitoring fails."
     },
     {
       "id": "RQ-CVS-283",
@@ -5957,17 +6105,21 @@
         "E": "INR may increase, raising bleeding risk; check INR within 3 to 5 days"
       },
       "ans": "E",
-      "why_ar": "أغلب المضادات الحيوية (حتى الـ amoxicillin) ممكن ترفع الـ INR (قتل بكتيريا الأمعاء اللي بتعمل فيتامين K مع العدوى نفسها). تابع الـ INR خلال 3–5 أيام. أقوى التداخلات: cotrimoxazole، metronidazole، fluconazole، clarithromycin، ciprofloxacin.",
+      "why_ar": "حتى المضادات الحيوية العادية زي amoxicillin ممكن ترفع INR عند مرضى warfarin (بسبب تقليل بكتيريا الأمعاء اللي بتصنع فيتامين K وتأثير العدوى نفسها). عشان كده لازم نعيد تحليل INR خلال 3 إلى 5 أيام.",
       "wrong": {
-        "A": "ارتفاع الـ INR معناه نزيف أكتر، مش أقل.",
-        "B": "فيه تداخل ممكن حتى لو أضعف من cotrimoxazole أو metronidazole.",
-        "C": "إيقاف الـ warfarin مش ضروري؛ المتابعة والتعديل كفاية.",
-        "D": "المضاد الحيوي بيرفع الـ INR، مش بيقلله."
+        "A": "A higher INR INCREASES bleeding risk rather than lowering it.\nارتفاع INR بيزود خطر النزيف.",
+        "B": "INR rises do occur with amoxicillin via gut flora and illness effects.\nفي احتمال حقيقي لارتفاع INR.",
+        "C": "Warfarin should be monitored and adjusted, NOT stopped routinely for amoxicillin.\nبنراقب ونعدّل مش بنوقف warfarin.",
+        "D": "Antibiotics typically raise rather than lower INR.\nعادة بيرتفع مش بينزل."
       },
-      "trap_ar": "amoxicillin \"آمن\"؛ لأ، تابع INR مع أي مضاد حيوي.",
+      "trap_ar": "اختيار 'مفيش تفاعل' لأن amoxicillin مش مثبط قوي لـ CYP.",
       "source": "Warfarin interactions · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Even antibiotics without strong direct CYP inhibition (like amoxicillin) can raise warfarin INR by reducing vitamin K-producing gut flora and via the underlying infection itself — recheck INR within 3 to 5 days.",
+      "rule_en": "Warfarin plus ANY new systemic antibiotic: advise watching for bleeding signs and recheck INR in 3 to 5 days. Highest-risk antibiotics (TMP-SMX, metronidazole, fluconazole, clarithromycin, ciprofloxacin) often need proactive warfarin dose reduction.",
+      "rule_ar": "warfarin مع أي مضاد حيوي جديد: راقب علامات النزيف وعيد INR خلال 3 إلى 5 أيام. ومع المضادات القوية (TMP-SMX وmetronidazole وfluconazole وclarithromycin وciprofloxacin) غالبًا بنقلل الجرعة بدري.",
+      "trap_en": "Choosing 'no interaction' because amoxicillin is not a classic CYP2C9 inhibitor."
     },
     {
       "id": "RQ-CVS-284",
@@ -5981,17 +6133,21 @@
         "E": "Amiodarone"
       },
       "ans": "C",
-      "why_ar": "الـ carbamazepine محفز إنزيمات (CYP2C9/3A4) فبيسرّع أيض الـ warfarin ويقلل الـ INR (خطر جلطة). محفزات تانية: rifampin، phenytoin، phenobarbital، St John wort. الباقي بيرفعوا الـ INR.",
+      "why_ar": "دواء carbamazepine محفز قوي لإنزيمات الكبد (CYP2C9 و3A4) فبيسرّع تكسير warfarin، وده بيؤدي إلى نزول INR وزيادة خطر الجلطات. باقي الاختيارات كلها مثبطات بترفع INR.",
       "wrong": {
-        "A": "الـ cotrimoxazole من أقوى رافعي الـ INR (مثبط CYP2C9).",
-        "B": "الـ ciprofloxacin بيرفع الـ INR (مثبط CYP1A2).",
-        "D": "الـ clarithromycin مثبط لـ CYP3A4 فبيرفع الـ INR.",
-        "E": "الـ amiodarone بيرفع الـ INR بقوة، ولازم نقلل الـ warfarin 30–50%."
+        "A": "TMP-SMX strongly inhibits CYP2C9 and RAISES INR.\nبيرفع INR بقوة.",
+        "B": "Ciprofloxacin inhibits CYP1A2 and RAISES INR.\nبيرفع INR.",
+        "D": "Clarithromycin inhibits CYP3A4 and RAISES INR.\nبيرفع INR.",
+        "E": "Amiodarone strongly inhibits warfarin metabolism and RAISES INR (cut dose 30 to 50%).\nبيرفع INR بقوة ولازم تقليل warfarin 30 إلى 50%."
       },
-      "trap_ar": "inducers = INR نازل؛ inhibitors = INR طالع.",
+      "trap_ar": "عكس أثر المحفزات والمثبطات على INR.",
       "source": "Warfarin interactions · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Carbamazepine is a potent CYP2C9/CYP3A4 enzyme inducer that accelerates warfarin clearance, lowering INR and increasing thromboembolic clot risk. The other four choices are CYP inhibitors that RAISE INR.",
+      "rule_en": "Warfarin CYP inducers (LOWER INR — clot risk): carbamazepine, rifampin, phenobarbital, long-term phenytoin, St. John's wort. Inhibitors (RAISE INR — bleed risk): TMP-SMX, ciprofloxacin, clarithromycin, amiodarone, metronidazole, fluconazole.",
+      "rule_ar": "محفزات بتنزل INR (خطر جلطة): carbamazepine وrifampin وphenobarbital وphenytoin وSt. John's wort. مثبطات بترفع INR (خطر نزيف): TMP-SMX وciprofloxacin وclarithromycin وamiodarone وmetronidazole وfluconazole.",
+      "trap_en": "Flipping inducer and inhibitor effects on INR."
     },
     {
       "id": "RQ-CVS-292",
@@ -6005,17 +6161,21 @@
         "E": "Hypothyroidism and gout"
       },
       "ans": "C",
-      "why_ar": "الـ HAS-BLED: Hypertension (غير منضبط)، Abnormal renal/liver، Stroke، Bleeding history، Labile INR، Elderly (أكتر من 65)، Drugs (ASA/NSAIDs) or alcohol. السكر مش جزء منه (هو في CHADS2 للجلطة).",
+      "why_ar": "في مقياس النزيف HAS-BLED، السن فوق 65 سنة (E) والضغط غير المضبوط (H) الاتنين بيزودوا خطر النزيف وكل واحد بنقطة.",
       "wrong": {
-        "A": "السكر والدهون مش من عناصر HAS-BLED.",
-        "B": "الربو مش من عوامل خطر النزيف، والـ ACS مش عنصر مستقل في HAS-BLED.",
-        "D": "الجنس والسمنة مش من عناصر HAS-BLED.",
-        "E": "الغدة والنقرس مش جزء من الـ score."
+        "A": "Diabetes and hyperlipidemia are NOT HAS-BLED components.\nمش في HAS-BLED.",
+        "B": "Recent ACS and asthma are NOT HAS-BLED components.\nمش في HAS-BLED.",
+        "D": "Female sex and obesity are NOT HAS-BLED components.\nمش في HAS-BLED.",
+        "E": "Hypothyroidism and gout are NOT HAS-BLED components.\nمش في HAS-BLED."
       },
-      "trap_ar": "السكر في CHADS2 (جلطة) مش في HAS-BLED (نزيف).",
+      "trap_ar": "إدخال السكري أو الجنس في HAS-BLED بدل ما هما في مقاييس الجلطة.",
       "source": "HAS-BLED · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In the HAS-BLED bleeding risk score, age over 65 (Elderly) and uncontrolled hypertension (SBP > 160 mmHg) both contribute 1 point each.",
+      "rule_en": "HAS-BLED mnemonic (9 points max): H = Hypertension (uncontrolled SBP > 160), A = Abnormal renal/liver (1 each), S = Stroke, B = Bleeding history, L = Labile INR, E = Elderly (> 65 y), D = Drugs (ASA/NSAIDs) or alcohol (1 each). Diabetes is NOT in HAS-BLED.",
+      "rule_ar": "حروف HAS-BLED: ضغط عالي، خلل كلى أو كبد، سكتة، نزيف سابق، INR متذبذب، سن فوق 65، أدوية (ASA/NSAIDs) أو كحول. السكري مش فيها.",
+      "trap_en": "Mixing diabetes or female sex (stroke-score items) into HAS-BLED."
     },
     {
       "id": "RQ-CVS-293",
@@ -6029,17 +6189,21 @@
         "E": "AF lasting more than 7 days that needs cardioversion"
       },
       "ans": "D",
-      "why_ar": "الأنواع: paroxysmal = بتقف لوحدها خلال 7 أيام (غالباً أقل من 24 ساعة)، persistent = أكتر من 7 أيام، long-standing persistent = أكتر من سنة، permanent = قررنا ما نرجعش للـ sinus rhythm.",
+      "why_ar": "الرجفان الأذيني المتقطع (paroxysmal AF) هو نوبات بتنتهي لوحدها أو بتدخل طبي خلال 7 أيام (وغالباً أقل من 24 ساعة).",
       "wrong": {
-        "A": "أكتر من سنة مستمرة = long-standing persistent.",
-        "B": "التخلي عن محاولة الـ rhythm control = permanent AF.",
-        "C": "سرعة البطين مش هي اللي بتحدد النوع؛ المدة هي المعيار.",
-        "E": "أكتر من 7 أيام = persistent AF."
+        "A": "Continuous AF > 1 year is long-standing persistent AF.\nده النوع long-standing persistent.",
+        "B": "Abandoning rhythm control defines permanent AF.\nده النوع permanent.",
+        "C": "Rapid ventricular rate can occur in any AF subtype.\nمش تعريف النوع.",
+        "E": "AF > 7 days requiring cardioversion defines persistent AF.\nده النوع persistent."
       },
-      "trap_ar": "24 ساعة مقابل 7 أيام؛ paroxysmal حتى 7 أيام.",
+      "trap_ar": "الخلط بين المتقطع (أقل من 7 أيام) والمستمر (أكتر من 7 أيام).",
       "source": "CCS AF · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Paroxysmal atrial fibrillation refers to recurrent episodes that terminate spontaneously or with intervention within 7 days (most commonly within 24 hours).",
+      "rule_en": "AF duration subtypes: (1) Paroxysmal: ends within 7 days. (2) Persistent: lasts longer than 7 days. (3) Long-standing persistent: lasts longer than 1 year. (4) Permanent: rhythm control abandoned by shared decision.",
+      "rule_ar": "أنواع AF: (1) Paroxysmal: يقف خلال 7 أيام. (2) Persistent: أكتر من 7 أيام. (3) Long-standing persistent: أكتر من سنة. (4) Permanent: تم الاتفاق على الاكتفاء بتهدئة النبض.",
+      "trap_en": "Confusing paroxysmal (≤ 7 days) with persistent (> 7 days) or permanent AF."
     },
     {
       "id": "RQ-CVS-294",
@@ -6053,17 +6217,21 @@
         "E": "A single dose of digoxin"
       },
       "ans": "A",
-      "why_ar": "الـ pill-in-the-pocket = جرعة واحدة flecainide أو propafenone وقت النوبة، مع beta-blocker أو diltiazem/verapamil قبلها (عشان ما يتحولش لـ atrial flutter بتوصيل 1:1). شرط: قلب سليم بنيوياً، وأول جرعة تحت مراقبة.",
+      "why_ar": "في نوبات AF المتباعدة مع قلب سليم، خطة pill-in-the-pocket بتعتمد على جرعة واحدة بالفم من flecainide أو propafenone مع بيتا بلوكر أو non-DHP CCB.",
       "wrong": {
-        "B": "الـ dronedarone يومياً للمحافظة على الإيقاع، مش وقت النوبة.",
-        "C": "الـ amiodarone يومياً مش pill-in-the-pocket، وأعراضه الجانبية كتير.",
-        "D": "الـ sotalol مش بيتاخد وقت اللزوم؛ محتاج بدء تحت مراقبة QT.",
-        "E": "الـ digoxin ما بيرجعش الـ sinus rhythm، بيتحكم في السرعة بس."
+        "B": "Dronedarone is maintenance rhythm control, not pill-in-the-pocket.\nمش للـ pill-in-the-pocket.",
+        "C": "Amiodarone is daily maintenance therapy with systemic toxicities.\nمش للـ pill-in-the-pocket.",
+        "D": "Sotalol is not used PRN due to QT/torsades risk.\nمش PRN.",
+        "E": "Digoxin slows AV conduction but does not cardiovert AF.\nمش بيحوّل النظم."
       },
-      "trap_ar": "\"sotalol, diltiazem\" في الكتاب؛ الصح flecainide/propafenone + AV blocker.",
+      "trap_ar": "اختيار amiodarone اليومي أو digoxin.",
       "source": "CCS AF · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In infrequent paroxysmal AF with normal LV function and no structural heart disease, pill-in-the-pocket uses a single oral dose of flecainide or propafenone combined with an AV-nodal blocker (beta-blocker or non-DHP CCB).",
+      "rule_en": "Always pair Class IC pill-in-the-pocket with an AV-nodal blocker to prevent conversion into atrial flutter with dangerous 1:1 conduction. Test the first dose in a monitored clinical setting.",
+      "rule_ar": "لازم تاخد مع flecainide أو propafenone دواء يبطئ AV node عشان نمنع تحول الحالة لرفرفة أذينية سريعة 1:1، وتكون أول جرعة تحت مراقبة طبية.",
+      "trap_en": "Picking daily amiodarone/dronedarone or digoxin (does not convert AF)."
     },
     {
       "id": "RQ-CVS-299",
@@ -6077,17 +6245,21 @@
         "E": "It dissolves existing clots"
       },
       "ans": "D",
-      "why_ar": "الـ warfarin بيثبط vitamin K epoxide reductase (VKORC1)، فالكبد ما يعملش عوامل II وVII وIX وX (وبروتين C وS) بشكل فعال. التأثير الكامل بياخد 5–7 أيام لأن العوامل القديمة لازم تخلص.",
+      "why_ar": "دواء warfarin بيثبط إنزيم VKORC1، فالكبد مش بيقدر يصنع عوامل التجلط المعتمدة على فيتامين K (II وVII وIX وX وكمان بروتين C وS). عشان كده مفعوله الكامل بياخد 5 إلى 7 أيام.",
       "wrong": {
-        "A": "تثبيط P2Y12 آلية الـ clopidogrel والـ ticagrelor.",
-        "B": "التثبيط المباشر لـ Xa آلية الـ rivaroxaban والـ apixaban.",
-        "C": "تثبيط thromboxane A2 ده آلية الـ ASA.",
-        "E": "إذابة الجلطة دور الـ thrombolytics زي alteplase."
+        "A": "Blocking P2Y12 describes clopidogrel, prasugrel, and ticagrelor.\nده عمل مثبطات P2Y12.",
+        "B": "Direct factor Xa inhibition describes apixaban, rivaroxaban, and edoxaban.\nده عمل DOACs.",
+        "C": "Thromboxane A2 inhibition describes aspirin.\nده عمل الأسبرين.",
+        "E": "Anticoagulants prevent new/growing clots; fibrinolytics (alteplase) dissolve existing clots.\nمذيبات الجلطة هي اللي بتدوّب الجلطات."
       },
-      "trap_ar": "كل مضادات التجلط بتتلخبط؛ warfarin = vitamin K factors.",
+      "trap_ar": "الخلط بين warfarin ومثبطات Xa أو مذيبات الجلطة.",
       "source": "Warfarin · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Warfarin inhibits vitamin K epoxide reductase (VKORC1), impairing hepatic synthesis of active vitamin K-dependent clotting factors II, VII, IX, and X (as well as anticoagulant proteins C and S).",
+      "rule_en": "Warfarin targets factors II, VII, IX, X (plus proteins C and S — notice protein C drops early, causing transient hypercoagulability if unbridged in acute VTE!). It does NOT dissolve existing clots.",
+      "rule_ar": "warfarin بيوقف تصنيع العوامل II وVII وIX وX وبروتين C وS، ومش بيدوّب الجلطات الموجودة أصلًا.",
+      "trap_en": "Confusing warfarin with direct factor Xa inhibitors (DOACs) or fibrinolytics (dissolve clots)."
     },
     {
       "id": "RQ-CVS-300",
@@ -6101,17 +6273,21 @@
         "E": "Candesartan"
       },
       "ans": "A",
-      "why_ar": "الـ beta-agonists زي salbutamol (خصوصاً بجرعات عالية) والـ theophylline والكافيين والكحول الكتير والـ thyroxine الزيادة ممكن يحفّزوا AF. الـ amiodarone والـ dronedarone علاجات للـ AF.",
+      "why_ar": "الجرعات العالية من salbutamol (موسّع شعب beta-2 agonist) بتنشّط القلب وممكن تسبب رجفان أذيني (زي الكحول والكافيين وtheophylline وفرط الغدة).",
       "wrong": {
-        "B": "الـ metoprolol بيتحكم في سرعة القلب في الـ AF.",
-        "C": "الـ dronedarone بيتستخدم للمحافظة على الـ sinus rhythm.",
-        "D": "الـ amiodarone بيتستخدم لعلاج الـ AF والتحكم في الإيقاع.",
-        "E": "الـ candesartan ARB ومش بيحفز AF."
+        "B": "Metoprolol slows heart rate and treats AF.\nmetoprolol بيعالج AF.",
+        "C": "Dronedarone maintains sinus rhythm in AF.\ndronedarone بيعالج AF.",
+        "D": "Amiodarone treats and suppresses AF.\namiodarone بيعالج AF.",
+        "E": "Candesartan does not trigger AF (ARBs may reduce AF recurrence).\ncandesartan مش بيحفّز AF."
       },
-      "trap_ar": "محفزات AF: beta-agonists، theophylline، thyroxine، كحول.",
+      "trap_ar": "الخلط بين الأدوية اللي بتحفّز AF واللي بتعالجه.",
       "source": "Drug-induced AF · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "High-dose beta-2 agonists such as salbutamol stimulate cardiac adrenergic tone and can precipitate atrial fibrillation (along with excess alcohol, caffeine, theophylline, and hyperthyroidism).",
+      "rule_en": "Common AF triggers to screen for: hyperthyroidism, alcohol ('holiday heart'), high-dose beta-2 agonists (salbutamol), theophylline, decongestants (pseudoephedrine), stimulants.",
+      "rule_ar": "أشهر محفزات الرجفان الأذيني: فرط الغدة، الكحول، الجرعات العالية من salbutamol، theophylline، ومزيلات الاحتقان زي pseudoephedrine.",
+      "trap_en": "Confusing drugs that TRIGGER AF with drugs that TREAT AF (metoprolol, dronedarone, amiodarone)."
     },
     {
       "id": "RQ-CVS-305",
@@ -6125,17 +6301,21 @@
         "E": "Idarucizumab is its specific reversal agent"
       },
       "ans": "D",
-      "why_ar": "الـ dabigatran مش بيتأيض بـ CYP، هو substrate للـ P-gp بس، وبيتخرج 80% بالكلى (ممنوع لو CrCl أقل من 30 في كندا). التداخلات المهمة مع P-gp inhibitors/inducers (زي rifampin، dronedarone). الـ antidote = idarucizumab.",
+      "why_ar": "دواء dabigatran مش بيتكسر بإنزيم CYP3A4؛ ده معتمد على P-gp فقط و80% بيخرج من الكلى. عشان كده جملة إن عنده تفاعلات كبيرة مع CYP3A4 هي الجملة الغلط.",
       "wrong": {
-        "A": "مش ده: جرعة 150 mg في RE-LY كانت أفضل من الـ warfarin في منع السكتة.",
-        "B": "مش ده: نزيف الجهاز الهضمي أكتر مع الـ dabigatran 150 مقارنة بالـ warfarin.",
-        "C": "مش ده: الـ dabigatran فعلاً direct thrombin inhibitor.",
-        "E": "مش ده: الـ idarucizumab (Praxbind) هو الترياق المخصص للـ dabigatran."
+        "A": "Correct: in RE-LY, dabigatran 150 mg BID outperformed warfarin for stroke prevention.\nجملة صحيحة حسب دراسة RE-LY.",
+        "B": "Correct: dabigatran carries higher GI bleeding risk than warfarin (lower intracranial bleed).\nجملة صحيحة.",
+        "C": "Correct: dabigatran directly inhibits thrombin (factor IIa).\nجملة صحيحة.",
+        "E": "Correct: idarucizumab is the specific reversal antibody for dabigatran.\nجملة صحيحة."
       },
-      "trap_ar": "dabigatran = P-gp مع كلى؛ rivaroxaban/apixaban = CYP3A4 + P-gp.",
+      "trap_ar": "تفويت كلمة INCORRECT أو ظن إن dabigatran زي rivaroxaban في CYP3A4.",
       "source": "Dabigatran monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dabigatran is NOT significantly metabolized by CYP3A4 — it is a P-glycoprotein (P-gp) substrate eliminated ~80% unchanged by the kidneys. Therefore, claiming it has major CYP3A4 interactions is INCORRECT.",
+      "rule_en": "DOAC metabolism contrast: (1) Dabigatran: P-gp only (NO CYP3A4), 80% renal, antidote = idarucizumab. (2) Apixaban & rivaroxaban: CYP3A4 and P-gp (use with caution/avoid strong dual inhibitors/inducers). (3) Edoxaban: mainly P-gp (minimal CYP3A4).",
+      "rule_ar": "الفرق في التمثيل الغذائي لـ DOACs: (1) dabigatran بيعتمد على P-gp فقط بدون CYP3A4 وترياقه idarucizumab. (2) apixaban وrivaroxaban بيعتمدوا على CYP3A4 وP-gp. (3) edoxaban أساسًا P-gp.",
+      "trap_en": "Missing the word INCORRECT or lumping dabigatran into CYP3A4 drug interactions with rivaroxaban/apixaban."
     },
     {
       "id": "RQ-CVS-306",
@@ -6176,17 +6356,21 @@
         "E": "Anticipate a rise in INR; monitor INR closely and consider reducing the warfarin dose"
       },
       "ans": "E",
-      "why_ar": "الـ fibrates بتزوّد تأثير الـ warfarin (إزاحة من البروتين/تثبيط أيض)، فالـ INR يعلى وخطر نزيف. راقب الـ INR وغالباً قلل جرعة الـ warfarin. الـ DOAC ممنوع في الصمامات الميكانيكية.",
+      "why_ar": "أدوية fibrates (زي fenofibrate) بترفع مفعول warfarin فيزيد INR وخطر النزيف. عشان كده لازم نراقب INR عن قرب ونستعد لتقليل جرعة warfarin — وممنوع تمامًا تحويل مريض الصمام الميكانيكي إلى DOAC!",
       "wrong": {
-        "A": "التداخل مهم ومحتاج متابعة INR.",
-        "B": "الـ DOACs ممنوعة في الصمامات الميكانيكية.",
-        "C": "زيادة الـ warfarin هتزود النزيف أكتر.",
-        "D": "وقف الـ warfarin في صمام ميكانيكي خطر جلطة عالي."
+        "A": "Ignoring the interaction risks dangerous supratherapeutic INR and bleeding.\nالتجاهل يعرّض المريض لنزيف خطير.",
+        "B": "DOACs are strictly CONTRAINDICATED in mechanical heart valves.\nDOAC ممنوع تمامًا في الصمامات الميكانيكية.",
+        "C": "Increasing warfarin would raise bleeding risk even further.\nزيادة warfarin خطر نزيف شديد.",
+        "D": "Stopping warfarin in a mechanical valve patient risks fatal valve thrombosis.\nإيقاف warfarin خطر جلطة قاتلة على الصمام."
       },
-      "trap_ar": "صمام ميكانيكي = warfarin بس؛ fibrate = INR طالع.",
+      "trap_ar": "اختيار التحويل إلى DOAC — فخ قاتل في مريض عنده صمام قلب ميكانيكي!",
       "source": "Warfarin interactions · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Fibrates (fenofibrate) potentiate warfarin (raising INR and bleeding risk). Anticipate a rise in INR, monitor INR closely within days, and consider lowering the warfarin dose. NEVER switch a mechanical heart valve patient to a DOAC!",
+      "rule_en": "Two PEBC pearls in one question: (1) Fibrates potentiate warfarin, requiring close INR checks and possible dose cut. (2) Mechanical heart valves STRICTLY require warfarin — DOACs are contraindicated (RE-ALIGN harm!).",
+      "rule_ar": "معلومتين مهمتين في سؤال واحد: (1) fenofibrate بيرفع INR مع warfarin فتابع وحضّر لتقليل الجرعة. (2) الصمام الميكانيكي ممنوع معاه DOAC تمامًا — لازم warfarin فقط!",
+      "trap_en": "Picking 'switch warfarin to a DOAC' — lethal trap in a patient with a mechanical heart valve!"
     },
     {
       "id": "RQ-CVS-328",
@@ -6200,17 +6384,21 @@
         "E": "TSH"
       },
       "ans": "E",
-      "why_ar": "الأميودارون فيه يود كتير → hypothyroidism أو hyperthyroidism. التعب والبرد والإمساك = hypothyroidism → TSH. متابعة الأميودارون: TSH وLFT كل 6 شهور، chest X-ray/PFT للرئة، فحص عين.",
+      "why_ar": "التعب وعدم تحمل البرد والإمساك أعراض كلاسيكية لكسل الغدة الدرقية (hypothyroidism). ولأن amiodarone فيه نسبة يود عالية (~37%)، لازم نفحص TSH فورًا.",
       "wrong": {
-        "A": "الكبد بيتراقب بس الأعراض دي مش أعراض كبد.",
-        "B": "البوتاسيوم مهم للـ arrhythmia بس مش بيفسر الأعراض دي.",
-        "C": "أشعة الصدر للـ pulmonary toxicity اللي أعراضها كحة وضيق نفس.",
-        "D": "الـ CBC مش مرتبط بأعراض التعب والبرد والإمساك دي."
+        "A": "Liver enzymes screen for hepatotoxicity, not cold intolerance/constipation.\nالكبد مش مسؤول عن أعراض البرد والإمساك.",
+        "B": "Potassium is not the primary test for classic hypothyroidism symptoms.\nمش التحليل المناسب للأعراض دي.",
+        "C": "Chest X-ray monitors pulmonary fibrosis (dyspnea/dry cough).\nأشعة الصدر للرئة مش لأعراض الغدة.",
+        "D": "CBC does not diagnose amiodarone-induced hypothyroidism.\nCBC مش لتشخيص كسل الغدة."
       },
-      "trap_ar": "اختيار LFT لأنه أشهر متابعة.",
+      "trap_ar": "اختيار إنزيمات الكبد أو أشعة الصدر مع إن الأعراض كلها واضحة لكسل الغدة.",
       "source": "CPS monograph / CCS AF · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Fatigue, cold intolerance, and constipation are hallmark signs of hypothyroidism. Because amiodarone contains ~37% iodine by weight, it commonly causes hypo- or hyperthyroidism — check TSH immediately.",
+      "rule_en": "Amiodarone endocrine monitoring: check TSH at baseline and every 6 months (or sooner for cold intolerance, fatigue, constipation, weight gain, palpitations, or heat intolerance).",
+      "rule_ar": "متابعة الغدة مع amiodarone: افحص TSH قبل البداية وكل 6 شهور، أو بدري لو ظهرت أعراض كسل أو نشاط غدة.",
+      "trap_en": "Choosing liver enzymes or chest X-ray when the symptom triad clearly points to thyroid dysfunction."
     },
     {
       "id": "RQ-CVS-333",
@@ -6224,17 +6412,21 @@
         "E": "Age over 65 and hypertension"
       },
       "ans": "E",
-      "why_ar": "HAS-BLED: Hypertension، Abnormal renal/liver، Stroke، Bleeding، Labile INR، Elderly (>65)، Drugs/alcohol. السكري مش في HAS-BLED (هو في CHADS2/CHADS-65 للـ stroke).",
+      "why_ar": "السن فوق 65 سنة وارتفاع الضغط الاتنين جزء من مقياس النزيف HAS-BLED. أما السكري والـ ACS فمش موجودين في HAS-BLED.",
       "wrong": {
-        "A": "السكري عامل خطر للجلطة (CHADS2) مش للنزيف.",
-        "B": "الـ ACS مش معيار في HAS-BLED، وده مش الجواب الصحيح.",
-        "C": "الضغط صح بس السكري مش في HAS-BLED.",
-        "D": "السكري مش من معايير HAS-BLED، وده مش الجواب الصحيح."
+        "A": "Diabetes is NOT part of HAS-BLED.\nالسكري مش في HAS-BLED.",
+        "B": "ACS is NOT part of HAS-BLED.\nACS مش في HAS-BLED.",
+        "C": "Diabetes is NOT part of HAS-BLED.\nالسكري مش في HAS-BLED.",
+        "D": "Diabetes is NOT part of HAS-BLED.\nالسكري مش في HAS-BLED."
       },
-      "trap_ar": "الخلط بين معايير CHADS2 (جلطة) وHAS-BLED (نزيف).",
+      "trap_ar": "إدخال السكري في HAS-BLED بالخلط مع CHADS2.",
       "source": "CCS AF guidelines (HAS-BLED) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Age over 65 (Elderly) and hypertension are both part of the HAS-BLED bleeding risk score. Diabetes and ACS belong to stroke/ischemic risk evaluation, NOT HAS-BLED.",
+      "rule_en": "Keep CHADS2/CHADS-65 (stroke risk: includes diabetes) strictly separate from HAS-BLED (bleeding risk: does NOT include diabetes or ACS).",
+      "rule_ar": "افصل دايمًا بين CHADS2 (السكري موجود فيه) وبين HAS-BLED (السكري والـ ACS مش موجودين فيه).",
+      "trap_en": "Including diabetes in HAS-BLED because it is part of CHADS2."
     },
     {
       "id": "RQ-CVS-334",
@@ -6248,17 +6440,21 @@
         "E": "Blood pressure 160/70 mmHg"
       },
       "ans": "C",
-      "why_ar": "موانع مطلقة للـ fibrinolysis: أي نزيف مخي سابق، stroke إقفاري خلال 3 شهور، ورم مخي/تشوه أوعية، نزيف نشط، اشتباه aortic dissection، إصابة رأس/وجه كبيرة خلال 3 شهور. الضغط فوق 180/110 مانع نسبي.",
+      "why_ar": "أي تاريخ سابق لنزيف في المخ (في أي وقت في العمر) يعتبر مانع مطلق تمامًا لإعطاء مذيب الجلطة (alteplase/tenecteplase) في STEMI.",
       "wrong": {
-        "A": "مضادات التجلط مانع نسبي حسب INR مش مطلق.",
-        "B": "السن الكبير يزود الخطر بس مش مانع مطلق.",
-        "D": "Diabetic retinopathy مش مانع (حتى الـ proliferative مش مطلق).",
-        "E": "160/70 مش فوق 180/110، وحتى الضغط العالي مانع نسبي مش مطلق."
+        "A": "INR 1.4 is low and not an absolute contraindication.\nINR 1.4 مش مانع مطلق.",
+        "B": "Age > 75 increases bleeding risk (often use half-dose tenecteplase) but is NOT an absolute contraindication.\nالسن فوق 75 مش مانع مطلق.",
+        "D": "Diabetic retinopathy is not an absolute contraindication.\nمش مانع مطلق.",
+        "E": "BP 160/70 is below the severe relative cutoff (> 180/110 mmHg).\nأقل من حد المنع النسبي 180/110."
       },
-      "trap_ar": "اختيار الضغط العالي كمانع مطلق.",
+      "trap_ar": "اختيار السن فوق 75 أو ضغط 160/70؛ الاتنين مش موانع مطلقة.",
       "source": "CCS/CAIC STEMI guidance · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "ANY history of prior intracranial hemorrhage (ICH) at any time is an ABSOLUTE contraindication to fibrinolysis (alteplase/tenecteplase) in STEMI.",
+      "rule_en": "Absolute contraindications to STEMI fibrinolysis: (1) Any prior intracranial hemorrhage. (2) Ischemic stroke within 3 months. (3) Intracranial neoplasm/AVM. (4) Active bleeding or suspected aortic dissection. (5) Significant head/facial trauma within 3 months. Note: BP > 180/110 is a relative contraindication (160/70 is below it).",
+      "rule_ar": "الموانع المطلقة لمذيب الجلطة: (1) أي نزيف مخ سابق. (2) سكتة إقفارية خلال 3 شهور. (3) ورم مخ أو تشوه أوعية. (4) نزيف نشط أو اشتباه تسلخ أورطي. (5) إصابة رأس كبيرة خلال 3 شهور. (ضغط 160/70 تحت حد المنع النسبي 180/110).",
+      "trap_en": "Picking age > 75 or BP 160/70 — neither is an absolute contraindication to fibrinolysis."
     },
     {
       "id": "RQ-CVS-336",
@@ -6272,17 +6468,21 @@
         "E": "Stop amiodarone"
       },
       "ans": "C",
-      "why_ar": "Amiodarone بيقلل clearance الديجوكسين (P-gp) → مستوى الديجوكسين يعلى تقريبًا للضعف → نقلل الديجوكسين ~50% ونراقب المستوى وأعراض السمية. (كمان نقلل الوارفارين 30–50%.)",
+      "why_ar": "دواء amiodarone بيقلل خروج digoxin (عن طريق تثبيط P-gp) فمستواه تقريبًا بيتضاعف. عشان كده بنقلل جرعة digoxin حوالي 50% ونراقب مستواه وأعراض السمية (ونقلل warfarin كمان 30 إلى 50% لو بياخده!).",
       "wrong": {
-        "A": "عدم التغيير بيعرض المريض لسمية الديجوكسين.",
-        "B": "زيادة amiodarone هتزود التفاعل والسمية.",
-        "D": "زيادة الديجوكسين هتعمل toxicity.",
-        "E": "مفيش داعي لإيقاف amiodarone؛ التفاعل بيتدار بتقليل الديجوكسين."
+        "A": "Making no adjustment leads to near-doubling of digoxin levels and toxicity.\nعدم التعديل يؤدي لتسمم digoxin.",
+        "B": "Doubling amiodarone is completely inappropriate and worsens toxicity.\nمضاعفة amiodarone خطأ خطير.",
+        "D": "Increasing digoxin triggers fatal arrhythmia toxicity.\nزيادة digoxin خطر جدًا.",
+        "E": "Amiodarone does not need to be stopped — just halve digoxin and monitor.\nمش محتاج توقف amiodarone."
       },
-      "trap_ar": "نسيان إن amiodarone كمان بيرفع الـ INR مع الوارفارين.",
+      "trap_ar": "الانتظار لحد ما تحصل سمية قبل ما نقلل digoxin.",
       "source": "CCS AF guidelines; CPS · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Amiodarone inhibits P-gp and reduces digoxin clearance, approximately doubling serum digoxin concentrations — proactively reduce the digoxin dose by about 50% and monitor levels and toxicity signs.",
+      "rule_en": "Starting amiodarone triggers two classic 50% reductions: (1) Cut digoxin by ~50% and monitor level. (2) Cut warfarin by 30 to 50% and recheck INR closely.",
+      "rule_ar": "مع بداية amiodarone افتكر تخفيضين أساسيين: (1) قلل digoxin حوالي 50% وراقب المستوى. (2) قلل warfarin من 30 إلى 50% وراقب INR.",
+      "trap_en": "Waiting for toxicity symptoms before reducing digoxin, or increasing digoxin by mistake."
     },
     {
       "id": "RQ-CVS-007",
