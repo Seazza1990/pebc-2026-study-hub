@@ -2557,17 +2557,21 @@
         "E": "Add haloperidol"
       },
       "ans": "C",
-      "why_ar": "no response بعد مدة وجرعة كافية → switch لـfirst-line تاني. partial response → optimize/augment.",
+      "why_ar": "حسب إرشادات CANMAT الكندية، لو القلق العام (GAD) ما تحسنش خالص بعد 8 أسابيع كاملة بجرعة مناسبة من citalopram مع التزام كويس، الخطوة الصح هي التحويل لدواء خط أول تاني (SSRI تاني زي escitalopram أو sertraline، أو SNRI زي venlafaxine XR أو duloxetine).",
       "wrong": {
-        "A": "benzo مش طويل المدى.",
-        "B": "مفيش استجابة بعد 8 أسابيع بجرعة كافية؛ لازم نغيّر.",
-        "D": "وقف كل العلاج يسيب GAD من غير علاج؛ الصح تبدّل لـ first-line تاني.",
-        "E": "مالوش دلالة في GAD."
+        "A": "Long-term lorazepam causes dependence, cognitive decline, and falls without treating underlying GAD.\nالاستخدام الطويل لـ lorazepam بيعمل اعتماد وسقوط.",
+        "B": "Continuing a failed dose for a full year delays recovery needlessly.\nالاستمرار سنة كاملة على دواء مش شغال بيأخر التحسن.",
+        "D": "Stopping all treatment leaves GAD untreated.\nوقف كل العلاج بيسيب المرض من غير سيطرة.",
+        "E": "Haloperidol is a high-potency antipsychotic with severe EPS risk and no role in routine GAD.\nدواء haloperidol مالوش دور في القلق العام."
       },
-      "trap_ar": "تكمل على نفس الدوا.",
+      "trap_ar": "فخ الامتحان: إنك تكمل نفس الدواء الفاشل سنة كمان أو تضيف lorazepam طويل المدى.",
       "source": "Canadian anxiety guidelines 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under CANMAT anxiety guidelines, if generalized anxiety disorder (GAD) shows NO improvement after an adequate 8-week trial of a first-line SSRI (such as citalopram) with good adherence, switch to another first-line agent (such as another SSRI like escitalopram/sertraline, or an SNRI like venlafaxine XR or duloxetine).",
+      "rule_en": "(1) No response after adequate dose + 6 to 8 weeks + good adherence: SWITCH to another first-line agent (different SSRI or SNRI). (2) Partial response: optimize dose or augment (e.g., pregabalin or CBT). (3) Avoid long-term benzodiazepines or first-gen antipsychotics.",
+      "rule_ar": "(1) مفيش استجابة بعد جرعة كافية و6 إلى 8 أسابيع والتزام كويس: نحوّل لدواء خط أول تاني (SSRI تاني أو SNRI). (2) استجابة جزئية: نرفع الجرعة أو ندعم. (3) تجنب البنزوديازيبين طويل المدى أو haloperidol.",
+      "trap_en": "Exam trap: picking continue the same dose for 1 more year or add lorazepam long-term instead of switching to an effective first-line therapy."
     },
     {
       "id": "RQ-CNS-009",
@@ -2581,17 +2585,21 @@
         "E": "Risk of orthostatic hypotension, bradycardia, syncope and seizures (stopped >48 h)"
       },
       "ans": "E",
-      "why_ar": "وقف >48 ساعة → نبدأ من الأول (12.5 mg) عشان الهبوط والإغماء.",
+      "why_ar": "لما دواء clozapine يقف أكتر من 48 ساعة (أسبوعين هنا)، الجسم بيفقد التعود السريع على تأثيره على الضغط وضربات القلب والنعاس. الرجوع للجرعة العالية فجأة بيعمل خطر هبوط ضغط شديد، بطء نبض، إغماء، توقف قلب، وتشنجات — عشان كده لازم نعيد التدرج ببطء من 12.5 مج.",
       "wrong": {
-        "A": "السبب فقد التحمّل وخطر الهبوط والتشنج.",
-        "B": "العكس: التحمّل اتفقد؛ عشان كده الجرعة القديمة خطر.",
-        "C": "الوزن مش سبب إعادة التدرّج.",
-        "D": "ينفع يرجع بإعادة تدريج (إلا لو اتوقف بسبب ANC)."
+        "A": "The mandatory 48-hour re-titration rule protects against cardiovascular collapse and seizures, not drug interactions only.\nالسبب الأساسي هو الهبوط والإغماء والتشنجات مش التفاعلات فقط.",
+        "B": "It is loss of physiological tolerance (especially alpha-1 orthostasis), not risk of developing tolerance.\nالمشكلة فقدان التعود فبيحصل هبوط شديد عند إعادة الجرعة.",
+        "C": "Slow re-titration does not prevent clozapine-associated weight gain.\nالتدرج مش بيمنع زيادة الوزن.",
+        "D": "Clozapine can be safely restarted via slow re-titration after a non-toxicity interruption.\nممكن يرجع عادي بإعادة التدرج البطيء."
       },
-      "trap_ar": "ترجع على نفس الجرعة.",
+      "trap_ar": "فخ الامتحان: إنك تختار ممنوع يرجع أبداً (غلط — بيرجع بالتدرج طالما مفيش مانع زي agranulocytosis أو myocarditis!).",
       "source": "Clozapine monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When clozapine is interrupted for MORE than 48 hours (2 weeks here), tolerance to its potent alpha-1 adrenergic blockade, muscarinic/histamine sedation, and seizure threshold shifts is rapidly lost. Restarting at a full dose risks severe orthostatic hypotension, bradycardia, syncope, cardiac arrest, and seizures — so it MUST be re-titrated slowly from 12.5 mg.",
+      "rule_en": "(1) Clozapine gap greater than 48 hours: MUST re-titrate from the starting dose (12.5 mg once or twice daily) regardless of prior maintenance dose! (2) Also note: agranulocytosis is NOT dose-dependent (it is monitored strictly via ANC registry, NOT prevented by slow titration).",
+      "rule_ar": "(1) لو وقف clozapine أكتر من 48 ساعة: لازم نعيد التدرج من البداية (12.5 مج مرة أو مرتين يومياً) مهما كانت الجرعة القديمة! (2) نقص كرات الدم البيضاء (agranulocytosis) مش مرتبط بالجرعة ومش بيتمنع بالتدرج (بيتابع بـ ANC).",
+      "trap_en": "Exam trap: picking it must never be restarted (false — re-titrate after a gap unless ANC/myocarditis contraindication!) or drug interactions only."
     },
     {
       "id": "RQ-CNS-020",
@@ -2605,17 +2613,21 @@
         "E": "Quetiapine"
       },
       "ans": "A",
-      "why_ar": "metabolically friendly: aripiprazole، lurasidone، ziprasidone.",
+      "why_ar": "بين مضادات الذهان، دواء aripiprazole (ومعاه lurasidone وziprasidone) عنده أقل خطر لزيادة الوزن والمضاعفات الأيضية (السكر والدهون). بالعكس olanzapine وclozapine هما الأعلى.",
       "wrong": {
-        "B": "بيزوّد الوزن والأيض بشكل ملحوظ؛ مش مناسب للمريض ده.",
-        "C": "بيزوّد الوزن والأيض بشكل ملحوظ؛ مش مناسب للمريض ده.",
-        "D": "بيزوّد الوزن والأيض بشكل ملحوظ؛ مش مناسب للمريض ده.",
-        "E": "وزن متوسط-عالي."
+        "B": "Chlorpromazine causes substantial weight gain and sedation.\nدواء chlorpromazine بيزود الوزن بشكل كبير.",
+        "C": "Clozapine has one of the highest weight-gain and metabolic risks.\nدواء clozapine من أعلى الأدوية زيادة وزن.",
+        "D": "Olanzapine carries the highest weight-gain risk among widely used SGAs.\nدواء olanzapine الأعلى في زيادة الوزن.",
+        "E": "Quetiapine causes moderate-to-high weight gain and hypertriglyceridemia.\nدواء quetiapine بيزود الوزن والدهون الثلاثية."
       },
-      "trap_ar": "quetiapine 'جرعة صغيرة'.",
+      "trap_ar": "فخ الامتحان: إنك تختار quetiapine أو olanzapine؛ الاتنين بيزودوا الوزن والدهون والسكر بوضوح!",
       "source": "CANMAT/CPA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among antipsychotics, aripiprazole (along with lurasidone and ziprasidone) has the lowest risk of weight gain and metabolic adverse effects (dyslipidemia, hyperglycemia). By contrast, olanzapine and clozapine carry the highest metabolic risk.",
+      "rule_en": "(1) Lowest weight/metabolic risk SGAs: aripiprazole, brexpiprazole, lurasidone, ziprasidone. (2) Moderate: risperidone, paliperidone. (3) Moderate-high: quetiapine. (4) Highest: olanzapine and clozapine (also low-potency FGA chlorpromazine).",
+      "rule_ar": "(1) أقل زيادة وزن ومشاكل أيضية: aripiprazole، lurasidone، ziprasidone. (2) متوسط: risperidone وpaliperidone. (3) متوسط لعالي: quetiapine. (4) الأعلى: olanzapine وclozapine (وchlorpromazine).",
+      "trap_en": "Exam trap: picking quetiapine or olanzapine — both cause substantial weight gain and metabolic syndrome!"
     },
     {
       "id": "RQ-CNS-023",
@@ -2656,17 +2668,21 @@
         "E": "Clozapine"
       },
       "ans": "A",
-      "why_ar": "ziprasidone/aripiprazole/lurasidone الأقل.",
+      "why_ar": "دواء ziprasidone (مع aripiprazole وlurasidone) من أقل مضادات الذهان الحديثة في زيادة الوزن — لكن افتكر عيوبه: إطالة QT ولازم يتاخد مع وجبة حوالي 500 سعر حراري.",
       "wrong": {
-        "B": "زيادة متوسطة.",
-        "C": "زيادة متوسطة.",
-        "D": "من الأعلى في زيادة الوزن.",
-        "E": "من الأعلى في زيادة الوزن."
+        "B": "Risperidone causes more weight gain (and prolactin rise) than ziprasidone.\nدواء risperidone بيزود الوزن أكتر من ziprasidone.",
+        "C": "Quetiapine causes moderate-to-high weight gain.\nدواء quetiapine بيزود الوزن والدهون.",
+        "D": "Olanzapine causes marked weight gain.\nدواء olanzapine من الأعلى في زيادة الوزن.",
+        "E": "Clozapine causes marked weight gain.\nدواء clozapine من الأعلى في زيادة الوزن."
       },
-      "trap_ar": "risperidone.",
+      "trap_ar": "فخ الامتحان: إنك تختار risperidone أو quetiapine بدل ziprasidone.",
       "source": "Antipsychotic metabolic profile",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ziprasidone (alongside aripiprazole and lurasidone) is among the least likely second-generation antipsychotics to cause weight gain — remember its trade-offs are QT prolongation and the need to take it with a ~500 kcal meal.",
+      "rule_en": "(1) Lowest weight-gain SGAs: ziprasidone, aripiprazole, lurasidone. (2) Highest: clozapine, olanzapine.",
+      "rule_ar": "(1) الأقل في زيادة الوزن: ziprasidone، aripiprazole، lurasidone. (2) الأعلى: clozapine وolanzapine.",
+      "trap_en": "Exam trap: picking risperidone (moderate) or quetiapine (moderate-high) ahead of ziprasidone."
     },
     {
       "id": "RQ-CNS-060",
@@ -2680,17 +2696,21 @@
         "E": "Aripiprazole"
       },
       "ans": "E",
-      "why_ar": "metabolic أقل، ومش بيرفع prolactin (risperidone بيرفعه).",
+      "why_ar": "المريضة عندها سمنة (BMI 31) وتكيس مبايض (PCOS يعني مقاومة إنسولين واضطراب دورة). دواء aripiprazole مثالي هنا لأنه أقل خطر على الوزن والسكر ومش بيرفع البرولاكتين (بعكس risperidone اللي بيرفع البرولاكتين جداً ويلخبط الدورة).",
       "wrong": {
-        "A": "مش أول خط.",
-        "B": "بيزوّد الوزن والأيض بشكل ملحوظ؛ مش مناسب للمريض ده.",
-        "C": "بيزوّد الوزن والأيض بشكل ملحوظ؛ مش مناسب للمريض ده.",
-        "D": "بيرفع prolactin ويزود مشاكل PCOS."
+        "A": "Clozapine causes severe weight gain/insulin resistance and is reserved for refractory schizophrenia.\nخطر سمنة وسكر شديد ومخصص للحالات المقاومة فقط.",
+        "B": "Quetiapine worsens obesity, triglycerides, and insulin resistance.\nبيزود الوزن والدهون ومقاومة الإنسولين.",
+        "C": "Olanzapine causes the worst metabolic worsening in BMI 31 and PCOS.\nالأسوأ على الوزن والسكر.",
+        "D": "Risperidone raises prolactin strongly (worsening amenorrhea/galactorrhea in PCOS) and causes moderate weight gain.\nبيرفع البرولاكتين جداً وبيسوء اضطراب الدورة في PCOS."
       },
-      "trap_ar": "risperidone.",
+      "trap_ar": "فخ الامتحان: إنك تختار risperidone؛ ده بيرفع البرولاكتين ويسوّئ اضطراب الدورة مع PCOS!",
       "source": "CPA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "This patient has BOTH obesity (BMI 31) AND polycystic ovary syndrome (PCOS, involving insulin resistance and menstrual/androgen issues). Aripiprazole is ideal because it has minimal weight/metabolic risk AND spares/lowers prolactin (unlike risperidone, which strongly raises prolactin and disrupts menses).",
+      "rule_en": "(1) Aripiprazole (partial D2 agonist): low weight gain, low metabolic risk, NO hyperprolactinemia (can even lower prolactin!). (2) Note akathisia is a common aripiprazole side effect. (3) Avoid risperidone/paliperidone in PCOS/prolactin-sensitive patients and avoid olanzapine/clozapine/quetiapine in obesity.",
+      "rule_ar": "(1) دواء aripiprazole: قليل زيادة الوزن والمشاكل الأيضية ومش بيرفع البرولاكتين (ممكن كمان ينزله!). (2) انتبه لـ akathisia كأثر جانبي ليه. (3) تجنب risperidone عشان البرولاكتين، وتجنب olanzapine وquetiapine وclozapine عشان الوزن.",
+      "trap_en": "Exam trap: picking risperidone thinking it is neutral enough for weight — it worsens hyperprolactinemia/oligomenorrhea in PCOS!"
     },
     {
       "id": "RQ-CNS-081",
@@ -2704,17 +2724,21 @@
         "E": "Stop immediately after remission"
       },
       "ans": "D",
-      "why_ar": "أول نوبة ≥18 شهر؛ نوبات متكررة/مقاومة = طويل المدى.",
+      "why_ar": "حسب إرشادات الجمعية الكندية للطب النفسي، بعد تحسن أول نوبة فصام لازم الاستمرار على مضاد الذهان لمدة 18 شهر إلى سنتين على الأقل قبل التفكير في أي تقليل تدريجي حذر، لأن الوقف بدري بيرفع جداً خطر الانتكاسة.",
       "wrong": {
-        "A": "قصير.",
-        "B": "قصير.",
-        "C": "للمتكرر مش أول نوبة.",
-        "E": "انتكاس."
+        "A": "2 weeks is completely inadequate and invites immediate relapse.\nأسبوعين غير كافي تماماً.",
+        "B": "3 months carries a very high risk of psychotic relapse.\nثلاثة شهور بيعمل خطر انتكاسة عالي جداً.",
+        "C": "Indefinite lifelong therapy is for recurrent/refractory disease, not mandatorily every first episode.\nمدى الحياة للحالات المتكررة مش إجباري لكل أول نوبة.",
+        "E": "Stopping immediately after remission leads to high relapse rates.\nالوقف الفوري بيعمل انتكاسة سريعة."
       },
-      "trap_ar": "indefinitely.",
+      "trap_ar": "فخ الامتحان: إنك تختار مدى الحياة لكل أول نوبة (مبالغة) أو 3 شهور (انتكاسة شبه مؤكدة!).",
       "source": "CPA 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under Canadian Psychiatric Association guidelines, after a FIRST episode of schizophrenia achieves remission, antipsychotic maintenance should continue for AT LEAST 18 months to 2 years before cautiously considering gradual dose reduction, because early cessation carries very high relapse risk.",
+      "rule_en": "(1) First-episode psychosis/schizophrenia in remission: continue antipsychotic at least 18 months to 2 years. (2) Recurrent episodes (2 or more) or severe risk: long-term/indefinite maintenance (usually 5 years to lifelong).",
+      "rule_ar": "(1) أول نوبة بعد التحسن: استمرار 18 شهر إلى سنتين على الأقل. (2) نوبات متكررة أو خطورة شديدة: علاج طويل المدى قد يكون مدى الحياة.",
+      "trap_en": "Exam trap: picking indefinitely for every first episode (overstates guidelines) or stopping after 3 months (triggers relapse!)."
     },
     {
       "id": "RQ-CNS-083",
@@ -2728,17 +2752,21 @@
         "E": "Clozapine (with metabolic and ANC monitoring)"
       },
       "ans": "E",
-      "why_ar": "clozapine الوحيد للمقاومة.",
+      "why_ar": "فشل تجربتين كافيتين من مضادات الذهان (risperidone وolanzapine) بيعرّف الفصام المقاوم للعلاج. دواء clozapine هو الخيار الوحيد المثبت هنا — حتى لو BMI يساوي 35 — مع متابعة أيْضية صارمة (وإمكانية إضافة ميتفورمين للوزن) ومتابعة ANC الإجبارية.",
       "wrong": {
-        "A": "تجربة تالتة مش هتفيد؛ المقاومة = clozapine.",
-        "B": "مش للمقاوم.",
-        "C": "مش للمقاوم.",
-        "D": "فشل قبل كده."
+        "A": "Haloperidol is not preferred over clozapine for treatment-resistant schizophrenia.\nمش بديل لـ clozapine في الفصام المقاوم.",
+        "B": "Aripiprazole is metabolically friendly yet inferior to clozapine for refractory schizophrenia.\nأقل زيادة وزن لكنه مش فعال للمقاومة زي clozapine.",
+        "C": "Quetiapine is less effective than clozapine in treatment resistance and still causes metabolic gain.\nأضعف بكتير من clozapine.",
+        "D": "Retrying failed olanzapine does not address treatment resistance.\nإعادة olanzapine الفاشل مش حل."
       },
-      "trap_ar": "الوزن يخوفك من clozapine.",
+      "trap_ar": "فخ الامتحان: إنك تخاف من BMI 35 وتختار aripiprazole بدل clozapine؛ السمنة معناها نتابعها ونعالجها مش نحرم المريض من الدواء الوحيد الفعال!",
       "source": "CPA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Failure of TWO adequate antipsychotic trials (risperidone and olanzapine) defines treatment-resistant schizophrenia. Clozapine is the ONLY evidence-based drug of choice — even with BMI 35 — managed carefully with proactive metabolic monitoring (plus possible metformin) and mandatory ANC blood monitoring.",
+      "rule_en": "(1) Treatment-resistant schizophrenia (failed 2 adequate trials): ALWAYS choose clozapine (consider metformin prophylaxis/treatment for weight gain + lipids/A1C monitoring + ANC registry!). (2) Do NOT keep recycling standard SGAs/FGAs.",
+      "rule_ar": "(1) الفصام المقاوم (بعد فشل اتنين): دايماً clozapine مع متابعة الوزن والدهون والسكر (وممكن ميتفورمين لتقليل زيادة الوزن) ومتابعة ANC الإجبارية. (2) مش بنجرب مضاد ذهان تالت عادي.",
+      "trap_en": "Exam trap: letting BMI 35 scare you away from clozapine into aripiprazole or haloperidol — BMI 35 means manage metabolic risk, NOT withhold the only effective drug!"
     },
     {
       "id": "RQ-CNS-107",
@@ -2752,17 +2780,21 @@
         "E": "To prevent NMS"
       },
       "ans": "C",
-      "why_ar": "agranulocytosis مش بيعتمد على الجرعة (بيتراقب بـANC).",
+      "why_ar": "دواء clozapine بيتزود ببطء (بداية 12.5 مج) تحديداً لتفادي هبوط الضغط مع الوقوف والإغماء والنعاس الشديد والتشنجات المعتمدة على الجرعة. أما نقص كرات الدم البيضاء (agranulocytosis) فمش بيعتمد على الجرعة ومش بيتمنع بالتدرج (بيتابع بـ ANC).",
       "wrong": {
-        "A": "مش بيمنعه.",
-        "B": "مش بيمنعه.",
-        "D": "ده بيتابع بـ ANC، التدريج مش بيمنعه.",
-        "E": "مش السبب الأساسي."
+        "A": "Weight gain is managed with lifestyle/metformin, not prevented by slow initial titration.\nالتدرج مش بيمنع زيادة الوزن.",
+        "B": "Constipation requires proactive bowel regimen (PEG/senna), not slow titration alone.\nالإمساك محتاج ملينات وقائية مش تدرج فقط.",
+        "D": "Agranulocytosis is idiosyncratic rather than prevented by slow titration; ANC monitoring detects it.\nمش بيتمنع بالتدرج؛ بيتكتشف بتحليل ANC.",
+        "E": "NMS is rare and not prevented simply by slow titration.\nمش بيتمنع بالتدرج البطيء."
       },
-      "trap_ar": "agranulocytosis.",
+      "trap_ar": "فخ الامتحان: إنك تختار لمنع agranulocytosis! النقص المناعي ده مش بيعتمد على سرعة رفع الجرعة.",
       "source": "Clozapine",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clozapine is titrated slowly (starting at 12.5 mg) specifically to avoid dose-related/first-dose ORTHOSTATIC HYPOTENSION, syncope, marked sedation, tachycardia, and dose-dependent seizures. By contrast, agranulocytosis is idiosyncratic (NOT prevented by slow titration — monitored via ANC).",
+      "rule_en": "(1) Why titrate clozapine slowly from 12.5 mg: prevent orthostatic hypotension, bradycardia/syncope, sedation, and seizures. (2) Idiosyncratic (NOT dose-titration prevented): agranulocytosis (ANC registry) and myocarditis (watch first 4 weeks!).",
+      "rule_ar": "(1) سبب التدرج البطيء من 12.5 مج: منع هبوط الضغط والإغماء والنعاس والتشنجات. (2) حاجات مش بتتمنع بالتدرج: agranulocytosis (يتابع بـ ANC) والتهاب عضلة القلب (أول 4 أسابيع!).",
+      "trap_en": "Exam trap: picking to prevent agranulocytosis! Agranulocytosis is idiosyncratic and monitored with ANC blood counts regardless of titration speed."
     },
     {
       "id": "RQ-CNS-124",
@@ -2776,17 +2808,21 @@
         "E": "Alprazolam long-term"
       },
       "ans": "A",
-      "why_ar": "propranolol للـperformance anxiety المحددة بس.",
+      "why_ar": "لاضطراب القلق الاجتماعي العام، الخط الأول حسب إرشادات CANMAT الكندية هو العلاج المعرفي السلوكي (CBT) و/أو دواء SSRI (زي sertraline أو escitalopram) أو venlafaxine XR. حاصرات بيتا (propranolol) فقط لقلق الأداء المحدد قبل المناسبة.",
       "wrong": {
-        "B": "مالوش دليل في social anxiety.",
-        "C": "مش أول خط.",
-        "D": "مش للـSAD العام.",
-        "E": "مش أول خط."
+        "B": "Buspirone is indicated for GAD, not first-line social anxiety disorder.\nدواء buspirone للقلق العام مش الاجتماعي.",
+        "C": "Antipsychotics are not first-line for social anxiety disorder.\nمضادات الذهان مش خط أول هنا.",
+        "D": "Daily propranolol is inappropriate; PRN beta-blockers fit isolated performance-only anxiety.\nدواء propranolol عند اللزوم فقط لقلق الأداء مش يومياً.",
+        "E": "Long-term alprazolam causes dependence and impairs CBT learning.\nالاستخدام الطويل لـ alprazolam بيعمل اعتماد."
       },
-      "trap_ar": "propranolol.",
+      "trap_ar": "فخ الامتحان: إنك تختار propranolol يومياً أو buspirone (ده للقلق العام مش الاجتماعي!).",
       "source": "Canadian anxiety guidelines",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For generalized social anxiety disorder (such as fearing presentations broadly), first-line options under CANMAT guidelines are CBT and/or an SSRI (sertraline, escitalopram, paroxetine) or venlafaxine XR. Beta-blockers like propranolol are reserved only for isolated performance-only anxiety.",
+      "rule_en": "(1) Generalized social anxiety disorder: CBT and/or SSRI (sertraline, escitalopram, fluvoxamine, paroxetine) or venlafaxine XR. (2) Performance-only social anxiety (e.g., occasional speech): PRN propranolol 10 to 40 mg 30 to 60 min beforehand (NOT daily!).",
+      "rule_ar": "(1) قلق اجتماعي عام: CBT أو SSRI أو venlafaxine XR. (2) قلق أداء محدود فقط (خطبة مثلاً): propranolol عند اللزوم قبلها بـ 30 إلى 60 دقيقة مش يومياً.",
+      "trap_en": "Exam trap: picking propranolol daily or buspirone (buspirone is for GAD, not social anxiety!)."
     },
     {
       "id": "RQ-CNS-158",
@@ -2800,17 +2836,21 @@
         "E": "Weight loss"
       },
       "ans": "C",
-      "why_ar": "metabolic.",
+      "why_ar": "دواء quetiapine عنده خطر متوسط لعالي من الآثار الأيضية — أبرزها زيادة الوزن، ارتفاع الدهون الثلاثية، وارتفاع السكر (ولازم متابعة الوزن والضغط والدهون والسكر).",
       "wrong": {
-        "A": "ده risperidone.",
-        "B": "بيعمل هبوط ضغط مش ارتفاع.",
-        "D": "العكس.",
-        "E": "العكس."
+        "A": "Major hyperprolactinemia is classic for risperidone/paliperidone, not quetiapine.\nارتفاع البرولاكتين الشديد مع risperidone مش quetiapine.",
+        "B": "Quetiapine tends to cause orthostatic hypotension (alpha-1 blockade) rather than hypertension.\nبيعمل هبوط ضغط مع الوقوف مش ارتفاع.",
+        "D": "Quetiapine raises blood glucose (hyperglycemia), not hypoglycemia.\nبيرفع السكر مش بيوطيه.",
+        "E": "Quetiapine causes weight gain, not weight loss.\nبيزود الوزن مش بينزله."
       },
-      "trap_ar": "prolactin.",
+      "trap_ar": "فخ الامتحان: إنك تختار ارتفاع البرولاكتين الشديد (ده risperidone مش quetiapine!).",
       "source": "Seroquel PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Quetiapine carries a moderate-to-high risk of metabolic adverse effects — notably weight gain, hypertriglyceridemia, dyslipidemia, and hyperglycemia (screen weight, waist circumference, BP, lipids, and A1C/FPG).",
+      "rule_en": "(1) Quetiapine key metabolic effects: weight gain, hypertriglyceridemia, diabetes risk, plus sedation and orthostatic hypotension (alpha-1). (2) Low EPS and minimal prolactin elevation (even used in Parkinson psychosis at low doses!).",
+      "rule_ar": "(1) آثار quetiapine الأيضية: زيادة وزن، ارتفاع دهون ثلاثية، سكر، مع نعاس وهبوط ضغط. (2) قليل EPS والبرولاكتين.",
+      "trap_en": "Exam trap: picking major hyperprolactinemia (that is RISPERIDONE/PALIPERIDONE, NOT quetiapine!)."
     },
     {
       "id": "RQ-CNS-160",
@@ -2878,17 +2918,21 @@
         "E": "Agranulocytosis"
       },
       "ans": "C",
-      "why_ar": "ziprasidone من أكتر الـ SGAs تطويلاً لـ QT.",
+      "why_ar": "رغم إن دواء ziprasidone محايد للوزن، لكن أبرز أثر جانبي قلبي خطير ليه هو إطالة موجة QTc بشكل واضح، وده بيزود خطر Torsades de Pointes والموت القلبي المفاجئ.",
       "wrong": {
-        "A": "مش المميز.",
-        "B": "قليل.",
-        "D": "ده الليثيوم.",
-        "E": "ده clozapine."
+        "A": "Severe hepatitis is not ziprasidone's hallmark ADR.\nمش الأثر الأساسي ليه.",
+        "B": "Ziprasidone is among the least likely SGAs to cause weight gain.\nمن أقل الأدوية في زيادة الوزن.",
+        "D": "Hypothyroidism is classic for lithium/amiodarone, not ziprasidone.\nخمول الغدة مع الليثيوم مش ziprasidone.",
+        "E": "Agranulocytosis is the signature warning of clozapine, not ziprasidone.\nنقص الكرات البيضاء المميز ده لـ clozapine."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: إنك تختار زيادة وزن (عكس ziprasidone) أو agranulocytosis (ده clozapine!).",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Although ziprasidone is weight-neutral, its standout serious cardiac adverse effect is significant QTc prolongation, increasing risk of Torsades de Pointes and sudden cardiac death (avoid with other QT drugs, uncompensated HF, recent MI, or low K+/Mg2+).",
+      "rule_en": "(1) Ziprasidone exam triad: (a) LOW weight gain, (b) HIGHEST QTc prolongation among common SGAs, (c) MUST take with a ~500 kcal meal!",
+      "rule_ar": "(1) ثلاثي ziprasidone في الامتحان: (أ) قليل زيادة الوزن، (ب) أعلى إطالة QTc بين SGAs الشائعة، (ج) لازم يتاخد مع وجبة حوالي 500 سعر!",
+      "trap_en": "Exam trap: picking weight gain (opposite of ziprasidone!) or agranulocytosis (clozapine!)."
     },
     {
       "id": "RQ-CNS-179",
@@ -2902,17 +2946,21 @@
         "E": "Lipids"
       },
       "ans": "B",
-      "why_ar": "clozapine أول جرعات: orthostatic hypotension/syncope وsedation؛ عشان كده titration بطيء.",
+      "why_ar": "في أول جرعات clozapine، قفل مستقبلات ألفا-1 وH1 بيعمل هبوط ضغط شديد مع الوقوف (إغماء وسقوط) ونعاس شديد — وعشان كده بنبدأ بـ 12.5 مج مع مراقبة دقيقة.",
       "wrong": {
-        "A": "مش من آثار clozapine المهمة في أول جرعة.",
-        "C": "قليل مع clozapine.",
-        "D": "متابعة طويلة.",
-        "E": "متابعة طويلة."
+        "A": "Hair loss is not the key acute clozapine first-dose risk.\nسقوط الشعر مش هو خطر أول جرعة.",
+        "C": "Clozapine is prolactin-sparing.\nمش بيرفع البرولاكتين.",
+        "D": "Weight changes develop over weeks to months, not at the first dose.\nتغير الوزن على شهور مش أول جرعة.",
+        "E": "Lipid changes develop over weeks to months, not at the first dose.\nالدهون بتتابع على شهور مش أول جرعة."
       },
-      "trap_ar": "ANC (ده تاني).",
+      "trap_ar": "فخ الامتحان: إنك تختار الوزن أو الدهون كمراقبة لأول جرعة؛ دول بيبانوا بعد أسابيع، إنما هبوط الضغط بيحصل من أول يوم!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "With the FIRST doses of clozapine, potent alpha-1 adrenergic and H1 blockade cause pronounced orthostatic hypotension (syncope/falls) and heavy sedation — which is why patients start at 12.5 mg and are monitored closely.",
+      "rule_en": "(1) First-dose clozapine watch: orthostatic hypotension/syncope, tachycardia, sedation (lie down/rise slowly!). (2) Weeks 1 to 4: myocarditis (chest pain, fever, dyspnea, tachycardia — check CRP/troponin). (3) Ongoing: ANC registry, constipation/ileus, lipids/glucose/weight, seizures.",
+      "rule_ar": "(1) أول جرعات clozapine: هبوط ضغط وإغماء وتسارع نبض ونعاس. (2) أول 4 أسابيع: التهاب عضلة القلب. (3) على المدى الطويل: ANC، الإمساك، السكر والدهون والوزن، والتشنجات.",
+      "trap_en": "Exam trap: picking weight or lipids as the FIRST-DOSE acute monitor — metabolic issues build over weeks to months, whereas orthostasis hits on day 1!"
     },
     {
       "id": "RQ-CNS-180",
@@ -2926,17 +2974,21 @@
         "E": "Chlorpromazine"
       },
       "ans": "C",
-      "why_ar": "aripiprazole/lurasidone/ziprasidone = metabolically neutral.",
+      "why_ar": "لما olanzapine يسبب زيادة كبيرة في الوزن، التحويل لمضاد ذهان صديق للأيض — زي aripiprazole أو lurasidone أو ziprasidone — بيساعد في إيقاف أو تقليل زيادة الوزن والمضاعفات الأيضية.",
       "wrong": {
-        "A": "وزن.",
-        "B": "وزن.",
-        "D": "أسوأ في الوزن.",
-        "E": "وزن."
+        "A": "Quetiapine still carries moderate-to-high weight gain risk.\nدواء quetiapine لسه بيزود الوزن.",
+        "B": "Higher-dose risperidone increases metabolic and prolactin side effects.\nزيادة risperidone بتزود الأعراض الجانبية.",
+        "D": "Clozapine causes massive weight gain and is only for refractory schizophrenia.\nدواء clozapine من الأعلى في زيادة الوزن.",
+        "E": "Chlorpromazine causes substantial weight gain and anticholinergic/orthostatic toxicity.\nدواء chlorpromazine بيزود الوزن جداً."
       },
-      "trap_ar": "quetiapine.",
+      "trap_ar": "فخ الامتحان: التحويل إلى clozapine أو quetiapine (دول برضه بيزودوا الوزن جداً!).",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When olanzapine causes substantial weight gain, switching to a metabolically friendly antipsychotic — aripiprazole, lurasidone, or ziprasidone — helps reverse or halt weight gain and metabolic deterioration.",
+      "rule_en": "(1) Switch away from olanzapine/clozapine/quetiapine for major weight gain: prefer aripiprazole, lurasidone, or ziprasidone (plus lifestyle/metformin adjunct if needed).",
+      "rule_ar": "(1) التحويل لتقليل زيادة الوزن: الأفضل aripiprazole أو lurasidone أو ziprasidone (مع نمط الحياة وميتفورمين لو لزم).",
+      "trap_en": "Exam trap: switching to clozapine or chlorpromazine (just as bad or worse for weight gain!)."
     },
     {
       "id": "RQ-CNS-181",
@@ -2950,17 +3002,21 @@
         "E": "Overlap 1 week"
       },
       "ans": "C",
-      "why_ar": "Consta: الإفراز بيبدأ بعد ~3 أسابيع → oral overlap 3 أسابيع.",
+      "why_ar": "حقنة Risperdal Consta (كل أسبوعين) إطلاق الدواء فيها بيتأخر حوالي 3 أسابيع بعد أول حقنة. عشان كده المريض لازم يكمل الحبوب بالفم لمدة 3 أسابيع بعد أول حقنة لتفادي الانتكاسة.",
       "wrong": {
-        "A": "Consta محتاج.",
-        "B": "3 أسابيع بس.",
-        "D": "الحقنة بتتأخر في المفعول 3 أسابيع.",
-        "E": "قليل."
+        "A": "Only specific loaded LAIs like paliperidone palmitate skip oral overlap; Risperdal Consta requires 3 weeks.\nحقنة Risperdal Consta بتحتاج 3 أسابيع حبوب.",
+        "B": "6 months of overlap is excessive and risks duplication.\nستة شهور زيادة جداً.",
+        "D": "Stopping oral immediately leaves the patient unprotected for ~3 weeks.\nوقف الحبوب فوراً بيسيب المريض من غير تغطية 3 أسابيع.",
+        "E": "1 week is too short for Risperdal Consta microspheres to start releasing adequately.\nأسبوع واحد غير كافي."
       },
-      "trap_ar": "stop.",
+      "trap_ar": "فخ الامتحان: إنك تختار مفيش حبوب مع أي حقنة طويلة (ده لـ Invega Sustenna فقط!).",
       "source": "Consta PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Risperdal Consta (risperidone microspheres LAI, injected every 2 weeks) has a delayed drug-release lag of approximately 3 weeks after the first injection. Therefore, patients MUST continue oral risperidone for 3 weeks after the first injection to prevent relapse.",
+      "rule_en": "(1) Oral overlap rules for major Canadian LAIs: Risperdal Consta (q2wk) = 3 weeks oral overlap! (2) Abilify Maintena (aripiprazole LAI q4wk) = 14 days oral overlap! (3) Invega Sustenna (paliperidone palmitate) = NO oral overlap (uses Day 1 + Day 8 loading injections!).",
+      "rule_ar": "(1) قواعد التغطية بالفم مع الحقن طويلة المفعول: Risperdal Consta = 3 أسابيع حبوب! (2) Abilify Maintena = 14 يوم حبوب! (3) Invega Sustenna = بدون حبوب (جرعتا تحميل يوم 1 ويوم 8!).",
+      "trap_en": "Exam trap: picking no overlap with any LAI (that is Invega Sustenna ONLY!) or stopping oral immediately."
     },
     {
       "id": "RQ-CNS-195",
@@ -2974,17 +3030,21 @@
         "E": "Hypotension"
       },
       "ans": "D",
-      "why_ar": "metoclopramide D2 blocker → dystonia خصوصاً في الشباب.",
+      "why_ar": "دواء metoclopramide بيعدي للمخ ويقفل مستقبلات D2 فبيعمل أعراض حركة لا إرادية (EPS) — خصوصاً تقلصات عضلية حادة (acute dystonia) في الشباب — وكمان تحذير Health Canada لخلل الحركة المتأخر الدائم (TD) لو استخدم لفترة طويلة.",
       "wrong": {
-        "A": "ممكن بس مش الأهم؛ الأهم EPS/dystonia.",
-        "B": "domperidone أشهر بالـ QT؛ metoclopramide = EPS.",
-        "C": "مالوش تأثير على السكر.",
-        "E": "مش المميز."
+        "A": "EPS/dystonia and TD are the hallmark serious adverse effects, not diarrhea only.\nالمشكلة الخطيرة هي EPS مش الإسهال.",
+        "B": "QT warning is the signature concern of domperidone (less central EPS); metoclopramide is famous for EPS/TD.\nالـ QT مشهور أكتر مع domperidone.",
+        "C": "Hypoglycemia is not a classic metoclopramide effect.\nمش بيسبب هبوط سكر.",
+        "E": "Orthostatic hypotension is not its signature young-patient toxicity.\nمش هو العرض الأبرز في الشباب."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: التعامل مع metoclopramide كدواء معدة بسيط ونسيان خطر EPS وTD!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Metoclopramide crosses the blood-brain barrier and blocks central D2 receptors, causing extrapyramidal symptoms (EPS) — especially acute dystonia in young adults/children — and carries a Health Canada warning for irreversible tardive dyskinesia with long-term use (max generally 12 weeks).",
+      "rule_en": "(1) Metoclopramide (max 12 weeks; lower dose in elderly): central D2 blockade causes acute dystonia (treat with benztropine/diphenhydramine!), akathisia, parkinsonism, and tardive dyskinesia (often irreversible). (2) Contrast domperidone: does NOT cross BBB well (less EPS), but carries QT prolongation warning!",
+      "rule_ar": "(1) metoclopramide: بيعمل EPS (dystonia حادة بتتعالج بـ benztropine أو diphenhydramine) وTD دائم مع الاستخدام الطويل. (2) قارن مع domperidone: أقل EPS لكنه بيطول QT!",
+      "trap_en": "Exam trap: thinking metoclopramide is just a gentle stomach pill and missing acute dystonia / TD!"
     },
     {
       "id": "RQ-CNS-228",
@@ -2998,17 +3058,21 @@
         "E": "Quetiapine"
       },
       "ans": "B",
-      "why_ar": "olanzapine وclozapine أعلى weight gain؛ quetiapine متوسط-عالي.",
+      "why_ar": "لتجنب زيادة الوزن في أول نوبة ذهان، الأفضل aripiprazole أو lurasidone أو ziprasidone (أقل خطر أيضي). ومن الاختيارات الأقدم شوية risperidone أخف من olanzapine وquetiapine وclozapine.",
       "wrong": {
-        "A": "عالي.",
-        "C": "بيزوّد الوزن والأيض بشكل ملحوظ؛ مش مناسب للمريض ده.",
-        "D": "بيزوّد الوزن والأيض بشكل ملحوظ؛ مش مناسب للمريض ده.",
-        "E": "عالي."
+        "A": "Chlorpromazine causes heavy weight gain, sedation, and orthostasis.\nبيزود الوزن والنعاس جداً.",
+        "C": "Clozapine carries massive weight-gain risk and is reserved for refractory disease.\nأعلى زيادة وزن ومخصص للمقاومة فقط.",
+        "D": "Olanzapine causes marked weight gain and metabolic syndrome.\nأعلى زيادة وزن ومشاكل أيضية.",
+        "E": "Quetiapine causes moderate-to-high weight gain.\nبيزود الوزن والدهون الثلاثية."
       },
-      "trap_ar": "quetiapine \"خفيف\".",
+      "trap_ar": "فخ الامتحان: إنك تختار quetiapine أو olanzapine مع مريض قلقان من الوزن.",
       "source": "CANMAT/CPA schizophrenia · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When avoiding weight gain in first-episode psychosis, choose aripiprazole, lurasidone, or ziprasidone (lowest metabolic risk). Among older choices, risperidone carries less weight gain than olanzapine, clozapine, or quetiapine.",
+      "rule_en": "(1) Lowest weight gain: aripiprazole, lurasidone, ziprasidone. (2) Highest: clozapine, olanzapine (and low-potency chlorpromazine). (3) Moderate-high: quetiapine.",
+      "rule_ar": "(1) الأقل زيادة وزن: aripiprazole، lurasidone، ziprasidone. (2) الأعلى: clozapine وolanzapine. (3) متوسط لعالي: quetiapine.",
+      "trap_en": "Exam trap: picking quetiapine or olanzapine as a clean first-episode option when weight matters."
     },
     {
       "id": "RQ-CNS-250",
@@ -3022,17 +3086,21 @@
         "E": "6 months"
       },
       "ans": "D",
-      "why_ar": "relapse عالي لو وقف بدري.",
+      "why_ar": "بعد تحسن أول نوبة ذهان، إرشادات الجمعية الكندية للطب النفسي بتوصي بالاستمرار على العلاج 18 شهر على الأقل (1 إلى 2 سنة) قبل التفكير في تقليل تدريجي، لأن الوقف بدري بيرفع جداً خطر الانتكاسة.",
       "wrong": {
-        "A": "خطر انتكاس عالي؛ لازم ≥ 1–2 سنة.",
-        "B": "مش لكل الناس.",
-        "C": "قصير.",
-        "E": "قصير."
+        "A": "Immediate cessation causes very high relapse risk.\nالوقف الفوري بيعمل انتكاسة سريعة.",
+        "B": "Lifelong therapy is not required for every single first episode.\nمش إجباري مدى الحياة لكل أول نوبة.",
+        "C": "1 month is dangerously short.\nشهر واحد قصير جداً.",
+        "E": "6 months is too short and yields high relapse rates.\nستة شهور غير كافية."
       },
-      "trap_ar": "6 شهور (اكتئاب).",
+      "trap_ar": "فخ الامتحان: إنك تختار 6 شهور (بدري أوي) أو مدى الحياة للجميع.",
       "source": "CPA schizophrenia 2017 · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Following remission of a first psychotic episode, Canadian Psychiatric Association guidelines recommend at least 18 months (1 to 2 years) of antipsychotic maintenance before considering gradual dose reduction, because early discontinuation leads to high relapse rates.",
+      "rule_en": "(1) First-episode psychosis remission: maintain 18 months to 2 years minimum. (2) Multiple episodes: long-term/lifelong maintenance.",
+      "rule_ar": "(1) أول نوبة: 18 شهر إلى سنتين على الأقل. (2) نوبات متعددة: طويل المدى أو مدى الحياة.",
+      "trap_en": "Exam trap: picking 6 months or lifelong for all."
     },
     {
       "id": "RQ-CNS-259",
@@ -3046,17 +3114,21 @@
         "E": "Stop"
       },
       "ans": "C",
-      "why_ar": "CANMAT: لو تحسن < 20% بعد 2–4 أسابيع → زود الجرعة أولًا.",
+      "why_ar": "حسب إرشادات CANMAT، لو مريض على جرعة بداية صغيرة (sertraline 50 مج) وعنده تحسن بسيط بعد 4 أسابيع مع التزام وتحمل كويس، أفضل خطوة هي رفع الجرعة (optimize) قبل ما نحول لدواء تاني.",
       "wrong": {
-        "A": "بعد optimization.",
-        "B": "مش علاج للاكتئاب.",
-        "D": "مش أول؛ نحسّن الجرعة.",
-        "E": "تحسن جزئي = زود الجرعة مش توقف."
+        "A": "Switching prematurely before titrating sertraline above 50 mg forfeits an effective tolerated first-line drug.\nالتحويل قبل رفع الجرعة متسرع.",
+        "B": "Benzodiazepines do not treat depression.\nالبنزوديازيبينات مش علاج للاكتئاب.",
+        "D": "Adding quetiapine before optimizing sertraline monotherapy is premature.\nإضافة quetiapine قبل ضبط جرعة sertraline بدري أوي.",
+        "E": "Stopping therapy after 4 weeks on a starter dose leaves depression untreated.\nوقف العلاج غلط تماماً."
       },
-      "trap_ar": "switch.",
+      "trap_ar": "فخ الامتحان: إنك تحوّل لدواء تاني بدري والمريض لسه على أقل جرعة من sertraline (50 مج)!",
       "source": "CANMAT 2023 · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under CANMAT depression guidelines, when a patient on a LOW starting dose (sertraline 50 mg) has minimal improvement after 4 weeks despite good adherence and tolerability, the best next step is to INCREASE (optimize) the dose before switching drugs.",
+      "rule_en": "(1) Inadequate response on LOW/starting dose (e.g., sertraline 50 mg, max 200 mg) after 2 to 4 weeks with good adherence/tolerance: OPTIMIZE DOSE first! (2) No response after ADEQUATE dose + 6 to 8 weeks: switch or augment.",
+      "rule_ar": "(1) تحسن ضعيف على جرعة بداية صغيرة بعد 2 إلى 4 أسابيع: ارفع الجرعة الأول! (2) فشل بعد جرعة كافية و6 إلى 8 أسابيع: حوّل لدواء تاني أو أضف داعم.",
+      "trap_en": "Exam trap: prematurely switching to venlafaxine or adding quetiapine when sertraline is still sitting at its minimum 50 mg dose!"
     },
     {
       "id": "RQ-CNS-260",
@@ -3070,17 +3142,21 @@
         "E": "Doxepin 75 mg"
       },
       "ans": "B",
-      "why_ar": "كبار السن: SSRI قليل anticholinergic (sertraline/escitalopram) مع مراقبة الصوديوم والوقوع. TCA وparoxetine في Beers (anticholinergic، orthostasis). (الإجابة في الريكول الأصلي كانت duloxetine؛ مقبولة بين الاختيارات دي لكن مش الأحسن.)",
+      "why_ar": "في سيدة عمرها 78 سنة عندها اكتئاب وتاريخ سقوط، نختار SSRI نقي وقليل anticholinergic نبدأه بجرعة صغيرة ونرفعه ببطء: sertraline (أو escitalopram حد أقصى 10 مج فوق 65 سنة). ونتجنب TCAs وparoxetine تماماً.",
       "wrong": {
-        "A": "غلط؛ TCA = anticholinergic + orthostatic hypotension = وقوع.",
-        "C": "غلط؛ مش monotherapy للاكتئاب.",
-        "D": "غلط؛ أكتر SSRI anticholinergic (Beers).",
-        "E": "غلط؛ TCA بجرعة عالية."
+        "A": "Amitriptyline is strongly Beers-listed (high anticholinergic, orthostasis, falls).\nدواء amitriptyline خطر جداً مع تاريخ السقوط.",
+        "C": "Aripiprazole monotherapy is not first-line for uncomplicated geriatric depression.\nمش خط أول لوحده للاكتئاب.",
+        "D": "Paroxetine is the most anticholinergic SSRI and increases fall/confusion risk.\nدواء paroxetine أعلى anticholinergic بين SSRIs.",
+        "E": "Doxepin 75 mg causes severe anticholinergic sedation and falls in older adults.\nدواء doxepin بجرعة 75 مج خطر جداً على المسنين."
       },
-      "trap_ar": "كل مضادات الاكتئاب بتزود الوقوع شوية — اختار الأقل anticholinergic/orthostatic.",
+      "trap_ar": "فخ الامتحان: إنك تختار amitriptyline أو doxepin أو paroxetine — كلهم بيزودوا التشوّش والسقوط جداً!",
       "source": "CANMAT 2023 / Beers 2023 · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In a 78-year-old woman with depression and a history of falls, select a clean, low-anticholinergic SSRI started low and titrated slowly: sertraline (or escitalopram max 10 mg/day above age 65, or citalopram max 20 mg/day above age 60). Avoid Beers-listed TCAs and paroxetine.",
+      "rule_en": "(1) Geriatric depression first-line: sertraline, escitalopram (max 10 mg over 65 y), or citalopram (max 20 mg over 60 y); monitor Na+ (SIADH) and falls. (2) Beers Criteria AVOID: amitriptyline, doxepin (greater than 6 mg/day), paroxetine.",
+      "rule_ar": "(1) خط أول للمسنين: sertraline أو escitalopram (أقصى 10 مج فوق 65 سنة) أو citalopram (أقصى 20 مج فوق 60 سنة) مع متابعة الصوديوم والسقوط. (2) تجنب تماماً: amitriptyline، doxepin، paroxetine.",
+      "trap_en": "Exam trap: picking amitriptyline, doxepin, or paroxetine — all dramatically increase anticholinergic delirium, orthostasis, and hip fractures in seniors!"
     },
     {
       "id": "RQ-CNS-275",
@@ -3094,17 +3170,21 @@
         "E": "Platelet count"
       },
       "ans": "C",
-      "why_ar": "clozapine ممكن يعمل agranulocytosis، والمتابعة في كندا بتعتمد على ANC (ومعاها WBC) حسب البرنامج والمونوجراف؛ ANC منخفض = توقف.",
+      "why_ar": "دواء clozapine ممكن يعمل نقص قاتل في كرات الدم البيضاء المتعادلة (agranulocytosis). في كندا، قرار استمرار صرف clozapine بيعتمد إجبارياً على رقم ANC (العدد المطلق للـ neutrophils) في برنامج المتابعة المسجل.",
       "wrong": {
-        "A": "غلط: eosinophilia ممكن تحصل بس مش معيار الاستمرار.",
-        "B": "غلط: clozapine مش بيعمل أنيميا كمشكلة أساسية.",
-        "D": "غلط: الـ lymphocytes مش هي المعيار؛ الخطر على الـ neutrophils.",
-        "E": "غلط: الصفائح مش المعيار في برنامج المتابعة."
+        "A": "Eosinophils are not the registry dispensing gate for clozapine (though monitor myocarditis if eosinophilia occurs).\nمش هو التحليل المحدد لاستمرار الصرف.",
+        "B": "Red blood cells are not the agranulocytosis safety parameter.\nمش هو التحليل المطلوب.",
+        "D": "Lymphocytes are not the agranulocytosis target.\nمش هو المطلوب.",
+        "E": "Platelets are the classic monitor for valproic acid/heparin, not clozapine registry gating.\nالصفائح متابعة الفالبرويك والهيبارين مش clozapine."
       },
-      "trap_ar": "اختيار WBC أو أي خلية بيضا؛ المهم neutrophils.",
+      "trap_ar": "فخ الامتحان: إنك تختار الصفائح أو كرات الدم الحمراء؛ المتابعة الإجبارية لـ clozapine هي ANC (النيوتروفيل)!",
       "source": "Clozapine Canadian product monograph · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clozapine can cause potentially fatal agranulocytosis (severe drop in neutrophils). In Canada, continuation of clozapine dispensing strictly depends on meeting registry thresholds for the ABSOLUTE NEUTROPHIL COUNT (ANC) (along with WBC per Canadian clozapine monitoring programs).",
+      "rule_en": "(1) Canadian Clozapine mandatory rule: NO valid ANC/WBC result, NO dispense! (2) Frequency: weekly (first 6 months), every 2 weeks (months 6 to 12), then every 4 weeks thereafter if stable. (3) Red/Yellow/Green traffic-light zones determine continue vs hold/stop.",
+      "rule_ar": "(1) القاعدة الإجبارية في كندا: مفيش تحليل ANC حديث = مفيش صرف clozapine! (2) التكرار: أسبوعياً أول 6 شهور، كل أسبوعين من 6 إلى 12 شهر، وبعدها كل 4 أسابيع لو مستقر.",
+      "trap_en": "Exam trap: picking platelets (valproate), lymphocytes, or RBCs — agranulocytosis targets NEUTROPHILS (ANC)!"
     },
     {
       "id": "RQ-CNS-276",
@@ -3118,17 +3198,21 @@
         "E": "Hypersalivation"
       },
       "ans": "C",
-      "why_ar": "clozapine ضعيف جداً على D2 فأقل antipsychotic بيعمل EPS أو tardive dyskinesia. مشاكله: agranulocytosis، myocarditis، ريالة، إمساك شديد، تشنجات، metabolic.",
+      "why_ar": "دواء clozapine ارتباطه ضعيف جداً بمستقبلات D2، عشان كده هو أقل مضاد ذهان بيعمل أعراض حركة لا إرادية (EPS) أو TD — مع إنه عنده مخاطر كبيرة زي agranulocytosis والتهاب عضلة القلب والإمساك الشديد وزيادة اللعاب.",
       "wrong": {
-        "A": "غلط: agranulocytosis أخطر عرض وسبب المتابعة الدموية.",
-        "B": "غلط: myocarditis خطير ومعروف خصوصاً أول 2 شهور.",
-        "D": "غلط: الإمساك الشديد وileus خطر حقيقي وممكن يموّت.",
-        "E": "غلط: الريالة (hypersalivation) من أشهر أعراضه وبتضايق المرضى ليلاً."
+        "A": "Agranulocytosis is clozapine's most famous serious toxicity.\nمن أشهر مخاطر clozapine.",
+        "B": "Myocarditis is a serious early clozapine warning (first 4 weeks).\nالتهاب عضلة القلب تحذير خطير ومشهور لـ clozapine.",
+        "D": "Severe constipation/ileus is a major, potentially fatal clozapine risk.\nالإمساك الشديد خطر حقيقي ومميت مع clozapine.",
+        "E": "Hypersalivation (sialorrhea) is paradoxically very common with clozapine.\nزيادة اللعاب عرض شائع جداً مع clozapine."
       },
-      "trap_ar": "كلمة LEAST؛ clozapine هو الاختيار لما المريض عنده EPS من غيره.",
+      "trap_ar": "فخ الامتحان: إنك تختار زيادة اللعاب بالغلط! المفارقة المشهورة إن clozapine بيعمل زيادة لعاب فعلاً، أما EPS فهو الأقل.",
       "source": "Clozapine product monograph · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clozapine has very weak D2 receptor affinity (and high anticholinergic/5-HT2A antagonism), so it is the LEAST likely antipsychotic to cause extrapyramidal symptoms (EPS) or tardive dyskinesia — while carrying major risks of agranulocytosis, myocarditis, severe constipation/ileus, and hypersalivation.",
+      "rule_en": "(1) Clozapine classic HIGH risks: agranulocytosis, myocarditis (first 4 weeks), constipation/ileus (fatal if ignored!), hypersalivation, seizures, metabolic syndrome, orthostasis. (2) Clozapine LOWEST risk: EPS and tardive dyskinesia (and hyperprolactinemia)!",
+      "rule_ar": "(1) مخاطر clozapine العالية: نقص كرات بيضاء، التهاب عضلة قلب، إمساك شديد، زيادة لعاب، تشنجات، وزن وسكر، وهبوط ضغط. (2) الأقل خطورة تماماً: EPS وTD وارتفاع البرولاكتين!",
+      "trap_en": "Exam trap: picking hypersalivation thinking clozapine causes dry mouth (because it is anticholinergic)! Paradoxically, clozapine classically causes HYPERSALIVATION (drooling), whereas EPS is lowest."
     },
     {
       "id": "RQ-CNS-277",
@@ -3169,17 +3253,21 @@
         "E": "Amoxicillin"
       },
       "ans": "D",
-      "why_ar": "clarithromycin مثبط قوي لـ CYP3A4 وبيطول QT؛ quetiapine substrate لـ 3A4 وبيطول QT → سمية.",
+      "why_ar": "المضاد الحيوي clarithromycin مثبط قوي لـ CYP3A4 وكمان بيطوّل موجة QT. ودواء quetiapine بيتكسر بـ CYP3A4 وبيطوّل QT برضه — فالجمع بينهم بيرفع مستوى quetiapine جداً وبيعمل خطر تراكمي لإطالة QT.",
       "wrong": {
-        "A": "غلط: levothyroxine مش بيتكسر بـ 3A4 ومش بيطوّل QT؛ تداخلاته مع الامتصاص (كالسيوم، حديد).",
-        "B": "غلط: tobramycin بيطلع من الكلى ومش بيتكسر بـ CYP3A4، فمستواه ما بيتأثرش بـ clarithromycin.",
-        "C": "غلط: acetaminophen بيتكسر glucuronidation أساساً، ومالوش تداخل 3A4/QT مهم.",
-        "E": "غلط: amoxicillin مش substrate لـ 3A4 ومش بيطوّل QT، فمفيش تداخل مهم."
+        "A": "Levothyroxine is not a CYP3A4/QT clarithromycin interaction.\nمش تفاعل CYP3A4 وQT.",
+        "B": "Tobramycin causes nephrotoxicity/ototoxicity, not CYP3A4/QT interaction with clarithromycin.\nمش تفاعل هنا.",
+        "C": "Acetaminophen has no CYP3A4/QT interaction with clarithromycin.\nالباراسيتامول مش بيتفاعل هنا.",
+        "E": "Amoxicillin does not interact via CYP3A4 or QT with clarithromycin.\nمش بيتفاعل هنا."
       },
-      "trap_ar": "clarithromycin مش azithromycin؛ الأول 3A4 قوي.",
+      "trap_ar": "فخ الامتحان: ركز في ثنائي CYP3A4 مع QT؛ ده بالظبط clarithromycin مع quetiapine.",
       "source": "Clarithromycin monograph; Lexicomp · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clarithromycin is a strong CYP3A4 inhibitor AND prolongs the QT interval. Quetiapine is metabolized by CYP3A4 AND prolongs QTc — combining them raises quetiapine levels sharply and causes additive QT prolongation risk.",
+      "rule_en": "(1) Clarithromycin = strong CYP3A4 inhibitor + QT prolonger! Avoid with quetiapine, simvastatin/atorvastatin, colchicine, ticagrelor, DOACs (high risk), and domperidone. (2) Safer macrolide option when avoiding CYP3A4 inhibition: azithromycin (still watch QT!).",
+      "rule_ar": "(1) دواء clarithromycin مثبط قوي لـ CYP3A4 ومطوّل لـ QT؛ تجنبه مع quetiapine وsimvastatin وcolchicine وdomperidone. (2) دواء azithromycin ما بيعملش تثبيط CYP3A4 لكنه لسه بيطول QT!",
+      "trap_en": "Exam trap: picking tobramycin or amoxicillin — neither inhibits CYP3A4 or shares quetiapine's dual QT/CYP interaction."
     },
     {
       "id": "RQ-CNS-297",
@@ -3193,17 +3281,21 @@
         "E": "Clozapine"
       },
       "ans": "A",
-      "why_ar": "aripiprazole (وكمان lurasidone وziprasidone) أقل خطر metabolic. olanzapine وclozapine الأسوأ.",
+      "why_ar": "لمريض فصام عنده سمنة ودهون وسكر، دواء aripiprazole هو الأفضل من الاختيارات لأنه أقل مضاد ذهان في زيادة الوزن والمشاكل الأيضية.",
       "wrong": {
-        "B": "غلط: quetiapine بيزود الوزن والدهون.",
-        "C": "غلط: olanzapine من أكتر الأدوية زيادة في الوزن والسكر والدهون.",
-        "D": "غلط: risperidone متوسط في الوزن وبيرفع prolactin.",
-        "E": "غلط: clozapine الأسوأ metabolic ومحتاج متابعة دم."
+        "B": "Quetiapine worsens triglycerides, glucose, and weight.\nبيسوء الدهون والسكر والوزن.",
+        "C": "Olanzapine carries the worst metabolic profile here.\nالأسوأ على الوزن والسكر والدهون.",
+        "D": "Risperidone causes more metabolic gain (and prolactin) than aripiprazole.\nأعلى في الوزن والبرولاكتين من aripiprazole.",
+        "E": "Clozapine causes severe metabolic worsening and is reserved for refractory illness.\nأسوأ على الأيض ومخصص للمقاومة فقط."
       },
-      "trap_ar": "اختيار quetiapine عشان \"مهدئ\"؛ السؤال عن metabolic.",
+      "trap_ar": "فخ الامتحان: إنك تختار quetiapine أو risperidone بدل aripiprazole مع وجود سمنة وسكر ودهون.",
       "source": "CANMAT/Canadian schizophrenia guidance; ADA consensus · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a patient with schizophrenia who already has obesity, dyslipidemia, and hyperglycemia, aripiprazole is the preferred choice among the listed antipsychotics because it has the lowest weight gain and metabolic risk.",
+      "rule_en": "(1) Lowest metabolic risk: aripiprazole, lurasidone, ziprasidone. (2) Avoid olanzapine, clozapine, and quetiapine when metabolic syndrome is already established (unless refractory requiring clozapine).",
+      "rule_ar": "(1) الأقل خطراً على الوزن والسكر: aripiprazole، lurasidone، ziprasidone. (2) نتجنب olanzapine وquetiapine وclozapine لو في متلازمة أيضية (إلا لو فصام مقاوم محتاج clozapine).",
+      "trap_en": "Exam trap: picking quetiapine or risperidone over aripiprazole when severe metabolic risk is highlighted."
     },
     {
       "id": "RQ-CNS-334",
@@ -3217,17 +3309,21 @@
         "E": "Lorazepam"
       },
       "ans": "D",
-      "why_ar": "مضادات الذهان (quetiapine، haloperidol، ziprasidone)، citalopram، macrolides، quinolones، ondansetron، methadone بيطوّلوا QT.",
+      "why_ar": "دواء quetiapine بيطوّل موجة QTc (خصوصاً لو اتجمع مع أدوية QT تانية أو مثبطات CYP3A4 أو نقص بوتاسيوم/مغنيسيوم)، وده بيزود خطر Torsades de Pointes.",
       "wrong": {
-        "A": "غلط: levothyroxine بيعمل سرعة قلب بس مش QT.",
-        "B": "غلط: acetaminophen مش بيطوّل QT.",
-        "C": "غلط: metformin مالوش تأثير على QT.",
-        "E": "غلط: lorazepam مالوش تأثير على QT."
+        "A": "Levothyroxine does not directly prolong QTc like quetiapine (excess can cause tachycardia/AF).\nمش بيطول QT زي quetiapine.",
+        "B": "Acetaminophen does not prolong QTc.\nالباراسيتامول مش بيطول QT.",
+        "C": "Metformin does not prolong QTc.\nالميتفورمين مش بيطول QT.",
+        "E": "Lorazepam does not prolong QTc.\nدواء lorazepam مش بيطول QT."
       },
-      "trap_ar": "افتكار إن هرمون الغدة \"قلبي\".",
+      "trap_ar": "فخ الامتحان: باقي الاختيارات الأربعة مش بتطول موجة QT.",
       "source": "CredibleMeds; monographs · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Quetiapine prolongs the QTc interval (especially with other QT-prolonging drugs, CYP3A4 inhibitors, or hypokalemia/hypomagnesemia), increasing risk of Torsades de Pointes.",
+      "rule_en": "(1) Classic QTc-prolonging antipsychotics: ziprasidone (highest common SGA), haloperidol (esp. IV), quetiapine, chlorpromazine. (2) Lower QT risk SGAs: aripiprazole, lurasidone, brexpiprazole.",
+      "rule_ar": "(1) مضادات ذهان بتطول QT: ziprasidone (الأعلى)، haloperidol، quetiapine، chlorpromazine. (2) الأقل تأثيراً: aripiprazole، lurasidone.",
+      "trap_en": "Exam trap: all four distractors (levothyroxine, acetaminophen, metformin, lorazepam) have zero meaningful QTc prolongation."
     },
     {
       "id": "RQ-CNS-411",
@@ -3241,17 +3337,21 @@
         "E": "Aripiprazole"
       },
       "ans": "A",
-      "why_ar": "Risperidone (و paliperidone) أكتر atypical بيرفع البرولاكتين → galactorrhea، amenorrhea، sexual dysfunction. Aripiprazole partial agonist بيقلله.",
+      "why_ar": "دواء risperidone (وناتجه paliperidone) هو أكتر مضاد ذهان حديث بيرفع هرمون البرولاكتين بسبب قفله القوي لمستقبلات D2، وده بيعمل إدرار لبن، انقطاع دورة، تثدي، ضعف جنسي، ومع الوقت هشاشة عظام.",
       "wrong": {
-        "B": "Olanzapine بيرفعه بشكل خفيف ومؤقت أقل من risperidone.",
-        "C": "Quetiapine تأثيره على البرولاكتين ضعيف جداً.",
-        "D": "Clozapine تقريباً مش بيرفع البرولاكتين.",
-        "E": "Aripiprazole partial agonist ممكن ينزّل البرولاكتين."
+        "B": "Olanzapine raises prolactin much less than risperidone (main issue is severe weight gain).\nبيرفع البرولاكتين أقل بكتير من risperidone.",
+        "C": "Quetiapine causes minimal prolactin elevation.\nتأثيره ضعيف جداً على البرولاكتين.",
+        "D": "Clozapine is prolactin-sparing.\nمش بيرفع البرولاكتين.",
+        "E": "Aripiprazole is prolactin-sparing and can actually lower elevated prolactin.\nدواء aripiprazole بينزل البرولاكتين مش بيرفعه."
       },
-      "trap_ar": "risperidone = prolactin، olanzapine/clozapine = weight.",
+      "trap_ar": "فخ الامتحان: إنك تختار aripiprazole (العكس تماماً — بنضيفه أصلاً عشان ننزل البرولاكتين!).",
       "source": "Antipsychotic ADRs · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Risperidone (and its active metabolite paliperidone) produces the strongest sustained D2 blockade in the tuberoinfundibular pathway among common SGAs, making it MOST likely to elevate prolactin (causing galactorrhea, amenorrhea, gynecomastia, sexual dysfunction, and bone loss).",
+      "rule_en": "(1) Highest hyperprolactinemia SGAs: risperidone and paliperidone (plus FGAs like haloperidol). (2) Prolactin-sparing / lowers prolactin: aripiprazole (partial D2 agonist!). (3) Low prolactin risk: quetiapine, clozapine, olanzapine (minimal/transient).",
+      "rule_ar": "(1) الأعلى في رفع البرولاكتين: risperidone وpaliperidone. (2) مش بيرفع وممكن ينزل البرولاكتين: aripiprazole. (3) قليل جداً: quetiapine وclozapine.",
+      "trap_en": "Exam trap: picking aripiprazole (exact opposite — aripiprazole is actually ADDED to reverse risperidone-induced hyperprolactinemia!)."
     },
     {
       "id": "RQ-CNS-412",
@@ -3265,17 +3365,21 @@
         "E": "Quetiapine > clozapine > risperidone > olanzapine"
       },
       "ans": "A",
-      "why_ar": "الترتيب: clozapine و olanzapine الأعلى، بعدين quetiapine، بعدين risperidone، والأقل aripiprazole/ziprasidone/lurasidone.",
+      "why_ar": "الترتيب الصحيح لخطر زيادة الوزن بين مضادات الذهان الحديثة (من الأعلى للأقل): clozapine وolanzapine (الأعلى)، بعدين quetiapine، بعدين risperidone، وأقل حاجة aripiprazole.",
       "wrong": {
-        "B": "ده تقريباً عكس الترتيب الصحيح.",
-        "C": "Aripiprazole من الأقل وزناً مش الأعلى.",
-        "D": "الفرق بينهم كبير ومهم في الاختيار.",
-        "E": "Quetiapine أقل من clozapine/olanzapine."
+        "B": "This puts risperidone above clozapine/olanzapine, which is backwards.\nالترتيب ده مقلوب تماماً.",
+        "C": "Aripiprazole carries the LOWEST weight gain, not the highest.\nدواء aripiprazole هو الأقل مش الأعلى.",
+        "D": "SGAs differ dramatically in weight-gain propensity.\nالأدوية دي بتختلف جداً في زيادة الوزن.",
+        "E": "Clozapine and olanzapine exceed quetiapine in weight-gain risk.\nدواء clozapine وolanzapine أعلى من quetiapine."
       },
-      "trap_ar": "clozapine/olanzapine = الأسوأ أيضياً.",
+      "trap_ar": "فخ الامتحان: إنك تعكس مكان quetiapine وrisperidone أو تحط aripiprazole فوق.",
       "source": "Antipsychotic ADRs · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The validated relative weight-gain hierarchy for second-generation antipsychotics (highest to lowest) is: clozapine roughly equal to olanzapine (highest), then quetiapine, then risperidone, then aripiprazole (lowest).",
+      "rule_en": "(1) Memorize the SGA metabolic ladder: Clozapine/Olanzapine > Quetiapine > Risperidone/Paliperidone > Aripiprazole/Lurasidone/Ziprasidone. (2) Screen weight/BMI/waist, BP, fasting glucose/A1C, and lipids at baseline and regularly.",
+      "rule_ar": "(1) احفظ سلم زيادة الوزن: clozapine وolanzapine > quetiapine > risperidone > aripiprazole وlurasidone وziprasidone. (2) تابع الوزن والضغط والسكر والدهون بانتظام.",
+      "trap_en": "Exam trap: swapping quetiapine and risperidone or putting aripiprazole at the top."
     },
     {
       "id": "RQ-CNS-434",
@@ -3289,17 +3393,21 @@
         "E": "Prazosin at bedtime"
       },
       "ans": "E",
-      "why_ar": "Prazosin (alpha-1 blocker) بالليل بيقلل كوابيس الـ PTSD؛ يبدأ 1 mg ويتدرج، ويتنبه لهبوط الضغط مع أول جرعة. Benzos مش مُوصى بيها في PTSD.",
+      "why_ar": "دواء prazosin (حاصر ألفا-1 بيوصل للمخ وبيتاخد قبل النوم بداية من 1 مج) بيستخدم بشكل شائع ومحدد كعلاج مساعد لتقليل كوابيس اضطراب ما بعد الصدمة (PTSD).",
       "wrong": {
-        "A": "Clomipramine للـ OCD مش للكوابيس.",
-        "B": "Amitriptyline مش علاج محدد للكوابيس.",
-        "C": "Haloperidol مش مستخدم للكوابيس.",
-        "D": "الـ benzos مش مُوصى بيها في PTSD وممكن تسوء النتائج."
+        "A": "Clomipramine is primarily for refractory OCD, not PTSD nightmares.\nدواء clomipramine للوسواس القهري مش كوابيس PTSD.",
+        "B": "Amitriptyline is not the specific nightmare-targeted choice (high anticholinergic/cardiac risk).\nمش هو الخيار المحدد لكوابيس PTSD.",
+        "C": "Haloperidol carries heavy EPS risk and is not used routinely for PTSD nightmares.\nمش مناسب لكوابيس PTSD.",
+        "D": "Alprazolam is discouraged in PTSD due to poor benefit and high dependence risk.\nالبنزوديازيبينات غير موصى بيها في PTSD."
       },
-      "trap_ar": "prazosin = first-dose hypotension.",
+      "trap_ar": "فخ الامتحان: افتكر دايماً معادلة: كوابيس PTSD = prazosin قبل النوم.",
       "source": "PTSD nightmares · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Prazosin (a CNS-penetrating alpha-1 adrenergic blocker dosed at bedtime, starting at 1 mg and titrating) is commonly used specifically as an adjunct to reduce PTSD-related trauma nightmares.",
+      "rule_en": "(1) PTSD nightmares adjunct: prazosin at bedtime (counsel on first-dose orthostatic hypotension/dizziness when standing up at night!). (2) Core PTSD symptoms still require trauma-focused CBT plus SSRI/SNRI.",
+      "rule_ar": "(1) كوابيس PTSD: prazosin قبل النوم (نبه المريض على الدوخة وهبوط الضغط لو قام بالليل!). (2) العلاج الأساسي لـ PTSD يظل CBT مع SSRI أو SNRI.",
+      "trap_en": "Exam trap: picking amitriptyline or alprazolam — benzodiazepines are discouraged in PTSD, and prazosin is the classic nightmare pearl."
     },
     {
       "id": "RQ-CNS-435",
@@ -3313,17 +3421,21 @@
         "E": "Ziprasidone"
       },
       "ans": "E",
-      "why_ar": "Ziprasidone من أكتر الـ atypicals إطالة للـ QT. Aripiprazole/brexpiprazole/lurasidone تأثيرهم قليل.",
+      "why_ar": "بين مضادات الذهان الحديثة المذكورة، دواء ziprasidone هو الأعلى خطراً في إطالة موجة QTc.",
       "wrong": {
-        "A": "Aripiprazole من أقل الـ antipsychotics على الـ QT.",
-        "B": "Lurasidone تأثيره على الـ QT قليل.",
-        "C": "Olanzapine تأثيره على الـ QT بسيط.",
-        "D": "Brexpiprazole تأثيره قليل على الـ QT."
+        "A": "Aripiprazole carries very low QTc prolongation risk.\nخطره ضعيف جداً على QT.",
+        "B": "Lurasidone carries low QTc prolongation risk (unlike ziprasidone).\nخطره ضعيف على QT بعكس ziprasidone.",
+        "C": "Olanzapine carries lower QTc risk than ziprasidone.\nأقل خطر QT من ziprasidone.",
+        "D": "Brexpiprazole carries low QTc prolongation risk.\nخطره ضعيف على QT."
       },
-      "trap_ar": "ziprasidone = QT مع لازم أكل.",
+      "trap_ar": "فخ الامتحان: لا تخلط بين lurasidone (آمن على QT) وziprasidone (الأعلى خطراً على QT!).",
       "source": "Antipsychotic ADRs · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among the listed second-generation antipsychotics, ziprasidone carries the HIGHEST risk of QTc prolongation (avoid in baseline long QT, recent MI, uncompensated HF, or with other QT-prolonging drugs).",
+      "rule_en": "(1) Highest QTc risk among common SGAs: ziprasidone (also note quetiapine moderate risk). (2) Lowest QTc risk: aripiprazole, brexpiprazole, lurasidone.",
+      "rule_ar": "(1) الأعلى في إطالة QT بين SGAs الشائعة: ziprasidone. (2) الأقل خطراً: aripiprazole، brexpiprazole، lurasidone.",
+      "trap_en": "Exam trap: picking lurasidone (metabolically friendly AND low QTc!) instead of ziprasidone (metabolically friendly BUT high QTc!)."
     },
     {
       "id": "RQ-CNS-436",
@@ -3337,17 +3449,21 @@
         "E": "Alpha-2 adrenergic"
       },
       "ans": "A",
-      "why_ar": "الـ sedation وزيادة الوزن أساساً من H1 blockade. Alpha-1 → هبوط ضغط وضعي. Muscarinic → anticholinergic. D2 → EPS وprolactin.",
+      "why_ar": "قفل مستقبلات الهيستامين H1 في المخ هو السبب الأساسي للنعاس والتهدئة مع مضادات الذهان (وبيشارك كمان في زيادة الشهية والوزن).",
       "wrong": {
-        "B": "Muscarinic بيعمل جفاف وإمساك مش نعاس أساساً.",
-        "C": "D2 مسؤول عن الفعالية والـ EPS مش النعاس.",
-        "D": "H2 في المعدة مش له دور في النعاس.",
-        "E": "Alpha-2 مش السبب الأساسي في نعاس الـ antipsychotics."
+        "B": "Muscarinic blockade causes anticholinergic effects (dry mouth, constipation, delirium), not primarily sedation.\nمسؤول عن أعراض anticholinergic مش النعاس الأساسي.",
+        "C": "D2 blockade drives efficacy plus EPS and hyperprolactinemia.\nمسؤول عن الفعالية وEPS والبرولاكتين.",
+        "D": "Histamine H2 regulates gastric acid secretion, not CNS sedation.\nمستقبل H2 ده بتاع حمض المعدة.",
+        "E": "Alpha-2 antagonism enhances norepinephrine/serotonin (as in mirtazapine), not primary antipsychotic sedation.\nمش هو السبب الأساسي لنعاس مضادات الذهان."
       },
-      "trap_ar": "H1 = نعاس مع وزن، α1 = هبوط ضغط.",
+      "trap_ar": "فخ الامتحان: لا تخلط بين H1 (نعاس ووزن) وH2 (حمض المعدة).",
       "source": "Receptor pharmacology · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Histamine H1 receptor blockade in the CNS is the primary driver of antipsychotic-induced sedation (and contributes heavily to appetite stimulation and weight gain).",
+      "rule_en": "(1) Antipsychotic receptor-to-side-effect map: H1 = sedation and weight gain. (2) Alpha-1 = orthostatic hypotension and dizziness. (3) Muscarinic M1 = dry mouth, constipation, urinary retention, blurred vision, confusion. (4) D2 = EPS, akathisia, hyperprolactinemia.",
+      "rule_ar": "(1) خريطة مستقبلات مضادات الذهان: H1 = نعاس وزيادة وزن. (2) Alpha-1 = هبوط ضغط مع الوقوف. (3) Muscarinic M1 = جفاف فم، إمساك، احتباس بول، زغللة، تشوّش. (4) D2 = أعراض حركة EPS ورفع برولاكتين.",
+      "trap_en": "Exam trap: confusing H1 (sedation/weight) with H2 (gastric acid) or alpha-1 (orthostatic hypotension)."
     },
     {
       "id": "RQ-CNS-437",
@@ -3361,17 +3477,21 @@
         "E": "Quetiapine IR"
       },
       "ans": "B",
-      "why_ar": "Ziprasidone امتصاصه بيتضاعف مع وجبة (~500 kcal)، و lurasidone مع ≥ 350 kcal. الباقي مع أو من غير أكل.",
+      "why_ar": "الأكل بيضاعف امتصاص دواء ziprasidone (لازم وجبة حوالي 500 سعر حراري) ودواء lurasidone (وجبة 350 سعر حراري على الأقل). من غير أكل، مستوى الدواء بيقع وممكن تحصل انتكاسة.",
       "wrong": {
-        "A": "Risperidone امتصاصه مش بيتأثر بالأكل.",
-        "C": "Aripiprazole مش بيتأثر بالأكل.",
-        "D": "Olanzapine امتصاصه مش بيتأثر بالأكل.",
-        "E": "Quetiapine IR ممكن مع أو من غير أكل."
+        "A": "Risperidone can be taken with or without food.\nممكن يتاخد بأكل أو من غير أكل.",
+        "C": "Aripiprazole can be taken with or without food.\nممكن يتاخد بأكل أو من غير أكل.",
+        "D": "Olanzapine can be taken with or without food.\nممكن يتاخد بأكل أو من غير أكل.",
+        "E": "Quetiapine IR can be taken with or without food.\nممكن يتاخد بأكل أو من غير أكل."
       },
-      "trap_ar": "ziprasidone/lurasidone = وجبة مش snack.",
+      "trap_ar": "فخ الامتحان: تذكّر دايماً ربط ziprasidone وlurasidone بالسعرات الحرارية (350 إلى 500 سعر).",
       "source": "Antipsychotic administration · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Food roughly DOUBLES the oral bioavailability of ziprasidone (take with about 500 kcal meal) and lurasidone (take with at least 350 kcal meal). Without food, drug levels plummet and schizophrenia/bipolar relapses occur.",
+      "rule_en": "(1) MUST take WITH food: ziprasidone (~500 kcal meal) and lurasidone (350 kcal or more). (2) Risperidone, aripiprazole, olanzapine, and quetiapine IR can be taken with or without food (note: avoid high-fat meals with quetiapine XR!).",
+      "rule_ar": "(1) لازم مع الأكل: ziprasidone (حوالي 500 سعر) وlurasidone (350 سعر على الأقل). (2) الباقي (risperidone، aripiprazole، olanzapine، quetiapine IR) بأكل أو بدونه.",
+      "trap_en": "Exam trap: applying an empty-stomach rule blindly or thinking only HIV/chemo drugs need calorie targets! Ziprasidone/lurasidone + calories is a classic PEBC pearl."
     },
     {
       "id": "RQ-CNS-438",
@@ -3412,17 +3532,21 @@
         "E": "Olanzapine withdrawal"
       },
       "ans": "C",
-      "why_ar": "الـ olanzapine بيتاخد مرة يومياً (half-life طويل) وأقصى جرعة معتادة 20 mg/day. 10 mg أربع مرات = 40 mg = overdose، فنعاس ووقوع. وكمان في الـ BPSD التوصية الكندية (CCSMH 2024) risperidone/aripiprazole/brexpiprazole، مش olanzapine.",
+      "why_ar": "دواء olanzapine عمره النصفي طويل وبيتاخد مرة واحدة يومياً (الحد الأقصى المعتاد 20 مج/يوم). أخذ 10 مج أربع مرات يومياً يعني 40 مج/يوم — ضعف الحد الأقصى! وده سبب مباشر للنعاس الشديد والسقوط.",
       "wrong": {
-        "A": "الـ NMS بيبقى فيها حرارة عالية وتيبس عضلات وارتفاع CK، مش نعاس ووقوع بس.",
-        "B": "الـ olanzapine مش دوا سيروتونيني، والأعراض مش متوافقة مع serotonin syndrome.",
-        "D": "السن لوحده مش تفسير لما يكون فيه جرعة ضعف الحد الأقصى.",
-        "E": "المريض ماخدش انقطاع، ده بياخد جرعة أكبر من اللازم."
+        "A": "NMS presents with high fever, lead-pipe rigidity, autonomic instability, and elevated CK — not isolated oversedation/falls from 40 mg/day.\nالـ NMS فيه سخونية وتيبس شديد مش نعاس فقط.",
+        "B": "Serotonin syndrome causes fever, clonus, and agitation, not isolated oversedation.\nمتلازمة السيروتونين فيها سخونية وclonus.",
+        "D": "Abrupt oversedation right after starting 40 mg/day is drug overdose, not normal aging.\nدي جرعة زايدة مش تدهور طبيعي مع السن.",
+        "E": "The patient is actively receiving double the max dose, not withdrawing.\nالمريض بياخد ضعف الحد الأقصى مش في انسحاب."
       },
-      "trap_ar": "\"because patient is old\"؛ الرقم في الروشتة هو المفتاح: qid للـ olanzapine = غلط.",
+      "trap_ar": "فخ الامتحان: إنك تختار NMS وتنسى تحسب مجموع الجرعة (10 × 4 = 40 مج، يعني ضعف الحد الأقصى!).",
       "source": "Olanzapine monograph; CCSMH 2024 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Olanzapine has a long half-life (dosed once daily, usually max 20 mg/day). Receiving 10 mg four times daily equals 40 mg/day — DOUBLE the usual maximum — directly causing oversedation and falls.",
+      "rule_en": "(1) Olanzapine standard adult dosing: 5 to 20 mg/day once daily (start lower, 2.5 to 5 mg, in frail elderly!). (2) Oversedation/falls without fever or rigidity points to excess dose, NOT NMS or serotonin syndrome.",
+      "rule_ar": "(1) جرعة olanzapine للبالغين: 5 إلى 20 مج مرة واحدة يومياً (أقل في كبار السن: 2.5 إلى 5 مج). (2) النعاس الشديد والسقوط بدون سخونية أو تيبس ده زيادة جرعة مش NMS.",
+      "trap_en": "Exam trap: picking NMS (requires fever, lead-pipe rigidity, autonomic instability, high CK) instead of spotting the obvious 40 mg/day overdose!"
     },
     {
       "id": "RQ-CNS-471",
@@ -3436,17 +3560,21 @@
         "E": "Loss of escitalopram effect"
       },
       "ans": "B",
-      "why_ar": "الإسيتالوبرام (والسيتالوبرام) والكويتيابين الاتنين بيطولوا الـ QT → خطر torsades. لو لازم: ECG، تصحيح البوتاسيوم والمغنيسيوم، أقل جرعة.",
+      "why_ar": "كل من escitalopram (حد أقصى 10 مج فوق 65 سنة لتحذير QT) وquetiapine بيطوّلوا موجة QT. الجمع بينهم بيعمل خطر متراكم لإطالة QT واضطراب ضربات القلب.",
       "wrong": {
-        "A": "الكويتيابين بيزود الوزن مش بيقلله.",
-        "C": "الكويتيابين من أقل مضادات الذهان في الـ EPS.",
-        "D": "الكويتيابين مش سيروتونيني قوي، والـ serotonin syndrome مش المشكلة الأساسية.",
-        "E": "ما فيش تفاعل بيقلل فعالية الإسيتالوبرام."
+        "A": "Quetiapine causes weight gain, not severe weight loss.\nدواء quetiapine بيزود الوزن مش بينزله.",
+        "C": "Quetiapine carries very low EPS risk.\nدواء quetiapine نادر في عمل EPS.",
+        "D": "Serotonin syndrome is not certain here; additive QT prolongation is the main risk.\nمتلازمة السيروتونين مش مؤكدة؛ القلق الرئيسي QT.",
+        "E": "Quetiapine does not negate escitalopram's antidepressant efficacy (it is actually used as an adjunct in MDD).\nبالعكس بيستخدم أحياناً كداعم معاه."
       },
-      "trap_ar": "اختيار serotonin syndrome لأن فيه SSRI.",
+      "trap_ar": "فخ الامتحان: إنك تختار متلازمة السيروتونين مؤكدة؛ الخطر الحقيقي هنا هو إطالة QT.",
       "source": "CPS / Health Canada QT advisory · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Both escitalopram (dose-dependent Health Canada QT warning: max 10 mg/day if over age 65) and quetiapine prolong the QT interval. Combining them creates an ADDITIVE QT prolongation risk for Torsades de Pointes.",
+      "rule_en": "(1) Escitalopram + quetiapine: major concern is additive QT prolongation — review doses, check K+/Mg2+, avoid other QT drugs, and consider ECG if high risk. (2) Serotonin syndrome is NOT certain (quetiapine is a 5-HT2A blocker, not a strong serotonin-boosting drug!).",
+      "rule_ar": "(1) الجمع بين escitalopram وquetiapine: القلق الأساسي هو إطالة QT المتراكمة — راجع الجرعة والبوتاسيوم والمغنيسيوم وتخطيط القلب لو في خطورة. (2) متلازمة السيروتونين مش مؤكدة خالص.",
+      "trap_en": "Exam trap: picking serotonin syndrome is certain! Always distinguish true serotonergic stacking from additive QT prolongation."
     },
     {
       "id": "RQ-CNS-484",
@@ -3460,17 +3588,21 @@
         "E": "Ziprasidone"
       },
       "ans": "E",
-      "why_ar": "ترتيب زيادة الوزن: clozapine ≈ olanzapine > quetiapine > risperidone > aripiprazole/ziprasidone/lurasidone (محايدين تقريبًا). Ziprasidone وlurasidone لازم مع أكل لامتصاص كويس.",
+      "why_ar": "دواء ziprasidone (مع aripiprazole وlurasidone) هو الأقل بين الاختيارات في زيادة الوزن.",
       "wrong": {
-        "A": "Quetiapine متوسط-عالي في زيادة الوزن.",
-        "B": "Clozapine من أعلى الأدوية في زيادة الوزن والـ metabolic effects.",
-        "C": "Risperidone متوسط في زيادة الوزن.",
-        "D": "Olanzapine من أعلى الأدوية في زيادة الوزن."
+        "A": "Quetiapine causes moderate-to-high weight gain.\nبيزود الوزن بدرجة متوسطة لعالية.",
+        "B": "Clozapine causes marked weight gain.\nبيزود الوزن بشدة.",
+        "C": "Risperidone causes more weight gain than ziprasidone.\nبيزود الوزن أكتر من ziprasidone.",
+        "D": "Olanzapine causes marked weight gain.\nبيزود الوزن بشدة."
       },
-      "trap_ar": "اختيار quetiapine لأنه \"جرعة صغيرة للنوم\".",
+      "trap_ar": "فخ الامتحان: لا تنسَ شرطي ziprasidone: خطر QTc والوجبة 500 سعر!",
       "source": "CPS; RxFiles antipsychotic chart · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ziprasidone (alongside aripiprazole and lurasidone) is the least likely antipsychotic among these options to cause weight gain.",
+      "rule_en": "(1) SGA weight-gain ladder (high to low): clozapine/olanzapine > quetiapine > risperidone > aripiprazole/ziprasidone/lurasidone.",
+      "rule_ar": "(1) سلم زيادة الوزن: clozapine وolanzapine > quetiapine > risperidone > ziprasidone وaripiprazole.",
+      "trap_en": "Exam trap: never forget ziprasidone's two caveats: highest QTc risk and requires ~500 kcal meal!"
     },
     {
       "id": "RQ-CNS-485",
@@ -3484,17 +3616,21 @@
         "E": "Clozapine/olanzapine > quetiapine > risperidone > aripiprazole"
       },
       "ans": "E",
-      "why_ar": "أعلى زيادة وزن: clozapine وolanzapine، بعدهم quetiapine، بعدين risperidone، وأقل حاجة aripiprazole/ziprasidone/lurasidone.",
+      "why_ar": "الترتيب الصحيح لزيادة الوزن من الأعلى للأقل: clozapine وolanzapine، ثم quetiapine، ثم risperidone، ثم aripiprazole.",
       "wrong": {
-        "A": "الترتيب ده معكوس تمامًا، وده مش الجواب الصحيح.",
-        "B": "Aripiprazole من أقل الأدوية في زيادة الوزن مش أعلاها.",
-        "C": "الأدوية بتختلف كتير في تأثيرها على الوزن والـ metabolic.",
-        "D": "Olanzapine من أعلى الأدوية مش آخرها."
+        "A": "Risperidone is lower than olanzapine and clozapine, not higher.\nالترتيب مقلوب.",
+        "B": "Aripiprazole is the lowest, not the highest.\nدواء aripiprazole هو الأقل مش الأعلى.",
+        "C": "Risk varies widely among SGAs.\nالمخاطر مختلفة تماماً بينهم.",
+        "D": "Clozapine and olanzapine exceed quetiapine.\nالـ clozapine وolanzapine أعلى من quetiapine."
       },
-      "trap_ar": "حفظ الترتيب معكوس.",
+      "trap_ar": "فخ الامتحان: راجع علامة أكبر من كويس عشان ما تتلخبطش في اتجاه الترتيب.",
       "source": "CPS; RxFiles · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The correct SGA weight-gain order from highest to lowest is: clozapine and olanzapine (highest), then quetiapine, then risperidone, and aripiprazole (lowest).",
+      "rule_en": "(1) High: clozapine, olanzapine. (2) Moderate-high: quetiapine. (3) Moderate: risperidone, paliperidone. (4) Lowest: aripiprazole, ziprasidone, lurasidone.",
+      "rule_ar": "(1) عالي: clozapine وolanzapine. (2) متوسط لعالي: quetiapine. (3) متوسط: risperidone. (4) الأقل: aripiprazole وziprasidone وlurasidone.",
+      "trap_en": "Exam trap: double-check the inequality signs (> vs <) so you read highest first correctly."
     },
     {
       "id": "RQ-CNS-493",
@@ -3508,17 +3644,21 @@
         "E": "Additive QT prolongation risk; contact the prescriber (consider ECG/alternative)"
       },
       "ans": "E",
-      "why_ar": "الاتنين بيطوّلوا الـ QT (escitalopram مرتبط بالجرعة، وquetiapine كمان) → خطر torsades يزيد مع الجمع، خصوصًا مع كبر السن أو نقص K/Mg. نتصل بالطبيب ونناقش ECG أو بديل.",
+      "why_ar": "أخذ escitalopram 20 مج (الحد الأقصى للبالغين؛ وفوق 65 سنة 10 مج!) مع quetiapine من طبيبين مختلفين بيعمل خطر متراكم لإطالة QT. لازم نتصل بالطبيب لمناقشة الخطر وعمل تخطيط قلب/أملاح أو اختيار بديل أأمن.",
       "wrong": {
-        "A": "Quetiapine مضاد ذهان مش SSRI، فمفيش duplication.",
-        "B": "فيه تفاعل QT معروف؛ الصرف بدون تدخل غلط.",
-        "C": "مفيش تفاعل حرائكي مهم بيقلل مستوى escitalopram.",
-        "D": "Quetiapine مش serotonergic قوي؛ serotonin syndrome مش المشكلة الأساسية هنا."
+        "A": "Quetiapine is a second-generation antipsychotic, not an SSRI.\nدواء quetiapine مضاد ذهان مش SSRI.",
+        "B": "Dispensing without resolving additive QT risk violates pharmacist safety duty.\nصرفهم من غير مراجعة خطر QT غلط.",
+        "C": "Quetiapine does not meaningfully lower escitalopram levels.\nمش بيقلل مستوى escitalopram.",
+        "D": "Serotonin syndrome is not certain; additive QT prolongation is the key issue.\nالقلق الرئيسي هو QT مش متلازمة سيروتونين مؤكدة."
       },
-      "trap_ar": "اختيار serotonin syndrome لأن فيه SSRI؛ المشكلة هنا QT.",
+      "trap_ar": "فخ الامتحان: إنك تختار صرف بدون مشكلة أو تكرار SSRI؛ دواء quetiapine مضاد ذهان مش SSRI والمشكلة هي QT.",
       "source": "Health Canada escitalopram QT advisory 2012; quetiapine monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Escitalopram 20 mg (maximum adult dose; over age 65 max is 10 mg!) plus quetiapine from two different prescribers creates ADDITIVE QT prolongation risk for Torsades de Pointes. Contact the prescriber to discuss risk, ECG/electrolytes, dose limits, or a safer alternative.",
+      "rule_en": "(1) Always screen across MULTIPLE prescribers for hidden additive QT prolongation! (2) Key Health Canada QT limits: escitalopram max 20 mg (10 mg if over 65 y); citalopram max 40 mg (20 mg if over 60 y).",
+      "rule_ar": "(1) دايماً راجع أدوية المريض من كل الأطباء لاكتشاف تجميع أدوية QT! (2) حدود Health Canada: escitalopram أقصى 20 مج (10 فوق 65 سنة)؛ citalopram أقصى 40 مج (20 فوق 60 سنة).",
+      "trap_en": "Exam trap: picking no interaction; dispense (misses the two-prescriber QT alert!) or duplicate SSRI therapy (quetiapine is an SGA, not an SSRI)."
     },
     {
       "id": "RQ-OTHER-001",
@@ -3532,17 +3672,21 @@
         "E": "Weight gain"
       },
       "ans": "B",
-      "why_ar": "أول أيام: hypotension/syncope + tachycardia؛ ANC حسب البرنامج؛ myocarditis أول 4 أسابيع.",
+      "why_ar": "في أول أيام بداية clozapine، أكبر خطر حاد هو هبوط الضغط مع الوقوف والإغماء وتسارع النبض والنعاس الشديد — وعشان كده لازم نبدأ بـ 12.5 مج ونرفع ببطء.",
       "wrong": {
-        "A": "السكر مضاعفة متأخرة؛ مش الأهم وقت البداية.",
-        "C": "مالوش علاقة بالكلوزابين.",
-        "D": "مش من آثاره المهمة في البداية.",
-        "E": "زيادة الوزن بتظهر على شهور؛ في أول الأسابيع الخطر الأكبر هبوط الضغط والإغماء والنعاس."
+        "A": "Diabetes develops gradually over months, not the first days.\nالسكر بيتكون على شهور مش أول أيام.",
+        "C": "Hyperthyroidism is not a signature clozapine toxicity.\nمش من أعراض clozapine.",
+        "D": "Hair loss is not the major first-days concern.\nمش هو الخطر الأكبر أول أيام.",
+        "E": "Weight gain accumulates over weeks to months, not the first days.\nزيادة الوزن بتتراكم على أسابيع وشهور."
       },
-      "trap_ar": "agranulocytosis بس – مهمة بس الـ ANC متابعة أسبوعية، والسؤال عن أول أيام.",
+      "trap_ar": "فخ الامتحان: إنك تختار السكر أو زيادة الوزن؛ دول بيظهروا على شهور مش أول أيام!",
       "source": "Clozaril Canadian PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In the very first days of starting clozapine, the biggest acute safety concern is orthostatic hypotension, syncope, tachycardia, and severe sedation (which is why clozapine MUST start low at 12.5 mg and titrate slowly).",
+      "rule_en": "(1) Clozapine timeline of risks: Days 1 to 7 = orthostatic hypotension, syncope, sedation, tachycardia; Weeks 1 to 4 = myocarditis; First 6 months = highest agranulocytosis window (weekly ANC!); Ongoing = constipation/ileus, weight/diabetes, seizures.",
+      "rule_ar": "(1) الجدول الزمني لمخاطر clozapine: أول أيام = هبوط ضغط وإغماء ونعاس؛ أول 4 أسابيع = التهاب عضلة القلب؛ أول 6 شهور = أعلى خطر لنقص كرات الدم البيضاء (ANC أسبوعي!)؛ مستمر = إمساك وسكر ووزن وتشنجات.",
+      "trap_en": "Exam trap: picking diabetes or weight gain — those develop over months, NOT in the first days!"
     },
     {
       "id": "RQ-OTHER-022",
@@ -3556,17 +3700,21 @@
         "E": "Handbook on Injectable Drugs"
       },
       "ans": "B",
-      "why_ar": "RxFiles = مقارنات كندية جاهزة.",
+      "why_ar": "مرجع RxFiles الكندي هو المرجع الذهبي للمقارنات الدوائية السريعة جنباً إلى جنب (زي جداول مقارنة مضادات الذهان في زيادة الوزن والمشاكل الأيضية).",
       "wrong": {
-        "A": "natural products.",
-        "C": "monograph منفرد.",
-        "D": "مرجع جرعات أطفال لكل دوا، مش جداول مقارنة؛ المقارنة = RxFiles.",
-        "E": "IV compatibility."
+        "A": "LNHPD lists licensed natural health products (NPNs), not antipsychotic comparison charts.\nده للمنتجات الطبيعية فقط.",
+        "C": "CPS monographs give detailed single-drug product info rather than side-by-side class comparison tables.\nالـ CPS نشرة لكل دواء لوحده مش مقارنة جنباً إلى جنب زي RxFiles.",
+        "D": "Lexicomp pediatric focuses on pediatric dosing, not adult class comparison tables.\nده للجرعات للأطفال.",
+        "E": "Handbook on Injectable Drugs covers IV stability and compatibility.\nده لتوافق المحاليل والحقن الوريدية."
       },
-      "trap_ar": "RxTx.",
+      "trap_ar": "فخ الامتحان: إنك تختار CPS لما السؤال يسأل تحديداً عن جدول مقارنة جنباً إلى جنب — المرجع الكندي ده هو RxFiles.",
       "source": "RxFiles · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "RxFiles (based at the University of Saskatchewan) is the gold-standard Canadian clinical drug-comparison reference featuring concise side-by-side comparison charts (including antipsychotic weight gain, metabolic risk, and receptor profiles).",
+      "rule_en": "(1) Canadian Drug Information references map: RxFiles = side-by-side drug comparison charts and evidence-based deprescribing/academic detailing. (2) CPS (Compendium of Pharmaceuticals and Specialties / RxTx) = official Health Canada product monographs + therapeutics. (3) LNHPD = Natural Health Products (NPNs). (4) Handbook on Injectable Drugs (Trissel's) = IV compatibility/stability.",
+      "rule_ar": "(1) مراجع معلومات الدواء في كندا: RxFiles = جداول مقارنة سريعة بين أدوية العيلة الواحدة. (2) CPS = نشرات الأدوية الرسمية الكندية. (3) LNHPD = المنتجات الطبيعية. (4) Trissel's = توافق وثبات الأدوية الوريدية.",
+      "trap_en": "Exam trap: picking CPS monographs when the stem specifically asks for SIDE-BY-SIDE comparison charts of drugs in a class."
     },
     {
       "id": "RQ-CNS-012",
@@ -19230,5 +19378,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 345
+  "goldEnrichedCount": 382
 }
