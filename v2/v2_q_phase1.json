@@ -8563,17 +8563,21 @@
         "E": "Chronic kidney disease"
       },
       "ans": "D",
-      "why_ar": "diabetes = risk factor مش damage.",
+      "why_ar": "مرض السكري عامل خطر قلبي مش تلف ناتج عن ارتفاع الضغط. أعضاء التلف المستهدفة من الضغط هي: المخ، العين، القلب، الكلى، والشرايين.",
       "wrong": {
-        "A": "ده ضرر عضوي من الضغط (target-organ damage)، فمش هو الإجابة.",
-        "B": "ده ضرر عضوي من الضغط (target-organ damage)، فمش هو الإجابة.",
-        "C": "ده ضرر عضوي من الضغط (target-organ damage)، فمش هو الإجابة.",
-        "E": "ده ضرر عضوي من الضغط (target-organ damage)، فمش هو الإجابة."
+        "A": "Stroke is classic hypertensive target-organ damage to the brain.\nالسكتة الدماغية تلف دماغي من الضغط.",
+        "B": "Hypertensive retinopathy is target-organ damage to the eye.\nاعتلال الشبكية تلف من الضغط.",
+        "C": "Left ventricular hypertrophy is classic cardiac target-organ damage.\nتضخم البطين الأيسر تلف قلبي من الضغط.",
+        "E": "Chronic kidney disease is classic renal target-organ damage.\nمرض الكلى المزمن تلف من الضغط."
       },
-      "trap_ar": "الخلط بين risk factor وdamage.",
+      "trap_ar": "اختيار السكري لأن المريضين كتير بييجوا مع بعض، مع إنه عامل خطر مش نتيجة للضغط.",
       "source": "Hypertension Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Diabetes mellitus is a cardiovascular RISK FACTOR (often coexisting with hypertension), NOT hypertensive target-organ damage. Target-organ damage affects the brain, eyes, heart, kidneys, and arteries.",
+      "rule_en": "Hypertensive target-organ damage includes: (1) Brain (stroke, TIA, dementia). (2) Eyes (retinopathy). (3) Heart (LVH, heart failure, CAD). (4) Kidneys (CKD, albuminuria). (5) Arteries (PAD, aortic aneurysm).",
+      "rule_ar": "أعضاء تلف الضغط الخمسة: المخ، العين، القلب، الكلى، والشرايين.",
+      "trap_en": "Picking diabetes because it frequently accompanies hypertension and damages the same organs."
     },
     {
       "id": "RQ-CVS-010",
@@ -8587,17 +8591,21 @@
         "E": "Vitamin D"
       },
       "ans": "A",
-      "why_ar": "time-critical high-alert أولًا.",
+      "why_ar": "دواء tenecteplase لجلطة القلب أو المخ الحادة دواء طوارئ عالي الخطورة والوقت فيه بيفرق بالثواني، عشان كده يتراجع ويتحضر الأول قبل أي طلب تاني.",
       "wrong": {
-        "B": "مش عاجل؛ يستنى بعد الدوا اللي عامل له وقت (time-critical).",
-        "C": "مش عاجل؛ يستنى بعد الدوا اللي عامل له وقت (time-critical).",
-        "D": "مش عاجل؛ يستنى بعد الدوا اللي عامل له وقت (time-critical).",
-        "E": "مش عاجل؛ يستنى بعد الدوا اللي عامل له وقت (time-critical)."
+        "B": "Acetaminophen PRN is non-emergent.\nمش طوارئ.",
+        "C": "Daily atorvastatin is routine maintenance therapy.\nعلاج يومي غير عاجل.",
+        "D": "Docusate PRN is non-emergent.\nمش طوارئ.",
+        "E": "Vitamin D is routine supplementation.\nمش طوارئ."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "تجهيز الطلبات السهلة الأول وتأخير دواء إنقاذ الحياة.",
       "source": "Triage",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Tenecteplase for acute STEMI or acute ischemic stroke is a time-critical, high-alert medication where every minute of delay costs heart muscle or brain neurons — verify and prepare it FIRST.",
+      "rule_en": "Hospital order triage rule: prioritize time-critical, life/organ-saving high-alert therapies (thrombolysis, epinephrine, IV emergency antidotes) ahead of routine chronic or PRN medications.",
+      "rule_ar": "أولويات الصيدلية في المستشفى: أدوية الطوارئ الحساسة للوقت (زي مذيبات الجلطات) الأول قبل الأدوية اليومية أو عند اللزوم.",
+      "trap_en": "Processing easy PRN orders first just to clear the queue."
     },
     {
       "id": "RQ-CVS-035",
@@ -8611,17 +8619,21 @@
         "E": "Clopidogrel for 1 week"
       },
       "ans": "B",
-      "why_ar": "DAPT 12 شهر (stent thrombosis).",
+      "why_ar": "بعد جلطة القلب وتركيب دعامة، إيقاف مثبط P2Y12 بدري بيعرض المريض لجلطة قاتلة جوه الدعامة. العلاج المطلوب هو ASA مدى الحياة مع مثبط P2Y12 (يفضل ticagrelor أو prasugrel) لمدة 12 شهرًا.",
       "wrong": {
-        "A": "stent جديد من غير P2Y12 = خطر stent thrombosis قاتل.",
-        "C": "مش بيمنع جلطة الدعامة.",
-        "D": "DAPT 12 شهر بعد ACS (إلا لو نزيف عالي)؛ ASA مدى الحياة.",
-        "E": "لازم 12 شهر DAPT."
+        "A": "ASA alone after DES carries unacceptable stent thrombosis risk.\nASA لوحده يعرض الدعامة للتجلط.",
+        "C": "Warfarin does not replace DAPT for preventing stent thrombosis.\nwarfarin مش بديل لـ DAPT.",
+        "D": "Stopping all antiplatelets after 1 month is life-threatening.\nالإيقاف بعد شهر خطر وفاة.",
+        "E": "1 week of clopidogrel is drastically inadequate.\nأسبوع واحد غير كافٍ إطلاقًا."
       },
-      "trap_ar": "ASA لوحده.",
+      "trap_ar": "الظن إن ASA لوحده أو شهر واحد يكفي بعد دعامة STEMI.",
       "source": "CCS antiplatelet 2023",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "After STEMI with drug-eluting stent placement, stopping the P2Y12 inhibitor early carries a catastrophic risk of acute stent thrombosis and death. Counsel strongly for lifelong ASA plus a P2Y12 inhibitor (ticagrelor or prasugrel preferred) for 12 months.",
+      "rule_en": "Post-STEMI DES counseling: stress ZERO missed doses of DAPT for 12 months (1 to 3 months only if very high bleeding risk per cardiologist), and ask before stopping for dental or minor surgeries.",
+      "rule_ar": "بعد الدعامة في STEMI: شدد على عدم تفويت جرعات DAPT لمدة 12 شهرًا، وعدم إيقافها قبل أي عملية أسنان إلا بعد مراجعة طبيب القلب.",
+      "trap_en": "Agreeing that ASA alone or 1 month of DAPT is enough."
     },
     {
       "id": "RQ-CVS-042",
@@ -8635,17 +8647,21 @@
         "E": "Blood pressure control"
       },
       "ans": "E",
-      "why_ar": "BP أهم عامل.",
+      "why_ar": "من بين الاختيارات، التحكم المستمر في ضغط الدم هو أهم خطوة للوقاية الثانوية وتقليل رجوع السكتة الدماغية.",
       "wrong": {
-        "A": "مفيش فايدة.",
-        "B": "بيزود خطر الجلطات.",
-        "C": "المضاد للصفايح مدى الحياة مش أسبوع.",
-        "D": "مفيش فايدة وبيزود النزيف."
+        "A": "Vitamin E has no proven benefit for secondary stroke prevention.\nمالوش دليل في منع السكتة.",
+        "B": "Systemic hormone therapy increases rather than lowers stroke risk.\nالعلاج الهرموني بيزود خطر السكتة.",
+        "C": "ASA must continue long-term (lifelong), not for just 1 week.\nأسبوع واحد غير كافٍ؛ لازم يستمر مدى الحياة.",
+        "D": "Ginkgo lacks stroke-prevention efficacy and increases bleeding risk.\nمش فعال وبيزود النزيف."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "اختيار أسبرين أسبوع واحد أو مكملات غير مثبتة.",
       "source": "Canadian Stroke Best Practices",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among the listed options, long-term blood pressure control is the single most impactful secondary-prevention measure for reducing recurrent stroke after an ischemic stroke.",
+      "rule_en": "Secondary ischemic stroke prevention pillars: (1) Blood pressure control (biggest modifiable risk factor). (2) Antiplatelet therapy (or OAC if AF). (3) High-intensity statin. (4) Smoking cessation and diabetes/lifestyle management.",
+      "rule_ar": "أركان الوقاية بعد السكتة: (1) ضبط الضغط (أهم عامل). (2) مضاد صفائح أو مضاد تجلط لو AF. (3) ستاتين عالي الشدة. (4) إيقاف التدخين وتظبيط السكري.",
+      "trap_en": "Picking 1 week of aspirin (antiplatelets must be lifelong, not 1 week!) or unproven supplements."
     },
     {
       "id": "RQ-CVS-043",
@@ -8659,17 +8675,21 @@
         "E": "ASA (or ASA/extended-release dipyridamole)"
       },
       "ans": "E",
-      "why_ar": "ASA.",
+      "why_ar": "لو مريض ما بعد السكتة غير القلبية عنده حساسية من clopidogrel، البديل المعتمد هو ASA لوحده أو تركيبة ASA مع extended-release dipyridamole.",
       "wrong": {
-        "A": "مش مضاد صفائح للوقاية.",
-        "B": "مش الاختيار المفضل بعد السكتة؛ ASA أولًا.",
-        "C": "لو عنده AF بس.",
-        "D": "secondary prevention ضروري؛ البديل ASA."
+        "A": "Ibuprofen lacks antiplatelet stroke protection and raises CV risk.\nمش للوقاية من السكتة.",
+        "B": "Ticagrelor monotherapy is not standard first-line replacement here.\nمش خط أول قياسي هنا.",
+        "C": "Warfarin is reserved for cardioembolic sources (AF, mechanical valve).\nمش للسكتة غير القلبية.",
+        "D": "Withholding all antiplatelets leaves high recurrent stroke risk.\nخطر رجوع السكتة عالٍ."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "اختيار warfarin أو ibuprofen بدل ASA.",
       "source": "Stroke",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "If a non-cardioembolic post-stroke patient is allergic to clopidogrel, use ASA (alone) or ASA plus extended-release dipyridamole as the guideline-supported antiplatelet regimen.",
+      "rule_en": "Non-cardioembolic stroke antiplatelet alternatives: ASA, clopidogrel, or ASA plus ER-dipyridamole. Choose an agent the patient tolerates without allergy.",
+      "rule_ar": "البدائل بعد السكتة غير القلبية: ASA، أو clopidogrel، أو ASA مع ER-dipyridamole.",
+      "trap_en": "Picking warfarin (not for non-cardioembolic stroke) or ibuprofen (not a cardioprotective antiplatelet)."
     },
     {
       "id": "RQ-CVS-047",
@@ -8683,17 +8703,21 @@
         "E": "Yes up to 12 h"
       },
       "ans": "A",
-      "why_ar": "4.5 ساعة.",
+      "why_ar": "النافذة الزمنية لمذيب الجلطة الوريدي (alteplase أو tenecteplase) في السكتة الإقفارية هي 4.5 ساعة فقط من بداية الأعراض. عند 5 ساعات مش بنعطيه، لكن ممكن إزالة الجلطة بالقسطرة (thrombectomy) لحد 24 ساعة في الحالات المختارة.",
       "wrong": {
-        "B": "ASA ممنوع أول 24 ساعة بعد alteplase؛ وكمان برة النافذة.",
-        "C": "فاتت الـ4.5 ساعة.",
-        "D": "الضغط العالي ممكن يكون مانع.",
-        "E": "النافذة 4.5 ساعة بس للـ IV thrombolysis."
+        "B": "Adding ASA does not extend the 4.5-hour thrombolysis window (and ASA waits 24 h post-lysis).\nASA مش بيطول النافذة الزمنية.",
+        "C": "5 hours exceeds the 4.5-hour IV thrombolysis cutoff.\n5 ساعات عدت الحد الأقصى.",
+        "D": "High BP makes thrombolysis riskier, not permissible past 4.5 h.\nالضغط العالي مش بيسمح بيه.",
+        "E": "12 hours is wrong — the IV lysis window is 4.5 hours.\nالحد هو 4.5 ساعة مش 12."
       },
-      "trap_ar": "6 ساعات.",
+      "trap_ar": "إعطاء alteplase بعد 5 ساعات أو نسيان خيار القسطرة حتى 24 ساعة.",
       "source": "Canadian Stroke",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The IV thrombolysis window (alteplase or tenecteplase) for acute ischemic stroke is up to 4.5 hours from symptom onset. At 5 hours, IV thrombolysis is NO longer given — though mechanical endovascular thrombectomy may still be considered up to 24 hours in selected large-vessel occlusion cases.",
+      "rule_en": "Acute ischemic stroke windows (Canadian Stroke Best Practices): (1) IV thrombolysis (alteplase/tenecteplase): within 4.5 hours. (2) Mechanical thrombectomy (large-vessel occlusion): up to 24 hours in selected patients.",
+      "rule_ar": "نوافذ السكتة الإقفارية في كندا: (1) مذيب الجلطة الوريدي حتى 4.5 ساعة. (2) إزالة الجلطة بالقسطرة حتى 24 ساعة في الحالات المناسبة.",
+      "trap_en": "Approving alteplase at 5 hours or thinking no acute intervention exists past 4.5 hours."
     },
     {
       "id": "RQ-CVS-099",
@@ -8707,17 +8731,21 @@
         "E": "Shake and swallow"
       },
       "ans": "D",
-      "why_ar": "اقعد (هبوط ضغط)؛ لو الألم ماتحسنش بعد 5 دقايق من أول جرعة → 911.",
+      "why_ar": "طريقة بخاخ النيترو تحت اللسان حسب مؤسسة القلب والسكتة الكندية: اقعد الأول عشان متقعش من هبوط الضغط، رشة واحدة تحت اللسان، ولو الألم متحسنش بعد 5 دقايق من أول جرعة اتصل بـ 911 فورًا (ويمكن تكرار الرشة كل 5 دقايق لحد 3 جرعات).",
       "wrong": {
-        "A": "تحت اللسان مش استنشاق.",
-        "B": "الحد 3 بخات.",
-        "C": "دوخة ووقوع.",
-        "E": "مش بلع."
+        "A": "Do NOT inhale SL spray — it must absorb through sublingual mucosa.\nممنوع الاستنشاق؛ يُمتص تحت اللسان.",
+        "B": "Maximum is 3 doses (not 10 sprays) spaced 5 minutes apart.\nالحد الأقصى 3 جرعات فقط.",
+        "C": "Always sit down to prevent syncope/falls from sudden hypotension.\nلازم تقعد لمنع الدوخة والسقوط.",
+        "E": "Do NOT shake the nitroglycerin spray bottle or swallow immediately.\nمتهزش العبوة ومتبلعش الرشة."
       },
-      "trap_ar": "'911 بعد 3 جرعات' (القديم).",
+      "trap_ar": "نصيحة استنشاق البخاخ أو هزّ العبوة أو انتظار 15 دقيقة قبل 911.",
       "source": "CCS / Heart & Stroke",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Proper SL nitroglycerin spray use per Canadian Heart and Stroke Foundation guidance: sit down first (prevent hypotension/falls), spray 1 dose under the tongue, and if chest pain is NOT improved or is worse 5 minutes after the first dose, call 911 immediately (may repeat q5min up to 3 doses total).",
+      "rule_en": "SL nitroglycerin spray checklist: (1) Sit down before spraying. (2) Spray UNDER tongue — do NOT inhale or swallow. (3) Do NOT shake spray canisters. (4) Call 911 if pain persists or worsens 5 min after dose 1 (max 3 doses).",
+      "rule_ar": "تعليمات بخاخ النيترو: اقعد الأول، رشة تحت اللسان (متستنشقش ومتبلعش)، متهزش العبوة، ولو مفيش تحسن بعد 5 دقايق اتصل بـ 911.",
+      "trap_en": "Telling the patient to inhale, shake the spray, or wait 15 minutes before calling 911."
     },
     {
       "id": "RQ-CVS-107",
@@ -8731,17 +8759,21 @@
         "E": "Diabetes"
       },
       "ans": "D",
-      "why_ar": "prasugrel ممنوع لو stroke/TIA قبل كده؛ حذر ≥75 و <60 kg.",
+      "why_ar": "دواء prasugrel ممنوع منعًا باتًا في أي مريض عنده تاريخ سكتة دماغية أو TIA سابقة عشان خطر نزيف المخ القاتل.",
       "wrong": {
-        "A": "مش مانع.",
-        "B": "مش مانع.",
-        "C": "مش مانع.",
-        "E": "مش مانع."
+        "A": "Age 60 is safe (caution starts at age ≥ 75).\nالسن 60 آمن.",
+        "B": "Stable angina is not a contraindication (though prasugrel is approved for ACS/PCI).\nمش مانع مطلق.",
+        "C": "Hypertension does not contraindicate prasugrel.\nالضغط مش مانع.",
+        "E": "Diabetes patients benefit strongly from prasugrel post-ACS/PCI.\nمرضى السكري بيستفيدوا منه."
       },
-      "trap_ar": "age 60.",
+      "trap_ar": "اختيار السكري (prasugrel ممتاز فيه!) بدل السكتة/TIA.",
       "source": "Effient Canadian PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Prasugrel is strictly CONTRAINDICATED in patients with any prior stroke or transient ischemic attack (TIA) due to unacceptable risk of fatal intracranial hemorrhage (TRITON-TIMI 38).",
+      "rule_en": "Prasugrel safety flags (Effient® PM): (1) Absolute CI: prior stroke or TIA. (2) Caution/generally avoid: age ≥ 75 years (unless DM/prior MI) or body weight < 60 kg (if used, reduce maintenance to 5 mg daily).",
+      "rule_ar": "تحذيرات prasugrel: (1) مانع مطلق لو فيه سكتة أو TIA سابقة. (2) حذر مع سن 75 أو أكتر أو وزن أقل من 60 kg.",
+      "trap_en": "Picking diabetes (actually a group where prasugrel showed strong benefit!) instead of prior stroke/TIA."
     },
     {
       "id": "RQ-CVS-114",
@@ -8755,17 +8787,21 @@
         "E": "Speech-language pathologist"
       },
       "ans": "A",
-      "why_ar": "chiropractor مش جزء (وكمان neck manipulation خطر dissection).",
+      "why_ar": "أخصائي تقويم العمود الفقري (chiropractor) مش جزء من فريق إعادة تأهيل السكتة الدماغية (وكمان شد الرقبة خطر يسبب تمزق شرايين وسكتة). الفريق الأساسي يضم العلاج الوظيفي والطبيعي والتخاطب والصيدلي.",
       "wrong": {
-        "B": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "C": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "D": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "E": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء)."
+        "B": "Occupational therapists restore activities of daily living after stroke.\nعضو أساسي في الفريق.",
+        "C": "Pharmacists optimize secondary prevention and adherence after stroke.\nعضو أساسي في الفريق.",
+        "D": "Physiotherapists restore mobility, balance, and strength.\nعضو أساسي في الفريق.",
+        "E": "Speech-language pathologists manage dysphagia and aphasia after stroke.\nعضو أساسي في الفريق."
       },
-      "trap_ar": "pharmacist.",
+      "trap_ar": "تفويت كلمة NOT.",
       "source": "Stroke Best Practices",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A chiropractor is NOT a standard member of the multidisciplinary stroke rehabilitation team (and forceful cervical neck manipulation carries arterial dissection/stroke risk). Core members include OT, PT, SLP, pharmacist, nurse, and physician.",
+      "rule_en": "Core stroke rehabilitation team: physician, nurse, physiotherapist (PT), occupational therapist (OT), speech-language pathologist (SLP), pharmacist, dietitian, social worker.",
+      "rule_ar": "فريق تأهيل السكتة: الطبيب، التمريض، العلاج الطبيعي، العلاج الوظيفي، التخاطب، الصيدلي، وأخصائي التغذية.",
+      "trap_en": "Missing the word NOT."
     },
     {
       "id": "RQ-CVS-163",
@@ -8779,17 +8815,21 @@
         "E": "Faster onset in STEMI"
       },
       "ans": "B",
-      "why_ar": "clopidogrel: stroke/TIA وPAD، مرة يوميًا، من غير dyspnea. ticagrelor مفضل في ACS.",
+      "why_ar": "ميزة clopidogrel على ticagrelor إنه معتمد للوقاية بعد السكتة وTIA وأمراض الشرايين الطرفية، وبيتاخد مرة واحدة يوميًا، ومبيعملش ضيق نفس.",
       "wrong": {
-        "A": "العكس.",
-        "C": "فيه خطر نزيف زي أي مضاد صفايح.",
-        "D": "ticagrelor مفضل.",
-        "E": "العكس."
+        "A": "Ticagrelor is MORE potent than clopidogrel in ACS.\nticagrelor أقوى في ACS.",
+        "C": "Clopidogrel still carries substantial bleeding risk.\nلسه فيه خطر نزيف.",
+        "D": "Ticagrelor or prasugrel is preferred over clopidogrel in most ACS/NSTEMI cases.\nticagrelor/prasugrel مفضلين في ACS.",
+        "E": "Ticagrelor has faster, more consistent platelet inhibition than clopidogrel.\nticagrelor أسرع مفعولًا."
       },
-      "trap_ar": "NSTEMI.",
+      "trap_ar": "ظن إن clopidogrel أقوى أو بدون خطر نزيف.",
       "source": "CCS antiplatelet 2023 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Compared with ticagrelor, clopidogrel is indicated for secondary stroke/TIA and PAD prevention, is dosed once daily (easier adherence), and does NOT cause adenosine-mediated dyspnea.",
+      "rule_en": "Clopidogrel vs ticagrelor: (1) Ticagrelor is more potent and preferred in ACS (BID dosing, dyspnea, max ASA ≤ 100 mg). (2) Clopidogrel is once daily, no dyspnea, preferred with OAC (AF-PCI), and standard for stroke/TIA/PAD.",
+      "rule_ar": "مقارنة clopidogrel وticagrelor: ticagrelor أقوى ومفضل في ACS (مرتين يوميًا مع ضيق نفس خفيف). clopidogrel مرة يوميًا، بدون ضيق نفس، مفضل مع مضادات التجلط وفي السكتة وPAD.",
+      "trap_en": "Thinking clopidogrel is more potent than ticagrelor or carries zero bleeding risk."
     },
     {
       "id": "RQ-CVS-196",
@@ -8803,17 +8843,21 @@
         "E": "Stroke"
       },
       "ans": "B",
-      "why_ar": "Target organ damage من الضغط: LVH وHF، stroke، retinopathy، CKD، PAD، MI. صمام tricuspid (الجانب الأيمن) مش من مضاعفات الضغط الشرياني.",
+      "why_ar": "ارتفاع الضغط الشرياني بيسبب تلف في القلب الأيسر (LVH)، المخ (سكتة)، العين، الكلى، والشرايين الطرفية — مش صمام tricuspid اللي في الجانب الأيمن.",
       "wrong": {
-        "A": "غلط: الضغط عامل خطر أساسي لتصلب الشرايين الطرفية (PAD).",
-        "C": "غلط: LVH أشهر target organ damage.",
-        "D": "غلط: hypertensive retinopathy معروفة.",
-        "E": "غلط: الضغط أهم عامل خطر للـ stroke."
+        "A": "PAD is systemic arterial target-organ damage from HTN.\nتلف من الضغط.",
+        "C": "LVH is classic cardiac damage from HTN.\nتلف من الضغط.",
+        "D": "Retinopathy is classic ocular damage from HTN.\nتلف من الضغط.",
+        "E": "Stroke is classic brain damage from HTN.\nتلف من الضغط."
       },
-      "trap_ar": "EXCEPT؛ الضغط الشرياني بيضرب الجانب الأيسر والأعضاء، مش صمامات القلب الأيمن.",
+      "trap_ar": "تفويت كلمة EXCEPT.",
       "source": "Hypertension Canada guidelines · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Uncontrolled systemic hypertension causes left-sided/systemic target-organ damage (LVH, stroke, retinopathy, CKD, PAD), NOT right-sided tricuspid valve dysfunction.",
+      "rule_en": "Systemic HTN damages left heart (LVH/HF), brain, retina, kidneys, and systemic arteries — not right-sided tricuspid valve.",
+      "rule_ar": "الضغط الشرياني بيؤذي الجانب الأيسر والمخ والعين والكلى والشرايين، مش الصمام الثلاثي الأيمن.",
+      "trap_en": "Missing the word EXCEPT."
     },
     {
       "id": "RQ-CVS-209",
@@ -8827,17 +8871,21 @@
         "E": "Warfarin alone"
       },
       "ans": "D",
-      "why_ar": "بعد الـ ACS والدعامة: DAPT = ASA + P2Y12 inhibitor (ticagrelor أو prasugrel مفضلين عن clopidogrel) لمدة 12 شهر غالباً، علشان نمنع stent thrombosis والـ MI.",
+      "why_ar": "بعد تركيب دعامة دوائية في ACS، توصية CCS هي علاج مزدوج للصفائح (ASA مع ticagrelor أو prasugrel مفضلين) لمدة 12 شهرًا عادة لمنع جلطة الدعامة وتكرار الجلطة القلبية.",
       "wrong": {
-        "A": "غلط: ASA لوحده مش كفاية بعد الدعامة؛ خطر الجلطة على الدعامة عالي.",
-        "B": "غلط: مضاد صفايح واحد مش كفاية بعد الدعامة.",
-        "C": "غلط: ASA + dipyridamole للوقاية من الـ stroke، مش للدعامات.",
-        "E": "غلط: warfarin مضاد تجلط، مش مضاد صفايح، ومش بيحمي الدعامة."
+        "A": "ASA alone risks catastrophic stent thrombosis.\nغير كافٍ ويهدد الدعامة.",
+        "B": "Clopidogrel alone is inadequate right after DES placement.\nغير كافٍ بعد الدعامة.",
+        "C": "ASA/dipyridamole is for stroke prevention, not coronary stents.\nللسكتة مش لدعامات القلب.",
+        "E": "Warfarin alone does not prevent coronary stent thrombosis.\nمش بديل لـ DAPT."
       },
-      "trap_ar": "اختيار ASA/dipyridamole لأن السؤال بيقول \"stroke\".",
+      "trap_ar": "اختيار دواء صفائح واحد أو warfarin بعد الدعامة.",
       "source": "CCS/CAIC Antiplatelet Guideline 2023 · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "After PCI with a drug-eluting stent for ACS, CCS Antiplatelet guidelines recommend DAPT with low-dose ASA plus a P2Y12 inhibitor (ticagrelor or prasugrel preferred) usually for 12 months to prevent stent thrombosis and recurrent MI.",
+      "rule_en": "ACS post-DES: DAPT for 12 months (ASA 81 mg + ticagrelor 90 mg BID preferred; or prasugrel/clopidogrel). Step down to lifelong ASA afterward.",
+      "rule_ar": "بعد دعامة ACS: علاج مزدوج 12 شهرًا (يفضل ticagrelor أو prasugrel مع ASA 81 mg)، ثم ASA لوحده مدى الحياة.",
+      "trap_en": "Picking single antiplatelet or warfarin alone after a coronary stent."
     },
     {
       "id": "RQ-CVS-220",
@@ -8851,17 +8899,21 @@
         "E": "Her blood pressure is 160/90"
       },
       "ans": "D",
-      "why_ar": "قبل الـ thrombolysis لازم CT يستبعد النزيف؛ أي نزيف = مانع مطلق. وكمان الوقت (أكتر من 4.5 ساعة) مانع.",
+      "why_ar": "أشعة المخ المقطعية (CT) لو أظهرت سكتة نزيفية (hemorrhagic stroke)، ده مانع مطلق تمامًا لإعطاء alteplase لأن تذويب الجلطة مع نزيف بيزوده ويموت المريض.",
       "wrong": {
-        "A": "غلط: السن لوحده مش مانع؛ كبار السن ممكن ياخدوا alteplase.",
-        "B": "غلط: موافقة البنت مش شرط لو المريضة قادرة؛ وفي الطوارئ فيه استثناء.",
-        "C": "غلط: الأسبرين لوحده مش مانع لـ alteplase.",
-        "E": "غلط: الضغط لازم يكون أقل من 185/110 قبل الإعطاء؛ 160/90 مقبول."
+        "A": "Age 70 is NOT a contraindication to alteplase.\nالسن 70 مش مانع.",
+        "B": "Emergency life-saving care does not pause solely for adult daughter's consent if patient is unable.\nمش ده السبب الطبي.",
+        "C": "Chronic daily ASA 81 mg does NOT contraindicate alteplase.\nASA اليومي مش مانع.",
+        "E": "BP 160/90 is well below the 185/110 mmHg pre-lysis limit.\nالضغط ده مناسب وتحت الحد 185/110."
       },
-      "trap_ar": "اختيار سبب أخلاقي (موافقة) بدل السبب الطبي الأهم.",
+      "trap_ar": "اختيار السن 70 أو الأسبرين أو ضغط 160/90 — ولا واحد منهم مانع.",
       "source": "Canadian Stroke Best Practices 2022 · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Non-contrast head CT showing hemorrhagic stroke is an ABSOLUTE contraindication to IV alteplase — giving a clot-buster into a brain bleed is fatal.",
+      "rule_en": "First mandatory step before ANY acute stroke thrombolysis: non-contrast head CT to exclude hemorrhage.",
+      "rule_ar": "أول خطوة إجبارية قبل مذيب جلطة المخ: أشعة CT لاستبعاد النزيف تمامًا.",
+      "trap_en": "Picking age 70, daily ASA use, or BP 160/90 — none of these contraindicate alteplase."
     },
     {
       "id": "RQ-CVS-223",
@@ -8875,17 +8927,21 @@
         "E": "Age"
       },
       "ans": "D",
-      "why_ar": "أهم عوامل خطر الجلطة الدماغية: الضغط (أكبر عامل قابل للتعديل)، السن، التدخين، السكر، AF، الدهون. الخمول الدرقي المعالج مش من العوامل الرئيسية.",
+      "why_ar": "كسل الغدة الدرقية مش من عوامل الخطر الرئيسية للسكتة الدماغية (العوامل الكبرى هي: الضغط، السن، التدخين، السكري، والرجفان الأذيني).",
       "wrong": {
-        "A": "مش ده: الضغط أكبر عامل خطر قابل للتعديل للجلطة.",
-        "B": "مش ده: السكر بيزوّد خطر الجلطة الدماغية بوضوح.",
-        "C": "مش ده: التدخين بيضاعف خطر الجلطة.",
-        "E": "مش ده: السن أقوى عامل غير قابل للتعديل؛ الخطر بيتضاعف كل عشر سنين بعد 55."
+        "A": "Hypertension is the #1 modifiable stroke risk factor.\nأهم عامل خطر قابل للتعديل.",
+        "B": "Diabetes is a major stroke risk factor.\nعامل خطر كبير.",
+        "C": "Smoking strongly raises stroke risk.\nعامل خطر كبير.",
+        "E": "Older age is the strongest non-modifiable stroke risk factor.\nأقوى عامل غير قابل للتعديل."
       },
-      "trap_ar": "اختيار السن لأنه \"مش بإيدنا\".",
+      "trap_ar": "تفويت كلمة NOT.",
       "source": "Canadian Stroke Best Practices – prevention · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Hypothyroidism is NOT a major classic stroke risk factor (the major ones are hypertension, age, smoking, diabetes, AF, and dyslipidemia).",
+      "rule_en": "Major stroke risk factors: HTN (#1 modifiable), age, smoking, diabetes, AF, dyslipidemia, prior stroke/TIA.",
+      "rule_ar": "العوامل الكبرى للسكتة: الضغط (الأهم القابل للتعديل)، السن، التدخين، السكري، AF، والدهون.",
+      "trap_en": "Missing the word NOT."
     },
     {
       "id": "RQ-CVS-249",
@@ -8899,17 +8955,21 @@
         "E": "Peripheral sensory neuropathy"
       },
       "ans": "E",
-      "why_ar": "أعضاء الضغط المستهدفة: القلب (LVH، HF)، الكلى، العين (retinopathy)، المخ (stroke، dementia)، الأوعية. الـ neuropathy الطرفية مضاعفة السكر مش الضغط.",
+      "why_ar": "اعتلال الأعصاب الطرفية الحسي (peripheral neuropathy) مضاعفة مشهورة لمرض السكري، مش من تلف ارتفاع الضغط.",
       "wrong": {
-        "A": "مش ده: LVH من أشهر أضرار الضغط على القلب.",
-        "B": "مش ده: الضغط بيعمل hypertensive retinopathy.",
-        "C": "مش ده: الضغط أهم عامل خطر للسكتة الدماغية.",
-        "D": "مش ده: الضغط من أهم أسباب الفشل الكلوي المزمن."
+        "A": "LVH is classic hypertensive cardiac damage.\nتلف من الضغط.",
+        "B": "Retinopathy is classic hypertensive ocular damage.\nتلف من الضغط.",
+        "C": "Stroke is classic hypertensive brain damage.\nتلف من الضغط.",
+        "D": "CKD is classic hypertensive renal damage.\nتلف من الضغط."
       },
-      "trap_ar": "الخلط بين مضاعفات السكر والضغط.",
+      "trap_ar": "تفويت كلمة EXCEPT.",
       "source": "Hypertension Canada (target organ damage) · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Peripheral sensory neuropathy is a classic microvascular complication of DIABETES, NOT hypertension target-organ damage.",
+      "rule_en": "Contrast target organs: HTN hits heart (LVH/HF), brain (stroke), retina, kidneys, arteries. Diabetes specifically adds peripheral/autonomic neuropathy and foot ulcers.",
+      "rule_ar": "اعتلال الأعصاب الطرفية خاص بالسكري مش بالضغط.",
+      "trap_en": "Missing the word EXCEPT."
     },
     {
       "id": "RQ-CVS-250",
@@ -8923,17 +8983,21 @@
         "E": "He can receive half the usual dose"
       },
       "ans": "D",
-      "why_ar": "alteplase/tenecteplase بيدوب الجلطة = لـ ischemic stroke بس (خلال 4.5 ساعة). النزيف مانع مطلق. لازم CT قبل أي thrombolysis.",
+      "why_ar": "مريض السكتة النزيفية ممنوع تمامًا ياخد alteplase؛ مذيبات الجلطة مخصصة للسكتة الإقفارية فقط (بعد استبعاد النزيف بالأشعة).",
       "wrong": {
-        "A": "غلط: إعطاؤه في نزيف بيزود النزيف وممكن يموت المريض.",
-        "B": "غلط: السن مش هو المعيار؛ النزيف مانع مطلق.",
-        "C": "غلط: الـ 3 ساعات نافذة للـ ischemic stroke، مش للنزيف.",
-        "E": "غلط: مفيش جرعة آمنة لمذيب جلطة في نزيف المخ."
+        "A": "Alteplase worsens intracranial bleeding catastrophically.\nيزود النزيف ويقتل المريض.",
+        "B": "Age never overrides hemorrhagic stroke contraindication.\nالسن لا يلغي المنع.",
+        "C": "The 4.5 h window applies ONLY to ischemic stroke.\nالنافذة للإقفارية فقط.",
+        "E": "Even half-dose alteplase is fatal in active hemorrhage.\nممنوع بأي جرعة."
       },
-      "trap_ar": "التركيز على الوقت ونسيان نوع السكتة.",
+      "trap_ar": "ظن إن نص الجرعة تنفع مع النزيف.",
       "source": "Canadian Stroke Best Practice Recommendations · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A patient with hemorrhagic stroke is NOT a candidate for alteplase — fibrinolytics dissolve clots and are strictly for ischemic stroke only.",
+      "rule_en": "Hemorrhagic stroke = ABSOLUTE contraindication to thrombolysis (alteplase/tenecteplase).",
+      "rule_ar": "السكتة النزيفية مانع مطلق تمامًا لمذيب الجلطة.",
+      "trap_en": "Thinking half-dose alteplase or age under 75 permits use in brain bleeding."
     },
     {
       "id": "RQ-CVS-264",
@@ -8947,17 +9011,21 @@
         "E": "ASA plus clopidogrel for 1 month only"
       },
       "ans": "B",
-      "why_ar": "بعد ACS (حتى لو اتعمل PCI) → DAPT لمدة 12 شهر: ASA 81 mg مدى الحياة مع ticagrelor أو prasugrel (أفضل من clopidogrel). ممكن تقصير المدة لو خطر النزيف عالي.",
+      "why_ar": "بعد جلطة STEMI وتركيب دعامتين: ASA 81 mg مدى الحياة مع مثبط P2Y12 (يفضل ticagrelor أو prasugrel) لمدة 12 شهرًا (تقصّر فقط لو خطر النزيف عالٍ).",
       "wrong": {
-        "A": "غلط: ASA أساسي مدى الحياة؛ مانوقفوش.",
-        "C": "غلط: ASA بيتاخد مدى الحياة بعد الـ ACS، مش شهر واحد.",
-        "D": "غلط: warfarin مش علاج للـ stent إلا لو فيه AF أو سبب تاني.",
-        "E": "غلط: شهر واحد كان للـ bare-metal stent في stable CAD، مش ACS."
+        "A": "Clopidogrel monotherapy lifelong misses initial 12-month dual protection.\nغير كافٍ في أول سنة.",
+        "C": "Stopping ASA after 1 month omits lifelong protection.\nخطر رجوع الجلطة.",
+        "D": "Warfarin is not indicated post-DES unless AF/mechanical valve/LV thrombus exists.\nمش للدعامة العادية.",
+        "E": "1-month DAPT is only for very high bleeding risk.\nللخطر العالي جدًا في النزيف فقط."
       },
-      "trap_ar": "الريكول القديم كان clopidogrel؛ الحالي ticagrelor/prasugrel مفضلين في ACS.",
+      "trap_ar": "اختيار شهر واحد فقط أو warfarin.",
       "source": "CCS/CAIC antiplatelet guideline 2023 · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "After STEMI with 2 drug-eluting stents, give lifelong low-dose ASA plus a P2Y12 inhibitor (ticagrelor or prasugrel preferred over clopidogrel) for 12 months (shorter only if high bleeding risk).",
+      "rule_en": "Post-STEMI DES discharge: lifelong ASA 81 mg plus 12 months P2Y12 (ticagrelor/prasugrel preferred).",
+      "rule_ar": "خروج STEMI بدعامة: ASA مدى الحياة مع P2Y12 لمدة 12 شهرًا.",
+      "trap_en": "Picking 1 month only (reserved for very high bleeding risk) or warfarin plus ASA."
     },
     {
       "id": "RQ-CVS-266",
@@ -8971,17 +9039,21 @@
         "E": "Sex"
       },
       "ans": "A",
-      "why_ar": "الضغط العالي أهم عامل خطر قابل للتعديل للسكتة (ischemic وhemorrhagic). السن أقوى عامل لكنه مش قابل للتعديل.",
+      "why_ar": "ارتفاع الضغط هو أهم عامل خطر قابل للتعديل لحدوث السكتة الدماغية (الإقفارية والنزيفية). السن أقوى لكنه غير قابل للتعديل.",
       "wrong": {
-        "B": "غلط: السن عامل قوي لكن مش قابل للتعديل.",
-        "C": "غلط: التاريخ العائلي مش قابل للتعديل.",
-        "D": "غلط: hypothyroidism مش عامل خطر رئيسي للسكتة.",
-        "E": "غلط: الجنس عامل ثابت مش قابل للتعديل بالعلاج."
+        "B": "Age is non-modifiable.\nالسن غير قابل للتعديل.",
+        "C": "Family history is non-modifiable.\nالتاريخ العائلي غير قابل للتعديل.",
+        "D": "Hypothyroidism is not a top stroke risk factor.\nمش عامل رئيسي.",
+        "E": "Sex is non-modifiable.\nالجنس غير قابل للتعديل."
       },
-      "trap_ar": "لو السؤال قال \"most important\" من غير modifiable، شوف الاختيارات؛ الضغط هو الإجابة المعتادة.",
+      "trap_ar": "اختيار السن أو التاريخ العائلي ونسيان كلمة قابل للتعديل.",
       "source": "Heart & Stroke Canada; Canadian Stroke Best Practices · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Hypertension is the #1 MOST IMPORTANT modifiable risk factor for both ischemic and hemorrhagic stroke (age is strongest overall, but non-modifiable).",
+      "rule_en": "Stroke risk exam split: strongest MODIFIABLE = Hypertension. Strongest NON-MODIFIABLE = Age.",
+      "rule_ar": "أهم عامل قابل للتعديل للسكتة = الضغط. أقوى عامل غير قابل للتعديل = السن.",
+      "trap_en": "Picking age or family history without noticing the word 'modifiable'."
     },
     {
       "id": "RQ-CVS-319",
@@ -8995,17 +9067,21 @@
         "E": "Intracranial hemorrhage 1 month ago"
       },
       "ans": "E",
-      "why_ar": "موانع مطلقة للـ thrombolysis: نزيف داخل الجمجمة سابق، سكتة أو إصابة رأس خلال 3 شهور، ورم في المخ، نزيف نشط. الضغط العالي لازم ينزل أقل من 185/110 قبل الإعطاء (مانع نسبي يتصلح). السن مش مانع، والـ ASA مش مانع.",
+      "why_ar": "وجود نزيف بالمخ قبل شهر واحد مانع مطلق تمامًا لـ alteplase (أي نزيف مخ سابق في أي وقت). أما ضغط 190/110 فيمكن خفضه تحت 185/110 قبل إعطاء الدواء.",
       "wrong": {
-        "A": "السن الكبير مش مانع للـ alteplase في الإرشادات الكندية.",
-        "B": "السكر الخفيف مش مانع؛ بس السكر لازم يتقاس قبل العلاج.",
-        "C": "الضغط العالي لو اتظبط أقل من 185/110 مش مانع مطلق.",
-        "D": "الـ ASA مش مانع للـ thrombolysis."
+        "A": "Age 80 is NOT an absolute contraindication.\nالسن 80 مش مانع مطلق.",
+        "B": "Mild diabetes is NOT a contraindication.\nالسكري مش مانع.",
+        "C": "BP lowered below 185/110 allows thrombolysis to proceed.\nيمكن إصلاحه قبل الإعطاء.",
+        "D": "Chronic daily ASA 81 mg is NOT a contraindication.\nASA اليومي مش مانع."
       },
-      "trap_ar": "الضغط العالي \"بيخوّف\"؛ بس يتصلح؛ ICH سابق = مطلق.",
+      "trap_ar": "اختيار ضغط 190/110 ونسيان نزيف المخ السابق.",
       "source": "Canadian Stroke Best Practices · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Intracranial hemorrhage 1 month ago is an ABSOLUTE contraindication to alteplase (ANY prior ICH at any time bans thrombolysis). BP 190/110 is correctable down below 185/110 prior to dosing.",
+      "rule_en": "Pre-lysis BP target (< 185/110 mmHg) is a MODIFIABLE condition; prior intracranial hemorrhage (at ANY time) is an ABSOLUTE ban.",
+      "rule_ar": "الضغط 185/110 يمكن إصلاحه قبل الإعطاء، لكن نزيف المخ السابق مانع مطلق للأبد.",
+      "trap_en": "Picking BP 190/110 instead of prior intracranial hemorrhage."
     },
     {
       "id": "RQ-CVS-337",
@@ -9019,17 +9095,21 @@
         "E": "Ticlopidine"
       },
       "ans": "C",
-      "why_ar": "أول حاجة في ACS: ASA (160–325 mg ممضوغ) فورًا ويستمر مدى الحياة (81 mg)، ومعاه P2Y12 inhibitor (ticagrelor مفضل، أو clopidogrel/prasugrel) = DAPT. ⚠ الإجابة القديمة clopidogrel غلط كأول بديل لو مفيش حساسية للأسبرين.",
+      "why_ar": "أول دواء فورًا عند الاشتباه في ACS (NSTEMI) هو ASA غير مغلّف للمضغ بجرعة 160 إلى 325 mg بأسرع وقت، وبعده مثبط P2Y12 (يفضّل ticagrelor).",
       "wrong": {
-        "A": "النيترو بيعالج الألم بس، ولازم antiplatelet.",
-        "B": "Clopidogrel بيضاف مع ASA مش بدله إلا لو فيه حساسية للـ ASA.",
-        "D": "الوارفارين مش علاج ACS الأساسي.",
-        "E": "Ticlopidine قديم وسحب بسبب agranulocytosis."
+        "A": "Nitroglycerin relieves pain only and never replaces ASA mortality benefit.\nالنترات للألم فقط مش بديل للأسبرين.",
+        "B": "Clopidogrel alone replaces ASA only if true ASA allergy exists.\nيُستخدم بديلًا فقط مع حساسية الأسبرين.",
+        "D": "Warfarin is not acute ACS first-line therapy.\nمش علاج ACS الحاد.",
+        "E": "Ticlopidine is obsolete (neutropenia/TTP).\nticlopidine قديم وخطر."
       },
-      "trap_ar": "اختيار clopidogrel لأنه \"أقوى\".",
+      "trap_ar": "اختيار clopidogrel لوحده مع عدم وجود حساسية أسبرين.",
       "source": "CCS antiplatelet guidelines 2023 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "First immediate drug for suspected ACS (NSTEMI) with no true allergy is chewable non-enteric-coated ASA 160 to 325 mg as soon as possible, followed by a P2Y12 inhibitor (ticagrelor preferred).",
+      "rule_en": "Immediate ACS drug = chewed non-EC ASA 160–325 mg (unless true allergy), then add P2Y12 inhibitor.",
+      "rule_ar": "أول خطوة دوائية في ACS: أسبرين مضغ 160 إلى 325 mg فورًا.",
+      "trap_en": "Choosing clopidogrel alone instead of ASA when no ASA allergy exists."
     },
     {
       "id": "RQ-CVS-003",
@@ -9043,17 +9123,21 @@
         "E": "Ice packs"
       },
       "ans": "A",
-      "why_ar": "دفي الجسم كله.",
+      "why_ar": "أول خطوة غير دوائية في ظاهرة Raynaud هي تدفئة الجسم كله (ملابس طبقات وقفازات وجوارب)، إيقاف التدخين، وتجنّب البرد والأدوات المهتزة والمحفزات اللي بتضيّق الأوعية.",
       "wrong": {
-        "B": "حاصرات بيتا بتقلص الأوعية الطرفية وتسوء رينو؛ ومش إجراء غير دوائي.",
-        "C": "vasoconstriction.",
-        "D": "التدخين بيقلص الأوعية ولازم يبطل.",
-        "E": "البرد بيقلص الأوعية فيسوء الحالة."
+        "B": "Beta-blockers cause peripheral vasoconstriction and worsen Raynaud's.\nالبيتا بلوكر بيسوء Raynaud.",
+        "C": "Caffeine can trigger vasoconstriction and worsen attacks.\nالكافيين ممكن يزود النوبات.",
+        "D": "Smoking causes severe vasoconstriction and must stop.\nالتدخين لازم يتوقف فورًا.",
+        "E": "Ice packs directly trigger painful Raynaud's vasospasm.\nالتلج بيحفز التقلص المؤلم."
       },
-      "trap_ar": "beta-blocker.",
+      "trap_ar": "تجاهل التدفئة أو اختيار مضيقات الأوعية.",
       "source": "Raynaud",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "First-line non-drug management for Raynaud's phenomenon is keeping the WHOLE body core warm (layered clothing, gloves/socks), stopping smoking, and avoiding cold/vibrating tools and vasoconstricting triggers.",
+      "rule_en": "Raynaud's foundation: core body warmth (not just hands!), smoking cessation, avoid caffeine/decongestants/beta-blockers/ergots/cold.",
+      "rule_ar": "أساس Raynaud: دفّي الجسم كله (مش الإيدين بس!)، بطّل تدخين، وابعد عن البرد ومزيلات الاحتقان والبيتا بلوكر.",
+      "trap_en": "Ignoring whole-body warming or picking vasoconstrictors (beta-blockers, smoking, caffeine)."
     },
     {
       "id": "RQ-CVS-054",
@@ -9067,17 +9151,21 @@
         "E": "Nadolol (beta-blocker worsens Raynaud's)"
       },
       "ans": "E",
-      "why_ar": "BB بيسوء Raynaud. CCB مفيد للاتنين.",
+      "why_ar": "دواء nadolol بيتا بلوكر غير انتقائي وبيضيّق الأوعية الطرفية فيسوء ظاهرة Raynaud. أما DHP-CCB وdiltiazem والنترات فبتساعد الحالتين.",
       "wrong": {
-        "A": "مفيد للحالتين (angina + Raynaud) لأنه vasodilator، فمش هو الإجابة.",
-        "B": "مفيد للحالتين (angina + Raynaud) لأنه vasodilator، فمش هو الإجابة.",
-        "C": "مفيد للحالتين (angina + Raynaud) لأنه vasodilator، فمش هو الإجابة.",
-        "D": "CCB vasodilator مفيد للاتنين."
+        "A": "Nifedipine XL is first-line for Raynaud's and helps angina.\nخط أول لـ Raynaud ومفيد للذبحة.",
+        "B": "Long-acting nitrates vasodilate and help both angina and Raynaud's.\nالنترات بتساعد الحالتين.",
+        "C": "Amlodipine helps both Raynaud's and angina.\nبيساعد الحالتين.",
+        "D": "Diltiazem helps angina without worsening Raynaud's like beta-blockers.\nبيساعد بدون تضييق زي البيتا بلوكر."
       },
-      "trap_ar": "EXCEPT.",
+      "trap_ar": "تفويت كلمة NOT.",
       "source": "Raynaud",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Nadolol is a non-selective beta-blocker that worsens peripheral vasoconstriction and Raynaud's phenomenon — avoid it. DHP-CCBs (nifedipine XL, amlodipine), diltiazem, and long-acting nitrates help both conditions.",
+      "rule_en": "Raynaud's + angina/HTN: prefer DHP-CCB (nifedipine XL or amlodipine) or nitrates; AVOID beta-blockers (especially non-selective).",
+      "rule_ar": "مع Raynaud والذبحة: فضّل nifedipine XL أو amlodipine أو نترات وتجنب البيتا بلوكر.",
+      "trap_en": "Missing the word NOT."
     },
     {
       "id": "RQ-CVS-122",
@@ -9091,17 +9179,21 @@
         "E": "Only ergots"
       },
       "ans": "C",
-      "why_ar": "كلهم vasoconstriction.",
+      "why_ar": "كل الأدوية المذكورة (البيتا بلوكر، الإرجوت، cyclosporine، cisplatin، وinterferon) بتسبب تضييق الأوعية الطرفية وممكن تزود ظاهرة Raynaud.",
       "wrong": {
-        "A": "مش بس؛ القائمة أطول.",
-        "B": "فيه أدوية كتير.",
-        "D": "فيه كمان ergots وdecongestants وcisplatin…",
-        "E": "مش بس؛ BB وغيرهم كمان."
+        "A": "Decongestants worsen Raynaud's, but so do beta-blockers, ergots, cyclosporine, cisplatin, and interferon.\nمش مزيلات الاحتقان لوحدها.",
+        "B": "Multiple well-documented drug triggers exist.\nفي أدوية كتير بتزود الحالة.",
+        "D": "Beta-blockers are one culprit among all the listed agents.\nمش لوحدها.",
+        "E": "Ergots are one culprit among all the listed agents.\nمش لوحدها."
       },
-      "trap_ar": "BB بس.",
+      "trap_ar": "اختيار نوع واحد فقط مع إن القائمة كلها بتسوء Raynaud.",
       "source": "Raynaud's",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "ALL of those agents — beta-blockers, ergot alkaloids/bromocriptine, cyclosporine, cisplatin, and interferon — promote peripheral vasoconstriction or endothelial injury and can trigger/worsen Raynaud's phenomenon.",
+      "rule_en": "Drug triggers of Raynaud's: beta-blockers, decongestants (pseudoephedrine/phenylephrine), stimulants/ADHD meds, ergots/triptans, bromocriptine, cyclosporine, cisplatin, bleomycin, interferon.",
+      "rule_ar": "أدوية بتسوء Raynaud: بيتا بلوكر، مزيلات الاحتقان، المنشطات، الإرجوت والـ triptans، وcyclosporine وcisplatin وinterferon.",
+      "trap_en": "Picking only beta-blockers or only ergots when all listed classes worsen Raynaud's."
     },
     {
       "id": "RQ-CVS-123",
@@ -9115,17 +9207,21 @@
         "E": "Beta-blocker"
       },
       "ans": "A",
-      "why_ar": "DHP CCB.",
+      "why_ar": "خط أول دوائي لتقليل نوبات Raynaud هو حاصر كالسيوم DHP طويل المفعول زي nifedipine XL أو amlodipine.",
       "wrong": {
-        "B": "non-DHP أضعف في التوسيع الطرفي.",
-        "C": "مالوش دور في تقليل النوبات.",
-        "D": "دليله ضعيف ومش first-line.",
-        "E": "بيقلص الأوعية الطرفية فيسوء رينو."
+        "B": "Verapamil has weak peripheral vasodilation and poor Raynaud's efficacy.\nضعيف في توسيع الأوعية الطرفية.",
+        "C": "ASA does not prevent vasospastic Raynaud's attacks.\nمش بيمنع نوبات التقلص.",
+        "D": "Ramipril is not first-line Raynaud's therapy.\nمش خط أول لـ Raynaud.",
+        "E": "Beta-blockers worsen Raynaud's phenomenon.\nبيسوء الحالة."
       },
-      "trap_ar": "verapamil (CCB برضو).",
+      "trap_ar": "اختيار verapamil أو بيتا بلوكر (بيسوء الحالة!).",
       "source": "Raynaud's",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "First-line drug therapy to reduce frequency and severity of Raynaud's attacks is a long-acting dihydropyridine CCB such as nifedipine XL or amlodipine.",
+      "rule_en": "Raynaud's first-line pharmacotherapy = long-acting DHP-CCB (nifedipine XL or amlodipine). Alternatives if refractory/intolerated: topical nitrates, PDE5 inhibitors (sildenafil), or losartan/fluoxetine.",
+      "rule_ar": "علاج Raynaud الخط الأول: nifedipine XL أو amlodipine.",
+      "trap_en": "Picking verapamil (non-DHP — weak peripheral vasodilation) or a beta-blocker (worsens Raynaud's!)."
     },
     {
       "id": "RQ-CVS-144",
@@ -9139,17 +9235,21 @@
         "E": "Verapamil"
       },
       "ans": "A",
-      "why_ar": "DHP CCB (nifedipine) بيوسع الأوعية الطرفية.",
+      "why_ar": "دواء nifedipine XL (من عائلة DHP-CCB) هو الاختيار الأول لعلاج ظاهرة Raynaud لأنه بيوسع الأوعية الطرفية بقوة.",
       "wrong": {
-        "B": "مش علاج.",
-        "C": "مش علاج.",
-        "D": "بيقلص الأوعية فيسوء رينو.",
-        "E": "أضعف من DHP."
+        "B": "HCTZ does not relieve peripheral vasospasm.\nمش علاج لـ Raynaud.",
+        "C": "Clonidine is not first-line for Raynaud's.\nمش خط أول.",
+        "D": "Propranolol worsens Raynaud's vasospasm.\nبيسوء الحالة.",
+        "E": "Verapamil has poor peripheral vasodilatory efficacy in Raynaud's.\nضعيف جدًا طرفيًا."
       },
-      "trap_ar": "none.",
+      "trap_ar": "اختيار propranolol (بيزود التقلص) أو verapamil.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Nifedipine XL (long-acting DHP-CCB) is the drug of choice for Raynaud's phenomenon due to potent peripheral arterial vasodilation.",
+      "rule_en": "Raynaud's drug of choice = nifedipine XL (amlodipine is also an effective DHP-CCB alternative).",
+      "rule_ar": "الدواء الأول لـ Raynaud هو nifedipine XL (وamlodipine بديل ممتاز).",
+      "trap_en": "Choosing propranolol (worsens vasospasm!) or verapamil."
     },
     {
       "id": "RQ-CVS-165",
@@ -9163,17 +9263,21 @@
         "E": "Amlodipine"
       },
       "ans": "E",
-      "why_ar": "bilateral RAS: ACEI/ARB ممنوع (AKI). Raynaud: BB يسوء. CCB يحسن Raynaud.",
+      "why_ar": "في ضيق شرايين الكلى على الناحيتين (bilateral RAS)، أدوية ACEi وARB ممنوعة عشان خطر الفشل الكلوي الحاد، ومع Raynaud البيتا بلوكر بيزوّد التقلص. عشان كده amlodipine مثالي لأنه بيوطي الضغط ويحسن Raynaud في نفس الوقت.",
       "wrong": {
-        "A": "contraindicated.",
-        "B": "contraindicated.",
-        "C": "مش أول خط.",
-        "D": "بيسوء رينو عنده."
+        "A": "ACE inhibitors are contraindicated in bilateral renal artery stenosis (AKI).\nممنوع في ضيق شرايين الكلى الثنائي.",
+        "B": "ARBs are contraindicated in bilateral renal artery stenosis (AKI).\nممنوع في ضيق شرايين الكلى الثنائي.",
+        "C": "Spironolactone is not first-line BP therapy and does not improve Raynaud's.\nمش خط أول ولا يحسن Raynaud.",
+        "D": "Beta-blockers worsen Raynaud's phenomenon.\nبيسوء Raynaud."
       },
-      "trap_ar": "ACEI علشان diabetes.",
+      "trap_ar": "اختيار ACEi أو ARB عشان وجود السكري وتجاهل ضيق شرايين الكلى الثنائي.",
       "source": "Hypertension Canada · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In bilateral renal artery stenosis, ACE inhibitors and ARBs are contraindicated (risk of acute kidney injury), and in Raynaud's phenomenon, beta-blockers worsen peripheral vasospasm. Amlodipine (DHP-CCB) safely lowers BP AND improves Raynaud's.",
+      "rule_en": "Dual trap shortcut: bilateral RAS bans ACEi, ARB, and aliskiren. Raynaud's bans beta-blockers. Winner = DHP-CCB (amlodipine or nifedipine XL).",
+      "rule_ar": "ضيق شرايين الكلى الثنائي يمنع ACEi وARB وaliskiren. وRaynaud يمنع البيتا بلوكر. الحل الفائز = amlodipine أو nifedipine XL.",
+      "trap_en": "Picking ACEi/ARB out of habit because diabetes is also listed in the stem."
     },
     {
       "id": "RQ-CVS-230",
@@ -9187,17 +9291,21 @@
         "E": "High-dose beta-blocker (peripheral vasoconstriction)"
       },
       "ans": "E",
-      "why_ar": "الـ beta-blockers بتعمل تضييق للأوعية الطرفية وبتزوّد Raynaud، خصوصاً بالجرعة العالية. الأفضل CCB (nifedipine/amlodipine) اللي بيحسّن Raynaud.",
+      "why_ar": "الجرعة العالية من metoprolol (200 mg مرتين يوميًا) بتفقد الانتقائية وتسبب تضييق أوعية طرفية، عشان كده هي السبب الأقوى لتفاقم Raynaud.",
       "wrong": {
-        "A": "غلط: مدة استخدام amitriptyline مش السبب.",
-        "B": "غلط: الألم العصبي ما بيزوّدش Raynaud.",
-        "C": "غلط: amitriptyline بجرعة صغيرة مش سبب مشهور.",
-        "D": "غلط: فيه سبب دوائي واضح هو الـ beta-blocker بجرعة عالية."
+        "A": "PRN amitriptyline is not the classic cause of worsening Raynaud's here.\nمش السبب الأساسي.",
+        "B": "Neuralgia does not classically drive Raynaud's vasospasm flares.\nمش السبب.",
+        "C": "Low-dose 10 mg amitriptyline is far less likely than high-dose metoprolol.\nأقل احتمالًا بكتير.",
+        "D": "Never blame cold weather alone without reviewing offending vasoconstricting drugs.\nلازم نراجع الدواء الأول."
       },
-      "trap_ar": "اختيار TCA.",
+      "trap_ar": "ظن إن metoprolol آمن تمامًا لأنه انتقائي حتى بجرعة 400 mg/يوم.",
       "source": "Raynaud management · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "High-dose metoprolol (200 mg BID) causes peripheral vasoconstriction (via reduced cardiac output and unopposed alpha tone), worsening Raynaud's phenomenon — even though metoprolol is cardioselective, selectivity fades at high doses.",
+      "rule_en": "Beta-blocker beta-1 selectivity is dose-dependent: high-dose metoprolol or atenolol can still trigger bronchospasm and worsen Raynaud's.",
+      "rule_ar": "انتقائية البيتا بلوكر للقلب بتقل مع الجرعات العالية، فممكن تزود Raynaud أو ضيق الشعب.",
+      "trap_en": "Assuming metoprolol cannot worsen Raynaud's because it is cardioselective, or blaming low-dose PRN amitriptyline."
     },
     {
       "id": "RQ-CVS-262",
@@ -9211,17 +9319,21 @@
         "E": "Beta-blocker"
       },
       "ans": "A",
-      "why_ar": "bilateral RAS → ممنوع ACEI/ARB/aliskiren (بيعملوا فشل كلوي حاد). Raynaud → beta-blocker بيزود التقلص. الـ DHP-CCB بيوسع الأوعية وبيحسن Raynaud.",
+      "why_ar": "حاصر الكالسيوم DHP (زي amlodipine أو nifedipine XL) هو الاختيار المثالي عند اجتماع ضيق شرايين الكلى الثنائي مع Raynaud.",
       "wrong": {
-        "B": "غلط: aliskiren بيمنع RAAS كمان فنفس الخطر.",
-        "C": "غلط: ACEI في bilateral RAS بيقلل الضغط في الكلية ويعمل AKI.",
-        "D": "غلط: ARB نفس مشكلة ACEI في الـ RAS.",
-        "E": "غلط: beta-blocker بيعمل vasoconstriction طرفي ويزود Raynaud."
+        "B": "Aliskiren is contraindicated in bilateral RAS (same AKI mechanism).\nممنوع في ضيق شرايين الكلى الثنائي.",
+        "C": "ACE inhibitors risk acute kidney injury in bilateral RAS.\nخطر فشل كلوي حاد.",
+        "D": "ARBs risk acute kidney injury in bilateral RAS.\nخطر فشل كلوي حاد.",
+        "E": "Beta-blockers worsen Raynaud's vasospasm.\nبيسوء Raynaud."
       },
-      "trap_ar": "CCB = الحل المزدوج؛ ACEI بيبان مناسب للكلى لكنه ممنوع هنا.",
+      "trap_ar": "اختيار aliskiren — نفس خطر الفشل الكلوي الحاد زي ACEi وARB.",
       "source": "Hypertension Canada 2020+ · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A dihydropyridine CCB (amlodipine or nifedipine XL) is the ideal antihypertensive when BOTH bilateral renal artery stenosis (bans ACEi/ARB/aliskiren) AND Raynaud's phenomenon (avoid beta-blockers) coexist.",
+      "rule_en": "Bilateral RAS bans ALL RAAS blockers (ACEi, ARB, aliskiren). Raynaud's avoids beta-blockers. Use DHP-CCB.",
+      "rule_ar": "ضيق الكلى الثنائي يمنع ACEi وARB وaliskiren، وRaynaud يمنع البيتا بلوكر، عشان كده بنستخدم DHP-CCB.",
+      "trap_en": "Picking aliskiren (direct renin inhibitor — same AKI contraindication in bilateral RAS!)."
     },
     {
       "id": "RQ-CVS-265",
@@ -9235,17 +9347,21 @@
         "E": "Dronedarone"
       },
       "ans": "D",
-      "why_ar": "rate control first line: beta-blocker أو non-DHP CCB. مع Raynaud → نتجنب beta-blocker → diltiazem/verapamil. digoxin بديل لو قليل الحركة أو HF.",
+      "why_ar": "الخط الأول لتهدئة نبض الرفرفة الأذينية هو بيتا بلوكر أو non-DHP CCB (diltiazem أو verapamil). ومع وجود Raynaud بنتجنب البيتا بلوكر ونختار diltiazem أو verapamil.",
       "wrong": {
-        "A": "غلط: nifedipine DHP مالوش تأثير على العقدة AV.",
-        "B": "غلط: amiodarone لـ rhythm control وسميته كتير؛ مش first line للـ rate.",
-        "C": "غلط: beta-blocker بيزود Raynaud بسبب vasoconstriction.",
-        "E": "غلط: dronedarone لـ rhythm control مش rate، وفيه قيود."
+        "A": "Nifedipine (DHP-CCB) does NOT slow AV conduction and cannot control atrial flutter rate.\nnifedipine مش بيبطّأ النبض.",
+        "B": "Amiodarone is reserved as last-line rate control due to systemic toxicity.\nآخر اختيار للـ rate control.",
+        "C": "Beta-blockers worsen Raynaud's phenomenon.\nبيسوء Raynaud.",
+        "E": "Dronedarone is rhythm control, not preferred first-line rate control.\nمش خط أول لتهدئة النبض."
       },
-      "trap_ar": "كل الـ CCB مش زي بعض؛ DHP مش بيبطأ القلب.",
+      "trap_ar": "اختيار nifedipine لأنه ممتاز لـ Raynaud لكنه مش بيبطّأ ضربات القلب.",
       "source": "CCS AF guidelines · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "First-line rate control for atrial flutter/AF is a beta-blocker OR a non-DHP CCB (diltiazem or verapamil). Because this patient has Raynaud's phenomenon (worsened by beta-blockers), choose diltiazem or verapamil.",
+      "rule_en": "Atrial flutter/AF rate control with Raynaud's: pick diltiazem or verapamil (avoid beta-blockers, and remember nifedipine does NOT slow AV conduction!).",
+      "rule_ar": "لتهدئة نبض AF مع Raynaud اختار diltiazem أو verapamil (مش nifedipine ومش بيتا بلوكر).",
+      "trap_en": "Picking nifedipine (good for Raynaud's, but cannot slow atrial flutter rate!)."
     },
     {
       "id": "RQ-CVS-006",
@@ -9259,17 +9375,21 @@
         "E": "Grapefruit is helpful"
       },
       "ans": "D",
-      "why_ar": "الأكل بيزود الامتصاص؛ ثبّت. photosensitivity، رئة، غدة، كبد، عين.",
+      "why_ar": "أهم نصائح amiodarone: خده بثبات مع الأكل (الأكل بيزود امتصاصه فثبّت طريقتك)، استخدم واقي شمس قوي، وبلّغ فورًا عن أي تغير في النظر أو ضيق نفس وكحة أو أعراض غدة درقية.",
       "wrong": {
-        "A": "نصف عمره طويل جداً؛ نكمّل عادي.",
-        "B": "لازم TSH/LFT/CXR.",
-        "C": "الأفضل ثابت مع الأكل.",
-        "E": "CYP3A4 inhibitor."
+        "A": "Never stop amiodarone abruptly for a missed dose.\nمتوقفش الدواء لو فوتّ جرعة.",
+        "B": "Extensive baseline and 6-month organ monitoring is mandatory.\nالمتابعة الدورية إلزامية.",
+        "C": "Taking consistently with food optimizes and stabilizes absorption.\nمع الأكل بثبات أفضل.",
+        "E": "Grapefruit inhibits CYP3A4 and increases amiodarone toxicity.\nالجريب فروت بيرفع سميته."
       },
-      "trap_ar": "empty stomach.",
+      "trap_ar": "ظن إن الجريب فروت مفيد أو إن الدواء مش محتاج متابعة.",
       "source": "Amiodarone monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Key amiodarone counseling: take consistently with food (food increases absorption — stay consistent), apply broad-spectrum sunscreen (severe photosensitivity/blue-grey skin), and promptly report vision changes, dyspnea/cough (lung fibrosis), or thyroid symptoms.",
+      "rule_en": "Amiodarone patient counseling: consistent relation to meals, strict UV sunscreen (avoid tanning beds), report cough/dyspnea (lung), vision halos/loss (eye), weight/fatigue/palpitations (thyroid), jaundice (liver).",
+      "rule_ar": "ثبّت العلاقة مع الأكل، واقي شمس، وراقب الكحة وضيق النفس والنظر والغدة والكبد.",
+      "trap_en": "Suggesting grapefruit juice is helpful (it is a CYP3A4 inhibitor that raises amiodarone levels!)."
     },
     {
       "id": "RQ-CVS-031",
@@ -9283,17 +9403,21 @@
         "E": "LFTs"
       },
       "ans": "A",
-      "why_ar": "amiodarone مش نفروتوكسيك.",
+      "why_ar": "دواء amiodarone مش سام للكلى عادةً، فمتابعة الكرياتينين مش من فحوصات السمية الخاصة بيه (بعكس أشعة الصدر وTSH وفحص العين والكبد).",
       "wrong": {
-        "B": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "C": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "D": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "E": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء)."
+        "B": "Chest X-ray/PFTs screen for amiodarone pulmonary fibrosis.\nمطلوبة للرئة.",
+        "C": "TSH every 6 months monitors thyroid dysfunction.\nمطلوب كل 6 شهور للغدة.",
+        "D": "Eye exams monitor corneal microdeposits and optic neuropathy.\nمطلوب للعين.",
+        "E": "LFTs every 6 months monitor hepatotoxicity.\nمطلوب كل 6 شهور للكبد."
       },
-      "trap_ar": "EXCEPT.",
+      "trap_ar": "تفويت كلمة EXCEPT.",
       "source": "Amiodarone",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Amiodarone is NOT classically nephrotoxic, so routine serum creatinine monitoring is the odd one out compared with chest X-ray/PFTs, TSH, eye exams, and LFTs.",
+      "rule_en": "Amiodarone organ toxicity monitoring (4 systems): (1) Thyroid (TSH q6mo). (2) Liver (LFTs q6mo). (3) Lung (CXR/PFTs). (4) Eye (corneal deposits/optic neuropathy). NOT routine creatinine.",
+      "rule_ar": "أعضاء متابعة amiodarone الأربعة: الغدة (TSH)، الكبد (LFTs)، الرئة (CXR/PFTs)، والعين (مش الكرياتينين).",
+      "trap_en": "Missing the word EXCEPT."
     },
     {
       "id": "RQ-CVS-032",
@@ -9307,17 +9431,21 @@
         "E": "Hyperkalemia"
       },
       "ans": "D",
-      "why_ar": "colchicine + statin (+3A4).",
+      "why_ar": "جمع atorvastatin مع colchicine بيزود خطر اعتلال العضلات وتكسيرها (myopathy وrhabdomyolysis)، خصوصًا مع ضعف الكلى أو تداخل CYP3A4 وP-gp.",
       "wrong": {
-        "A": "مش التداخل المعروف.",
-        "B": "مش التداخل المعروف.",
-        "C": "مش التداخل المعروف؛ الخطر اعتلال عضلات.",
-        "E": "مش التداخل المعروف."
+        "A": "Neither drug causes classic hypoglycemia here.\nمش سبب هبوط سكر.",
+        "B": "QT prolongation is not the hallmark concern of atorvastatin plus colchicine.\nمش المشكلة الأساسية.",
+        "C": "Major bleeding is not the hallmark interaction.\nمش المشكلة الأساسية.",
+        "E": "Hyperkalemia is not the primary risk.\nمش الخطر الأساسي."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "الخلط بين تكسير العضلات وإطالة QT أو النزيف.",
       "source": "Interactions",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Combining atorvastatin with colchicine causes additive skeletal-muscle toxicity (myopathy/rhabdomyolysis), especially when CYP3A4/P-gp competition or renal impairment is present.",
+      "rule_en": "Colchicine plus statin = additive myopathy/rhabdomyolysis risk. Use lowest effective colchicine dose (renally adjusted) and warn patients to report muscle pain/dark urine.",
+      "rule_ar": "colchicine مع statin = خطر اعتلال عضلات إضافي؛ استخدم أقل جرعة وراقب ألم العضلات والبول الغامق.",
+      "trap_en": "Mistaking colchicine's muscle toxicity for QT prolongation or bleeding."
     },
     {
       "id": "RQ-CVS-049",
@@ -9331,17 +9459,21 @@
         "E": "Young age"
       },
       "ans": "A",
-      "why_ar": "QT risk.",
+      "why_ar": "عوامل خطر حدوث torsades de pointes: الإناث، نقص البوتاسيوم والمغنيسيوم، بطء القلب، أدوية إطالة QT، فشل القلب، وكبر السن.",
       "wrong": {
-        "B": "البطء هو الخطر.",
-        "C": "نقص K هو الخطر.",
-        "D": "الستات أعلى خطر.",
-        "E": "السن الكبير خطر."
+        "B": "Bradycardia (NOT tachycardia) triggers pause-dependent TdP.\nبطء القلب هو الخطر مش تسارعه.",
+        "C": "Hypokalemia (NOT hyperkalemia) triggers QT prolongation/TdP.\nنقص البوتاسيوم هو الخطر مش زيادته.",
+        "D": "Female sex carries higher TdP risk than male sex.\nالإناث أكثر عرضة من الذكور.",
+        "E": "Older age carries higher risk than young age.\nكبار السن أكثر عرضة."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "اختيار ارتفاع البوتاسيوم أو تسارع النبض (عكس عوامل TdP الحقيقية!).",
       "source": "QT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Recognized risk factors for drug-induced torsades de pointes (TdP) include female sex, hypokalemia, hypomagnesemia, bradycardia, QT-prolonging drugs, heart failure, congenital long QT, and older age.",
+      "rule_en": "TdP risk checklist: remember LOW K, LOW Mg, SLOW HR (bradycardia), FEMALE sex, HEART FAILURE, OLDER age, and MULTIPLE QT drugs.",
+      "rule_ar": "عوامل خطر TdP: بوتاسيوم قليل، مغنيسيوم قليل، نبض بطيء، إناث، فشل قلب، سن كبير، وأدوية مطولة لـ QT.",
+      "trap_en": "Picking hyperkalemia or tachycardia (the exact opposite of classic TdP triggers!)."
     },
     {
       "id": "RQ-CVS-118",
@@ -9355,17 +9487,21 @@
         "E": "Adenosine receptor"
       },
       "ans": "A",
-      "why_ar": "III + II؛ كلوي → راقب QT و CrCl.",
+      "why_ar": "دواء sotalol بيشتغل بآليتين: قفل قنوات البوتاسيوم (Class III وده اللي بيطوّل QT) مع قفل مستقبلات بيتا (Class II).",
       "wrong": {
-        "B": "ده class I (flecainide).",
-        "C": "sotalol مش بيثبط Na/K ATPase.",
-        "D": "ده class IV (verapamil).",
-        "E": "مالوش علاقة بالـ adenosine."
+        "B": "Sodium-channel blockade defines Class I antiarrhythmics.\nده خاص بالفئة I.",
+        "C": "Digitalis-like describes digoxin (Na/K ATPase).\nده خاص بـ digoxin.",
+        "D": "Calcium-channel blockade defines Class IV antiarrhythmics (verapamil/diltiazem).\nده خاص بالفئة IV.",
+        "E": "Adenosine acts on adenosine receptors.\nده خاص بـ adenosine."
       },
-      "trap_ar": "class II بس.",
+      "trap_ar": "الخلط بين sotalol ومضادات قنوات الصوديوم أو الكالسيوم.",
       "source": "Sotalol PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Sotalol combines Class III potassium-channel blockade (which prolongs action potential duration and QT interval) with Class II non-selective beta-blockade.",
+      "rule_en": "Sotalol = Class II (beta-blocker) plus Class III (K⁺ blocker). Renally cleared, so adjust dose by CrCl and monitor QT/K/Mg.",
+      "rule_ar": "sotalol = بيتا بلوكر وقافل قنوات بوتاسيوم؛ يخرج من الكلى ويتطلب متابعة QT والبوتاسيوم والمغنيسيوم.",
+      "trap_en": "Confusing sotalol with Class I sodium-channel blockers (flecainide, propafenone) or Class IV CCBs."
     },
     {
       "id": "RQ-CVS-159",
@@ -9379,17 +9515,21 @@
         "E": "Pravastatin toxicity via CYP3A4"
       },
       "ans": "A",
-      "why_ar": "pravastatin مش 3A4؛ المشكلة QT.",
+      "why_ar": "جمع quinidine مع clarithromycin خطير جدًا لأن الاتنين بيطولوا QT، وكمان clarithromycin بيثبط CYP3A4 فيرفع مستوى quinidine في الدم. أما pravastatin فمش بيتكسر بـ CYP3A4.",
       "wrong": {
-        "B": "فيه تطويل QT خطير.",
-        "C": "مالوش علاقة؛ الخطر QT.",
-        "D": "مش التداخل المهم هنا.",
-        "E": "pravastatin مش 3A4."
+        "B": "This combination carries serious life-threatening TdP risk.\nفي خطر قاتل حقيقي.",
+        "C": "Hyperkalemia is not the main acute interaction.\nمش المشكلة الأساسية.",
+        "D": "Hypoglycemia is not the main concern.\nمش المشكلة الأساسية.",
+        "E": "Pravastatin is NOT CYP3A4-metabolized.\npravastatin مش بيتأثر بـ CYP3A4."
       },
-      "trap_ar": "يفتكر كل statins 3A4.",
+      "trap_ar": "اختيار سمية pravastatin (مش بيتكسر بـ CYP3A4 أصلًا!).",
       "source": "CPS · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Combining quinidine (Class IA QT-prolonging drug, CYP3A4 substrate) with clarithromycin (CYP3A4 inhibitor AND QT-prolonging drug) creates severe additive QT prolongation and elevated quinidine toxicity. Pravastatin is NOT CYP3A4-metabolized.",
+      "rule_en": "Double-hit QT trap: clarithromycin plus a CYP3A4-cleared QT drug (quinidine, pimozide, disopyramide) causes BOTH higher levels AND additive QT prolongation (severe TdP risk).",
+      "rule_ar": "فخ مزدوج: clarithromycin بيزود مستوى quinidine ويطول QT في نفس الوقت، وده بيؤدي إلى خطر TdP قاتل.",
+      "trap_en": "Blaming pravastatin CYP3A4 toxicity (pravastatin is NOT metabolized by CYP3A4!)."
     },
     {
       "id": "RQ-CVS-161",
@@ -9403,17 +9543,21 @@
         "E": "Non-DHP CCB (verapamil/diltiazem) — bradycardia, AV block, negative inotropy"
       },
       "ans": "E",
-      "why_ar": "BB + verapamil/diltiazem = heart block وbradycardia.",
+      "why_ar": "جمع البيتا بلوكر مع حاصرات الكالسيوم non-DHP (زي verapamil أو diltiazem) بيسبب بطء قلب شديد وإحصار AV block وضعف انقباض القلب.",
       "wrong": {
-        "A": "DHP آمن مع BB (مش بيبطّئ النبض).",
-        "B": "آمن مع حاصر بيتا؛ مش بيبطّئ التوصيل.",
-        "C": "آمن مع حاصر بيتا؛ مش بيبطّئ التوصيل.",
-        "D": "آمن مع حاصر بيتا؛ مش بيبطّئ التوصيل."
+        "A": "Amlodipine (DHP-CCB) combines safely with beta-blockers.\namlodipine آمن مع البيتا بلوكر.",
+        "B": "Thiazide diuretics combine safely with beta-blockers.\nآمن مع البيتا بلوكر.",
+        "C": "ACE inhibitors combine safely with beta-blockers.\nآمن مع البيتا بلوكر.",
+        "D": "ARBs combine safely with beta-blockers.\nآمن مع البيتا بلوكر."
       },
-      "trap_ar": "amlodipine (DHP) — ده مسموح.",
+      "trap_ar": "الخلط بين amlodipine وverapamil/diltiazem.",
       "source": "CPS · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Combining a beta-blocker with a non-DHP CCB (verapamil or diltiazem) produces additive bradycardia, AV heart block, and negative inotropy — generally avoid this pairing.",
+      "rule_en": "Safe with beta-blocker: amlodipine (DHP-CCB), ACEi, ARB, thiazide. Avoid with beta-blocker: verapamil or diltiazem (non-DHP CCBs).",
+      "rule_ar": "آمن مع البيتا بلوكر: amlodipine وACEi وARB والثيازيد. تجنّب: verapamil وdiltiazem.",
+      "trap_en": "Picking amlodipine instead of non-DHP CCBs."
     },
     {
       "id": "RQ-CVS-188",
@@ -9427,17 +9571,21 @@
         "E": "Medline"
       },
       "ans": "D",
-      "why_ar": "CredibleMeds = قائمة الأدوية حسب خطر TdP.",
+      "why_ar": "موقع وقائمة CredibleMeds (QTdrugs) هو المرجع العالمي الأول لتصنيف الأدوية حسب خطر إطالة QT وحدوث torsades de pointes.",
       "wrong": {
-        "A": "غلط؛ للمنتجات الطبيعية.",
-        "B": "غلط؛ نشرة المريض مش بتصنّف خطر QT.",
-        "C": "غلط؛ إرشادات CCS مش قاعدة بيانات أدوية.",
-        "E": "غلط؛ Medline للأبحاث الأولية مش قائمة جاهزة."
+        "A": "Natural Medicines covers supplements/herbals, not the definitive QT/TdP drug list.\nللأعشاب والمكملات مش لـ QT.",
+        "B": "Patient leaflets lack comprehensive comparative TdP risk stratification.\nمش المرجع المتخصص لـ QT.",
+        "C": "CCS guidelines focus on CV care, not comprehensive drug-by-drug TdP ranking.\nمش قاعدة تصنيف أدوية QT.",
+        "E": "Medline is a broad literature index, not the specialized curated QTdrugs tool.\nمش الأداة المتخصصة لـ QT."
       },
-      "trap_ar": "CCS.",
+      "trap_ar": "اختيار قاعدة الأعشاب أو Medline بدل CredibleMeds.",
       "source": "Drug information resources · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "CredibleMeds (QTdrugs list) is the premier, evidence-based reference database categorizing medications specifically by their risk of QT prolongation and torsades de pointes.",
+      "rule_en": "Match drug-information questions to the gold-standard database: (1) QT/TdP risk: CredibleMeds. (2) Lactation: LactMed / Briggs. (3) Natural products: NatMed/Natural Medicines. (4) Canadian product labels/DIN: Health Canada DPD / CPS.",
+      "rule_ar": "المراجع المتخصصة: (1) لأدوية QT استخدم CredibleMeds. (2) للرضاعة استخدم LactMed. (3) للأعشاب استخدم Natural Medicines. (4) للنشرات الكندية استخدم CPS وHealth Canada DPD.",
+      "trap_en": "Picking Natural Medicines Database or general Medline over CredibleMeds for QT screening."
     },
     {
       "id": "RQ-CVS-215",
@@ -9451,17 +9599,21 @@
         "E": "Ketoconazole (CYP3A4 inhibition + additive QT effect)"
       },
       "ans": "E",
-      "why_ar": "clarithromycin بيطول الـ QT وبيتكسر بـ CYP3A4. ketoconazole بيثبط CYP3A4 وكمان بيطول الـ QT، فالخطر مضاعف (torsades).",
+      "why_ar": "دواء ketoconazole بيثبط CYP3A4 فيرفع مستوى clarithromycin وكمان هو نفسه بيطوّل QT، فبيحصل تأثير مضاعف يرفع خطر torsades de pointes جدًا.",
       "wrong": {
-        "A": "غلط: famotidine تأثيره على الـ QT نادر ومع ضعف الكلى الشديد.",
-        "B": "غلط: loratadine بالجرعة العادية آمن من ناحية الـ QT.",
-        "C": "غلط: cetirizine ما بيطولش الـ QT بشكل مهم.",
-        "D": "غلط: acetaminophen مالوش تأثير على الـ QT."
+        "A": "Famotidine does not cause major CYP3A4/QT risk with clarithromycin.\nمش بيعمل التداخل الخطير ده.",
+        "B": "Loratadine at usual doses does NOT significantly prolong QT (unlike withdrawn terfenadine).\nآمن بالجرعة العادية.",
+        "C": "Cetirizine does not carry meaningful TdP risk with clarithromycin.\nآمن بالجرعة العادية.",
+        "D": "Acetaminophen does not prolong QT or inhibit CYP3A4.\nآمن تمامًا."
       },
-      "trap_ar": "اختيار antihistamine لأن terfenadine القديم كان بيطوّل الـ QT.",
+      "trap_ar": "اختيار loratadine أو cetirizine بالخلط مع مضادات الحساسية القديمة اللي اتسحبت.",
       "source": "CredibleMeds; clarithromycin monograph · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ketoconazole both strongly inhibits CYP3A4 (sharply raising clarithromycin levels) AND independently prolongs QT — creating a potent double-hit torsades de pointes risk.",
+      "rule_en": "Avoid strong CYP3A4 inhibitors (ketoconazole/itraconazole/ritonavir) combined with QT-prolonging macrolides (clarithromycin).",
+      "rule_ar": "تجنّب جمع ketoconazole مع clarithromycin عشان خطر إطالة QT المضاعف.",
+      "trap_en": "Picking cetirizine or loratadine (non-sedating H1 blockers — minimal QT risk at usual doses, unlike legacy terfenadine/astemizole!)."
     },
     {
       "id": "RQ-CVS-217",
@@ -9475,17 +9627,21 @@
         "E": "Hyperkalemia"
       },
       "ans": "A",
-      "why_ar": "amiodarone: ترسيبات في القرنية (تقريباً عند كل المرضى)، تليف رئة، غدة درقية (hypo/hyper)، كبد، لون جلد أزرق رمادي، حساسية شمس. المتابعة: TSH، LFT، أشعة صدر، عيون.",
+      "why_ar": "الترسبات المجهرية بالقرنية بتظهر عند معظم مرضى amiodarone على المدى الطويل، مع احتمالية سمية الرئة والغدة الدرقية والكبد وتلوّن الجلد بالأزرق الرمادي وحساسية الشمس.",
       "wrong": {
-        "B": "غلط: تضخم اللثة مع phenytoin وCCBs وcyclosporine.",
-        "C": "غلط: الكدمات مش عرض مميز (إلا لو مع warfarin بسبب التفاعل).",
-        "D": "غلط: مش عرض معروف لـ amiodarone.",
-        "E": "غلط: amiodarone مش معروف إنه بيرفع البوتاسيوم."
+        "B": "Gingival hyperplasia is classic for CCBs, phenytoin, and cyclosporine.\nأثر CCB وphenytoin.",
+        "C": "Easy bruising is not a hallmark amiodarone toxicity.\nمش من آثاره المميزة.",
+        "D": "Hypoglycemia is not a hallmark amiodarone toxicity.\nمش من آثاره المميزة.",
+        "E": "Hyperkalemia is not a hallmark amiodarone toxicity.\nمش من آثاره المميزة."
       },
-      "trap_ar": "اختيار عرض عام بدل العرض المميز.",
+      "trap_ar": "اختيار تضخم اللثة أو هبوط السكر.",
       "source": "Amiodarone product monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Corneal microdeposits develop in nearly all long-term amiodarone patients (along with thyroid, pulmonary, hepatic, and blue-grey skin/photosensitivity toxicities).",
+      "rule_en": "Long-term amiodarone toxicities: corneal microdeposits (nearly universal, rarely impair vision — optic neuropathy is rare/serious!), thyroid (hypo/hyper), pulmonary fibrosis (most fatal), liver, blue-grey skin/photosensitivity.",
+      "rule_ar": "آثار amiodarone المزمنة: ترسبات القرنية، الغدة الدرقية، تليف الرئة (الأخطر)، الكبد، وحساسية الشمس ولون الجلد الأزرق الرمادي.",
+      "trap_en": "Confusing gingival hyperplasia (CCB/phenytoin) with amiodarone."
     },
     {
       "id": "RQ-CVS-312",
@@ -9499,17 +9655,21 @@
         "E": "Atrial depolarization and repolarization"
       },
       "ans": "D",
-      "why_ar": "الـ QT من بداية الـ Q لآخر الـ T = depolarization + repolarization للبطينين. إطالته (QTc أكتر من 470 ستات / 450 رجالة تقريباً) بتزوّد خطر torsades de pointes. الـ PR = التوصيل من الأذين للبطين.",
+      "why_ar": "فترة QT على رسم القلب (من بداية Q لنهاية T) بتعبّر عن إزالة وإعادة استقطاب البطينين (depolarization وrepolarization). لو طالت بيزيد خطر torsades de pointes.",
       "wrong": {
-        "A": "depolarization البطين لوحده = الـ QRS complex.",
-        "B": "الـ QT بيشمل repolarization البطين، مش depolarization بس.",
-        "C": "التوصيل في الـ AV node بيظهر في الـ PR interval.",
-        "E": "نشاط الأذين بيظهر في الـ P wave، مش الـ QT."
+        "A": "Ventricular depolarization ONLY is the QRS complex.\nده بيمثل مركب QRS فقط.",
+        "B": "Atrial depolarization is the P wave, not QT.\nده مش تعريف QT.",
+        "C": "AV nodal conduction time is measured by the PR interval.\nده بيمثل فترة PR.",
+        "E": "QT reflects ventricular — not atrial — activity.\nQT للبطينين مش الأذينين."
       },
-      "trap_ar": "QRS = depolarization بس؛ QT = depolarization + repolarization.",
+      "trap_ar": "اختيار depolarization فقط (ده QRS مش QT!).",
       "source": "ECG basics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The QT interval (from the start of Q to the end of T) represents ventricular depolarization AND repolarization. Prolonged QTc (> ~450 ms men, > ~470 ms women) increases torsades de pointes risk.",
+      "rule_en": "ECG interval basics: P wave = atrial depolarization. PR interval = AV nodal conduction. QRS = ventricular depolarization. QT = ventricular depolarization plus repolarization.",
+      "rule_ar": "أساسيات رسم القلب: P للأذين، PR لتوصيل AV node، QRS لإزالة استقطاب البطين، وQT لإزالة وإعادة استقطاب البطينين معًا.",
+      "trap_en": "Choosing depolarization only (that is QRS, not QT!)."
     },
     {
       "id": "RQ-CVS-313",
@@ -9523,17 +9683,21 @@
         "E": "First-degree AV block"
       },
       "ans": "A",
-      "why_ar": "الـ VT ممكن تتحول لـ ventricular fibrillation وتوقف القلب، فهي الأخطر فوراً. الـ AF خطرها الأكبر السكتة على المدى البعيد.",
+      "why_ar": "تسارع البطينين (VT) هو الأخطر والأكثر تهديدًا للحياة فورًا لأنه ممكن يتحول بسرعة إلى رجفان بطيني (VF) وتوقف مفاجئ للقلب.",
       "wrong": {
-        "B": "الـ AF خطرها الأساسي السكتة على المدى الطويل، مش موت فوري عادة.",
-        "C": "الـ sinus tachycardia استجابة طبيعية لسبب (حرارة، ألم، جفاف).",
-        "D": "الـ SVT مزعجة بس نادراً ما تكون مهددة للحياة.",
-        "E": "الـ first-degree AV block غالباً حميد ومش بيحتاج علاج."
+        "B": "AF causes long-term stroke risk rather than instant cardiac arrest.\nخطرها السكتة على المدى الطويل مش التوقف الفوري.",
+        "C": "Sinus tachycardia usually reflects an underlying trigger (fever, pain, dehydration).\nمش توقف قلب فوري.",
+        "D": "SVT is typically less immediately fatal than VT (rarely degenerates into VF).\nأقل خطورة فورية من VT.",
+        "E": "First-degree AV block is usually benign and asymptomatic.\nغالبًا حميد وبدون أعراض."
       },
-      "trap_ar": "AF مشهورة؛ الأخطر فوراً = VT/VF.",
+      "trap_ar": "اختيار الرجفان الأذيني لأنه أشهر في الأسئلة.",
       "source": "Arrhythmias · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ventricular tachycardia (VT) is the MOST immediately life-threatening arrhythmia listed because it can rapidly cause hemodynamic collapse or degenerate into ventricular fibrillation (VF) and sudden cardiac death.",
+      "rule_en": "Arrhythmia immediacy: ventricular arrhythmias (VT/VF/TdP) threaten instant cardiac arrest; AF mainly threatens long-term stroke/rapid rate; first-degree AV block is usually benign.",
+      "rule_ar": "الاضطرابات البطينية (VT وVF) بتهدد بتوقف القلب فورًا، بينما AF خطرها الأساسي السكتة، و1st-degree AV block غالبًا حميد.",
+      "trap_en": "Picking atrial fibrillation because AF is more commonly tested."
     },
     {
       "id": "QB-CVS-03-Q15",
