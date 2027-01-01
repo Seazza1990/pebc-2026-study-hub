@@ -6496,17 +6496,21 @@
         "E": "Stop warfarin 5 days"
       },
       "ans": "C",
-      "why_ar": "إجراء نزيف قليل → نكمل.",
+      "why_ar": "خلع الأسنان البسيط إجراء خطر نزيفه قليل جدًا. عشان كده بنكمل warfarin من غير إيقاف، مع التأكد إن INR جوه المدى المناسب واستخدام وسائل وقف نزيف موضعية زي مضمضة tranexamic acid.",
       "wrong": {
-        "A": "هيعرّض المريض لجلطة؛ الخلع البسيط بيتعمل مع استمرار الوارفارين.",
-        "B": "الـ bridging بيزود النزيف ومش مطلوب في إجراء low-bleeding-risk.",
-        "D": "مش بديل للحماية من الجلطة.",
-        "E": "خلع بسيط نزيفه قليل؛ وقف warfarin يرفع خطر الجلطة بدون داعي."
+        "A": "Vitamin K is unnecessary and dangerous before a simple dental extraction.\nفيتامين K غير مطلوب ويعرض المريض لتجلط.",
+        "B": "LMWH bridging is unnecessary when warfarin can simply be continued.\nمش محتاجين bridging بـ LMWH.",
+        "D": "Switching to ASA increases thrombotic risk without reducing minor dental bleeding.\nالتبديل لـ ASA يزود خطر الجلطة.",
+        "E": "Stopping warfarin for 5 days is reserved for high-bleeding-risk surgeries.\nإيقاف 5 أيام للعمليات عالية النزيف فقط."
       },
-      "trap_ar": "الإيقاف.",
+      "trap_ar": "إيقاف warfarin لمدة 5 أيام أو إعطاء فيتامين K قبل خلع أسنان بسيط، وده يعرّض المريض لجلطة بدون داعي.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Simple dental extraction is a minimal-bleeding-risk procedure. Continue warfarin without interruption (confirm INR is within range beforehand) and use local hemostatic measures such as tranexamic acid mouthwash.",
+      "rule_en": "Peri-procedural warfarin rule (Thrombosis Canada): (1) Low/minimal-bleeding procedures (simple dental, cataract, diagnostic endoscopy) continue warfarin. (2) High-bleeding procedures (polypectomy, major surgery) hold warfarin 5 days beforehand.",
+      "rule_ar": "قاعدة العمليات مع warfarin (Thrombosis Canada): (1) إجراءات النزيف القليل (خلع أسنان بسيط، مياه بيضاء، منظار تشخيصي) بنكمّل warfarin. (2) إجراءات النزيف العالي بنوقفه 5 أيام قبلها.",
+      "trap_en": "Stopping warfarin for 5 days or giving vitamin K before a minor dental extraction, which creates avoidable stroke/clot risk."
     },
     {
       "id": "RQ-CVS-012",
@@ -6520,17 +6524,21 @@
         "E": "Never"
       },
       "ans": "A",
-      "why_ar": "overlap ≥5 أيام مع INR ≥2 لمدة 24 ساعة.",
+      "why_ar": "لما نعالج DVT بـ LMWH مع warfarin، بنوقف LMWH فقط بعد مرور 5 أيام تداخل على الأقل وكمان بعد ما INR يفضل 2.0 أو أعلى لمدة 24 ساعة (قراءتين متتاليتين).",
       "wrong": {
-        "B": "أقل من 5 أيام وwarfarin لسه ماوصلش لتأثيره الكامل.",
-        "C": "المعيار ≥5 أيام مع INR≥2 لـ24 ساعة.",
-        "D": "لازم كمان 5 أيام على الأقل وINR ≥2 لمدة 24 ساعة.",
-        "E": "بنوقفه لما الوارفارين يوصل للهدف."
+        "B": "3 days is too short even if INR rises early (factor II is not yet depleted).\n3 أيام غير كافية لحماية كاملة.",
+        "C": "10 days regardless ignores INR targets and prolongs injections unnecessarily.\n10 أيام عشوائيًا مش معيار.",
+        "D": "The very first INR of 2.0 reflects short-lived factor VII depletion, not full anticoagulation.\nأول قراءة 2.0 لا تكفي لوحدها.",
+        "E": "LMWH is discontinued once both criteria are met.\nLMWH بيتوقف لما الشرطين يتحققوا."
       },
-      "trap_ar": "أول INR علاجي.",
+      "trap_ar": "إيقاف LMWH أول ما INR يوصل 2.0؛ الارتفاع المبكر ده بسبب هبوط عامل VII فقط، لكن الحماية الكاملة بتحتاج 5 أيام.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When bridging DVT with LMWH plus warfarin, stop LMWH ONLY after at least 5 full days of overlap AND after INR has remained ≥ 2.0 for at least 24 hours (two consecutive readings).",
+      "rule_en": "Warfarin bridging stop criteria require BOTH conditions: (1) Minimum 5 days of parenteral overlap (UFH/LMWH/fondaparinux). (2) INR ≥ 2.0 for at least 24 hours (because factor II takes ~5 days to fall).",
+      "rule_ar": "شروط إيقاف LMWH مع warfarin لازم الشرطين مع بعض: (1) مرور 5 أيام تداخل على الأقل. (2) ثبات INR عند 2.0 أو أعلى لمدة 24 ساعة.",
+      "trap_en": "Stopping LMWH on the very first day INR hits 2.0 — early INR rises reflect only factor VII drop, NOT full antithrombotic protection."
     },
     {
       "id": "RQ-CVS-013",
@@ -6544,17 +6552,21 @@
         "E": "1 month"
       },
       "ans": "D",
-      "why_ar": "3 شهور؛ unprovoked = غالبًا extended.",
+      "why_ar": "الجلطة الوريدية المُسبَّبة بعامل مؤقت كبير (زي عملية أو عدم حركة) بتحتاج علاج مضاد تجلط لمدة 3 شهور على الأقل.",
       "wrong": {
-        "A": "قليل جدًا؛ الحد الأدنى 3 شهور.",
-        "B": "المدى الطويل للـ unprovoked أو الخطر المستمر، مش provoked.",
-        "C": "قليل جدًا؛ ده مدة الـ lead-in بس.",
-        "E": "قليل؛ الحد الأدنى 3 شهور."
+        "A": "2 weeks is far too short and risks fatal PE/recurrence.\nأسبوعين قليل جدًا.",
+        "B": "Lifelong therapy is NOT routine for provoked DVT with a resolved transient factor.\nمدى الحياة مش للجلطة المؤقتة.",
+        "C": "5 days is only the initial parenteral bridging phase.\n5 أيام مرحلة البداية فقط.",
+        "E": "1 month is inadequate for acute DVT treatment.\nشهر واحد غير كافٍ."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "اختيار شهر واحد (قصير جدًا) أو مدى الحياة للكل.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A provoked DVT (caused by a major transient risk factor such as surgery or immobilization) requires at least 3 months of therapeutic anticoagulation.",
+      "rule_en": "VTE treatment duration (Thrombosis Canada): (1) Provoked by a major transient factor (surgery, fracture, cast): treat for 3 months, then stop. (2) Unprovoked VTE: minimum 3 months, then consider extended/indefinite therapy if bleeding risk is low. (3) Active cancer: treat while cancer remains active.",
+      "rule_ar": "مدة علاج الجلطة الوريدية: (1) بسبب مؤقت كبير: 3 شهور ثم نوقف. (2) بدون سبب واضح: 3 شهور على الأقل ونفكر في مدّ العلاج لو خطر النزيف قليل. (3) مع سرطان نشط: نكمل طالما السرطان نشط.",
+      "trap_en": "Picking 1 month (too short!) or lifelong always (for unprovoked/recurrent, not provoked)."
     },
     {
       "id": "RQ-CVS-014",
@@ -6568,17 +6580,21 @@
         "E": "LMWH for 5 days overlapping"
       },
       "ans": "D",
-      "why_ar": "warfarin لازم ≥3 شهور مع INR.",
+      "why_ar": "روشتة خروج من المستشفى لـ warfarin لمدة 5 أيام فقط بدون تكرار (refills) خطأ كبير، لأن علاج DVT بيحتاج 3 شهور على الأقل مع متابعة INR.",
       "wrong": {
-        "A": "مناسب ومفيش مشكلة فيه.",
-        "B": "مناسب ومفيش مشكلة فيه.",
-        "C": "مقبول لتخفيف الأعراض؛ مش غلط.",
-        "E": "مناسب ومفيش مشكلة فيه."
+        "A": "Acetaminophen PRN is the preferred safe analgesic during anticoagulation (avoid NSAIDs).\nacetaminophen مسكن آمن مع مضادات التجلط.",
+        "B": "Follow-up INR in 3 days is appropriate and essential.\nمتابعة INR بعد 3 أيام صح ومطلوبة.",
+        "C": "Compression stockings may be used for symptomatic post-thrombotic swelling.\nالشراب الضاغط مناسب للأعراض.",
+        "E": "5 days of overlapping LMWH is the correct minimum bridging duration.\nتداخل LMWH لمدة 5 أيام صح ومطلوب."
       },
-      "trap_ar": "تشك في LMWH.",
+      "trap_ar": "الخلط بين LMWH (فعلاً 5 أيام!) وwarfarin (لازم 3 شهور على الأقل!).",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A discharge prescription for warfarin lasting only 5 days with NO refills is a major error — DVT requires at least 3 months of therapeutic anticoagulation with ongoing INR monitoring.",
+      "rule_en": "Discharge safety check for new VTE: confirm (1) ≥ 3 months total duration plan, (2) parenteral overlap (≥ 5 d and INR ≥ 2 × 24 h) if starting warfarin, and (3) scheduled follow-up INR within days.",
+      "rule_ar": "فحص روشتة خروج جلطة الساق: تأكد من (1) خطة 3 شهور على الأقل، (2) تداخل LMWH في أول 5 أيام مع warfarin، و(3) موعد تحليل INR قريب.",
+      "trap_en": "Questioning the 5-day LMWH overlap (which IS correct!) instead of the 5-day warfarin supply (which should be ≥ 3 months!)."
     },
     {
       "id": "RQ-CVS-015",
@@ -6592,17 +6608,21 @@
         "E": "ACS"
       },
       "ans": "B",
-      "why_ar": "10 mg = prophylaxis. AF = 20 mg (15 لو CrCl 15–49). علاج = 15 BID ×21 يوم ثم 20.",
+      "why_ar": "دواء rivaroxaban بجرعة 10 mg مرة يوميًا مخصص للوقاية من الجلطات بعد عمليات تغيير المفصل (الركبة أو الحوض)، أو للوقاية الممتدة بعد 6 شهور علاج، ومش للرجفان الأذيني ولا لعلاج الجلطة الحادة.",
       "wrong": {
-        "A": "جرعة AF هي 20 mg (15 لو CrCl 15–49).",
-        "C": "العلاج 15 mg مرتين 21 يوم ثم 20 mg.",
-        "D": "الـ DOACs ممنوعة مع الصمامات الميكانيكية.",
-        "E": "2.5 BID مع ASA (CAD)."
+        "A": "AF stroke prevention requires 20 mg daily with food (or 15 mg if CrCl 15 to 49 mL/min).\nالرجفان الأذيني يحتاج 20 أو 15 mg مع الأكل.",
+        "C": "Acute DVT requires 15 mg BID × 21 days, then 20 mg daily with food.\nالجلطة الحادة تحتاج 15 mg مرتين 21 يوم ثم 20.",
+        "D": "DOACs are contraindicated in mechanical heart valves.\nDOACs ممنوعة مع الصمام الميكانيكي.",
+        "E": "Stable CAD/PAD vascular protection uses 2.5 mg BID with ASA (not 10 mg daily).\nالوقاية في الشرايين بجرعة 2.5 mg مرتين."
       },
-      "trap_ar": "AF.",
+      "trap_ar": "الخلط بين جرعة الوقاية 10 mg وجرعات AF والجلطة الحادة.",
       "source": "Rivaroxaban monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Rivaroxaban 10 mg once daily is used for VTE prophylaxis after hip or knee replacement (and for extended VTE secondary prevention after ≥ 6 months of treatment) — it is NOT for AF stroke prevention or acute DVT treatment.",
+      "rule_en": "Know rivaroxaban doses by indication: (1) 10 mg daily: ortho VTE prophylaxis or extended VTE prevention (with or without food). (2) 20 mg daily (15 mg if CrCl 15–49): AF stroke prevention (WITH food). (3) Acute DVT/PE: 15 mg BID × 21 d, then 20 mg daily (WITH food). (4) 2.5 mg BID + ASA: CAD/PAD COMPASS.",
+      "rule_ar": "جرعات rivaroxaban: (1) 10 mg يوميًا للوقاية بعد المفاصل أو الوقاية الممتدة. (2) 20 mg (أو 15 لو CrCl 15 إلى 49) للرجفان الأذيني مع الأكل. (3) 15 mg مرتين 21 يوم ثم 20 mg يوميًا للجلطة الحادة مع الأكل.",
+      "trap_en": "Confusing 10 mg prophylaxis with 20 mg AF or 15 mg BID acute DVT."
     },
     {
       "id": "RQ-CVS-017",
@@ -6616,17 +6636,21 @@
         "E": "Atorvastatin"
       },
       "ans": "A",
-      "why_ar": "SERMs/estrogen = VTE.",
+      "why_ar": "دواء tamoxifen (من مجموعة SERMs) بيزوّد تصنيع عوامل التجلط في الكبد عشان كده بيرفع خطر جلطات الأوردة العميقة والرئة (DVT وPE).",
       "wrong": {
-        "B": "مش بيزود الجلطات.",
-        "C": "مش بيزود الجلطات.",
-        "D": "مش بيزود الجلطات.",
-        "E": "ممكن يقلل الخطر."
+        "B": "Amlodipine does not increase VTE risk.\nمش بيزوّد خطر الجلطات.",
+        "C": "Metformin does not increase VTE risk.\nمش بيزوّد خطر الجلطات.",
+        "D": "Ramipril does not increase VTE risk.\nمش بيزوّد خطر الجلطات.",
+        "E": "Atorvastatin does not increase VTE risk (mildly protective in some studies).\nمش بيزوّد خطر الجلطات."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "ظن إن tamoxifen مضاد للاستروجين تمامًا فمش بيعمل جلطات (هو محفز جزئي في الكبد والرحم).",
       "source": "Tamoxifen",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Tamoxifen (a SERM with estrogenic agonist effects in liver clotting factor synthesis) significantly increases the risk of venous thromboembolism (DVT/PE).",
+      "rule_en": "Drugs that increase VTE risk: tamoxifen, raloxifene, combined oral contraceptives/oral estrogen, testosterone/anabolic steroids, erythropoiesis-stimulating agents, thalidomide/lenalidomide.",
+      "rule_ar": "أدوية بترفع خطر الجلطات الوريدية: tamoxifen وraloxifene وحبوب منع الحمل بالاستروجين والتستوستيرون وepoetin وlenalidomide.",
+      "trap_en": "Overlooking tamoxifen's partial estrogen-agonist clotting risk because it blocks estrogen in breast tissue."
     },
     {
       "id": "RQ-CVS-024",
@@ -6640,17 +6664,21 @@
         "E": "Hold 5 days before (last dose day −6); bridging only if very high thrombotic risk"
       },
       "ans": "E",
-      "why_ar": "Thrombosis Canada.",
+      "why_ar": "منظار القولون مع استئصال زوائد (polypectomy) إجراء خطر نزيفه عالٍ. حسب Thrombosis Canada نوقف warfarin قبلها بـ 5 أيام (آخر جرعة يوم سالب 6)، وLMWH bridging بيكون فقط للحالات عالية جدًا في خطر الجلطة.",
       "wrong": {
-        "A": "زيادة.",
-        "B": "warfarin مفعوله طويل؛ يوم مش كفاية.",
-        "C": "إزالة اللحمية إجراء عالي النزيف؛ لازم يوقف 5 أيام.",
-        "D": "ASA مش بديل وكمان بيزود النزيف."
+        "A": "Holding 10 days creates excessive clot risk without added hemostatic benefit.\n10 أيام كتير جدًا وخطر جلطة.",
+        "B": "1 day does not allow INR to normalize before polypectomy.\nيوم واحد غير كافٍ لنزول INR.",
+        "C": "Continuing warfarin through polypectomy carries high GI bleeding risk.\nخطر نزيف عالٍ مع استئصال الزوائد.",
+        "D": "ASA does not replace warfarin and increases bleeding without protecting against AF/VTE clots.\nASA مش بديل وبيزود النزيف."
       },
-      "trap_ar": "bridging لكل الناس.",
+      "trap_ar": "عمل bridging بـ LMWH لكل المرضى تلقائيًا، مع إنه بيزود النزيف في أغلب مرضى AF.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Colonoscopy with polypectomy is a HIGH-bleeding-risk procedure. Per Thrombosis Canada, hold warfarin for 5 days before the procedure (last dose on day −6), and reserve LMWH bridging ONLY for very high thrombotic-risk patients (e.g., mechanical mitral valve, recent VTE/stroke < 3 mo).",
+      "rule_en": "Standard high-bleed warfarin hold = 5 days (last dose day −6; check INR before procedure). Resume warfarin evening of procedure or next day if hemostasis is achieved.",
+      "rule_ar": "مع عمليات النزيف العالي: وقف warfarin لمدة 5 أيام قبل الإجراء، وارجعه مساء يوم الإجراء أو تاني يوم لو النزيف متوقف.",
+      "trap_en": "Bridging everyone automatically (BRIDGE trial proved bridging increases bleeding without preventing clots in most AF patients!)."
     },
     {
       "id": "RQ-CVS-026",
@@ -6664,17 +6692,21 @@
         "E": "Apixaban"
       },
       "ans": "D",
-      "why_ar": "DOACs ممنوعة.",
+      "why_ar": "دواء warfarin هو مضاد التجلط الفموي الوحيد الآمن والمعتمد لمرضى الصمامات القلبية الميكانيكية. كل الـ DOACs ممنوعة تمامًا لأنها بتزود جلطات الصمام والنزيف.",
       "wrong": {
-        "A": "الـ DOACs ممنوعة مع الصمامات الميكانيكية.",
-        "B": "RE-ALIGN: جلطات ونزيف أكتر؛ ممنوع مع الصمامات الميكانيكية.",
-        "C": "ASA لوحده مش كفاية لمنع جلطات الصمام الميكانيكي.",
-        "E": "الـ DOACs ممنوعة مع الصمامات الميكانيكية."
+        "A": "Rivaroxaban is contraindicated in mechanical valves.\nممنوع في الصمام الميكانيكي.",
+        "B": "Dabigatran caused excess valve thrombosis and bleeding in RE-ALIGN.\nممنوع في الصمام الميكانيكي.",
+        "C": "ASA alone provides completely inadequate valve thromboprophylaxis.\nغير كافٍ إطلاقًا.",
+        "E": "Apixaban is contraindicated in mechanical valves.\nممنوع في الصمام الميكانيكي."
       },
-      "trap_ar": "DOAC.",
+      "trap_ar": "اختيار DOAC تلقائيًا بالتعود عليه في الرجفان الأذيني غير الصمامي.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Warfarin is the ONLY oral anticoagulant approved and safe for patients with mechanical heart valves. DOACs (dabigatran, rivaroxaban, apixaban) are strictly contraindicated due to increased valve thrombosis and bleeding (RE-ALIGN trial).",
+      "rule_en": "Mechanical heart valves (and moderate-to-severe mitral stenosis) require WARFARIN only. Never substitute a DOAC or ASA alone.",
+      "rule_ar": "الصمامات الميكانيكية وضيق الصمام الميترالي المتوسط أو الشديد ليها warfarin فقط وممنوع DOAC.",
+      "trap_en": "Selecting a DOAC because DOACs are preferred in non-valvular AF."
     },
     {
       "id": "RQ-CVS-029",
@@ -6688,17 +6720,21 @@
         "E": "Continue"
       },
       "ans": "C",
-      "why_ar": "INR <9 بدون نزيف → hold.",
+      "why_ar": "مع INR عند 5.4 وبدون نزيف، توصية Thrombosis Canada هي إيقاف جرعة أو جرعتين من warfarin واستكماله بجرعة أسبوعية أقل مع إعادة تحليل INR بعد أيام. فيتامين K مش مطلوب روتينيًا طالما INR تحت 10 ومفيش نزيف.",
       "wrong": {
-        "A": "المريض محتاجه؛ نعدّل الجرعة.",
-        "B": "PCC للنزيف الخطير بس؛ هنا مفيش نزيف.",
-        "D": "مش لازم من غير نزيف؛ IV للنزيف الكبير.",
-        "E": "INR 5.4 عالي = خطر نزيف؛ لازم نوقف جرعة ونقلل."
+        "A": "Permanent cessation leaves the patient exposed to thromboembolism.\nالإيقاف الدائم خطر جلطة.",
+        "B": "PCC is strictly for major/life-threatening bleeding, not INR 5.4 with no bleeding.\nPCC للنزيف الخطير فقط.",
+        "D": "IV vitamin K is reserved for serious bleeding.\nفيتامين K الوريدي للنزيف الشديد.",
+        "E": "Continuing unchanged risks rising INR and bleeding.\nالاستمرار بنفس الجرعة خطير."
       },
-      "trap_ar": "vitamin K.",
+      "trap_ar": "إعطاء فيتامين K وريدي أو PCC مع INR 5.4 وبدون أي نزيف.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "With INR 5.4 and NO bleeding, Thrombosis Canada recommends holding 1 to 2 doses of warfarin, lowering the maintenance weekly dose, and rechecking INR in a few days. Vitamin K is NOT routinely needed for INR < 10 without bleeding.",
+      "rule_en": "Warfarin high-INR management (NO bleeding): (1) INR 4.5 to 10: hold 1–2 doses, reduce weekly dose, recheck INR (no routine vitamin K). (2) INR > 10: hold warfarin AND give low-dose oral vitamin K (e.g., 1 to 2.5 mg). (3) Life-threatening bleeding (any INR): give 4-factor PCC plus IV vitamin K.",
+      "rule_ar": "إدارة INR العالي بدون نزيف: (1) بين 4.5 و10: أوقف جرعة أو اتنين وقلّل الجرعة الأسبوعية وعيد التحليل. (2) فوق 10: أوقف وادي فيتامين K بالفم بجرعة صغيرة. (3) نزيف مهدد للحياة: PCC مع فيتامين K وريدي.",
+      "trap_en": "Giving IV vitamin K or PCC for an asymptomatic INR of 5.4."
     },
     {
       "id": "RQ-CVS-037",
@@ -6712,17 +6748,21 @@
         "E": "Start ASA"
       },
       "ans": "B",
-      "why_ar": "Thrombosis Canada/Choosing Wisely.",
+      "why_ar": "حسب Thrombosis Canada وChoosing Wisely Canada، لا يُنصح بعمل تحاليل تجلط وراثي روتينيًا للأقارب بدون أعراض أو جلطات لأن النتيجة نادرًا ما بتغيّر خطة العلاج.",
       "wrong": {
-        "A": "الفحص نفسه مش موصى به.",
-        "C": "فحص الأقارب بدون أعراض مش موصى به.",
-        "D": "مفيش جلطة ولا دلالة.",
-        "E": "مفيش indication."
+        "A": "Testing protein C alone in an asymptomatic relative is inappropriate.\nغير مناسب لشخص بدون أعراض.",
+        "C": "Blanket testing of asymptomatic relatives is discouraged by Choosing Wisely.\nمرفوض في Choosing Wisely.",
+        "D": "Warfarin is never started for family history alone without VTE/indication.\nممنوع بدون دلالة علاجية.",
+        "E": "ASA is not indicated for primary VTE prevention based on family history.\nمش موصى به للوقاية الأولية."
       },
-      "trap_ar": "الاختبار.",
+      "trap_ar": "طلب تحليل بروتين C أو إعطاء أدوية سيولة لشخص سليم لمجرد إن أخته جتلها جلطة.",
       "source": "Choosing Wisely",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Thrombosis Canada and Choosing Wisely Canada, routine thrombophilia testing of asymptomatic relatives is NOT recommended because results rarely change management and may cause harm/anxiety.",
+      "rule_en": "Choosing Wisely VTE rule: do NOT test asymptomatic relatives routinely for inherited thrombophilia, and do NOT anticoagulate based solely on family history.",
+      "rule_ar": "لا تعمل تحاليل تجلط وراثي للأقارب الأصحاء روتينيًا، ولا تصرف مضاد تجلط بناءً على تاريخ عائلي فقط.",
+      "trap_en": "Ordering partial protein C testing or starting prophylactic ASA/warfarin in a healthy relative."
     },
     {
       "id": "RQ-CVS-038",
@@ -6736,17 +6776,21 @@
         "E": "Dalteparin"
       },
       "ans": "A",
-      "why_ar": "HIT → لا heparins (ولا LMWH).",
+      "why_ar": "أي مريض عنده تاريخ HIT ممنوع تمامًا ياخد أي نوع هيبارين (لا UFH ولا LMWH زي enoxaparin وdalteparin ولا حتى flushes). لازم مضاد تجلط غير هيباريني زي fondaparinux أو argatroban أو DOAC.",
       "wrong": {
-        "B": "كل الـ heparins (UFH وLMWH وحتى الـ flushes) ممنوعة نهائيًا بعد HIT بسبب الأجسام المضادة.",
-        "C": "كل الـ heparins (UFH وLMWH وحتى الـ flushes) ممنوعة نهائيًا بعد HIT بسبب الأجسام المضادة.",
-        "D": "كل الـ heparins (UFH وLMWH وحتى الـ flushes) ممنوعة نهائيًا بعد HIT بسبب الأجسام المضادة.",
-        "E": "كل الـ heparins (UFH وLMWH وحتى الـ flushes) ممنوعة نهائيًا بعد HIT بسبب الأجسام المضادة."
+        "B": "Enoxaparin cross-reacts with HIT antibodies and is contraindicated.\nenoxaparin ممنوع مع HIT.",
+        "C": "Unfractionated heparin is strictly contraindicated in HIT.\nUFH ممنوع تمامًا.",
+        "D": "Even small heparin flushes can re-trigger catastrophic HIT thrombosis.\nحتى flushes الهيبارين ممنوعة.",
+        "E": "Dalteparin cross-reacts with HIT antibodies and is contraindicated.\ndalteparin ممنوع مع HIT."
       },
-      "trap_ar": "LMWH أأمن.",
+      "trap_ar": "اختيار enoxaparin أو dalteparin ظنًا إن LMWH آمن في HIT (غلط؛ بيتفاعل مع نفس الأجسام المضادة!).",
       "source": "Thrombosis Canada HIT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A history of heparin-induced thrombocytopenia (HIT) requires avoiding ALL heparins (UFH, LMWH such as enoxaparin/dalteparin, and even heparin flushes). Use a non-heparin anticoagulant such as fondaparinux, argatroban, or a DOAC.",
+      "rule_en": "HIT lifelong safety rule: ban UFH, ALL LMWHs, and heparin line flushes. Safe non-heparin alternatives: argatroban, bivalirudin, fondaparinux, or DOACs.",
+      "rule_ar": "مع تاريخ HIT: ممنوع UFH وكل أنواع LMWH ومحاليل غسيل الكانيولا بالهيبارين. البدائل الآمنة: argatroban أو fondaparinux أو DOAC.",
+      "trap_en": "Picking enoxaparin or dalteparin assuming LMWH avoids HIT cross-reactivity (LMWH strongly cross-reacts!)."
     },
     {
       "id": "RQ-CVS-039",
@@ -6760,17 +6804,21 @@
         "E": "Day of procedure"
       },
       "ans": "A",
-      "why_ar": "DOAC high bleed = يومين.",
+      "why_ar": "مريض بياخد rivaroxaban وكليته طبيعية وعنده إجراء عالي النزيف (منظار مع استئصال زوائد): بنوقفه يومين كاملين قبل الإجراء (آخر جرعة يوم سالب 3) ومش بنحتاج bridging.",
       "wrong": {
-        "B": "إجراء عالي النزيف؛ لازم يوقف.",
-        "C": "ده نظام warfarin؛ الـ DOAC مفعوله قصير ومش محتاج bridging.",
-        "D": "زيادة.",
-        "E": "متأخر؛ لازم يوقف قبلها بيومين."
+        "B": "Continuing rivaroxaban through polypectomy carries unacceptable bleeding risk.\nخطر نزيف عالٍ مع استئصال الزوائد.",
+        "C": "5-day hold and bridging apply to warfarin, not short-acting DOACs.\nده يخص warfarin مش DOAC.",
+        "D": "7 days is far too long and creates avoidable stroke/VTE risk.\n7 أيام طويلة جدًا وتزود خطر الجلطة.",
+        "E": "Stopping only on the morning of procedure leaves substantial anticoagulant effect.\nغير كافٍ لإجراء عالي النزيف."
       },
-      "trap_ar": "bridging.",
+      "trap_ar": "تطبيق قاعدة الـ 5 أيام والـ bridging بتوع warfarin على DOAC.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a patient on rivaroxaban with normal kidney function undergoing a high-bleeding-risk procedure (colonoscopy with polypectomy), hold rivaroxaban for 2 full days before (last dose on day −3) — NO bridging needed.",
+      "rule_en": "Peri-procedural DOAC hold (normal renal function, PAUSE trial/Thrombosis Canada): (1) Low/moderate bleeding risk: hold 1 day before (last dose day −2). (2) High bleeding risk: hold 2 days before (last dose day −3). NO heparin bridging!",
+      "rule_ar": "إيقاف DOAC قبل العمليات (كلى طبيعية): (1) خطر نزيف منخفض/متوسط: يوم واحد قبلها. (2) خطر نزيف عالي: يومين كاملين قبلها. ومفيش bridging بالهيبارين!",
+      "trap_en": "Applying the 5-day warfarin hold (or bridging!) to a short-acting DOAC."
     },
     {
       "id": "RQ-CVS-053",
@@ -6784,17 +6832,21 @@
         "E": "Stop warfarin"
       },
       "ans": "A",
-      "why_ar": "INR <5 بسيط.",
+      "why_ar": "مع INR عند 4.2 (ارتفاع بسيط) وبدون نزيف، نوقف جرعة واحدة أو نقلّل الجرعة الأسبوعية 10 إلى 15% ونعيد التحليل — ومش محتاجين فيتامين K.",
       "wrong": {
-        "B": "للنزيف الخطير بس.",
-        "C": "العكس: الـ INR عالي.",
-        "D": "للنزيف الخطير بس.",
-        "E": "نعدّل الجرعة مش نوقف."
+        "B": "PCC is only for major/life-threatening bleeding.\nللنزيف الخطير فقط.",
+        "C": "Increasing the dose would raise INR and bleeding risk further.\nيزوّد خطر النزيف.",
+        "D": "IV vitamin K 10 mg causes prolonged warfarin resistance and is reserved for major bleeding.\nللنزيف الخطير فقط ويسبب مقاومة لـ warfarin.",
+        "E": "Permanent cessation risks thrombosis for a minor INR elevation.\nالإيقاف التام خطأ."
       },
-      "trap_ar": "vitamin K.",
+      "trap_ar": "المبالغة وإعطاء فيتامين K وريدي أو PCC مع INR 4.2 بدون نزيف.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a mild supratherapeutic INR of 4.2 without bleeding, hold 1 dose or reduce the weekly warfarin dose by 10 to 15% and recheck INR — vitamin K is NOT indicated.",
+      "rule_en": "Mild INR elevation (just above target to 4.5, no bleeding): lower weekly dose 10–15% (or skip 1 dose) and recheck INR in 1–2 weeks.",
+      "rule_ar": "ارتفاع INR بسيط (فوق الهدف حتى 4.5 بدون نزيف): قلل الجرعة الأسبوعية 10 إلى 15% أو فوت جرعة وعيد التحليل.",
+      "trap_en": "Overreacting to INR 4.2 by giving IV vitamin K or PCC."
     },
     {
       "id": "RQ-CVS-069",
@@ -6808,17 +6860,21 @@
         "E": "Warfarin alone from day 1"
       },
       "ans": "B",
-      "why_ar": "dabigatran/edoxaban محتاجين 5 أيام parenteral.",
+      "why_ar": "علاج DVT الحادة المعتمد: إما rivaroxaban أو apixaban من اليوم الأول مباشرة، أو LMWH علاجي 5 أيام على الأقل متداخل مع warfarin لحد ما INR يثبت 2.0 أو أعلى لمدة 24 ساعة.",
       "wrong": {
-        "A": "مدة قليلة جداً.",
-        "C": "مش علاج DVT.",
-        "D": "dabigatran محتاج 5 أيام parenteral الأول.",
-        "E": "لازم overlap مع LMWH."
+        "A": "2 days of LMWH is grossly insufficient for DVT treatment.\nيومين غير كافيين تمامًا.",
+        "C": "ASA is NOT an acute DVT treatment.\nASA مش علاج للجلطة الحادة.",
+        "D": "Dabigatran REQUIRES at least 5 days of parenteral anticoagulation before starting.\ndabigatran محتاج 5 أيام إبر الأول.",
+        "E": "Warfarin alone from day 1 risks transient hypercoagulability/extension and skin necrosis.\nwarfarin لوحده أول يوم خطر."
       },
-      "trap_ar": "dabigatran مباشرة.",
+      "trap_ar": "بدء dabigatran أو warfarin لوحدهم من أول يوم بدون إبر هيبارين.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Acceptable first-line acute DVT regimens are single-drug oral rivaroxaban or apixaban from day 1, OR therapeutic LMWH for at least 5 days overlapped with warfarin until INR ≥ 2.0 for 24 hours.",
+      "rule_en": "Acute VTE DOAC lead-in rule: (1) Single-drug start (NO parenteral lead-in): rivaroxaban and apixaban. (2) Require ≥ 5 days of parenteral lead-in FIRST: dabigatran and edoxaban (and warfarin!).",
+      "rule_ar": "قاعدة بداية علاج الجلطة الحادة: (1) يبدأ مباشرة بدون إبر: rivaroxaban وapixaban. (2) محتاج إبر LMWH لمدة 5 أيام الأول: dabigatran وedoxaban (وكمان warfarin).",
+      "trap_en": "Starting dabigatran or warfarin alone from day 1 without parenteral anticoagulation."
     },
     {
       "id": "RQ-CVS-070",
@@ -6832,17 +6888,21 @@
         "E": "5 mg BID"
       },
       "ans": "B",
-      "why_ar": "loading 3 أسابيع.",
+      "why_ar": "لعلاج جلطة الساق أو الرئة الحادة بـ rivaroxaban، الجرعة هي 15 mg مرتين يوميًا مع الأكل لمدة 21 يومًا، وبعدها 20 mg مرة يوميًا مع الأكل.",
       "wrong": {
-        "A": "ده جرعة الوقاية.",
-        "C": "لازم BID أول 21 يوم.",
-        "D": "جرعة غلط ونزيف.",
-        "E": "ده جرعة apixaban."
+        "A": "10 mg daily is for VTE prophylaxis, not acute DVT treatment.\nللوقاية مش لعلاج جلطة حادة.",
+        "C": "15 mg daily is renal-adjusted AF dosing, not acute DVT treatment.\nدي جرعة AF مع ضعف الكلى.",
+        "D": "20 mg BID exceeds the licensed loading regimen.\nجرعة أعلى من المسموح.",
+        "E": "5 mg BID is apixaban maintenance dosing, not rivaroxaban.\nدي جرعة apixaban مش rivaroxaban."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "اختيار 10 mg (وقاية) أو 15 mg مرة يوميًا (AF).",
       "source": "Rivaroxaban",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For acute DVT/PE treatment, rivaroxaban uses a 21-day higher-intensity loading phase of 15 mg twice daily with food, followed by 20 mg once daily with food.",
+      "rule_en": "Compare the two single-drug acute VTE loading schedules: (1) Rivaroxaban: 15 mg BID × 21 days, then 20 mg daily (with food). (2) Apixaban: 10 mg BID × 7 days, then 5 mg BID.",
+      "rule_ar": "قارن بين جرعات البداية: (1) rivaroxaban: 15 mg مرتين لمدة 21 يومًا ثم 20 mg يوميًا مع الأكل. (2) apixaban: 10 mg مرتين لمدة 7 أيام ثم 5 mg مرتين.",
+      "trap_en": "Picking 10 mg daily (prophylaxis) or 15 mg once daily (AF with low CrCl)."
     },
     {
       "id": "RQ-CVS-071",
@@ -6856,17 +6916,21 @@
         "E": "Age 40"
       },
       "ans": "D",
-      "why_ar": "surgery + immobility (والسمنة).",
+      "why_ar": "جراحة تغيير مفصل الحوض أو الركبة مع قلة الحركة بعدها هي أقوى عامل خطر لحدوث جلطة الساق DVT (ثلاثي فيرشو).",
       "wrong": {
-        "A": "مالوش علاقة بالـ DVT.",
-        "B": "مش العامل الأساسي.",
-        "C": "statins مش بتزود DVT (ممكن تقلل).",
-        "E": "مش العامل الأساسي."
+        "A": "Coffee is not a DVT risk factor.\nالقهوة مش عامل خطر لجلطة الساق.",
+        "B": "Hypertension is primarily an arterial CVD risk factor, not the main acute DVT driver.\nالضغط عامل خطر للشرايين مش الأوردة.",
+        "C": "Statins do not cause DVT (they may slightly lower VTE risk).\nالستاتين مش بيعمل DVT.",
+        "E": "Age 40 alone is not a major orthopedic DVT driver.\nالسن 40 لوحده مش السبب."
       },
-      "trap_ar": "HTN.",
+      "trap_ar": "اختيار الضغط (ده عامل للشرايين مش للجلطات الوريدية).",
       "source": "VTE",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Major orthopedic surgery (hip/knee replacement) and resulting immobility are the strongest acute DVT risk factors (venous stasis plus endothelial injury plus hypercoagulability — Virchow's triad).",
+      "rule_en": "Strongest VTE risk factors (venous): major orthopedic/abdominal surgery, immobilization, active cancer, prior VTE, pregnancy/estrogen, obesity.",
+      "rule_ar": "أقوى عوامل خطر الجلطات الوريدية: جراحات العظام الكبيرة، قلة الحركة، السرطان، الجلطات السابقة، الحمل/الاستروجين، والسمنة.",
+      "trap_en": "Picking hypertension (an arterial atherosclerosis risk factor, NOT a major acute VTE trigger)."
     },
     {
       "id": "RQ-CVS-075",
@@ -6880,17 +6944,21 @@
         "E": "Stop anticoagulation"
       },
       "ans": "D",
-      "why_ar": "3 شهور على الأقل.",
+      "why_ar": "مريض جلطة الرئة المستقر اللي هيخرج من المستشفى لازم يكمل 3 شهور على الأقل بمضاد تجلط علاجي — يتحوّل إلى DOAC بالفم أو يكمل تداخل LMWH مع warfarin لحد ثبات INR.",
       "wrong": {
-        "A": "مش علاج PE.",
-        "B": "مش علاج.",
-        "C": "لازم 3 شهور على الأقل.",
-        "E": "PE محتاج 3 شهور على الأقل."
+        "A": "ASA alone is grossly inadequate for acute PE treatment.\nغير كافٍ إطلاقًا.",
+        "B": "Compression stockings do not treat or prevent PE progression.\nمش علاج لجلطة الرئة.",
+        "C": "3 more days is far short of the required 3-month minimum.\n3 أيام غير كافية إطلاقًا.",
+        "E": "Stopping anticoagulation immediately risks fatal recurrent PE.\nخطر رجوع جلطة الرئة القاتلة."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "إيقاف العلاج بعد أيام أو الاكتفاء بـ ASA أو الشراب الضاغط.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A stable PE patient ready for discharge must complete at least 3 months of therapeutic anticoagulation — transition to an oral DOAC (rivaroxaban/apixaban) or overlap LMWH with warfarin until INR ≥ 2.0 for 24 hours.",
+      "rule_en": "Do not confuse discharge stabilization with cure: acute PE requires ≥ 3 months of full anticoagulation (DOAC preferred over warfarin when eligible).",
+      "rule_ar": "تحسن الأعراض في المستشفى مش نهاية العلاج؛ لازم إكمال 3 شهور على الأقل بمضاد تجلط.",
+      "trap_en": "Stopping after a few days of LMWH or stepping down to ASA/compression stockings."
     },
     {
       "id": "RQ-CVS-083",
@@ -6904,17 +6972,21 @@
         "E": "Stop warfarin and start rivaroxaban when INR is ≤2.5"
       },
       "ans": "E",
-      "why_ar": "حسب النشرة الكندية لـ Xarelto: وقف warfarin وابدأ rivaroxaban أول ما INR يبقى ≤2.5 (apixaban/dabigatran لما INR <2).",
+      "why_ar": "حسب نشرة Xarelto الكندية الرسمية: أوقف warfarin وابدأ rivaroxaban بمجرد ما INR يوصل إلى 2.5 أو أقل (هنا INR 2.4 فممكن التحويل مباشرة).",
       "wrong": {
-        "A": "فجوة طويلة = خطر جلطة.",
-        "B": "overlap مع DOAC بيزود النزيف؛ الـ overlap ده لما بنروح من DOAC لـ warfarin.",
-        "C": "LMWH lead-in لـ dabigatran/edoxaban في علاج VTE مش في التحويل.",
-        "D": "مستني كتير = فترة من غير حماية."
+        "A": "Waiting 7 days without checking INR creates unnecessary thrombotic risk.\nانتظار 7 أيام خطر جلطة.",
+        "B": "5-day overlap increases bleeding and is used when switching TO warfarin, not FROM warfarin.\nالتداخل 5 أيام يزود النزيف.",
+        "C": "LMWH bridging is not used when transitioning directly from warfarin to a DOAC.\nمش محتاجين LMWH هنا.",
+        "D": "Waiting until INR < 1.5 delays protection unnecessarily (rivaroxaban starts at ≤ 2.5).\nالحد الصحيح 2.5 مش 1.5."
       },
-      "trap_ar": "الناس بتختار <2 (رقم apixaban) أو overlap (اتجاه التحويل العكسي).",
+      "trap_ar": "انتظار INR أقل من 1.5 (يعرضه لجلطة) أو التداخل 5 أيام.",
       "source": "Xarelto Canadian PM; Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per the Health Canada Xarelto® product monograph, stop warfarin and start rivaroxaban as soon as INR falls to 2.5 or below (note: here INR is 2.4, so he may transition directly).",
+      "rule_en": "Warfarin-to-DOAC INR cutoffs (Canada PMs): (1) Rivaroxaban (AF) and edoxaban: start when INR ≤ 2.5 (note rivaroxaban VTE ≤ 3.0). (2) Apixaban and dabigatran: start when INR < 2.0.",
+      "rule_ar": "أرقام التحويل من warfarin إلى DOAC في كندا: (1) rivaroxaban وedoxaban لما INR 2.5 أو أقل. (2) apixaban وdabigatran لما INR أقل من 2.0.",
+      "trap_en": "Picking < 1.5 (creates unnecessary stroke-risk gap) or overlapping warfarin and rivaroxaban for 5 days."
     },
     {
       "id": "RQ-CVS-088",
@@ -6928,17 +7000,21 @@
         "E": "Pantoprazole IV"
       },
       "ans": "B",
-      "why_ar": "alteplase = time is brain؛ كل دقيقة بتفرق.",
+      "why_ar": "الوقت في السكتة الدماغية يعني خلايا مخ: دواء alteplase (أو tenecteplase) ليه نافذة زمنية ضيقة جدًا (4.5 ساعة) وكل دقيقة بتفرق — عشان كده يتجهز الأول قبل أي طلب تاني.",
       "wrong": {
-        "A": "مهم بس مش بنفس السرعة.",
-        "C": "مش عاجل؛ يستنى بعد الدوا اللي عامل له وقت (time-critical).",
-        "D": "مهم بس مش زي السكتة اللي كل دقيقة فيها مخ.",
-        "E": "مش عاجل؛ يستنى بعد الدوا اللي عامل له وقت (time-critical)."
+        "A": "Ceftriaxone for pneumonia is urgent but does not supersede a narrow stroke thrombolysis window.\nأقل إلحاحًا من جلطة المخ الحادة.",
+        "C": "Enoxaparin prophylaxis is non-emergent.\nوقاية روتينية مش طوارئ.",
+        "D": "Postoperative morphine should wait behind life-saving stroke lysis.\nتأتي بعد إنقاذ المخ.",
+        "E": "IV pantoprazole is not an immediate life/brain-saving emergency.\nمش طوارئ عاجلة زي alteplase."
       },
-      "trap_ar": "المضاد الحيوي.",
+      "trap_ar": "تحضير المضاد أو المسكن قبل مذيب جلطة المخ.",
       "source": "Stroke Best Practices",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Time is brain: IV alteplase (or tenecteplase) for acute ischemic stroke has a tight 4.5-hour window and every minute of delay costs millions of neurons — prepare it FIRST ahead of all other STAT orders.",
+      "rule_en": "Hospital STAT triage priority: (1) Life/brain-saving time-critical emergencies FIRST (acute stroke thrombolysis, anaphylaxis, cardiac arrest). (2) Routine prophylaxis, antibiotics, and pain meds come after.",
+      "rule_ar": "ترتيب الأولويات في المستشفى: الطوارئ المهددة للحياة أو المخ (زي مذيب جلطة المخ) تتجهز الأول قبل المضادات والمسكنات والوقاية.",
+      "trap_en": "Preparing antibiotics or postoperative morphine ahead of acute stroke thrombolysis."
     },
     {
       "id": "RQ-CVS-092",
@@ -6952,17 +7028,21 @@
         "E": "Rivaroxaban and apixaban"
       },
       "ans": "B",
-      "why_ar": "dabigatran/edoxaban = LMWH 5 أيام أول. rivaroxaban/apixaban = جرعة بداية أعلى ومن غير lead-in.",
+      "why_ar": "الدوائين اللي بيحتاجوا 5 أيام إبر هيبارين/LMWH الأول قبل ما يبدأوا في علاج الجلطة الحادة هما dabigatran وedoxaban. أما rivaroxaban وapixaban فيبدأوا مباشرة.",
       "wrong": {
-        "A": "dabigatran وedoxaban محتاجين.",
-        "C": "apixaban مش محتاج lead-in.",
-        "D": "riva/apixa مش محتاجين.",
-        "E": "دول بيبدأوا على طول."
+        "A": "Dabigatran and edoxaban both require parenteral lead-in.\nفيه نوعين محتاجين إبر.",
+        "C": "Apixaban starts directly from day 1 without lead-in.\napixaban مش محتاج إبر.",
+        "D": "Rivaroxaban and apixaban do NOT require lead-in.\nمش كل الـ DOACs محتاجة إبر.",
+        "E": "Rivaroxaban and apixaban are the two single-drug oral-start DOACs.\nدول اللي مش محتاجين إبر."
       },
-      "trap_ar": "العكس.",
+      "trap_ar": "افتراض إن كل الـ DOACs بتبدأ من غير إبر.",
       "source": "Thrombosis Canada VTE",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dabigatran and edoxaban both require at least 5 days of parenteral anticoagulation (LMWH or UFH) BEFORE starting oral therapy for acute DVT/PE. Rivaroxaban and apixaban do NOT.",
+      "rule_en": "Memory lock for acute VTE: (1) Need 5-day parenteral lead-in: Dabigatran, Edoxaban, Warfarin (DEW!). (2) Single-drug oral from day 1: Rivaroxaban, Apixaban (RA!).",
+      "rule_ar": "للحفظ السهل في علاج الجلطة الحادة: (1) محتاجين 5 أيام إبر الأول: dabigatran وedoxaban وwarfarin. (2) يبدأوا بالفم من اليوم الأول بدون إبر: rivaroxaban وapixaban.",
+      "trap_en": "Thinking ALL DOACs start without injections (or reversing the two pairs)."
     },
     {
       "id": "RQ-CVS-093",
@@ -6976,17 +7056,21 @@
         "E": "Stop 5 days before with bridging"
       },
       "ans": "D",
-      "why_ar": "low-risk endoscopy → كمل warfarin.",
+      "why_ar": "منظار القولون التشخيصي (حتى مع أخذ عينة صغيرة) يعتبر قليل الخطورة للنزيف، عشان كده بنكمل warfarin من غير إيقاف بعد التأكد إن INR جوه المدى العلاجي.",
       "wrong": {
-        "A": "هيعكس warfarin بدون داعي في إجراء low risk.",
-        "B": "bridging مش مطلوب ويزود النزيف.",
-        "C": "مدة طويلة وخطر جلطة.",
-        "E": "للخطر العالي بس؛ ده إجراء منخفض النزيف."
+        "A": "Vitamin K is inappropriate before a low-bleed procedure.\nفيتامين K غير مطلوب.",
+        "B": "Switching to LMWH is unnecessary when warfarin can continue.\nالتحويل لـ LMWH بدون داعي.",
+        "C": "Stopping for 2 weeks poses major clot risk.\nإيقاف أسبوعين خطر جدًا.",
+        "E": "5-day hold is for high-bleeding procedures like polypectomy.\nده لاستئصال الزوائد مش للتشخيصي."
       },
-      "trap_ar": "bridging.",
+      "trap_ar": "الخلط بين المنظار التشخيصي واستئصال الزوائد.",
       "source": "Thrombosis Canada perioperative",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A diagnostic colonoscopy (with or without small mucosal biopsy) is classified as a low-bleeding-risk procedure — continue warfarin uninterrupted after verifying INR is within therapeutic range.",
+      "rule_en": "Contrast colonoscopy procedures: (1) Diagnostic colonoscopy (± biopsy) = low risk, so continue warfarin. (2) Colonoscopy with polypectomy = high risk, so hold warfarin 5 days.",
+      "rule_ar": "الفرق في منظار القولون: (1) تشخيصي مع/بدون عينة صغيرة: نكمّل warfarin. (2) مع استئصال زوائد (polypectomy): نوقف warfarin 5 أيام.",
+      "trap_en": "Confusing diagnostic colonoscopy with polypectomy and holding warfarin unnecessarily."
     },
     {
       "id": "RQ-CVS-094",
@@ -7000,17 +7084,21 @@
         "E": "Tinzaparin"
       },
       "ans": "B",
-      "why_ar": "HIT = مفيش heparin ولا LMWH؛ non-heparin anticoagulant.",
+      "why_ar": "مع حدوث HIT (انخفاض الصفائح بسبب الهيبارين) لازم نوقف كل أنواع الهيبارين فورًا (UFH وLMWH) ونبدأ مضاد تجلط غير هيباريني زي argatroban (أو fondaparinux أو DOAC في المستقرين).",
       "wrong": {
-        "A": "كل الـ heparins (UFH وLMWH وحتى الـ flushes) ممنوعة نهائيًا بعد HIT بسبب الأجسام المضادة.",
-        "C": "كل الـ heparins (UFH وLMWH وحتى الـ flushes) ممنوعة نهائيًا بعد HIT بسبب الأجسام المضادة.",
-        "D": "كل الـ heparins (UFH وLMWH وحتى الـ flushes) ممنوعة نهائيًا بعد HIT بسبب الأجسام المضادة.",
-        "E": "كل الـ heparins (UFH وLMWH وحتى الـ flushes) ممنوعة نهائيًا بعد HIT بسبب الأجسام المضادة."
+        "A": "Enoxaparin is an LMWH and cross-reacts with HIT antibodies.\nmمنوع في HIT.",
+        "C": "UFH is the primary offending agent and is strictly contraindicated.\nممنوع في HIT.",
+        "D": "Dalteparin is an LMWH and cross-reacts with HIT antibodies.\nممنوع في HIT.",
+        "E": "Tinzaparin is an LMWH and cross-reacts with HIT antibodies.\nممنوع في HIT."
       },
-      "trap_ar": "LMWH 'أأمن من heparin'.",
+      "trap_ar": "اختيار أي LMWH ظنًا إنه أأمن من UFH في HIT.",
       "source": "Thrombosis Canada HIT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Heparin-induced thrombocytopenia (HIT) requires immediate discontinuation of ALL heparins (UFH and LMWH) and switching to a non-heparin anticoagulant such as argatroban (or fondaparinux / a DOAC in stable patients).",
+      "rule_en": "HIT action plan: (1) STOP all UFH, LMWH, and flushes immediately. (2) Start non-heparin anticoagulation (argatroban/bivalirudin/fondaparinux/DOAC) because HIT is strongly prothrombotic. (3) Do NOT start warfarin until platelets recover (> 150 × 10⁹/L) to avoid venous limb gangrene.",
+      "rule_ar": "خطة HIT: (1) وقف كل الهيبارين فورًا. (2) ابدأ argatroban أو fondaparinux أو DOAC فورًا لمنع الجلطات. (3) متبدأش warfarin لحد ما الصفائح ترجع فوق 150.",
+      "trap_en": "Picking enoxaparin, dalteparin, or tinzaparin — ALL LMWHs cross-react in HIT."
     },
     {
       "id": "RQ-CVS-100",
@@ -7024,17 +7112,21 @@
         "E": "Stop apixaban and start warfarin next day"
       },
       "ans": "D",
-      "why_ar": "overlap لحد INR ≥2.",
+      "why_ar": "عند التحويل من apixaban إلى warfarin: ابدأ warfarin وكمّل apixaban معاه، واقرأ INR مباشرة قبل جرعة apixaban التالية (عشان يقل تأثيره على القراءة)، ووقف apixaban أول ما INR يوصل 2.0 أو أعلى.",
       "wrong": {
-        "A": "مش ضروري؛ apixaban نفسه بيغطي لحد INR ≥2.",
-        "B": "فجوة أكبر.",
-        "C": "منخفض؛ لازم ≥2.",
-        "E": "فجوة لأن warfarin محتاج أيام."
+        "A": "LMWH is generally not required when apixaban itself provides bridge coverage.\nمش محتاجين LMWH مع وجود apixaban.",
+        "B": "5 days off apixaban creates a dangerous stroke/clot gap.\nفترة انقطاع خطيرة جدًا.",
+        "C": "INR ≥ 1.5 is still subtherapeutic; target ≥ 2.0 before stopping apixaban.\nINR لازم يوصل 2.0 مش 1.5.",
+        "E": "Stopping apixaban on day 1 leaves the patient completely unanticoagulated for days.\nخطر جلطة كبير."
       },
-      "trap_ar": "وقف ثم بدء.",
+      "trap_ar": "إيقاف apixaban فورًا أول يوم لـ warfarin وترك المريض عرضة لجلطة خلال 5 أيام.",
       "source": "Eliquis Canadian PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When switching from apixaban to warfarin, start warfarin while CONTINUING apixaban, checking INR just before the next scheduled apixaban dose (trough), and stop apixaban once INR reaches ≥ 2.0.",
+      "rule_en": "DOAC-to-warfarin transition (slow warfarin onset requires overlap!): (1) Apixaban/rivaroxaban/edoxaban: overlap with warfarin until INR ≥ 2.0 (draw INR at DOAC trough!). (2) Dabigatran: overlap 1 to 3 days based on CrCl.",
+      "rule_ar": "التحويل من DOAC إلى warfarin: لأن warfarin مفعوله بطيء لازم نجمعهم لحد ما INR يوصل 2.0 أو أعلى (مع سحب INR قبل جرعة الـ DOAC مباشرة عشان متأثرش على النتيجة).",
+      "trap_en": "Stopping apixaban immediately the day warfarin starts, leaving the patient unprotected against stroke/VTE for 5 days."
     },
     {
       "id": "RQ-CVS-104",
@@ -7048,17 +7140,21 @@
         "E": "No prophylaxis"
       },
       "ans": "A",
-      "why_ar": "THA ~35 يوم.",
+      "why_ar": "بعد عملية تغيير مفصل الحوض (THA)، الوقاية من الجلطات (LMWH أو rivaroxaban أو apixaban) بتستمر لمدة حوالي 35 يومًا (تغيير الركبة عادة 10 إلى 14 يومًا).",
       "wrong": {
-        "B": "INR عالي جدًا = نزيف.",
-        "C": "قصير جدًا؛ 35 يوم تقريبًا.",
-        "D": "مش للوقاية من VTE.",
-        "E": "خطر جلطة عالي."
+        "B": "Warfarin INR 3 to 4 is dangerously high (target is 2 to 3 when used).\nهدف INR عالي وخطير جدًا.",
+        "C": "3 days of heparin is far too short after hip replacement.\n3 أيام غير كافية بعد الحوض.",
+        "D": "Clopidogrel is not standard prophylaxis after hip replacement.\nمش علاج وقاية بعد المفاصل.",
+        "E": "No prophylaxis carries high DVT/PE risk after THA.\nممنوع ترك المريض بدون وقاية."
       },
-      "trap_ar": "10 أيام (ركبة).",
+      "trap_ar": "الخلط بين مدة الركبة والحوض.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "After total hip arthroplasty (THA), extended VTE prophylaxis (LMWH, rivaroxaban, or apixaban) is recommended for about 35 days (total knee arthroplasty is typically ~10 to 14 days).",
+      "rule_en": "Major orthopedic prophylaxis durations: (1) Total hip arthroplasty (THA): up to ~35 days. (2) Total knee arthroplasty (TKA): ~10 to 14 days. (ASA may follow an initial 5-day rivaroxaban period per EPCAT II.)",
+      "rule_ar": "مدة الوقاية بعد المفاصل: (1) الحوض THA: حوالي 35 يومًا. (2) الركبة TKA: حوالي 10 إلى 14 يومًا.",
+      "trap_en": "Mixing up TKA (14 d) with THA (35 d) or picking an elevated warfarin INR 3–4."
     },
     {
       "id": "RQ-CVS-108",
@@ -7099,17 +7195,21 @@
         "E": "HF is painful"
       },
       "ans": "C",
-      "why_ar": "HF على الناحيتين؛ DVT ناحية واحدة → Doppler.",
+      "why_ar": "تورم فشل القلب بيكون على الناحيتين بالتساوي (bilateral symmetric pitting) مع أعراض احتقان تانية، أما جلطة الساق DVT فغالبًا في رجل واحدة مع ألم وسخونة وتورم.",
       "wrong": {
-        "A": "HF ثنائي.",
-        "B": "عادة من جهة واحدة.",
-        "D": "فيه فرق.",
-        "E": "DVT اللي مؤلم."
+        "A": "HF edema is classically bilateral, not unilateral.\nتورم القلب على الناحيتين.",
+        "B": "DVT is usually unilateral (rarely bilateral).\nDVT غالبًا في رجل واحدة.",
+        "D": "There is a clear, clinically vital distinction between systemic HF and unilateral DVT.\nالفرق واضح ومهم جدًا.",
+        "E": "HF edema is typically painless, whereas DVT is classically painful/tender.\nتورم القلب مش مؤلم عادة."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "الخلط بين رجل واحدة وناحيتين.",
       "source": "Clinical",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Heart-failure edema is classically bilateral, symmetric, and pitting (with JVP elevation/orthopnea), whereas DVT is typically unilateral with localized calf pain, warmth, tenderness, and swelling.",
+      "rule_en": "Leg-swelling bedside triage: bilateral symmetric painless pitting suggests systemic causes (HF, CKD, cirrhosis, CCB); unilateral painful warm swollen calf signals DVT until ruled out by Wells/D-dimer/ultrasound.",
+      "rule_ar": "تورم الناحيتين بدون ألم غالبًا فشل قلب/كلى/CCB، أما ناحية واحدة مع ألم وسخونة فغالبًا DVT وتحتاج تقييم عاجل.",
+      "trap_en": "Confusing unilateral vs bilateral presentation."
     },
     {
       "id": "RQ-CVS-130",
@@ -7123,17 +7223,21 @@
         "E": "Atrial fibrillation"
       },
       "ans": "A",
-      "why_ar": "warfarin only.",
+      "why_ar": "الـ DOACs ممنوعة تمامًا مع الصمامات القلبية الميكانيكية (وكمان ضيق الصمام الميترالي المتوسط أو الشديد) — البديل الوحيد هو warfarin.",
       "wrong": {
-        "B": "دلالة استخدام مش مانع.",
-        "C": "BMI 32 مش مانع (حتى >40 ممكن rivaroxaban/apixaban).",
-        "D": "مش مانع.",
-        "E": "دلالة استخدام مش مانع."
+        "B": "DVT is a primary APPROVED indication for DOACs.\nDVT من أهم استخدامات DOAC.",
+        "C": "BMI 32 is safe for standard DOAC dosing (caution applies primarily at extreme weights > 120 kg/BMI > 40).\nسمنة BMI 32 آمنة تمامًا مع DOAC.",
+        "D": "Age 70 is safe and commonly treated with DOACs.\nالسن 70 مناسب جدًا لـ DOAC.",
+        "E": "Non-valvular AF is a primary indication for DOACs.\nAF غير الصمامي استخدام رئيسي لـ DOAC."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الظن إن السمنة البسيطة أو السن 70 يمنعوا DOAC.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "DOACs are strictly contraindicated in patients with mechanical heart valves (and also avoided in moderate-to-severe mitral stenosis). Use warfarin ONLY.",
+      "rule_en": "Only two valvular reasons ban DOACs in favor of warfarin: (1) Mechanical prosthetic heart valve. (2) Moderate-to-severe rheumatic mitral stenosis.",
+      "rule_ar": "حالتين فقط ممنوع معاهم DOAC ولازم warfarin: الصمام الميكانيكي، وضيق الصمام الميترالي المتوسط/الشديد.",
+      "trap_en": "Thinking obesity BMI 32 or age 70 bans DOACs."
     },
     {
       "id": "RQ-CVS-137",
@@ -7174,17 +7278,21 @@
         "E": "Give oral vitamin K 5 mg"
       },
       "ans": "B",
-      "why_ar": "INR 4.5–10 بدون نزيف: hold مع تقليل؛ vitamin K oral لو > 10 أو risk عالي.",
+      "why_ar": "مع INR عند 5.2 بدون نزيف: نوقف جرعة أو اتنين، نرجع بجرعة أسبوعية أقل، ونعيد التحليل بعد أيام — فيتامين K مش مطلوب طالما INR أقل من 10 ومفيش نزيف.",
       "wrong": {
-        "A": "INR 5.2 = خطر نزيف.",
-        "C": "تقليل كبير ومش مطلوب؛ 10–20% بعد وقف جرعة.",
-        "D": "الوريدي للنزيف الخطير؛ هنا مفيش نزيف.",
-        "E": "vitamin K مش روتيني لـ INR <10 بدون نزيف."
+        "A": "Continuing unchanged risks rising INR and hemorrhage.\nالاستمرار بنفس الجرعة خطير.",
+        "C": "A permanent 50% cut is excessive and risks subtherapeutic INR/clots.\nتقليل 50% دائم مبالغة وخطر جلطة.",
+        "D": "IV vitamin K is reserved for serious/life-threatening bleeding.\nفيتامين K الوريدي للنزيف الخطير فقط.",
+        "E": "Oral vitamin K 5 mg is reserved for INR > 10 or urgent reversal, not 5.2.\nغير مطلوب بدون نزيف أو INR > 10."
       },
-      "trap_ar": "vitamin K.",
+      "trap_ar": "تخفيض الجرعة للنص دائمًا أو إعطاء فيتامين K بدون نزيف.",
       "source": "Thrombosis Canada · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "With INR 5.2 and NO bleeding, hold 1 to 2 doses of warfarin, restart at a lower weekly dose, and recheck INR in a few days — vitamin K is not required unless INR exceeds 10 or bleeding occurs.",
+      "rule_en": "No bleeding and INR 4.5 to 10 = hold 1–2 doses plus lower weekly dose (vitamin K is NOT routine).",
+      "rule_ar": "INR بين 4.5 و10 بدون نزيف = إيقاف جرعة أو اتنين ثم تقليل الجرعة الأسبوعية (فيتامين K مش روتيني).",
+      "trap_en": "Cutting the weekly dose by 50% permanently for a single INR of 5.2, or giving oral/IV vitamin K."
     },
     {
       "id": "RQ-CVS-160",
@@ -7198,17 +7306,21 @@
         "E": "Which brand do you use?"
       },
       "ans": "B",
-      "why_ar": "السلامة الأول: نزيف؟ بعدين الأسباب (doses، interactions، diet، illness).",
+      "why_ar": "السلامة أولًا: مع أي ارتفاع في INR (هنا 4.6) أول سؤال دايمًا هو 'هل فيه أي علامات نزيف؟' (كدمات، نزيف أنف/لثة، براز أسود، بول دموي، صداع شديد) قبل ما ندور على السبب.",
       "wrong": {
-        "A": "مش أولوية.",
-        "C": "سؤال مهم بس بعد ما نطمن على النزيف.",
-        "D": "بعدين.",
-        "E": "مش أولوية."
+        "A": "Doctor appointment timing is lower priority than ruling out active bleeding.\nاستبعاد النزيف أهم بكتير.",
+        "C": "Asking about causes (doses) comes second after ruling out bleeding.\nالسبب بعد الاطمئنان من النزيف.",
+        "D": "Diet review comes second after screening for bleeding.\nمراجعة الأكل بعد الاطمئنان من النزيف.",
+        "E": "Brand check is low priority compared with bleeding assessment.\nالأولوية القصوى لاستبعاد النزيف."
       },
-      "trap_ar": "missed dose (ده لما INR واطي).",
+      "trap_ar": "السؤال عن الأكل أو الجرعات قبل ما تطمّن إن مفيش نزيف!",
       "source": "Thrombosis Canada · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Safety FIRST: whenever a patient presents with a supratherapeutic INR (4.6), the FIRST question is always whether they have ANY signs of bleeding (bruising, epistaxis, melena, hematuria, severe headache) before investigating causes.",
+      "rule_en": "High INR triage sequence: (1) Screen for BLEEDING first (determines emergency PCC/vitamin K vs simple hold). (2) Then ask about adherence, new drugs/antibiotics/OTCs, alcohol, diet, and acute illness.",
+      "rule_ar": "خطوات تقييم INR العالي: (1) اسأل عن النزيف أولًا (يحدد طوارئ ولا إيقاف بسيط). (2) بعدها اسأل عن الجرعات والأدوية الجديدة والكحول والأكل.",
+      "trap_en": "Asking about missed doses or diet first before screening for active bleeding."
     },
     {
       "id": "RQ-CVS-170",
@@ -7222,17 +7334,21 @@
         "E": "Heparin infusion"
       },
       "ans": "C",
-      "why_ar": "Canadian Stroke Best Practices: thrombolysis خلال 4.5 ساعة (tenecteplase مفضل حاليًا). ASA بعد 24 ساعة من thrombolysis.",
+      "why_ar": "في السكتة الدماغية الإقفارية خلال 3.5 ساعة (جوه نافذة الـ 4.5 ساعة) وبدون موانع، توصية كندا هي مذيب الجلطة الوريدي (alteplase أو tenecteplase — وtenecteplase بقى مفضلًا حاليًا)، مع تأجيل ASA لمدة 24 ساعة بعده.",
       "wrong": {
-        "A": "مش بديل لـ thrombolysis جوه النافذة.",
-        "B": "بعد CT ومش قبل thrombolysis.",
-        "D": "مش علاج حاد؛ المطلوب إذابة الجلطة خلال 4.5 ساعة.",
-        "E": "مش علاج الـ acute stroke ويزود النزيف."
+        "A": "Clopidogrel loading is NOT emergency reperfusion therapy.\nمش علاج إعادة التروية.",
+        "B": "NEVER give ASA before CT excludes hemorrhagic stroke.\nممنوع ASA قبل استبعاد النزيف بالأشعة.",
+        "D": "Warfarin has no acute reperfusion role in stroke.\nمش علاج للسكتة الحادة.",
+        "E": "Heparin infusion is not recommended acutely for ischemic stroke.\nالهيبارين غير موصى به للسكتة الحادة."
       },
-      "trap_ar": "ASA.",
+      "trap_ar": "إعطاء الأسبرين قبل أشعة المخ — خطر قاتل لو السكتة نزيفية!",
       "source": "Canadian Stroke Best Practices 2022 · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "With acute ischemic stroke onset 3.5 hours ago (inside the 4.5-hour window) and NO contraindications, Canadian Stroke Best Practices recommend IV thrombolysis (alteplase or tenecteplase — tenecteplase increasingly preferred). Hold ASA for 24 hours after thrombolysis.",
+      "rule_en": "Acute ischemic stroke timeline: (1) Within 4.5 h (after CT excludes hemorrhage): give IV thrombolysis (alteplase or tenecteplase). (2) Start ASA only 24 hours AFTER thrombolysis (after repeat CT confirms no bleed).",
+      "rule_ar": "توقيت السكتة الإقفارية: (1) خلال 4.5 ساعة وبعد أشعة المخ: مذيب الجلطة الوريدي. (2) الأسبرين يُبدأ بعد 24 ساعة من مذيب الجلطة.",
+      "trap_en": "Giving ASA 325 mg before imaging — this is dangerous if the stroke is hemorrhagic."
     },
     {
       "id": "RQ-CVS-176",
@@ -7246,17 +7362,21 @@
         "E": "Gout"
       },
       "ans": "A",
-      "why_ar": "unilateral = DVT؛ HF edema bilateral.",
+      "why_ar": "ألم وتورم في رجل واحدة فقط لمريض في المستشفى مع قلة حركة يشير بقوة إلى جلطة الساق DVT (بعكس تورم فشل القلب اللي بيكون في الناحيتين).",
       "wrong": {
-        "B": "أقل احتمال في مريض نايم في المستشفى.",
-        "C": "COPD مابيعملش ورم رجل واحدة؛ ده DVT.",
-        "D": "تورم HF بيبقى في الرجلين الاتنين.",
-        "E": "النقرس في المفصل مش الرجل كلها."
+        "B": "Muscle strain should not replace excluding DVT in a high-risk inpatient.\nلازم نستبعد DVT الأول.",
+        "C": "COPD exacerbation causes dyspnea/wheeze, not unilateral calf swelling.\nمش سبب تورم رجل واحدة.",
+        "D": "Heart-failure edema is classically bilateral and painless.\nتورم القلب على الناحيتين.",
+        "E": "Gout classically affects the first MTP joint/ankle acutely rather than broad unilateral calf swelling.\nالنقرس مختلف عن DVT."
       },
-      "trap_ar": "HF.",
+      "trap_ar": "افتراض إن تورم رجل واحدة سببه فشل القلب.",
       "source": "Thrombosis Canada · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Acute UNILATERAL leg pain and swelling in a hospitalized patient with risk factors (HF, COPD, immobility) strongly indicates deep vein thrombosis (DVT) — unlike heart-failure edema, which is bilateral and symmetric.",
+      "rule_en": "Unilateral painful leg swelling in a hospitalized patient = DVT until excluded (perform Wells score, D-dimer if appropriate, and compression ultrasound).",
+      "rule_ar": "تورم مؤلم في رجل واحدة لمريض محجوز = اشتباه DVT لحين استبعادها.",
+      "trap_en": "Attributing unilateral leg swelling to worsening heart failure."
     },
     {
       "id": "RQ-CVS-181",
@@ -7297,17 +7417,21 @@
         "E": "Dabigatran started immediately"
       },
       "ans": "A",
-      "why_ar": "rivaroxaban/apixaban بيبدأوا من غير LMWH. dabigatran/edoxaban محتاجين 5 أيام parenteral أولاً. warfarin محتاج bridge.",
+      "why_ar": "لمريض عنده جلطة ساق وخوف شديد من الإبر، الخيار المثالي هو rivaroxaban (أو apixaban) لأنه بيبدأ بالفم من أول يوم بدون أي إبر LMWH في البداية.",
       "wrong": {
-        "B": "حقن.",
-        "C": "حقن.",
-        "D": "غلط؛ محتاج LMWH bridge.",
-        "E": "غلط؛ محتاج parenteral lead-in."
+        "B": "Dalteparin requires daily subcutaneous injections.\ndalteparin حقن يومية تحت الجلد.",
+        "C": "Fondaparinux requires daily subcutaneous injections.\nfondaparinux حقن يومية.",
+        "D": "Warfarin alone from day 1 is unsafe without parenteral bridging.\nwarfarin لوحده أول يوم ممنوع.",
+        "E": "Dabigatran cannot be started immediately without ≥ 5 d parenteral lead-in.\ndabigatran محتاج 5 أيام إبر الأول."
       },
-      "trap_ar": "dabigatran.",
+      "trap_ar": "اختيار dabigatran أو warfarin لوحدهم بدون ما تاخد بالك إنهم محتاجين إبر 5 أيام.",
       "source": "Thrombosis Canada · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a patient with acute DVT and severe needle phobia, rivaroxaban (or apixaban) is ideal because it starts orally on day 1 with NO parenteral LMWH/UFH lead-in injections.",
+      "rule_en": "Zero-injection acute DVT options: rivaroxaban (15 mg BID × 21 d, then 20 mg daily) or apixaban (10 mg BID × 7 d, then 5 mg BID). Dabigatran, edoxaban, and warfarin all need ≥ 5 d parenteral lead-in!",
+      "rule_ar": "خيارات الجلطة بدون إبر تمامًا: rivaroxaban وapixaban. أما dabigatran وedoxaban وwarfarin كلهم محتاجين إبر 5 أيام الأول.",
+      "trap_en": "Picking dabigatran (needs 5 d LMWH first!) or warfarin alone (needs ≥ 5 d LMWH bridge!)."
     },
     {
       "id": "RQ-CVS-186",
@@ -7321,17 +7445,21 @@
         "E": "No prophylaxis"
       },
       "ans": "C",
-      "why_ar": "الجراحة مع السرطان = high risk → LMWH؛ extended 28 يوم بعد جراحة بطن/حوض كبيرة للسرطان. DOACs مش معتمدين لهذا الاستخدام.",
+      "why_ar": "بعد عمليات البطن والحوض الكبيرة لمرضى السرطان (أعلى خطر جلطات)، الوقاية المعتمدة هي LMWH (زي dalteparin) وغالبًا بتستمر لمدة 4 أسابيع (28 يومًا) بعد العملية.",
       "wrong": {
-        "A": "مش كفاية للوقاية بعد جراحة سرطان كبيرة.",
-        "B": "غلط؛ مش معتمد هنا.",
-        "D": "غلط؛ مش معتمد هنا.",
-        "E": "غلط؛ high risk."
+        "A": "ASA alone is inadequate after high-risk cancer surgery.\nغير كافٍ بعد جراحة سرطان كبيرة.",
+        "B": "Dabigatran is not approved/standard for major cancer-surgery prophylaxis.\nمش معتمد لجراحة الأورام.",
+        "D": "Rivaroxaban is not the standard first-line option here (approved for ortho/hip-knee prophylaxis).\nمش الخيار القياسي هنا.",
+        "E": "Withholding prophylaxis carries very high postoperative VTE/PE mortality.\nخطر جلطة عالٍ جدًا."
       },
-      "trap_ar": "DOAC لأنه أسهل.",
+      "trap_ar": "اختيار ASA لوحده أو DOAC بدل LMWH.",
       "source": "Thrombosis Canada · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "After major abdominal or pelvic cancer surgery (very high VTE risk), LMWH (e.g., dalteparin) is standard prophylaxis — often extended to 4 weeks (28 days) postoperatively.",
+      "rule_en": "Extended 28-day VTE prophylaxis with LMWH applies after major abdominal/pelvic cancer resection.",
+      "rule_ar": "الوقاية الممتدة 28 يومًا بـ LMWH معتمدة بعد جراحات أورام البطن والحوض الكبيرة.",
+      "trap_en": "Choosing ASA alone or dabigatran/rivaroxaban (which are NOT standard for abdominal/pelvic cancer-surgery prophylaxis)."
     },
     {
       "id": "RQ-CVS-187",
@@ -7345,17 +7473,21 @@
         "E": "No dose change needed"
       },
       "ans": "D",
-      "why_ar": "amiodarone يثبط CYP2C9/3A4 وt½ حوالي 50 يوم → التأثير بيبان على أسابيع ويستمر شهور بعد الوقف.",
+      "why_ar": "لأن عمر نصف amiodarone طويل جدًا (~50 يومًا) وبيثبط إنزيمات CYP2C9 و3A4، ارتفاع INR بيحصل تدريجيًا على مدى أسابيع وممكن يستمر شهور بعد إيقافه. عشان كده بنقلل warfarin 25 إلى 50% ونقيس INR أسبوعيًا.",
       "wrong": {
-        "A": "غلط؛ بطيء وطويل.",
-        "B": "العكس: amiodarone بيرفع INR فنقلل الجرعة.",
-        "C": "غلط؛ متابعة متقاربة.",
-        "E": "غلط؛ تداخل كبير."
+        "A": "The interaction evolves over weeks and persists for months, not 1 to 2 days.\nالتأثير تدريجي وممتد لشهور.",
+        "B": "Warfarin must be DECREASED, not increased.\nلازم تقليل warfarin مش زيادته.",
+        "C": "Checking once at 6 months misses severe early/subacute INR spikes.\nمتابعة متأخرة جدًا وخطيرة.",
+        "E": "Proactive dose reduction and weekly INR monitoring are required.\nلازم تعديل ومتابعة."
       },
-      "trap_ar": "افتكار إن التأثير سريع زي fluconazole.",
+      "trap_ar": "الظن إن التفاعل بيخلص خلال أسبوع بعد وقف amiodarone.",
       "source": "Thrombosis Canada · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because amiodarone has an extremely long half-life (~50 days) and inhibits CYP2C9/3A4, warfarin INR rises GRADUALLY over weeks (and persists for months after stopping). Empirically cut warfarin ~25 to 50% and monitor INR weekly.",
+      "rule_en": "Amiodarone plus warfarin: (1) Slow onset (weeks) and very long washout (months) due to ~50-day half-life. (2) Reduce warfarin empirically 25–50%. (3) Check INR weekly for the first several weeks.",
+      "rule_ar": "amiodarone مع warfarin: (1) تأثيره بطيء ويظهر على أسابيع ويفضل شهور بعد الوقف. (2) قلل warfarin من البداية 25 إلى 50%. (3) راقب INR أسبوعيًا.",
+      "trap_en": "Thinking the interaction finishes within 1 week of stopping amiodarone."
     },
     {
       "id": "RQ-CVS-193",
@@ -7369,17 +7501,21 @@
         "E": "Rub the injection site afterwards to help absorption"
       },
       "ans": "D",
-      "why_ar": "الـ prefilled syringe فيها فقاعة هوا مقصودة عشان الجرعة كاملة تخرج وتقفل الدواء في الجلد؛ الحقن في بطن (بعيد 5 سم عن السرة) بزاوية 90° في ثنية جلد.",
+      "why_ar": "ممنوع تطلّع فقاعة الهواء من سرنجة enoxaparin الجاهزة (لأنها مقصودة لضمان خروج الجرعة كاملة)، واحقن تحت الجلد بزاوية 90 درجة في ثنية من جلد البطن (بعيد 5 سم عن السرة) بدون دعك.",
       "wrong": {
-        "A": "غلط: لازم تغيير مكان الحقن (يمين/شمال البطن) لتقليل الكدمات.",
-        "B": "غلط: إخراج الفقاعة بيضيع جزء من الجرعة ويزود الكدمات؛ الفقاعة مقصودة.",
-        "C": "غلط: ده SC مش IM؛ الحقن في العضل بيعمل hematoma، والبطن هو المكان المفضل.",
-        "E": "غلط: الدعك بيزود الكدمات؛ ممنوع."
+        "A": "Rotate injection sites daily to prevent bruising and lipohypertrophy/nodules.\nلازم تبديل المكان يوميًا.",
+        "B": "Expelling the air bubble causes dose loss and increases local bruising.\nتفريغ الفقاعة بيضيّع جزء من الجرعة.",
+        "C": "Inject subcutaneously into the abdomen, NOT intramuscularly into the thigh muscle.\nتحت الجلد في البطن مش عضل.",
+        "E": "Rubbing increases bruising and hematoma formation.\nالدعك بيزوّد الكدمات."
       },
-      "trap_ar": "افتكار إن فقاعة الهوا خطر زي الحقن الوريدي.",
+      "trap_ar": "نصيحة تفريغ فقاعة الهواء زي السرنجات العادية.",
       "source": "Enoxaparin product monograph · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Do NOT expel the air bubble from a prefilled enoxaparin syringe (it locks in the full dose and prevents drug tracking/bruising); inject subcutaneously at 90 degrees into a pinched abdominal skin fold (≥ 5 cm from the umbilicus) and do not rub.",
+      "rule_en": "Prefilled LMWH self-injection checklist: (1) Leave air bubble inside. (2) Do NOT aspirate. (3) Pinch abdominal fold (≥ 5 cm from navel), rotate sides daily. (4) Inject at 90° and do NOT rub afterward.",
+      "rule_ar": "خطوات حقن LMWH: (1) سيب فقاعة الهواء جوه. (2) بدون شفط. (3) امسك ثنية في البطن بعيد 5 سم عن السرة وبدّل الجنب يوميًا. (4) زاوية 90 درجة وممنوع تدعك المكان.",
+      "trap_en": "Telling patients to expel the air bubble like a regular manually drawn syringe."
     },
     {
       "id": "RQ-CVS-197",
@@ -7393,17 +7529,21 @@
         "E": "Prednisolone"
       },
       "ans": "C",
-      "why_ar": "warfarin skin necrosis نادرة في أول 3–8 أيام، في المناطق الدهنية (فخد، صدر، أرداف)، بسبب نقص protein C بسرعة؛ عشان كده bridging بالـ heparin.",
+      "why_ar": "ظهور بقع سوداء مؤلمة ومتنخرة في المناطق الدهنية (زي الفخذ أو الصدر) بعد 3 إلى 8 أيام من بداية warfarin هو عرض نادر وخطير اسمه warfarin-induced skin necrosis بسبب هبوط بروتين C بسرعة.",
       "wrong": {
-        "A": "غلط: amiodarone بيعمل لون رمادي-أزرق في الأماكن المعرضة للشمس، مش نخر في الفخد.",
-        "B": "غلط: levodopa مش معروف بنخر جلدي.",
-        "D": "غلط: levothyroxine مالوش تأثير زي ده.",
-        "E": "غلط: prednisolone بيعمل كدمات وترقق جلد، مش نخر أسود."
+        "A": "Amiodarone causes photosensitivity/blue-grey skin, not acute necrotic thigh patches.\namiodarone بيغير لون الجلد للشمس مش نخر حاد.",
+        "B": "Levodopa does not cause warfarin-like skin necrosis.\nمش من آثاره.",
+        "D": "Levothyroxine does not cause acute necrotic skin patches.\nمش من آثاره.",
+        "E": "Prednisolone causes skin thinning/bruising, not acute protein C necrotic thrombosis.\nمش بيعمل نخر جلد حاد."
       },
-      "trap_ar": "الخلط بين تلون amiodarone ونخر warfarin.",
+      "trap_ar": "افتراض إنه طفح جلدي بسيط والاستمرار على warfarin.",
       "source": "Warfarin product monograph; Thrombosis Canada · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Painful black necrotic skin patches on fatty areas (thigh, breast, buttocks) 3 to 8 days after starting warfarin define warfarin-induced skin necrosis — caused by rapid depletion of anticoagulant protein C (especially in protein C deficiency or unbridged loading).",
+      "rule_en": "Warfarin-induced skin necrosis: occurs days 3–8 on high-fat sites due to rapid protein C drop ahead of factor II/X. Stop warfarin immediately, give vitamin K / PCC as directed, and switch to parenteral non-warfarin anticoagulation.",
+      "rule_ar": "نخر الجلد من warfarin بيحصل يوم 3 إلى 8 بسبب هبوط بروتين C بدري. وقّف warfarin فورًا وحوّل لمضاد تجلط بالحقن.",
+      "trap_en": "Confusing skin necrosis with a local allergic rash and continuing warfarin."
     },
     {
       "id": "RQ-CVS-200",
@@ -7417,17 +7557,21 @@
         "E": "Dabigatran"
       },
       "ans": "D",
-      "why_ar": "في الحمل: LMWH هو المفضل (مش بيعدي المشيمة)، ويستمر 6 أسابيع بعد الولادة على الأقل (مجموع ≥3 شهور).",
+      "why_ar": "الـ LMWH (زي enoxaparin) مش بيعدي المشيمة عشان كده هو الدواء الأول لعلاج جلطة الساق في الحمل — ويستمر لمدة 3 شهور على الأقل وكمان 6 أسابيع بعد الولادة على الأقل.",
       "wrong": {
-        "A": "غلط: DOACs بتعدي المشيمة ومش آمنة في الحمل.",
-        "B": "غلط: clopidogrel antiplatelet مش علاج VTE.",
-        "C": "غلط: warfarin teratogenic (خصوصاً 6–12 أسبوع) وممنوع غالباً.",
-        "E": "غلط: DOAC ممنوع في الحمل."
+        "A": "Rivaroxaban crosses the placenta and is avoided in pregnancy.\nبيعدي المشيمة وممنوع في الحمل.",
+        "B": "Clopidogrel does not treat acute DVT.\nمش علاج للجلطة الحادة.",
+        "C": "Warfarin crosses the placenta and causes embryopathy/fetal bleeding.\nمشوّه للأجنة وممنوع.",
+        "E": "Dabigatran crosses the placenta and is avoided in pregnancy.\nبيعدي المشيمة وممنوع."
       },
-      "trap_ar": "اختيار DOAC لأنه first-line لغير الحوامل.",
+      "trap_ar": "اختيار DOAC أو warfarin في الحمل.",
       "source": "Thrombosis Canada – VTE in pregnancy · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "LMWH (enoxaparin, dalteparin, tinzaparin) does NOT cross the placenta and is the drug of choice for acute DVT in pregnancy — continue for at least 3 months total AND at least 6 weeks postpartum.",
+      "rule_en": "VTE in pregnancy: (1) Preferred drug = LMWH (does NOT cross placenta; safe in breastfeeding too!). (2) Avoid warfarin (teratogenic, crosses placenta) and DOACs (cross placenta, limited safety data). (3) Total duration: ≥ 3 mo AND ≥ 6 wk postpartum.",
+      "rule_ar": "جلطة الحمل: (1) LMWH هو الاختيار الأول (آمن في الحمل والرضاعة). (2) ممنوع warfarin (مشوّه للجنين) وDOACs (بتعدي المشيمة). (3) المدة 3 شهور على الأقل و6 أسابيع بعد الولادة.",
+      "trap_en": "Choosing a DOAC or warfarin during pregnancy."
     },
     {
       "id": "RQ-CVS-205",
@@ -7441,17 +7585,21 @@
         "E": "No problem; dabigatran needs no renal adjustment"
       },
       "ans": "D",
-      "why_ar": "dabigatran حوالي 80% بيخرج من الكلى. في كندا ممنوع لو CrCl أقل من 30 mL/min لأنه بيتراكم وبيزود خطر النزيف. لازم يتغير لبديل مناسب.",
+      "why_ar": "حوالي 80% من dabigatran بيخرج من الكلى، عشان كده ممنوع في كندا لو CrCl أقل من 30 (هنا 22) لأنه بيتراكم ويعمل نزيف خطير. لازم يتبدّل لبديل مناسب زي warfarin.",
       "wrong": {
-        "A": "غلط: صح إن الكبسولة ما تتفتحش (بتزود الامتصاص والنزيف)، بس ده مش المشكلة الأساسية هنا.",
-        "B": "غلط: العكس؛ المشكلة إن الدوا بيتراكم مع ضعف الكلى، مش إن الجرعة قليلة.",
-        "C": "غلط: dabigatran مش محتاج INR؛ الـ INR لـ warfarin.",
-        "E": "غلط: dabigatran أكتر DOAC معتمد على الكلى، ومحتاج تقييم وظائف الكلى دايماً."
+        "A": "Not opening the capsule is important counseling, but the urgent DTP here is CrCl 22.\nالمشكلة الأساسية هي فشل الكلى (CrCl 22).",
+        "B": "His exposure is dangerously TOO HIGH, not too low.\nالمشكلة ارتفاعه وتراكمه مش نقصه.",
+        "C": "Dabigatran does NOT use routine INR monitoring.\nمش محتاج INR.",
+        "E": "Dabigatran requires strict renal assessment (contraindicated if CrCl < 30).\nلازم مراجعة الكلى."
       },
-      "trap_ar": "اختيار \"ما تفتحش الكبسولة\" لأنها معلومة صح عن dabigatran، بس السؤال عن الكلى.",
+      "trap_ar": "ظن إن dabigatran مش بيحتاج تظبيط حسب الكلى.",
       "source": "Pradaxa product monograph (Canada); Thrombosis Canada · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dabigatran is ~80% renally excreted unchanged and is strictly contraindicated in Canada when CrCl < 30 mL/min (here 22 mL/min) due to accumulation and severe bleeding risk. Switch to warfarin or an appropriately dosed alternative.",
+      "rule_en": "Always compute Cockcroft-Gault CrCl (using SI units in Canada!) before dispensing or renewing dabigatran — hold/switch immediately if CrCl drops below 30 mL/min.",
+      "rule_ar": "احسب CrCl دايمًا قبل صرف أو تجديد dabigatran — لو نزل تحت 30 لازم يتحوّل لبديل تاني فورًا.",
+      "trap_en": "Thinking dabigatran needs INR monitoring or has no renal cutoff."
     },
     {
       "id": "RQ-CVS-207",
@@ -7465,17 +7613,21 @@
         "E": "Massage the site well after injecting"
       },
       "ans": "C",
-      "why_ar": "الـ LMWH: الحقن تحت الجلد في البطن (بعيد 5 cm عن السرة) في ثنية جلد ممسوكة بزاوية 90°، من غير ما نطلّع فقاعة الهوا، ومن غير شفط، ومن غير دعك (علشان الكدمات).",
+      "why_ar": "طريقة حقن LMWH الصحيحة (dalteparin وenoxaparin): سيب فقاعة الهواء، متسحبش بـ aspirate، احقن بزاوية 90 درجة في ثنية من جلد البطن، ومتدعكش المكان بعد الحقن.",
       "wrong": {
-        "A": "غلط: الشفط بيزود الكدمات والنزيف تحت الجلد ومش مطلوب في الحقن SC.",
-        "B": "غلط: فقاعة الهوا بتتساب علشان الجرعة كاملة توصل وما يحصلش تسريب.",
-        "D": "غلط: ده حقن تحت الجلد مش عضل.",
-        "E": "غلط: الدعك بيزود الكدمات."
+        "A": "Do NOT aspirate before SC heparin/LMWH injection.\nممنوع الشفط قبل الحقن.",
+        "B": "Do NOT expel the air bubble in prefilled LMWH syringes.\nممنوع تفريغ فقاعة الهواء.",
+        "D": "Inject SC into the abdomen, not IM into the upper arm muscle.\nتحت الجلد في البطن مش عضل.",
+        "E": "Massaging increases bruising and hematoma risk.\nالتدليك بيزود الكدمات."
       },
-      "trap_ar": "نقل خطوة \"الشفط\" من الحقن العضلي للحقن تحت الجلد.",
+      "trap_ar": "الشفط أو تدليك المكان؛ الاتنين بيزودوا الكدمات والنزيف الموضعي.",
       "source": "Fragmin product monograph; Thrombosis Canada · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Proper prefilled LMWH (dalteparin/enoxaparin) SC technique: leave the air bubble in place, do NOT aspirate, inject at 90 degrees into a pinched abdominal skin fold, and do NOT rub the site afterward.",
+      "rule_en": "LMWH SC injection rules: air bubble stays in, no aspiration, 90° pinched abdomen ≥ 5 cm from umbilicus, rotate sites, never rub.",
+      "rule_ar": "سيب فقاعة الهواء، بدون شفط، زاوية 90 في البطن، بدّل المكان، وبدون دعك.",
+      "trap_en": "Aspirating or massaging the site — both increase local hematoma/bruising."
     },
     {
       "id": "RQ-CVS-210",
@@ -7489,17 +7641,21 @@
         "E": "Indefinitely"
       },
       "ans": "B",
-      "why_ar": "الـ DVT اللي ليها سبب مؤقت كبير (جراحة، كسر، trauma) بتتعالج 3 شهور. اللي من غير سبب (unprovoked) بنفكر في علاج ممتد.",
+      "why_ar": "الجلطة المُسبَّبة بعامل مؤقت كبير (كسر في عظمة الفخذ أو جراحة) بتتعالج لمدة 3 شهور وبعدها بنوقف.",
       "wrong": {
-        "A": "غلط: 6 أسابيع أقل من الحد الأدنى المعتمد للـ DVT القريبة.",
-        "C": "غلط: 12 شهر بيزود خطر النزيف من غير فايدة في الـ provoked.",
-        "D": "غلط: شهر واحد أقل من المدة المعتمدة وبيزود الرجوع.",
-        "E": "غلط: العلاج الدائم للـ unprovoked أو السرطان أو التكرار، مش لحالة ليها سبب مؤقت."
+        "A": "6 weeks is too short for proximal/trauma-provoked DVT.\n6 أسابيع غير كافية.",
+        "C": "12 months is unnecessarily long for a clearly provoked DVT.\nسنة كاملة أطول من المطلوب.",
+        "D": "1 month is too short.\nشهر واحد غير كافٍ.",
+        "E": "Indefinite therapy applies to unprovoked/recurrent VTE or active cancer, not transient trauma.\nمدى الحياة مش للجلطة المؤقتة."
       },
-      "trap_ar": "الخلط بين provoked (3 شهور) وunprovoked (ممتد).",
+      "trap_ar": "اختيار علاج مدى الحياة رغم وضوح السبب المؤقت.",
       "source": "Thrombosis Canada – DVT treatment · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A DVT provoked by a major transient risk factor (femur fracture/trauma/surgery) is treated for 3 months, then stopped.",
+      "rule_en": "Provoked major transient VTE = 3 months total. Unprovoked = ≥ 3 months, then reassess for extended therapy.",
+      "rule_ar": "المؤقتة = 3 شهور. غير المسببة (unprovoked) = 3 شهور على الأقل مع تقييم المد.",
+      "trap_en": "Giving indefinite therapy for a clearly provoked trauma DVT."
     },
     {
       "id": "RQ-CVS-221",
@@ -7513,17 +7669,21 @@
         "E": "Liver function only"
       },
       "ans": "D",
-      "why_ar": "dabigatran 80% بيطلع من الكلى. نحسب CrCl: أقل من 30 mL/min ممنوع (في كندا). كبار السن (≥80) جرعة 110 mg مرتين.",
+      "why_ar": "لأن 80% من dabigatran بيخرج من الكلى، أهم فحص قبل البداية هو حساب CrCl بمعادلة Cockcroft-Gault (ممنوع تحت 30، والسن 80 أو أكتر بياخد 110 mg مرتين في كندا).",
       "wrong": {
-        "A": "غلط: الـ INR لـ warfarin، مش dabigatran.",
-        "B": "غلط: aPTT مش بيستخدم لتحديد جرعة dabigatran؛ ممكن بس يدل على وجود الدوا.",
-        "C": "غلط: اختبار وظيفة الصفائح مش مطلوب قبل dabigatran.",
-        "E": "غلط: dabigatran مش بيعتمد على الكبد؛ الكلى أهم بكتير."
+        "A": "Dabigatran does NOT use routine INR monitoring.\nمش محتاج INR.",
+        "B": "aPTT is not used to routinely titrate dabigatran dosing.\nمش بنضبط الجرعة بـ aPTT.",
+        "C": "Platelet function tests do not guide dabigatran initiation.\nمش الفحص المطلوب.",
+        "E": "Liver function alone misses the dominant renal elimination route.\nالتركيز الأساسي على الكلى."
       },
-      "trap_ar": "افتكار إن كل مضادات التجلط محتاجة INR.",
+      "trap_ar": "طلب INR أو aPTT لتظبيط جرعة dabigatran.",
       "source": "Thrombosis Canada – dabigatran · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dabigatran is 80% renally cleared unchanged — ALWAYS calculate Cockcroft-Gault CrCl before starting (contraindicated if CrCl < 30 mL/min in Canada, and use 110 mg BID for age ≥ 80 y).",
+      "rule_en": "Canadian dabigatran AF dosing: (1) CrCl < 30: contraindicated. (2) Age ≥ 80 y (or high bleed risk / ≥ 75 y with bleeding risk): 110 mg BID. (3) Standard: 150 mg BID.",
+      "rule_ar": "جرعات dabigatran في كندا: تحت 30 ممنوع، سن 80 أو أكتر جرعة 110 mg مرتين، والباقي 150 mg مرتين.",
+      "trap_en": "Checking INR or aPTT to dose dabigatran — DOACs do not use routine coagulation lab titration."
     },
     {
       "id": "RQ-CVS-227",
@@ -7537,17 +7697,21 @@
         "E": "Obesity"
       },
       "ans": "E",
-      "why_ar": "عوامل خطر VTE: السمنة، عدم الحركة، الجراحة، السرطان، الحمل، الاستروجين، الجلطات السابقة، thrombophilia. الضغط والدهون والسكر عوامل خطر للشرايين (atherosclerosis) مش الأوردة.",
+      "why_ar": "السمنة عامل خطر معروف لجلطات الأوردة (DVT وPE). أما الضغط والدهون والسكر فدي عوامل خطر لتصلب الشرايين (arterial) مش الأوردة.",
       "wrong": {
-        "A": "غلط: الضغط عامل خطر شرياني، مش وريدي واضح.",
-        "B": "غلط: الدهون عامل خطر للشرايين.",
-        "C": "غلط: السكر عامل خطر شرياني أساساً.",
-        "D": "غلط: السمنة عامل خطر معروف لـ VTE."
+        "A": "Hypertension drives arterial CVD, not primary VTE.\nعامل للشرايين مش الأوردة.",
+        "B": "Hyperlipidemia drives atherosclerosis, not primary VTE.\nعامل للشرايين مش الأوردة.",
+        "C": "Diabetes is primarily an arterial risk factor.\nعامل للشرايين مش الأوردة.",
+        "D": "Obesity IS a recognized VTE risk factor.\nالسمنة عامل خطر مؤكد لـ VTE."
       },
-      "trap_ar": "الخلط بين عوامل خطر الشرايين والأوردة.",
+      "trap_ar": "اختيار الضغط أو السكري بالخلط بين الشرايين والأوردة.",
       "source": "Thrombosis Canada – VTE risk · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Obesity is an established risk factor for venous thromboembolism (DVT/PE). Hypertension, hyperlipidemia, and diabetes are primarily ARTERIAL atherosclerosis risk factors.",
+      "rule_en": "Venous (VTE) risk factors: obesity, immobility, surgery, cancer, pregnancy/estrogen, prior VTE, thrombophilia. Arterial (atherosclerosis) risk factors: HTN, dyslipidemia, diabetes, smoking.",
+      "rule_ar": "فرّق: عوامل جلطات الأوردة (السمنة، عدم الحركة، الجراحة، السرطان، الحمل) مقابل عوامل الشرايين (الضغط، الدهون، السكري).",
+      "trap_en": "Picking diabetes or hypertension by confusing arterial CVD with venous PE risk."
     },
     {
       "id": "RQ-CVS-231",
@@ -7588,17 +7752,21 @@
         "E": "No interaction exists"
       },
       "ans": "C",
-      "why_ar": "cipro بيثبّط CYP1A2 (R-warfarin) وبيغيّر بكتيريا الأمعاء (vit K) فالـ INR بيعلى. نتابع INR بدري.",
+      "why_ar": "دواء ciprofloxacin بيثبط CYP1A2 وبيغير بكتيريا الأمعاء، وده ممكن يرفع INR ويزود خطر النزيف — عشان كده لازم نعيد INR خلال 3 إلى 5 أيام.",
       "wrong": {
-        "A": "غلط: إيقاف warfarin بيعرّض لجلطات.",
-        "B": "غلط: العكس هو الصح؛ التداخل ده بيزوّد تأثير الدوا مش بيقلله.",
-        "D": "غلط: warfarin مالوش تأثير على امتصاص cipro.",
-        "E": "غلط: فيه تداخل دوائي موثق بين الدواين دول، فمينفعش نقول مفيش."
+        "A": "Monitor and adjust warfarin rather than stopping it automatically.\nبنراقب ونعدّل مش بنوقف تلقائيًا.",
+        "B": "Ciprofloxacin INCREASES, not decreases, warfarin INR.\nالعكس: بيرفع INR.",
+        "D": "Warfarin does not chelate or impair ciprofloxacin absorption.\nمش بيقلل امتصاصه.",
+        "E": "A well-documented INR-raising interaction exists.\nفي تفاعل حقيقي ومهم."
       },
-      "trap_ar": "نسيان المضادات الحيوية مع warfarin.",
+      "trap_ar": "ظن إنه بينزل INR أو يوقف warfarin تلقائيًا.",
       "source": "Thrombosis Canada · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ciprofloxacin inhibits CYP1A2 (decreasing R-warfarin clearance) and alters vitamin K gut flora, which can significantly RAISE INR and bleeding risk — recheck INR within 3 to 5 days.",
+      "rule_en": "Ciprofloxacin + warfarin = INR RISES (check INR in 3–5 days and watch for bruising/bleeding).",
+      "rule_ar": "ciprofloxacin مع warfarin يرفع INR، عشان كده عيد التحليل خلال 3 إلى 5 أيام.",
+      "trap_en": "Choosing 'decrease' or routinely stopping warfarin."
     },
     {
       "id": "RQ-CVS-233",
@@ -7612,17 +7780,21 @@
         "E": "High-salt diet"
       },
       "ans": "A",
-      "why_ar": "الكحول بكمية كبيرة مرة واحدة بيثبّط تكسير warfarin فيعلّي INR. الاستخدام المزمن بيحفّز الإنزيمات فيقلّله. التدخين بيحفّز CYP1A2. فيتامين K بيقلّل INR.",
+      "why_ar": "الشرب الكحولي الثقيل المفاجئ (binge) بيثبط تكسير warfarin في الكبد ويرفع INR بسرعة، عكس الشرب المزمن والتدخين وفيتامين K اللي بينزلوا INR.",
       "wrong": {
-        "B": "غلط: التدخين بيقلّل تأثير warfarin شوية.",
-        "C": "غلط: الكحول المزمن بيحفّز الإنزيمات فيقلّل INR.",
-        "D": "غلط: فيتامين K بيقلّل INR مش بيزوّده، فده عكس المطلوب.",
-        "E": "غلط: الملح مالوش تأثير على INR."
+        "B": "Smoking induces CYP1A2 and may LOWER warfarin INR.\nالتدخين بينزل INR.",
+        "C": "Chronic heavy alcohol induces hepatic enzymes and LOWERS INR.\nالشرب المزمن بينزل INR.",
+        "D": "Vitamin K-rich greens antagonize warfarin and LOWER INR.\nالخضروات الورقية بتنزل INR.",
+        "E": "A high-salt diet raises BP/edema, not INR.\nالملح مش بيرفع INR."
       },
-      "trap_ar": "الخلط بين الحاد والمزمن.",
+      "trap_ar": "الخلط بين الشرب المفاجئ والمزمن.",
       "source": "Thrombosis Canada warfarin · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Acute binge alcohol drinking inhibits hepatic warfarin metabolism and spikes INR sharply. Chronic daily drinking induces enzymes and lowers INR.",
+      "rule_en": "Warfarin INR traps: (1) Binge alcohol = INR UP. (2) Chronic daily alcohol, smoking (CYP1A2 induction), and vitamin K intake = INR DOWN.",
+      "rule_ar": "الشرب المفاجئ يرفع INR، بينما الشرب المزمن والتدخين وفيتامين K بينزلوا INR.",
+      "trap_en": "Confusing binge alcohol with chronic alcohol or smoking."
     },
     {
       "id": "RQ-CVS-237",
@@ -7636,17 +7808,21 @@
         "E": "Gout flare"
       },
       "ans": "D",
-      "why_ar": "جراحة الركبة/الحوض من أعلى خطر VTE. وقاية: LMWH، rivaroxaban/apixaban، أو ASA (حسب الحالة) لمدة ~14 يوم للركبة.",
+      "why_ar": "جراحة تغيير مفصل الركبة فيها خطر عالٍ جدًا للجلطات الوريدية (DVT وPE)، عشان كده الوقاية الدوائية مطلوبة لمدة حوالي 10 إلى 14 يومًا.",
       "wrong": {
-        "A": "غلط: العدوى بتتمنع بمضاد قبل الجراحة بس مش السؤال.",
-        "B": "غلط: RLS مش خطر مرتبط بالجراحة.",
-        "C": "غلط: الهشاشة مضاعفة على المدى الطويل، مش مضاعفة حادة بتظهر بسرعة.",
-        "E": "غلط: النقرس مش المضاعفة الأساسية."
+        "A": "Cellulitis is not prevented with routine anticoagulant prophylaxis.\nمش السبب الأساسي لمضاد التجلط.",
+        "B": "Restless legs syndrome is unrelated.\nمالوش علاقة.",
+        "C": "Osteoporosis is not the acute postoperative complication needing anticoagulation.\nمش السبب.",
+        "E": "Gout flare is not prevented by anticoagulants.\nمش السبب."
       },
-      "trap_ar": "اختيار العدوى.",
+      "trap_ar": "اختيار التهاب الجلد أو النقرس بدل جلطة الساق والرئة.",
       "source": "Thrombosis Canada – VTE prophylaxis · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Major orthopedic knee replacement carries a high risk of venous thromboembolism (DVT/PE), requiring routine pharmacological prophylaxis (LMWH, rivaroxaban, apixaban, or step-down ASA) for ~10 to 14 days.",
+      "rule_en": "Knee arthroplasty (TKA) VTE prophylaxis = ~10 to 14 days; Hip arthroplasty (THA) = up to ~35 days.",
+      "rule_ar": "مدة الوقاية: الركبة 10 إلى 14 يومًا، والحوض حتى 35 يومًا.",
+      "trap_en": "Picking cellulitis or gout instead of the classic postoperative orthopedic DVT/PE threat."
     },
     {
       "id": "RQ-CVS-238",
@@ -7660,17 +7836,21 @@
         "E": "Fold the top band down if it feels tight"
       },
       "ans": "D",
-      "why_ar": "تتلبس الصبح قبل ما الرجل تورم وتتشال بالليل. المقاس بيتقاس صح (مش أكبر)، وتتغير كل 3–6 شهور لأنها بتفقد الضغط.",
+      "why_ar": "الشراب الضاغط بيتلبس الصبح أول ما تصحى قبل ما الرجل تورم، ويتلبس طول النهار، ويتقلع وقت النوم.",
       "wrong": {
-        "A": "غلط: بتتغير كل 3–6 شهور مش كل سنة.",
-        "B": "غلط: المقاس الأكبر بيضيّع الضغط المطلوب.",
-        "C": "غلط: بالليل وانت نايم الرجل مرفوعة ومش محتاجها؛ الوقت الصح الصبح.",
-        "E": "غلط: ثني الحافة بيعمل ضغط زي الرباط ويعطّل الدورة."
+        "A": "Replace every 3 to 6 months (elasticity wears out before 12 months).\nبيتغير كل 3 إلى 6 شهور مش سنة.",
+        "B": "Buying a larger size removes therapeutic compression gradient.\nمقاس أكبر يضيع الفايدة.",
+        "C": "Wear during daytime standing/walking and remove at bedtime.\nيتقلع بالليل مش يتلبس بالليل.",
+        "E": "Folding the top band creates a dangerous tourniquet effect.\nثني الطرف يعمل ضغط يمنع الدورة."
       },
-      "trap_ar": "افتكار إن المقاس الأكبر أريح وأحسن.",
+      "trap_ar": "شراء مقاس أكبر للراحة أو ثني الحرف العلوي.",
       "source": "Thrombosis Canada compression stockings · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Graduated compression stockings should be put on FIRST thing in the morning before legs swell, worn during waking hours, and removed at bedtime.",
+      "rule_en": "Compression stocking counseling: (1) Apply morning, remove night. (2) Fit properly (measured — never buy larger!). (3) NEVER fold down the top band (tourniquet!). (4) Replace every 3 to 6 months when elasticity fades.",
+      "rule_ar": "تعليمات الشراب الضاغط: الصبح لحد بالليل، مقاس مظبوط بالقياس، ممنوع ثني الطرف العلوي، ويتغير كل 3 إلى 6 شهور.",
+      "trap_en": "Buying one size bigger or folding down the top band if tight."
     },
     {
       "id": "RQ-CVS-243",
@@ -7684,17 +7864,21 @@
         "E": "aPTT"
       },
       "ans": "B",
-      "why_ar": "LMWH مش محتاج INR ولا aPTT. بنتابع الصفائح (HIT) والهيموجلوبين (نزيف) والكرياتينين (بيتراكم لو CrCl < 30). anti-Xa للحوامل، السمنة الشديدة، الفشل الكلوي، الأطفال.",
+      "why_ar": "دواء enoxaparin مش محتاج INR ولا aPTT روتينيًا. بنتابع CBC (الصفائح عشان HIT والهيموجلوبين عشان النزيف) والكرياتينين (لأنه بيتراكم تحت CrCl 30). وتحليل anti-Xa فقط لحالات خاصة زي الحمل أو السمنة الشديدة أو ضعف الكلى الشديد.",
       "wrong": {
-        "A": "غلط: الـ INR لمتابعة warfarin مش enoxaparin.",
-        "C": "غلط: الـ fibrinogen مش متابعة روتينية للـ LMWH.",
-        "D": "غلط: الـ PT مش بيقيس تأثير enoxaparin.",
-        "E": "غلط: الـ aPTT لمتابعة unfractionated heparin، وما بيتأثرش كفاية بالـ LMWH."
+        "A": "INR monitors warfarin, not LMWH.\nINR لـ warfarin فقط.",
+        "C": "Fibrinogen is not routine LMWH monitoring.\nمش متابعة روتينية.",
+        "D": "PT monitors warfarin, not LMWH.\nPT لـ warfarin.",
+        "E": "aPTT monitors UFH infusion, not routine LMWH.\naPTT لـ UFH مش LMWH."
       },
-      "trap_ar": "الخلط بين متابعة الهيبارين العادي (aPTT) والـ LMWH.",
+      "trap_ar": "اختيار aPTT (ده لـ UFH) أو INR (ده لـ warfarin).",
       "source": "Thrombosis Canada: Low molecular weight heparins · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "LMWH (enoxaparin) does NOT require routine INR or aPTT. Monitor CBC (platelets for HIT, hemoglobin for bleeding) and serum creatinine (renal accumulation if CrCl < 30). Reserve anti-Xa levels for special populations (pregnancy, extreme weights, severe CKD, pediatrics).",
+      "rule_en": "LMWH monitoring: CBC (platelets/Hgb) and SCr/CrCl. Anti-Xa ONLY in special cases (pregnancy, severe CKD, extreme obesity/low weight, children).",
+      "rule_ar": "متابعة LMWH: صورة دم (صفائح وهيموجلوبين) وكرياتينين. anti-Xa للحالات الخاصة فقط.",
+      "trap_en": "Choosing aPTT (that's UFH!) or INR (that's warfarin!)."
     },
     {
       "id": "RQ-CVS-260",
@@ -7708,17 +7892,21 @@
         "E": "Bridge with therapeutic LMWH (e.g., enoxaparin), stopping it 24 h before surgery"
       },
       "ans": "E",
-      "why_ar": "bridging بس للخطر العالي (صمام ميكانيكي ميترال، جلطة حديثة < 3 شهور، إلخ). نبدأ LMWH لما INR ينزل، آخر جرعة 24 ساعة قبل العملية. معظم مرضى الـ AF مش محتاجين bridging (BRIDGE).",
+      "why_ar": "لمريض عالي الخطورة جدًا للجلطة (زي صمام ميترالي ميكانيكي) هيوقف warfarin 5 أيام قبل العملية: لازم يعمل bridging بـ LMWH علاجي لحد ما يوصل لـ 24 ساعة قبل العملية (آخر جرعة قبلها بيوم).",
       "wrong": {
-        "A": "غلط: ترك مريض عالي الخطر من غير حماية بيعرضه لجلطة.",
-        "B": "غلط: الـ DOACs ممنوعة مع الصمامات الميكانيكية.",
-        "C": "غلط: clopidogrel مضاد صفائح وبيزود النزيف في العملية من غير حماية كافية.",
-        "D": "غلط: ASA مضاد صفائح مش بيحمي من جلطات الصمام زي مضاد التجلط."
+        "A": "No anticoagulation puts a mechanical mitral valve at very high fatal thrombosis risk.\nخطر جلطة قاتلة على الصمام.",
+        "B": "Dabigatran is strictly contraindicated in mechanical valves.\nmمنوع في الصمامات الميكانيكية.",
+        "C": "Clopidogrel does not protect mechanical heart valves.\nمش بديل لصمام ميكانيكي.",
+        "D": "ASA does not protect mechanical heart valves.\nمش بديل لصمام ميكانيكي."
       },
-      "trap_ar": "استخدام DOAC مع صمام ميكانيكي.",
+      "trap_ar": "تحويل صمام ميكانيكي إلى dabigatran أو إلغاء bridging لمريض صمام ميترالي ميكانيكي.",
       "source": "Thrombosis Canada: Perioperative anticoagulant management · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a VERY HIGH thrombotic-risk patient (such as a mechanical mitral valve) stopping warfarin 5 days before surgery, bridge with therapeutic LMWH (enoxaparin) once INR falls subtherapeutic — stopping the last LMWH dose 24 hours before surgery.",
+      "rule_en": "LMWH bridging criteria: (1) Mechanical mitral valve (or older aortic), recent VTE/stroke < 3 mo, or severe thrombophilia. (2) Most non-valvular AF patients do NOT need bridging (BRIDGE trial). (3) Last LMWH dose = 24 hours pre-op (give half dose if BID? Check Thrombosis Canada — last full dose morning day −1, 24 h before).",
+      "rule_ar": "الـ bridging بـ LMWH بيكون فقط للخطر العالي جدًا (صمام ميترالي ميكانيكي أو جلطة حديثة أقل من 3 شهور)، وآخر جرعة قبل العملية بـ 24 ساعة.",
+      "trap_en": "Switching a mechanical valve to dabigatran or skipping bridging in a mechanical mitral valve."
     },
     {
       "id": "RQ-CVS-267",
@@ -7732,17 +7920,21 @@
         "E": "Interaction only with pravastatin"
       },
       "ans": "C",
-      "why_ar": "clarithromycin مثبط CYP3A4 وبيرفع INR. نتابع INR خلال 3–5 أيام. azithromycin أقل تفاعل.",
+      "why_ar": "دواء clarithromycin بيثبط CYP3A4 فيرفع INR ويزود خطر النزيف مع warfarin — لازم تتابع INR خلال 3 إلى 5 أيام (وممكن azithromycin كبديل أقل تفاعلًا).",
       "wrong": {
-        "A": "غلط: التفاعل مثبت وممكن يعمل نزيف.",
-        "B": "غلط: نتابع INR ونظبط الجرعة، مش نوقف للأبد.",
-        "D": "غلط: clarithromycin بيرفع INR مش بيقلله لأنه بيثبط الكسر.",
-        "E": "غلط: pravastatin مش بيتكسر بـ CYP3A4 فتفاعله ضعيف."
+        "A": "Significant INR elevation occurs with clarithromycin.\nفي تفاعل حقيقي ومهم.",
+        "B": "Warfarin is monitored/adjusted rather than stopped permanently.\nبنراقب مش بنوقف للأبد.",
+        "D": "Clarithromycin RAISES INR, not lowers it.\nبيرفع INR مش بينزله.",
+        "E": "Simvastatin/lovastatin/atorvastatin interact strongly — NOT pravastatin — and warfarin also interacts.\npravastatin مش 3A4 وwarfarin بيتفاعل بقوة."
       },
-      "trap_ar": "pravastatin في الاختيارات؛ simvastatin/atorvastatin هما اللي بيتفاعلوا.",
+      "trap_ar": "ظن إن clarithromycin بيتفاعل مع الستاتين فقط ومش مع warfarin.",
       "source": "CPS clarithromycin; Thrombosis Canada warfarin · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clarithromycin inhibits CYP3A4 (reducing R-warfarin clearance) and alters gut flora, which can significantly raise INR and bleeding risk — check INR closely within 3 to 5 days (azithromycin is a safer alternative).",
+      "rule_en": "Macrolide interaction with warfarin: clarithromycin and erythromycin strongly raise INR; azithromycin has minimal CYP interaction (still monitor INR during acute infection!).",
+      "rule_ar": "clarithromycin وerythromycin بيرفعوا INR بقوة، بينما azithromycin أقل تفاعلًا (مع متابعة INR برضو بسبب العدوى).",
+      "trap_en": "Thinking clarithromycin only interacts with statins and not warfarin."
     },
     {
       "id": "RQ-CVS-271",
@@ -7756,17 +7948,21 @@
         "E": "No routine INR monitoring; watch for signs of bleeding; take 15/20 mg doses with food"
       },
       "ans": "E",
-      "why_ar": "rivaroxaban مش محتاج INR. نتابع النزيف والكلى. جرعات 15 و20 mg لازم مع الأكل علشان الامتصاص. الإيقاف من غير خطة بيزود الجلطات.",
+      "why_ar": "أهم نصائح rivaroxaban: مش محتاج تحليل INR روتيني، راقب علامات النزيف، خد جرعات 15 و20 mg مع الأكل لضمان الامتصاص، ومتوقفش الدواء فجأة بدون طبيب.",
       "wrong": {
-        "A": "غلط: INR مش بيقيس مفعول rivaroxaban.",
-        "B": "غلط: مضاعفة الجرعة بتزود النزيف؛ لو نسي ياخدها في نفس اليوم.",
-        "C": "غلط: فيتامين K مالوش تأثير على DOACs.",
-        "D": "غلط: الإيقاف المفاجئ بيزود خطر السكتة."
+        "A": "Rivaroxaban does NOT require weekly INR monitoring.\nمش محتاج INR.",
+        "B": "Never double the dose for a missed day.\nممنوع مضاعفة الجرعة.",
+        "C": "Vitamin K/green vegetables do NOT interact with rivaroxaban.\nمفيش تفاعل مع الخضار.",
+        "D": "Abruptly stopping spikes stroke/VTE risk sharply.\nالإيقاف المفاجئ خطر جلطة."
       },
-      "trap_ar": "نسيان إن الجرعات العالية من rivaroxaban لازم مع الأكل.",
+      "trap_ar": "تطبيق نصائح warfarin (الخضار وINR) على rivaroxaban.",
       "source": "CPS rivaroxaban; Thrombosis Canada · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Key rivaroxaban counseling: NO routine INR monitoring is needed, watch for signs of bleeding, take 15 mg and 20 mg doses WITH food for absorption, and never stop abruptly without a physician plan.",
+      "rule_en": "Patient DOAC counseling essentials: adherence matters (short half-life), no INR, report bleeding immediately, no OTC NSAIDs/ASA without asking, 15/20 mg rivaroxaban with food.",
+      "rule_ar": "الالتزام اليومي أساسي لأن عمر نصفه قصير، بدون INR، إبلاغ فوري عن أي نزيف، تجنّب NSAIDs بدون استشارة، و15/20 mg مع الأكل.",
+      "trap_en": "Applying warfarin counseling (weekly INR, avoid green vegetables) to rivaroxaban."
     },
     {
       "id": "RQ-CVS-273",
@@ -7780,17 +7976,21 @@
         "E": "Mechanical heart valve thromboprophylaxis"
       },
       "ans": "C",
-      "why_ar": "ASA/ER-dipyridamole خيار لمنع تكرار الـ stroke/TIA غير الناتج عن القلب (Canadian Stroke Best Practices، مع ASA أو clopidogrel كبدائل). مشكلته صداع.",
+      "why_ar": "تركيبة ASA مع extended-release dipyridamole تُستخدم أساسًا للوقاية الثانوية بعد السكتة الإقفارية أو TIA غير الناتجة عن القلب (ومن أشهر أعراضها الصداع).",
       "wrong": {
-        "A": "الـ DVT علاجه anticoagulation.",
-        "B": "الـ AF محتاج anticoagulant (DOAC) مش antiplatelets.",
-        "D": "الـ primary prevention بالـ ASA مش مُوصى بيه روتينياً.",
-        "E": "الصمامات الميكانيكية محتاجة warfarin."
+        "A": "Acute DVT requires anticoagulants, not antiplatelets.\nDVT محتاج مضاد تجلط.",
+        "B": "AF stroke prevention requires oral anticoagulation (DOAC/warfarin).\nAF محتاج مضاد تجلط.",
+        "D": "Not recommended for primary prevention in healthy adults.\nمش للوقاية الأولية.",
+        "E": "Mechanical valves strictly require warfarin.\nالصمام الميكانيكي يحتاج warfarin فقط."
       },
-      "trap_ar": "AF/valve = anticoagulant؛ non-cardioembolic stroke = antiplatelet.",
+      "trap_ar": "اختيارها للرجفان الأذيني أو الجلطة الوريدية.",
       "source": "Antiplatelet indications · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "ASA plus extended-release dipyridamole is used mainly for secondary prevention after a non-cardioembolic ischemic stroke or TIA (alternative to ASA or clopidogrel; headache is a common side effect).",
+      "rule_en": "Non-cardioembolic stroke/TIA antiplatelet options (Canadian Stroke Best Practices): ASA alone, clopidogrel 75 mg daily, or ASA/ER-dipyridamole. Never use for AF or mechanical valves!",
+      "rule_ar": "مضادات الصفائح بعد السكتة غير القلبية: ASA لوحده، clopidogrel 75 mg، أو ASA مع ER-dipyridamole (مش لـ AF ولا للصمام الميكانيكي!).",
+      "trap_en": "Choosing AF stroke prevention or acute DVT."
     },
     {
       "id": "RQ-CVS-275",
@@ -7804,17 +8004,21 @@
         "E": "Take an aspirin before every flight"
       },
       "ans": "C",
-      "why_ar": "السفر الطويل (أكتر من 8 ساعات) عامل خطر للـ DVT، وخصوصاً مع جراحة قريبة. الوقاية: حركة وتمارين سمانة، سوائل، جوارب ضاغطة. اللي عندهم خطر عالي جداً ممكن ياخدوا LMWH بقرار الطبيب، والـ ASA مش موصى بيه كوقاية روتينية للسفر.",
+      "why_ar": "في رحلات الطيران الطويلة (أكتر من 8 ساعات خصوصًا بعد عملية قريبة): المشي في الممر، تمارين السمانة، شرب سوائل، والجوارب الضاغطة هي أفضل إجراءات الوقاية. الأسبرين مش موصى بيه روتينيًا للسفر.",
       "wrong": {
-        "A": "فيتامين K في الأكل مش له دور هنا، المريض مش على warfarin.",
-        "B": "منع الطيران مش عملي، والوقاية بالحركة والجوارب كفاية لأغلب الناس.",
-        "D": "قلة الحركة هي السبب الأساسي للخطر، فده عكس النصيحة.",
-        "E": "الـ ASA مش موصى بيه لوقاية الـ DVT في السفر."
+        "A": "Avoiding vitamin K is unnecessary and unrelated to DVT prevention.\nملوش علاقة بالوقاية.",
+        "B": "Lifetime flight avoidance is unnecessary.\nمش مطلوب منع السفر للأبد.",
+        "D": "Inactivity worsens venous stasis and raises DVT risk.\nقلة الحركة بتزوّد خطر الجلطة.",
+        "E": "Routine ASA before flights is NOT recommended for VTE prevention.\nASA غير موصى به روتينيًا للسفر."
       },
-      "trap_ar": "aspirin بيبان منطقي؛ الوقاية = حركة مع جوارب، والخطر العالي LMWH.",
+      "trap_ar": "نصيحة أخذ أسبرين قبل كل سفر طويل — ده مش مدعوم في الإرشادات.",
       "source": "Travel VTE · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "On long flights (> 8 hours, especially soon after surgery), regular aisle walking, calf exercises, hydration, and graduated compression stockings are the best general measures to prevent travel-related DVT. ASA is NOT recommended for routine travel prophylaxis.",
+      "rule_en": "Travel VTE prophylaxis: (1) Non-drug core: walk/calf exercises q1–2h, hydrate, avoid excess alcohol, graduated compression stockings. (2) Very high-risk patients: physician may consider LMWH. (3) ASA is NOT recommended routinely for travel VTE.",
+      "rule_ar": "وقاية جلطات السفر الطويل: حركة وتمارين سمانة وسوائل وشراب ضاغط؛ وللخطر العالي جدًا ممكن LMWH بقرار طبيب. ASA مش موصى به روتينيًا.",
+      "trap_en": "Recommending taking an aspirin before every long flight (not guideline-supported!)."
     },
     {
       "id": "RQ-CVS-276",
@@ -7828,17 +8032,21 @@
         "E": "LMWH has predictable pharmacokinetics and usually needs no routine monitoring"
       },
       "ans": "B",
-      "why_ar": "الـ LMWH بيتخرج بالكلى، فلو CrCl أقل من 30 بيتراكم وبيحتاج تعديل أو بديل (UFH هو الأفضل في الفشل الكلوي الشديد لأنه مش معتمد على الكلى وقصير ويتعكس كامل). والـ LMWH عمره أطول من الـ UFH مش أقصر.",
+      "why_ar": "الجملة الغلط هي إن LMWH عمره أقصر واختيار أول تحت CrCl 30! بالعكس: LMWH عمره أطول وبيتراكم في الفشل الكلوي، عشان كده UFH هو المفضل لما CrCl ينزل تحت 30.",
       "wrong": {
-        "A": "مش ده: الـ protamine بيعكس الـ UFH كامل والـ LMWH جزئياً بس.",
-        "C": "مش ده: الـ UFH بيتابع بالـ aPTT أو anti-Xa حسب المستشفى.",
-        "D": "مش ده: جرعة الـ UFH فعلاً بالوزن (bolus ثم infusion حسب البروتوكول).",
-        "E": "مش ده: من مميزات الـ LMWH إن الحرائك متوقعة ومش محتاج aPTT."
+        "A": "Correct: protamine fully reverses UFH and only partially (~60%) reverses LMWH.\nجملة صحيحة.",
+        "C": "Correct: UFH infusion is monitored by aPTT or anti-Xa.\nجملة صحيحة.",
+        "D": "Correct: standard VTE UFH dosing uses 80 units/kg bolus then 18 units/kg/h.\nجملة صحيحة.",
+        "E": "Correct: LMWH has predictable PK with no routine lab monitoring in most patients.\nجملة صحيحة."
       },
-      "trap_ar": "فشل كلوي شديد = UFH، مش LMWH.",
+      "trap_ar": "تفويت كلمة INCORRECT.",
       "source": "Thrombosis Canada · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Saying LMWH has a shorter half-life than UFH and is the drug of choice when CrCl < 30 mL/min is INCORRECT. LMWH has a LONGER half-life, accumulates renally when CrCl < 30 mL/min, and UFH is preferred in severe renal failure.",
+      "rule_en": "UFH vs LMWH key contrasts: (1) UFH: short t½, non-renal clearance (best if CrCl < 30!), aPTT/anti-Xa monitoring, 100% reversed by protamine. (2) LMWH: longer t½, renal clearance (caution/avoid < 30), predictable/no routine lab, partial (~60%) protamine reversal.",
+      "rule_ar": "الفرق بين UFH وLMWH: (1) UFH عمره قصير، مش معتمد على الكلى (الأفضل تحت 30)، بيتعكس 100% بـ protamine. (2) LMWH عمره أطول، معتمد على الكلى، وبيتعكس جزئيًا (~60%) بـ protamine.",
+      "trap_en": "Missing the word INCORRECT."
     },
     {
       "id": "RQ-CVS-277",
@@ -7852,17 +8060,21 @@
         "E": "Enoxaparin"
       },
       "ans": "E",
-      "why_ar": "نسب anti-Xa:anti-IIa تقريباً: enoxaparin ~3.8، nadroparin ~3.5، dalteparin ~2.7، tinzaparin ~1.9، والـ UFH = 1. علشان كده الـ tinzaparin أقرب للـ UFH ووزنه الجزيئي أكبر.",
+      "why_ar": "دواء enoxaparin له أعلى نسبة نشاط anti-Xa إلى anti-IIa (حوالي 3.8:1)، بعده nadroparin (3.5)، ثم dalteparin (2.7)، ثم tinzaparin (1.9)، وUFH يساوي 1:1.",
       "wrong": {
-        "A": "الـ nadroparin قريب (حوالي 3.5) بس أقل شوية من الـ enoxaparin.",
-        "B": "الـ UFH نسبته 1:1 تقريباً، ومش LMWH أصلاً.",
-        "C": "الـ dalteparin نسبته حوالي 2.7، أقل من الـ enoxaparin.",
-        "D": "الـ tinzaparin أقل نسبة بين الـ LMWHs (حوالي 1.9)."
+        "A": "Nadroparin (~3.5:1) is slightly lower than enoxaparin (~3.8:1).\nأقل قليلًا من enoxaparin.",
+        "B": "UFH has a balanced 1:1 ratio.\nUFH نسبته 1:1.",
+        "C": "Dalteparin (~2.7:1) is lower than enoxaparin.\nأقل من enoxaparin.",
+        "D": "Tinzaparin (~1.9:1) has the lowest ratio among LMWHs (closest to UFH).\nأقل نسبة بين LMWHs."
       },
-      "trap_ar": "tinzaparin أكبر وزن = أقل selectivity.",
+      "trap_ar": "الخلط بين enoxaparin وtinzaparin.",
       "source": "LMWH pharmacology · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among the listed agents, enoxaparin has the highest anti-Xa to anti-IIa activity ratio (~3.8:1), followed by nadroparin (~3.5:1), dalteparin (~2.7:1), tinzaparin (~1.9:1), and UFH (1:1).",
+      "rule_en": "Remember the anti-Xa:anti-IIa ratio ladder: enoxaparin (~3.8) > nadroparin (~3.5) > dalteparin (~2.7) > tinzaparin (~1.9) > UFH (1.0). Higher ratio means smaller fragments and stronger renal dependence!",
+      "rule_ar": "ترتيب النسبة: enoxaparin الأعلى (3.8) ثم nadroparin (3.5) ثم dalteparin (2.7) ثم tinzaparin (1.9) ثم UFH (1).",
+      "trap_en": "Confusing tinzaparin (largest LMWH, lowest ratio, least renal accumulation) with enoxaparin (highest ratio)."
     },
     {
       "id": "RQ-CVS-291",
@@ -7876,17 +8088,21 @@
         "E": "Enoxaparin long term"
       },
       "ans": "D",
-      "why_ar": "خوارزمية CCS (CHADS-65): عمره أكتر من 65 = OAC، والـ DOAC مفضل على الـ warfarin. الـ apixaban بيتقلل لـ 2.5 mg مرتين بس لو فيه 2 من 3: سن 80 أو أكتر، وزن 60 kg أو أقل، كرياتينين 133 أو أكتر. هنا عنده السن بس، فالجرعة 5 mg مرتين. الـ dabigatran في 80 سنة وأكتر = 110 mg مرتين في كندا.",
+      "why_ar": "مريض 86 سنة عنده AF ومحتاج DOAC. تخفيض جرعة apixaban إلى 2.5 mg مرتين بيتطلب شرطين من تلاتة: (1) السن 80 أو أكتر، (2) الوزن 60 kg أو أقل، (3) الكرياتينين 133 µmol/L أو أعلى. هنا عنده شرط السن بس (وزنه 72 وكرياتينين 110)، فالجرعة الكاملة الصحيحة هي 5 mg مرتين يوميًا.",
       "wrong": {
-        "A": "ASA + clopidogrel أقل فعالية من الـ OAC ونزيفه مش أقل بكتير.",
-        "B": "سن 86 مع ضغط مع سكر = خطر عالي ولازم مضاد تجلط.",
-        "C": "الـ ASA مش وقاية كافية من السكتة في الـ AF وCCS ما بتوصيش بيه لوحده.",
-        "E": "الـ LMWH طويل المدى مش اختيار للـ AF في الأحوال العادية."
+        "A": "Antiplatelets are inferior to DOACs for AF stroke prevention.\nأضعف بكتير من DOAC.",
+        "B": "Withholding OAC at age 86 with HTN/DM leaves very high stroke risk.\nخطر سكتة عالٍ جدًا.",
+        "C": "ASA 81 mg is inadequate in CHADS-65 positive AF.\nASA غير كافٍ.",
+        "E": "Long-term enoxaparin is unnecessary when oral DOACs are preferred.\nمش علاج طويل المدى مفضل."
       },
-      "trap_ar": "تقليل جرعة apixaban بسبب السن لوحده؛ لازم 2 من 3 معايير.",
+      "trap_ar": "تقليل جرعة apixaban لمجرد إن السن 86 بدون التأكد من تحقق شرطين من تلاتة.",
       "source": "CCS AF 2020 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "An 86-year-old with AF needs oral anticoagulation (CCS CHADS-65), DOAC preferred. Apixaban dose reduction (2.5 mg BID) requires at least 2 of 3 criteria: age ≥ 80, weight ≤ 60 kg, or SCr ≥ 133 µmol/L. He meets ONLY age (72 kg, SCr 110), so the correct dose is full-dose apixaban 5 mg BID.",
+      "rule_en": "Apixaban AF dose reduction rule — need ≥ 2 of 3 (ABC): (1) Age ≥ 80 years. (2) Body weight ≤ 60 kg. (3) Creatinine ≥ 133 µmol/L (1.5 mg/dL). Only 1 criterion = STAY at 5 mg BID! (Contrast dabigatran: 110 mg BID at age ≥ 80 in Canada.)",
+      "rule_ar": "شرط تخفيض apixaban في AF هو اتنين من تلاتة: سن ≥ 80، وزن ≤ 60 kg، كرياتينين ≥ 133 µmol/L. شرط واحد فقط يبقى ياخد 5 mg مرتين يوميًا!",
+      "trap_en": "Reflexively reducing apixaban just because the patient is 86 years old."
     },
     {
       "id": "RQ-CVS-307",
@@ -7900,17 +8116,21 @@
         "E": "ASA 325 mg daily"
       },
       "ans": "C",
-      "why_ar": "علاج الـ DVT: DOAC من الأول (rivaroxaban 15 mg مرتين 21 يوم ثم 20 mg يومياً، أو apixaban 10 mg مرتين 7 أيام ثم 5 mg مرتين) أو LMWH بجرعة علاجية مع warfarin لحد ما الـ INR يبقى 2–3 يومين متتاليين (5 أيام على الأقل). الـ warfarin لوحده في الأول ممنوع (procoagulant مبكر).",
+      "why_ar": "في جلطة الساق الحادة مع كلى طبيعية وبدون سرطان، rivaroxaban بجرعة 15 mg مرتين يوميًا لمدة 21 يومًا ثم 20 mg مرة يوميًا مع الأكل هو علاج خط أول مباشر من الفم.",
       "wrong": {
-        "A": "الـ clopidogrel antiplatelet ومالوش دور في علاج الـ DVT.",
-        "B": "40 mg مرة يومياً جرعة وقاية، مش علاج.",
-        "D": "الـ warfarin لوحده في البداية خطر لأنه بيقلل protein C الأول.",
-        "E": "الـ ASA مش علاج للـ DVT الحاد."
+        "A": "Clopidogrel does not treat acute venous thromboembolism.\nمش علاج لجلطة الأوردة.",
+        "B": "Enoxaparin 40 mg daily is PROPHYLAXIS, far below therapeutic DVT dosing.\nدي جرعة وقاية مش علاج.",
+        "D": "Warfarin alone from day 1 risks clot progression and skin necrosis.\nwarfarin لوحده أول يوم خطر.",
+        "E": "ASA is NOT acute DVT treatment.\nASA مش علاج لـ DVT."
       },
-      "trap_ar": "\"enoxaparin + warfarin\" صح برضو بس لازم جرعة علاجية؛ DOAC مفضل.",
+      "trap_ar": "اختيار جرعة الوقاية 40 mg من enoxaparin بدل الجرعة العلاجية، أو warfarin لوحده.",
       "source": "Thrombosis Canada DVT treatment · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For acute proximal DVT with normal kidney function and no cancer, oral rivaroxaban 15 mg BID for 21 days followed by 20 mg daily (with food) is a first-line single-drug regimen per Thrombosis Canada.",
+      "rule_en": "Acute DVT options (no severe CKD): rivaroxaban (15 BID × 21 d, then 20 daily), apixaban (10 BID × 7 d, then 5 BID), OR LMWH (≥ 5 d) bridged to warfarin (INR 2–3 × 24 h).",
+      "rule_ar": "خيارات DVT الحادة: rivaroxaban أو apixaban مباشرة بالفم، أو LMWH علاجي 5 أيام متداخل مع warfarin.",
+      "trap_en": "Picking PROPHYLACTIC enoxaparin 40 mg daily (treatment requires 1 mg/kg BID or 1.5 mg/kg daily!) or warfarin alone."
     },
     {
       "id": "RQ-CVS-317",
@@ -7924,17 +8144,21 @@
         "E": "Bridge with therapeutic enoxaparin in all patients"
       },
       "ans": "B",
-      "why_ar": "دراسة BRIDGE: في الـ AF من غير صمام ميكانيكي، الـ bridging بالـ LMWH بيزوّد النزيف من غير ما يقلل الجلطات. وقف الـ warfarin 5 أيام قبل العملية وارجعه بعدها بـ 12–24 ساعة لو النزيف تحت السيطرة. الـ bridging لصمام ميكانيكي أو جلطة حديثة جداً.",
+      "why_ar": "حسب Thrombosis Canada ودراسة BRIDGE: في مرضى AF غير الصمامي (بدون صمام ميكانيكي أو سكتة حديثة)، بنوقف warfarin قبل العملية بـ 5 أيام وغالباً مش بنحتاج bridging بـ LMWH لأنه بيزود النزيف من غير ما يقلل الجلطات.",
       "wrong": {
-        "A": "جراحة عالية خطر النزيف محتاجة إيقاف الـ warfarin.",
-        "C": "الـ clopidogrel مش بديل للـ warfarin في الـ AF.",
-        "D": "الـ ASA مش بديل فعال للـ anticoagulant ومش بيحمي من السكتة في الـ AF.",
-        "E": "الـ bridging للكل بيزوّد النزيف من غير فايدة في الـ AF العادي."
+        "A": "High-bleeding surgery requires holding warfarin beforehand.\nلازم يتوقف قبل عملية عالية النزيف.",
+        "C": "Clopidogrel increases surgical bleeding without replacing anticoagulation.\nمش بديل ويزود النزيف.",
+        "D": "ASA does not replace warfarin and raises perioperative bleeding.\nمش بديل ويزود النزيف.",
+        "E": "Universal bridging causes excess major bleeding (BRIDGE trial).\nيزوّد النزيف بدون فايدة."
       },
-      "trap_ar": "\"bridge everyone\" قديم؛ AF بدون صمام = no bridging.",
+      "trap_ar": "عمل bridging لكل مرضى warfarin تلقائيًا.",
       "source": "Thrombosis Canada perioperative · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Thrombosis Canada (BRIDGE trial), for non-valvular AF patients (no mechanical valve, no recent stroke) stopping warfarin 5 days before elective high-bleeding-risk surgery, heparin/LMWH bridging is generally NOT needed because bridging raises bleeding without reducing thromboembolism.",
+      "rule_en": "BRIDGE trial takeaway: hold warfarin 5 days pre-op; skip LMWH bridging in average-risk non-valvular AF. Reserve bridging strictly for very high thrombotic risk (mechanical mitral valve, recent stroke/VTE < 3 mo).",
+      "rule_ar": "قاعدة BRIDGE: أوقف warfarin 5 أيام قبل العملية ومتعملش bridging روتيني لمرضى AF العاديين؛ الـ bridging للخطر العالي جدًا فقط.",
+      "trap_en": "Bridging ALL warfarin patients automatically out of outdated habit."
     },
     {
       "id": "RQ-CVS-335",
@@ -7948,17 +8172,21 @@
         "E": "Clarithromycin"
       },
       "ans": "A",
-      "why_ar": "Carbamazepine (وrifampin وphenytoin المزمن) inducers لـ CYP2C9/3A4 → بيقللوا مستوى الوارفارين → INR يقل → خطر جلطة. الباقي inhibitors بيعلوا الـ INR.",
+      "why_ar": "دواء carbamazepine محفز إنزيمات بيسرّع تكسير warfarin فبينزل INR ويزود خطر الجلطات. باقي الاختيارات كلها مثبطات بترفع INR.",
       "wrong": {
-        "B": "SMX-TMP بيثبط 2C9 ويعلي الـ INR بقوة.",
-        "C": "Fluconazole بيثبط 2C9 ويعلي الـ INR بقوة.",
-        "D": "Ciprofloxacin بيعلي الـ INR، وده مش الجواب الصحيح.",
-        "E": "Clarithromycin بيثبط 3A4 ويعلي الـ INR."
+        "B": "TMP-SMX strongly inhibits CYP2C9 and RAISES INR.\nبيرفع INR بقوة.",
+        "C": "Fluconazole strongly inhibits CYP2C9 and RAISES INR.\nبيرفع INR بقوة.",
+        "D": "Ciprofloxacin inhibits CYP1A2 and RAISES INR.\nبيرفع INR.",
+        "E": "Clarithromycin inhibits CYP3A4 and RAISES INR.\nبيرفع INR."
       },
-      "trap_ar": "اختيار أي مضاد حيوي لأنه \"بيغير بكتيريا الأمعاء\".",
+      "trap_ar": "عكس اتجاه المحفزات والمثبطات.",
       "source": "Thrombosis Canada warfarin interactions · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Carbamazepine is a strong CYP2C9/3A4 inducer that speeds up warfarin clearance and DECREASES INR (risking clotting). The other four options are CYP inhibitors that RAISE INR.",
+      "rule_en": "Enzyme inducer vs inhibitor summary: carbamazepine, rifampin, phenobarbital, St. John's wort = LOWER INR. TMP-SMX, fluconazole, ciprofloxacin, clarithromycin = RAISE INR.",
+      "rule_ar": "المحفزات بتنزل INR، والمثبطات بترفع INR.",
+      "trap_en": "Confusing inhibitors (up) with inducers (down)."
     },
     {
       "id": "RQ-CVS-339",
@@ -7972,17 +8200,21 @@
         "E": "INR rises only after 1 year"
       },
       "ans": "B",
-      "why_ar": "Amiodarone بيثبط CYP2C9 و3A4 → الوارفارين يعلى والـ INR يزيد خلال أسابيع (نصف عمر amiodarone طويل جدًا). نقلل الوارفارين ونقيس INR كل أسبوع في الأول.",
+      "why_ar": "دواء amiodarone بيثبط CYP2C9 و3A4 فبيرفع INR تدريجيًا على مدى أسابيع. عشان كده بنقلل جرعة warfarin من 30 إلى 50% ونتابع INR أسبوعيًا في البداية.",
       "wrong": {
-        "A": "Amiodarone inhibitor مش inducer، فالـ INR بيعلى مش بيقل.",
-        "C": "الدمج مسموح مع تعديل الجرعة والمراقبة.",
-        "D": "فيه تفاعل مهم وموثق، وده مش الجواب الصحيح.",
-        "E": "التأثير بيبان خلال أسابيع مش سنة."
+        "A": "INR RISES (not falls) with amiodarone.\nالعكس: INR بيرتفع.",
+        "C": "They may be used together safely with dose reduction and weekly INR monitoring.\nممكن مع تقليل الجرعة والمتابعة.",
+        "D": "This is one of the strongest warfarin interactions.\nتفاعل قوي ومهم جدًا.",
+        "E": "INR rises over weeks, not 1 full year.\nبيبدأ خلال أسابيع مش سنة."
       },
-      "trap_ar": "نسيان إن التفاعل بيستمر شهور بعد إيقاف amiodarone.",
+      "trap_ar": "الظن إن الارتفاع بيظهر بعد سنة أو يمنع الجمع تمامًا.",
       "source": "Thrombosis Canada warfarin interactions · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Amiodarone inhibits CYP2C9 and CYP3A4, causing warfarin INR to rise gradually over weeks. Empirically reduce the warfarin dose by ~30 to 50% and monitor INR closely (weekly initially).",
+      "rule_en": "Starting amiodarone on stable warfarin = cut warfarin 30–50% proactively and check INR weekly (long ~50-day half-life means delayed onset and long persistence).",
+      "rule_ar": "مع بداية amiodarone قلل warfarin 30 إلى 50% وتابع INR أسبوعيًا.",
+      "trap_en": "Thinking the INR rise waits 1 full year or requires banning amiodarone entirely."
     },
     {
       "id": "RQ-CVS-340",
@@ -7996,17 +8228,21 @@
         "E": "Fondaparinux"
       },
       "ans": "D",
-      "why_ar": "في CrCl أقل من 30: الـ LMWH والـ fondaparinux بيتراكموا، والـ DOACs (خصوصًا dabigatran) ممنوعة أو مش مدروسة كويس. UFH بيطلع من غير الكلى ويتراقب بالـ aPTT وأثره بيروح بسرعة.",
+      "why_ar": "في جلطة الرئة الحادة مع فشل كلوي شديد (CrCl 20 تحت 30)، الاختيار الأول هو الهيبارين غير المجزأ بالوريد (UFH) لأنه مش بيخرج عن طريق الكلى وعمره قصير وبيتعكس كامل بـ protamine.",
       "wrong": {
-        "A": "Rivaroxaban مش موصى به تحت 30 في الـ VTE.",
-        "B": "Enoxaparin بيتراكم في الفشل الكلوي ولازم تعديل الجرعة أو تجنبه.",
-        "C": "Dabigatran بيطلع ~80% من الكلى، ممنوع تحت 30.",
-        "E": "Fondaparinux ممنوع لما CrCl أقل من 30."
+        "A": "Rivaroxaban is generally avoided/cautious in acute PE at CrCl 20 (UFH preferred).\nالأفضل UFH في الحالة الحادة مع CrCl 20.",
+        "B": "Full-dose unadjusted enoxaparin accumulates severely and causes major bleeding.\nيتراكم بشدة ويعمل نزيف.",
+        "C": "Dabigatran is contraindicated when CrCl < 30 mL/min.\nممنوع تحت CrCl 30.",
+        "E": "Fondaparinux is contraindicated when CrCl < 30 mL/min.\nممنوع تحت CrCl 30."
       },
-      "trap_ar": "اختيار DOAC لأنه \"الحديث\".",
+      "trap_ar": "اختيار enoxaparin بجرعة كاملة أو fondaparinux مع CrCl 20.",
       "source": "Thrombosis Canada VTE treatment · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In acute pulmonary embolism with severe renal impairment (CrCl 20 mL/min, < 30), IV unfractionated heparin (UFH) is the preferred initial anticoagulant because it is NOT renally cleared, has a short half-life, is titrated by aPTT, and is 100% reversible with protamine.",
+      "rule_en": "Acute VTE with CrCl < 30 mL/min: prefer IV UFH initially (avoid fondaparinux, dabigatran, and unadjusted full-dose LMWH).",
+      "rule_ar": "الجلطة الحادة مع CrCl أقل من 30: نبدأ بـ UFH وريدي، ونتجنب fondaparinux وdabigatran وLMWH بدون تعديل.",
+      "trap_en": "Choosing full-dose enoxaparin or fondaparinux (both accumulate severely at CrCl 20!)."
     },
     {
       "id": "RQ-CVS-341",
@@ -8020,17 +8256,21 @@
         "E": "Apixaban with appropriate dosing criteria"
       },
       "ans": "C",
-      "why_ar": "Dabigatran بيطلع ~80% من الكلى → ممنوع لو CrCl أقل من 30 (في كندا). Apixaban/rivaroxaban/edoxaban بيتعدلوا حسب الكلى لحد 15 mL/min. الوارفارين مناسب.",
+      "why_ar": "دواء dabigatran بيخرج 80% عن طريق الكلى، عشان كده ممنوع في كندا لو CrCl أقل من 30 (هنا 25).",
       "wrong": {
-        "A": "الوارفارين بيتراقب بالـ INR ومش ممنوع في الفشل الكلوي.",
-        "B": "Dabigatran فعلًا ممنوع تحت 30 mL/min.",
-        "D": "الهيبارين بيستخدم في المستشفى مع الفشل الكلوي.",
-        "E": "Apixaban ممكن يتستخدم بجرعة مناسبة حسب المعايير."
+        "A": "Warfarin is safe across all levels of renal function.\nwarfarin آمن في كل درجات الكلى.",
+        "B": "Dabigatran IS contraindicated below CrCl 30.\ndabigatran ممنوع فعلًا.",
+        "D": "UFH is actually preferred in severe renal failure.\nUFH آمن ومفضل في الفشل الكلوي.",
+        "E": "Apixaban can be used cautiously per criteria down to CrCl 15 mL/min.\napixaban مسموح بحذر حتى CrCl 15."
       },
-      "trap_ar": "افتكار إن كل الـ DOACs ممنوعة بنفس الحد.",
+      "trap_ar": "اختيار apixaban بدل dabigatran.",
       "source": "CCS AF guidelines; Pradaxa monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dabigatran is ~80% renally cleared unchanged and is strictly contraindicated in Canada when CrCl < 30 mL/min (here 25 mL/min).",
+      "rule_en": "Canada DOAC floor: dabigatran stops at CrCl < 30 mL/min. Apixaban, rivaroxaban, and edoxaban may be used cautiously with renal dosing down to CrCl 15 mL/min. Warfarin works at any CrCl.",
+      "rule_ar": "في كندا: dabigatran ممنوع تحت CrCl 30، بينما الباقي ممكن بحذر وتعديل جرعة حتى 15، وwarfarin مناسب في أي درجة.",
+      "trap_en": "Picking apixaban instead of dabigatran."
     },
     {
       "id": "RQ-ONC_HEME-028",
@@ -8044,17 +8284,21 @@
         "E": "6 weeks for unprovoked"
       },
       "ans": "D",
-      "why_ar": "Thrombosis Canada.",
+      "why_ar": "حسب Thrombosis Canada: الجلطة المُسبَّبة بعامل مؤقت بتتعالج 3 شهور، أما غير المُسبَّبة (unprovoked) فبنفكر نمدها مدى الحياة لو خطر النزيف قليل.",
       "wrong": {
-        "A": "قليل؛ الحد الأدنى 3 شهور.",
-        "B": "provoked = 3 شهور.",
-        "C": "الأعراض مش مقياس.",
-        "E": "قليل جدًا؛ غير المبرر بنفكر في علاج مفتوح."
+        "A": "1 month is dangerously short for DVT.\nشهر واحد قليل جدًا.",
+        "B": "Provoked DVT usually stops at 3 months, not lifelong.\nالمؤقتة بتقف عند 3 شهور.",
+        "C": "Symptom resolution does NOT equal thrombus clearance or low recurrence risk.\nاختفاء الأعراض مش معناه انتهاء العلاج.",
+        "E": "6 weeks is far too short for unprovoked DVT.\n6 أسابيع غير كافية أبدًا."
       },
-      "trap_ar": "none.",
+      "trap_ar": "إيقاف العلاج أول ما التورم يروح أو إعطاء شهر واحد للكل.",
       "source": "Thrombosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Thrombosis Canada, provoked DVT (major transient risk factor) is treated for 3 months, while unprovoked DVT is treated for at least 3 months and then considered for indefinite/extended therapy if bleeding risk is low.",
+      "rule_en": "VTE duration decision: transient major risk factor = 3 months; unprovoked or persistent risk (cancer, APS) = extended/indefinite if bleeding risk is acceptable.",
+      "rule_ar": "سبب مؤقت كبير = 3 شهور؛ بدون سبب أو مع عامل مستمر = علاج ممتد حسب خطر النزيف.",
+      "trap_en": "Treating everyone for 1 month or stopping unprovoked DVT as soon as swelling resolves."
     },
     {
       "id": "RQ-ONC_HEME-037",
@@ -8095,17 +8339,21 @@
         "E": "D-dimer"
       },
       "ans": "B",
-      "why_ar": "UFH بيتابع بالـ aPTT أو anti-Xa؛ INR للـ warfarin.",
+      "why_ar": "دواء الهيبارين غير المجزأ (UFH) بيتابع بتحليل aPTT (أو anti-Xa) مع متابعة الصفائح الدموية للـ HIT، بينما INR لـ warfarin.",
       "wrong": {
-        "A": "INR لمتابعة الوارفارين.",
-        "C": "الصفائح لكشف HIT؛ الجرعة بتتظبط بـaPTT.",
-        "D": "مش لمتابعة الفعالية.",
-        "E": "للتشخيص مش المتابعة."
+        "A": "INR monitors warfarin, not UFH.\nINR لـ warfarin.",
+        "C": "Platelets screen for HIT but do not measure UFH therapeutic anticoagulation.\nالصفائح للـ HIT مش لضبط الجرعة.",
+        "D": "Creatinine is less critical for UFH (non-renal clearance) than for LMWH/DOACs.\nالكرياتينين مش مقياس ضبط UFH.",
+        "E": "D-dimer helps rule out VTE, not monitor UFH therapy.\nD-dimer لاستبعاد الجلطة مش لمتابعة UFH."
       },
-      "trap_ar": "INR.",
+      "trap_ar": "اختيار INR (بتاع warfarin) أو الصفائح لوحدها.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Therapeutic unfractionated heparin (UFH) infusions are routinely monitored with aPTT (or anti-Xa assay) — alongside baseline/periodic platelets for HIT. INR monitors warfarin.",
+      "rule_en": "Match lab to anticoagulant: UFH = aPTT (or anti-Xa) plus platelets. Warfarin = INR. LMWH = CBC/SCr (anti-Xa only in special cases). DOACs = SCr/CrCl & Hgb (no routine INR/aPTT).",
+      "rule_ar": "تحاليل المتابعة: UFH بـ aPTT أو anti-Xa مع الصفائح، warfarin بـ INR، LMWH بصورة دم وكرياتينين، DOACs بوظيفة الكلى والهيموجلوبين.",
+      "trap_en": "Picking INR or platelets only."
     },
     {
       "id": "RQ-ONC_HEME-039",
@@ -8119,17 +8367,21 @@
         "E": "Measures bleeding"
       },
       "ans": "C",
-      "why_ar": "D-dimer حساس مش specific: السلبي ينفي، الإيجابي مش تشخيص.",
+      "why_ar": "تحليل D-dimer حساسيته عالية وتخصصه قليل: يعني النتيجة السلبية بتنفي الجلطة (لو الاحتمال الإكلينيكي منخفض)، لكن النتيجة الإيجابية مش بتأكد التشخيص (لازم أشعة).",
       "wrong": {
-        "A": "الإيجابي مش بيشخّص (بيعلى مع عدوى/حمل/سن/جراحة)؛ التشخيص بالأشعة (CTPA).",
-        "B": "الإيجابي غير نوعي؛ DVT بيتشخص بالـultrasound.",
-        "D": "الوارفارين بيتابَع بالـINR مش D-dimer.",
-        "E": "D-dimer ناتج تكسير الجلطة؛ قيمته في إن السلبي يستبعد VTE، مش قياس النزيف."
+        "A": "Positive D-dimer alone cannot diagnose PE (CTPA needed).\nمش بيشخص PE لوحده.",
+        "B": "Positive D-dimer alone cannot diagnose DVT (ultrasound needed).\nمش بيشخص DVT لوحده.",
+        "D": "Warfarin is monitored with INR, not D-dimer.\nwarfarin بيتابع بـ INR.",
+        "E": "D-dimer measures fibrin degradation, not bleeding risk.\nمش بيقيس النزيف."
       },
-      "trap_ar": "diagnose.",
+      "trap_ar": "ظن إن D-dimer الإيجابي يؤكد تشخيص الجلطة لوحده.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "D-dimer has HIGH sensitivity and LOW specificity: a NEGATIVE result helps rule out VTE when pretest probability (Wells score) is low/unlikely, whereas a positive result does NOT confirm diagnosis (confirm with imaging!).",
+      "rule_en": "D-dimer logic (negative predictive value): negative D-dimer plus low Wells score rules OUT VTE. Positive D-dimer is non-specific (raised by surgery, pregnancy, cancer, infection, age) — proceed to Doppler ultrasound or CTPA.",
+      "rule_ar": "D-dimer السلبي ينفي الجلطة مع احتمال قليل. الإيجابي ممكن يعلى مع الحمل والعمليات والعدوى، فلازم أشعة للتأكيد.",
+      "trap_en": "Thinking a positive D-dimer diagnoses PE or DVT on its own."
     },
     {
       "id": "RQ-ONC_HEME-040",
@@ -8143,17 +8395,21 @@
         "E": "SC abdomen, rotate sites, don't rub, don't expel the air bubble in prefilled syringe"
       },
       "ans": "E",
-      "why_ar": "عدم الدعك يقلل الكدمات؛ الفقاعة في السرنجة الجاهزة جزء من الجرعة.",
+      "why_ar": "احقن enoxaparin تحت الجلد في البطن بعيد 5 سم عن السرة، بدّل الجنب يوميًا، سيب فقاعة الهواء جوه السرنجة الجاهزة، ومتدعكش المكان عشان تقلل الكدمات.",
       "wrong": {
-        "A": "الفقاعة بتضمن نزول الجرعة كاملة؛ طردها يضيّع جزء.",
-        "B": "نبعد ~5 cm عن السرة.",
-        "C": "الدعك بيعمل كدمات.",
-        "D": "SC بس؛ IM = hematoma."
+        "A": "Leave the air bubble in prefilled syringes to deliver the full dose.\nسيب فقاعة الهواء جوه.",
+        "B": "Inject at least 5 cm away from the umbilicus (navel).\nلازم تبعد 5 سم عن السرة.",
+        "C": "Do NOT massage — massaging increases bruising.\nالدعك بيزوّد الكدمات.",
+        "D": "Enoxaparin is subcutaneous, NOT intramuscular.\nتحت الجلد مش عضل."
       },
-      "trap_ar": "massage.",
+      "trap_ar": "اختيار الحقن العضلي أو الدعك أو تفريغ فقاعة الهواء.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Inject enoxaparin subcutaneously into the abdomen (rotating left/right, ≥ 5 cm from the navel), leave the air bubble inside prefilled syringes, and do NOT rub the site afterward to minimize bruising.",
+      "rule_en": "Prefilled enoxaparin rules: SC abdomen, rotate sides, ≥ 5 cm from navel, leave air bubble in, 90° pinched fold, no rub.",
+      "rule_ar": "تحت الجلد في البطن بعيد 5 سم عن السرة، بدّل المكان، سيب فقاعة الهواء، زاوية 90، وبدون دعك.",
+      "trap_en": "Picking IM injection, massaging the site, or expelling the air bubble."
     },
     {
       "id": "RQ-ONC_HEME-044",
@@ -8167,17 +8423,21 @@
         "E": "CBC"
       },
       "ans": "D",
-      "why_ar": "factor V Leiden أشهر thrombophilia وراثي. D-dimer لاستبعاد VTE حاد مش وراثي.",
+      "why_ar": "طفرة factor V Leiden هي أشهر سبب وراثي لتجلط الدم، وعند الحاجة بيتم الفحص الانتقائي تحت إشراف طبيب مختص.",
       "wrong": {
-        "A": "PT/INR مش بيكشف الاستعداد الوراثي للجلطات.",
-        "B": "مش للـ inherited risk.",
-        "C": "aPTT مش بيشخّص thrombophilia.",
-        "E": "CBC مش بيكشف عوامل التجلط الوراثية."
+        "A": "PT/INR monitors warfarin/extrinsic pathway, not factor V Leiden.\nمش للكشف عن التجلط الوراثي.",
+        "B": "D-dimer helps rule out acute VTE, not inherited thrombophilia.\nللحاد مش للوراثي.",
+        "C": "aPTT monitors UFH/intrinsic pathway, not factor V Leiden screening.\nمش للفحص الوراثي.",
+        "E": "CBC checks blood counts, not inherited thrombophilia.\nمش للكشف عن الوراثي."
       },
-      "trap_ar": "D-dimer.",
+      "trap_ar": "الخلط بين D-dimer وتحاليل التجلط الوراثي.",
       "source": "Thrombosis Canada · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Factor V Leiden is the most common inherited thrombophilia in Caucasians — selective thrombophilia testing should be arranged by a specialist when clinically appropriate (not routine testing for all relatives).",
+      "rule_en": "Factor V Leiden (activated protein C resistance) = most common inherited thrombophilia. Reserve testing for specialist-guided situations where results affect care.",
+      "rule_ar": "factor V Leiden أشهر تجلط وراثي، واختباره بيكون انتقائي تحت إشراف مختص.",
+      "trap_en": "Confusing D-dimer (acute VTE rule-out) with inherited thrombophilia testing."
     },
     {
       "id": "RQ-ONC_HEME-049",
@@ -8191,17 +8451,21 @@
         "E": "Sodium"
       },
       "ans": "D",
-      "why_ar": "HIT بعد 5–10 أيام؛ platelets.",
+      "why_ar": "لازم نتابع عدد الصفائح الدموية مع الهيبارين (خصوصًا بين اليوم 5 و10) عشان نكتشف HIT بدري، وهي حالة مناعية خطيرة بتسبب انخفاض صفائح مع جلطات.",
       "wrong": {
-        "A": "hyperkalemia ممكنة بس مش الأهم.",
-        "B": "الهيبارين مش بيأثر على السكر؛ المطلوب platelets (HIT) — والهيبارين ممكن يرفع البوتاسيوم مش السكر.",
-        "C": "أشعة الصدر مش تحليل متابعة للهيبارين؛ HIT بيتكشف بعدّ الصفائح.",
-        "E": "الصوديوم مش متابعة الهيبارين؛ الخطر المناعي = HIT فنتابع الصفائح."
+        "A": "Heparin can rarely raise potassium, but platelets monitor life-threatening HIT.\nالصفائح هي الأهم للـ HIT.",
+        "B": "Glucose is unrelated to HIT.\nمالوش علاقة.",
+        "C": "Chest X-ray does not screen for HIT.\nمش لاكتشاف HIT.",
+        "E": "Sodium does not detect HIT.\nمالوش علاقة."
       },
-      "trap_ar": "aPTT للجرعة؛ السؤال عن safety.",
+      "trap_ar": "نسيان متابعة الصفائح الدموية مع الهيبارين.",
       "source": "Thrombosis Canada · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Monitor platelet counts (baseline and serially, especially days 5 to 10) during heparin therapy to detect heparin-induced thrombocytopenia (HIT) — a serious immune-mediated prothrombotic emergency.",
+      "rule_en": "HIT warning: platelet drop ≥ 50% (typically days 5–10, or sooner with prior heparin in 100 days). Stop ALL heparins immediately and start non-heparin anticoagulation.",
+      "rule_ar": "تنبيه HIT: لو هبطت الصفائح 50% أو أكتر (عادة يوم 5 إلى 10) أوقف كل الهيبارين فورًا وابدأ مضاد تجلط غير هيباريني.",
+      "trap_en": "Checking potassium only or missing the classic day 5–10 HIT platelet drop."
     },
     {
       "id": "RQ-ONC_HEME-052",
@@ -8215,17 +8479,21 @@
         "E": "Immobilization"
       },
       "ans": "E",
-      "why_ar": "Virchow: stasis.",
+      "why_ar": "الرقود في السرير 6 أيام (قلة الحركة) بيسبب ركود الدم في الأوردة (venous stasis — أحد أركان ثلاثي فيرشو)، وهو السبب الرئيسي للجلطة هنا.",
       "wrong": {
-        "A": "التطعيم مش سبب جلطة وريدية؛ السبب الواضح النوم في السرير 6 أيام (stasis).",
-        "B": "السن الصغير مش عامل خطر للجلطة؛ الخطر بيزيد مع السن الكبير، والسبب هنا قلة الحركة.",
-        "C": "المريض مش مدخن، فده مش العامل.",
-        "D": "ممكن inflammatory بس الأساس immobility."
+        "A": "Vaccination does not cause acute bed-rest DVT.\nالتطعيم مش السبب.",
+        "B": "Young age lowers rather than raises VTE risk.\nالسن الصغير يقلل الخطر.",
+        "C": "The vignette explicitly says he is a non-smoker.\nالمريض غير مدخن.",
+        "D": "Immobilization/stasis is the dominant modifiable trigger here.\nعدم الحركة هو العامل الأساسي."
       },
-      "trap_ar": "influenza.",
+      "trap_ar": "التركيز على الإنفلونزا نفسها وتجاهل إن المريض قعد 6 أيام في السرير.",
       "source": "Thrombosis Canada · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Six days of bed rest (immobilization) causes venous stasis — one of Virchow's triad pillars — making it the main risk factor for this patient's DVT.",
+      "rule_en": "Virchow's triad: (1) Venous stasis (immobility, long flights, bed rest). (2) Endothelial injury (surgery, trauma, catheter). (3) Hypercoagulability (cancer, estrogen, pregnancy, thrombophilia).",
+      "rule_ar": "ثلاثي فيرشو: (1) ركود الدم (عدم الحركة). (2) إصابة جدار الوريد (جراحة/كسر). (3) زيادة القابلية للتجلط (سرطان/استروجين/حمل).",
+      "trap_en": "Blaming influenza virus directly or non-existent smoking."
     },
     {
       "id": "RQ-ONC_HEME-055",
@@ -8239,17 +8507,21 @@
         "E": "PT/INR"
       },
       "ans": "D",
-      "why_ar": "D-dimer للاستبعاد (negative predictive). ultrasound للتأكيد.",
+      "why_ar": "تشخيص جلطة الساق المشتبه بها يبدأ بحساب الاحتمال الإكلينيكي (Wells score) مع تحليل D-dimer لو الاحتمال قليل، ثم أشعة سونار/دوبلر (compression ultrasound) للتأكيد لو الاحتمال عالي أو D-dimer موجب.",
       "wrong": {
-        "A": "thrombophilia مش تشخيص.",
-        "B": "أشعة الصدر مش بتشوف جلطة الرجل؛ التشخيص بالألتراساوند بعد تقييم الاحتمال.",
-        "C": "CBC مش بيشخّص DVT؛ البداية Wells + D-dimer ثم compression ultrasound.",
-        "E": "INR لمتابعة الوارفارين مش لتشخيص الجلطة."
+        "A": "Factor V Leiden tests inherited risk, not acute DVT.\nمش لتشخيص جلطة حادة.",
+        "B": "Chest X-ray does not diagnose leg DVT.\nمش لتشخيص جلطة الساق.",
+        "C": "CBC cannot diagnose or rule out DVT.\nمش لتشخيص DVT.",
+        "E": "PT/INR does not diagnose acute DVT.\nمش لتشخيص DVT."
       },
-      "trap_ar": "factor V Leiden.",
+      "trap_ar": "اختيار factor V Leiden أو PT/INR لتشخيص جلطة حادة.",
       "source": "Thrombosis Canada · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Suspected DVT starts with clinical pretest probability (Wells score) combined with D-dimer (if low/unlikely), proceeding to compression Doppler ultrasound if DVT is likely or D-dimer is positive.",
+      "rule_en": "DVT diagnostic algorithm: (1) Wells score low/unlikely: check D-dimer (negative rules out DVT; positive leads to ultrasound). (2) Wells score high/likely: go straight to compression ultrasound.",
+      "rule_ar": "خطوات تشخيص DVT: (1) لو الاحتمال قليل نعمل D-dimer (لو سلبي ينفي الجلطة، ولو موجب نعمل سونار). (2) لو الاحتمال عالي نعمل سونار مباشرة.",
+      "trap_en": "Jumping straight to factor V Leiden or PT/INR for acute DVT diagnosis."
     },
     {
       "id": "RQ-ONC_HEME-059",
@@ -8263,17 +8535,21 @@
         "E": "Letrozole tablets"
       },
       "ans": "D",
-      "why_ar": "epoetin بروتين (biologic)؛ الرج الشديد بيكسّر البروتين ويقلل فعاليته. يتلف بلطف ويتشال في التلاجة.",
+      "why_ar": "دواء epoetin alfa بروتين حيوي حساس (biologic)؛ الرج العنيف بيكسّر البروتين ويضيّع فاعليته. لازم يتلف بلطف شديد ويتحفظ في الثلاجة (2 إلى 8°C).",
       "wrong": {
-        "A": "غلط: البودرة دي محتاجة رج عشان تذوب كويس؛ مش بروتين.",
-        "B": "غلط: heparin مش بروتين بيتكسر بالرج زي epoetin.",
-        "C": "غلط: lorazepam جزيء صغير ومش بيتأثر بالرج؛ مشكلته التلاجة والحماية من الضوء.",
-        "E": "غلط: letrozole أقراص بالفم، والرج مش ليه علاقة بيها."
+        "A": "Ceftriaxone powder is a small molecule that requires shaking during reconstitution.\nبودرة مضاد حيوي لازم تترج للذوبان.",
+        "B": "Heparin is a glycosaminoglycan, not a fragile protein denatured by shaking.\nمش بروتين حساس للرج زي epoetin.",
+        "C": "Lorazepam injection is a small-molecule benzodiazepine.\nمش بروتين حيوي.",
+        "E": "Letrozole is an oral tablet.\nدي أقراص فموية."
       },
-      "trap_ar": "أي \"biologic/protein\" (epoetin، filgrastim، insulin analogs) = ما تتهزش بعنف.",
+      "trap_ar": "اختيار بودرة ceftriaxone (دي فعلًا لازم تترج عشان تدوب!).",
       "source": "Epoetin alfa product monograph · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Epoetin alfa is a delicate recombinant protein biologic — vigorous shaking denatures the protein and causes loss of efficacy (and potential immunogenicity). Gently swirl/invert and keep refrigerated at 2 to 8°C.",
+      "rule_en": "Biologic protein handling rule (epoetin alfa, insulins, mAbs, interferons): NEVER shake vigorously, protect from freezing, store 2–8°C, inspect for particles/discoloration.",
+      "rule_ar": "أدوية البروتينات الحيوية (زي epoetin alfa والأجسام المضادة): ممنوع الرج العنيف وممنوع التجميد، وتُحفظ في الثلاجة 2 إلى 8°C.",
+      "trap_en": "Picking ceftriaxone powder (which DOES require shaking to reconstitute!)."
     },
     {
       "id": "RQ-CVS-005",
