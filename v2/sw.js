@@ -1,4 +1,4 @@
-const CACHE = "pebc2026-v2-topics-230";
+const CACHE = "pebc2026-v2-topics-231";
 const PRECACHE = [
   "./",
   "./index.html",
