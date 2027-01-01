@@ -3728,17 +3728,21 @@
         "E": "Short-acting methylphenidate TID"
       },
       "ans": "B",
-      "why_ar": "CADDRA: long-acting stimulant خط أول.",
+      "why_ar": "حسب الإرشادات الكندية (CADDRA)، المنبهات طويلة المفعول مرة واحدة الصبح (زي Concerta أو Biphentin أو Vyvanse) هي خط العلاج الأول للأطفال من سن 6 سنين فأكتر لأنها بتغطي اليوم كله بسلاسة، وتلتزم أحسن، ومفيش جرعة محرجة في المدرسة، وأقل خطر إساءة استخدام.",
       "wrong": {
-        "A": "مش لـ ADHD.",
-        "C": "خط تاني بعد المنبهات.",
-        "D": "خط تاني أو إضافي.",
-        "E": "مش مفضل (جرعات كتير في المدرسة وتذبذب)."
+        "A": "Risperidone is an antipsychotic, not first-line therapy for uncomplicated ADHD.\nدواء risperidone مضاد ذهان مش علاج أول لـ ADHD.",
+        "C": "Atomoxetine is a second-line non-stimulant under CADDRA, not first-line.\nدواء atomoxetine خط تاني مش أول.",
+        "D": "Clonidine is not first-line ADHD therapy.\nدواء clonidine مش خط أول.",
+        "E": "Short-acting TID requires embarrassing school dosing, causes more rebound/peaks, and has higher diversion risk.\nالقصير 3 مرات بيعمل جرعة مدرسة محرجة وتقلبات أكتر."
       },
-      "trap_ar": "short-acting.",
+      "trap_ar": "فخ الامتحان: إنك تختار atomoxetine كخط أول (هو خط تاني!) أو القصير 3 مرات يومياً.",
       "source": "CADDRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under Canadian ADHD guidelines (CADDRA), a long-acting once-daily stimulant (such as methylphenidate OROS/Concerta, Biphentin, Foquest, or lisdexamfetamine/Vyvanse) is first-line pharmacotherapy for children aged 6 years and older because it provides smooth all-day coverage, better adherence, no school-day dosing stigma, and lower diversion risk.",
+      "rule_en": "(1) CADDRA first-line ADHD (age 6 and older): long-acting stimulants (methylphenidate LA or amphetamine LA/lisdexamfetamine). (2) Second-line (non-stimulants): atomoxetine or guanfacine XR (when stimulants fail, are not tolerated, or comorbid tics/substance-use risk/parent preference). (3) Short-acting TID methylphenidate is generally less preferred than LA.",
+      "rule_ar": "(1) خط أول حسب CADDRA (من سن 6 سنين): المنبهات طويلة المفعول (methylphenidate LA أو lisdexamfetamine). (2) خط تاني (غير منبهات): atomoxetine أو guanfacine XR. (3) المنبهات قصيرة المفعول 3 مرات يومياً أقل تفضيلاً.",
+      "trap_en": "Exam trap: picking atomoxetine first-line (non-stimulants are SECOND-line unless a specific reason exists!) or short-acting TID."
     },
     {
       "id": "RQ-CNS-087",
@@ -3752,17 +3756,21 @@
         "E": "Atomoxetine (or guanfacine XR)"
       },
       "ans": "E",
-      "why_ar": "CADDRA: non-stimulants خط تاني: atomoxetine/guanfacine XR.",
+      "why_ar": "لما الأم تطلب دواء غير منبه (non-stimulant) لطفل عمره 8 سنين عنده ADHD، إرشادات CADDRA بتوصي بالبدائل الكندية المعتمدة كخط تاني: atomoxetine أو guanfacine XR.",
       "wrong": {
-        "A": "مش مفضل.",
-        "B": "off-label ومش أول.",
-        "C": "منبّه والأم عايزة غير منبّه.",
-        "D": "مضاد ذهان مش علاج ADHD."
+        "A": "Clonidine IR is not preferred over guanfacine XR or atomoxetine in Canada.\nأقل تفضيلاً من guanfacine XR وatomoxetine.",
+        "B": "Bupropion is off-label/third-line, not preferred non-stimulant in an 8-year-old.\nدواء bupropion خط تالت ومش المفضل.",
+        "C": "Methylphenidate IS a stimulant (contradicts the mother's request).\nده منبه وعكس طلب الأم.",
+        "D": "Risperidone is an antipsychotic, not a standard non-stimulant ADHD treatment.\nمضاد ذهان مش علاج ADHD."
       },
-      "trap_ar": "bupropion.",
+      "trap_ar": "فخ الامتحان: إنك تختار clonidine IR أو bupropion قبل atomoxetine وguanfacine XR.",
       "source": "CADDRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When a parent specifically requests a non-stimulant for an 8-year-old with ADHD, CADDRA recommends the Canadian-approved second-line non-stimulants: atomoxetine or guanfacine XR.",
+      "rule_en": "(1) Canadian non-stimulant ADHD options (CADDRA second-line): atomoxetine (SNRI-like; watch suicidal ideation, liver injury, BP/HR; takes 4 to 6 weeks!) and guanfacine XR (alpha-2A agonist; watch hypotension, bradycardia, sedation — never stop abruptly!). (2) Third-line off-label: bupropion, clonidine.",
+      "rule_ar": "(1) الخيارات الكندية غير المنبهة (خط تاني): atomoxetine (راقب أفكار الانتحار والكبد والضغط، بياخد 4 إلى 6 أسابيع!) وguanfacine XR (راقب هبوط الضغط والنبض والنعاس وممنوع يوقف فجأة!). (2) خط تالت: bupropion أو clonidine.",
+      "trap_en": "Exam trap: picking clonidine IR or bupropion ahead of atomoxetine / guanfacine XR."
     },
     {
       "id": "RQ-CNS-131",
@@ -3776,17 +3784,21 @@
         "E": "Atomoxetine and guanfacine XR"
       },
       "ans": "E",
-      "why_ar": "viloxazine مش في كندا.",
+      "why_ar": "الدوائين الأساسيين غير المنبهين المعتمدين في كندا لعلاج ADHD هما atomoxetine وguanfacine XR. (أما viloxazine فدواء أمريكي مش من خيارات كندا القياسية).",
       "wrong": {
-        "A": "off-label ومش أول خط.",
-        "B": "IR مش مفضل؛ الموجود guanfacine XR.",
-        "C": "مش معتمد لـADHD.",
-        "D": "مش متاح في كندا."
+        "A": "Bupropion is third-line/off-label, not first-line approved ADHD therapy.\nدواء bupropion خط تالت مش خط أول.",
+        "B": "Clonidine IR is not first-line ADHD therapy in Canada.\nمش خط أول في كندا.",
+        "C": "Modafinil is not approved for ADHD in Canada.\nمش معتمد لعلاج ADHD في كندا.",
+        "D": "Viloxazine is marketed in the US, not a standard Canadian-approved option.\nدواء viloxazine مش من الخيارات الكندية المعتمدة."
       },
-      "trap_ar": "viloxazine (أمريكي).",
+      "trap_ar": "فخ الامتحان: إنك تختار viloxazine من مذكرات أمريكية؛ ركز دايماً على الأدوية المعتمدة في كندا!",
       "source": "CADDRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The two primary Health Canada-approved non-stimulant medications for ADHD in Canada are atomoxetine and guanfacine XR. (By contrast, viloxazine is US-marketed, not a standard Canadian CADDRA product.)",
+      "rule_en": "(1) Approved Canadian non-stimulants: atomoxetine (Strattera and generics) and guanfacine XR (Intuniv XR). (2) Contrast US-only distractors like viloxazine (Qelbree) on Canadian PEBC exams!",
+      "rule_ar": "(1) الأدوية غير المنبهة المعتمدة في كندا: atomoxetine وguanfacine XR. (2) انتبه لأفخاخ الأدوية الأمريكية غير المعتمدة في كندا زي viloxazine!",
+      "trap_en": "Exam trap: picking viloxazine from US study materials! Always verify Canadian market availability for PEBC."
     },
     {
       "id": "RQ-CNS-191",
@@ -3827,17 +3839,21 @@
         "E": "Give growth hormone"
       },
       "ans": "B",
-      "why_ar": "التأثير على الطول بسيط غالباً ومتابع بانتظام؛ اعترف بالقلق ووضّح.",
+      "why_ar": "لما الأم تكون قلقانة من تأثير المنبهات على الطول والنمو، الرد المهني المتعاطف هو: اعترف بقلقها، وضح لها إن الطول والوزن بيتابعوا بانتظام في زيارات المتابعة، وطمنها إن التأثير على الطول النهائي غالباً بسيط جداً.",
       "wrong": {
-        "A": "زيادة الجرعة بتزود كبت الشهية والنمو.",
-        "C": "مش لازم؛ متابعة.",
-        "D": "مش دقيق؛ ممكن تأثير بسيط.",
-        "E": "مش مطلوب."
+        "A": "Doubling the dose worsens appetite suppression and ignores the mother's concern.\nمضاعفة الجرعة غلط جداً.",
+        "C": "Stopping the stimulant without prescriber review leaves ADHD untreated.\nوقف الدواء من غير الطبيب غلط.",
+        "D": "Saying it never affects growth is inaccurate and dismissive of parental concerns.\nقول إنه مش بيأثر أبداً غير دقيق علمياً.",
+        "E": "Growth hormone is not routinely indicated for mild stimulant appetite effects.\nهرمون النمو ملوش داعي هنا."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: إنك تنفي تماماً أي تأثير (غير دقيق ومش متعاطف!) أو توقف الدواء من نفسك.",
       "source": "CADDRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When a parent worries about growth suppression from a stimulant, respond empathetically: acknowledge her concern, explain that height and weight are monitored regularly at follow-up visits, and reassure her that any average effect on final adult height is typically small.",
+      "rule_en": "(1) Stimulant growth monitoring (CADDRA): plot height, weight, and BMI at baseline and every 3 to 6 months. (2) Average transient reduction is ~1 to 2 cm; final height impact is usually minimal; manage appetite suppression by giving doses with/after breakfast and offering high-calorie evening snacks (plus prescriber-guided weekends/holidays if needed).",
+      "rule_ar": "(1) متابعة النمو مع المنبهات: رسم الطول والوزن كل 3 إلى 6 شهور. (2) التأثير المتوسط بسيط جداً (حوالي 1 إلى 2 سم) وغالباً مؤقت؛ بنعالج ضعف الشهية بإعطاء الدواء مع الفطار أو بعده ووجبات عالية السعرات بالليل.",
+      "trap_en": "Exam trap: picking stop stimulant (unilateral) or it never affects growth (inaccurate/dismissive!)."
     },
     {
       "id": "RQ-CNS-211",
@@ -3851,17 +3867,21 @@
         "E": "Tell her drug holidays are always dangerous"
       },
       "ans": "A",
-      "why_ar": "الجدة caregiver؛ ممكن تعليم عام عن الدواء وتوجيه قرار الـ weekend holiday للأهل والطبيب (drug holidays أحيانًا مقبولة).",
+      "why_ar": "لما الجدة ترفض إعطاء الطفل دواء methylphenidate في الويكند، احترم خصوصية وسلطة الأسرة: اشرح بشكل عام وموضوعي إيه هو ADHD وإزاي الدواء بيساعد، لكن وجّه القرارات الكبيرة (زي إجازات الدواء في الويكند) للوالدين والطبيب.",
       "wrong": {
-        "B": "وصف مهين وغير دقيق.",
-        "C": "ممكن معلومات عامة للـ caregiver.",
-        "D": "كلام مخيف وغلط.",
-        "E": "إجازات الويك اند ممكنة مع stimulants بقرار الطبيب/الأهل؛ مش دايماً خطر."
+        "B": "Ordering her that he must take it to be calm is dismissive and misstates ADHD goals.\nأسلوب آمر ومش دقيق.",
+        "C": "General educational discussion is appropriate even while protecting confidential details and deferring decisions to parents.\nالتوعية العامة مسموحة ومفيدة مع احترام القرار للأهل.",
+        "D": "Properly prescribed ADHD stimulants are NOT generally addictive and should not be stopped unilaterally.\nاستخدام المنبهات طبياً مش إدمان ومش بيتوقف من نفسك.",
+        "E": "Clinician-supervised drug holidays are sometimes used for growth/appetite management and are not always dangerous.\nإجازات الدواء أحياناً مفيدة تحت إشراف الطبيب."
       },
-      "trap_ar": "privacy المطلقة.",
+      "trap_ar": "فخ الامتحان: إنك تقفل الكلام وتقول خصوصية، أو تبالغ وتقول إجازة الدواء دايماً خطرة (الاتنين غلط!).",
       "source": "CADDRA 2020 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When a grandmother refuses weekend methylphenidate, respect family authority and privacy: explain ADHD and general medication benefits neutrally, while directing major therapy decisions (like weekend drug holidays) back to the parents and prescriber.",
+      "rule_en": "(1) Pediatric caregiver communication: provide helpful general education neutrally; defer treatment changes/drug-holiday decisions to the legal guardians (parents) and prescriber. (2) Never label ADHD meds as 'addictive' to scare caregivers, and never say drug holidays are always dangerous.",
+      "rule_ar": "(1) التواصل مع قريب يرعى الطفل: ادّي توعية عامة بأسلوب هادئ؛ وحوّل قرارات تعديل العلاج أو إجازات الدواء للوالدين والطبيب. (2) ممنوع تخوفها وتقول إنه إدمان أو إن الإجازات دايماً خطرة.",
+      "trap_en": "Exam trap: picking tell her nothing; privacy (too rigid/unhelpful — general info is fine!) or tell her drug holidays are always dangerous (false!)."
     },
     {
       "id": "RQ-CNS-212",
@@ -3875,17 +3895,21 @@
         "E": "Loss of appetite and lethargy"
       },
       "ans": "E",
-      "why_ar": "core = inattention، hyperactivity، impulsivity. فقد الشهية = side effect للـ stimulant.",
+      "why_ar": "الأعراض الأساسية لتشخيص ADHD في 3 مجموعات: قلة الانتباه (صعوبة التركيز أو الاستماع)، فرط الحركة، والاندفاعية. أما فقدان الشهية والخمول فمش من أعراض المرض (فقدان الشهية ده أثر جانبي للمنبهات).",
       "wrong": {
-        "A": "عرض أساسي من أعراض ADHD، فمش هو الاستثناء.",
-        "B": "عرض أساسي من أعراض ADHD، فمش هو الاستثناء.",
-        "C": "عرض أساسي من أعراض ADHD، فمش هو الاستثناء.",
-        "D": "عرض أساسي من أعراض ADHD، فمش هو الاستثناء."
+        "A": "Hyperactivity/restlessness is a core ADHD symptom.\nفرط الحركة عرض أساسي.",
+        "B": "Difficulty listening is a core inattention symptom of ADHD.\nصعوبة الاستماع عرض أساسي.",
+        "C": "Difficulty concentrating is a core inattention symptom.\nصعوبة التركيز عرض أساسي.",
+        "D": "Impulsivity is a core ADHD symptom.\nالاندفاعية عرض أساسي."
       },
-      "trap_ar": "lethargy عكس الـ hyperactivity.",
+      "trap_ar": "فخ الامتحان: فقدان الشهية كلمة مرتبطة بالـ ADHD في مخنا، لكنها أثر جانبي للدواء مش عرض للمرض!",
       "source": "CADDRA · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Core diagnostic symptoms of ADHD fall into three domains: inattention (difficulty concentrating/listening), hyperactivity, and impulsivity. Loss of appetite and lethargy are NOT core ADHD symptoms (loss of appetite is typically a stimulant adverse effect).",
+      "rule_en": "(1) Core ADHD triad (DSM-5): inattention, hyperactivity, impulsivity (present in 2 or more settings, onset before age 12). (2) Loss of appetite = common stimulant side effect; lethargy = consider depression, sleep disorder, or hypothyroidism.",
+      "rule_ar": "(1) ثلاثي ADHD الأساسي: قلة الانتباه، فرط الحركة، والاندفاعية (في مكانين على الأقل وتظهر قبل سن 12). (2) فقدان الشهية عرض جانبي للمنبهات؛ الخمول ممكن يكون اكتئاب أو قلة نوم أو غدة درقية.",
+      "trap_en": "Exam trap: note the word NOT — loss of appetite is very familiar from ADHD cases, yet it is a DRUG effect, NOT a disease symptom!"
     },
     {
       "id": "RQ-CNS-213",
@@ -3899,17 +3923,21 @@
         "E": "Stimulant (e.g. long-acting methylphenidate) added only once mood is stabilized; atomoxetine is an alternative"
       },
       "ans": "E",
-      "why_ar": "CADDRA/CANMAT: نثبت المزاج الأول، وبعدين stimulant طويل المفعول بحذر. atomoxetine بديل.",
+      "why_ar": "في بالغ عنده ADHD مع ثنائي القطب، الأول لازم نثبت المزاج بمثبت مزاج (وده حصل هنا). وبعدين فقط لما المزاج يستقر ممكن نضيف منبه طويل المفعول بحذر (أو atomoxetine كبديل) مع متابعة دقيقة لأي علامات هوس.",
       "wrong": {
-        "A": "مش أول خط.",
-        "B": "antidepressant مش ADHD.",
-        "C": "ممنوع وقت الـ mania.",
-        "D": "ممكن يعمل switch."
+        "A": "TCAs risk manic switching and cardiotoxicity and are not preferred.\nالـ TCAs خطر في ثنائي القطب.",
+        "B": "Venlafaxine carries high manic-switch risk and is not preferred ADHD therapy.\nدواء venlafaxine بيرفع خطر الهوس.",
+        "C": "Starting a stimulant during acute mania severely worsens mania and psychosis.\nالمنبه وقت الهوس الحاد خطر جداً.",
+        "D": "Bupropion is less effective than stimulants for ADHD and still requires mood-switch caution.\nأقل فاعلية من المنبهات."
       },
-      "trap_ar": "atomoxetine لأنه \"non-stimulant أأمن\"؛ الإرشاد الأول methylphenidate طويل المفعول بعد استقرار المزاج.",
+      "trap_ar": "فخ الامتحان: إنك تبدأ منبه وقت الهوس الحاد أو تختار venlafaxine (ممكن يحفز الهوس!).",
       "source": "CADDRA/CANMAT · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In an adult with BOTH ADHD and bipolar disorder, FIRST stabilize mood on a mood stabilizer (already done here!). Only once mood is stable should you cautiously add a long-acting stimulant (such as methylphenidate LA) — or use atomoxetine as a non-stimulant alternative — while monitoring closely for manic switching.",
+      "rule_en": "(1) CADDRA/CANMAT rule for comorbid Bipolar + ADHD: stabilize bipolar mood FIRST; NEVER start a stimulant or bupropion/venlafaxine during acute mania or unstable bipolar! (2) Once euthymic on mood stabilizer, add LA stimulant cautiously (or atomoxetine) and monitor sleep/mood closely.",
+      "rule_ar": "(1) قاعدة CADDRA/CANMAT: ثبّت مزاج ثنائي القطب الأول؛ ممنوع بداية منبه أثناء الهوس الحاد! (2) بعد استقرار المزاج نضيف منبه طويل المفعول بحذر (أو atomoxetine) مع مراقبة النوم والمزاج.",
+      "trap_en": "Exam trap: picking start stimulant during acute mania or switching straight to venlafaxine/TCA (both can trigger mania!)."
     },
     {
       "id": "RQ-CNS-248",
@@ -3923,17 +3951,21 @@
         "E": "Long-acting at noon"
       },
       "ans": "A",
-      "why_ar": "insomnia → الجرعة المتأخرة.",
+      "why_ar": "الأرق عند طفل بياخد methylphenidate قصير المفعول الساعة 7 الصبح و3 العصر سببه إن جرعة 3 العصر متأخرة ولسه شغالة وقت النوم. الحل هو تقديم الجرعة التانية للظهر (حوالي 12) أو التحويل لصورة طويلة المفعول مرة واحدة الصبح.",
       "wrong": {
-        "B": "يسوء.",
-        "C": "إضافة منوّم مش حل؛ الصح تغيير ميعاد الجرعة.",
-        "D": "زيادة.",
-        "E": "متأخر."
+        "B": "Increasing the 3 pm dose dramatically worsens insomnia.\nزيادة جرعة 3 العصر بتسوء الأرق جداً.",
+        "C": "Adding diphenhydramine is a prescribing cascade with anticholinergic/paradoxical agitation risk in children.\nإضافة diphenhydramine غلط وتعمل تهيج عكسي عند الأطفال.",
+        "D": "Long-acting methylphenidate is dosed ONCE daily in the morning, never twice daily.\nطويل المفعول مرة الصبح فقط مش مرتين.",
+        "E": "Giving a long-acting stimulant at noon keeps the child awake all night.\nإعطائه الضهر بيسهّر الطفل طول الليل."
       },
-      "trap_ar": "LA at noon.",
+      "trap_ar": "فخ الامتحان: إنك تضيف diphenhydramine كمسكن للنوم أو تعطي طويل المفعول مرتين يومياً!",
       "source": "CADDRA · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Insomnia in a child taking methylphenidate IR at 7 am and 3 pm is caused by the LATE 3 pm dose still stimulating the CNS at bedtime. Fix it by moving the second IR dose earlier (around noon) OR switching to a once-daily long-acting formulation taken in the morning.",
+      "rule_en": "(1) Stimulant-induced insomnia: FIRST adjust timing (no IR dose late afternoon; move to noon) or switch to once-daily morning LA stimulant! (2) Do NOT reflexively prescribe diphenhydramine (anticholinergic, worsens RLS/paradoxical excitation in kids!) or hypnotics.",
+      "rule_ar": "(1) أرق المنبهات: أول خطوة تعديل التوقيت (تقديم الجرعة التانية للظهر) أو التحويل لطويل المفعول مرة واحدة الصبح! (2) ممنوع نضيف diphenhydramine تلقائياً (بيعمل تهيج عكسي في الأطفال!).",
+      "trap_en": "Exam trap: picking add diphenhydramine (prescribing cascade!) or long-acting at 7 am and 3 pm (massive overdose and all-night insomnia!)."
     },
     {
       "id": "RQ-CNS-249",
@@ -3947,17 +3979,21 @@
         "E": "Stop immediately"
       },
       "ans": "C",
-      "why_ar": "atomoxetine: GI، headache، somnolence؛ تحذير suicidal ideation.",
+      "why_ar": "الصداع البسيط في أول أسبوع من atomoxetine عرض شائع وغالباً مؤقت. نطمّن الأهل، ننصح بأخده مع الأكل، ومراجعة الطبيب لو استمر أو بقى مزعج — مع التنبيه الدائم بالإبلاغ عن أي تغيرات مزاج أو أفكار انتحارية.",
       "wrong": {
-        "A": "صداع خفيف مش طارئ.",
-        "B": "يزود الآثار الجانبية.",
-        "D": "الصيدلي مايغيرش العلاج من غير الطبيب.",
-        "E": "غالباً مؤقت؛ مفيش داعي للوقف."
+        "A": "A mild headache without red flags does not require emergency care.\nالصداع البسيط مش طارئ.",
+        "B": "Doubling the dose worsens headache and GI side effects.\nمضاعفة الجرعة بتزود الصداع.",
+        "D": "Pharmacists cannot switch atomoxetine to methylphenidate unilaterally.\nمش بنحوله لمنبه من نفسنا.",
+        "E": "Stopping immediately for a mild transient headache is premature.\nالوقف الفوري بدري أوي ومش مبرر."
       },
-      "trap_ar": "emergency.",
+      "trap_ar": "فخ الامتحان: إنك توقف الدواء فوراً أو تروح الطوارئ عشان صداع بسيط في أول أسبوع.",
       "source": "CADDRA / CPS · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Mild headache during the first week of atomoxetine is a common, usually transient adverse effect. Reassure the parent, advise taking it with food, recommend seeing the physician if persistent or bothersome — AND always counsel to report mood changes or suicidal thoughts promptly.",
+      "rule_en": "(1) Atomoxetine common transient early effects: headache, GI upset/nausea (take with food!), decreased appetite, somnolence/fatigue. (2) Serious Health Canada warnings: suicidal ideation/behaviour (boxed warning!), rare severe hepatotoxicity (jaundice, dark urine, RUQ pain), and elevated BP/HR.",
+      "rule_ar": "(1) آثار atomoxetine المبكرة المؤقتة: صداع، غثيان وتعب معدة (مع الأكل!)، قلة شهية، ونعاس. (2) تحذيرات خطيرة: أفكار انتحار، إصابة كبد نادرة (صفراء، بول غامق)، ورفع الضغط والنبض.",
+      "trap_en": "Exam trap: picking stop immediately or go to emergency for a mild uncomplicated week-1 headache, or switching drugs yourself!"
     },
     {
       "id": "RQ-CNS-296",
@@ -3971,17 +4007,21 @@
         "E": "Suicidal thinking or behaviour (plus liver injury, BP/HR)"
       },
       "ans": "E",
-      "why_ar": "atomoxetine عليه boxed warning لأفكار انتحارية عند الأطفال والمراهقين، خصوصاً أول شهور؛ وكمان hepatotoxicity نادرة وارتفاع النبض والضغط.",
+      "why_ar": "دواء atomoxetine عليه تحذير مهم من Health Canada بخصوص ظهور أو زيادة أفكار أو سلوكيات انتحارية في الأطفال والمراهقين (خصوصاً في أول أسابيع أو بعد تعديل الجرعة)، بالإضافة لخطر نادر لإصابة الكبد ورفع الضغط والنبض.",
       "wrong": {
-        "A": "غلط: تساقط الشعر مش عرض معروف لـ atomoxetine، ومش عليه أي تحذير.",
-        "B": "غلط: تغيّر النظر مش من أعراض atomoxetine المعروفة، فمش هو اللي بنراقبه الأول.",
-        "C": "غلط: الرعشة مش عرض أساسي لـ atomoxetine، والتحذير الكبير هو الأفكار الانتحارية.",
-        "D": "غلط: atomoxetine مالوش تأثير معروف على السكر، فهبوط السكر مش اللي بنراقبه."
+        "A": "Hair loss is not the priority safety warning for atomoxetine.\nمش هو التحذير الأساسي.",
+        "B": "Visual changes are not the primary boxed warning.\nمش هو التحذير الأساسي.",
+        "C": "Tremor is not the priority atomoxetine monitoring item.\nمش هو الأساسي.",
+        "D": "Hypoglycemia is not a major warning with atomoxetine.\nمش من تحذيرات atomoxetine."
       },
-      "trap_ar": "افتكار إن \"non-stimulant\" يعني آمن من كل حاجة.",
+      "trap_ar": "فخ الامتحان: نسيان إن atomoxetine عليه نفس تحذير أفكار الانتحار عند الأطفال والمراهقين زي مضادات الاكتئاب!",
       "source": "Atomoxetine Canadian monograph · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Atomoxetine carries a Health Canada boxed warning for NEW or worsening SUICIDAL THINKING or behaviour in children and adolescents (especially in the first weeks or after dose changes), alongside rare severe liver injury and mild BP/HR elevations.",
+      "rule_en": "(1) Atomoxetine top monitoring priority: suicidal ideation/behaviour (especially early!). (2) Also monitor: hepatotoxicity (stop permanently if jaundice/evidence of liver injury!), BP/HR, height/weight/appetite.",
+      "rule_ar": "(1) الأولوية الأولى لـ atomoxetine: أفكار وسلوكيات الانتحار (خصوصاً في الأول!). (2) كمان نتابع: الكبد (نوقف نهائياً لو ظهرت صفراء)، الضغط والنبض، والطول والوزن.",
+      "trap_en": "Exam trap: forgetting atomoxetine shares the pediatric suicidality boxed warning with antidepressants!"
     },
     {
       "id": "RQ-CNS-347",
@@ -3995,17 +4035,21 @@
         "E": "Tell him he must take his medication"
       },
       "ans": "D",
-      "why_ar": "مع المراهقين: نسمع أسبابه (أعراض جانبية، وصمة، عدم إحساس بالفايدة) ونشركه في القرار. الأمر والإجبار بيقللوا الالتزام.",
+      "why_ar": "المراهقين كتير بيوقفوا دواء ADHD بسبب الأعراض الجانبية أو الإحراج أو الإحساس إنه مالوش لازمة. استخدام أسلوب حواري داعم وغير ناقد — نستمع لأسبابه ونساعده في حلها — بيحترم استقلاليته وبيحقق التزام أحسن بكتير من الأوامر أو الخداع.",
       "wrong": {
-        "A": "غلط: ممكن يكون حل بس بعد ما نفهم السبب ونشركه.",
-        "B": "غلط: الإخفاء غير أخلاقي وضد الـ autonomy.",
-        "C": "غلط: الرياضة بالليل ممكن تأخر النوم ومش الموضوع.",
-        "E": "غلط: الإجبار بيضر الثقة والالتزام."
+        "A": "Switching formulation without involving the patient or prescriber violates shared decision-making.\nتبديل التركيبة من غيره غلط.",
+        "B": "Hiding medication in food violates ethics, trust, and autonomy (and can alter release kinetics!).\nإخفاء الدواء في الأكل خطأ أخلاقي كبير.",
+        "C": "Night exercise does not address the teen's reasons for stopping ADHD therapy.\nالرياضة بالليل مش بتحل سبب التوقف.",
+        "E": "Authoritarian lecturing alienates adolescents and worsens non-adherence.\nالأسلوب الآمر بيزود الرفض والعناد."
       },
-      "trap_ar": "اختيار الحل الدوائي قبل فهم السبب.",
+      "trap_ar": "فخ الامتحان: إنك تنصح الأم تخبيه في الأكل (خطأ أخلاقي فادح!) أو تتكلم بأمر.",
       "source": "Motivational interviewing; CADDRA · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Adolescents commonly stop ADHD therapy due to side effects, stigma, or feeling they no longer need it. Using a non-judgmental, motivational approach — exploring his reasons and collaborating on solutions — respects autonomy and yields far better adherence than lecturing or deception.",
+      "rule_en": "(1) Adolescent adherence counseling: build rapport, explore beliefs/barriers openly (side effects, appetite, insomnia, stigma, school dosing), involve the teen in shared decision-making. (2) NEVER advise hiding medication in food without consent or unilateral formulation switching.",
+      "rule_ar": "(1) التعامل مع المراهق: اسمع أسبابه بدون لوم (أعراض جانبية، إحراج، أرق، شهية)، واشركه في القرار. (2) ممنوع أبداً نصيحة الأم تخبي الدواء في الأكل!",
+      "trap_en": "Exam trap: picking tell the mother to hide it in food (major ethical violation!) or tell him he must take it (creates rebellion)."
     },
     {
       "id": "RQ-CNS-348",
@@ -4073,17 +4117,21 @@
         "E": "Constipation only"
       },
       "ans": "B",
-      "why_ar": "atomoxetine عليه تحذير إن الأطفال والمراهقين ممكن تظهر عندهم أفكار انتحارية (أول أسابيع). وكمان liver injury نادر، ضغط ونبض، ونقص الشهية.",
+      "why_ar": "دواء atomoxetine عليه تحذير شديد من أفكار الانتحار عند الأطفال والمراهقين، وكمان خطر نادر لسمية الكبد ورفع بسيط في الضغط والنبض — وكلها محتاجة متابعة دقيقة.",
       "wrong": {
-        "A": "غلط: tardive dyskinesia من antipsychotics مش atomoxetine.",
-        "C": "غلط: atomoxetine مش بيعمل hypoglycemia.",
-        "D": "غلط: السمع مش من مشاكل atomoxetine.",
-        "E": "غلط: الإمساك ممكن يحصل لكنه مش الخطر المهم اللي بنتابعه."
+        "A": "Tardive dyskinesia is linked to D2 antagonists (antipsychotics, metoclopramide), not atomoxetine.\nالـ TD مع مضادات الذهان مش atomoxetine.",
+        "C": "Hypoglycemia is not a classic atomoxetine warning.\nمش من أعراضه.",
+        "D": "Hearing loss is not associated with atomoxetine.\nمش من أعراضه.",
+        "E": "Constipation only misses the critical boxed warning for suicidal ideation and liver injury.\nالإمساك فقط بيفوت أخطر تحذيرات atomoxetine."
       },
-      "trap_ar": "اختيار عرض شائع (الإمساك/الغثيان) بدل الأخطر.",
+      "trap_ar": "فخ الامتحان: لا تخلط atomoxetine مع أدوية الذهان (TD) أو aminoglycosides (ضعف سمع).",
       "source": "CPS atomoxetine · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Atomoxetine carries a major warning for suicidal ideation/behaviour in children and adolescents, plus rare severe liver injury and modest BP/HR increases — all require careful monitoring.",
+      "rule_en": "(1) Atomoxetine safety trio: suicidality (boxed warning), hepatotoxicity (jaundice/dark urine/RUQ pain), and BP/HR. (2) Note: atomoxetine takes 4 to 6 weeks for full effect (unlike immediate-acting stimulants!).",
+      "rule_ar": "(1) ثلاثي أمان atomoxetine: أفكار الانتحار، سمية الكبد، والضغط والنبض. (2) مفعوله الكامل بياخد 4 إلى 6 أسابيع بعكس المنبهات السريعة.",
+      "trap_en": "Exam trap: picking tardive dyskinesia (antipsychotics/metoclopramide) or hearing loss."
     },
     {
       "id": "RQ-CNS-456",
@@ -4097,17 +4145,21 @@
         "E": "Methylphenidate"
       },
       "ans": "C",
-      "why_ar": "الـ mirtazapine مهدّئ (H1 blockade خصوصاً بالجرعات الصغيرة) وبيزوّد الشهية، فمناسب للأرق ونقص الشهية. عيوبه زيادة الوزن. الـ bupropion والـ fluoxetine منشطين وممكن يزوّدوا الأرق.",
+      "why_ar": "دواء mirtazapine بيدي تهدئة وتحسين للنوم (قفل H1 خصوصاً بالجرعات الصغيرة) وكمان بيفتح الشهية ويزود الوزن، عشان كده هو أحسن دواء واحد للمريض ده بدل إضافة منوم منفصل.",
       "wrong": {
-        "A": "الـ fluoxetine منشط نسبياً ويفضّل الصبح بسبب الأرق.",
-        "B": "الـ bupropion منشط وممكن يعمل أرق.",
-        "D": "الـ venlafaxine ممكن يعمل أرق ومش مهدئ.",
-        "E": "الـ methylphenidate منبه مش مضاد اكتئاب أول خط."
+        "A": "Fluoxetine is activating and can worsen insomnia.\nدواء fluoxetine منشط وممكن يزود الأرق.",
+        "B": "Bupropion worsens both insomnia and poor appetite.\nدواء bupropion بيزود الأرق ويسد النفس.",
+        "D": "Venlafaxine frequently causes nausea and insomnia.\nدواء venlafaxine بيعمل غثيان وأرق.",
+        "E": "Methylphenidate is a stimulant that causes severe insomnia and appetite loss.\nده منبه بيزود الأرق ويفقد الشهية تماماً."
       },
-      "trap_ar": "أرق مع نقص شهية = mirtazapine.",
+      "trap_ar": "فخ الامتحان: إنك تختار bupropion (بيسوّئ الأرق وكمان بيسد النفس!).",
       "source": "CANMAT 2023 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Mirtazapine provides both H1-mediated sedation (improves insomnia without adding a separate hypnotic) AND appetite stimulation/weight gain (improves poor appetite), making it the BEST single choice for this depressed patient.",
+      "rule_en": "(1) Depression + insomnia + poor appetite = Mirtazapine (take at bedtime). (2) Avoid bupropion, fluoxetine, venlafaxine, and methylphenidate when insomnia and poor appetite predominate!",
+      "rule_ar": "(1) اكتئاب مع أرق وضعف شهية = mirtazapine قبل النوم. (2) تجنب bupropion وfluoxetine وvenlafaxine وmethylphenidate لأنهم بينشطوا ويقللوا الشهية.",
+      "trap_en": "Exam trap: picking bupropion (worsens BOTH insomnia AND poor appetite!)."
     },
     {
       "id": "RQ-CNS-474",
@@ -4121,17 +4173,21 @@
         "E": "Ignore it because weight loss is expected"
       },
       "ans": "A",
-      "why_ar": "نقص الشهية والوزن من المنبهات: ادّي الدوا مع/بعد الفطار، سناكات بالليل، متابعة الطول والوزن، وتقليل الجرعة أو drug holidays (إجازات نهاية الأسبوع/الصيف) بالتنسيق مع الطبيب. CADDRA بتوصي بالمتابعة.",
+      "why_ar": "نزول وزن ملحوظ (10 بالمئة في 4 شهور) على methylphenidate محتاج خطوات عملية الأول: إعطاء الدواء مع الفطار أو بعده، وجبات خفيفة عالية السعرات لما مفعوله يخف (الصبح وبالليل)، ومناقشة تعديل الجرعة أو إجازات الدواء مع الطبيب.",
       "wrong": {
-        "B": "السيبروهيبتادين مش علاج روتيني موصى بيه.",
-        "C": "الوقف المفاجئ مش ضروري وفيه حلول أبسط الأول.",
-        "D": "مضاعفة الجرعة هتسوء نقص الشهية.",
-        "E": "نقص 10% من الوزن عند طفل مهم ومحتاج تدخل."
+        "B": "Adding cyproheptadine routinely is a prescribing cascade; address timing, calories, and dose first.\nإضافة cyproheptadine روتينياً مش الخطوة الأولى.",
+        "C": "Unilateral abrupt discontinuation ignores collaboration with the prescriber and family.\nالوقف من نفسك من غير الطبيب غلط.",
+        "D": "Doubling the dose worsens appetite suppression and weight loss.\nمضاعفة الجرعة بتسوء نزول الوزن جداً.",
+        "E": "A 10 percent body-weight loss in a growing child must never be ignored.\nنزول 10 بالمئة من وزن طفل لازم يتعامل معاه بجدية."
       },
-      "trap_ar": "تجاهل الأثر لأنه \"متوقع\".",
+      "trap_ar": "فخ الامتحان: إنك تتجاهل نزول 10 بالمئة من وزن طفل، أو توقف الدواء من نفسك من غير الطبيب.",
       "source": "CADDRA guidelines · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Significant weight loss (10 percent over 4 months) on methylphenidate calls for practical management first: give the dose with or after breakfast, offer calorie-dense meals/snacks when the stimulant wears off (breakfast/evening), and discuss dose adjustment or drug holidays with the prescriber.",
+      "rule_en": "(1) Stimulant weight loss: give with/after meals, add high-calorie snacks at breakfast/evening, monitor growth curve, consider dose drop/non-stimulant/weekend-summer holidays with prescriber. (2) Do NOT ignore 10 percent weight loss, and do NOT routinely add cyproheptadine.",
+      "rule_ar": "(1) إدارة نزول الوزن مع المنبهات: مع أو بعد الأكل، وجبات عالية السعرات الصبح وبالليل، متابعة منحنى النمو، ومناقشة تقليل الجرعة أو إجازات الدواء مع الطبيب. (2) ممنوع تتجاهل نزول 10 بالمئة ومش بنضيف cyproheptadine روتينياً.",
+      "trap_en": "Exam trap: picking stop immediately (without prescriber) or ignore it because weight loss is expected (10 percent loss in a 10-year-old is clinically significant!)."
     },
     {
       "id": "RQ-CNS-487",
@@ -4145,17 +4201,21 @@
         "E": "Add caffeine in the morning"
       },
       "ans": "A",
-      "why_ar": "CADDRA: الـ long-acting (Concerta, Biphentin, Vyvanse...) مرة صباحًا → مفيش جرعة في المدرسة، والتحكم أسلس. لو الأرق لسه موجود: sleep hygiene وأخذ الجرعة بدري، وممكن melatonin.",
+      "why_ar": "التحويل من methylphenidate القصير مرتين يومياً إلى منبه طويل المفعول مرة واحدة الصبح (زي Concerta أو Biphentin أو Vyvanse) بيلغي جرعة المدرسة المحرجة وكمان بيحسن الأرق بفضل مفعوله المتدرج السلس.",
       "wrong": {
-        "B": "Zopiclone مش موصى به للأطفال، وده مش الجواب الصحيح.",
-        "C": "المنبه وقت النوم هيسوء الأرق جدًا.",
-        "D": "إيقاف العلاج مش ضروري؛ المشكلة ممكن تتحل بتغيير الشكل.",
-        "E": "الكافيين منبه وهيزود الأرق، وده مش الجواب الصحيح."
+        "B": "Zopiclone is inappropriate for treating stimulant-induced insomnia in a 9-year-old.\nدواء zopiclone غير مناسب تماماً لطفل 9 سنين.",
+        "C": "Giving a stimulant at bedtime prevents sleep completely.\nإعطاء المنبه قبل النوم يمنع النوم تماماً.",
+        "D": "Stopping permanently is unnecessary when switching to LA solves both issues.\nالوقف النهائي ملوش داعي.",
+        "E": "Adding caffeine worsens insomnia, jitteriness, and tachycardia.\nالكافيين بيزود الأرق والتوتر."
       },
-      "trap_ar": "إضافة منوم بدل حل السبب.",
+      "trap_ar": "فخ الامتحان: إنك تختار zopiclone لطفل 9 سنين أو جرعة الضهر قبل النوم!",
       "source": "CADDRA Guidelines 2020 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Switching from methylphenidate IR twice daily to a once-daily long-acting morning stimulant (e.g., Concerta, Biphentin, Foquest, or Vyvanse) eliminates the embarrassing midday school dose AND improves evening insomnia by providing a smoother wear-off profile.",
+      "rule_en": "(1) School stigma + afternoon insomnia on BID IR stimulant: switch to once-daily morning LA stimulant (CADDRA first-line!). (2) Do NOT add zopiclone to a 9-year-old or put stimulants at bedtime!",
+      "rule_ar": "(1) إحراج جرعة المدرسة مع الأرق: حوّل لمنبه طويل المفعول مرة واحدة الصبح! (2) ممنوع zopiclone لطفل 9 سنين وممنوع منبه قبل النوم!",
+      "trap_en": "Exam trap: picking recommend zopiclone (dangerous prescribing cascade in a child!) or noon dose at bedtime."
     },
     {
       "id": "RQ-PEDS-025",
@@ -4169,17 +4229,21 @@
         "E": "Stop the drug"
       },
       "ans": "C",
-      "why_ar": "privacy.",
+      "why_ar": "الجدة لو مش هي الوصية القانونية على الطفل مش من حق الصيدلي يفصح لها عن التشخيص أو المعلومات الصحية السرية. احترم خصوصية الطفل وانصحها تتناقش مباشرة مع الوالدين.",
       "wrong": {
-        "A": "مفيش أي خطر أو إساءة تستدعي الشرطة؛ الصح نحافظ على السرية ونوجّهها تكلم أهل الطفل.",
-        "B": "إفشاء التشخيص للجدة خرق للسرية؛ نوجّهها للأهل.",
-        "D": "indirect disclosure.",
-        "E": "الصيدلي مش هو اللي يوقف."
+        "A": "Calling police is completely inappropriate in a routine caregiver question.\nالاتصال بالشرطة غير مناسب تماماً.",
+        "B": "Disclosing the diagnosis to a non-guardian breaches confidentiality.\nكشف التشخيص يخرق السرية.",
+        "D": "Giving an ADHD pamphlet indirectly reveals the child's diagnosis without parental consent.\nكتيب ADHD بيكشف التشخيص بطريقة غير مباشرة.",
+        "E": "Stopping prescribed therapy unilaterally without the parents/prescriber is inappropriate.\nوقف الدواء من نفسك غلط."
       },
-      "trap_ar": "يشرح.",
+      "trap_ar": "فخ الامتحان: إنك تختار إعطاءها كتيب عن ADHD؛ ده بيكشف التشخيص برضه ويخرق السرية!",
       "source": "Privacy",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A grandmother who is not the child's legal guardian may not have consent to receive confidential health information (the diagnosis). Protect patient privacy and advise her to discuss why the child takes methylphenidate directly with the child's parents.",
+      "rule_en": "(1) Confidentiality / PHIPA / privacy rule: do NOT disclose a patient's diagnosis to non-guardian relatives without consent. (2) Handing an ADHD pamphlet implicitly reveals the diagnosis — still a privacy breach! (3) Politely refer questions to the child's parents.",
+      "rule_ar": "(1) قاعدة الخصوصية والسرية: ممنوع إفشاء تشخيص الطفل لقريب غير وصي قانوني من غير موافقة. (2) إعطاء بروشور ADHD نفسه بيكشف التشخيص بشكل غير مباشر فبرضه اختراق للسرية! (3) وجّهها بلطف للوالدين.",
+      "trap_en": "Exam trap: picking give her a pamphlet on ADHD — subtly breaches confidentiality by revealing the diagnosis!"
     },
     {
       "id": "RQ-PEDS-078",
@@ -4193,17 +4257,21 @@
         "E": "Trouble falling asleep that improves with earlier dosing"
       },
       "ans": "B",
-      "why_ar": "الـ stimulants ممكن تعمل psychotic أو manic symptoms جديدة حتى بالجرعات العادية؛ لو ظهرت يُوقف الدوا ويتقيّم.",
+      "why_ar": "المنبهات ممكن نادراً تسبب أعراض ذهانية أو هوس جديدة (زي الهلاوس أو الأوهام) حتى بالجرعات العلاجية العادية. ده تحذير خطير من Health Canada بيستدعي وقف المنبه فوراً وتقييم طبي عاجل.",
       "wrong": {
-        "A": "زيادة بسيطة في النبض متوقعة وتتراقب، مش سبب وقف لوحدها.",
-        "C": "قلة الشهية شائعة وبتتدار بالتوقيت والوجبات، مش سبب وقف.",
-        "D": "الصداع في البداية شائع وغالباً مؤقت.",
-        "E": "الأرق بيتعدل بتغيير ميعاد الجرعة، مش سبب وقف."
+        "A": "A small rise in heart rate (a few bpm) is expected and monitored rather than an automatic stop trigger.\nزيادة النبض البسيطة متوقعة وتتابع.",
+        "C": "Mild appetite decrease is very common and managed with meal timing and high-calorie snacks.\nقلة الشهية البسيطة شائعة وتدار بالأكل.",
+        "D": "Mild headache in week 1 is usually transient and self-limiting.\nصداع أول أسبوع مؤقت غالباً.",
+        "E": "Insomnia that improves with earlier dosing does not warrant stopping therapy.\nالأرق اللي بيتحل بتقديم الجرعة مش سبب للوقف."
       },
-      "trap_ar": "كل الأعراض الجانبية تبان مهمة، لكن الـ psychosis بس هي اللي تستدعي الوقف.",
+      "trap_ar": "فخ الامتحان: إنك تختار ضعف الشهية البسيط أو الصداع العادي بدل الهلاوس والذهان الجديد.",
       "source": "Stimulant safety · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Stimulants can rarely trigger NEW-onset psychotic or manic symptoms (such as hallucinations, delusions, or mania) even at usual therapeutic doses. This is a serious Health Canada warning that warrants STOPPING the stimulant promptly and urgent medical evaluation.",
+      "rule_en": "(1) Stimulant STOP/urgent-eval red flags: new hallucinations/psychosis, mania, severe cardiovascular events (chest pain, syncope, palpitations), suicidal ideation, severe tics (assess). (2) Mild expected/manageable effects (mild appetite drop, mild week-1 headache, small HR rise, fixable insomnia) are managed, NOT immediate stop triggers.",
+      "rule_ar": "(1) علامات خطر تستدعي وقف المنبه وتقييم عاجل: هلاوس أو ذهان جديد، هوس، ألم صدر أو إغماء، أفكار انتحارية. (2) الآثار البسيطة المعتادة (قلة شهية بسيطة، صداع خفيف أول أسبوع، زيادة بسيطة في النبض، أرق بيتحل بتقديم الجرعة) بنتعامل معاها ومش بنوقف فوراً.",
+      "trap_en": "Exam trap: picking mild appetite decrease or mild headache (common manageable effects) instead of rare serious psychosis!"
     },
     {
       "id": "RQ-PEDS-079",
@@ -4217,17 +4285,21 @@
         "E": "Double the dose so he eats more later"
       },
       "ans": "D",
-      "why_ar": "إدارة قلة الشهية: الدوا مع/بعد فطار كبير، وجبات ومشروبات عالية السعرات بالليل لما المفعول يقل، ومتابعة الوزن والطول.",
+      "why_ar": "ضعف الشهية وقت الغداء شائع جداً مع المنبهات. الحل الأفضل هو إعطاء الدواء مع الفطار أو بعده (فطار مشبع)، وتقديم وجبات ومشروبات عالية السعرات الصبح وبالليل لما مفعول الدواء يخف.",
       "wrong": {
-        "A": "الوقف في أيام المدرسة بيضيّع الهدف من العلاج.",
-        "B": "الجرعة بالليل بتعمل أرق شديد لأنه stimulant.",
-        "C": "على معدة فاضية بيزوّد قلة الشهية والمعدة.",
-        "E": "زيادة الجرعة بتزوّد قلة الشهية مش العكس."
+        "A": "Stopping on school days leaves the child untreated during their highest academic demand.\nوقفه أيام المدرسة بيضيع أهم فايدة للعلاج.",
+        "B": "Bedtime dosing prevents sleep completely.\nإعطائه قبل النوم يمنع النوم تماماً.",
+        "C": "Empty-stomach dosing can worsen stomach upset without improving lunch appetite.\nالمعدة الفاضية بتزود تعب المعدة.",
+        "E": "Doubling the dose worsens appetite suppression.\nمضاعفة الجرعة بتزود فقدان الشهية."
       },
-      "trap_ar": "الحل تنظيم التوقيت والأكل مش وقف الدوا.",
+      "trap_ar": "فخ الامتحان: إنك تختار على معدة فاضية أو وقفه أيام المدرسة (المدرسة هي أهم وقت أصلاً!).",
       "source": "ADHD counselling · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Lunchtime appetite suppression is very common with stimulants. Give the dose with or after a hearty breakfast and provide nutrient- and calorie-dense meals/snacks when the medication wears off in the morning and evening.",
+      "rule_en": "(1) Managing stimulant-induced anorexia: hearty breakfast BEFORE/WITH dose, high-calorie evening dinner and bedtime snack, monitor height/weight every 3 to 6 months.",
+      "rule_ar": "(1) التعامل مع قلة الشهية: فطار كويس مع أو قبل الدواء، عشاء وسناك عالي السعرات بالليل، ومتابعة الطول والوزن كل 3 إلى 6 شهور.",
+      "trap_en": "Exam trap: picking give on an empty stomach (worsens appetite loss/GI upset!) or stop on school days (defeats the entire purpose of school-day ADHD therapy!)."
     },
     {
       "id": "RQ-PEDS-088",
@@ -4241,17 +4313,21 @@
         "E": "Give both doses (20 mg) at 7 am"
       },
       "ans": "B",
-      "why_ar": "الأرق من المنشط بسبب جرعة متأخرة؛ تقديم الجرعة التانية للظهر بيحافظ على السيطرة ويقلل الأرق. الجرعة الأخيرة للـ IR تكون قبل 4–6 ساعات من النوم.",
+      "why_ar": "صعوبة النوم مع أخذ methylphenidate القصير 10 مج الساعة 7 الصبح و3 العصر سببها الجرعة المتأخرة (3 العصر). تقديم الجرعة التانية للظهر (12) بيحافظ على السيطرة بالنهار ويخلي مفعولها يخلص قبل النوم.",
       "wrong": {
-        "A": "إضافة مضاد هستامين بيعالج العرض بدل السبب، ومش أول خطوة للأطفال.",
-        "C": "الـ ER مرتين في اليوم الساعة 3 هيعمل أرق أسوأ لأن مفعوله طويل.",
-        "D": "المرض متحكم فيه، فإيقاف الدواء مش مبرر لمجرد توقيت الجرعة.",
-        "E": "الجرعتين مرة واحدة الصبح هيخلي التأثير يقل بعد الظهر ويزود الآثار الجانبية."
+        "A": "Diphenhydramine creates a prescribing cascade and risks paradoxical excitation in kids.\nإضافة diphenhydramine خطأ وتعمل تهيج عكسي.",
+        "C": "Methylphenidate ER is dosed once daily in the morning, never twice daily.\nصورة ER مرة واحدة الصبح مش مرتين.",
+        "D": "Stopping therapy entirely is unnecessary when a simple timing shift fixes sleep.\nالوقف الكامل ملوش داعي.",
+        "E": "Giving 20 mg IR at once creates excessive peak adverse effects and wears off too early in the afternoon.\nإعطاء 20 مج مرة واحدة بيزود الأعراض الجانبية ويخلص بدري."
       },
-      "trap_ar": "إضافة دواء نوم بدل تعديل التوقيت.",
+      "trap_ar": "فخ الامتحان: إنك تضيف diphenhydramine أو تدي الجرعتين 20 مج مع بعض الصبح.",
       "source": "CADDRA ADHD Guidelines · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Trouble falling asleep when taking methylphenidate IR 10 mg at 7 am and 3 pm is caused by the late 3 pm dose. Moving the second IR dose earlier from 3 pm to noon maintains daytime ADHD control while clearing before bedtime.",
+      "rule_en": "(1) Always move late afternoon IR stimulant doses earlier (e.g., 3 pm to noon) before adding sleep aids! (2) Never give methylphenidate ER twice daily or combine both IR doses at 7 am (excessive peak!).",
+      "rule_ar": "(1) دايماً قدّم جرعة العصر القصيرة للظهر قبل ما تفكر في أي منوم! (2) ممنوع ER مرتين يومياً أو جمع الجرعتين مع بعض الصبح (قمة عالية وأعراض جانبية!).",
+      "trap_en": "Exam trap: picking add diphenhydramine or give both doses (20 mg) at 7 am."
     },
     {
       "id": "RQ-PEDS-089",
@@ -4265,17 +4341,21 @@
         "E": "Headache is a common, usually transient effect; see the physician if it is bothersome or persists"
       },
       "ans": "E",
-      "why_ar": "الصداع من الآثار الجانبية الشائعة للأتوموكستين وغالبًا بيروح مع الوقت؛ نطمّن الأهل ونقول لو استمر أو ضايق → الطبيب. ده مش طارئ.",
+      "why_ar": "الصداع عرض جانبي شائع وغالباً مؤقت في أول أسابيع من atomoxetine. طمّن الأم، انصح بأخده مع الأكل، وقول لها تراجع الطبيب لو استمر أو بقى مزعج.",
       "wrong": {
-        "A": "الإيقاف المفاجئ مش ضروري لعرض شائع وخفيف بيتحسن لوحده.",
-        "B": "الصداع من الآثار الجانبية المعروفة للأتوموكستين، فالجملة غلط.",
-        "C": "زيادة الجرعة هتزود الآثار الجانبية، ومش طريقة للتعود.",
-        "D": "مفيش علامات خطر تستدعي طوارئ، فده تهويل للموضوع."
+        "A": "Immediate cessation is unnecessary for a mild transient headache.\nالوقف الفوري غير مبرر.",
+        "B": "Headache IS a well-known common adverse effect of atomoxetine.\nالصداع فعلاً عرض شائع لـ atomoxetine.",
+        "C": "Doubling the dose worsens adverse effects.\nمضاعفة الجرعة بتزود الصداع.",
+        "D": "A routine mild headache without neurological red flags does not require ED care.\nالصداع البسيط مش محتاج طوارئ."
       },
-      "trap_ar": "اختيار \"transient, no concern\" بدون خطة متابعة.",
+      "trap_ar": "فخ الامتحان: إنك تختار الوقف الفوري أو الطوارئ عشان صداع بسيط معتاد.",
       "source": "CADDRA · Product monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Headache is a common, usually transient adverse effect during the first weeks of atomoxetine therapy. Reassure the parent, suggest taking it with food, and advise contacting the physician if it persists or becomes bothersome (while staying alert for mood/suicidality changes).",
+      "rule_en": "(1) Early mild atomoxetine headache: reassure, take with food, hydrate, see MD if persistent/severe or red flags. (2) Contrast serious stop signals: suicidal thoughts, jaundice/dark urine.",
+      "rule_ar": "(1) الصداع المبكر الخفيف لـ atomoxetine: تطمين، مع الأكل، ومراجعة الطبيب لو استمر. (2) علامات الوقف الخطيرة: أفكار انتحار أو صفراء/بول غامق.",
+      "trap_en": "Exam trap: picking stop immediately or go to ED for a routine uncomplicated headache."
     },
     {
       "id": "RQ-CNS-025",
@@ -19378,5 +19458,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 382
+  "goldEnrichedCount": 402
 }
