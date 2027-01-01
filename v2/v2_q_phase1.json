@@ -3143,17 +3143,21 @@
         "E": "Furosemide"
       },
       "ans": "B",
-      "why_ar": "DHP-CCB/phenytoin/cyclosporine.",
+      "why_ar": "دواء nifedipine (من عائلة DHP-CCB) بيسبب تضخم اللثة، ونفس العرض بيحصل مع phenytoin وcyclosporine. عشان كده بننصح بنظافة الأسنان والمتابعة الدورية مع دكتور الأسنان.",
       "wrong": {
-        "A": "مش بيعمل تضخم لثة.",
-        "C": "ramipril أثره الكحة والـ angioedema، مش تضخم اللثة.",
-        "D": "مش بيعمل تضخم لثة.",
-        "E": "مش بيعمل تضخم لثة."
+        "A": "Metoprolol does not cause gingival hyperplasia.\nmetoprolol مش بيسبب تضخم اللثة.",
+        "C": "Ramipril causes dry cough and angioedema, not gingival hyperplasia.\nramipril بيسبب كحة جافة وangioedema مش تضخم لثة.",
+        "D": "Hydrochlorothiazide causes electrolyte shifts, not gingival overgrowth.\nHCTZ بيغير الأملاح ومش بيعمل تضخم لثة.",
+        "E": "Furosemide causes diuresis and electrolyte loss, not gum overgrowth.\nfurosemide مش بيسبب تضخم اللثة."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "الطالب بيفتكر phenytoin بس وينسى إن nifedipine وcyclosporine بيعملوا نفس تضخم اللثة.",
       "source": "ADRs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Nifedipine (a dihydropyridine calcium channel blocker) causes gingival hyperplasia, along with phenytoin and cyclosporine. Good oral hygiene and regular dental care help minimize gum overgrowth.",
+      "rule_en": "Three classic drugs causing gingival hyperplasia: (1) Nifedipine and other DHP-CCBs, (2) Phenytoin, (3) Cyclosporine. Action: reinforce oral hygiene; if severe, consider switching to an alternative drug class with the prescriber.",
+      "rule_ar": "تلات أدوية كلاسيكية بتسبب تضخم اللثة: (1) nifedipine وباقي DHP-CCBs، (2) phenytoin، (3) cyclosporine. الإجراء: اهتم بنظافة الفم، ولو التضخم شديد نناقش مع الطبيب بديلًا دوائيًا.",
+      "trap_en": "Missing calcium channel blockers as a cause of gum overgrowth because candidates only memorize phenytoin."
     },
     {
       "id": "RQ-CVS-011",
@@ -3167,17 +3171,21 @@
         "E": "Propranolol"
       },
       "ans": "D",
-      "why_ar": "sotalol: BB + class III (QT).",
+      "why_ar": "دواء sotalol بيجمع بين قفل مستقبلات بيتا (Class II) وخواص مضادة لاضطراب النظم (Class III) عن طريق قفل قنوات البوتاسيوم، وده بيؤدي إلى إطالة فترة QT وزيادة خطر torsades de pointes.",
       "wrong": {
-        "A": "class II بس.",
-        "B": "class II بس.",
-        "C": "class II بس (حاصر بيتا)، مالوش خصائص class III.",
-        "E": "class II بس."
+        "A": "Bisoprolol is a cardioselective beta-blocker used in HFrEF and angina without Class III properties.\nbisoprolol بيتا بلوكر انتقائي بدون خواص Class III.",
+        "B": "Atenolol lacks Class III antiarrhythmic potassium-channel blockade.\natenolol مالوش خواص Class III.",
+        "C": "Metoprolol is a cardioselective beta-blocker without Class III QT-prolonging action.\nmetoprolol بدون خواص Class III.",
+        "E": "Propranolol is a non-selective beta-blocker without Class III potassium-channel blockade.\npropranolol بدون خواص Class III."
       },
-      "trap_ar": "كلهم class II.",
+      "trap_ar": "التعامل مع sotalol كأنه بيتا بلوكر عادي لفشل القلب، مع إنه بيطوّل QT ومش من أدوية HFrEF الأربعة.",
       "source": "Antiarrhythmics",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Sotalol combines non-selective beta-blockade (Class II) with potassium-channel blockade (Class III) antiarrhythmic properties, which prolongs the QT interval and carries torsades de pointes risk.",
+      "rule_en": "Sotalol safety checklist: (1) It acts as both a beta-blocker and a Class III antiarrhythmic. (2) Adjust dose for renal function because it is renally cleared. (3) Monitor QT interval, potassium, and magnesium closely to prevent torsades de pointes.",
+      "rule_ar": "نقاط أمان sotalol: (1) بيتا بلوكر ومضاد اضطراب نظم من الفئة التالتة. (2) يتعدل حسب وظيفة الكلى لأنه بيخرج عن طريقها. (3) راقب QT والبوتاسيوم والمغنيسيوم عشان نمنع torsades de pointes.",
+      "trap_en": "Treating sotalol like a standard heart-failure beta-blocker. Sotalol is NOT an evidence-based HFrEF pillar and must be avoided if QT is prolonged or renal function is impaired without dose adjustment."
     },
     {
       "id": "RQ-CVS-016",
@@ -3191,17 +3199,21 @@
         "E": "Metoprolol"
       },
       "ans": "C",
-      "why_ar": "CYP3A4 substrates.",
+      "why_ar": "دواء simvastatin (وكمان lovastatin وfelodipine) بيتكسر بقوة بواسطة إنزيم CYP3A4 في الأمعاء، فعصير الجريب فروت بيمنع تكسيره وده بيؤدي إلى ارتفاع مستواه في الدم وزيادة خطر rhabdomyolysis.",
       "wrong": {
-        "A": "مفيش تداخل.",
-        "B": "rosuvastatin مش بيتكسر بـ CYP3A4.",
-        "D": "pravastatin مش بيتكسر بـ CYP3A4.",
-        "E": "مش substrate مهم لـCYP3A4."
+        "A": "Furosemide is not metabolized by CYP3A4 and has no grapefruit interaction.\nfurosemide مش بيتفاعل مع الجريب فروت.",
+        "B": "Rosuvastatin has minimal CYP3A4 metabolism and is safe with grapefruit.\nrosuvastatin مش معتمد على CYP3A4 وآمن مع الجريب فروت.",
+        "D": "Pravastatin is not CYP-metabolized and has no grapefruit interaction.\npravastatin مش بيتكسر بـ CYP وآمن.",
+        "E": "Metoprolol is metabolized by CYP2D6, not CYP3A4.\nmetoprolol بيتكسر بـ CYP2D6 مش 3A4."
       },
-      "trap_ar": "كل statins.",
+      "trap_ar": "الخلط بين rosuvastatin/pravastatin وستاتينات CYP3A4، أو نصيحة فصل الجريب فروت ساعتين (مش بتنفع).",
       "source": "Interactions",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Simvastatin (along with lovastatin and felodipine) is heavily metabolized by intestinal CYP3A4, so grapefruit juice sharply elevates plasma drug concentrations and raises toxicity risk such as rhabdomyolysis.",
+      "rule_en": "Grapefruit irreversibly inhibits intestinal CYP3A4 for 24 to 72 hours. (1) Avoid completely with simvastatin and lovastatin. (2) If a patient wants grapefruit juice, recommend switching to a non-CYP3A4 statin such as rosuvastatin or pravastatin.",
+      "rule_ar": "الجريب فروت بيثبط إنزيم CYP3A4 في الأمعاء لمدة 24 إلى 72 ساعة. (1) ممنوع مع simvastatin وlovastatin. (2) لو المريض بيشرب جريب فروت بانتظام، البديل الآمن هو rosuvastatin أو pravastatin.",
+      "trap_en": "Picking rosuvastatin or pravastatin by confusing them with CYP3A4-metabolized statins, or telling patients to separate the juice by 2 hours."
     },
     {
       "id": "RQ-CVS-019",
@@ -3215,17 +3227,21 @@
         "E": "Double dose"
       },
       "ans": "B",
-      "why_ar": "عالي بدون سمية خطيرة → hold مع تقليل. Fab للخطير.",
+      "why_ar": "مستوى digoxin المسحوب صح طلع 2.5 nmol/L وده أعلى من هدف فشل القلب (0.6 إلى 1.2 nmol/L)، لكن الأعراض خفيفة (غثيان بسيط فقط). عشان كده بنوقف الدواء يوم أو يومين، نفحص البوتاسيوم والكرياتينين، وبعدين نرجعه بجرعة أقل.",
       "wrong": {
-        "A": "2.5 nmol/L فوق الهدف (~0.6–1.2 nmol/L) = خطر تسمم.",
-        "C": "ممكن يرجع بجرعة أقل؛ الوقف النهائي مش ضروري.",
-        "D": "الأجسام المضادة للتسمم الشديد بس (اضطراب نظم خطير/بوتاسيوم عالي).",
-        "E": "يرفع التسمم أكتر."
+        "A": "Continuing the same dose risks progression to serious arrhythmias.\nالاستمرار بنفس الجرعة يعرّض المريض لاضطرابات نظم خطيرة.",
+        "C": "Permanent discontinuation without reassessment is unnecessary for mild excess.\nالإيقاف الدائم مش ضروري طالما التسمم خفيف.",
+        "D": "Digoxin immune Fab is reserved for life-threatening arrhythmias, severe hyperkalemia, or massive overdose.\nFab بيتاخد فقط في التسمم الخطير المهدد للحياة.",
+        "E": "Doubling the dose would worsen digoxin toxicity dangerously.\nمضاعفة الجرعة تزوّد التسمم بشدة."
       },
-      "trap_ar": "Fab.",
+      "trap_ar": "إعطاء digoxin immune Fab لمجرد غثيان بسيط؛ الـ Fab مخصص فقط لحالات التسمم المهدد للحياة.",
       "source": "Digoxin",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A correctly timed digoxin level of 2.5 nmol/L is supratherapeutic (HF target is 0.6 to 1.2 nmol/L), and the patient only has mild nausea without life-threatening toxicity. Therefore, hold digoxin for 1 to 2 days, check potassium and serum creatinine, and restart at a lower dose.",
+      "rule_en": "Digoxin toxicity management: (1) If level is elevated with mild or no symptoms, hold 1 to 2 days, check potassium, magnesium, and renal function, and reduce the maintenance dose. (2) If severe toxicity occurs (life-threatening arrhythmia, severe hyperkalemia, hemodynamic instability), give digoxin immune Fab immediately.",
+      "rule_ar": "التعامل مع ارتفاع digoxin: (1) لو الأعراض خفيفة أو مفيش أعراض، أوقف يوم إلى يومين وافحص البوتاسيوم والمغنيسيوم ووظيفة الكلى وبعدين قلل الجرعة. (2) لو فيه تسمم خطير زي اضطراب نظم قاتل أو بوتاسيوم عالي جدًا، ادي digoxin immune Fab فورًا.",
+      "trap_en": "Giving digoxin immune Fab for mild nausea alone. Reserve Fab strictly for life-threatening toxicity."
     },
     {
       "id": "RQ-CVS-021",
@@ -3239,17 +3255,21 @@
         "E": "Add digoxin"
       },
       "ans": "B",
-      "why_ar": "BB + DHP. verapamil + BB = bradycardia/block.",
+      "why_ar": "نبض المريض أصلًا 60 على بيتا بلوكر، فإضافة دواء يبطّأ القلب زي verapamil أو زيادة البيتا بلوكر هيؤدي إلى بطء قلب شديد وAV block. عشان كده نضيف DHP-CCB طويل المفعول زي amlodipine أو nifedipine XL.",
       "wrong": {
-        "A": "BB + verapamil = bradycardia/heart block شديد.",
-        "C": "reflex tachycardia.",
-        "D": "النبض 60 بالفعل، الزيادة هتعمل بطء قلب.",
-        "E": "مش مضاد للذبحة؛ مش بيقلل احتياج القلب للأكسجين."
+        "A": "Verapamil combined with a beta-blocker causes additive bradycardia, AV block, and negative inotropy.\nverapamil مع بيتا بلوكر يسبب بطء قلب وAV block.",
+        "C": "Short-acting nifedipine causes abrupt hypotension and reflex tachycardia and is avoided in angina.\nnifedipine قصير المفعول بيعمل تسارع نبض انعكاسي وهبوط مفاجئ.",
+        "D": "With heart rate already at 60 bpm, increasing the beta-blocker risks symptomatic bradycardia.\nزيادة البيتا بلوكر مع نبض 60 ممكن تعمل بطء قلب خطير.",
+        "E": "Digoxin is not recommended for chronic stable angina symptom control.\ndigoxin مش علاج للذبحة المستقرة."
       },
-      "trap_ar": "verapamil.",
+      "trap_ar": "اختيار verapamil أو زيادة البيتا بلوكر من غير ما تلاحظ إن النبض أصلًا 60.",
       "source": "CCS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because the patient's resting heart rate is already 60 bpm on a beta-blocker, adding a rate-lowering drug (verapamil/diltiazem) or raising the beta-blocker risks severe bradycardia and AV block. Add a long-acting DHP-CCB such as amlodipine or nifedipine XL.",
+      "rule_en": "Stable angina add-on rule: (1) If resting heart rate is around 55 to 60 bpm on a beta-blocker, add a long-acting DHP-CCB (amlodipine or nifedipine XL) or long-acting nitrate. (2) Avoid combining beta-blockers with non-DHP CCBs (verapamil, diltiazem) due to additive bradycardia and AV block.",
+      "rule_ar": "إضافة دواء للذبحة المستقرة: (1) لو النبض 55 إلى 60 على بيتا بلوكر، ضيف DHP-CCB طويل المفعول (amlodipine أو nifedipine XL). (2) تجنّب جمع البيتا بلوكر مع verapamil أو diltiazem عشان خطر بطء القلب وAV block.",
+      "trap_en": "Choosing verapamil for angina or increasing the beta-blocker without checking that the heart rate is already 60 bpm."
     },
     {
       "id": "RQ-CVS-034",
@@ -3263,17 +3283,21 @@
         "E": "Flecainide/propafenone (class IC), also dronedarone"
       },
       "ans": "E",
-      "why_ar": "amiodarone آمن.",
+      "why_ar": "مضادات اضطراب النظم من الفئة IC (flecainide وpropafenone) وكمان dronedarone ممنوعة في مرضى HFrEF وضعف عضلة القلب لأنها بتزود الوفاة واضطرابات النظم القاتلة.",
       "wrong": {
-        "A": "للتحكم في النبض ومسموح في HFrEF.",
-        "B": "BB مفيد ويقلل الوفيات في HFrEF.",
-        "C": "آمن نسبيًا في HFrEF.",
-        "D": "مش متاح غالبًا."
+        "A": "Digoxin may be used cautiously for symptom/rate control in HFrEF.\ndigoxin ممكن يُستخدم بحذر في HFrEF.",
+        "B": "Bisoprolol is a foundational mortality-reducing beta-blocker in HFrEF.\nbisoprolol من الأعمدة الأربعة الأساسية في HFrEF.",
+        "C": "Amiodarone is neutral on HF survival and is preferred when rhythm control is required in HFrEF.\namiodarone آمن نسبيًا في HFrEF عند الحاجة.",
+        "D": "Dofetilide is neutral on mortality in HFrEF when appropriately monitored.\ndofetilide مش بيزود الوفيات في HFrEF مع المتابعة الصحيحة."
       },
-      "trap_ar": "amiodarone.",
+      "trap_ar": "اختيار amiodarone بسبب آثاره على الغدة والرئة، مع إنه آمن في فشل القلب عكس flecainide وdronedarone.",
       "source": "CCS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Class IC antiarrhythmics (flecainide and propafenone) and dronedarone are contraindicated or avoided in structural heart disease and HFrEF because they increase proarrhythmic mortality.",
+      "rule_en": "Antiarrhythmic safety in HFrEF: (1) Avoid Class IC drugs (flecainide, propafenone) because of CAST trial mortality harm. (2) Avoid dronedarone in NYHA IV or recently decompensated HF. (3) Amiodarone and dofetilide are safer rhythm options when needed.",
+      "rule_ar": "أمان مضادات اضطراب النظم في HFrEF: (1) تجنّب الفئة IC (flecainide وpropafenone) لزيادة الوفيات. (2) تجنّب dronedarone في HF الشديد. (3) amiodarone وdofetilide هما الخيارات الأكثر أمانًا عند اللزوم.",
+      "trap_en": "Picking amiodarone because of its systemic toxicities (thyroid, lung, liver) even though amiodarone IS safe with respect to HFrEF survival."
     },
     {
       "id": "RQ-CVS-046",
@@ -3287,17 +3311,21 @@
         "E": "Atenolol + clonidine"
       },
       "ans": "B",
-      "why_ar": "4 pillars.",
+      "why_ar": "حسب إرشادات CCS لفشل القلب، كل مريض HFrEF لازم ياخد الأعمدة الأربعة اللي بتقلل الوفيات: (1) ARNI أو ACEi/ARB، (2) بيتا بلوكر معتمد للقلب، (3) MRA، و(4) SGLT2 inhibitor. ومعاهم بعد الجلطة ASA وستاتين عالي الشدة.",
       "wrong": {
-        "A": "nifedipine مش مفيد في HFrEF.",
-        "C": "diltiazem ممنوع.",
-        "D": "مش العلاج الأساسي.",
-        "E": "مش evidence-based."
+        "A": "Nifedipine and furosemide do not provide mortality reduction in HFrEF.\nلا تقلل الوفيات في HFrEF.",
+        "C": "Diltiazem worsens systolic function and is avoided in HFrEF.\ndiltiazem بيضعف انقباض القلب وممنوع في HFrEF.",
+        "D": "Hydralazine alone is never a substitute for the 4 foundational HFrEF pillars.\nhydralazine لوحده مش بديل للأعمدة الأربعة.",
+        "E": "Atenolol is not an evidence-based HFrEF beta-blocker, and clonidine increases risk.\natenolol مش معتمد في HFrEF وclonidine غير مناسب."
       },
-      "trap_ar": "CCB.",
+      "trap_ar": "اختيار أدوية تخفف الأعراض فقط (زي مدر البول وdigoxin) أو أدوية ضارة زي diltiazem.",
       "source": "CCS HF 2021+",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per CCS Heart Failure guidelines, every HFrEF patient should receive the 4 foundational mortality-reducing pillars (ARNI or ACEi/ARB, evidence-based beta-blocker, MRA, and SGLT2 inhibitor), plus post-MI secondary prevention with ASA and a high-intensity statin.",
+      "rule_en": "The 4 HFrEF pillars (CCS): (1) ARNI preferred (or ACEi/ARB), (2) Evidence-based beta-blocker (bisoprolol, carvedilol, or metoprolol succinate), (3) MRA (spironolactone or eplerenone), (4) SGLT2 inhibitor (dapagliflozin or empagliflozin).",
+      "rule_ar": "الأعمدة الأربعة في HFrEF: (1) ARNI أو ACEi/ARB، (2) بيتا بلوكر معتمد (bisoprolol أو carvedilol أو metoprolol succinate)، (3) MRA (spironolactone أو eplerenone)، (4) SGLT2 inhibitor.",
+      "trap_en": "Picking symptom-only regimens (diuretic plus digoxin) or harmful drugs (diltiazem, short-acting nifedipine, atenolol)."
     },
     {
       "id": "RQ-CVS-050",
@@ -3311,17 +3339,21 @@
         "E": "Digoxin"
       },
       "ans": "C",
-      "why_ar": "eplerenone MRA بأدلة في HF (وأقل gynecomastia).",
+      "why_ar": "دواء eplerenone هو MRA انتقائي له دليل قوي في تقليل الوفيات في HFrEF، عشان كده هو البديل المباشر المعتمد لو spironolactone مش متوفر (وكمان أقل بكتير في التثدي).",
       "wrong": {
-        "A": "مش MRA.",
-        "B": "مش MRA بأدلة HF.",
-        "D": "بيحسن الأعراض بس ومش MRA.",
-        "E": "مش MRA."
+        "A": "Hydrochlorothiazide is not an MRA and has no HFrEF mortality benefit.\nHCTZ مش MRA ومبيقللش الوفيات.",
+        "B": "Amiloride is potassium-sparing but lacks proven HFrEF mortality reduction.\namiloride مالوش دليل على تقليل وفيات HFrEF.",
+        "D": "Furosemide relieves congestion symptoms only and does not replace an MRA.\nfurosemide للأعراض فقط مش بديل MRA.",
+        "E": "Digoxin improves symptoms/hospitalizations without replacing MRA mortality benefit.\ndigoxin مش بديل لـ MRA."
       },
-      "trap_ar": "amiloride (ده بديل في HTN).",
+      "trap_ar": "اختيار amiloride لمجرد إنه بيحافظ على البوتاسيوم، مع إنه مالوش دليل في HFrEF.",
       "source": "CCS HF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Eplerenone is a selective mineralocorticoid receptor antagonist (MRA) with proven mortality reduction in HFrEF and post-MI LV dysfunction, making it the direct evidence-based alternative to spironolactone.",
+      "rule_en": "HFrEF MRAs: spironolactone and eplerenone both reduce mortality and both require monitoring potassium and creatinine to prevent hyperkalemia.",
+      "rule_ar": "أدوية MRA في HFrEF هي spironolactone وeplerenone؛ الاتنين بيقللوا الوفيات والاتنين محتاجين متابعة البوتاسيوم والكرياتينين.",
+      "trap_en": "Picking amiloride simply because it is also potassium-sparing — amiloride lacks HFrEF outcome evidence."
     },
     {
       "id": "RQ-CVS-060",
@@ -3335,17 +3367,21 @@
         "E": "Ranolazine"
       },
       "ans": "C",
-      "why_ar": "BB.",
+      "why_ar": "البيتا بلوكر بيحقق الفائدتين مع بعض بعد جلطة القلب: بيخفف الذبحة بتقليل شغل القلب، وكمان بيقلل الوفيات وتكرار الجلطات.",
       "wrong": {
-        "A": "بيحسن الأعراض بس.",
-        "B": "قصير المفعول ضار (هبوط وانعكاس سرعة قلب).",
-        "D": "مش بيقلل الوفيات بعد MI.",
-        "E": "بيحسن الأعراض بس."
+        "A": "Nitroglycerin relieves acute angina symptoms but does NOT reduce post-MI mortality.\nالنترات بتخفف الألم فقط ومش بتقلل الوفيات.",
+        "B": "Short-acting nifedipine triggers reflex tachycardia and is avoided post-MI.\nnifedipine قصير المفعول بيعمل تسارع نبض وخطر بعد MI.",
+        "D": "Digoxin does not relieve typical ischemic angina or reduce post-MI mortality.\ndigoxin مش علاج ذبحة ومبيقللش الوفيات.",
+        "E": "Ranolazine relieves refractory angina symptoms without proven mortality reduction.\nranolazine للأعراض فقط ومش بيقلل الوفيات."
       },
-      "trap_ar": "nitrate.",
+      "trap_ar": "اختيار nitroglycerin لأنه بيريّح الألم بسرعة، مع إنه مبيقللش الوفيات.",
       "source": "CCS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Beta-blockers both reduce myocardial oxygen demand (relieving angina) and decrease mortality and reinfarction after myocardial infarction.",
+      "rule_en": "Post-MI drugs with mortality benefit: ASA, P2Y12 inhibitor, high-intensity statin, ACEi/ARB, and beta-blocker (plus MRA if EF is 40% or less). Nitrates relieve pain only.",
+      "rule_ar": "الأدوية اللي بتقلل الوفيات بعد MI: ASA، P2Y12، ستاتين عالي الشدة، ACEi/ARB، والبيتا بلوكر. النترات للألم فقط.",
+      "trap_en": "Picking nitroglycerin because it gives immediate pain relief — nitrates do NOT improve survival post-MI."
     },
     {
       "id": "RQ-CVS-065",
@@ -3359,17 +3395,21 @@
         "E": "Metoprolol"
       },
       "ans": "C",
-      "why_ar": "amiodarone/verapamil/clarithro بيرفعوا digoxin.",
+      "why_ar": "دواء amiodarone بيثبط P-gp ويقلل خروج digoxin فمستواه في الدم تقريبًا بيتضاعف. عشان كده لازم نقلل جرعة digoxin حوالي 50% من البداية ونتابع مستواه وضربات القلب.",
       "wrong": {
-        "A": "مش التداخل الأهم.",
-        "B": "مش التداخل الأهم.",
-        "D": "بيعمل نقص بوتاسيوم يزود سمية digoxin، بس مش محتاج تقليل 50%.",
-        "E": "AV block إضافي."
+        "A": "Ramipril does not typically require a 50% digoxin dose reduction.\nramipril مش بيحتاج تقليل digoxin للنص.",
+        "B": "Atorvastatin does not require a routine 50% digoxin dose cut.\natorvastatin مش بيعمل ارتفاع شديد يقتضي تقليل النص.",
+        "D": "Furosemide causes hypokalemia (which sensitizes myocardium to toxicity) rather than doubling digoxin concentration.\nfurosemide بيقلل البوتاسيوم مش بيرفع مستوى digoxin للنص.",
+        "E": "Metoprolol adds bradycardia risk but does not double serum digoxin concentrations.\nmetoprolol بيزود بطء القلب لكن ميرفعش مستوى digoxin للضعف."
       },
-      "trap_ar": "furosemide.",
+      "trap_ar": "اختيار furosemide؛ المدر بيقلل البوتاسيوم فيزود الحساسية للتسمم، لكن amiodarone نفسه بيرفع مستوى digoxin للضعف.",
       "source": "Digoxin",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Amiodarone strongly inhibits P-glycoprotein and reduces digoxin clearance, approximately doubling serum digoxin levels — therefore proactively reduce the digoxin dose by about 50% and monitor serum levels and heart rate.",
+      "rule_en": "Major P-gp inhibitors requiring roughly 50% digoxin dose reduction (and close level/HR monitoring): (1) Amiodarone, (2) Verapamil, (3) Quinidine, (4) Clarithromycin.",
+      "rule_ar": "أدوية بترفع digoxin (عن طريق تثبيط P-gp) وبتحتاج تقليل جرعته حوالي 50%: (1) amiodarone، (2) verapamil، (3) quinidine، (4) clarithromycin.",
+      "trap_en": "Picking furosemide — furosemide lowers potassium (increasing sensitivity to toxicity), whereas amiodarone directly raises digoxin levels."
     },
     {
       "id": "RQ-CVS-066",
@@ -3410,17 +3450,21 @@
         "E": "Digoxin"
       },
       "ans": "E",
-      "why_ar": "digoxin.",
+      "why_ar": "دواء digoxin بيحسّن أعراض فشل القلب ويقلل دخول المستشفى، لكنه مبيقللش الوفيات (بعكس الأعمدة الأربعة الأساسية).",
       "wrong": {
-        "A": "بيقلل الوفيات مش الأعراض بس؛ السؤال على الدوا اللي بيحسن الأعراض من غير ما يقلل الوفيات.",
-        "B": "بيقلل الوفيات مش الأعراض بس؛ السؤال على الدوا اللي بيحسن الأعراض من غير ما يقلل الوفيات.",
-        "C": "بيقلل الوفيات مش الأعراض بس؛ السؤال على الدوا اللي بيحسن الأعراض من غير ما يقلل الوفيات.",
-        "D": "بيقلل الوفيات مش الأعراض بس؛ السؤال على الدوا اللي بيحسن الأعراض من غير ما يقلل الوفيات."
+        "A": "Dapagliflozin (SGLT2i) significantly reduces cardiovascular mortality and HF hospitalizations.\ndapagliflozin بيقلل الوفيات ودخول المستشفى.",
+        "B": "Spironolactone (MRA) reduces mortality in HFrEF.\nspironolactone بيقلل الوفيات في HFrEF.",
+        "C": "Bisoprolol (beta-blocker) reduces mortality in HFrEF.\nbisoprolol بيقلل الوفيات في HFrEF.",
+        "D": "Sacubitril/valsartan (ARNI) reduces CV mortality and hospitalizations.\nsacubitril/valsartan بيقلل الوفيات ودخول المستشفى."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "الخلط بين تقليل دخول المستشفى (digoxin بيعملها) وتقليل الوفيات (digoxin مبيعملهاش).",
       "source": "CCS HF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Digoxin improves HFrEF symptoms and reduces heart-failure hospitalizations, but it does NOT reduce all-cause mortality (unlike the 4 foundational HFrEF pillars).",
+      "rule_en": "In HFrEF, drugs that reduce BOTH hospitalization AND mortality are ARNI (or ACEi/ARB), evidence-based beta-blockers, MRAs, and SGLT2 inhibitors. Drugs for symptoms/hospitalization WITHOUT mortality benefit include loop diuretics and digoxin.",
+      "rule_ar": "الأعمدة الأربعة بتقلل الوفيات ودخول المستشفى. أما مدرات البول العروية وdigoxin فبتحسن الأعراض بدون تقليل الوفيات.",
+      "trap_en": "Forgetting that digoxin reduces hospitalizations (DIG trial) while being neutral on mortality."
     },
     {
       "id": "RQ-CVS-076",
@@ -3434,17 +3478,21 @@
         "E": "Furosemide"
       },
       "ans": "B",
-      "why_ar": "BB أول.",
+      "why_ar": "البيتا بلوكر هو خط أول يومي في الذبحة الصدرية المستقرة لأنه بيقلل النبض واستهلاك عضلة القلب للأكسجين.",
       "wrong": {
-        "A": "مش مضاد للذبحة؛ مش بيقلل احتياج القلب للأكسجين.",
-        "C": "ممكن يزود الذبحة (reflex tachycardia).",
-        "D": "مش مضاد للذبحة؛ مش بيقلل احتياج القلب للأكسجين.",
-        "E": "مش مضاد للذبحة؛ مش بيقلل احتياج القلب للأكسجين."
+        "A": "Digoxin is not used for chronic stable angina and can worsen ischemia.\ndigoxin مش علاج للذبحة المستقرة.",
+        "C": "Hydralazine causes reflex tachycardia, which worsens angina.\nhydralazine بيعمل تسارع نبض فيسوء الذبحة.",
+        "D": "Clonidine is not an antianginal drug.\nclonidine مش علاج للذبحة.",
+        "E": "Furosemide treats congestion, not exertional angina.\nfurosemide مش علاج للذبحة."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "اختيار digoxin أو hydralazine بدل البيتا بلوكر كخط أول.",
       "source": "CCS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A beta-blocker is first-line regular antianginal therapy to reduce heart rate, contractility, and myocardial oxygen demand in chronic stable angina.",
+      "rule_en": "Chronic stable angina stepwise symptom therapy: (1) SL nitroglycerin PRN for acute attacks. (2) Add a beta-blocker first-line (or CCB if beta-blocker is contraindicated/intolerated). (3) Add a DHP-CCB or long-acting nitrate if symptoms persist.",
+      "rule_ar": "خطوات علاج الذبحة المستقرة: (1) بخاخ أو أقراص نيترو تحت اللسان للنوبة. (2) إضافة بيتا بلوكر كخط أول. (3) لو الأعراض مستمرة نضيف DHP-CCB أو نترات طويلة المفعول.",
+      "trap_en": "Choosing digoxin or hydralazine instead of first-line beta-blockade."
     },
     {
       "id": "RQ-CVS-080",
@@ -3485,17 +3533,21 @@
         "E": "ASA only"
       },
       "ans": "A",
-      "why_ar": "guideline.",
+      "why_ar": "مريض بعد جلطة قلبية ومعاه ضغط وضعف بطين (LVEF 35%) محتاج العلاج الكامل: ASA، مثبط P2Y12، ستاتين عالي الشدة، بيتا بلوكر معتمد للقلب، ACEi أو ARNI، MRA (زي eplerenone)، ومعاهم SGLT2 inhibitor.",
       "wrong": {
-        "B": "diltiazem ضار في LVEF منخفض، وناقص باقي الأدوية.",
-        "C": "مش evidence-based.",
-        "D": "مش evidence-based.",
-        "E": "ناقص BB وACEi/ARNI وMRA وP2Y12 اللي بيقللوا الوفيات."
+        "B": "Diltiazem worsens systolic heart failure and is avoided with LVEF 35%.\ndiltiazem بيضعف انقباض القلب وممنوع مع LVEF 35%.",
+        "C": "Nifedipine and furosemide omit all mortality-reducing post-MI/HFrEF therapies.\nتفتقد كل الأدوية اللي بتقلل الوفيات.",
+        "D": "Atenolol is not an HFrEF beta-blocker, and clonidine is inappropriate here.\natenolol مش من بيتا بلوكرز HFrEF.",
+        "E": "ASA alone leaves the patient unprotected against LV remodelling, thrombosis, and death.\nASA لوحده غير كافٍ نهائيًا."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "اختيار خطة ناقصة أو فيها diltiazem الممنوع مع LVEF 35%.",
       "source": "CCS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Post-MI with hypertension and LVEF 35% (HFrEF) requires full dual-benefit secondary prevention: ASA plus a P2Y12 inhibitor, high-intensity statin, evidence-based beta-blocker, ACEi or ARNI, MRA (eplerenone), and SGLT2 inhibitor.",
+      "rule_en": "Post-MI with HFrEF combines two checklists: (1) ACS therapy: DAPT (12 months) plus high-intensity statin. (2) HFrEF 4 pillars: ARNI/ACEi, evidence-based beta-blocker, MRA, and SGLT2i.",
+      "rule_ar": "بعد جلطة القلب مع ضعف بطين بنجمع قائمتين: (1) أدوية الجلطة: DAPT لمدة سنة مع ستاتين عالي الشدة. (2) أعمدة فشل القلب الأربعة: ARNI/ACEi، بيتا بلوكر معتمد، MRA، وSGLT2i.",
+      "trap_en": "Picking partial regimens or drugs harmful in HFrEF such as diltiazem."
     },
     {
       "id": "RQ-CVS-097",
@@ -3509,17 +3561,21 @@
         "E": "No washout"
       },
       "ans": "A",
-      "why_ar": "36 ساعة washout عشان angioedema.",
+      "why_ar": "لما نحوّل مريض من ACEi (زي ramipril) إلى sacubitril/valsartan، لازم نوقف الـ ACEi ونستنى 36 ساعة على الأقل قبل أول جرعة ARNI عشان نمنع حدوث angioedema خطيرة بسبب تراكم bradykinin.",
       "wrong": {
-        "B": "العكس: فاصل 36 ساعة مش تداخل.",
-        "C": "زيادة.",
-        "D": "خطر angioedema.",
-        "E": "لازم 36 ساعة."
+        "B": "Overlapping ACEi and sacubitril/valsartan drastically elevates life-threatening angioedema risk.\nالجمع بينهم بيرفع خطر angioedema الخطير جدًا.",
+        "C": "A 7-day washout is unnecessarily long and delays heart-failure therapy.\n7 أيام فترة طويلة بدون داعي.",
+        "D": "Concurrent use for 1 week is strictly contraindicated.\nممنوع الجمع بينهم إطلاقًا.",
+        "E": "Zero washout applies when switching from an ARB, NOT from an ACE inhibitor.\nعدم الفاصل مع ARB فقط، مش مع ACEi."
       },
-      "trap_ar": "overlap.",
+      "trap_ar": "نسيان رقم 36 ساعة تحديدًا أو ظن إن ARB برضو محتاج 36 ساعة.",
       "source": "Entresto Canadian PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When switching from an ACE inhibitor (ramipril) to sacubitril/valsartan (ARNI), you must stop the ACE inhibitor and wait at least 36 hours before the first ARNI dose to prevent severe bradykinin-mediated angioedema.",
+      "rule_en": "ARNI (sacubitril/valsartan) washout rules: (1) Switching from or back to an ACE inhibitor requires a strict 36-hour washout. (2) Switching from an ARB requires NO 36-hour washout (just start at next scheduled dose). (3) History of ACEi angioedema contraindicates ARNI.",
+      "rule_ar": "قواعد التحويل مع sacubitril/valsartan: (1) مع أي ACEi لازم فاصل 36 ساعة سواء في الدخول أو الخروج. (2) مع ARB مفيش فاصل 36 ساعة. (3) وجود تاريخ angioedema مع ACEi يمنع ARNI تمامًا.",
+      "trap_en": "Forgetting the exact 36-hour clock (guessing 24 h or 7 d) or thinking ARBs also need 36 hours."
     },
     {
       "id": "RQ-CVS-103",
@@ -3533,17 +3589,21 @@
         "E": "Digoxin first"
       },
       "ans": "A",
-      "why_ar": "ivabradine لو sinus و HR ≥70 على أقصى BB.",
+      "why_ar": "دواء ivabradine بيبطّأ ضربات القلب عن طريق تثبيط تيار If في العقدة الجيبية من غير ما يوطّي الضغط أو يضعف الانقباض. بيتاخد في HFrEF مع أعراض مستمرة لو المريض في sinus rhythm ونبضه لسه 70 أو أعلى رغم أقصى جرعة بيتا بلوكر.",
       "wrong": {
-        "B": "ممنوع في HFrEF.",
-        "C": "ممنوع في HFrEF.",
-        "D": "مش آمن.",
-        "E": "مش أول اختيار هنا."
+        "B": "Verapamil is a negative inotrope and worsens HFrEF.\nverapamil بيضعف الانقباض وممنوع في HFrEF.",
+        "C": "Diltiazem is a negative inotrope and worsens HFrEF.\ndiltiazem بيضعف الانقباض وممنوع في HFrEF.",
+        "D": "Exceeding the maximum beta-blocker dose increases severe bradycardia and hypotension risk.\nتجاوز الجرعة القصوى خطر بطء قلب وهبوط.",
+        "E": "Digoxin is reserved after optimizing core therapy and ivabradine when sinus HR remains elevated.\ndigoxin مش الخيار الأول هنا لخفض نبض sinus."
       },
-      "trap_ar": "diltiazem.",
+      "trap_ar": "اختيار verapamil أو diltiazem لتهدئة النبض، وده بيضر عضلة القلب في HFrEF.",
       "source": "CCS HF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ivabradine selectively inhibits the sinus-node funny current (If) to slow heart rate without dropping BP or contractility. In CCS HF, it is indicated for symptomatic HFrEF patients in normal sinus rhythm with resting HR ≥ 70 bpm (CCS 2021: ≥ 70–77 bpm depending on label/guideline) despite max tolerated beta-blocker.",
+      "rule_en": "Ivabradine checklist: (1) Symptomatic HFrEF (LVEF ≤ 35%). (2) Normal sinus rhythm ONLY (does NOT work in atrial fibrillation). (3) Resting HR ≥ 70 bpm (Health Canada PM uses ≥ 77 bpm; CCS uses ≥ 70 bpm) on max tolerated evidence-based beta-blocker. (4) Classic side effect: transient luminous visual phenomena (phosphenes).",
+      "rule_ar": "شروط ivabradine: (1) HFrEF مع أعراض مستمرة. (2) لازم sinus rhythm (مش بيشتغل مع الرجفان الأذيني AF). (3) نبض ≥ 70 على أقصى جرعة بيتا بلوكر. (4) عرض جانبي مميز: ومضات ضوئية في النظر.",
+      "trap_en": "Picking non-DHP CCBs (verapamil/diltiazem), which worsen systolic heart failure."
     },
     {
       "id": "RQ-CVS-106",
@@ -3557,17 +3617,21 @@
         "E": "Switch to amlodipine"
       },
       "ans": "A",
-      "why_ar": "cardioselective بديل بنفس القوة.",
+      "why_ar": "أثناء نقص metoprolol، ننسق مع الطبيب للتحويل إلى بيتا بلوكر انتقائي تاني (زي bisoprolol) بجرعة مكافئة عشان منوقفش العلاج فجأة.",
       "wrong": {
-        "B": "الإيقاف المفاجئ = rebound.",
-        "C": "non-selective.",
-        "D": "جرعة غلط.",
-        "E": "class مختلف ومش بيعوّض الدلالة."
+        "B": "Abruptly stopping a beta-blocker triggers rebound tachycardia, hypertension, and ischemia.\nالإيقاف المفاجئ بيسبب تسارع نبض وذبحة.",
+        "C": "Propranolol is non-selective (bronchospasm risk) and not evidence-based for HFrEF.\npropranolol غير انتقائي ومش معتمد في HFrEF.",
+        "D": "Doubling atenolol is inappropriate without equivalence matching or indication check.\nمضاعفة atenolol غلط وغير متكافئة.",
+        "E": "Amlodipine does not provide beta-blockade or post-MI/HF protection.\namlodipine مش بديل للبيتا بلوكر."
       },
-      "trap_ar": "وقف.",
+      "trap_ar": "اختيار propranolol غير الانتقائي أو التحويل لعائلة تانية زي amlodipine بدون داعي.",
       "source": "Drug shortage practice",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "During a metoprolol shortage, collaborate with the prescriber to switch to another cardioselective beta-blocker (such as bisoprolol) at an equivalent dose rather than interrupting beta-blockade abruptly.",
+      "rule_en": "Drug shortage protocol for beta-blockers: (1) Never stop abruptly because rebound tachycardia, angina, or MI can occur. (2) Substitute an equivalent cardioselective (and indication-matched) agent such as bisoprolol.",
+      "rule_ar": "بروتوكول نقص البيتا بلوكر: (1) ممنوع الإيقاف المفاجئ لتفادي تسارع النبض والذبحة. (2) بدّل بجرعة مكافئة من بيتا بلوكر انتقائي ومناسب للحالة زي bisoprolol.",
+      "trap_en": "Picking propranolol (non-selective, increases bronchospasm risk) or switching to a different drug class (amlodipine) unnecessarily."
     },
     {
       "id": "RQ-CVS-109",
@@ -3581,17 +3645,21 @@
         "E": "30 min after IV"
       },
       "ans": "D",
-      "why_ar": "بعد ≥6 ساعات (يفضل 8–12).",
+      "why_ar": "دواء digoxin محتاج 6 إلى 8 ساعات على الأقل بعد الجرعة عشان يكمّل التوزيع جوه الأنسجة والقلب (ويفضل 8 إلى 12 ساعة). السحب بدري بيطلع نتيجة عالية غلط.",
       "wrong": {
-        "A": "مش steady state.",
-        "B": "لازم بعد التوزيع.",
-        "C": "لسه في مرحلة التوزيع فالرقم هيطلع عالي غلط.",
-        "E": "قبل التوزيع."
+        "A": "On day 1, steady state has not been reached (t½ is ~36 to 48 hours, so steady state takes ~7 days).\nفي أول يوم الدواء لسه موصلش للثبات (steady state).",
+        "B": "Random timing risks drawing during the distribution phase and getting a falsely high level.\nالقياس العشوائي ممكن يطلع عالي غلط.",
+        "C": "At 1 hour, distribution is incomplete — the level will be falsely elevated.\nبعد ساعة التوزيع مخلصش والنتيجة هتطلع عالية كذب.",
+        "E": "30 minutes after IV dosing is still inside the distribution phase.\nبعد نص ساعة التوزيع مخلصش."
       },
-      "trap_ar": "peak.",
+      "trap_ar": "افتكار إن أول يوم يعبر عن مستوى الثبات أو سحب التحليل بعد ساعة فقط.",
       "source": "Digoxin TDM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Digoxin takes at least 6 to 8 hours after a dose to finish distributing into myocardial tissue (ideally wait 8 to 12 hours or pre-dose trough). Drawing too early yields a falsely high level.",
+      "rule_en": "Digoxin TDM sampling rule: always draw ≥ 6 to 8 hours post-dose (ideally 8 to 24 h / trough). Earlier levels reflect blood before tissue distribution and are invalid.",
+      "rule_ar": "توقيت سحب تحليل digoxin: لازم بعد الجرعة بـ 6 إلى 8 ساعات على الأقل (ويفضل 8 إلى 24 ساعة قبل الجرعة الجاية). السحب بدري مش صحيح.",
+      "trap_en": "Thinking any trough on day 1 works (steady state takes ~7 days with normal kidneys!) or drawing 1 hour after dosing."
     },
     {
       "id": "RQ-CVS-113",
@@ -3605,17 +3673,21 @@
         "E": "NT-proBNP"
       },
       "ans": "E",
-      "why_ar": "NT-proBNP = HF.",
+      "why_ar": "تحليل NT-proBNP بيدل على شد جدار القلب وفشل القلب (heart failure)، ومش علامة لموت خلايا عضلة القلب (بعكس troponin وCK-MB وmyoglobin وLDH).",
       "wrong": {
-        "A": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "B": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "C": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "D": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء)."
+        "A": "Myoglobin is an early (non-specific) marker of myocardial injury/necrosis.\nmyoglobin علامة مبكرة لتلف العضلة.",
+        "B": "Troponin is the gold-standard biomarker of myocardial necrosis.\ntroponin أدق علامة لموت خلايا القلب.",
+        "C": "CK-MB is a classic marker of myocardial necrosis.\nCK-MB علامة تلف عضلة القلب.",
+        "D": "LDH is an older, late marker of myocardial necrosis.\nLDH علامة قديمة متأخرة لتلف العضلة."
       },
-      "trap_ar": "LDH.",
+      "trap_ar": "تفويت كلمة NOT أو ظن إن NT-proBNP بيدل على جلطة قلبية.",
       "source": "Labs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "NT-proBNP (and BNP) is a marker of ventricular wall stretch and heart failure — NOT a marker of myocardial necrosis/cell death (unlike troponin, CK-MB, myoglobin, and legacy LDH).",
+      "rule_en": "Match the cardiac biomarker: (1) Myocardial necrosis / MI: hs-troponin (best), CK-MB, myoglobin, legacy LDH. (2) Heart failure / volume overload: BNP or NT-proBNP.",
+      "rule_ar": "فرّق بين التحاليل: (1) موت عضلة القلب/الجلطة: troponin (الأفضل) وCK-MB وmyoglobin وLDH. (2) فشل القلب واحتقان السوائل: BNP وNT-proBNP.",
+      "trap_en": "Missing the word NOT or seeing 'cardiac marker' and assuming NT-proBNP indicates MI."
     },
     {
       "id": "RQ-CVS-117",
@@ -3683,17 +3755,21 @@
         "E": "Stop beta-blocker"
       },
       "ans": "D",
-      "why_ar": "4 pillars.",
+      "why_ar": "مريض HFrEF ولسه عنده أعراض على ACEi وبيتا بلوكر فقط ناقصه عمودين أساسيين. عشان كده نضيف MRA وSGLT2 inhibitor، ونفكر نحول الـ ACEi إلى sacubitril/valsartan (بعد فاصل 36 ساعة).",
       "wrong": {
-        "A": "ممنوع.",
-        "B": "للمرضى السود أو لو مايتحملش ACEi/ARB.",
-        "C": "digoxin لاحقًا للأعراض بس.",
-        "E": "العكس: بيقلل الوفيات."
+        "A": "Diltiazem is a negative inotrope and worsens HFrEF.\ndiltiazem بيضر عضلة القلب في HFrEF.",
+        "B": "Hydralazine/nitrate is secondary (e.g., if ARNI/ACEi/ARB is not tolerated or persistently symptomatic Black patients on 4 pillars).\nhydralazine مش قبل استكمال الأعمدة الأربعة.",
+        "C": "Digoxin is added only after core 4-pillar therapy if symptoms persist.\ndigoxin بعد الأعمدة الأربعة مش قبلها.",
+        "E": "Stopping a mortality-reducing beta-blocker harms survival.\nإيقاف البيتا بلوكر بيضر المريض."
       },
-      "trap_ar": "digoxin.",
+      "trap_ar": "القفز إلى digoxin أو diltiazem قبل استكمال MRA وSGLT2 inhibitor.",
       "source": "CCS HF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A symptomatic HFrEF patient on only an ACEi and beta-blocker is missing two mortality-reducing pillars. Add an MRA and an SGLT2 inhibitor, and consider switching the ACEi to sacubitril/valsartan (after a 36-hour washout).",
+      "rule_en": "Complete all 4 HFrEF pillars BEFORE moving to second-line symptom add-ons (digoxin, ivabradine, hydralazine/isosorbide dinitrate).",
+      "rule_ar": "كمّل الأعمدة الأربعة الأول قبل ما تضيف أدوية الخط التاني زي digoxin أو ivabradine أو hydralazine مع isosorbide dinitrate.",
+      "trap_en": "Jumping straight to digoxin or adding diltiazem before adding MRA and SGLT2 inhibitor."
     },
     {
       "id": "RQ-CVS-129",
@@ -3707,17 +3783,21 @@
         "E": "Now"
       },
       "ans": "B",
-      "why_ar": "angioedema.",
+      "why_ar": "لأنه أخد جرعة ACEi النهارده الصبح، لازم يستنى 36 ساعة على الأقل بعد آخر جرعة قبل ما ياخد أول جرعة من sacubitril/valsartan عشان نمنع angioedema.",
       "wrong": {
-        "A": "أطول من اللازم.",
-        "C": "التحويل مسموح بعد 36 ساعة.",
-        "D": "لازم 36 ساعة.",
-        "E": "خطر angioedema."
+        "A": "Waiting 1 week creates an unnecessary gap in HF therapy.\nأسبوع كامل تأخير ملوش داعي.",
+        "C": "Switching is explicitly recommended for eligible HFrEF patients — it just requires 36 hours.\nالتحويل مسموح وموصى به مع فاصل 36 ساعة.",
+        "D": "12 hours is dangerously short and increases angioedema risk.\n12 ساعة قليل جدًا وخطر angioedema.",
+        "E": "Giving both now drastically raises angioedema risk.\nإعطاؤهم مع بعض فورًا ممنوع."
       },
-      "trap_ar": "24 h.",
+      "trap_ar": "اختيار 24 ساعة ظنًا إن الدواء بيتبدل تاني يوم عادي، والصح 36 ساعة.",
       "source": "Entresto PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "He took an ACE inhibitor this morning, so he must wait at least 36 hours after that last ACEi dose before taking the first dose of sacubitril/valsartan to avoid life-threatening angioedema.",
+      "rule_en": "Exact clock: last ACEi dose, then wait at least 36 full hours, then take first sacubitril/valsartan dose (and the same 36 h in reverse).",
+      "rule_ar": "الفاصل الزمني الإجباري: بعد آخر جرعة ACEi استنى 36 ساعة كاملة وبعدين ابدأ sacubitril/valsartan (ونفس الـ 36 ساعة في العكس).",
+      "trap_en": "Picking 24 hours because once-daily drugs usually switch the next day."
     },
     {
       "id": "RQ-CVS-132",
@@ -3758,17 +3838,21 @@
         "E": "7 days"
       },
       "ans": "D",
-      "why_ar": "ACEi + neprilysin inhibitor = angioedema → 36 ساعة.",
+      "why_ar": "تثبيط ACE مع تثبيط neprilysin في نفس الوقت بيرفع bradykinin بشدة وبيؤدي إلى angioedema خطيرة. عشان كده لازم فاصل 36 ساعة بينهم.",
       "wrong": {
-        "A": "ACEi + neprilysin inhibitor = angioedema؛ لازم 36 ساعة.",
-        "B": "قليل؛ خطر angioedema.",
-        "C": "طويل بلا داعي.",
-        "E": "طويل بلا داعي."
+        "A": "Zero washout applies only to ARBs, never ACE inhibitors.\nعدم الفاصل مع ARB فقط.",
+        "B": "24 hours is too short to clear ACEi-associated bradykinin risk.\n24 ساعة مش كفاية.",
+        "C": "2 weeks is far longer than needed.\nأسبوعين فترة طويلة بدون داعي.",
+        "E": "7 days is longer than required and leaves HFrEF suboptimally protected.\n7 أيام زيادة عن المطلوب."
       },
-      "trap_ar": "24 h.",
+      "trap_ar": "الخلط بين 36 ساعة و24 ساعة أو أسبوعين.",
       "source": "CCS HF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Combining ACE inhibition and neprilysin inhibition markedly elevates bradykinin, triggering life-threatening angioedema — therefore a mandatory 36-hour washout separates ACE inhibitors from sacubitril/valsartan.",
+      "rule_en": "ACEi to ARNI washout = 36 hours (both directions). ARB to ARNI = NO 36-hour washout needed.",
+      "rule_ar": "التحويل بين ACEi وARNI محتاج 36 ساعة في الاتجاهين. أما التحويل من ARB لـ ARNI فمش محتاج 36 ساعة.",
+      "trap_en": "Mixing up 36 hours with 24 hours or 2 weeks."
     },
     {
       "id": "RQ-CVS-142",
@@ -3782,17 +3866,21 @@
         "E": "Procainamide"
       },
       "ans": "A",
-      "why_ar": "Mg IV أول اختيار في TdP حتى لو Mg طبيعي.",
+      "why_ar": "المغنيسيوم الوريدي (IV magnesium sulfate) هو الدواء الأول فورًا في torsades de pointes حتى لو مستوى المغنيسيوم في الدم طبيعي، مع إيقاف الأدوية المطوّلة لـ QT وتصحيح البوتاسيوم.",
       "wrong": {
-        "B": "بيطوّل QT فبيسوء torsades.",
-        "C": "بيطوّل QT فبيسوء torsades.",
-        "D": "مش علاج.",
-        "E": "بيطوّل QT فبيسوء torsades."
+        "B": "Sotalol prolongs QT and worsens torsades de pointes.\nsotalol بيطول QT ويسوء الحالة.",
+        "C": "Amiodarone prolongs QT and is avoided in torsades de pointes.\namiodarone بيطول QT ومش علاج TdP.",
+        "D": "Digoxin is ineffective for torsades de pointes.\ndigoxin مش علاج لـ TdP.",
+        "E": "Procainamide prolongs QT and worsens torsades de pointes.\nprocainamide بيطول QT ويسوء الحالة."
       },
-      "trap_ar": "amiodarone.",
+      "trap_ar": "اختيار amiodarone أو procainamide؛ الاتنين بيطولوا QT وبيخلوا torsades أسوأ.",
       "source": "ACLS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Intravenous magnesium sulfate is the immediate drug of choice for torsades de pointes (even when serum magnesium is normal), alongside stopping offending QT-prolonging drugs and correcting potassium.",
+      "rule_en": "Torsades de pointes emergency steps: (1) Give IV magnesium sulfate immediately (even if Mg is normal). (2) Stop all QT-prolonging drugs. (3) Replete potassium to high-normal (above 4.0 to 4.5 mmol/L). (4) Defibrillate if unstable/pulseless.",
+      "rule_ar": "خطوات طوارئ torsades de pointes: (1) مغنيسيوم وريدي فورًا حتى لو طبيعي. (2) إيقاف كل الأدوية اللي بتطول QT. (3) تظبيط البوتاسيوم. (4) صدمات كهربائية لو المريض غير مستقر.",
+      "trap_en": "Picking amiodarone or procainamide — both prolong the QT interval and worsen torsades de pointes."
     },
     {
       "id": "RQ-CVS-147",
@@ -3806,17 +3894,21 @@
         "E": "Start the four pillars, beginning e.g. with an ARNI/ACEI (e.g., ramipril if ARNI not chosen)"
       },
       "ans": "E",
-      "why_ar": "CCS 2021/2024: كل HFrEF ياخد 4 pillars: ARNI (أو ACEI/ARB)، evidence-based beta-blocker، MRA، SGLT2i. من الاختيارات القديمة: ramipril.",
+      "why_ar": "حسب CCS 2021/2024، كل مريض HFrEF لازم يبدأ الأعمدة الأربعة (ARNI أو ACEi/ARB، بيتا بلوكر معتمد، MRA، وSGLT2i). الخيار الصح هو بداية الأعمدة الأربعة.",
       "wrong": {
-        "A": "ACEI+ARB ممنوع.",
-        "B": "diuretic إضافي للـ resistance بس.",
-        "C": "مش بيفيد HFrEF.",
-        "D": "للأعراض/AF؛ مش mortality."
+        "A": "Combining an ARB and ACEi causes AKI, hyperkalemia, and hypotension without added benefit.\nجمع ARB مع ACEi ممنوع ومضر.",
+        "B": "Metolazone is an adjunct for refractory fluid overload, not initial pillar therapy.\nmetolazone لاحتباس السوائل العنيد فقط.",
+        "C": "Amlodipine does not reduce HFrEF mortality.\namlodipine مبيقللش وفيات HFrEF.",
+        "D": "Digoxin is reserved for persistent symptoms after core therapy.\ndigoxin للخط التاني للأعراض فقط."
       },
-      "trap_ar": "metolazone علشان عنده diuretic بالفعل.",
+      "trap_ar": "اختيار جمع candesartan مع ramipril، وده ممنوع وبيزود الفشل الكلوي والبوتاسيوم.",
       "source": "CCS HF 2021 update · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per CCS 2021/2024 HFrEF guidelines, start the 4 foundational pillars (ARNI or ACEi/ARB, evidence-based beta-blocker, MRA, and SGLT2 inhibitor) — among the choices, initiating the 4 pillars (starting e.g. with ramipril/ARNI) is correct.",
+      "rule_en": "Initiate all 4 HFrEF pillars early (even sequentially over weeks as BP, HR, K, and eGFR allow) rather than delaying behind symptom-only drugs.",
+      "rule_ar": "ابدأ الأعمدة الأربعة بدري حسب تحمل الضغط والنبض والبوتاسيوم والكلى، ومتأخرش العلاج وراء أدوية الأعراض فقط.",
+      "trap_en": "Picking dual RAAS blockade (candesartan plus ramipril together), which causes AKI and hyperkalemia."
     },
     {
       "id": "RQ-CVS-148",
@@ -3857,17 +3949,21 @@
         "E": "Triamterene"
       },
       "ans": "C",
-      "why_ar": "eplerenone = MRA selective، مفيش gynecomastia.",
+      "why_ar": "لو spironolactone عمل تثدي (gynecomastia) بسبب تأثيره على مستقبلات الأندروجين، بنحوّل إلى eplerenone لأنه MRA انتقائي وبيحتفظ بفائدة تقليل الوفيات مع ندرة التثدي.",
       "wrong": {
-        "A": "K-sparing بس مش MRA ومفيش دليل mortality.",
-        "B": "مدر thiazide-like مش MRA.",
-        "D": "loop diuretic مش MRA.",
-        "E": "مش MRA ومالوش دليل في HFrEF."
+        "A": "Amiloride lacks proven HFrEF mortality benefit.\namiloride مالوش دليل في تقليل وفيات HFrEF.",
+        "B": "Chlorthalidone is a thiazide-like diuretic, not an MRA.\nchlorthalidone مش MRA.",
+        "D": "Furosemide treats congestion only and does not replace MRA survival benefit.\nfurosemide للأعراض فقط.",
+        "E": "Triamterene lacks HFrEF outcome evidence.\ntriamterene مالوش دليل في HFrEF."
       },
-      "trap_ar": "amiloride علشان K-sparing.",
+      "trap_ar": "استبداله بـ amiloride أو triamterene مع إنهم مالهمش دليل في HFrEF.",
       "source": "CCS HF · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When spironolactone causes gynecomastia (due to non-selective androgen-receptor blockade), switch to eplerenone — a selective MRA that retains HFrEF mortality benefit with minimal gynecomastia.",
+      "rule_en": "Gynecomastia on spironolactone means switching to eplerenone. Both still require monitoring potassium and creatinine for hyperkalemia.",
+      "rule_ar": "لو ظهر تثدي على spironolactone نحوّل إلى eplerenone، مع الاستمرار في متابعة البوتاسيوم والكرياتينين.",
+      "trap_en": "Replacing spironolactone with amiloride or triamterene, which lack HFrEF mortality evidence."
     },
     {
       "id": "RQ-CVS-162",
@@ -3881,17 +3977,21 @@
         "E": "Ivabradine"
       },
       "ans": "B",
-      "why_ar": "HR واطي وBP عالي → DHP CCB. non-DHP مع BB = bradycardia.",
+      "why_ar": "الضغط عالي (169/100) لكن النبض 60 على bisoprolol. عشان كده نضيف amlodipine (DHP-CCB) اللي هيخفض الضغط ويخفف الذبحة من غير ما يبطّأ القلب أكتر.",
       "wrong": {
-        "A": "مش anti-anginal.",
-        "C": "مع BB وHR 60 → bradycardia.",
-        "D": "النبض 60؛ الزيادة = بطء قلب.",
-        "E": "HR 60 already مع مش للضغط."
+        "A": "Clopidogrel is an antiplatelet, not an antianginal or antihypertensive.\nclopidogrel مضاد صفائح مش لعلاج الضغط أو ألم الذبحة.",
+        "C": "Diltiazem combined with bisoprolol causes additive bradycardia and AV block.\ndiltiazem مع bisoprolol يسبب بطء قلب وAV block.",
+        "D": "Increasing bisoprolol when HR is already 60 bpm risks symptomatic bradycardia.\nزيادة bisoprolol مع نبض 60 خطر بطء قلب.",
+        "E": "Ivabradine is contraindicated/inappropriate when resting HR is 60 bpm (used if HR ≥ 70 in HFrEF).\nivabradine مينفعش مع نبض 60."
       },
-      "trap_ar": "diltiazem.",
+      "trap_ar": "اختيار diltiazem (يعمل بطء قلب مع bisoprolol) أو ivabradine (النبض أصلًا 60!).",
       "source": "CCS stable IHD · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The patient has elevated BP (169/100) and a heart rate already at 60 bpm on bisoprolol. Adding amlodipine (long-acting DHP-CCB) lowers both BP and angina without causing bradycardia or AV block.",
+      "rule_en": "Angina with low HR (around 60 bpm) and high BP on a beta-blocker: add a long-acting DHP-CCB (amlodipine). Do NOT add diltiazem/verapamil or push the beta-blocker higher.",
+      "rule_ar": "ذبحة مع نبض 60 وضغط عالي على بيتا بلوكر: ضيف amlodipine، وتجنّب diltiazem/verapamil أو زيادة البيتا بلوكر.",
+      "trap_en": "Picking diltiazem (additive bradycardia/AV block with bisoprolol) or ivabradine (HR is already 60, not ≥ 70)."
     },
     {
       "id": "RQ-CVS-164",
@@ -3905,17 +4005,21 @@
         "E": "Digoxin (toxicity)"
       },
       "ans": "E",
-      "why_ar": "digoxin = xanthopsia. sildenafil = blue tinge. ethambutol = red-green color blindness/optic neuritis. amiodarone = corneal deposits.",
+      "why_ar": "رؤية هالات صفراء وخضراء (xanthopsia) من أشهر علامات تسمم digoxin. عشان كده لو حصلت لازم نقيم مستوى digoxin والبوتاسيوم ووظيفة الكلى والـ ECG فورًا.",
       "wrong": {
-        "A": "بيعمل رؤية مزرقة.",
-        "B": "corneal microdeposits.",
-        "C": "بيعمل عمى ألوان أحمر-أخضر.",
-        "D": "بيعمل اعتلال شبكية."
+        "A": "Sildenafil classically causes a transient bluish visual tint (PDE6 effect).\nsildenafil بيعمل مسحة زرقاء مش صفراء-خضراء.",
+        "B": "Amiodarone causes corneal microdeposits and optic neuropathy, not classic xanthopsia.\namiodarone بيعمل ترسبات بالقرنية.",
+        "C": "Ethambutol causes optic neuritis with red-green colour blindness.\nethambutol بيعمل التهاب عصب بصري وعمى أحمر-أخضر.",
+        "D": "Hydroxychloroquine causes bull's-eye retinal toxicity, not xanthopsia.\nhydroxychloroquine بيأثر على الشبكية (bull's-eye)."
       },
-      "trap_ar": "ethambutol (red-green).",
+      "trap_ar": "الخلط بين اللون الأزرق مع sildenafil والأصفر-الأخضر مع digoxin.",
       "source": "CPS · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Yellow-green colour vision halos (xanthopsia) are a classic signature sign of digoxin toxicity — evaluate serum digoxin level, potassium, magnesium, renal function, and ECG promptly.",
+      "rule_en": "Four classic drug-vision exam associations: (1) Digoxin causes yellow-green halos (xanthopsia). (2) Sildenafil causes blue-green tinge. (3) Ethambutol causes optic neuritis and red-green loss. (4) Amiodarone causes corneal microdeposits and halos.",
+      "rule_ar": "أربع علاقات مشهورة بين الأدوية والنظر: (1) digoxin بيعمل هالات صفراء-خضراء. (2) sildenafil بيعمل مسحة زرقاء. (3) ethambutol بيعمل عمى ألوان أحمر-أخضر والتهاب عصب بصري. (4) amiodarone بيعمل ترسبات بالقرنية.",
+      "trap_en": "Mixing up sildenafil's blue tinge with digoxin's yellow-green halos."
     },
     {
       "id": "RQ-CVS-167",
@@ -3929,17 +4033,21 @@
         "E": "Class III"
       },
       "ans": "B",
-      "why_ar": "I: لا أعراض. II: مع النشاط العادي. III: مع أقل من العادي. IV: راحة.",
+      "why_ar": "الدرجة التانية NYHA Class II معناها المريض مرتاح وقت الراحة، لكن المجهود العادي (المشي أو طلوع السلم) بيسبب تعب أو ضيق نفس.",
       "wrong": {
-        "A": "ACC stage (risk).",
-        "C": "من غير أعراض مع النشاط العادي.",
-        "D": "أعراض وهو مرتاح.",
-        "E": "أعراض مع أقل من النشاط العادي."
+        "A": "Stage A refers to AHA/ACC risk factors without structural disease, not NYHA symptoms.\nStage A بتعني عوامل خطر فقط بدون مرض.",
+        "C": "Class I means NO symptoms during ordinary activity.\nClass I بدون أعراض مع النشاط العادي.",
+        "D": "Class IV means symptoms at rest.\nClass IV أعراض حتى وقت الراحة.",
+        "E": "Class III means symptoms with LESS than ordinary activity (e.g., bathing or dressing).\nClass III أعراض مع مجهود أقل من العادي."
       },
-      "trap_ar": "\"stairs\" يتلخبط مع III.",
+      "trap_ar": "الخلط بين Class II (مجهود عادي) وClass III (أقل من العادي).",
       "source": "CCS HF · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "NYHA Class II is defined as mild limitation of physical activity: comfortable at rest, with ordinary physical activity (walking a couple blocks or climbing stairs) causing fatigue, dyspnea, or palpitations.",
+      "rule_en": "NYHA Heart Failure Classes: (1) Class I: no symptoms with ordinary activity. (2) Class II: symptoms with ordinary activity (e.g., walking 200 m or stairs). (3) Class III: symptoms with LESS than ordinary activity (e.g., dressing, showering). (4) Class IV: symptoms even at rest.",
+      "rule_ar": "درجات NYHA: (1) الأولى: بدون أعراض. (2) التانية: أعراض مع المجهود العادي زي المشي أو السلم. (3) التالتة: أعراض مع مجهود أقل من العادي زي اللبس. (4) الرابعة: أعراض وقت الراحة.",
+      "trap_en": "Confusing Class II (ordinary activity) with Class III (less-than-ordinary activity)."
     },
     {
       "id": "RQ-CVS-168",
@@ -3953,17 +4061,21 @@
         "E": "Add amlodipine"
       },
       "ans": "D",
-      "why_ar": "4 pillars. propranolol مالوش دليل في HF.",
+      "why_ar": "دواء propranolol مش من بيتا بلوكرز فشل القلب المعتمدة. عشان كده بنحوّله إلى bisoprolol أو carvedilol أو metoprolol succinate، ونضيف الأعمدة الناقصة (MRA وSGLT2 inhibitor).",
       "wrong": {
-        "A": "للأعراض بس ومش أولوية.",
-        "B": "propranolol مش evidence-based في HF وناقص MRA.",
-        "C": "ممنوع.",
-        "E": "محايد في HF ومالوش فايدة."
+        "A": "Adding digoxin leaves him on a non-evidence-based beta-blocker and missing two core pillars.\nإضافة digoxin بتسيبه بدون الأعمدة الأساسية.",
+        "B": "Continuing propranolol without MRA/SGLT2i is suboptimal care.\nعدم التغيير علاج ناقص.",
+        "C": "Diltiazem worsens systolic heart failure and is avoided in HFrEF.\ndiltiazem بيضر عضلة القلب في HFrEF.",
+        "E": "Amlodipine does not reduce mortality in HFrEF.\namlodipine مبيقللش الوفيات في HFrEF."
       },
-      "trap_ar": "digoxin.",
+      "trap_ar": "الظن إن كل البيتا بلوكرز تنفع لفشل القلب وتجاهل إن propranolol مالوش دليل.",
       "source": "CCS HF · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Propranolol is NOT an evidence-based HFrEF beta-blocker. Switch propranolol to bisoprolol, carvedilol, or metoprolol succinate, and add the missing mortality-reducing pillars (spironolactone/MRA and an SGLT2 inhibitor).",
+      "rule_en": "Only 3 beta-blockers have proven HFrEF survival benefit: (1) Bisoprolol, (2) Carvedilol, (3) Metoprolol succinate (ER). Do NOT substitute atenolol, propranolol, or nadolol.",
+      "rule_ar": "تلات بيتا بلوكرز فقط ليهم دليل حياة في HFrEF: (1) bisoprolol، (2) carvedilol، (3) metoprolol succinate. غير كده لا.",
+      "trap_en": "Assuming all beta-blockers are interchangeable in HFrEF and leaving the patient on propranolol."
     },
     {
       "id": "RQ-CVS-169",
@@ -3977,17 +4089,21 @@
         "E": "CYP2D6"
       },
       "ans": "C",
-      "why_ar": "digoxin substrate للـ P-gp؛ verapamil/amiodarone/quinidine/clarithromycin بيرفعوا مستواه.",
+      "why_ar": "دواء digoxin بيخرج أساسًا عن طريق الكلى ومرتبط بناقل P-glycoprotein. عشان كده verapamil بيرفع مستواه في الدم بتثبيط P-gp مش بتثبيط إنزيمات CYP.",
       "wrong": {
-        "A": "digoxin مش CYP substrate.",
-        "B": "digoxin مش CYP substrate.",
-        "D": "نفس الكلام؛ digoxin substrate للـ P-gp.",
-        "E": "digoxin مش بيتكسر بالـ CYP؛ الآلية P-gp."
+        "A": "Digoxin is not significantly metabolized by CYP2C19.\nمش بيتكسر بـ CYP2C19.",
+        "B": "Digoxin is not significantly metabolized by CYP1A2.\nمش بيتكسر بـ CYP1A2.",
+        "D": "Digoxin is not significantly metabolized by CYP2C9.\nمش بيتكسر بـ CYP2C9.",
+        "E": "Digoxin is not significantly metabolized by CYP2D6.\nمش بيتكسر بـ CYP2D6."
       },
-      "trap_ar": "CYP3A4 (digoxin مش بيتكسر بيه أساسًا).",
+      "trap_ar": "التخمين إن التفاعل عن طريق CYP؛ مع digoxin التفاعل عن طريق P-gp.",
       "source": "CPS · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Digoxin is cleared primarily unchanged renally and transported by P-glycoprotein (P-gp). Verapamil raises serum digoxin levels by inhibiting P-gp efflux (not CYP enzymes).",
+      "rule_en": "Digoxin is a P-gp substrate (NOT a major CYP450 substrate). Major P-gp inhibitors that raise digoxin: verapamil, amiodarone, quinidine, clarithromycin, cyclosporine, itraconazole.",
+      "rule_ar": "digoxin معتمد على P-gp مش CYP450. المثبطات اللي بترفع مستواه: verapamil وamiodarone وquinidine وclarithromycin.",
+      "trap_en": "Guessing CYP3A4 or CYP2D6 just because most drug interactions involve CYP enzymes."
     },
     {
       "id": "RQ-CVS-172",
@@ -4001,17 +4117,21 @@
         "E": "Stop permanently without review"
       },
       "ans": "C",
-      "why_ar": "مستوى عالي مع أعراض خفيفة → hold مع تقليل. Fab للـ toxicity الشديدة (arrhythmia، K عالي).",
+      "why_ar": "مستوى digoxin عند 2.8 nmol/L أعلى من هدف فشل القلب (0.6 إلى 1.2 nmol/L) لكن مع غثيان بسيط فقط. عشان كده بنوقف كام يوم، نفحص البوتاسيوم والكلى، ونرجعه بجرعة أقل.",
       "wrong": {
-        "A": "للتسمم الشديد بس.",
-        "B": "تسمم أكتر.",
-        "D": "المستوى أعلى من الهدف = تسمم.",
-        "E": "ممكن يرجع بجرعة أقل."
+        "A": "Digoxin immune Fab is reserved for life-threatening toxicity (serious arrhythmias, severe hyperkalemia, instability).\nFab بيتعطى فقط للتسمم الخطير المهدد للحياة.",
+        "B": "Increasing the dose would cause severe digoxin toxicity.\nزيادة الجرعة خطر شديد.",
+        "D": "Continuing 0.125 mg risks progression to fatal arrhythmia.\nالاستمرار بنفس الجرعة خطير.",
+        "E": "Permanently stopping without reviewing reversible causes or lower dosing is unnecessary.\nالإيقاف الدائم بدون مراجعة مش مطلوب."
       },
-      "trap_ar": "Fab.",
+      "trap_ar": "إعطاء Fab روتينيًا مع غثيان خفيف فقط.",
       "source": "CPS · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A digoxin level of 2.8 nmol/L is above the HF target (0.6 to 1.2 nmol/L) with only mild nausea. Hold digoxin for a few days, check potassium and renal function, and restart at a lower dose.",
+      "rule_en": "Canadian SI digoxin target for HF: 0.6 to 1.2 nmol/L (equal to 0.5 to 0.9 ng/mL). Mild excess gets temporary hold plus dose cut; severe toxicity gets digoxin immune Fab.",
+      "rule_ar": "الهدف الكندي لـ digoxin في فشل القلب: 0.6 إلى 1.2 nmol/L (يساوي 0.5 إلى 0.9 ng/mL). الارتفاع البسيط بنوقفه مؤقتًا ونقلل الجرعة.",
+      "trap_en": "Giving digoxin immune Fab routinely when symptoms are mild and hemodynamics are stable."
     },
     {
       "id": "RQ-CVS-177",
@@ -4025,17 +4145,21 @@
         "E": "2 weeks"
       },
       "ans": "B",
-      "why_ar": "neprilysin + ACE inhibition = bradykinin → angioedema.",
+      "why_ar": "لازم نستنى 36 ساعة على الأقل بعد آخر جرعة ACEi قبل بداية sacubitril/valsartan عشان نمنع تراكم bradykinin وخطر angioedema.",
       "wrong": {
-        "A": "خطر angioedema؛ لازم 36 ساعة.",
-        "C": "قصير؛ خطر angioedema.",
-        "D": "طويل بلا داعي.",
-        "E": "طويل بلا داعي."
+        "A": "No washout applies to ARBs only, never ACE inhibitors.\nبدون فاصل مع ARB فقط مش ACEi.",
+        "C": "12 hours is dangerously inadequate to prevent angioedema.\n12 ساعة قليل جدًا وخطير.",
+        "D": "7 days is unnecessarily long.\n7 أيام زيادة عن اللازم.",
+        "E": "2 weeks is far longer than required.\nأسبوعين فترة طويلة بدون داعي."
       },
-      "trap_ar": "من ARB → ARNI مش محتاج washout.",
+      "trap_ar": "اختيار 12 ساعة أو 7 أيام بدل 36 ساعة.",
       "source": "CCS HF / monograph · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Wait at least 36 hours after the last ACE inhibitor dose before starting sacubitril/valsartan because dual ACE plus neprilysin inhibition strongly raises bradykinin and angioedema risk.",
+      "rule_en": "ACEi to ARNI washout = 36 hours minimum (same 36 hours when switching ARNI back to ACEi).",
+      "rule_ar": "الفاصل بين ACEi وARNI هو 36 ساعة على الأقل في الاتجاهين.",
+      "trap_en": "Confusing 36 hours with 12 h, 7 d, or no washout."
     },
     {
       "id": "RQ-CVS-178",
@@ -4049,17 +4173,21 @@
         "E": "Do not dispense; contact the prescriber (ACEI contraindicated after angioedema); an ARB may be considered with caution"
       },
       "ans": "E",
-      "why_ar": "angioedema سابق = contraindication لكل ACEI ولـ ARNI.",
+      "why_ar": "تاريخ angioedema مع ACEi معناه منع مدى الحياة لكل الـ ACE inhibitors وكمان sacubitril/valsartan. عشان كده ممنوع تصرف perindopril وتكلم الطبيب فورًا (ممكن يناقش ARB بحذر شديد ومتابعة).",
       "wrong": {
-        "A": "contraindicated.",
-        "B": "أي ACEi ممنوع بعد angioedema (class effect).",
-        "C": "الجرعة الصغيرة برضه ممكن تعمل angioedema.",
-        "D": "antihistamine مابيمنعش angioedema الـ bradykinin."
+        "A": "Sacubitril/valsartan is contraindicated after prior ACEi angioedema.\nsacubitril/valsartan ممنوع بعد angioedema من ACEi.",
+        "B": "Dispensing perindopril risks fatal airway angioedema.\nصرفه يعرّض المريض لانسداد تنفس قاتل.",
+        "C": "Angioedema is NOT dose-dependent; halving the dose does not prevent recurrence.\nangioedema مش معتمد على الجرعة.",
+        "D": "Antihistamines do not reliably prevent or treat bradykinin-mediated ACEi angioedema.\nمضاد الهيستامين مش بيمنع angioedema بتاع bradykinin."
       },
-      "trap_ar": "ARNI.",
+      "trap_ar": "التحويل إلى sacubitril/valsartan (ممنوع!) أو إعطاء مضاد هيستامين (مش بيشتغل على bradykinin).",
       "source": "CPS · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Previous ACE-inhibitor angioedema is a lifelong contraindication to ALL ACE inhibitors AND sacubitril/valsartan (ARNI). Do not dispense perindopril; contact the prescriber (an ARB may be considered cautiously with monitoring).",
+      "rule_en": "Prior ACEi angioedema: (1) Contraindicates ALL ACE inhibitors. (2) Contraindicates ARNI (sacubitril/valsartan). (3) ARBs carry much lower recurrence risk and may be considered cautiously if clinically needed.",
+      "rule_ar": "تاريخ angioedema مع ACEi: (1) يمنع كل ACEi. (2) يمنع ARNI (sacubitril/valsartan). (3) ممكن ARB بحذر ومتابعة لو الحالة محتاجة.",
+      "trap_en": "Switching to sacubitril/valsartan (it contains a neprilysin inhibitor and is CONTRAINDICATED after angioedema!) or giving an antihistamine (ineffective against bradykinin angioedema!)."
     },
     {
       "id": "RQ-CVS-183",
@@ -4073,17 +4201,21 @@
         "E": "Give potassium IV"
       },
       "ans": "C",
-      "why_ar": "هدف HF: 0.5–0.9 ng/mL. مستوى عالي بدون أعراض → وقف مؤقت وجرعة أقل. Fab للتسمم الخطير (arrhythmia، hyperK، مستوى عالي جداً).",
+      "why_ar": "مستوى digoxin عند 2.5 ng/mL (حوالي 3.2 nmol/L) أعلى بكتير من هدف فشل القلب (0.5 إلى 0.9 ng/mL)، لكن المريض كويس بدون أعراض وبوتاسيومه طبيعي. عشان كده نوقفه يوم أو يومين ونرجعه بجرعة أقل ونعيد التحليل.",
       "wrong": {
-        "A": "مبالغة؛ مفيش أعراض تسمم.",
-        "B": "2.5 ng/mL أعلى بكتير من الهدف (0.5–0.9).",
-        "D": "غلط؛ المستوى عالي.",
-        "E": "البوتاسيوم طبيعي."
+        "A": "Fab is reserved for severe/life-threatening toxicity, not asymptomatic elevation.\nFab للحالات المهددة للحياة مش للارتفاع بدون أعراض.",
+        "B": "2.5 ng/mL is supratherapeutic (HF target is 0.5 to 0.9 ng/mL).\nالرقم ده أعلى بكتير من الهدف.",
+        "D": "Continuing the same dose risks eventual clinical toxicity and arrhythmia.\nالاستمرار بنفس الجرعة خطير.",
+        "E": "IV potassium is unnecessary when serum potassium is normal.\nمفيش داعي لبوتاسيوم وريدي طالما مستواه طبيعي."
       },
-      "trap_ar": "\"normal range 0.8–2\" القديم.",
+      "trap_ar": "إعطاء Fab لمجرد إن الرقم 2.5 مع إن المريض مستقر وبدون أعراض أو بوتاسيوم عالي.",
       "source": "CCS HF 2017/2021 · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A digoxin level of 2.5 ng/mL (about 3.2 nmol/L) is markedly above the HF target (0.5 to 0.9 ng/mL), yet the patient is asymptomatic with normal potassium. Hold digoxin for 1 to 2 days, then restart at a lower dose and recheck the level.",
+      "rule_en": "Pay close attention to units! Digoxin HF target = 0.5 to 0.9 ng/mL, which equals 0.6 to 1.2 nmol/L in Canadian SI units (multiply ng/mL by 1.281 to get nmol/L).",
+      "rule_ar": "انتبه للوحدات! هدف digoxin في فشل القلب هو 0.5 إلى 0.9 ng/mL وده يساوي 0.6 إلى 1.2 nmol/L بالوحدات الكندية SI.",
+      "trap_en": "Reaching for digoxin immune Fab solely because the numeric value is 2.5 even though there are NO toxicity symptoms, NO arrhythmia, and normal potassium."
     },
     {
       "id": "RQ-CVS-192",
@@ -4097,17 +4229,21 @@
         "E": "GFR"
       },
       "ans": "C",
-      "why_ar": "daily weight = بسيط ودقيق.",
+      "why_ar": "الوزن اليومي كل صباح (بعد دخول الحمام وقبل الأكل بنفس الملابس) هو أبسط وأدق طريقة في البيت لمتابعة احتباس السوائل وفاعلية furosemide.",
       "wrong": {
-        "A": "غلط؛ I/O صعب ومش دقيق في البيت.",
-        "B": "غلط؛ ECG للـ electrolytes/arrhythmia مش الوذمة.",
-        "D": "غلط؛ الضغط مش مقياس للسوائل المتجمعة.",
-        "E": "غلط؛ GFR مقياس أمان مش فعالية."
+        "A": "Strict fluid in/out logs are impractical at home compared with daily weights.\nصعب وغير عملي في البيت مقارنة بالوزن اليومي.",
+        "B": "ECG does not track daily fluid retention.\nرسم القلب مش بيقيس احتباس السوائل.",
+        "D": "Blood pressure alone does not reliably reflect edema changes.\nالضغط لوحده مش مقياس دقيق للتورم.",
+        "E": "GFR tracks kidney safety, not daily home diuretic fluid response.\nGFR لمتابعة الكلى مش استجابة السوائل اليومية."
       },
-      "trap_ar": "fluid in/out.",
+      "trap_ar": "اختيار قياس سوائل داخل/خارج بتاع المستشفى بدل الوزن اليومي في البيت.",
       "source": "CCS HF · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Daily body weight at the same time each morning (after voiding, before eating) is the simplest, most practical, and most reliable home marker of fluid retention and furosemide efficacy in heart failure.",
+      "rule_en": "HF daily-weight action alert (CCS): instruct patients to call their clinic if weight rises by more than 2 kg (about 4.5 lb) in 2 to 3 days (or 1.5 to 2 kg in 24 hours / 2.5 kg in 1 week).",
+      "rule_ar": "تنبيه الوزن اليومي في فشل القلب: المريض يكلّم الطبيب لو زاد وزنه أكتر من 2 kg خلال 2 إلى 3 أيام (أو 2.5 kg في أسبوع).",
+      "trap_en": "Picking hospital-only fluid balance logs or periodic GFR instead of simple daily home weights."
     },
     {
       "id": "RQ-CVS-198",
@@ -4121,17 +4257,21 @@
         "E": "Ramipril (ACE inhibitor) – or sacubitril/valsartan per CCS"
       },
       "ans": "E",
-      "why_ar": "CCS HF: الأربع أعمدة: ARNI (أو ACEi/ARB) مع evidence-based BB + MRA + SGLT2i. ناقصه RAAS blocker.",
+      "why_ar": "مريض HFrEF على metoprolol لوحده ناقصه قفل منظومة RAAS. عشان كده نضيف ramipril (ACEi) أو sacubitril/valsartan (ARNI)، وبعدين نكمل MRA وSGLT2i.",
       "wrong": {
-        "A": "غلط: amlodipine محايد في HFrEF ومالوش فايدة على الوفيات.",
-        "B": "غلط: الاكتفاء بـ BB بيحرمه من علاجات بتقلل الوفيات.",
-        "C": "غلط: diltiazem (non-DHP CCB) بيسوء HFrEF وممنوع.",
-        "D": "غلط: digoxin بيقلل الدخول للمستشفى بس مش الوفيات؛ مش أولوية."
+        "A": "Amlodipine does not reduce mortality in HFrEF.\namlodipine مش بيقلل الوفيات.",
+        "B": "Beta-blocker monotherapy leaves him missing three mortality-reducing pillars.\nمتابعة metoprolol لوحده علاج ناقص.",
+        "C": "Diltiazem worsens systolic function in HFrEF.\ndiltiazem بيضر عضلة القلب.",
+        "D": "Digoxin is reserved for persistent symptoms after optimizing core pillars.\ndigoxin مش قبل ACEi أو ARNI."
       },
-      "trap_ar": "اختيار digoxin للأعراض؛ القاعدة \"4 pillars\".",
+      "trap_ar": "إضافة digoxin أو amlodipine قبل إضافة ACEi أو ARNI.",
       "source": "CCS HF guidelines 2021 update · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A symptomatic HFrEF patient on only metoprolol is missing RAAS blockade (the first core pillar alongside beta-blockers). Add ramipril (ACEi) or sacubitril/valsartan (ARNI) — plus MRA and SGLT2i.",
+      "rule_en": "HFrEF pillar check: count which of the 4 pillars are missing (ARNI/ACEi/ARB, evidence-based BB, MRA, SGLT2i) and add missing mortality-reducing pillars first.",
+      "rule_ar": "في أي سؤال HFrEF عدّ إيه اللي ناقص من الأعمدة الأربعة وضيفه الأول قبل أي أدوية تانية.",
+      "trap_en": "Picking digoxin or amlodipine before adding an ACEi/ARNI."
     },
     {
       "id": "RQ-CVS-199",
@@ -4145,17 +4285,21 @@
         "E": "Bisoprolol"
       },
       "ans": "D",
-      "why_ar": "الـ loop diuretics بتحسن الاحتقان والأعراض بس مش الوفيات. الباقي من الـ 4 pillars بيقلل الوفيات.",
+      "why_ar": "مدرات البول العروية زي bumetanide وfurosemide بتريّح أعراض الاحتقان والتورم فقط، لكنها مش بتقلل الوفيات. باقي الاختيارات كلها من الأعمدة الأربعة اللي بتقلل الوفيات.",
       "wrong": {
-        "A": "غلط: dapagliflozin قلل الوفيات والدخول (DAPA-HF).",
-        "B": "غلط: ARNI قلل الوفيات أكتر من enalapril (PARADIGM-HF).",
-        "C": "غلط: spironolactone (MRA) قلل الوفيات في RALES.",
-        "E": "غلط: bisoprolol من الـ BB المثبتة (CIBIS-II)."
+        "A": "Dapagliflozin (SGLT2i) reduces CV mortality and HF hospitalizations.\ndapagliflozin بيقلل الوفيات.",
+        "B": "Sacubitril/valsartan (ARNI) reduces CV mortality and hospitalizations.\nsacubitril/valsartan بيقلل الوفيات.",
+        "C": "Spironolactone (MRA) reduces mortality in HFrEF.\nspironolactone بيقلل الوفيات.",
+        "E": "Bisoprolol (evidence-based BB) reduces mortality in HFrEF.\nbisoprolol بيقلل الوفيات."
       },
-      "trap_ar": "الـ diuretic بيحسّن الإحساس، فتفتكره بيطوّل العمر.",
+      "trap_ar": "تفويت كلمة NOT أو ظن إن bumetanide بيقلل الوفيات عكس furosemide.",
       "source": "CCS HF guidelines · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Loop diuretics such as bumetanide and furosemide relieve congestion (edema, dyspnea) but do NOT reduce mortality in HFrEF. All four other options are mortality-reducing pillars.",
+      "rule_en": "In HFrEF, symptom-only drugs (NO mortality benefit): loop diuretics (furosemide, bumetanide) and digoxin. Mortality-reducing 4 pillars: ARNI/ACEi/ARB, evidence-based BB, MRA, SGLT2i.",
+      "rule_ar": "في HFrEF: مدرات البول وdigoxin للأعراض فقط (بدون تقليل وفيات). الأعمدة الأربعة هي اللي بتقلل الوفيات.",
+      "trap_en": "Missing the word NOT or assuming bumetanide differs from furosemide on survival."
     },
     {
       "id": "RQ-CVS-202",
@@ -4169,17 +4313,21 @@
         "E": "Nadolol"
       },
       "ans": "B",
-      "why_ar": "الـ BB بتاعت ISA (acebutolol، pindolol) بتقلل النبض أقل وفايدتها أضعف في الذبحة وبعد MI.",
+      "why_ar": "دواء acebutolol فيه خاصية ISA (تأثير محفز جزئي لبيتا)، وده بيخليه يقلل النبض أقل وفايدته أضعف في الذبحة الصدرية وبعد الجلطات مقارنة بالبيتا بلوكرز التانية.",
       "wrong": {
-        "A": "غلط: atenolol cardioselective بدون ISA ومناسب.",
-        "C": "غلط: bisoprolol مناسب.",
-        "D": "غلط: metoprolol مناسب.",
-        "E": "غلط: nadolol بدون ISA وبيستخدم في الذبحة."
+        "A": "Atenolol lacks ISA and is used for stable angina.\natenolol بدون ISA ومناسب للذبحة.",
+        "C": "Bisoprolol lacks ISA and is a preferred cardioselective agent.\nbisoprolol بدون ISA وخيار ممتاز.",
+        "D": "Metoprolol lacks ISA and is widely used in stable angina.\nmetoprolol بدون ISA وممتاز للذبحة.",
+        "E": "Nadolol lacks ISA and provides effective once-daily angina control.\nnadolol بدون ISA وفعال للذبحة."
       },
-      "trap_ar": "ISA = \"beta-blocker ضعيف\" في الذبحة.",
+      "trap_ar": "تفويت كلمة LEAST أو نسيان إن acebutolol عنده خاصية ISA.",
       "source": "CCS stable ischemic heart disease guideline · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Acebutolol has intrinsic sympathomimetic activity (ISA — partial agonist effect), which causes less resting heart-rate reduction and weaker antianginal/post-MI benefit than beta-blockers without ISA.",
+      "rule_en": "Avoid beta-blockers with ISA (acebutolol, pindolol) in chronic stable angina, post-MI, and HFrEF because they blunt heart-rate lowering and lack proven survival benefit.",
+      "rule_ar": "تجنّب البيتا بلوكرز ذات خاصية ISA (acebutolol وpindolol) في الذبحة المستقرة وبعد الجلطة وفي فشل القلب.",
+      "trap_en": "Missing the word LEAST or overlooking acebutolol's ISA property."
     },
     {
       "id": "RQ-CVS-211",
@@ -4193,17 +4341,21 @@
         "E": "Gynecomastia"
       },
       "ans": "E",
-      "why_ar": "spironolactone بيأثر على مستقبلات الأندروجين والبروجسترون فبيعمل gynecomastia ومشاكل جنسية. eplerenone أكثر انتقائية فالعرض ده نادر معاه. الاتنين بيعملوا hyperkalemia.",
+      "why_ar": "دواء spironolactone بيقفل مستقبلات الأندروجين والبروجسترون بشكل غير انتقائي وده بيؤدي إلى التثدي (gynecomastia) ومشاكل جنسية، أما eplerenone فانتقائي والعرض ده نادر معاه جدًا.",
       "wrong": {
-        "A": "غلط: الـ hyperkalemia مشتركة بين الاتنين.",
-        "B": "غلط: الجفاف ممكن مع أي مدر، ومش العرض اللي بيفرّق spironolactone عن eplerenone.",
-        "C": "غلط: الدوخة ممكن مع الاتنين، ومش العرض اللي بيفرّق بينهم.",
-        "D": "غلط: مش بيعملوا hypercalcemia."
+        "A": "Hyperkalemia occurs with BOTH spironolactone and eplerenone.\nارتفاع البوتاسيوم بيحصل مع الاتنين.",
+        "B": "Mild dehydration/diuresis can occur with either MRA.\nالجفاف الخفيف ممكن مع الاتنين.",
+        "C": "Dizziness/hypotension can occur with either MRA.\nالدوخة ممكنة مع الاتنين.",
+        "D": "Neither MRA classically causes hypercalcemia.\nمش عرض مميز ليهم."
       },
-      "trap_ar": "اختيار hyperkalemia لأنها أخطر عرض مع إنها مشتركة.",
+      "trap_ar": "اختيار ارتفاع البوتاسيوم؛ الاتنين بيرفعوا البوتاسيوم بنفس الدرجة.",
       "source": "Spironolactone/eplerenone monographs; CCS HF · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Spironolactone blocks androgen and progesterone receptors non-selectively, causing gynecomastia, breast tenderness, and sexual dysfunction — adverse effects that occur much less with selective eplerenone.",
+      "rule_en": "Spironolactone vs eplerenone: (1) Both cause hyperkalemia and renal/BP shifts. (2) Spironolactone specifically causes endocrine effects (gynecomastia, menstrual changes, breast pain). (3) Switch to eplerenone if endocrine side effects occur.",
+      "rule_ar": "الفرق بين spironolactone وeplerenone: (1) الاتنين بيعملوا ارتفاع بوتاسيوم. (2) spironolactone بيسبب تثدي واضطرابات هرمونية. (3) لو ظهر تثدي نحوّل إلى eplerenone.",
+      "trap_en": "Picking hyperkalemia — BOTH MRAs cause hyperkalemia at similar risk."
     },
     {
       "id": "RQ-CVS-213",
@@ -4217,17 +4369,21 @@
         "E": "Change to 0.0625 mg every other day immediately"
       },
       "ans": "D",
-      "why_ar": "digoxin محتاج 6–8 ساعات على الأقل بعد الجرعة (مرحلة التوزيع) علشان المستوى يعبّر عن الأنسجة. المستوى بعد ساعة بيطلع عالي كذب. المريض كويس، فنعيد التحليل في الوقت الصح.",
+      "why_ar": "تحليل digoxin اللي اتسحب بعد ساعة فقط من الجرعة اتعمل أثناء مرحلة التوزيع فبيطلع عالي كذب. طالما المريض نبضه 70 وضغطه طبيعي ومفيش أعراض تسمم، نعيد التحليل بعد 6 إلى 8 ساعات على الأقل (ويفضل ≥ 12 ساعة) من الجرعة.",
       "wrong": {
-        "A": "غلط: القرار مبني على تحليل غلط التوقيت.",
-        "B": "غلط: الـ Fab للتسمم الحقيقي الخطير، والمريض ما عندوش أي أعراض.",
-        "C": "غلط: مفيش سبب لإيقافه نهائياً.",
-        "E": "غلط: نفس السبب؛ ما نغيرش الجرعة على مستوى مش صحيح."
+        "A": "Holding 3 days and halving dose treats a falsely elevated level unnecessarily.\nتعديل الجرعة بناءً على تحليل غلط غير مبرر.",
+        "B": "Digoxin immune Fab is never given for an invalid level in an asymptomatic patient.\nممنوع Fab مع مريض مستقر وتحليل غير صالح.",
+        "C": "Stopping permanently harms HF/AF control based on bad timing.\nالإيقاف الدائم غلط.",
+        "E": "Changing dose before obtaining a valid level risks underdosing.\nتغيير الجرعة قبل تحليل صحيح ممكن يقلل العلاج."
       },
-      "trap_ar": "التعامل مع الرقم من غير ما تبص على وقت السحب.",
+      "trap_ar": "الهلع من رقم 2.5 من غير ما تقرا إن السحب كان بعد ساعة واحدة فقط.",
       "source": "Digoxin product monograph; TDM principles · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A digoxin level drawn only 1 hour post-dose falls inside the distribution phase and reads FALSELY HIGH. Because the patient has a normal heart rate (70 bpm), normal BP, and no toxicity symptoms, repeat the level at least 6 to 8 hours (ideally ≥ 12 h) after the dose.",
+      "rule_en": "Never change digoxin dose or give Fab based on an early level (under 6 hours post-dose) in a stable, asymptomatic patient — redraw correctly first!",
+      "rule_ar": "ممنوع تغيّر جرعة digoxin أو تدي Fab بناءً على تحليل اتسحب قبل 6 ساعات لمريض مستقر؛ عيد التحليل في الموعد الصح الأول.",
+      "trap_en": "Reacting to the number 2.5 nmol/L without checking WHEN the blood sample was drawn."
     },
     {
       "id": "RQ-CVS-216",
@@ -4241,17 +4397,21 @@
         "E": "Hypoglycemia"
       },
       "ans": "B",
-      "why_ar": "الـ loop diuretics بتطلع Na وK وMg وCa، فبتعمل hypokalemia وhypomagnesemia وhypocalcemia. الـ thiazides هي اللي بترفع الكالسيوم.",
+      "why_ar": "مدرات البول العروية (زي furosemide) بتنزل الصوديوم والبوتاسيوم والمغنيسيوم والكالسيوم في البول، فبتعمل نقص مغنيسيوم ونقص بوتاسيوم ونقص صوديوم.",
       "wrong": {
-        "A": "غلط: العكس؛ furosemide بيقلل المغنيسيوم مش بيرفعه.",
-        "C": "غلط: الـ loops بتقلل الكالسيوم؛ الـ thiazides هي اللي بترفعه.",
-        "D": "غلط: العكس؛ furosemide بيقلل البوتاسيوم مش بيرفعه.",
-        "E": "غلط: الـ diuretics ممكن ترفع السكر مش تقلله."
+        "A": "Loop diuretics cause HYPOmagnesemia, not hypermagnesemia.\nالعكس: بتسبب نقص المغنيسيوم.",
+        "C": "Loop diuretics lower serum calcium (thiazides raise calcium).\nبتنزل الكالسيوم مش بترفعه.",
+        "D": "Loop diuretics waste potassium and cause hypokalemia.\nالعكس: بتسبب نقص البوتاسيوم.",
+        "E": "Furosemide does not typically cause hypoglycemia (may slightly impair glucose tolerance).\nمش بتسبب هبوط سكر."
       },
-      "trap_ar": "الخلط بين تأثير loop وthiazide على الكالسيوم.",
+      "trap_ar": "الخلط بين مدرات العروة والثيازيد في الكالسيوم.",
       "source": "Furosemide product monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Loop diuretics (furosemide) increase urinary excretion of sodium, potassium, magnesium, and calcium — causing hypomagnesemia, hypokalemia, hyponatremia, and hypocalcemia.",
+      "rule_en": "Electrolyte contrast: (1) Loop diuretics cause LOW K, LOW Mg, LOW Na, and LOW Ca (loops lose calcium). (2) Thiazides cause LOW K, LOW Mg, LOW Na, and HIGH Ca (thiazides retain calcium).",
+      "rule_ar": "مقارنة الأملاح: (1) مدرات العروة بتنزل K وMg وNa وCa. (2) الثيازيد بتنزل K وMg وNa لكنها بترفع Ca.",
+      "trap_en": "Confusing loops with thiazides on calcium or assuming potassium-sparing effects."
     },
     {
       "id": "RQ-CVS-219",
@@ -4265,17 +4425,21 @@
         "E": "Add a beta-blocker"
       },
       "ans": "C",
-      "why_ar": "في السكري مع الضغط، ACEi/ARB مفضل (حماية كلى وقلب)، وفي السود لو استخدم ACEi بنضيفه مع diuretic أو CCB (مش لوحده). Hypertension Canada بتفضل single-pill combination.",
+      "why_ar": "في مريض سكري وضغط وماشي على HCTZ ولسه ضغطه عالي، الصح نضيف ACEi (أو ARB) عشان نحمي الكلى والقلب — ويفضّل في حبة واحدة مركبة (SPC) لسهولة الالتزام.",
       "wrong": {
-        "A": "غلط: الضغط فوق الهدف، فلازم تعديل دلوقتي.",
-        "B": "غلط: spironolactone رابع خط للضغط المقاوم.",
-        "D": "غلط: furosemide للـ HF أو الفشل الكلوي الشديد، مش ضغط عادي.",
-        "E": "غلط: الـ beta-blocker مش مفضل في السكري بدون سبب قلبي (ممكن يخفي هبوط السكر)."
+        "A": "Waiting 6 months leaves uncontrolled hypertension damaging kidneys and vessels.\nالانتظار 6 شهور بيسيب الضغط يعرض المريض للخطر.",
+        "B": "Spironolactone is reserved for resistant HTN after optimizing core triple therapy.\nspironolactone للضغط المقاوم بعد التلاتة الأساسيين.",
+        "D": "Furosemide is not first-line hypertension therapy when kidney function is normal.\nfurosemide مش خط أول للضغط العادي.",
+        "E": "Beta-blockers are not first-line add-ons without a compelling cardiac indication.\nبيتا بلوكر مش إضافة أولى بدون دلالة قلبية."
       },
-      "trap_ar": "\"Black → avoid ACEi\" مع إن السكري بيفضّله، بس مع diuretic/CCB.",
+      "trap_ar": "تجنّب ACEi/ARB لمجرد العرق ونسيان إن المريض عنده سكري وبياخد HCTZ أصلًا!",
       "source": "Hypertension Canada; Diabetes Canada 2018 ch.25 · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In a patient with type 2 diabetes and hypertension already on HCTZ, add an ACE inhibitor (or ARB) for dual cardiovascular and renal protection — ideally as a single-pill combination to improve adherence. (Race-based monotherapy caveats do not override DM/renal protection when combined with a diuretic.)",
+      "rule_en": "Diabetes plus HTN: ACEi/ARB is key for albuminuria/renal protection, and pairs excellently with HCTZ/thiazide-like or DHP-CCB (especially in Black patients, where combination therapy eliminates reduced monotherapy efficacy).",
+      "rule_ar": "السكري مع الضغط: إضافة ACEi/ARB ممتازة لحماية الكلى، ولما تتجمع مع مدر بول أو CCB بتشتغل بقوة في كل الأعراق.",
+      "trap_en": "Avoiding ACEi/ARB completely because the patient is Black — that caveat applies only to monotherapy without compelling indications, NOT combination therapy with diabetes!"
     },
     {
       "id": "RQ-CVS-224",
@@ -4289,17 +4453,21 @@
         "E": "Diabetes without nephropathy"
       },
       "ans": "B",
-      "why_ar": "Hypertension Canada وDiabetes Canada: ما نجمعش ACEi + ARB (ONTARGET، VA NEPHRON-D). في الـ HF الحديث بنستخدم ARNI (sacubitril/valsartan) بدل ACEi، ومنجمعش ACEi مع ARNI (36 ساعة فصل).",
+      "why_ar": "جمع ACEi مع ARB غير موصى به عمومًا لا للضغط ولا للسكري ولا لمرض الكلى، لأن التجارب الكبيرة أثبتت زيادة البوتاسيوم والفشل الكلوي الحاد والهبوط من غير أي فايدة إضافية.",
       "wrong": {
-        "A": "غلط: الجمع ممنوع في الضغط العادي.",
-        "C": "غلط: إرشادات CCS HF الحالية ما بتوصيش بيه؛ ARNI بدل ACEi.",
-        "D": "غلط: VA NEPHRON-D أثبت ضرر الجمع في الكلى مع السكر.",
-        "E": "غلط: مفيش فايدة وفيه ضرر في السكر."
+        "A": "Add a CCB or thiazide-like diuretic for uncontrolled BP, never an ARB to an ACEi.\nضيف CCB أو مدر ثيازيد-لايك مش ARB.",
+        "C": "Modern HFrEF uses ARNI in place of ACEi, never ACEi plus ARB routinely.\nفي HF بنستخدم ARNI بدل ACEi مش الاتنين مع بعض.",
+        "D": "VA NEPHRON-D showed harm in diabetic CKD proteinuria with dual RAAS blockade.\nالدراسة أثبتت ضرر الجمع في الكلى السكرية.",
+        "E": "No indication exists for dual RAAS blockade in uncomplicated diabetes.\nمفيش أي مبرر للجمع في السكري العادي."
       },
-      "trap_ar": "افتكار إن الجمع \"حماية أكتر\".",
+      "trap_ar": "الظن إن زلال البول في الكلى يبرر جمع ACEi مع ARB.",
       "source": "Hypertension Canada 2020; CCS HF 2021 · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Combining an ACE inhibitor with an ARB is generally NOT recommended for hypertension, diabetes, or CKD because major trials (ONTARGET, VA NEPHRON-D) proved higher hyperkalemia, AKI, and hypotension with no added benefit.",
+      "rule_en": "Avoid dual RAAS blockade (ACEi plus ARB). In HFrEF, replace the ACEi with sacubitril/valsartan (after a 36-hour washout) rather than stacking an ACEi and ARB.",
+      "rule_ar": "ممنوع التثبيط المزدوج بجمع ACEi مع ARB. في HFrEF بنستبدل ACEi بـ ARNI بعد فاصل 36 ساعة مش بنجمعهم.",
+      "trap_en": "Assuming CKD with proteinuria warrants stacking ACEi plus ARB together."
     },
     {
       "id": "RQ-CVS-226",
@@ -4313,17 +4481,21 @@
         "E": "Heart failure (valve destruction)"
       },
       "ans": "E",
-      "why_ar": "تدمير الصمامات بيعمل قصور قلب وده أهم سبب للوفاة وأهم سبب للجراحة. مضاعفات تانية: emboli (جلطة مخ)، خراج، فشل كلوي (glomerulonephritis).",
+      "why_ar": "فشل القلب بسبب تدمير الصمامات هو أشهر وأخطر مضاعفة في التهاب شغاف القلب (infective endocarditis)، وهو السبب الرئيسي للوفاة وللجراحة العاجلة.",
       "wrong": {
-        "A": "غلط: فشل الكبد مش من المضاعفات المعروفة للـ endocarditis.",
-        "B": "غلط: مالوش علاقة بالـ endocarditis.",
-        "C": "غلط: الـ pneumothorax مش من مضاعفاته؛ ممكن emboli للرئة في الجانب الأيمن.",
-        "D": "غلط: الضغط العالي المفاجئ مش مضاعفة معروفة للـ endocarditis."
+        "A": "Liver failure is not the classic leading complication of IE.\nمش المضاعفة الأساسية.",
+        "B": "Hypothyroidism is unrelated to infective endocarditis.\nمالوش علاقة بالمرض.",
+        "C": "Pneumothorax is not a primary complication of left-sided IE.\nمش المضاعفة الرئيسية.",
+        "D": "Hypertensive crisis is not the hallmark complication of valve destruction.\nمش المضاعفة الأساسية."
       },
-      "trap_ar": "اختيار الكلى (مضاعفة موجودة بس مش الأشهر).",
+      "trap_ar": "اختيار فشل كبد أو غدة بدل فشل القلب الناتج عن تلف الصمام.",
       "source": "Endocarditis references · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Heart failure from acute valve destruction is the most common serious complication — and leading cause of death and urgent surgery — in infective endocarditis.",
+      "rule_en": "Infective endocarditis complications: (1) Heart failure from valve destruction (most common serious cause of death/surgery). (2) Systemic emboli (e.g., stroke). (3) Perivalvular abscess. (4) Immune glomerulonephritis.",
+      "rule_ar": "مضاعفات التهاب شغاف القلب: (1) فشل القلب وتدمير الصمامات (الأهم والأخطر). (2) جلطات منقولة (زي السكتة). (3) خراج حول الصمام. (4) التهاب كلوي.",
+      "trap_en": "Choosing unrelated organ failure (liver failure or hypothyroidism) instead of valve-driven heart failure."
     },
     {
       "id": "RQ-CVS-234",
@@ -4337,17 +4509,21 @@
         "E": "Digoxin 0.125 mg three times daily"
       },
       "ans": "E",
-      "why_ar": "digoxin مرة يومياً (نصف عمر طويل ~36 ساعة). TID = جرعة تلات أضعاف وخطر سمية (غثيان، اضطراب رؤية، arrhythmia).",
+      "why_ar": "دواء digoxin عمر نصفه طويل (36 إلى 48 ساعة) وبيتاخد مرة واحدة يوميًا فقط. روشتة digoxin 0.125 mg تلات مرات يوميًا تعتبر جرعة زائدة تلات أضعاف وخطر تسمم قاتل، فلازم الصيدلي يتدخل فورًا.",
       "wrong": {
-        "A": "مش ده: fluconazole 150 جرعة واحدة صح للـ VVC.",
-        "B": "مش ده: جرعة amoxicillin دي مقبولة.",
-        "C": "مش ده: ramipril 5 mg يومياً جرعة عادية.",
-        "D": "مش ده: ASA 81 يومياً جرعة صحيحة."
+        "A": "Fluconazole 150 mg single dose is standard for uncomplicated vaginal candidiasis.\nجرعة قياسية صحيحة.",
+        "B": "Amoxicillin 500 mg TID for 7 days is a routine valid regimen.\nجرعة قياسية صحيحة.",
+        "C": "Ramipril 5 mg daily is a routine valid dose.\nجرعة قياسية صحيحة.",
+        "D": "ASA 81 mg daily is standard low-dose antiplatelet therapy.\nجرعة قياسية صحيحة."
       },
-      "trap_ar": "نسيان إن digoxin مرة يومياً.",
+      "trap_ar": "الاكتفاء برقم 0.125 mg والسهو عن كلمة تلات مرات يوميًا!",
       "source": "Digoxin monograph · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Digoxin has a long half-life (about 36 to 48 hours) and is dosed ONCE daily. An order for digoxin 0.125 mg three times daily is a triple-dose overdose hazard requiring immediate pharmacist intervention.",
+      "rule_en": "Maintenance digoxin frequency is ONCE daily (or every other day in severe renal impairment/elderly). Flag any BID or TID maintenance prescription immediately.",
+      "rule_ar": "جرعة الصيانة بتاعة digoxin مرة يوميًا (أو يوم بعد يوم لو الكلى ضعيفة). أي روشتة مرتين أو تلات مرات يوميًا لازم توقفها وتراجع الطبيب فورًا.",
+      "trap_en": "Overlooking the frequency 'three times daily' because 0.125 mg looks like a familiar low dose."
     },
     {
       "id": "RQ-CVS-235",
@@ -4361,17 +4537,21 @@
         "E": "Carvedilol with monitoring"
       },
       "ans": "C",
-      "why_ar": "verapamil + amiodarone = بطء قلب وAV block، وverapamil مثبط للانقباض يتجنب في HFrEF. carvedilol ممكن مع متابعة النبض.",
+      "why_ar": "جمع amiodarone مع verapamil بيعمل بطء قلب شديد وAV block، ده غير إن verapamil بيضعف انقباض القلب وبيزود فشل القلب HFrEF سوءًا.",
       "wrong": {
-        "A": "غلط: spironolactone أساسي في HFrEF.",
-        "B": "غلط: ACEi (أو ARNI) من أساسيات علاج HFrEF، فمينفعش يتوقف من غير سبب.",
-        "D": "غلط: furosemide عادي مع متابعة البوتاسيوم (نقصه بيزوّد خطر arrhythmia).",
-        "E": "غلط: carvedilol أساسي في HF وممكن مع متابعة."
+        "A": "Spironolactone does not cause AV block with amiodarone.\nمفيش منع مع spironolactone.",
+        "B": "Lisinopril has no AV-block interaction with amiodarone.\nمفيش منع مع lisinopril.",
+        "D": "Furosemide can be continued safely with potassium monitoring (hypokalemia raises arrhythmia risk).\nآمن مع متابعة البوتاسيوم.",
+        "E": "Carvedilol is a core HFrEF pillar and can be continued cautiously with HR monitoring.\nآمن مع متابعة النبض في HFrEF."
       },
-      "trap_ar": "اختيار carvedilol.",
+      "trap_ar": "اختيار carvedilol؛ ممكن يكمل مع amiodarone مع متابعة النبض، عكس verapamil الممنوع.",
       "source": "CCS HF 2021 · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Combining amiodarone with verapamil produces severe additive bradycardia and AV block — and verapamil is also a negative inotrope that worsens HFrEF.",
+      "rule_en": "Avoid verapamil and diltiazem in patients with HFrEF AND avoid combining them with amiodarone or beta-blockers due to additive nodal blockade.",
+      "rule_ar": "تجنّب verapamil وdiltiazem في HFrEF وكمان تجنّب جمعهم مع amiodarone أو بيتا بلوكر عشان خطر AV block وبطء القلب.",
+      "trap_en": "Picking carvedilol — evidence-based beta-blockers continue with amiodarone using heart-rate monitoring."
     },
     {
       "id": "RQ-CVS-253",
@@ -4385,17 +4565,21 @@
         "E": "Renal impairment"
       },
       "ans": "C",
-      "why_ar": "digoxin بيطلع من الكلى أساساً → الفشل الكلوي يرفع مستواه. نقص البوتاسيوم والمغنيسيوم وزيادة الكالسيوم بتزود الحساسية. amiodarone/verapamil بيرفعوا المستوى. الكبد مش طريق رئيسي.",
+      "why_ar": "دواء digoxin بيخرج أساسًا عن طريق الكلى مش الكبد، عشان كده قصور الكبد مش سبب رئيسي لتسمم digoxin (عكس الفشل الكلوي ونقص البوتاسيوم والمغنيسيوم وأدوية زي amiodarone).",
       "wrong": {
-        "A": "مش ده: amiodarone بيرفع مستوى digoxin ولازم نقلل الجرعة للنص تقريباً.",
-        "B": "مش ده: نقص المغنيسيوم بيزود السمية زي نقص البوتاسيوم.",
-        "D": "مش ده: نقص البوتاسيوم بيزود ارتباط digoxin بالمضخة وبيزود السمية.",
-        "E": "مش ده: الفشل الكلوي بيقلل خروج digoxin فبيرفع مستواه."
+        "A": "Amiodarone inhibits P-gp and roughly doubles digoxin levels.\namiodarone بيرفع مستوى digoxin للضعف.",
+        "B": "Hypomagnesemia sensitizes the heart to digoxin toxicity and arrhythmia.\nنقص المغنيسيوم بيزوّد السمية.",
+        "D": "Hypokalemia strongly increases digoxin binding and arrhythmia toxicity.\nنقص البوتاسيوم بيزوّد سمية digoxin جدًا.",
+        "E": "Renal impairment causes marked digoxin accumulation.\nضعف الكلى بيؤدي إلى تراكم digoxin."
       },
-      "trap_ar": "افتكار إن الكبد بيأثر على كل الأدوية.",
+      "trap_ar": "الظن إن الكبد مسؤول عن إخراج digoxin زي أغلب الأدوية.",
       "source": "Digoxin product monograph · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Digoxin is eliminated primarily unchanged by the kidneys, NOT the liver — therefore hepatic impairment is NOT a major driver of digoxin toxicity (unlike renal impairment, hypokalemia, hypomagnesemia, and P-gp inhibitors).",
+      "rule_en": "Digoxin toxicity triggers: (1) Renal impairment (main clearance route). (2) Hypokalemia and hypomagnesemia (sensitize myocardium). (3) Hypercalcemia. (4) P-gp inhibitors (amiodarone, verapamil, clarithromycin).",
+      "rule_ar": "أسباب تسمم digoxin: (1) ضعف الكلى. (2) نقص البوتاسيوم والمغنيسيوم. (3) زيادة الكالسيوم. (4) مثبطات P-gp زي amiodarone وverapamil.",
+      "trap_en": "Assuming hepatic failure impairs digoxin clearance just because many drugs are hepatically metabolized."
     },
     {
       "id": "RQ-CVS-269",
@@ -4409,17 +4593,21 @@
         "E": "Second- or third-degree AV block"
       },
       "ans": "A",
-      "why_ar": "السكري مش contraindication: الـ beta-blocker ممكن يخفي أعراض الهبوط (ما عدا العرق) لكنه مفيد بعد MI وفي HF. bradycardia شديدة، AV block، HF حاد، والربو الشديد كلهم ممنوعين.",
+      "why_ar": "السكري مش مانع لاستخدام البيتا بلوكر؛ صحيح إن البيتا بلوكر ممكن يخفي أعراض هبوط السكر زي الرعشة وخفقان القلب (لكن العرق بيفضل موجود)، بس الأدوية الانتقائية آمنة ومهمة جدًا بعد الجلطات وفي فشل القلب.",
       "wrong": {
-        "B": "مش ده: نبض أقل من 50 = bradycardia وbeta-blocker هيزودها.",
-        "C": "مش ده: الربو الشديد بيتعب مع non-selective وحتى selective بحذر.",
-        "D": "مش ده: HF الحاد غير المستقر ممنوع نبدأ فيه beta-blocker.",
-        "E": "مش ده: AV block درجة تانية أو تالتة contraindication صريح."
+        "B": "Severe bradycardia (HR < 50 bpm) is a contraindication/hold trigger.\nبطء القلب الشديد مانع للاستخدام.",
+        "C": "Severe uncontrolled asthma risks life-threatening bronchospasm.\nالربو الشديد غير المسيطر عليه مانع.",
+        "D": "Acute decompensated HF can worsen acutely with beta-blocker initiation.\nفشل القلب الحاد غير المستقر مانع لبداية البيتا بلوكر.",
+        "E": "Second- or third-degree AV block without a pacemaker is a strict contraindication.\nإحصار AV من الدرجة 2 أو 3 مانع."
       },
-      "trap_ar": "PVD الخفيف كمان مش contraindication مطلق للـ cardioselective.",
+      "trap_ar": "تجنّب البيتا بلوكر تمامًا في مرضى السكري خوفًا من إخفاء هبوط السكر.",
       "source": "CPS beta-blockers; Diabetes Canada · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Diabetes mellitus is NOT a contraindication to beta-blockers. Although beta-blockers can mask adrenergic hypoglycemia symptoms (tremor, palpitations — sweating persists), cardioselective agents are safe and lifesaving post-MI and in HFrEF.",
+      "rule_en": "Beta-blocker counseling in diabetes: (1) Never withhold post-MI or HFrEF beta-blockers solely due to diabetes. (2) Prefer cardioselective agents (bisoprolol, metoprolol). (3) Remember SWEATING is preserved during hypoglycemia.",
+      "rule_ar": "البيتا بلوكر في السكري: (1) متمنعوش بعد MI أو في HFrEF بسبب السكري. (2) فضّل النوع الانتقائي للقلب. (3) افتكر إن العرق (sweating) بيفضل يظهر مع هبوط السكر.",
+      "trap_en": "Over-avoiding beta-blockers in diabetic patients because of the hypoglycemia-masking warning."
     },
     {
       "id": "RQ-CVS-278",
@@ -4433,17 +4621,21 @@
         "E": "Daily weight only"
       },
       "ans": "A",
-      "why_ar": "الـ beta-blocker في الـ HF بيبدأ بجرعة صغيرة ويتزود ببطء (كل 2–4 أسابيع). في الأول ممكن يزوّد احتباس السوائل والتعب مؤقتاً، وممكن bradycardia وهبوط ضغط. فلازم نراقب الأعراض والوزن اليومي (زيادة أكتر من 2 kg في 2–3 أيام = كلم الطبيب) والنبض والضغط.",
+      "why_ar": "لما نبدأ بيتا بلوكر في HFrEF (بجرعة قليلة وزيادة تدريجية كل 2 إلى 4 أسابيع)، لازم نراقب كل ده مع بعض: أعراض التعب وضيق النفس، الوزن اليومي (لاحتباس السوائل)، النبض، والضغط.",
       "wrong": {
-        "B": "النبض مهم بس مش كفاية لوحده؛ لازم الوزن والأعراض والضغط كمان.",
-        "C": "البوتاسيوم أهم مع الـ ACEi والـ MRA، مش المتابعة الأساسية للـ beta-blocker.",
-        "D": "الضغط مهم بس مش بيكشف احتباس السوائل أو الـ bradycardia.",
-        "E": "الوزن بيكشف السوائل بس مش بيكشف بطء القلب أو هبوط الضغط."
+        "B": "Heart rate alone misses hypotension and fluid retention.\nالنبض لوحده غير كافٍ.",
+        "C": "Serum potassium monitoring applies primarily to ACEi/ARB/ARNI/MRA, not beta-blockers alone.\nالبوتاسيوم مش المتابعة الأساسية هنا.",
+        "D": "Blood pressure alone misses bradycardia and congestion.\nالضغط لوحده غير كافٍ.",
+        "E": "Daily weight alone misses bradycardia and hypotension.\nالوزن لوحده غير كافٍ."
       },
-      "trap_ar": "اختيار عنصر واحد؛ الـ BB في HF = 4 حاجات مع بعض.",
+      "trap_ar": "متابعة النبض أو الضغط لوحدهم ونسيان متابعة الوزن اليومي لاحتباس السوائل.",
       "source": "CCS HF guidelines · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When initiating a beta-blocker in HFrEF (start low, go slow every 2 to 4 weeks), monitor ALL of the following: fatigue/dyspnea symptoms, daily body weight (fluid retention), heart rate, and blood pressure.",
+      "rule_en": "HFrEF beta-blocker start rule: start LOW only when euvolemic/stable, titrate every 2 to 4 weeks, and track symptoms, daily weight (alert if gain > 2 kg in 2 to 3 days), HR, and BP.",
+      "rule_ar": "بداية البيتا بلوكر في HFrEF: ابدأ بجرعة صغيرة والمريض مستقر، وزوّد كل 2 إلى 4 أسابيع مع متابعة الأعراض والوزن اليومي والنبض والضغط.",
+      "trap_en": "Monitoring only heart rate or only blood pressure and missing early transient fluid retention."
     },
     {
       "id": "RQ-CVS-279",
@@ -4457,17 +4649,21 @@
         "E": "Reduction in ventricular remodelling"
       },
       "ans": "D",
-      "why_ar": "الـ loop diuretics بتريح أعراض الاحتقان (تورم، ضيق نفس) بس ما بتقللش الوفيات. اللي بيقلل الوفيات في HFrEF = الأربع أعمدة: ARNI (أو ACEi/ARB) مع beta-blocker + MRA + SGLT2 inhibitor (CCS).",
+      "why_ar": "الفايدة الأساسية لـ furosemide في HFrEF هي ترييح أعراض الاحتقان زي التورم وضيق النفس، ومش بيقلل الوفيات ولا بيمنع تدهور عضلة القلب.",
       "wrong": {
-        "A": "منع الموت المفاجئ من فوايد الـ BB والـ MRA والـ ICD، مش الـ diuretic.",
-        "B": "الـ diuretics ما بتبطّأش تطور المرض، دوره للأعراض.",
-        "C": "الـ furosemide ما أثبتش إنه بيقلل الوفيات في الـ HF.",
-        "E": "تقليل الـ remodelling من فوايد الـ RAAS inhibitors والـ BB، مش الـ loop."
+        "A": "Sudden cardiac death prevention comes from beta-blockers/ICD/ARNI/MRA, not furosemide.\nمش من وظائف furosemide.",
+        "B": "Slowing disease progression comes from the 4 foundational pillars, not loops.\nمش من وظائف furosemide.",
+        "C": "Loop diuretics do NOT reduce HFrEF mortality.\nالمدرات العروية مش بتقلل الوفيات.",
+        "E": "Ventricular remodelling reduction comes from ARNI/ACEi/BB/MRA, not furosemide.\nمش من وظائف furosemide."
       },
-      "trap_ar": "diuretic = أعراض بس؛ mortality = الأربع أعمدة.",
+      "trap_ar": "الخلط بين ترييح الأعراض بـ furosemide وتقليل الوفيات بالأعمدة الأربعة.",
       "source": "CCS HF 2021/2024 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Furosemide (a loop diuretic) primarily relieves congestion symptoms (edema and dyspnea) in HFrEF — it does NOT reduce mortality, slow remodelling, or prevent sudden cardiac death.",
+      "rule_en": "Loop diuretics in HFrEF: adjust dose to the lowest amount needed for euvolemia; always pair with the 4 mortality-reducing pillars.",
+      "rule_ar": "مدرات البول العروية في HFrEF بتُضبط على أقل جرعة تمنع الاحتقان، ولازم دايمًا معاها الأعمدة الأربعة اللي بتقلل الوفيات.",
+      "trap_en": "Confusing symptom relief from furosemide with survival benefit from the 4 HFrEF pillars."
     },
     {
       "id": "RQ-CVS-280",
@@ -4481,17 +4677,21 @@
         "E": "Add digoxin as the next step"
       },
       "ans": "A",
-      "why_ar": "الـ CCS: HFrEF لازم الأربع أعمدة: ARNI (مفضل بدل الـ ACEi) مع BB + MRA + SGLT2i. لو بتحول من ACEi لـ sacubitril-valsartan لازم 36 ساعة فاصل (خطر angioedema). الجمع ACEi + ARB مش موصى بيه (هبوط ضغط، فشل كلوي، hyperkalemia).",
+      "why_ar": "المريض ده ماشي على ramipril وbisoprolol فقط، وكليته كويسة (eGFR 60) وبوتاسيومه طبيعي (4.4). عشان كده حسب إرشادات CCS بنضيف MRA (spironolactone) وSGLT2 inhibitor، ونفكر نحول ramipril إلى sacubitril/valsartan بعد فاصل 36 ساعة.",
       "wrong": {
-        "B": "زيادة الـ diuretic بتعالج الاحتقان بس ومش بتغير مسار المرض.",
-        "C": "الـ amlodipine ما بيفيدش الوفيات في الـ HFrEF، بيتستخدم بس للضغط لو لزم.",
-        "D": "ACEi + ARB بيزوّد hyperkalemia والفشل الكلوي ومش موصى بيه دلوقتي.",
-        "E": "الـ digoxin للأعراض أو AF، ومش الخطوة الجاية قبل الأربع أعمدة."
+        "B": "Increasing furosemide alone relieves fluid without reducing mortality.\nزيادة المدر لوحده بدون الأعمدة الأربعة غلط.",
+        "C": "Amlodipine does not reduce HFrEF mortality.\namlodipine مبيقللش الوفيات.",
+        "D": "Adding candesartan to ramipril causes dual RAAS harm (AKI, hyperkalemia, hypotension).\nجمع ARB مع ACEi ممنوع ومضر.",
+        "E": "Digoxin comes after optimizing all 4 core pillars.\ndigoxin بعد استكمال الأعمدة الأربعة."
       },
-      "trap_ar": "الإجابة القديمة ACEi+ARB؛ الجديد = 4 pillars + ARNI بعد 36 ساعة.",
+      "trap_ar": "جمع candesartan مع ramipril أو القفز إلى digoxin قبل استكمال الأعمدة الأربعة.",
       "source": "CCS HF 2021/2024 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "This patient is on ramipril and bisoprolol only, with normal eGFR (60) and normal potassium (4.4). Per CCS HF guidelines, add an MRA (spironolactone) and an SGLT2 inhibitor, and consider switching ramipril to sacubitril/valsartan after a 36-hour washout.",
+      "rule_en": "Symptomatic HFrEF with eGFR ≥ 30 and K ≤ 5.0: optimize ALL 4 pillars (switch ACEi to ARNI after 36 h, add MRA, add SGLT2i) before adding digoxin or increasing furosemide alone.",
+      "rule_ar": "HFrEF مع أعراض وكلى وبوتاسيوم يسمحوا: كمّل الأعمدة الأربعة (حوّل إلى ARNI بعد 36 ساعة، ضيف MRA وSGLT2i) قبل أي خطوة تانية.",
+      "trap_en": "Picking candesartan added to ramipril (harmful dual RAAS blockade) or adding digoxin early."
     },
     {
       "id": "RQ-CVS-281",
@@ -4505,17 +4705,21 @@
         "E": "Low ejection fraction requires a lower dose"
       },
       "ans": "C",
-      "why_ar": "الـ digoxin بيتخرج أساساً بالكلى، وفي المسنين وضعف الكلى بيتراكم، فبنبدأ بجرعة صغيرة (0.0625–0.125 mg) ونستهدف مستوى منخفض (حوالي 0.5–0.9 nmol/L في الـ HF). الـ hypokalemia بتزوّد السمية.",
+      "why_ar": "دواء digoxin بيخرج أساسًا عن طريق الكلى، ومع كبر السن وضعف الكلى بيتراكم ويعمل تسمم. عشان كده بنبدأ بجرعة صغيرة (0.0625 mg يوميًا) عشان نحافظ على مستواه في هدف فشل القلب الصحيح وهو 0.6 إلى 1.2 nmol/L (ما يعادل 0.5 إلى 0.9 ng/mL).",
       "wrong": {
-        "A": "تقليل الجرعة مش بيمنع التداخلات (زي amiodarone وverapamil).",
-        "B": "الـ digoxin مش علاج للـ hyperkalemia، بل التسمم بيه ممكن يرفع البوتاسيوم.",
-        "D": "العكس: المسنين هما اللي محتاجين جرعة صغيرة.",
-        "E": "الـ EF المنخفض مش هو سبب تقليل الجرعة؛ السبب الإخراج الكلوي."
+        "A": "Low dosing does not eliminate P-gp drug interactions.\nالجرعة الصغيرة مش بتمنع التفاعلات الدوائية.",
+        "B": "Digoxin does NOT treat hyperkalemia (hyperkalemia is a feature of severe toxicity).\nمش علاج لارتفاع البوتاسيوم.",
+        "D": "Low dose is driven by reduced clearance and narrow HF target, not better young-patient response.\nالسبب قلة الإخراج الكلوي في المسنين.",
+        "E": "Lower ejection fraction is not the pharmacokinetic driver — renal clearance is.\nالعامل هو الكلى مش درجة EF."
       },
-      "trap_ar": "digoxin مع مسن/كلى = جرعة صغيرة؛ hypokalemia = سمية.",
+      "trap_ar": "الخلط بين الوحدتين (nmol/L مقابل ng/mL) أو ظن إن ضعف البطين نفسه هو سبب تقليل الجرعة.",
       "source": "Digoxin · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "Fixed unit typo in original explanation: HF target is 0.6–1.2 nmol/L (= 0.5–0.9 ng/mL), NOT 0.5–0.9 nmol/L.",
+      "why_en": "Digoxin is eliminated largely unchanged by the kidneys; older age and declining renal clearance cause accumulation and toxicity, so a low dose (0.0625 mg daily) is chosen to keep HF serum levels safely in the 0.6 to 1.2 nmol/L (0.5 to 0.9 ng/mL) range.",
+      "rule_en": "Digoxin renal dosing & SI units: (1) Reduce dose in elderly or CKD (0.0625 to 0.125 mg daily or every other day). (2) HF target = 0.6 to 1.2 nmol/L (0.5 to 0.9 ng/mL). Never confuse ng/mL with nmol/L!",
+      "rule_ar": "جرعة digoxin ووحداته: (1) قلل الجرعة للمسنين وضعف الكلى (0.0625 إلى 0.125 mg). (2) الهدف في فشل القلب هو 0.6 إلى 1.2 nmol/L (يساوي 0.5 إلى 0.9 ng/mL) ومتخلطش الوحدتين.",
+      "trap_en": "Thinking low EF requires a lower digoxin dose or mixing up ng/mL and nmol/L units."
     },
     {
       "id": "RQ-CVS-282",
@@ -4529,17 +4733,21 @@
         "E": "Age over 75 with normal kidney function"
       },
       "ans": "A",
-      "why_ar": "الـ MRA (spironolactone/eplerenone) contraindicated لو البوتاسيوم أكتر من 5.0 أو الـ eGFR أقل من 30. لازم متابعة K وكرياتينين بعد 3 أيام وأسبوع ثم شهرياً في البداية.",
+      "why_ar": "أدوية MRA (زي spironolactone وeplerenone) ممنوعة لو الـ eGFR أقل من 30 أو البوتاسيوم فوق 5.0 mmol/L عشان خطر ارتفاع البوتاسيوم الخطير على القلب.",
       "wrong": {
-        "B": "EF 35% بالعكس من دواعي استخدام الـ MRA.",
-        "C": "كلى طبيعية وبوتاسيوم طبيعي = مرشح مثالي للـ MRA.",
-        "D": "الـ loop diuretic بيقلل البوتاسيوم، مش بيمنع الـ MRA.",
-        "E": "السن لوحده مع كلى طبيعية مش مانع، بس محتاج متابعة."
+        "B": "LVEF 35% is an INDICATION for spironolactone, not a contraindication.\nبالعكس ده دلالة لاستخدامه.",
+        "C": "eGFR 70 and K 4.2 are ideal safe values to start spironolactone.\nقيم ممتازة وآمنة تمامًا.",
+        "D": "A loop diuretic lowers potassium and is commonly co-prescribed safely with an MRA.\nوجود مدر عروي آمن بل بيقلل خطر البوتاسيوم.",
+        "E": "Age over 75 with normal kidney function does not contraindicate an MRA.\nالسن لوحده مع كلى سليمة مش مانع."
       },
-      "trap_ar": "لازم الاتنين: K عالي و/أو eGFR أقل من 30.",
+      "trap_ar": "الظن إن السن فوق 75 أو أخذ furosemide يمنع spironolactone (بالعكس furosemide بيساعد ينزل البوتاسيوم).",
       "source": "CCS HF · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Mineralocorticoid receptor antagonists (spironolactone, eplerenone) are contraindicated or avoided when eGFR is below 30 mL/min/1.73 m² and serum potassium is above 5.0 mmol/L because of severe life-threatening hyperkalemia risk.",
+      "rule_en": "MRA safety cutoffs (CCS HF): do NOT initiate if K > 5.0 mmol/L or eGFR < 30 mL/min/1.73 m². Check K and SCr at 3 days, 1 week, and monthly for 3 months after starting.",
+      "rule_ar": "شروط أمان MRA: ممنوع تبدأ لو البوتاسيوم > 5.0 أو eGFR < 30. وتابع البوتاسيوم والكرياتينين بعد 3 أيام وأسبوع ثم شهريًا في البداية.",
+      "trap_en": "Thinking advanced age (> 75 y) or concurrent furosemide precludes spironolactone (loop diuretics actually help offset hyperkalemia!)."
     },
     {
       "id": "RQ-CVS-287",
@@ -4553,17 +4761,21 @@
         "E": "Heart failure: dronedarone is contraindicated in NYHA IV or recently decompensated HF because it increases mortality"
       },
       "ans": "E",
-      "why_ar": "الـ dronedarone contraindicated في الـ HF الشديد (NYHA IV أو decompensation حديثة) وفي الـ permanent AF، لأنه زوّد الوفيات (دراسات ANDROMEDA وPALLAS). كمان contraindicated مع مثبطات CYP3A4 القوية.",
+      "why_ar": "دواء dronedarone ممنوع تمامًا في فشل القلب الشديد (NYHA IV أو تدهور حديث) لأنه زوّد الوفيات في دراسة ANDROMEDA، وممنوع كمان في الرجفان الأذيني الدائم (PALLAS).",
       "wrong": {
-        "A": "الجرعة مرتين يومياً هي الجرعة العادية مع الأكل.",
-        "B": "السن لوحده مش مانع، المشكلة في الـ HF.",
-        "C": "الضغط المرتفع مش من موانع استخدام الـ dronedarone.",
-        "D": "قرحة المعدة مش موانع للـ dronedarone."
+        "A": "Twice-daily dosing with meals is standard for dronedarone.\nالجرعة القياسية مرتين يوميًا مع الأكل.",
+        "B": "Age 70 alone is not a contraindication.\nالسن 70 لوحده مش مانع.",
+        "C": "Hypertension does not contraindicate dronedarone.\nالضغط مش مانع.",
+        "D": "Peptic ulcer disease does not contraindicate dronedarone.\nالقرحة مش مانع لـ dronedarone."
       },
-      "trap_ar": "dronedarone + HF شديد = لأ.",
+      "trap_ar": "التركيز على القرحة أو جرعة مرتين يوميًا ونسيان إن فشل القلب الحديث مانع قاتل لـ dronedarone.",
       "source": "Dronedarone monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dronedarone is contraindicated in NYHA IV or recently decompensated heart failure (ANDROMEDA trial showed doubled mortality) and in permanent atrial fibrillation (PALLAS trial).",
+      "rule_en": "Dronedarone contraindications: (1) NYHA IV or recently decompensated HF. (2) Permanent AF. (3) Severe hepatic impairment, pregnancy, or strong CYP3A4 inhibitors / QT-prolonging drugs.",
+      "rule_ar": "موانع dronedarone: (1) فشل قلب شديد أو غير مستقر حديثًا. (2) الرجفان الأذيني الدائم. (3) مثبطات CYP3A4 القوية وأدوية إطالة QT.",
+      "trap_en": "Focusing on peptic ulcer or twice-daily dosing while missing the fatal heart-failure contraindication."
     },
     {
       "id": "RQ-CVS-289",
@@ -4577,17 +4789,21 @@
         "E": "Class II"
       },
       "ans": "E",
-      "why_ar": "الـ NYHA: I = مفيش أعراض مع النشاط العادي، II = أعراض مع النشاط العادي (مشي 200 m أو دور سلم)، III = أعراض مع أقل من العادي (لبس، استحمام)، IV = أعراض وهو مرتاح.",
+      "why_ar": "ضيق النفس عند المشي حوالي 200 متر أو طلوع دور سلم مع راحة تامة وقت السكون يطابق الدرجة التانية NYHA Class II.",
       "wrong": {
-        "A": "Stage A تصنيف ACC/AHA لناس معرضين للخطر من غير مرض بنيوي، مش NYHA.",
-        "B": "Class IV الأعراض موجودة حتى وهو مرتاح.",
-        "C": "Class I معناها مفيش أعراض خالص مع النشاط العادي.",
-        "D": "Class III الأعراض بتيجي مع نشاط أقل من العادي زي اللبس والاستحمام."
+        "A": "Stage A means risk factors only without structural disease or symptoms.\nStage A تعني عوامل خطر فقط.",
+        "B": "Class IV means symptoms at rest.\nClass IV أعراض وقت الراحة.",
+        "C": "Class I means no symptoms during ordinary activity.\nClass I بدون أعراض مع النشاط العادي.",
+        "D": "Class III means symptoms with less-than-ordinary activity such as dressing or bathing.\nClass III مع مجهود أقل من العادي."
       },
-      "trap_ar": "\"ordinary activity\" = II؛ \"less than ordinary\" = III.",
+      "trap_ar": "تصنيف طلوع دور سلم كدرجة تالتة بالغلط؛ ده مجهود عادي يعني Class II.",
       "source": "NYHA classification · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dyspnea when walking about 200 m or climbing one flight of stairs while remaining comfortable at rest defines NYHA Class II (mild limitation during ordinary physical activity).",
+      "rule_en": "NYHA summary: Class I (no limit), Class II (ordinary activity causes symptoms), Class III (less than ordinary activity causes symptoms), Class IV (symptoms at rest).",
+      "rule_ar": "ملخص NYHA: الأولى بدون أعراض، التانية مع المجهود العادي، التالتة مع أقل من العادي، الرابعة وقت الراحة.",
+      "trap_en": "Over-classifying climbing one flight of stairs as Class III."
     },
     {
       "id": "RQ-CVS-290",
@@ -4601,17 +4817,21 @@
         "E": "Bradycardia"
       },
       "ans": "C",
-      "why_ar": "الـ ACEi بيمنع تكسير الـ bradykinin، فبيعمل كحة ناشفة (5–20%) وangioedema (نادر وخطير). الحل لو الكحة مزعجة: ARB (أو ARNI في الـ HF بعد 36 ساعة). كمان راقب K وكرياتينين.",
+      "why_ar": "الكحة الجافة المستمرة (5 إلى 20%) سببها تراكم bradykinin مع كل الـ ACE inhibitors. لو مزعجة بنحوّل المريض إلى ARB (أو ARNI في فشل القلب بعد 36 ساعة).",
       "wrong": {
-        "A": "تضخم اللثة مع الـ CCB والـ phenytoin، مش الـ ACEi.",
-        "B": "تورم الكاحل أشهر مع الـ CCB زي amlodipine، مش الـ ACEi.",
-        "D": "الـ ACEi بيرفع البوتاسيوم مش بيقلله.",
-        "E": "البطء في القلب من الـ beta-blockers، مش الـ ACEi."
+        "A": "Gingival hyperplasia is classic for CCBs, phenytoin, and cyclosporine.\nأثر CCB وphenytoin مش ACEi.",
+        "B": "Ankle edema is classic for DHP-CCBs such as amlodipine.\nأثر amlodipine مش ACEi.",
+        "D": "ACE inhibitors cause HYPERkalemia, not hypokalemia.\nالعكس: بيرفع البوتاسيوم.",
+        "E": "Bradycardia is classic for beta-blockers and non-DHP CCBs.\nأثر بيتا بلوكر وnon-DHP CCB."
       },
-      "trap_ar": "كحة ناشفة = ACEi؛ تورم كاحل = CCB.",
+      "trap_ar": "الخلط بين آثار ACEi (ارتفاع بوتاسيوم وكحة) وآثار CCB (تورم كاحل وتضخم لثة).",
       "source": "ACE inhibitors · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Persistent dry cough (5 to 20% incidence) is caused by ACE-inhibitor-mediated bradykinin accumulation (class effect). If bothersome, switch to an ARB (or ARNI in HFrEF after a 36-hour washout).",
+      "rule_en": "ACEi hallmark adverse effects: (1) Persistent dry cough (switch to ARB). (2) Rare life-threatening angioedema (stop ALL ACEi and ARNI forever). (3) Hyperkalemia and up to 30% SCr rise.",
+      "rule_ar": "أشهر آثار ACEi: (1) كحة جافة مستمرة وحلها التحويل لـ ARB. (2) angioedema نادرة وخطيرة وتمنع كل ACEi وARNI للأبد. (3) ارتفاع بوتاسيوم وزيادة كرياتينين حتى 30%.",
+      "trap_en": "Confusing ACEi dry cough with CCB gingival hyperplasia/ankle edema or hypokalemia."
     },
     {
       "id": "RQ-CVS-295",
@@ -4625,17 +4845,21 @@
         "E": "Drug interactions through CYP3A4"
       },
       "ans": "A",
-      "why_ar": "الـ dronedarone مافيهوش يود، فأقل بكتير في مشاكل الغدة الدرقية وتليف الرئة والقرنية من الـ amiodarone. بس هو أقل فعالية، وcontraindicated في الـ HF الشديد والـ permanent AF، وبيطول الـ QT وتداخلاته كتير (CYP3A4).",
+      "why_ar": "دواء dronedarone مفيهوش ذرات يود في تركيبه، عشان كده أعراض الغدة الدرقية (وكمان تليف الرئة والقرنية) أقل بكتير من amiodarone.",
       "wrong": {
-        "B": "اضطرابات المعدة من أشهر الأعراض الجانبية للـ dronedarone.",
-        "C": "الـ dronedarone بيزوّد الوفيات في الـ HF الشديد، فده عرض جانبي مهم ليه.",
-        "D": "الـ dronedarone بيطول الـ QT برضو ومحتاج متابعة ECG.",
-        "E": "الـ dronedarone substrate ومثبط لـ CYP3A4 وتداخلاته كتير."
+        "B": "GI upset (nausea, diarrhea) is actually common with dronedarone.\nاضطرابات المعدة شائعة مع dronedarone.",
+        "C": "Dronedarone actively worsens mortality in decompensated HF (ANDROMEDA).\nبيزود الوفيات في فشل القلب غير المستقر.",
+        "D": "Dronedarone still prolongs the QT interval.\nلسه بيطول QT.",
+        "E": "Dronedarone has extensive CYP3A4 and P-gp interactions.\nتداخلات CYP3A4 كتيرة معاه."
       },
-      "trap_ar": "مافيش يود = غدة ورئة أقل؛ بس HF شديد = ممنوع.",
+      "trap_ar": "الظن إن dronedarone معندوش تفاعلات CYP3A4 أو إطالة QT؛ هو لسه فيه الاتنين.",
       "source": "Dronedarone vs amiodarone · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dronedarone lacks iodine atoms in its molecular structure, so it causes far less thyroid dysfunction (as well as less pulmonary/corneal toxicity) than amiodarone.",
+      "rule_en": "Dronedarone vs amiodarone: (1) Less thyroid, lung, and eye toxicity (no iodine). (2) Less effective overall. (3) STILL prolongs QT and inhibits CYP3A4/P-gp. (4) Contraindicated in NYHA IV/recent HF and permanent AF.",
+      "rule_ar": "مقارنة dronedarone بـ amiodarone: (1) أقل غدة ورئة وعين عشان مفيش يود. (2) أضعف فعالية. (3) لسه بيطول QT وفيه تفاعلات CYP3A4. (4) ممنوع في فشل القلب الشديد وAF الدائم.",
+      "trap_en": "Assuming dronedarone is free of CYP3A4 interactions or QT prolongation — it shares both risks with amiodarone."
     },
     {
       "id": "RQ-CVS-310",
@@ -4649,17 +4873,21 @@
         "E": "Ramipril"
       },
       "ans": "B",
-      "why_ar": "الـ non-dihydropyridine CCB (verapamil وdiltiazem) ليهم negative inotropic effect، فبيزوّدوا الـ HFrEF سوء. لو محتاج CCB للضغط أو الذبحة، amlodipine أو felodipine آمنين.",
+      "why_ar": "دواء verapamil (وكمان diltiazem) بيضعف انقباض عضلة القلب وبيخلي HFrEF أسوأ، فممنوع نستخدمه. لو محتاجين CCB للضغط أو الذبحة نختار amlodipine أو felodipine.",
       "wrong": {
-        "A": "الـ amlodipine محايد في الـ HFrEF ومسموح لو محتاج ضغط إضافي.",
-        "C": "الـ bisoprolol من الـ beta-blockers المثبتة في الـ HFrEF.",
-        "D": "الـ spironolactone من الـ MRA اللي بتقلل الوفيات.",
-        "E": "الـ ramipril من الأعمدة اللي بتقلل الوفيات في الـ HFrEF."
+        "A": "Amlodipine is safe/neutral in HFrEF when extra BP or angina lowering is needed.\namlodipine آمن في HFrEF.",
+        "C": "Bisoprolol is a core mortality-reducing HFrEF pillar.\nbisoprolol من الأعمدة الأربعة الأساسية.",
+        "D": "Spironolactone is a core mortality-reducing HFrEF pillar.\nspironolactone من الأعمدة الأربعة الأساسية.",
+        "E": "Ramipril is a core mortality-reducing HFrEF pillar.\nramipril من الأعمدة الأربعة الأساسية."
       },
-      "trap_ar": "كل الـ CCB مش زي بعض؛ verapamil/diltiazem = ممنوع في HFrEF.",
+      "trap_ar": "الظن إن amlodipine ممنوع زي verapamil في فشل القلب.",
       "source": "CCS HF · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Verapamil (and diltiazem — non-DHP CCBs) depresses myocardial contractility (negative inotropy) and worsens HFrEF outcomes, so avoid it. Use amlodipine or felodipine if a CCB is needed for BP/angina.",
+      "rule_en": "CCB rule in HFrEF: non-DHP CCBs (verapamil, diltiazem) are AVOIDED. Long-acting DHP-CCBs (amlodipine, felodipine) are neutral/safe for added BP or angina control.",
+      "rule_ar": "قاعدة CCB في HFrEF: ممنوع verapamil وdiltiazem. أما amlodipine وfelodipine فآمنين للضغط أو الذبحة.",
+      "trap_en": "Picking amlodipine by lumping all calcium channel blockers together as harmful in HFrEF."
     },
     {
       "id": "RQ-CVS-316",
@@ -4673,17 +4901,21 @@
         "E": "Hold the diuretic for a few days before starting the ARB (if possible) or start with a low ARB dose"
       },
       "ans": "E",
-      "why_ar": "المريض اللي ناقص سوائل من الـ diuretic بيبقى عنده RAAS نشط، فأول جرعة ARB/ACEi ممكن تعمل هبوط ضغط. الحل: وقف الـ diuretic كام يوم أو ابدأ بجرعة صغيرة، ويفضل أول جرعة قبل النوم.",
+      "why_ar": "المريض اللي لسه بادئ مدر بول بيبقى عنده نقص سوائل وRAAS نشط، فأول جرعة ARB أو ACEi ممكن تعمل هبوط ضغط شديد. عشان كده بنوقف المدر كام يوم قبل البداية لو أمكن، أو نبدأ بأقل جرعة (ويفضل وقت النوم).",
       "wrong": {
-        "A": "إيقاف الـ ARB بيلغي العلاج المطلوب بدل ما نقلل الخطر.",
-        "B": "مضاعفة الجرعة الأولى بتزوّد خطر هبوط الضغط.",
-        "C": "إضافة loop diuretic بتزوّد نقص السوائل وهبوط الضغط.",
-        "D": "المية لوحدها مش كفاية لو المريض ناقص سوائل من الـ diuretic."
+        "A": "Stopping the ARB forfeits important BP/renal/cardiac protection.\nإيقاف ARB يضيع فوائده.",
+        "B": "Doubling the first dose makes first-dose hypotension far worse.\nمضاعفة الجرعة تزوّد الهبوط بشدة.",
+        "C": "Adding a loop diuretic worsens volume depletion and hypotension.\nإضافة مدر عروي تزوّد الهبوط.",
+        "D": "Giving it in the morning with water alone does not prevent volume-depletion hypotension.\nمش بيمنع هبوط أول جرعة."
       },
-      "trap_ar": "volume depletion + RAAS blocker = first-dose hypotension.",
+      "trap_ar": "إيقاف الـ ARB بالكامل بدل تقليل المدر أو البداية بجرعة صغيرة.",
       "source": "ARB monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Patients recently started on a diuretic are volume-depleted with activated RAAS, so the first dose of an ARB (or ACEi) can trigger marked hypotension. Hold the diuretic for a few days beforehand (if clinically feasible) or start with a low ARB dose (often at bedtime).",
+      "rule_en": "Prevent ACEi/ARB first-dose hypotension: (1) Temporarily hold/reduce diuretic if safe. (2) Start at the lowest dose. (3) Consider taking the first dose at bedtime while monitoring dizziness.",
+      "rule_ar": "منع هبوط أول جرعة مع ACEi/ARB: (1) قلل أو وقف المدر كام يوم لو آمن. (2) ابدأ بأقل جرعة. (3) ممكن أول جرعة قبل النوم.",
+      "trap_en": "Stopping the needed ARB permanently or doubling the first dose."
     },
     {
       "id": "RQ-CVS-318",
@@ -4697,17 +4929,21 @@
         "E": "Double the furosemide dose"
       },
       "ans": "A",
-      "why_ar": "البوتاسيوم 3.0 منخفض، وده بيزوّد خطر سمية الـ digoxin (اضطرابات نظم). لازم تواصل مع الطبيب لتعويض البوتاسيوم (أو إضافة MRA/ACEi) والتأكد من مستوى الـ digoxin. ألم العضلات ممكن من نقص البوتاسيوم.",
+      "why_ar": "البوتاسيوم 3.0 منخفض، وده بيزود خطر سمية digoxin واضطرابات النظم القاتلة وكمان بيفسر تقلصات السمانة. لازم تتواصل مع الطبيب فورًا لتعويض البوتاسيوم ومراجعة مستوى digoxin.",
       "wrong": {
-        "B": "الصرف من غير تدخل بيتجاهل خطر حقيقي.",
-        "C": "الأكل لوحده مش كفاية لتعويض بوتاسيوم 3.0 مع digoxin.",
-        "D": "التأجيل شهر خطر لأن السمية ممكن تحصل بسرعة.",
-        "E": "زيادة الـ furosemide هتقلل البوتاسيوم أكتر."
+        "B": "Refilling without intervening leaves her at serious arrhythmia risk.\nالصرف بدون تدخل خطر جدًا.",
+        "C": "Bananas alone are insufficient to rapidly/reliably correct K 3.0 mmol/L on digoxin.\nالموز لوحده غير كافٍ لعلاج بوتاسيوم 3.0.",
+        "D": "Waiting a month risks acute fatal arrhythmia.\nالانتظار شهر خطر شديد.",
+        "E": "Doubling furosemide lowers potassium even further and worsens toxicity.\nمضاعفة furosemide بتوطي البوتاسيوم أكتر."
       },
-      "trap_ar": "hypokalemia + digoxin = سمية؛ مش مجرد نصيحة أكل.",
+      "trap_ar": "الاكتفاء بنصيحة أكل الموز مع بوتاسيوم 3.0 ومريض بياخد digoxin — ده غير كافٍ وخطير.",
       "source": "Digoxin · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A potassium level of 3.0 mmol/L (hypokalemia) strongly increases myocardial sensitivity to digoxin toxicity and fatal arrhythmias, and likely contributes to calf cramps. Contact the physician promptly to discuss potassium replacement (and check digoxin level/renal function).",
+      "rule_en": "Digoxin plus loop diuretic safety check: keep potassium ≥ 4.0 mmol/L (and normal Mg²⁺) because hypokalemia precipitates lethal digoxin arrhythmias even at 'normal' digoxin levels.",
+      "rule_ar": "digoxin مع مدر بول: حافظ على البوتاسيوم 4.0 أو أعلى لأن نقص البوتاسيوم بيعمل سمية واضطراب نظم قاتل حتى لو مستوى digoxin طبيعي.",
+      "trap_en": "Advising 'just eat bananas' — dietary bananas alone cannot safely correct K 3.0 mmol/L in a digoxin user."
     },
     {
       "id": "RQ-CVS-320",
@@ -4721,17 +4957,21 @@
         "E": "Amiodarone raising digoxin levels (digoxin toxicity)"
       },
       "ans": "E",
-      "why_ar": "الـ amiodarone بيثبط الـ P-gp وبيرفع مستوى الـ digoxin تقريباً للضعف؛ قلل الـ digoxin 50% وراقب المستوى. أعراض السمية: غثيان، إسهال، ضعف، اضطراب رؤية (أصفر-أخضر)، اضطرابات نظم. والـ furosemide بيقلل K فيزوّد السمية.",
+      "why_ar": "دواء amiodarone بيثبط P-gp ويرفع مستوى digoxin تقريبًا للضعف، وده اللي سبب أعراض السمية (غثيان، إسهال، ضعف). وكمان furosemide لو قلّل البوتاسيوم هيزوّد السمية أكتر.",
       "wrong": {
-        "A": "الـ acetaminophen بجرعات عادية مش سبب للأعراض دي.",
-        "B": "الـ furosemide بيقلل البوتاسيوم، بس الأعراض دي أساساً من ارتفاع الـ digoxin.",
-        "C": "الـ enalapril مش بيرفع الـ digoxin بشكل مهم.",
-        "D": "الـ enalapril مالوش تداخل مهم مع الـ amiodarone يعمل الأعراض دي."
+        "A": "Acetaminophen does not cause this interaction/toxicity picture.\nملوش علاقة.",
+        "B": "Furosemide lowers potassium (sensitizing toxicity), but amiodarone raising digoxin is the primary culprit.\nالمسبب الأساسي هو رفع amiodarone لمستوى digoxin.",
+        "C": "Digoxin and enalapril do not produce this acute toxicity picture.\nمش السبب.",
+        "D": "Enalapril and amiodarone do not cause digoxin toxicity.\nمش السبب."
       },
-      "trap_ar": "amiodarone + digoxin = نص الجرعة؛ مع warfarin = قلل 30–50%.",
+      "trap_ar": "البحث عن تفاعل وهمي بين enalapril وamiodarone وتجاهل التفاعل المعروف مع digoxin.",
       "source": "Digoxin interactions · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Amiodarone inhibits P-glycoprotein and roughly doubles digoxin levels, causing classic digoxin toxicity (nausea, diarrhea, weakness — plus risk of arrhythmias/visual halos). Furosemide-induced hypokalemia further sensitizes the heart.",
+      "rule_en": "Classic exam scenario: stable digoxin patient starts amiodarone, then develops GI upset/weakness/arrhythmia means digoxin toxicity until proven otherwise. Cut digoxin dose by 50% when starting amiodarone!",
+      "rule_ar": "سيناريو امتحان كلاسيكي: مريض على digoxin بدأ amiodarone وبعدها جاله غثيان وضعف معناها تسمم digoxin. قلل الجرعة للنص من البداية.",
+      "trap_en": "Blaming a fictitious enalapril–amiodarone interaction instead of amiodarone–digoxin P-gp inhibition."
     },
     {
       "id": "RQ-CVS-331",
@@ -4745,17 +4985,21 @@
         "E": "Hyperkalemia"
       },
       "ans": "D",
-      "why_ar": "الاتنين MRAs بيسببوا hyperkalemia وتأثير على الكلى. الـ spironolactone non-selective → anti-androgen/progestogenic: gynecomastia، breast tenderness، menstrual irregularity. الـ eplerenone selective → أقل بكتير (لو gynecomastia: حول لـ eplerenone).",
+      "why_ar": "دواء spironolactone غير انتقائي وبيأثر على مستقبلات الأندروجين والبروجسترون، فالتثدي (gynecomastia) أشهر بكتير معاه عن eplerenone الانتقائي.",
       "wrong": {
-        "A": "تأثير الكلى ممكن مع الاتنين، وده مش الجواب الصحيح.",
-        "B": "هبوط الضغط ممكن مع الاتنين، وده مش الجواب الصحيح.",
-        "C": "نقص الصوديوم ممكن مع الاتنين ومش مميز.",
-        "E": "ارتفاع البوتاسيوم موجود مع الاتنين مش مميز للسبيرونولاكتون."
+        "A": "Renal function decline can happen with both MRAs.\nبيحصل مع الاتنين.",
+        "B": "Hypotension can happen with both MRAs.\nبيحصل مع الاتنين.",
+        "C": "Hyponatremia can occur with either agent.\nممكن مع الاتنين.",
+        "E": "Hyperkalemia is a shared class risk of both spironolactone and eplerenone.\nارتفاع البوتاسيوم خطر مشترك في الاتنين."
       },
-      "trap_ar": "اختيار hyperkalemia لأنها الأشهر.",
+      "trap_ar": "اختيار ارتفاع البوتاسيوم رغم إنه مشترك في الاتنين.",
       "source": "CCS HF 2017/2021 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Spironolactone is non-selective and binds androgen/progesterone receptors, making gynecomastia much more typical of spironolactone than selective eplerenone.",
+      "rule_en": "Both MRAs share hyperkalemia, hypotension, and renal decline risk. Only spironolactone commonly adds gynecomastia/breast pain/menstrual changes.",
+      "rule_ar": "الـ MRAs الاتنين بيشتركوا في ارتفاع البوتاسيوم وتأثير الكلى والضغط، لكن التثدي مميز لـ spironolactone.",
+      "trap_en": "Picking hyperkalemia — both spironolactone and eplerenone carry hyperkalemia risk."
     },
     {
       "id": "RQ-CVS-332",
@@ -4769,17 +5013,21 @@
         "E": "Hydrochlorothiazide alone"
       },
       "ans": "B",
-      "why_ar": "لما CrCl أقل من 30 الثيازايد لوحده مش فعال → نستخدم loop diuretic زي furosemide (ممكن جرعة أعلى). الـ K-sparing (spironolactone/amiloride) خطر hyperkalemia في الفشل الكلوي.",
+      "why_ar": "لما تصفية الكلى CrCl تنزل تحت 30 (هنا 25)، الثيازيد لوحده بيفقد فاعليته. عشان كده بنستخدم مدر عروي زي furosemide، ونتجنّب مدرات البوتاسيوم عشان خطر ارتفاعه.",
       "wrong": {
-        "A": "Spironolactone في CrCl منخفض جدًا بيعمل hyperkalemia خطيرة، ومش مدر قوي للوذمة.",
-        "C": "Amiloride موفر للبوتاسيوم وخطر hyperkalemia في الفشل الكلوي.",
-        "D": "Acetazolamide مدر ضعيف ومش مستخدم لوذمة الفشل القلبي.",
-        "E": "HCTZ لوحده مش فعال لما CrCl أقل من 30 mL/min."
+        "A": "Spironolactone is avoided when eGFR/CrCl < 30 due to severe hyperkalemia risk.\nخطر ارتفاع بوتاسيوم شديد مع CrCl أقل من 30.",
+        "C": "Amiloride is potassium-sparing and risks severe hyperkalemia at CrCl 25.\nخطر بوتاسيوم عالي جدًا.",
+        "D": "Acetazolamide is not standard standalone edema therapy in CKD/HF.\nمش علاج قياسي للتورم هنا.",
+        "E": "Hydrochlorothiazide alone loses effectiveness when CrCl < 30 mL/min.\nHCTZ لوحده بيفقد فاعليته تحت CrCl 30."
       },
-      "trap_ar": "اختيار spironolactone لأنه \"مفيد في HF\" ونسيان الـ CrCl والبوتاسيوم.",
+      "trap_ar": "اختيار HCTZ لوحده (مش شغال) أو spironolactone (خطر بوتاسيوم) مع CrCl 25.",
       "source": "CCS HF guidelines; CPS · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When CrCl falls below 30 mL/min (here 25 mL/min), thiazides alone lose diuretic efficacy. Use a loop diuretic (furosemide) to relieve edema safely, and avoid potassium-sparing agents due to hyperkalemia risk.",
+      "rule_en": "Diuretic choice by CrCl: (1) If CrCl ≥ 30 mL/min, thiazide/thiazide-like works well. (2) If CrCl < 30 mL/min, switch to a loop diuretic (furosemide; note chlorthalidone retains modest BP activity in CKD per CLICK, though loops drive edema relief).",
+      "rule_ar": "اختيار المدر حسب الكلى: لو CrCl أقل من 30 استخدم مدر عروي (furosemide) لعلاج التورم وتجنّب مدرات البوتاسيوم (spironolactone وamiloride).",
+      "trap_en": "Picking HCTZ alone or spironolactone in severe renal impairment (CrCl 25)."
     },
     {
       "id": "RQ-CVS-338",
@@ -4793,17 +5041,21 @@
         "E": "Take both together for 2 weeks, then stop ramipril"
       },
       "ans": "B",
-      "why_ar": "ARNI + ACEi مع بعض = خطر angioedema عالي (الاتنين بيرفعوا bradykinin). لازم 36 ساعة washout بعد آخر جرعة ACEi (وكمان عند الرجوع لـ ACEi). مع ARB مفيش washout.",
+      "why_ar": "أوقف ramipril واستنى 36 ساعة على الأقل قبل أول جرعة من sacubitril/valsartan عشان نمنع خطر angioedema الخطير.",
       "wrong": {
-        "A": "أسبوعين مش ضروري ويأخر علاج مفيد.",
-        "C": "ACEi مع ARNI ممنوع حتى بجرعة قليلة.",
-        "D": "نفس اليوم ممكن يبقى أقل من 36 ساعة → خطر angioedema.",
-        "E": "الجمع بين ACEi وARNI ممنوع (angioedema)."
+        "A": "Waiting 2 weeks leaves HF undertreated unnecessarily.\nأسبوعين تأخير بدون داعي.",
+        "C": "Never combine any dose of ACEi with sacubitril/valsartan.\nممنوع الجمع بأي جرعة.",
+        "D": "Starting the same morning carries severe angioedema risk.\nالبدء نفس اليوم خطر angioedema.",
+        "E": "Overlapping for 2 weeks is strictly contraindicated.\nممنوع التداخل أسبوعين."
       },
-      "trap_ar": "افتكار إن الـ washout مطلوب كمان مع ARB.",
+      "trap_ar": "البدء نفس الصباح أو انتظار أسبوعين بدون مبرر.",
       "source": "CCS HF guidelines; Entresto monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Stop ramipril and wait at least 36 hours before administering the first dose of sacubitril/valsartan to prevent bradykinin-mediated angioedema.",
+      "rule_en": "Golden ARNI rule: ACEi to ARNI = mandatory 36-hour washout. ARB to ARNI = no washout required.",
+      "rule_ar": "القاعدة الذهبية: التحويل من ACEi إلى ARNI لازم فاصل 36 ساعة، ومن ARB إلى ARNI مفيش فاصل.",
+      "trap_en": "Starting the same morning or waiting 2 weeks."
     },
     {
       "id": "RQ-CVS-004",
