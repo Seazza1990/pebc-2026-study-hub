@@ -2053,17 +2053,21 @@
         "E": "Suspect lithium toxicity: ask about new drugs/dehydration (NSAIDs, diuretics, ACEi/ARB) and check level"
       },
       "ans": "E",
-      "why_ar": "ARB/ACEi/NSAIDs/thiazides/جفاف → lithium يعلى. إسهال مع رعشة خشنة = toxicity.",
+      "why_ar": "دواء telmisartan (من عائلة ARB) بيقلل ضغط الترشيح في الكلى فبيخلي الكلى ترجع تمتص ليثيوم أكتر ويحصل تسمم. الإسهال الشديد مع الرعشة الخشنة (بعكس الرعشة الناعمة العادية) علامة كلاسيكية لتسمم الليثيوم — اسأل عن الأدوية الجديدة أو الجفاف واطلب قياس مستوى الليثيوم فوراً.",
       "wrong": {
-        "A": "الأعراض ممكن تكون تسمم lithium؛ زيادة الجرعة تزود التسمم.",
-        "B": "إسهال شديد مع ARB + lithium = اشتباه تسمم؛ الطمأنة تأخير خطير.",
-        "C": "للرعشة البسيطة بس.",
-        "D": "بيخبي المشكلة؛ الإسهال الشديد ممكن علامة سمية ليثيوم."
+        "A": "Increasing lithium during suspected toxicity could be fatal.\nرفع الليثيوم مع علامات تسمم ممكن يكون قاتل.",
+        "B": "Coarse tremor and severe diarrhea signal toxicity and must never be dismissed.\nالرعشة الخشنة والإسهال الشديد مش حاجة تطمن عليها.",
+        "C": "Propranolol helps mild fine tremor at therapeutic levels, not coarse toxic tremor.\nدواء propranolol للرعشة الناعمة مش التسمم.",
+        "D": "Loperamide masks diarrhea while life-threatening lithium toxicity progresses.\nدواء loperamide بيخبي الإسهال والتسمم بيزيد."
       },
-      "trap_ar": "تعالج الإسهال.",
+      "trap_ar": "فخ الامتحان: إنك تختار loperamide أو propranolol! دواء propranolol للرعشة الناعمة العادية مش للرعشة الخشنة بتاعة التسمم.",
       "source": "CANMAT; lithium monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Telmisartan (an ARB) reduces renal sodium and glomerular filtration pressure, causing the kidneys to reabsorb MORE lithium and precipitating toxicity. Severe diarrhea plus coarse tremor (contrast fine tremor at normal levels!) is a classic sign of lithium toxicity — ask about new drugs/dehydration and check a serum lithium level urgently.",
+      "rule_en": "(1) Major drug causes of LITHIUM TOXICITY (narrow therapeutic index): NSAIDs (prefer acetaminophen!), ACE inhibitors, ARBs (telmisartan), thiazide diuretics, metronidazole. (2) Non-drug causes: dehydration, vomiting, diarrhea, low-salt diet, fever. (3) Fine tremor = normal therapeutic effect; COARSE tremor, ataxia, dysarthria, confusion, severe vomiting/diarrhea = TOXICITY!",
+      "rule_ar": "(1) أهم الأدوية اللي بترفع الليثيوم وتعمل تسمم: مسكنات NSAIDs (البديل الأأمن باراسيتامول)، مثبطات ACE، حاصرات ARB، مدرات الثيازيد، وmetronidazole. (2) أسباب تانية: الجفاف، القيء، الإسهال، تقليل الملح. (3) الرعشة الناعمة طبيعية في الجرعة العادية؛ أما الرعشة الخشنة وعدم الاتزان واللخبطة والقيء الشديد فهي تسمم!",
+      "trap_en": "Exam trap: picking add loperamide or propranolol! Propranolol treats fine therapeutic tremor, whereas coarse tremor with diarrhea on an ARB demands an urgent lithium level."
     },
     {
       "id": "RQ-CNS-051",
@@ -2077,17 +2081,21 @@
         "E": "Fluids should be restricted"
       },
       "ans": "D",
-      "why_ar": "Na منخفض/جفاف → الكلى تحتفظ بـLi. caffeine بيقلل Li شوية.",
+      "why_ar": "الكلى بتتعامل مع الليثيوم زي الصوديوم بالظبط. عشان كده لو الأكل فيه ملح قليل أو حصل جفاف، الكلى بتحافظ على الصوديوم ومعاه بترجع تمتص الليثيوم أكتر فيعلى مستواه ويوصل للتسمم. الحل هو الحفاظ على كمية ملح وسوائل ثابتة يومياً.",
       "wrong": {
-        "A": "الملح والسوائل بيأثروا مباشرة على مستوى lithium.",
-        "B": "العكس.",
-        "C": "العكس.",
-        "E": "تقليل السوائل = جفاف = lithium يعلى (تسمم)."
+        "A": "Salt and fluid changes strongly alter renal lithium reabsorption.\nالملح والسوائل بيأثروا جداً على مستوى الليثيوم.",
+        "B": "High salt increases lithium excretion and LOWERS levels, rather than raising them.\nالملح العالي بينزل الليثيوم مش بيعليه.",
+        "C": "Caffeine modestly increases renal clearance and lowers lithium levels slightly.\nالكافيين ممكن يقلل الليثيوم شوية مش يعليه.",
+        "E": "Restricting fluids triggers dehydration and dangerous lithium toxicity.\nتقليل السوائل بيعمل جفاف وتسمم خطير بالليثيوم."
       },
-      "trap_ar": "العكس.",
+      "trap_ar": "فخ الامتحان: إنك تختار إن الملح العالي بيرفع الليثيوم (ده عكس الفسيولوجي تماماً!).",
       "source": "Lithium monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The kidney handles lithium very similarly to sodium. Therefore, a low-salt diet or dehydration signals the kidneys to reabsorb MORE sodium AND more lithium, raising lithium levels toward toxicity. Keep salt and fluid intake steady every day.",
+      "rule_en": "(1) Low salt / dehydration leads to HIGHER lithium levels (toxicity!). (2) Very high salt or high caffeine intake slightly lowers lithium levels (increased renal clearance). (3) Best patient counseling: keep daily salt, fluid, and caffeine intake CONSISTENT.",
+      "rule_ar": "(1) ملح قليل أو جفاف بيؤدي لارتفاع الليثيوم (تسمم!). (2) ملح زيادة أو كافيين كتير بينزل الليثيوم شوية. (3) النصيحة الصح: ثبّت كمية الملح والسوائل والكافيين يومياً.",
+      "trap_en": "Exam trap: picking high salt raises lithium (exact opposite!) or restricting fluids."
     },
     {
       "id": "RQ-CNS-061",
@@ -2101,17 +2109,21 @@
         "E": "Clozapine"
       },
       "ans": "E",
-      "why_ar": "clozapine بعد فشل 2.",
+      "why_ar": "دواء clozapine هو الخيار الذهبي الأول لعلاج الفصام المقاوم للعلاج (يعني بعد فشل تجربتين كافيتين من مضادين ذهان مختلفين بجرعة ومدة مناسبة).",
       "wrong": {
-        "A": "مش علاج فصام.",
-        "B": "clozapine أفضل.",
-        "C": "بيحل الالتزام مش المقاومة.",
-        "D": "مش علاج فصام."
+        "A": "Lithium is a mood stabilizer, not the gold-standard choice for treatment-resistant schizophrenia.\nالليثيوم مثبت مزاج مش خيار أول للفصام المقاوم.",
+        "B": "A third non-clozapine antipsychotic offers much lower response than clozapine.\nمضاد ذهان تالت عادي فعاليته أضعف بكتير من clozapine.",
+        "C": "Haloperidol LAI addresses adherence, not true treatment resistance.\nالحقن طويلة المفعول لحل عدم الالتزام مش المقاومة الحقيقية.",
+        "D": "Benzodiazepines do not treat refractory psychosis.\nالبنزوديازيبينات مش بتعالج الفصام المقاوم."
       },
-      "trap_ar": "LAI (للالتزام مش المقاومة).",
+      "trap_ar": "فخ الامتحان: إنك تختار أي مضاد ذهان تالت؛ الإرشادات بتشترط clozapine بعد فشل اتنين.",
       "source": "CPA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clozapine is the gold-standard drug of choice for treatment-resistant schizophrenia (defined as failure of at least TWO adequate trials of different antipsychotics at therapeutic doses and durations).",
+      "rule_en": "(1) Clozapine indication: treatment-resistant schizophrenia (failed 2 adequate trials) — also lowers suicide risk in schizophrenia. (2) Mandatory safety monitoring: CBC/ANC registry (agranulocytosis), myocarditis (especially first 4 weeks), severe constipation/ileus, seizures (dose-related), metabolic syndrome, orthostasis, and hypersalivation! (3) Note: smoking induces CYP1A2 (stopping smoking sharply spikes clozapine levels!).",
+      "rule_ar": "(1) داعي clozapine: فصام مقاوم بعد فشل تجربتين كافيتين، وكمان بيقلل خطر الانتحار في الفصام. (2) متابعة الأمان الإجبارية: صورة دم CBC (نقص كرات بيضاء)، التهاب عضلة القلب، إمساك شديد، تشنجات، سمنة وسكر، هبوط ضغط، وزيادة لعاب! (3) التوقف عن التدخين بيرفع مستوى clozapine جداً (CYP1A2).",
+      "trap_en": "Exam trap: picking a third antipsychotic of any kind — guidelines specifically require clozapine after TWO failed trials."
     },
     {
       "id": "RQ-CNS-075",
@@ -2125,17 +2137,21 @@
         "E": "Add bupropion"
       },
       "ans": "C",
-      "why_ar": "switch لـmania → وقف الـAD + mood stabilizer.",
+      "why_ar": "ظهور هوس (mania) أثناء أخذ مضاد اكتئاب بيدل على تحول لاضطراب ثنائي القطب. لازم فوراً نوقف (أو نسحب سريعاً) مضاد الاكتئاب ونبدأ مثبت مزاج أو مضاد ذهان حديث (زي الليثيوم أو quetiapine).",
       "wrong": {
-        "A": "لازم نوقف المضاد للاكتئاب ونبدأ مثبت مزاج.",
-        "B": "المضاد هو اللي قلب الهوس؛ الزيادة تسوء الحالة.",
-        "D": "يزود الهوس أكتر.",
-        "E": "برضه antidepressant وممكن يقلب الهوس."
+        "A": "Observing only leaves acute mania and antidepressant provocation untreated.\nالملاحظة فقط بتسيب الهوس يزيد.",
+        "B": "Increasing the antidepressant severely escalates mania.\nزيادة مضاد الاكتئاب بتزود الهوس جداً.",
+        "D": "Adding a second antidepressant worsens mania.\nإضافة مضاد اكتئاب تاني بيسوّئ الهوس.",
+        "E": "Bupropion can also destabilize mood and is not antimanic treatment.\nدواء bupropion مش علاج للهوس."
       },
-      "trap_ar": "تكمل.",
+      "trap_ar": "فخ الامتحان: إنك تختار زيادة مضاد الاكتئاب أو إضافة دواء اكتئاب تاني؛ ده بيسوّئ الهوس جداً!",
       "source": "CANMAT/ISBD",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Developing mania while taking an antidepressant indicates a bipolar switch. Immediately stop (or rapidly taper) the antidepressant and start a mood stabilizer or second-generation antipsychotic (such as lithium, valproate, quetiapine, or olanzapine).",
+      "rule_en": "(1) Antidepressant-induced mania (bipolar I diagnosis): STOP the antidepressant (do not use antidepressant monotherapy in bipolar disorder!) and initiate an antimanic mood stabilizer (lithium, valproate/divalproex) or SGA (quetiapine, risperidone, olanzapine, aripiprazole).",
+      "rule_ar": "(1) ظهور هوس مع مضاد اكتئاب: أوقف مضاد الاكتئاب فوراً (ممنوع مضاد اكتئاب لوحده في ثنائي القطب!) وابدأ مثبت مزاج (ليثيوم أو فالبرويك) أو مضاد ذهان حديث (quetiapine أو olanzapine أو risperidone).",
+      "trap_en": "Exam trap: picking increase antidepressant, add another antidepressant, or add bupropion (even bupropion can worsen mania!)."
     },
     {
       "id": "RQ-CNS-095",
@@ -2149,17 +2165,21 @@
         "E": "1 hour post-dose"
       },
       "ans": "D",
-      "why_ar": "المستوى بيتقاس 12 ساعة بعد الجرعة (المراجع اتعملت كده).",
+      "why_ar": "النطاقات العلاجية القياسية لليثيوم متعايرة كلها على سحب عينة الدم بعد 12 ساعة بالظبط من آخر جرعة. عشان كده لو المريض بياخد الجرعة مرة واحدة الساعة 8 الصبح، العينة تتسحب الساعة 8 بالليل تقريباً (بعد 12 ساعة).",
       "wrong": {
-        "A": "لازم 12 ساعة بعد الجرعة.",
-        "B": "أقل من المعياري.",
-        "C": "قريب من peak.",
-        "E": "peak؛ القياس بعد 12 ساعة."
+        "A": "Random sampling ignores distribution phase and gives misleading results.\nالسحب في أي وقت بيدي قراءة مضللة.",
+        "B": "A 24-hour trough yields falsely low values relative to standard 12-hour reference ranges.\nالسحب بعد 24 ساعة بيدي قراءة أقل بكتير من المراجع المتعايرة على 12 ساعة.",
+        "C": "4 hours post-dose falls during absorption/distribution and is falsely elevated.\nبعد 4 ساعات القراءة عالية غلط.",
+        "E": "1 hour post-dose measures an unstandardized peak.\nبعد ساعة واحدة قراءة قمة غير صالحة."
       },
-      "trap_ar": "trough قبل الجرعة (ده لو BID).",
+      "trap_ar": "فخ الامتحان: إنك تختار قبل الجرعة الجاية بـ 24 ساعة! قاعدة الليثيوم الخاصة هي 12 ساعة بالظبط بعد الجرعة.",
       "source": "Lithium monitoring",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Reference therapeutic ranges for lithium (typically 0.6 to 1.2 mmol/L acute; 0.6 to 0.8 or 0.8 to 1.0 mmol/L maintenance) are standardized around a 12-hour post-dose serum trough level. For a once-daily 08:00 dose, draw the level at about 20:00 (12 hours post-dose).",
+      "rule_en": "(1) Lithium TDM timing rule: ALWAYS draw 12 hours post-dose (standardized reference timing, even for once-daily dosing!) at steady state (5 to 7 days after starting or changing dose). (2) Do NOT draw a 24-hour trough or a 1 to 4 hour peak!",
+      "rule_ar": "(1) قاعدة سحب تحليل الليثيوم: دايماً بعد 12 ساعة من الجرعة (حتى لو مرة واحدة يومياً!) وبعد 5 إلى 7 أيام من البداية أو التعديل. (2) مش بنسحبه بعد 24 ساعة ولا بعد ساعة لـ 4 ساعات.",
+      "trap_en": "Exam trap: picking right before the 08:00 dose (24-hour trough)! Even though 'just before next dose' works for many drugs, lithium references are strictly anchored to 12 hours post-dose."
     },
     {
       "id": "RQ-CNS-097",
@@ -2173,17 +2193,21 @@
         "E": "Dyspnea"
       },
       "ans": "E",
-      "why_ar": "neurologic: ataxia، dysarthria، nystagmus، hyperreflexia، confusion، seizures.",
+      "why_ar": "مستوى ليثيوم 3.3 مليمول/لتر ده تسمم شديد وخطير جداً على الحياة (أعراضه الأساسية عصبية وهضمية وكلوية). ثقل الكلام، الرعشة الخشنة مع اللخبطة، زيادة الانعكاسات، ورأرأة العين كلها علامات عصبية كلاسيكية، أما ضيق التنفس (dyspnea) فمش علامة نموذجية.",
       "wrong": {
-        "A": "من علامات سمية الليثيوم العصبية المعروفة، فمش هو الاستثناء.",
-        "B": "من علامات سمية الليثيوم العصبية المعروفة، فمش هو الاستثناء.",
-        "C": "من علامات سمية الليثيوم العصبية المعروفة، فمش هو الاستثناء.",
-        "D": "من علامات سمية الليثيوم العصبية المعروفة، فمش هو الاستثناء."
+        "A": "Dysarthria (slurred speech) is a classic neurologic sign of severe lithium toxicity.\nثقل الكلام علامة عصبية كلاسيكية لتسمم الليثيوم.",
+        "B": "Coarse tremor and confusion are hallmark features of lithium toxicity.\nالرعشة الخشنة واللخبطة علامة أساسية للتسمم.",
+        "C": "Hyperreflexia is a classic neurologic sign of severe lithium toxicity.\nزيادة الانعكاسات علامة كلاسيكية للتسمم.",
+        "D": "Nystagmus is a classic cerebellar/neurologic sign of lithium toxicity.\nرأرأة العين علامة عصبية للتسمم."
       },
-      "trap_ar": "EXCEPT.",
+      "trap_ar": "فخ الامتحان: ركز في كلمة NOT؛ الأربع اختيارات التانية كلها علامات عصبية كلاسيكية لتسمم الليثيوم.",
       "source": "Lithium",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A lithium level of 3.3 mmol/L represents severe, life-threatening lithium toxicity (typically neurological, renal, and GI). Dysarthria, coarse tremor/confusion, hyperreflexia, and nystagmus are classic neurologic toxicity signs, whereas dyspnea is NOT a typical primary sign.",
+      "rule_en": "(1) Mild-to-moderate lithium toxicity (1.5 to 2.0 mmol/L): GI upset, vomiting/diarrhea, fine progressing to coarse tremor, mild confusion/ataxia. (2) Severe toxicity (above 2.0 to 2.5 mmol/L): dysarthria, nystagmus, hyperreflexia, seizures, coma, arrhythmias, renal failure (above 2.5 to 3.0 often requires hemodialysis!).",
+      "rule_ar": "(1) تسمم خفيف لمتوسط (1.5 إلى 2.0): قيء وإسهال، رعشة خشنة، عدم اتزان ولخبطة. (2) تسمم شديد (فوق 2.0 إلى 2.5): ثقل لسان، رأرأة عين، زيادة انعكاسات، تشنجات، غيبوبة، وفشل كلوي (فوق 2.5 إلى 3.0 غالباً غسيل كلوي!).",
+      "trap_en": "Exam trap: note the word NOT — all four neurologic choices are classic severe lithium toxicity features."
     },
     {
       "id": "RQ-CNS-098",
@@ -2197,17 +2221,21 @@
         "E": "Fluoxetine dose exceeds the 80 mg/day maximum, with serotonergic/NMS interaction risk"
       },
       "ans": "E",
-      "why_ar": "fluoxetine max 80. وفيه serotonin + lithium + metoclopramide (EPS/NMS).",
+      "why_ar": "جرعة fluoxetine البالغة 120 مج يومياً بتتجاوز الحد الأقصى المسموح بيه من Health Canada وهو 80 مج يومياً، وده بيعمل خطر سمية شديد خصوصاً متلازمة السيروتونين وEPS/NMS مع وجود الليثيوم وtrazodone وmetoclopramide.",
       "wrong": {
-        "A": "يزود السمّية ومالوش داعي.",
-        "B": "مش المشكلة؛ المشكلة fluoxetine فوق الحد الأقصى.",
-        "C": "مش المشكلة؛ وبيزود EPS.",
-        "D": "fluoxetine 120 mg فوق الـ max 80 مع خطر serotonin syndrome."
+        "A": "Doubling lithium without levels or indication would cause dangerous lithium toxicity.\nمضاعفة الليثيوم خطر تسمم.",
+        "B": "Trazodone is not the primary overdose problem here; fluoxetine 120 mg/day is.\nالمشكلة الأساسية هي جرعة fluoxetine فوق الحد الأقصى.",
+        "C": "Metoclopramide is not underdosed here and adds EPS/serotonin concerns.\nالـ metoclopramide مش قليل الجرعة.",
+        "D": "120 mg/day fluoxetine clearly exceeds the 80 mg/day maximum and creates serious interaction risk.\nفيه مشكلة كبيرة جداً لأن الجرعة أعلى من الحد الأقصى."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "فخ الامتحان: دايماً راجع الجرعة القصوى لكل دواء في الروشتة (fluoxetine حد أقصى 80 مج/يوم).",
       "source": "Fluoxetine monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Fluoxetine 120 mg/day exceeds the Health Canada maximum daily dose of 80 mg/day, creating major toxicity risk — especially severe serotonin syndrome and EPS/NMS risks when combined with lithium, trazodone, and metoclopramide.",
+      "rule_en": "(1) Key SSRI maximum daily adult doses (Canada): fluoxetine 80 mg/day; sertraline 200 mg/day; paroxetine 50 to 60 mg/day; citalopram 40 mg/day (20 mg over age 60); escitalopram 20 mg/day (10 mg over age 65). (2) Spot dose ceiling violations AND additive serotonergic/EPS stacking (lithium + fluoxetine + trazodone + metoclopramide).",
+      "rule_ar": "(1) الحدود القصوى للبالغين في كندا: fluoxetine 80 مج/يوم؛ sertraline 200 مج/يوم؛ citalopram 40 مج (20 فوق 60 سنة)؛ escitalopram 20 مج (10 فوق 65 سنة). (2) انتبه كمان لتراكم الأدوية السيروتونينية وخطر EPS مع metoclopramide.",
+      "trap_en": "Exam trap: picking no problem or lithium should be doubled — always verify maximum daily doses on profile reviews!"
     },
     {
       "id": "RQ-CNS-132",
@@ -2221,17 +2249,21 @@
         "E": "Ibuprofen levels increase"
       },
       "ans": "B",
-      "why_ar": "NSAIDs بيقللوا إخراج Li.",
+      "why_ar": "مسكنات NSAIDs (زي ibuprofen) بتمنع البروستاجلاندين في الكلى، فبتقلل خروج الليثيوم وترفع مستواه في الدم نحو التسمم. البديل الأأمن للألم البسيط أو السخونية هو الباراسيتامول (acetaminophen).",
       "wrong": {
-        "A": "العكس.",
-        "C": "المشكلة الليثيوم.",
-        "D": "فيه.",
-        "E": "العكس."
+        "A": "NSAIDs increase renal lithium reabsorption, raising levels rather than lowering them.\nالـ NSAIDs بترفع الليثيوم مش بتنزل مستواه.",
+        "C": "Hyperkalemia only misses the signature dangerous rise in lithium levels.\nنسيان رفع مستوى الليثيوم خطأ كبير.",
+        "D": "Ibuprofen plus lithium is a classic clinically significant interaction.\nده تفاعل مهم جداً ومشهور.",
+        "E": "Lithium does not classically increase ibuprofen levels; ibuprofen raises lithium.\nالعكس هو الصح: ibuprofen هو اللي بيرفع الليثيوم."
       },
-      "trap_ar": "ASA/sulindac أقل تأثير.",
+      "trap_ar": "فخ الامتحان: الاستهانة بدواء ibuprofen لأنه بدون روشتة؛ ده من أخطر التفاعلات اليومية مع الليثيوم!",
       "source": "Lithium",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "NSAIDs (like ibuprofen) inhibit renal prostaglandins, reducing renal perfusion and lithium excretion, which causes lithium levels to RISE toward toxicity. Prefer acetaminophen for mild pain/fever instead.",
+      "rule_en": "(1) Lithium + NSAIDs (ibuprofen, naproxen, diclofenac, celecoxib): avoid OTC NSAIDs; use acetaminophen instead (or monitor lithium closely if NSAID is unavoidable under MD care). (2) Remember the same triad: ACEi/ARB, NSAIDs, and thiazides all raise lithium!",
+      "rule_ar": "(1) الليثيوم مع NSAIDs (زي ibuprofen أو naproxen أو celecoxib): تجنبها بدون وصفة واستخدم الباراسيتامول بدلاً منها. (2) افتكر الثلاثي اللي بيرفع الليثيوم: ACEi/ARB، NSAIDs، والثيازيد.",
+      "trap_en": "Exam trap: picking lithium levels decrease or no effect (ibuprofen is OTC, yet one of the most dangerous everyday lithium interactions!)."
     },
     {
       "id": "RQ-CNS-234",
@@ -2245,17 +2277,21 @@
         "E": "Keep salt and fluid intake consistent, avoid dehydration (heat, vomiting, diarrhea) and NSAIDs/ACEI without advice"
       },
       "ans": "E",
-      "why_ar": "نقص الصوديوم أو الجفاف = lithium toxicity.",
+      "why_ar": "لأن نقص الصوديوم أو الجفاف بيخلي الكلى تحبس الليثيوم وترفع مستواه، أهم نصيحة عند بداية الليثيوم هي تثبيت كمية الملح والسوائل يومياً، وتجنب الجفاف (الحر، القيء، الإسهال)، وتجنب مسكنات NSAIDs أو مثبطات ACE بدون استشارة.",
       "wrong": {
-        "A": "تقليل الملح يرفع lithium.",
-        "B": "تغيير كبير مفاجئ بس اللي مهم.",
-        "C": "مالوش علاقة بـ lithium.",
-        "D": "الجفاف بيرفع مستوى الليثيوم."
+        "A": "Avoiding salt causes the kidneys to retain lithium and triggers toxicity.\nمنع الملح بيعمل تسمم بالليثيوم.",
+        "B": "Keep caffeine intake steady rather than abruptly changing it (abruptly stopping can raise lithium modestly).\nالأفضل تثبيت الكافيين مش تغييره فجأة.",
+        "C": "Grapefruit is not the key lithium counseling point (lithium is renally cleared, not CYP3A4).\nالجريب فروت مش قضية الليثيوم.",
+        "D": "Restricting water causes dehydration and severe lithium toxicity.\nتقليل المياه بيعمل جفاف وتسمم."
       },
-      "trap_ar": "avoid salt.",
+      "trap_ar": "فخ الامتحان: إنك تختار منع الملح تماماً أو تقليل المياه — الاتنين بيعملوا تسمم حاد بالليثيوم!",
       "source": "CANMAT bipolar · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because low sodium or fluid depletion makes the kidneys retain lithium, the cornerstone counseling for lithium is to keep salt and fluid intake consistent, stay hydrated during heat/vomiting/diarrhea, and avoid OTC NSAIDs or unmonitored ACEi/ARB/diuretic additions.",
+      "rule_en": "(1) Lithium starter counseling: consistent salt and fluid intake; seek care early if vomiting/diarrhea/heavy sweating; avoid OTC NSAIDs (use acetaminophen); report coarse tremor, severe GI upset, confusion, or slurred speech immediately; avoid pregnancy/use contraception (Ebstein anomaly risk!).",
+      "rule_ar": "(1) نصائح بداية الليثيوم: ثبّت الملح والمياه يومياً، راجع الطبيب لو في قيء/إسهال/عرق شديد، ابعد عن NSAIDs بدون استشارة، بلّغ فوراً عن الرعشة الخشنة أو اللخبطة أو ثقل اللسان، واستخدم وسيلة منع حمل مناسبة.",
+      "trap_en": "Exam trap: picking avoid salt completely or drink as little water as possible — both trigger acute lithium toxicity!"
     },
     {
       "id": "RQ-CNS-255",
@@ -2269,17 +2305,21 @@
         "E": "Antidepressant alone"
       },
       "ans": "B",
-      "why_ar": "CANMAT: AD + AP أو ECT.",
+      "why_ar": "حسب إرشادات CANMAT الكندية، الاكتئاب الشديد المصحوب بأعراض ذهانية محتاج الاتنين معاً: مضاد اكتئاب مع مضاد ذهان (زي quetiapine أو olanzapine أو risperidone) — أو جلسات الكهرباء (ECT) في الحالات الشديدة.",
       "wrong": {
-        "A": "مش علاج للذهان مع الاكتئاب.",
-        "C": "مش علاج للذهان ولا الاكتئاب.",
-        "D": "للـ treatment-resistant schizophrenia.",
-        "E": "مش كفاية؛ لازم antipsychotic أو ECT."
+        "A": "Lithium alone is not first-line for psychotic unipolar depression.\nالليثيوم لوحده مش خط أول هنا.",
+        "C": "Benzodiazepines treat acute agitation only, not psychotic depression.\nالبنزوديازيبينات مش علاج للمرض.",
+        "D": "Clozapine is reserved for treatment-resistant schizophrenia, not first-line psychotic MDD.\nدواء clozapine مش خط أول هنا.",
+        "E": "Antidepressant monotherapy has much lower remission rates than AD plus antipsychotic.\nمضاد الاكتئاب لوحده أضعف بكتير من الجمع مع مضاد ذهان."
       },
-      "trap_ar": "clozapine.",
+      "trap_ar": "فخ الامتحان: إنك تختار مضاد اكتئاب لوحده (بيسيب الذهان!) أو clozapine كخط أول.",
       "source": "CANMAT 2023 · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under CANMAT guidelines, major depressive disorder WITH psychotic features requires BOTH an antidepressant PLUS an antipsychotic (for example, quetiapine, olanzapine, or risperidone) — OR electroconvulsive therapy (ECT) in severe/urgent cases. Monotherapy with either class is substantially less effective.",
+      "rule_en": "(1) Psychotic MDD treatment: antidepressant + antipsychotic OR ECT. (2) Antidepressant alone or lithium alone is inadequate. (3) Clozapine is NOT first-line.",
+      "rule_ar": "(1) علاج الاكتئاب الذهاني: مضاد اكتئاب مع مضاد ذهان، أو ECT. (2) مضاد الاكتئاب لوحده غير كافٍ. (3) دواء clozapine مش خط أول.",
+      "trap_en": "Exam trap: picking antidepressant alone (misses the psychosis!) or clozapine first-line."
     },
     {
       "id": "RQ-CNS-311",
@@ -2293,17 +2333,21 @@
         "E": "In acute mania, lithium usually reduces symptoms within 2 days"
       },
       "ans": "E",
-      "why_ar": "الليثيوم بيبدأ مفعوله في الهوس بعد 1–2 أسبوع (عشان كده بنضيف antipsychotic أو benzodiazepine في الأول). قبل البدء: كلى، غدة درقية، كالسيوم، ECG لو كبير، واختبار حمل.",
+      "why_ar": "كل المعلومات المذكورة عن الليثيوم صح ماعدا الاختيار E: في الهوس الحاد، الليثيوم مش بيقلل الأعراض خلال يومين — هو بياخد حوالي أسبوع إلى أسبوعين عشان يشتغل، وعشان كده بنضيف معاه مضاد ذهان أو بنزوديازيبين في الأول للسيطرة السريعة.",
       "wrong": {
-        "A": "مش ده: العبارة صح؛ الليثيوم بيطلع من الكلى وبيأذيها فلازم creatinine/eGFR قبل البدء.",
-        "B": "مش ده: العبارة صح؛ الليثيوم بيعمل hypothyroidism فلازم TSH قبل وأثناء العلاج.",
-        "C": "مش ده: العبارة صح؛ الليثيوم ممكن يعمل تشوهات قلب (Ebstein) فبنعمل اختبار حمل.",
-        "D": "مش ده: العبارة صح؛ أي تغيير في الملح أو السوائل أو الأدوية دي بيغيّر المستوى."
+        "A": "Checking kidney function before starting lithium is required (true statement).\nفحص الكلى قبل البدء صحيح وضروري.",
+        "B": "Baseline TSH is required because lithium causes hypothyroidism (true statement).\nفحص TSH قبل البدء صحيح.",
+        "C": "A pregnancy test is recommended due to Ebstein anomaly teratogenicity risk (true statement).\nاختبار الحمل صحيح بسبب خطر تشوه القلب.",
+        "D": "Consistent salt/fluid intake and NSAID/ACEi/thiazide precautions are core safety rules (true statement).\nتثبيت الملح والسوائل وتحذيرات NSAIDs/ACEi صحيحة."
       },
-      "trap_ar": "افتكار إن الليثيوم سريع زي الـ antipsychotics.",
+      "trap_ar": "فخ الامتحان: ركز في كلمة EXCEPT؛ يومين مدة قصيرة جداً على مفعول الليثيوم.",
       "source": "CANMAT/ISBD 2018 bipolar guideline · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "All the listed safety/baseline facts about lithium are TRUE EXCEPT option E: in acute mania, lithium does NOT usually work within 2 days — it takes roughly 1 to 2 weeks to achieve full antimanic response (which is why an antipsychotic or benzodiazepine is often added initially for acute control).",
+      "rule_en": "(1) Lithium baseline workup: renal function (Cr/eGFR), thyroid (TSH), calcium, ECG (if age over 40 or cardiac risk), weight, pregnancy test in childbearing potential. (2) Acute mania onset: lithium takes 7 to 14 days (add antipsychotic/short-term benzo early for agitation/mania!).",
+      "rule_ar": "(1) فحوصات قبل الليثيوم: الكلى، الغدة الدرقية (TSH)، الكالسيوم، تخطيط قلب (فوق 40 أو مخاطر قلبية)، الوزن، واختبار حمل. (2) بداية المفعول في الهوس: أسبوع إلى أسبوعين (بنضيف مضاد ذهان في الأول!).",
+      "trap_en": "Exam trap: note the word EXCEPT — check onset time (2 days is way too fast for lithium!)."
     },
     {
       "id": "RQ-CNS-351",
@@ -2317,17 +2361,21 @@
         "E": "Arthralgia"
       },
       "ans": "A",
-      "why_ar": "الليثيوم: رعشة إيد ناعمة، عطش وكثرة تبول، زيادة وزن، غثيان، hypothyroidism. الرعشة الخشنة علامة تسمم.",
+      "why_ar": "رعشة اليد الناعمة (fine hand tremor) من أشهر الأعراض الجانبية الطبيعية لليثيوم في المستوى العلاجي (مع كثرة التبول والعطش والغثيان البسيط وزيادة الوزن وخمول الغدة الدرقية). خد بالك إن الرعشة الخشنة معناها تسمم!",
       "wrong": {
-        "B": "غلط: الليثيوم بيزوّد الوزن مش بيقلّله.",
-        "C": "غلط: الليثيوم ممكن يعمل تساقط شعر، مش تغميق لونه.",
-        "D": "غلط: hirsutism مش من أعراض الليثيوم (بيتشاف أكتر مع valproate عند الستات).",
-        "E": "غلط: ألم المفاصل مش عرض معروف لليثيوم."
+        "B": "Lithium commonly causes weight gain, not weight loss.\nالليثيوم بيزود الوزن مش بينزله.",
+        "C": "Hair darkening is not a classic lithium adverse effect.\nمش عرض لليثيوم.",
+        "D": "Hirsutism is classic for phenytoin, minoxidil, or cyclosporine, not lithium.\nكثرة الشعر مش من أعراض الليثيوم.",
+        "E": "Arthralgia is not a signature common adverse effect of lithium.\nآلام المفاصل مش من الأعراض الأساسية لليثيوم."
       },
-      "trap_ar": "الخلط بين الرعشة الناعمة (عرض جانبي) والخشنة (تسمم).",
+      "trap_ar": "فخ الامتحان: إنك تختار نزول وزن (الليثيوم بيزود الوزن!) أو كثرة الشعر (ده phenytoin!).",
       "source": "Lithium monograph · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A mild, fine hand tremor is one of the most common therapeutic adverse effects of lithium (along with polyuria/polydipsia, mild nausea, weight gain, acne, and hypothyroidism). Note that COARSE tremor indicates toxicity.",
+      "rule_en": "(1) Common therapeutic lithium effects: FINE tremor (treatable with low-dose propranolol if bothersome), polyuria/polydipsia (nephrogenic DI), weight gain, nausea, hypothyroidism, mild leukocytosis, acne/psoriasis flare. (2) Distinguish COARSE tremor = toxicity (check level!).",
+      "rule_ar": "(1) أعراض الليثيوم العادية الشائعة: رعشة ناعمة (ممكن تتحسن بجرعة صغيرة من propranolol)، كثرة تبول وعطش، زيادة وزن، غثيان، خمول غدة درقية، حب شباب. (2) فرق عن الرعشة الخشنة (تسمم!).",
+      "trap_en": "Exam trap: picking weight loss (lithium causes weight GAIN, not loss!) or hirsutism (that is phenytoin/minoxidil/cyclosporine!)."
     },
     {
       "id": "RQ-CNS-373",
@@ -2341,17 +2389,21 @@
         "E": "Take ibuprofen for headaches"
       },
       "ans": "C",
-      "why_ar": "الصوديوم والمية بيأثروا على الليثيوم: الجفاف أو قلة الملح → الليثيوم يعلى ويعمل سمية. نشرب 2–3 لتر ومانغيرش الملح فجأة. NSAIDs وACEI والـ thiazides بيرفعوه.",
+      "why_ar": "الحفاظ على كمية كافية وثابتة من السوائل والملح يومياً بيمنع الكلى من حبس الليثيوم وبالتالي بيمنع التسمم.",
       "wrong": {
-        "A": "غلط: العطش الخفيف والتبول عرض شائع؛ مانوقفش من نفسنا.",
-        "B": "غلط: تغيير الكافيين فجأة بيغير مستوى الليثيوم؛ الأهم الثبات مش الزيادة.",
-        "D": "غلط: قلة الملح بتخلي الكلية تحتفظ بالليثيوم فيعلى مستواه.",
-        "E": "غلط: NSAIDs بترفع مستوى الليثيوم؛ نستخدم acetaminophen."
+        "A": "Stopping lithium abruptly for mild thirst risks severe bipolar relapse.\nوقف الليثيوم فجأة بيعمل خطر انتكاسة.",
+        "B": "Increasing coffee can modestly lower lithium levels and worsen tremor.\nزيادة القهوة بتزود الرعشة وممكن تقلل الليثيوم شوية.",
+        "D": "A low-salt diet causes renal lithium retention and toxicity.\nتقليل الملح بيعمل تسمم بالليثيوم.",
+        "E": "Ibuprofen (NSAID) raises lithium levels toward toxicity; choose acetaminophen instead.\nدواء ibuprofen بيرفع الليثيوم نحو التسمم."
       },
-      "trap_ar": "\"low salt\" يبان صحي، لكنه بيرفع الليثيوم.",
+      "trap_ar": "فخ الامتحان: إنك تختار تقليل الملح أو ibuprofen للصداع — الاتنين بيعملوا تسمم خطير!",
       "source": "CANMAT bipolar; CPS lithium · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Maintaining adequate and consistent daily fluid and salt intake prevents renal lithium retention and toxicity.",
+      "rule_en": "(1) Consistent fluid and salt intake. (2) Avoid dehydration and OTC NSAIDs (use acetaminophen for headache). (3) Never stop lithium abruptly for mild thirst (risk bipolar relapse!).",
+      "rule_ar": "(1) ثبّت السوائل والملح. (2) تجنب الجفاف وNSAIDs بدون وصفة (استخدم باراسيتامول للصداع). (3) ممنوع توقف الليثيوم فجأة عشان عطش بسيط.",
+      "trap_en": "Exam trap: picking low-salt diet to protect the kidneys or ibuprofen for headaches — both precipitate dangerous lithium toxicity!"
     },
     {
       "id": "RQ-CNS-380",
@@ -2365,17 +2417,21 @@
         "E": "Coarse tremor with ataxia"
       },
       "ans": "C",
-      "why_ar": "الأعراض الشائعة المستمرة مع الليثيوم في المستوى العلاجي: رعشة خفيفة في الإيد (fine tremor)، عطش و polyuria، تعب. أعراض المعدة بتيجي بدري وبتروح.",
+      "why_ar": "عند مستوى ليثيوم علاجي طبيعي (0.8 مليمول/لتر)، الرعشة الناعمة في الإيد (fine hand tremor) هي العرض الشائع المستمر على المدى الطويل. أما التشنجات والقيء الشديد واللخبطة والرعشة الخشنة مع عدم الاتزان فكلها علامات تسمم.",
       "wrong": {
-        "A": "التشنجات علامة تسمم شديد (level عالي جداً) مش أثر علاجي مستمر.",
-        "B": "قيء شديد مع confusion = toxicity، لازم level فوراً ووقف الجرعة.",
-        "D": "Hypothyroidism بيحصل فعلاً لكن بعد شهور/سنين ونسبته أقل، مش في أول أسبوع ومش الأشيع.",
-        "E": "Coarse tremor مع ataxia علامة toxicity (مستوى عالي) مش أثر جانبي مستمر في المستوى العلاجي."
+        "A": "Seizures represent severe lithium toxicity, not therapeutic levels.\nالتشنجات علامة تسمم شديد.",
+        "B": "Severe vomiting and confusion represent toxicity.\nالقيء الشديد واللخبطة علامات تسمم.",
+        "D": "Lithium-induced hypothyroidism typically develops gradually over months to years, not the first week.\nخمول الغدة بيحصل تدريجياً مش في أول أسبوع.",
+        "E": "Coarse tremor with ataxia indicates lithium toxicity, not 0.8 mmol/L therapeutic maintenance.\nالرعشة الخشنة مع عدم الاتزان علامة تسمم."
       },
-      "trap_ar": "fine = علاجي، coarse + ataxia + confusion = toxicity.",
+      "trap_ar": "فخ الامتحان: لا تخلط بين الرعشة الناعمة (طبيعي) والخشنة مع عدم الاتزان (تسمم!) أو خمول الغدة في أول أسبوع (بدري أوي!).",
       "source": "Lithium ADRs · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "At a normal therapeutic level (0.8 mmol/L), a fine hand tremor is the classic persistent long-term adverse effect. By contrast, seizures, severe vomiting/confusion, and coarse tremor with ataxia are signs of TOXICITY.",
+      "rule_en": "(1) Therapeutic level 0.6 to 1.0 mmol/L (maintenance): fine tremor, polyuria/polydipsia, weight gain, gradual hypothyroidism (months to years, not week 1!). (2) Toxicity signs: coarse tremor, ataxia, severe vomiting, confusion, seizures.",
+      "rule_ar": "(1) في المستوى العلاجي: رعشة ناعمة، عطش وبول، زيادة وزن، وخمول غدة تدريجي (على شهور أو سنين مش أول أسبوع!). (2) علامات التسمم: رعشة خشنة، عدم اتزان، قيء شديد، لخبطة، وتشنجات.",
+      "trap_en": "Exam trap: confusing fine hand tremor (therapeutic) with coarse tremor/ataxia (toxic!) or picking hypothyroidism in the first week (too early!)."
     },
     {
       "id": "RQ-CNS-388",
@@ -2389,17 +2445,21 @@
         "E": "Switch paroxetine to venlafaxine"
       },
       "ans": "B",
-      "why_ar": "الـ antidepressant ممكن يكون عمل switch لـ mania، فيُوقف (بتدريج قصير لتفادي discontinuation، بس بسرعة) ويبدأ lithium أو antipsychotic تاني جيل حسب CANMAT/ISBD.",
+      "why_ar": "في شاب 25 سنة جاله نوبة هوس بعد 3 شهور على paroxetine (ثنائي القطب نوع 1)، غالباً مضاد الاكتئاب هو اللي حفز التحول للهوس، فلازم يتوقف (بتدريج قصير لتقليل أعراض الانقطاع) ونبدأ مثبت مزاج أو مضاد ذهان (زي الليثيوم أو quetiapine).",
       "wrong": {
-        "A": "زيادة paroxetine هتزوّد الهوس.",
-        "C": "لازم علاج للـ mania نفسها، الوقف لوحده مش كفاية.",
-        "D": "الاستمرار في الـ SSRI أثناء الهوس بيزوّد الـ mania والـ cycling.",
-        "E": "Venlafaxine خطر switch أعلى من الـ SSRI."
+        "A": "Increasing paroxetine escalates mania dramatically.\nزيادة paroxetine بتزود الهوس جداً.",
+        "C": "Leaving bipolar I untreated after stopping paroxetine risks ongoing mania and severe relapse.\nوقف الدواء من غير مثبت مزاج بيسيب المريض في الهوس.",
+        "D": "Continuing paroxetine fuels ongoing mania; taper and stop it while starting a mood stabilizer.\nاستمرار paroxetine بيغذي الهوس.",
+        "E": "Venlafaxine carries an even higher manic-switch risk than paroxetine.\nدواء venlafaxine خطره أعلى في تحفيز الهوس."
       },
-      "trap_ar": "مش serotonin syndrome هنا، السبب إن الـ antidepressant بيعمل mania.",
+      "trap_ar": "فخ الامتحان: إنك تختار استمرار paroxetine مع إضافة الليثيوم؛ لازم نوقف paroxetine في الهوس الحاد.",
       "source": "Antidepressant-induced mania · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In a 25-year-old who develops a manic episode after 3 months on paroxetine (now bipolar I), paroxetine likely triggered the switch and should be tapered/stopped (short taper to soften discontinuation symptoms) while starting a mood stabilizer or SGA (e.g., lithium or quetiapine).",
+      "rule_en": "(1) Antidepressant-induced mania: taper/discontinue the offending antidepressant + start mood stabilizer (lithium/valproate) or SGA (quetiapine/olanzapine/risperidone). (2) NEVER leave unopposed SSRI/SNRI running in acute mania!",
+      "rule_ar": "(1) هوس ناتج عن مضاد اكتئاب: نوقف مضاد الاكتئاب بتدريج قصير ونبدأ مثبت مزاج أو مضاد ذهان حديث. (2) ممنوع أبداً استمرار SSRI/SNRI في الهوس الحاد!",
+      "trap_en": "Exam trap: picking continue paroxetine and add lithium — guidelines call for stopping the offending antidepressant during acute mania."
     },
     {
       "id": "RQ-CNS-400",
@@ -2413,17 +2473,21 @@
         "E": "Serum calcium"
       },
       "ans": "C",
-      "why_ar": "متابعة الليثيوم (CANMAT): level، كلى (Cr/eGFR، urinalysis)، TSH، كالسيوم (hyperparathyroidism)، وزن. الليثيوم بيخرج من الكلى ومش hepatotoxic، فالـ LFT مش روتيني.",
+      "why_ar": "الليثيوم بيخرج بالكامل تقريباً عن طريق الكلى كما هو ومش سام للكبد. حسب CANMAT المتابعة الدورية كل 6 إلى 12 شهر بتشمل: مستوى الليثيوم، وظائف الكلى (Cr/eGFR)، الغدة الدرقية (TSH)، والكالسيوم (خطر فرط الجار درقية) — مش وظائف الكبد.",
       "wrong": {
-        "A": "مش ده: hypothyroidism شائع مع الليثيوم فـ TSH ضروري.",
-        "B": "مش ده: الكلى أساسية لأن الليثيوم بيتشال كلوياً وبيأذي الكلى على المدى الطويل.",
-        "D": "مش ده: المستوى بيتقاس دورياً وعند أي تغيير.",
-        "E": "مش ده: الليثيوم بيعمل hyperparathyroidism وhypercalcemia."
+        "A": "TSH is routinely monitored every 6 to 12 months because lithium causes hypothyroidism.\nتحليل TSH بيتابع دورياً فعلاً.",
+        "B": "Cr/eGFR is routinely monitored because lithium causes chronic kidney injury.\nوظائف الكلى بتتابع دورياً فعلاً.",
+        "D": "Serum lithium level (12 h post-dose) is mandatory routine monitoring.\nمستوى الليثيوم أساسي.",
+        "E": "Serum calcium IS routinely monitored due to lithium-induced hyperparathyroidism.\nالكالسيوم بيتابع دورياً فعلاً بسبب تأثير الليثيوم على الغدة الجار درقية."
       },
-      "trap_ar": "LFT مع valproate/carbamazepine، مش مع lithium.",
+      "trap_ar": "فخ الامتحان: إنك تختار الكالسيوم باعتباره مش مطلوب! الليثيوم بيعمل فرط جار درقية وارتفاع كالسيوم فبيتابع فعلاً، أما الكبد فلا!",
       "source": "Lithium monitoring · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Lithium is excreted almost entirely unchanged by the kidneys and is NOT hepatotoxic. Under CANMAT guidelines, routine monitoring every 6 to 12 months includes serum lithium level, renal function (Cr/eGFR), TSH, and serum calcium (hyperparathyroidism risk) — NOT liver function tests.",
+      "rule_en": "(1) Routine lithium maintenance monitoring (q6–12mo): lithium trough (12 h post-dose), Cr/eGFR, TSH, serum calcium, weight/waist. (2) Compare VALPROATE: LFTs and CBC/platelets are essential (NOT routine for lithium!).",
+      "rule_ar": "(1) متابعة الليثيوم الدورية كل 6 إلى 12 شهر: مستوى الليثيوم (بعد 12 ساعة)، الكلى، TSH، الكالسيوم، والوزن. (2) قارن مع الفالبرويك: LFTs والصفائح أساسية هناك مش في الليثيوم!",
+      "trap_en": "Exam trap: picking serum calcium thinking it is unrelated! Chronic lithium causes hyperparathyroidism and hypercalcemia, so calcium IS monitored — LFTs are NOT!"
     },
     {
       "id": "RQ-CNS-428",
@@ -2437,17 +2501,21 @@
         "E": "Tell him to double fluids and take an extra lithium dose"
       },
       "ans": "A",
-      "why_ar": "الجفاف ونقص الصوديوم بيخلّوا الكلى تحتفظ بالليثيوم → toxicity (confusion، coarse tremor، ataxia). الإسهال نفسه ممكن يكون علامة toxicity. لازم level وتقييم.",
+      "why_ar": "أسبوع كامل من القيء والإسهال المائي بيعمل جفاف وفقد صوديوم، وده بيخلي الكلى تحبس الليثيوم وتدخّل المريض في تسمم خطير. عشان كده لازم نحوله فوراً لقياس مستوى الليثيوم والتقييم الطبي بدل ما ندي دواء إسهال يغطي المشكلة.",
       "wrong": {
-        "B": "إخفاء الإسهال مع استمرار الخطر غلط؛ لازم level الأول.",
-        "C": "Bismuth subsalicylate ممكن يرفع الليثيوم (salicylate/NSAID-like) وما يحلش المشكلة.",
-        "D": "تقليل الملح يرفع مستوى الليثيوم.",
-        "E": "زيادة جرعة الليثيوم أخطر حاجة هنا."
+        "B": "Masking a week of diarrhea with loperamide risks missing severe lithium toxicity.\nتغطية الإسهال بـ loperamide ممكن تفوّت تسمم الليثيوم الخطير.",
+        "C": "Bismuth subsalicylate masks symptoms and adds salicylate exposure without checking lithium level.\nمش بيعالج خطر تسمم الليثيوم.",
+        "D": "A low-salt diet worsens renal lithium retention and toxicity dramatically.\nتقليل الملح بيزود التسمم جداً.",
+        "E": "Taking an extra lithium dose during suspected toxicity could be fatal.\nجرعة زيادة من الليثيوم خطر قاتل."
       },
-      "trap_ar": "lithium مع جفاف/إسهال/NSAID/ACEi/thiazide = toxicity.",
+      "trap_ar": "فخ الامتحان: إنك تختار loperamide أو bismuth (بيخبي الجفاف والليثيوم بيعلى نحو التسمم!).",
       "source": "Lithium toxicity · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A full week of vomiting and watery diarrhea causes dehydration and sodium loss, making the kidneys retain lithium and driving life-threatening lithium toxicity. Therefore, refer promptly for a serum lithium level and clinical assessment instead of simply masking diarrhea with OTC loperamide.",
+      "rule_en": "(1) Prolonged vomiting/diarrhea/fever on lithium = urgent red flag: check serum lithium level, electrolytes, and renal function promptly! (2) Never give OTC NSAIDs or low-salt diets or extra lithium doses.",
+      "rule_ar": "(1) قيء أو إسهال أو سخونية طويلة مع الليثيوم = علامة خطر تستدعي تحويل عاجل لقياس الليثيوم والأملاح ووظائف الكلى. (2) ممنوع NSAIDs أو تقليل الملح أو جرعة ليثيوم زيادة.",
+      "trap_en": "Exam trap: picking loperamide or bismuth subsalicylate! Wait: bismuth subsalicylate even contains salicylate (NSAID-like caution) AND masks fluid loss while lithium climbs!"
     },
     {
       "id": "RQ-CNS-430",
@@ -2461,17 +2529,21 @@
         "E": "Vitamin B12 only"
       },
       "ans": "A",
-      "why_ar": "Restless legs: أول خطوة ferritin؛ لو أقل من 75 µg/L (حسب الإرشادات) يدّي حديد. راجع كمان أدوية بتسوء (antihistamines، antidepressants، antipsychotics، metoclopramide). Non-drug: رياضة معتدلة، تدليك، sleep hygiene، تجنب كافيين — مش الراحة التامة.",
+      "why_ar": "الرغبة القوية في تحريك الرجلين مع إحساس مزعج بالليل وقت الراحة وبتتحسن بالمشي هي الأعراض الكلاسيكية لمتلازمة تململ الساقين (RLS). أول تحليل بيتطلب هو الفيريتين (مخزون الحديد)، وبنعطي حديد لو أقل من 75 مكج/لتر.",
       "wrong": {
-        "B": "TSH ممكن يتعمل لكنه مش أول وأهم فحص في RLS.",
-        "C": "CK بيتعمل للـ myopathy مش للـ restless legs.",
-        "D": "الليثيوم مش له علاقة إلا لو المريض بياخده.",
-        "E": "B12 ممكن في neuropathy لكن الحديد أهم في RLS."
+        "B": "TSH is not the primary reversible RLS lab target.\nتحليل TSH مش هو الفحص الأول لـ RLS.",
+        "C": "Creatine kinase assesses muscle injury/myopathy, not RLS.\nتحليل CK للعضلات مش لـ RLS.",
+        "D": "Serum lithium is unrelated to diagnosing RLS.\nتحليل الليثيوم ملوش علاقة بتشخيص RLS.",
+        "E": "Vitamin B12 checks peripheral neuropathy/anemia rather than the primary RLS iron-store deficiency.\nتحليل B12 مش هو الأول لـ RLS."
       },
-      "trap_ar": "RLS = ferritin. والراحة التامة والخمول بيسوءوا الأعراض.",
+      "trap_ar": "فخ الامتحان: إنك تختار TSH أو B12 فقط؛ الفيريتين هو الفحص الأول الكلاسيكي لـ RLS!",
       "source": "Restless legs · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "An irresistible urge to move the legs with uncomfortable evening sensations relieved by walking describes classic restless legs syndrome (RLS). The FIRST lab test to order is serum ferritin (iron stores), treating with iron if ferritin is below 75 mcg/L.",
+      "rule_en": "(1) RLS diagnostic clue (URGE): Urge to move, Rest worsens, Gets better with movement, Evening/night worse. (2) FIRST lab test: serum ferritin (target 75 mcg/L or higher!). (3) Review aggravating drugs (diphenhydramine, SSRIs, mirtazapine, metoclopramide, antipsychotics).",
+      "rule_ar": "(1) علامات RLS (كلمة URGE): رغبة في الحركة، تزيد بالراحة، تتحسن بالحركة، وتزيد بالليل. (2) أول تحليل: الفيريتين (الهدف 75 مكج/لتر أو أعلى!). (3) نراجع الأدوية اللي بتزودها (diphenhydramine، SSRIs، mirtazapine، metoclopramide، مضادات الذهان).",
+      "trap_en": "Exam trap: picking TSH or vitamin B12 only — serum ferritin is always the primary reversible RLS screen!"
     },
     {
       "id": "RQ-CNS-005",
@@ -19158,5 +19230,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 327
+  "goldEnrichedCount": 345
 }
