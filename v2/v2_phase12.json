@@ -2360,24 +2360,24 @@
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "SD vs SEM Trap",
-      "en": "**SD** measures **spread/variability of individual data** (68% ±1 SD, 95% ±2 SD, 99.7% ±3 SD). **SEM = SD / √n** measures **precision of the sample mean** — **SEM is ALWAYS smaller** (authors use SEM to make graphs look tighter!) [Biostats].",
-      "ar": "فخ الانحراف المعياري (SD) مقابل الخطأ المعياري للمتوسط (SEM): الـ SD بيقيس تشتت وتباين البيانات الفردية حوالين المتوسط (68% ضمن ±1 SD، 95% ضمن ±2 SD، 99.7% ضمن ±3 SD). أما الـ SEM بيساوي SD ÷ √n وبيقيس دقة تقدير متوسط العينة فقط — دايماً SEM أصغر من SD (بعض المؤلفين بيستخدموه عشان الرسومات تبان أضيق وأدق!).",
-      "why_en": "Confusing SD and SEM falsely makes wildly variable patient outcomes look tight and predictable; SEM shrinks automatically as sample size n grows.",
-      "why_ar": "الـ SD بيوريك قد إيه المرضى مختلفين عن بعض فعلياً، أما SEM فده رقم بيصغر لوحده كل ما تكبّر عدد المرضى (لأنك بتقسم على √n)، ففيه أبحاث بتحطه عشان تبان النتايج أنيقة مع إن التشتت عالي!",
-      "exc_en": "Trap: Treating ±SEM bars on a clinical graph as the range containing 68% of patients — that is ONLY ±1 SD! Always check whether a paper reports SD or SEM.",
-      "exc_ar": "خلي بالك وأنت بتقرأ الجداول والرسومات: لما يقولك 68% أو 95% من المرضى يبقى يقصد SD (1 أو 2 SD)، مش SEM! ودايماً SEM أصغر من SD طالما العينة أكبر من مريض واحد.",
+      "en": "Standard Deviation (SD) vs Standard Error of the Mean (SEM)! (Biostats): Never confuse these two error bars on clinical trial graphs! (1) SD (Standard Deviation): measures SPREAD / VARIABILITY of individual patient values around the sample mean! Empirical rule for normal data: 68% within ±1 SD, 95% within ±2 SD, 99.7% within ±3 SD! (2) SEM (Standard Error of the Mean) = SD ÷ √n: measures PRECISION of the sample mean as an estimate of the true population mean! CRITICAL EXAM TRAP: SEM is ALWAYS SMALLER than SD (shrinks automatically as sample size n grows!) — pharmaceutical brochures LOVE plotting SEM error bars instead of SD so messy overlapping data looks artificially tight and impressive!",
+      "ar": "الانحراف المعياري (SD) مقابل الخطأ المعياري للمتوسط (SEM)! (Biostats): أوعى تلخبط بين أعمدة الخطأ دي في رسومات الأبحاث! (1) SD (الانحراف المعياري): يقيس تشتت وتباين بيانات المرضى الفردية حوالين المتوسط! القاعدة في التوزيع الطبيعي: 68% ضمن ±1 SD، و95% ضمن ±2 SD، و99.7% ضمن ±3 SD! (2) SEM (الخطأ المعياري للمتوسط) = SD ÷ √n: يقيس دقة تقدير متوسط العينة فقط! الفخ الكلاسيكي: SEM دايماً أصغر بكتير من SD (ويصغر تلقائياً كل ما حجم العينة n يكبر!) — عشان كده بروشورات شركات الأدوية بتحب ترسم SEM بدل SD عشان تخلي النتائج تبان مضمونة وأضيق شكلاً!",
+      "why_en": "Instant visual check: if n = 100 and someone swaps SD for SEM, the error bar shrinks 10-fold (divided by √100 = 10!) — always read the figure legend to see whether bars show SD or SEM!",
+      "why_ar": "حسبة سريعة: لو حجم العينة n = 100، قسمة SD على √100 بتصغّر عمود الخطأ 10 مرات! دايماً اقرأ شرح الرسم البياني تحت عشان تتأكد الأعمدة SD ولا SEM!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Drug trial graph shows tiny non-overlapping error bars labelled '±SEM' with n = 400 — examiner asks why SD bars would be much wider (SD = SEM × √400 = 20 × SEM!).\n• Asks which % of normally distributed patient weights falls within ±2 SD of the mean (95%!).\n**Common Wrong Pick & Why People Fall for It:**\n• Reading ±SEM bars as the variability of individual patient responses (individual spread requires SD!).\n• Thinking SEM can ever be larger than SD (for n ≥ 2 [at least 2], SEM is ALWAYS smaller!).\n• Forgetting the 68% / 95% / 99.7% empirical rule for ±1, ±2, ±3 SD.\n**Right Pick & Exact Reason:**\n• SD = spread of INDIVIDUAL patient data (normal: 68% ±1 SD, 95% ±2 SD, 99.7% ±3 SD!).\n• SEM = SD ÷ √n = precision of the sample MEAN (ALWAYS smaller than SD!).\n• Pharma ads love plotting SEM to make wide variability look deceptively narrow — always check figure legends!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• رسم بياني أعمدته ضيقة جداً ومكتوب عليها ±SEM مع n = 400 ← الـ SD الحقيقي أكبر 20 مرة (√400 = 20)!\n• نسبة بيانات التوزيع الطبيعي ضمن ±2 SD من المتوسط ← 95%!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• تفسير أعمدة SEM على إنها تشتت استجابات المرضى الأفراد (ده دور SD!).\n• الظن إن SEM ممكن يكون أكبر من SD (مع عينة ≥ 2 على الأقل، SEM دايماً أصغر!).\n• نسيان قاعدة 68% و95% و99.7% للتوزيع الطبيعي.\n**الصح إيه وليه بالتفصيل:**\n• SD = تشتت بيانات المرضى الفردية (68% ضمن ±1، 95% ضمن ±2، 99.7% ضمن ±3!).\n• SEM = SD ÷ √n = دقة متوسط العينة (دايماً أصغر من SD!).\n• راجع شرح الرسم البياني دايماً لكشف خدعة تصغير الأعمدة بـ SEM!",
       "subs": [
         [
-          "SD: spread of individuals (68% / 95% / 99.7%)",
-          "SD: تشتت الأفراد (68% ±1 | 95% ±2 | 99.7% ±3)"
+          "SD = data spread (68% / 95% / 99.7%)",
+          "SD: تشتت البيانات (68 / 95 / 99.7%)"
         ],
         [
-          "SEM = SD ÷ √n (precision of sample mean)",
-          "SEM = SD ÷ جذر n (دقة المتوسط نفسه)"
+          "SEM = SD ÷ √n (mean precision; smaller!)",
+          "SEM = SD÷√n (دقة المتوسط ودايماً أصغر)"
         ],
         [
-          "ALWAYS SEM < SD (shrinks as n increases)",
-          "دايماً SEM أصغر من SD (يصغر بزيادة العينة)"
+          "Ads use SEM to hide wide patient spread",
+          "الإعلانات تستخدم SEM لإخفاء التشتت الكبير"
         ]
       ],
       "sourceBook": "CAL",
@@ -2385,31 +2385,31 @@
         "LAW"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-094",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "95% Confidence Interval (CI) Significance Rule",
-      "en": "A **95% CI** means *not statistically significant* (p ≥ 0.05) if it **includes 0** for **differences** (mean diff, ARR) OR **includes 1** for **ratios** (RR, OR, HR); **wider CI = smaller sample / less precision!** [Biostats].",
-      "ar": "قاعدة الدلالة الإحصائية بفترة الثقة 95% (95% CI): النتيجة بتكون غير دالة إحصائياً (p ≥ 0.05) لو فترة الثقة شملت الرقم 0 في الفروق (زي فرق المتوسطات أو ARR)، أو شملت الرقم 1 في النسب (زي RR أو OR أو HR)! وكل ما فترة الثقة تكون أوسع كل ما ده يدل على عينة أصغر ودقة أقل!",
-      "why_en": "A 95% CI gives both statistical significance (does it cross the null value?) and clinical precision (width) simultaneously, offering far more insight than a lone p-value.",
-      "why_ar": "فترة الثقة أحسن من الـ p-value لوحده لأنها بتجاوبك على حاجتين: هل النتيجة ذات دلالة (مبتلمسش الصفر في الطرح أو الواحد في القسمة)؟ وهل التقدير دقيق (ضيقة) ولا واسع ومتردد (عينة صغيرة)؟",
-      "exc_en": "Trap: Confusing the null value — crossing 1.0 means NOT significant for RR/OR/HR, whereas crossing 0 means NOT significant for mean difference/ARR (a CI of −0.5 to +2.0 for ARR crosses 0 = NS!).",
-      "exc_ar": "أشهر غلطة إنك تطبق رقم 1 على الـ ARR أو رقم 0 على الـ RR! احفظها كده: أي طرح/فرق (mean diff, ARR) رقم التعادل بتاعه 0. وأي قسمة/نسبة (RR, OR, HR) رقم التعادل بتاعها 1.",
+      "en": "95% Confidence Interval (CI) — Null Values 0 vs 1.0 & Width = Precision! (Biostats): Read ANY 95% CI without even needing the p-value: (1) DIFFERENCE measures (mean difference, ARR, ARI): null value = 0! If 95% CI includes 0 (e.g., −2.0 to +4.5) → p ≥ 0.05 (at least 0.05) = NOT statistically significant! (2) RATIO measures (RR, OR, HR): null value = 1.0! If 95% CI includes 1.0 (e.g., 0.78 to 1.12) → p ≥ 0.05 (at least 0.05) = NOT statistically significant! (3) PRECISION: narrower CI = LARGER sample size / MORE precision; wider CI = SMALLER sample size / LESS precision! (Note: 95% CI gives BOTH direction/significance AND clinical effect size — strictly richer than a bare p-value!).",
+      "ar": "فترة الثقة 95% (95% CI) — الصفر للفروق والواحد للنسب وعرض الفترة = الدقة! (Biostats): اقرأ أي نتيجة حتى لو قيمة p مش مكتوبة: (1) مقاييس الفروق (فرق المتوسطات، ARR، ARI): خط اللا-تأثير = 0! لو الفترة بتشمل الصفر (مثلاً −2.0 إلى 4.5) ← p ≥ 0.05 (أكبر من أو يساوي 0.05) = غير دالة إحصائياً! (2) مقاييس النسب (RR، OR، HR): خط اللا-تأثير = 1.0! لو الفترة بتشمل الواحد (مثلاً 0.78 إلى 1.12) ← p ≥ 0.05 (أكبر من أو يساوي 0.05) = غير دالة إحصائياً! (3) الدقة: فترة أضيق = عينة أكبر ودقة أعلى؛ فترة أوسع = عينة أصغر ودقة أقل! (فترة الثقة أقوى من p-value لوحدها لأنها بتديك الدلالة وحجم التأثير السريري معاً!).",
+      "why_en": "Two instant 1-second checks: 'Difference includes 0 = NS!' 'Ratio includes 1 = NS!' — AND a super narrow CI like mean BP diff −0.8 mmHg [−1.1 to −0.5] is statistically significant yet clinically trivial!",
+      "why_ar": "قاعدتين في ثانية واحدة: «فرق يشمل 0 = غير دال!» و«نسبة تشمل 1.0 = غير دالة!» — وكمان فترة ضيقة زي نزول ضغط −0.8 مم زئبق [−1.1 إلى −0.5] دالة إحصائياً لكنها تافهة سريرياً!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Trial reports HR = 0.81 (95% CI 0.65–1.01) for stroke prevention — NOT statistically significant (crosses 1.0 → p ≥ 0.05 [at least 0.05]!).\n• Trial A has 95% CI [0.60–0.80] vs Trial B [0.35–0.98] — Trial A is MORE precise (narrower CI, larger n!).\n**Common Wrong Pick & Why People Fall for It:**\n• Checking whether an RR/OR/HR confidence interval crosses 0 instead of 1.0 (e.g., calling [0.75–1.15] significant!).\n• Checking whether an ARR or mean-difference CI crosses 1.0 instead of 0.\n• Thinking a wider 95% CI means higher precision or larger sample size (exact opposite!).\n**Right Pick & Exact Reason:**\n• Difference (mean diff, ARR, ARI): 95% CI crosses 0 → NOT significant (p ≥ 0.05 [at least 0.05])!\n• Ratio (RR, OR, HR): 95% CI crosses 1.0 → NOT significant (p ≥ 0.05 [at least 0.05])!\n• Narrower CI = larger n & HIGHER precision; richer than p-value alone!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• تجربة أعطت HR = 0.81 (فترة ثقة 0.65–1.01) ← غير دالة إحصائياً (تقطع 1.0 يعني p أكبر من أو تساوي 0.05!).\n• تجربة A فترة ثقتها [0.60–0.80] مقابل B [0.35–0.98] ← A أدق وأكبر عينة (فترة أضيق!).\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• اختبار فترة ثقة RR/OR/HR بالصفر بدل الواحد 1.0.\n• اختبار فترة ثقة ARR أو فرق المتوسطات بالواحد بدل الصفر.\n• الظن إن الفترة الأوسع معناها دقة أعلى أو عينة أكبر (العكس تماماً!).\n**الصح إيه وليه بالتفصيل:**\n• الفروق (فرق متوسط، ARR، ARI): تشمل 0 ← غير دالة إحصائياً (p ≥ 0.05 أكبر من أو يساوي 0.05)!\n• النسب (RR، OR، HR): تشمل 1.0 ← غير دالة إحصائياً!\n• الفترة الأضيق = عينة أكبر ودقة أعلى؛ وتتفوق على p-value وحدها!",
       "subs": [
         [
-          "Differences (mean diff, ARR): includes 0 → NS",
-          "الفروق (الطرح): تشمل 0 ← غير دالة (p ≥ 0.05)"
+          "Diff CI crosses 0 → NS (p≥0.05 at least)",
+          "فرق: CI يقطع 0 = غير دال (p≥0.05 على الأقل)"
         ],
         [
-          "Ratios (RR, OR, HR): includes 1 → NS",
-          "النسب (القسمة): تشمل 1 ← غير دالة (p ≥ 0.05)"
+          "Ratio CI crosses 1.0 → NS (RR, OR, HR)",
+          "نسبة: CI يقطع 1.0 = غير دال (RR/OR/HR)"
         ],
         [
-          "Wider CI → smaller n / lower precision",
-          "فترة أوسع ← عينة أصغر ودقة أقل"
+          "Narrower CI = larger n & MORE precise!",
+          "فترة أضيق = عينة أكبر ودقة أعلى دائماً"
         ]
       ],
       "sourceBook": "CAL",
@@ -2417,61 +2417,61 @@
         "LAW"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-095",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Exact Meaning of p-value",
-      "en": "The **p-value** is the probability of observing data *at least this extreme* **assuming the null hypothesis (H0) is true** — it is **NOT** the probability that H0 is true, and **NOT** the size of clinical benefit! [Biostats].",
-      "ar": "المعنى الدقيق لقيمة الـ p-value: هي احتمال إننا نشوف نتائج زي دي أو أشد تطرفاً بافتراض إن فرضية العدم (H0 — مفيش فرق حقيقي) صحيحة! هي مش احتمال إن H0 صحيحة، ومش حجم الفائدة الإكلينيكية للدواء!",
-      "why_en": "Prevents widespread misinterpretation where clinicians mistake a tiny p-value for a massive treatment effect or the probability that the drug failed.",
-      "why_ar": "الـ p-value بتقيسلك «هل الفرق ده ممكن يكون صدفة بحتة؟» بس. مش بتقولك الدواء حلو قد إيه ولا احتمال إنه يطلع غلط كام في المية.",
-      "exc_en": "Trap: Answering that p = 0.03 means «there is a 97% chance the drug works» or «the drug causes a large clinical benefit» — both interpretations are statistically FALSE!",
-      "exc_ar": "فخ شهير جداً في أسئلة الإحصاء: p = 0.03 معناها لو افترضنا مفيش فرق، احتمال نشوف النتيجة دي بالصدفة 3%. إنما جملة «97% الدواء فعّال» دي غلط علمياً تماماً!",
+      "en": "Exact Meaning of the p-Value — What It IS vs What It Is NOT! (Biostats): EXACT definition tested verbatim on PEBC: the p-value is the probability of obtaining results as extreme (or MORE extreme) than those observed, ASSUMING the null hypothesis (H0 = 'no true difference') is TRUE! For example, p = 0.02 means ONLY a 2% chance of seeing such a big difference by pure sampling chance if the drug actually had ZERO effect. KNOW ALL 3 FALSE DEFINITIONS: (1) p = 0.02 does NOT mean '2% chance the null hypothesis is true' (or '98% chance the drug works'!). (2) A tiny p = 0.0001 does NOT prove a large or clinically important benefit! (3) p = 0.12 does NOT prove the two drugs are equivalent (could be underpowered Type II error!).",
+      "ar": "المعنى الدقيق لقيمة p (p-Value) — إيه معناها الحقيقي وإيه الغلط الشائع! (Biostats): التعريف الحرفي في PEBC: هي احتمال إننا نشوف نتائج زي اللي ظهرت أو أشد تطرفاً منها، بافتراض إن فرضية العدم (H0 = مفيش فرق حقيقي) صحيحة! مثلاً p = 0.02 معناها احتمال 2% فقط يطلع فرق كبير كده بالصدفة البحتة لو الدواء فعلاً مالوش أي تأثير! احفظ الـ 3 تفسيرات الغلط: (1) p = 0.02 مش معناها «احتمال 2% إن H0 صح» أو «98% الدواء شغال»! (2) p = 0.0001 مش معناها إن الفائدة السريرية ضخمة ومهمة! (3) p = 0.12 مش معناها إن الدواءين متساويين (ممكن الدراسة تكون صغيرة وفيها خطأ Type II!)!",
+      "why_en": "Read the exact English phrasing carefully on MCQs — the winning option ALWAYS contains 'assuming the null hypothesis is true' + 'as extreme or more extreme by chance'!",
+      "why_ar": "اقرأ صياغة الاختيارات الإنجليزية بعين الصقر — الإجابة الصح دايماً فيها العبارتين دول: assuming the null hypothesis is true مع as extreme or more extreme by chance!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Question shows 'p = 0.04' and offers 4 interpretations — ONLY '4% probability of data this extreme or more if H0 is true' is correct!\n• Trial reports p = 0.08 in n = 80 patients and claims 'Drug A and Drug B are proven equal' → FALSE (absence of evidence ≠ evidence of absence!).\n**Common Wrong Pick & Why People Fall for It:**\n• Picking '96% probability that the new drug works' when p = 0.04.\n• Picking 'smaller p-value automatically means larger clinical effect size' (tiny trivial effects hit p < 0.001 [less than 0.001] in huge cohorts!).\n• Claiming p > 0.05 (over 0.05) proves two treatments are identical/non-inferior.\n**Right Pick & Exact Reason:**\n• p-value = probability of observing data as extreme (or more) ASSUMING H0 is TRUE!\n• NOT probability H0 is true | NOT probability drug works | NOT magnitude of clinical benefit!\n• p ≥ 0.05 (at least 0.05) does NOT prove equivalence (check power / 95% CI / NI margin!).",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• السؤال يعرض p = 0.04 و4 تفسيرات ← الوحيد الصح: «احتمال 4% لرؤية هذه النتائج أو أكثر تطرفاً لو فرضية العدم صحيحة»!\n• تجربة صغيرة (80 مريضاً) طلعت p = 0.08 وادعت «الدواءين متساويين» ← غلط (غياب الدليل مش دليل على عدم وجود فرق!).\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• اختيار «احتمال 96% إن الدواء الجديد فعّال» لما p = 0.04.\n• الظن إن p الأصغر معناها فائدة سريرية أكبر (العينات الضخمة بتطلع p أقل من 0.001 لتفاهات!).\n• الادعاء إن p أكبر من 0.05 بتثبت التساوي بين الدواءين.\n**الصح إيه وليه بالتفصيل:**\n• قيمة p = احتمال رؤية بيانات بهذه الدرجة أو أكثر تطرفاً بافتراض صحة فرضية العدم H0!\n• ليست احتمال صحة H0، وليست احتمال نجاح الدواء، وليست حجم الفائدة السريرية!\n• p ≥ 0.05 (أكبر من أو يساوي 0.05) لا تثبت التكافؤ (افحص القوة الإحصائية و95% CI!).",
       "subs": [
         [
-          "P(data this extreme | H0 is true)",
-          "احتمال رؤية بيانات بهذا التطرف بفرض صحة H0"
+          "p = prob of extreme data (if H0 true)",
+          "p: احتمال نتائج متطرفة لو H0 صحيحة"
         ],
         [
-          "NOT the probability that H0 is true",
-          "مش احتمال إن فرضية العدم صح"
+          "NOT prob H0 true or drug works or size",
+          "ليست احتمال نجاح الدواء ولا حجم الفائدة"
         ],
         [
-          "NOT the magnitude of clinical benefit",
-          "مش مقياس لحجم الفائدة الإكلينيكية"
+          "p ≥ 0.05 (at least) ≠ proof of equality!",
+          "p≥0.05 (على الأقل) لا يثبت تساوي الدواءين"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-096",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Statistical vs Clinical Significance",
-      "en": "Huge sample sizes (n = 50,000) make tiny trivial differences (e.g., BP drop 0.8 mmHg) **statistically significant (p < 0.001)** yet **clinically meaningless** — always inspect **effect size & 95% CI**! [Biostats].",
-      "ar": "الفرق بين الدلالة الإحصائية (Statistical) والأهمية الإكلينيكية (Clinical Significance): العينة الضخمة جداً (زي n = 50,000 مريض) بتخلي فروق تافهة جداً (زي نزول الضغط 0.8 mmHg) تطلع دالة إحصائياً (p < 0.001) لكن ملهاش أي قيمة طبية للمريض! دايماً راجع حجم التأثير (effect size) وفترة الثقة 95%!",
-      "why_en": "As sample size increases, standard error approaches zero, making even negligible biological differences mathematically «significant» without improving patient outcomes.",
-      "why_ar": "لما العدد يكون ضخم أوي، أي فرق صغير جداً بيتلقط على إنه مش صدفة (p < 0.001)، بس عملياً مفيش مريض هيستفيد من نزول ضغطه أقل من 1 مليمتر زئبق!",
-      "exc_en": "Trap: Automatically recommending a costly new drug solely because «p < 0.001» in a mega-trial — always ask whether the ARR/NNT or mmHg drop actually matters to patients!",
-      "exc_ar": "أوعى تتبهر بـ p < 0.001 في دراسة ضخمة وتنصح بصرف دواء غالي! دايماً اسأل نفسك: «الفرق الفعلي كام؟ والـ NNT كام؟ وهل المريض هيحس بفرق؟».",
+      "en": "Statistical vs Clinical Significance — The Huge Sample Size Trap! (Biostats): A massive trial (e.g., n = 50,000 patients!) gives such enormous statistical power that even a CLINICALLY TRIVIAL difference (e.g., SBP lowered by 0.8 mmHg, or sleep latency shortened by 2 minutes!) can achieve p < 0.001 (less than 0.001 — 'statistically significant'!). Conversely, a small trial (n = 40!) can miss a genuinely large clinical difference (p = 0.12 — 'not statistically significant'!). ALWAYS inspect the ABSOLUTE EFFECT SIZE (ARR, NNT, mean diff), 95% CI, adverse effects (NNH), and cost before changing patient care!",
+      "ar": "الدلالة الإحصائية (Statistical) مقابل الأهمية السريرية (Clinical Significance)! (Biostats): تجربة ضخمة جداً (مثلاً n = 50,000 مريض!) بتدي قوة إحصائية هائلة لدرجة إن فرق تافه سريرياً (زي نزول الضغط 0.8 مم زئبق فقط، أو تسريع النوم دقيقتين!) ممكن يطلع دال إحصائياً (p < 0.001 أقل من 0.001)! والعكس صحيح: تجربة صغيرة (n = 40!) ممكن تضيّع فرقاً سريرياً كبيراً جداً وتطلع غير دالة (p = 0.12)! عشان كده قبل ما تغيّر علاج مريضك بص دايماً على حجم التأثير الفعلي (ARR، NNT، فرق المتوسط)، فترة الثقة 95%، الأعراض الجانبية (NNH)، والتكلفة!",
+      "why_en": "Read p-value and effect size as TWO separate questions: p-value asks 'Is it real or luck?' — Effect size / ARR / NNT asks 'Does my patient actually CARE?'",
+      "why_ar": "افصل السؤالين في دماغك: قيمة p بتسأل «هل الفرق حقيقي ولا صدفة؟» — وحجم التأثير وARR وNNT بيسألوا «هل الفرق ده يفرق فعلاً مع مريضي ويستاهل؟»!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Drug X lowers LDL by 0.04 mmol/L vs Drug Y (n = 60,000; p = 0.0002; costs 4× more!) — asks clinical action (statistically significant yet NOT clinically meaningful!).\n• Trial of 2,000 patients lowers HbA1c by 0.08% (p < 0.01 [less than 0.01]) — clinically negligible!\n**Common Wrong Pick & Why People Fall for It:**\n• Switching all patients to an expensive drug solely because 'p < 0.001 [less than 0.001]!' while ignoring a tiny 0.8 mmHg BP drop.\n• Concluding 'p < 0.0001 [less than 0.0001] means huge therapeutic benefit' without checking ARR/NNT or MCID (minimal clinically important difference!).\n• Ignoring adverse effects (NNH) and cost when clinical benefit is borderline.\n**Right Pick & Exact Reason:**\n• Huge n magnifies trivial differences into 'p < 0.001 (less than 0.001)' — statistical ≠ clinical significance!\n• ALWAYS evaluate effect size (ARR, NNT, mean diff vs MCID), 95% CI, safety/NNH, & cost!\n• Small n can show a clinically huge point estimate yet p ≥ 0.05 (at least 0.05 — underpowered!).",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• دواء X نزل LDL بمقدار 0.04 mmol/L فقط (n = 60,000؛ p = 0.0002؛ أغلى 4 أضعاف!) ← دال إحصائياً لكن غير مهم سريرياً!\n• دراسة 2,000 مريض نزّلت HbA1c بمقدار 0.08% (p أقل من 0.01) ← تافه سريرياً!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• تغيير علاج المرضى لدواء غالي لمجرد إن p أقل من 0.001 مع تجاهل إن الفرق 0.8 مم زئبق فقط.\n• اعتبار p < 0.0001 (أقل من 0.0001) دليلاً تلقائياً على فائدة علاجية ضخمة بلا فحص ARR أو NNT.\n• تجاهل الأعراض الجانبية (NNH) والتكلفة عند ضآلة الفائدة.\n**الصح إيه وليه بالتفصيل:**\n• العينة الضخمة تضخم الفروق التافهة إلى p < 0.001 (أقل من 0.001) — الدلالة الإحصائية ≠ الأهمية السريرية!\n• راجع دايماً حجم التأثير (ARR، NNT، فرق المتوسط)، فترة الثقة 95%، الأمان، والتكلفة!\n• العينة الصغيرة قد تخفي فرقاً سريرياً مهماً بسبب ضعف القوة الإحصائية!",
       "subs": [
         [
-          "Huge n (e.g., 50,000) flags tiny trivial diffs",
-          "العينة الضخمة بتلقط فروق تافهة كأنها مهمة"
+          "Huge n → trivial diff p<0.001 (less than)",
+          "عينة ضخمة: فرق تافه يعطي p أقل من 0.001"
         ],
         [
-          "Example: −0.8 mmHg BP, p < 0.001 → meaningless",
-          "مثال: −0.8 mmHg و p < 0.001 ← بلا قيمة طبية"
+          "Stat signif ≠ clinical importance!",
+          "الدلالة الإحصائية لا تعني الأهمية السريرية"
         ],
         [
-          "Always inspect effect size, NNT & 95% CI",
-          "بص دايماً على حجم التأثير و NNT وفترة الثقة"
+          "Check ARR, NNT, 95% CI, NNH & cost!",
+          "افحص ARR وNNT و95% CI والأمان والتكلفة"
         ]
       ],
       "sourceBook": "CAL",
@@ -2479,61 +2479,61 @@
         "LAW"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-097",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Type I (α) vs Type II (β) Error & Power",
-      "en": "**Type I (α, usually 0.05):** false **positive** (rejecting true H0 — \"claiming a drug works when it doesn't!\"). **Type II (β, usually 0.20):** false **negative** (missing a real effect!). **Power = 1 − β (usually 80–90%)** [Biostats].",
-      "ar": "الخطأ من النوع الأول (Type I — α) مقابل التاني (Type II — β) والقوة الإحصائية (Power): الخطأ الأول (α، عادةً 0.05) هو إيجابي كاذب (رفض H0 وهي صحيحة — «تدّعي إن الدواء شغال وهو مش شغال!»). الخطأ التاني (β، عادةً 0.20) هو سلبي كاذب (تضيع فرق حقيقي موجود!). القوة الإحصائية Power بتساوي (1 − β)، وعادةً 80–90%.",
-      "why_en": "Defines the tolerable false-positive and false-negative error rates built into clinical trial design; α protects patients from ineffective drugs while power prevents discarding effective ones.",
-      "why_ar": "الخطأ الأول إنك «تنزل دواء فاشل السوق» (أخطر عشان كده حددناه بـ 5% بس)، والخطأ التاني إنك «تظلم دواء ناجح وتفشل في إثباته» (بنسمح بـ 10–20%، فالقوة بتبقى 80–90%).",
-      "exc_en": "Trap: Confusing α (false positive, «convicting an innocent H0») with β (false negative, «acquitting a guilty drug»); remember Power = 1 − β, NOT 1 − α!",
-      "exc_ar": "تذكير سهل جداً: α = إيجابي كاذب (زي تهمة لشخص بريء — رفض H0 الصح). β = سلبي كاذب (براءة لمجرم). والقوة الإحصائية Power = 1 ناقص β (مش ناقص α!).",
+      "en": "Type I Error (α), Type II Error (β) & Statistical Power (1 − β)! (Biostats): Lock this 2×2 truth table in stone: (1) TYPE I ERROR (α, usually set at 0.05 = 5%): FALSE POSITIVE — rejecting H0 when H0 is ACTUALLY TRUE ('claiming a useless drug WORKS! — false alarm / boy who cried wolf!'). (2) TYPE II ERROR (β, usually set at 0.20 = 20%): FALSE NEGATIVE — failing to reject H0 when a TRUE effect EXISTS ('missing a good drug — often due to small sample size!'). (3) STATISTICAL POWER = 1 − β (target typically 80%–90% [0.80–0.90]!): probability of correctly detecting a TRUE effect when one really exists!",
+      "ar": "الخطأ من النوع الأول (α) والنوع الثاني (β) والقوة الإحصائية (Power)! (Biostats): احفظ الجدول ده صم: (1) الخطأ من النوع الأول (Type I / α، غالباً 0.05 = 5%): إيجابي كاذب (False Positive) — رفض فرضية العدم وهي صحيحة («نقول دواء فاشل إنه شغال — إنذار كاذب!»). (2) الخطأ من النوع الثاني (Type II / β، غالباً 0.20 = 20%): سلبي كاذب (False Negative) — الفشل في اكتشاف فرق حقيقي موجود («نضيّع دواء ناجح — غالباً بسبب صغر حجم العينة!»). (3) القوة الإحصائية (Power = 1 − β، الهدف عادةً 80%–90%!): احتمال اكتشاف فرق حقيقي موجود فعلاً بنجاح!",
+      "why_en": "Unforgettable memory trick: α (alpha) = 'A'pprove a bad drug (False Positive!). β (beta) = 'B'ypass a good drug (False Negative!). Power = 1 − β (so if β = 0.20, Power = 80%!).",
+      "why_ar": "حيلة حفظ مستحيل تنساها: α = توافق غلط على دواء فاشل (إيجابي كاذب!). β = تعدّي وتضيّع دواء شغال (سلبي كاذب!). والقوة = 1 − β (لو β = 0.20 يبقى Power = 80%!)!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Small trial (n = 30) finds no significant difference (p = 0.22) despite a genuinely effective new drug → TYPE II (β) error (underpowered!).\n• Trial declares a placebo-equivalent drug 'significantly superior' purely by chance (α = 0.05) → TYPE I (α) error!\n**Common Wrong Pick & Why People Fall for It:**\n• Swapping Type I (α = false positive!) with Type II (β = false negative!).\n• Calculating Power as 1 − α (WRONG — Power = 1 − β!).\n• Ignoring the inverse trade-off: lowering α (e.g., 0.05 → 0.01) cuts Type I errors yet INCREASES Type II (β) errors (unless you raise n!).\n**Right Pick & Exact Reason:**\n• Type I (α, ~0.05) = FALSE positive (wrongly rejecting true H0 — 'fake benefit!').\n• Type II (β, ~0.20) = FALSE negative (missing a real effect — often small n!).\n• Power = 1 − β (typically 80%–90%) — probability of detecting a true effect!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• تجربة صغيرة (30 مريضاً) طلعت p = 0.22 رغم إن الدواء فعّال فعلاً ← خطأ من النوع الثاني (Type II / β) بسبب نقص العينة!\n• تجربة أعلنت تفوّق دواء غير فعّال بالصدفة عند α = 0.05 ← خطأ من النوع الأول (Type I / α)!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• تبديل Type I (إيجابي كاذب!) مع Type II (سلبي كاذب!).\n• حساب القوة Power = 1 − α (غلط — الصح 1 − β!).\n• تجاهل العلاقة العكسية: خفض α (0.05 ← 0.01) بيقلل Type I لكن بيزوّد Type II إلا لو كبرت العينة!\n**الصح إيه وليه بالتفصيل:**\n• Type I (α ~ 0.05) = إيجابي كاذب (نقول الدواء شغال وهو لأ!).\n• Type II (β ~ 0.20) = سلبي كاذب (نضيّع فرقاً حقيقياً غالباً لصغر العينة!).\n• القوة الإحصائية Power = 1 − β (عادة 80%–90%)!",
       "subs": [
         [
-          "Type I (α ≈ 0.05): false positive (reject true H0)",
-          "النوع 1 (α=0.05): إيجابي كاذب (دواء فاشل بان شغال)"
+          "Type I (α ~0.05) = FALSE positive!",
+          "Type I (α~0.05): إيجابي كاذب"
         ],
         [
-          "Type II (β ≈ 0.20): false negative (miss real effect)",
-          "النوع 2 (β=0.20): سلبي كاذب (دواء شغال بان فاشل)"
+          "Type II (β ~0.20) = FALSE negative!",
+          "Type II (β~0.20): سلبي كاذب (عينة صغيرة)"
         ],
         [
-          "Power = 1 − β (typically 80–90%)",
-          "القوة الإحصائية = 1 − β (عادة 80–90%)"
+          "Power = 1 − β (target 80%–90%!)",
+          "القوة Power = 1 − β (الهدف 80–90%)"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-098",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Increasing Statistical Power (4 Ways)",
-      "en": "Increase power by: **(1) increasing sample size n** (most common!), **(2) increasing expected effect size**, **(3) reducing variability (SD)**, or **(4) raising α** (e.g., 0.05 → 0.10, trade-off = more Type I errors) [Biostats].",
-      "ar": "أربع طرق لزيادة القوة الإحصائية (Statistical Power): (1) زيادة حجم العينة n (الأكثر شيوعاً!)، (2) زيادة حجم التأثير المتوقع (effect size)، (3) تقليل التشتت أو التباين (SD)، أو (4) رفع قيمة α (مثلاً من 0.05 إلى 0.10، بس ده عيبه إنه بيزود احتمال الخطأ من النوع الأول!).",
-      "why_en": "Higher power reduces the risk of false-negative trials (Type II error) when a clinically meaningful benefit genuinely exists.",
-      "why_ar": "القوة الإحصائية بتقيس قدرة الدراسة إنها تلقط الفرق الحقيقي لو موجود؛ وأضمن طريقة عملية إنها تزيد هي تكبير عدد المرضى في الدراسة أو تقليل التشتت في قياساتهم.",
-      "exc_en": "Trap: Claiming that «lowering α from 0.05 to 0.01» increases power — FALSE! Making α stricter REDUCES power (increases β / false negatives) unless sample size increases too!",
-      "exc_ar": "فخ امتحان شهير: لو قللت α من 0.05 لـ 0.01 القوة الإحصائية بتقل مش بتزيد (لأنك صعّبت الرفض ففرصة إنك تضيع فرق حقيقي زادت)! اللي يزود القوة هو رفع n أو تقليل SD أو رفع α.",
+      "en": "4 Exact Ways to Increase Statistical Power (1 − β)! (Biostats): Whenever a trial is underpowered (risk of Type II / β false-negative error!), memorize ALL 4 ways to boost statistical power: (1) INCREASE sample size (n) — the #1 most practical & exam-tested fix! (2) INCREASE expected effect size (larger true difference between arms — easier to spot!). (3) DECREASE data variability / SD (more homogeneous patients, tighter standardized measurement!). (4) RAISE α (e.g., 0.05 → 0.10) — mathematically boosts power yet carries the HUGE trade-off of inflating Type I (α) false-positive errors (rarely acceptable!).",
+      "ar": "أربع طرق لزيادة القوة الإحصائية (Statistical Power)! (Biostats): لما تكون الدراسة ضعيفة القوة (خطر خطأ Type II / β السلبي الكاذب!)، احفظ الـ 4 طرق: (1) زيادة حجم العينة (n) — الحل العملي الأول والأشهر في الامتحان! (2) زيادة حجم التأثير المتوقع (effect size أكبر ← أسهل في الاكتشاف!). (3) تقليل التباين/التشتت (SD أصغر — مرضى أكثر تجانساً وقياس أدق!). (4) رفع قيمة α (مثلاً 0.05 إلى 0.10) — بترفع القوة حسابياً لكن بثمن غالٍ: رفع خطر الخطأ النوع الأول (Type I الإيجابي الكاذب!)!",
+      "why_en": "Notice the single sneaky distractor: 'DECREASE α from 0.05 to 0.01' LOWERS power (makes it harder to reject H0 → more Type II errors!). To RAISE power, you'd have to raise α (rarely desired) or — BEST — raise sample size n!",
+      "why_ar": "خدعة كلاسيكية: «خفض α من 0.05 إلى 0.01» بيقلل القوة الإحصائية (مش بيزودها!). لزيادة القوة الإحصائية ← الحل الصح والأضمن دائماً: زيادة حجم العينة (n)!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Pilot study (n = 40) had power = 52% to detect a 10% ARR — asks BEST way to reach ≥ 80% (at least 80%) power (INCREASE sample size n!).\n• Distractor offers 'decrease α to 0.01' to raise power (FALSE — lowers power!).\n**Common Wrong Pick & Why People Fall for It:**\n• Picking 'lower α from 0.05 to 0.01' to boost power (exact opposite effect — cuts power & raises β!).\n• Picking 'increase variability / SD' (noise hides real effects → lowers power!).\n• Picking 'smaller expected effect size' (tiny differences require BIGGER n, not smaller!).\n**Right Pick & Exact Reason:**\n• ↑ Power via: (1) ↑ sample size n (#1 best!), (2) ↑ effect size, (3) ↓ variability (SD), (4) ↑ α (trade-off = more Type I errors!).\n• Lowering α (0.05 → 0.01) DECREASES power & increases Type II (β) error!\n• Always link power calculations BEFORE starting the trial (a priori).",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• دراسة تجريبية (40 مريضاً) قوتها 52% ← أفضل طريقة للوصول إلى ≥ 80% على الأقل: زيادة حجم العينة (n)!\n• مشتت: «خفض α إلى 0.01 لزيادة القوة» ← غلط (يقلل القوة!).\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• اختيار خفض α (0.05 ← 0.01) لرفع القوة الإحصائية (العكس تماماً!).\n• اختيار زيادة التشتت (SD) — الضوضاء تخفي التأثير الحقيقي وتقلل القوة.\n• الظن إن التأثير الأصغر يحتاج عينة أصغر (بالعكس يحتاج عينة أكبر بكتير!).\n**الصح إيه وليه بالتفصيل:**\n• زيادة القوة عبر: (1) زيادة حجم العينة n (الأفضل!)، (2) زيادة حجم التأثير، (3) تقليل التشتت SD، (4) رفع α (يرفع Type I!).\n• خفض α يقلل القوة الإحصائية ويزيد خطأ Type II!\n• حساب القوة الإحصائية يتم قبل بدء التجربة.",
       "subs": [
         [
-          "↑ sample size n (most common method)",
-          "زيادة عدد المرضى n (الطريقة الأشهر)"
+          "↑ Power: ↑ n (#1!), ↑ effect size, ↓ SD",
+          "رفع القوة: ↑n (الأهم)، ↑التأثير، ↓SD"
         ],
         [
-          "↑ effect size | ↓ variability (SD)",
-          "زيادة حجم التأثير | تقليل التشتت (SD)"
+          "↑ α also raises Power (more Type I risk!)",
+          "رفع α يرفع القوة لكن يزيد خطأ Type I"
         ],
         [
-          "↑ α (e.g., 0.05→0.10; trade-off: ↑ Type I error)",
-          "رفع α (بس بيزوّد خطر الخطأ الأول!)"
+          "↓ α (0.05→0.01) LOWERS statistical power!",
+          "خفض α يقلل القوة الإحصائية تماماً"
         ]
       ],
       "sourceBook": "CAL",
@@ -2541,155 +2541,151 @@
         "LAW"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-099",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Parametric Tests (Normal Continuous Data)",
-      "en": "**2 independent groups:** unpaired **Student's t-test**; **2 paired/before-after:** paired t-test; **≥3 independent groups:** **one-way ANOVA** (plus post-hoc test to locate which pair differs!) [Biostats].",
-      "ar": "الاختبارات المعلمية (Parametric Tests) للبيانات المستمرة ذات التوزيع الطبيعي: لمجموعتين مستقلتين بنستخدم Unpaired Student t-test. لمجموعتين مرتبطتين (نفس الشخص قبل وبعد) بنستخدم Paired t-test. لـ 3 مجموعات مستقلة فأكثر بنستخدم One-way ANOVA (ومعاها اختبار post-hoc لتحديد أنهي زوج اللي فيه فرق!).",
-      "why_en": "Parametric tests assume normally distributed continuous data and equal variances, offering maximum statistical power to compare group means.",
-      "why_ar": "لو البيانات مستمرة وتوزيعها طبيعي (زي الضغط أو السكر)، الاختبارات دي هي الأقوى والأدق لمقارنة المتوسطات بين مجموعتين أو أكتر.",
-      "exc_en": "Trap: Picking ANOVA to know *which specific* drug group beat which — ANOVA only tells you «at least one group differs»; you MUST run a post-hoc test (e.g., Tukey, Bonferroni) to locate the pair!",
-      "exc_ar": "فخ متكرر: ANOVA بيقولك بس «فيه فرق بين التلات مجموعات»، إنما عشان تعرف أنهي مجموعتين بالظبط اللي بينهم فرق لازم تعمل Post-hoc test! (ومتعملش 3 اختبارات t-test ورا بعض!).",
+      "en": "Parametric Tests — Unpaired t-Test vs Paired t-Test vs One-Way ANOVA! (Biostats): For CONTINUOUS, NORMALLY distributed data (Interval/Ratio!), pick the exact test by counting groups & checking pairing: (1) 2 INDEPENDENT groups (e.g., Drug A vs Placebo in different patients!): unpaired (independent) Student's t-test! (2) 2 PAIRED / DEPENDENT groups (same patients BEFORE vs AFTER treatment, or crossover!): PAIRED t-test! (3) ≥ 3 (at least 3) INDEPENDENT groups (e.g., Low vs Med vs High dose!): one-way ANOVA — PLUS remember: ANOVA only tells you 'AT LEAST ONE group differs' → run a POST-HOC test (e.g., Tukey/Bonferroni) to find WHICH exact pair differs!",
+      "ar": "الاختبارات المعلمية (Parametric) — t-test المستقل والمزدوج وANOVA! (Biostats): للبيانات المستمرة الطبيعية (Interval/Ratio!)، اختار الاختبار حسب عدد المجموعات والارتباط: (1) مجموعتين مستقلتين (مرضى مختلفين: دواء A مقابل وهمي!): Unpaired Student's t-test! (2) مجموعتين مرتبطتين (نفس المريض قبل وبعد العلاج أو Crossover!): Paired t-test! (3) ≥ 3 (أكبر من أو يساوي 3) مجموعات مستقلة (جرعة منخفضة مقابل متوسطة مقابل عالية!): One-way ANOVA — وافتكر إن ANOVA بتقولك «فيه فرق بين مجموعة واحدة على الأقل» فقط ← لازم اختبار Post-hoc (زي Tukey أو Bonferroni) عشان تحدد أنهي زوجين بالظبط فيهم فرق!",
+      "why_en": "Never run multiple separate t-tests on 3 or 4 drug arms — that explodes Type I error! Always run ONE-WAY ANOVA first, then follow a significant p-value with a post-hoc test!",
+      "why_ar": "ممنوع تشغل كذا t-test على 3 أو 4 مجموعات لأن ده بيفجّر خطر الإيجابية الكاذبة Type I! شغّل ANOVA الأول، ولو طلعت دالة استخدم اختبار post-hoc لمعرفة أنهي مجموعتين اختلفوا!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Study compares mean LDL reduction across 4 statin dose arms (normal continuous data) → one-way ANOVA (followed by post-hoc test if p < 0.05 [less than 0.05]!).\n• Same 25 patients have systolic BP measured at baseline and 8 weeks after starting ramipril → PAIRED t-test!\n**Common Wrong Pick & Why People Fall for It:**\n• Running 3 separate t-tests across 3 drug groups instead of ANOVA (inflates Type I false-positive rate!).\n• Using unpaired t-test for before-and-after measurements in the same patients (misses pairing — use paired t-test!).\n• Assuming a significant ANOVA p-value tells you which specific pair of drugs differs without a post-hoc test.\n**Right Pick & Exact Reason:**\n• Normal continuous: 2 independent = unpaired t-test | 2 paired/before-after = paired t-test!\n• ≥ 3 (at least 3) independent = one-way ANOVA (+ POST-HOC test like Tukey/Bonferroni to locate which pair!).\n• Avoid repeated pairwise t-tests (inflates Type I error!).",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• مقارنة متوسط نزول LDL بين 4 جرعات ستاتين (بيانات طبيعية مستمرة) ← One-way ANOVA (مع post-hoc لو p أقل من 0.05!).\n• نفس 25 مريض اتقاس ضغطهم قبل وبعد 8 أسابيع من ramipril ← Paired t-test!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• عمل 3 اختبارات t-test منفصلة لـ 3 مجموعات بدل ANOVA (بيرفع خطأ Type I!).\n• استخدام t-test مستقل لقياسات قبل وبعد لنفس المرضى (الصح: Paired t-test!).\n• الظن إن نتيجة ANOVA الدالة لوحدها بتحدد أنهي زوج مختلف بدون post-hoc.\n**الصح إيه وليه بالتفصيل:**\n• بيانات طبيعية مستمرة: مجموعتين مستقلتين = Unpaired t-test | نفس المرضى قبل وبعد = Paired t-test!\n• 3 مجموعات مستقلة فأكثر (≥ 3 على الأقل) = One-way ANOVA مع اختبار post-hoc لتحديد الزوج المختلف!\n• تجنّب تكرار t-test بين أزواج متعددة (يرفع Type I!).",
       "subs": [
         [
-          "2 independent groups → unpaired t-test",
-          "مجموعتين مستقلتين ← Unpaired t-test"
+          "2 indep normal groups → unpaired t-test",
+          "مجموعتان مستقلتان طبيعيتان: unpaired t"
         ],
         [
-          "2 paired / before-after → paired t-test",
-          "مجموعتين مرتبطتين (قبل/بعد) ← Paired t-test"
+          "2 paired (before/after) → paired t-test",
+          "مرتبطتان (قبل وبعد): paired t-test"
         ],
         [
-          "≥3 independent → one-way ANOVA (+ post-hoc)",
-          "3 مجموعات فأكثر ← ANOVA (+ اختبار post-hoc)"
+          "≥3 (at least 3) → ANOVA + post-hoc test!",
+          "3 فأكثر على الأقل: ANOVA مع post-hoc"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-100",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Categorical Tests (Chi-Square vs Fisher's Exact)",
-      "en": "**Nominal/categorical proportions** (e.g., cured yes/no): use **Chi-square (χ²)** when expected cell counts ≥5; use **Fisher's exact test** when expected cell counts are **small (<5)**. **Degrees of freedom:** **df = (rows − 1) × (columns − 1)** (e.g., **3 × 2 table → 2 × 1 = 2**, NOT 6 or 5!). [Biostats Core]",
-      "ar": "**النسب والفئات الاسمية** (شفي/لم يشفَ): نستخدم **مربع كاي Chi-square (χ²)** لو القيم المتوقعة بكل خلية **5 أو أكثر**، و**اختبار Fisher's exact** لو أقل من **5**. **درجات الحرية:** **df = (عدد الصفوف − 1) × (عدد الأعمدة − 1)** (مثال: جدول **3 × 2 ← 2 × 1 = 2**، مش 6 ولا 5!).",
-      "why_en": "Compares observed vs expected frequencies across categories; Chi-square breaks down mathematically with sparse cells (<5), requiring Fisher's exact probability calculation.",
-      "why_ar": "البيانات الفئوية ملهاش متوسط حسابي، فبنقارن نسب وتكرارات بـ Chi-square. بس لو الجدول فيه خانات أرقامها صغيرة جداً أقل من 5، حساب كاي تربيع بيبقى غير دقيق فبنلجأ لـ Fisher exact.",
-      "exc_en": "Trap: Using Student's t-test or ANOVA on binary yes/no outcomes (e.g., survival %, cure rate), or forgetting the expected cell count <5 trigger for Fisher's exact test!",
-      "exc_ar": "أوعى تختار t-test لنسب مئوية أو بيانات نعم/لأ (categorical)! دايماً روح لـ Chi-square، ولو لقيت في السؤال «small sample» أو «expected count <5» اختار Fisher exact فوراً.",
+      "en": "Chi-Square (χ²), Fisher's Exact & Degrees of Freedom df = (r−1)(c−1)! (Biostats Core): Whenever outcomes are NOMINAL / CATEGORICAL proportions (e.g., cured yes/no, alive/dead, ADR present/absent!): (1) Use CHI-SQUARE (χ²) test when ALL expected cell counts are ≥ 5 (at least 5)! (2) Use FISHER'S EXACT test when expected cell counts are SMALL (< 5 [less than 5])! (3) Degrees of freedom formula: df = (rows − 1) × (columns − 1)! Practice check: 2 × 2 table → (2−1)(2−1) = 1 | 3 × 2 table → (3−1)(2−1) = 2 (NOT 6 or 5!) | 4 × 3 table → 3 × 2 = 6!",
+      "ar": "مربع كاي (Chi-Square / χ²) واختبار فيشر (Fisher's Exact) ودرجات الحرية! (Biostats Core): لأي نسب فئوية أو اسمية (شفي/لم يشفَ، حي/متوفى، عرض جانبي نعم/لأ!): (1) استخدم Chi-square (χ²) لما كل القيم المتوقعة بالخلايا تكون ≥ 5 (5 أو أكثر على الأقل)! (2) استخدم Fisher's exact test لما القيم المتوقعة تكون صغيرة (< 5 أقل من 5)! (3) معادلة درجات الحرية: df = (عدد الصفوف − 1) × (عدد الأعمدة − 1)! أمثلة مضمونة: جدول 2 × 2 ← df = 1 | جدول 3 × 2 ← 2 × 1 = 2 (مش 6 ولا 5!) | جدول 4 × 3 ← 3 × 2 = 6!",
+      "why_en": "Never skip the small-cell check: expected cell count < 5 (less than 5) flips Chi-square immediately to Fisher's exact! And double-check (r−1)×(c−1) on 3×2 or 3×3 tables (easy free mark!).",
+      "why_ar": "أوعى تنسى فحص الخلايا الصغيرة: لو القيمة المتوقعة أقل من 5 ← فوراً Fisher's exact بدل Chi-square! وتأكد من معادلة درجات الحرية (r−1)×(c−1) — درجة سهلة مضمونة!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Study compares cure % (yes/no) across 3 antibiotics (3 × 2 table, all expected counts > 10 [over 10]) → Chi-square test, df = (3−1)(2−1) = 2!\n• Rare rash occurs in 2 of 15 Drug A patients vs 0 of 15 Placebo patients (expected cells < 5 [less than 5]!) → FISHER'S EXACT test!\n**Common Wrong Pick & Why People Fall for It:**\n• Using Chi-square when expected cell counts are < 5 (less than 5) — use Fisher's exact!\n• Using Student's t-test or ANOVA on categorical yes/no proportions.\n• Calculating df as r×c (6 for a 3×2 table!) or r+c−1 (4!) instead of (r−1)(c−1) = 2!\n**Right Pick & Exact Reason:**\n• Categorical/nominal proportions: expected ≥ 5 (at least 5) → Chi-square (χ²) | expected < 5 (less than 5) → Fisher's exact!\n• Degrees of freedom: df = (rows − 1) × (columns − 1) (2×2→1; 3×2→2; 4×3→6!).\n• Note: check EXPECTED counts (< 5 [less than 5]), NOT just observed counts!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• مقارنة نسبة الشفاء (نعم/لأ) بين 3 مضادات حيوية (جدول 3 × 2 وكل الخلايا المتوقعة أكبر من 10) ← Chi-square ودرجات الحرية df = 2 × 1 = 2!\n• طفح نادر حصل في 2 من 15 مقابل 0 من 15 (خلايا متوقعة أقل من 5!) ← اختبار Fisher's exact!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• استخدام Chi-square مع خلايا متوقعة أقل من 5 (الصح: Fisher's exact!).\n• استخدام t-test أو ANOVA لبيانات فئوية (نعم/لأ).\n• حساب df كـ r×c أو r+c−1 بدل (r−1)(c−1)!\n**الصح إيه وليه بالتفصيل:**\n• نسب فئوية/اسمية: متوقعة ≥ 5 على الأقل ← Chi-square | أقل من 5 ← Fisher's exact!\n• درجات الحرية: df = (صفوف − 1) × (أعمدة − 1) (2×2←1؛ 3×2←2؛ 4×3←6!).\n• افحص الخلايا المتوقعة (expected) وليس المشاهدة فقط!",
       "subs": [
         [
-          "Expected cell count ≥5 → Chi-square (χ²)",
-          "القيمة المتوقعة 5 أو أكثر ← مربع كاي Chi-square"
+          "χ² if expected ≥5 (at least); else Fisher",
+          "χ² لو المتوقع ≥5 على الأقل وإلا Fisher"
         ],
         [
-          "Expected cell count <5 → Fisher's exact test",
-          "القيمة المتوقعة أقل من 5 ← اختبار Fisher's exact"
+          "df = (r − 1) × (c − 1) [3×2 → df = 2!]",
+          "df = (صفوف−1)×(أعمدة−1) [3×2 ← 2!]"
         ],
         [
-          "df = (rows − 1) × (columns − 1)",
-          "درجات الحرية = (الصفوف − 1) × (الأعمدة − 1)"
-        ],
-        [
-          "Trap: 3 × 2 table → df = 2 (NOT 6 cells or 5!)",
-          "فخ: جدول 3 في 2 درجات حريته 2 (مش 6 ومش 5!)"
+          "Categorical yes/no (NEVER t-test/ANOVA!)",
+          "للنسب الفئوية فقط (ممنوع t-test/ANOVA)"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-101",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Non-Parametric Tests (Skewed / Ordinal Data)",
-      "en": "When data is **skewed or ordinal**: **2 independent groups** → **Mann-Whitney U** (Wilcoxon rank-sum); **2 paired** → **Wilcoxon signed-rank**; **≥3 independent** → **Kruskal-Wallis** [Biostats].",
-      "ar": "الاختبارات غير المعلمية (Non-Parametric Tests) للبيانات الملتوية (skewed) أو الترتيبية (ordinal): لمجموعتين مستقلتين → Mann-Whitney U (ويسمى أيضاً Wilcoxon rank-sum). لمجموعتين مرتبطتين → Wilcoxon signed-rank. لـ 3 مجموعات مستقلة فأكثر → Kruskal-Wallis.",
-      "why_en": "Rank-based non-parametric tests make no assumption of normality, providing valid comparisons for skewed outcomes (costs, length of stay) and ordinal scales (pain scores).",
-      "why_ar": "لما البيانات متكنش متوزعة طبيعي (زي تكلفة المستشفى أو درجة الألم الترتيبية)، مينفعش نقارن متوسطات بـ t-test؛ فبنرتب القيم في رتب ونقارنهم بالاختبارات غير المعلمية دي.",
-      "exc_en": "Trap: Mixing up the two similarly named Wilcoxon tests — Wilcoxon RANK-SUM (= Mann-Whitney U) is for 2 INDEPENDENT groups, while Wilcoxon SIGNED-RANK is for 2 PAIRED groups!",
-      "exc_ar": "أشهر لخبطة في الأسامي: افتكر إن Signed-Rank بتاعة المجموعتين المرتبطتين (Paired)، أما Rank-Sum (= Mann-Whitney U) فهي للمجموعتين المستقلتين!",
+      "en": "Non-Parametric Tests — Skewed or Ordinal Data! (Biostats): Whenever continuous data is SKEWED / has outliers OR uses ORDINAL scales (pain score 1–10, Likert, NYHA class!), swap parametric tests for their exact NON-PARAMETRIC twin: (1) 2 INDEPENDENT groups (replaces unpaired t-test!) → MANN-WHITNEY U test (also called Wilcoxon rank-sum test!). (2) 2 PAIRED groups (replaces paired t-test!) → WILCOXON SIGNED-RANK test! (3) ≥ 3 (at least 3) INDEPENDENT groups (replaces one-way ANOVA!) → KRUSKAL-WALLIS test!",
+      "ar": "الاختبارات غير المعلمية (Non-Parametric) — للبيانات الملتوية أو الترتيبية! (Biostats): أول ما تشوف بيانات ملتوية (skewed) أو قيم شاذة أو مقياس ترتيبي (ألم 1–10، Likert، NYHA!)، استبدل كل اختبار معلمي بأخيه غير المعلمي: (1) مجموعتين مستقلتين (بديل unpaired t-test!) ← Mann-Whitney U (ويُسمّى أيضاً Wilcoxon rank-sum!). (2) مجموعتين مرتبطتين / قبل وبعد (بديل paired t-test!) ← Wilcoxon signed-rank! (3) ≥ 3 (أكبر من أو يساوي 3) مجموعات مستقلة (بديل ANOVA!) ← Kruskal-Wallis!",
+      "why_en": "Spot the tricky Wilcoxon twin names: Wilcoxon RANK-SUM = 2 independent (same as Mann-Whitney U!); Wilcoxon SIGNED-RANK = 2 paired (before/after!). Think: 'Signed = Same patient!'",
+      "why_ar": "فرّق بين التوأمين Wilcoxon: Rank-sum = مجموعتين مستقلتين (نفس Mann-Whitney U!)؛ Signed-rank = مجموعتين مرتبطتين قبل وبعد! اربط Signed مع Same patient!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Median pain score (0–10 ordinal!) compared in the same 30 patients before vs after physiotherapy → WILCOXON SIGNED-RANK test!\n• Heavily right-skewed ICU stay duration compared across 3 sedation regimens → KRUSKAL-WALLIS test!\n**Common Wrong Pick & Why People Fall for It:**\n• Swapping Wilcoxon signed-rank (paired!) with Wilcoxon rank-sum / Mann-Whitney U (independent!).\n• Running Student's t-test or ANOVA on Likert / pain 1–10 ordinal scales or heavily skewed cost data.\n• Forgetting Kruskal-Wallis handles ≥ 3 (at least 3) non-normal independent groups.\n**Right Pick & Exact Reason:**\n• Skewed / ordinal: 2 independent → Mann-Whitney U (Wilcoxon rank-sum)!\n• 2 paired / before-after → Wilcoxon SIGNED-RANK ('Signed = Same patient!')!\n• ≥ 3 (at least 3) independent → Kruskal-Wallis!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• درجات الألم (0–10 ترتيبي!) في نفس 30 مريضاً قبل وبعد العلاج الطبيعي ← Wilcoxon signed-rank!\n• مدة إقامة العناية الملتوية بشدة بين 3 أدوية تهدئة ← Kruskal-Wallis!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• خلط Wilcoxon signed-rank (مرتبطة) مع rank-sum / Mann-Whitney U (مستقلة).\n• استخدام t-test أو ANOVA على مقاييس الألم الترتيبية أو التكاليف الملتوية.\n• نسيان إن Kruskal-Wallis مخصص لـ ≥ 3 (أكبر من أو يساوي 3) مجموعات غير طبيعية.\n**الصح إيه وليه بالتفصيل:**\n• ملتوي/ترتيبي: مجموعتان مستقلتان ← Mann-Whitney U (Wilcoxon rank-sum)!\n• مرتبطتان (قبل وبعد) ← Wilcoxon signed-rank (نفس المريض!).\n• ≥ 3 مجموعات مستقلة على الأقل ← Kruskal-Wallis!",
       "subs": [
         [
-          "2 independent → Mann-Whitney U (rank-sum)",
-          "مجموعتين مستقلتين ← Mann-Whitney U (rank-sum)"
+          "2 indep non-normal → Mann-Whitney U",
+          "2 مستقل غير طبيعي: Mann-Whitney U"
         ],
         [
-          "2 paired → Wilcoxon signed-rank",
-          "مجموعتين مرتبطتين ← Wilcoxon signed-rank"
+          "2 paired → Wilcoxon SIGNED-RANK (same!)",
+          "2 مرتبط (نفس المريض): Wilcoxon signed-rank"
         ],
         [
-          "≥3 independent → Kruskal-Wallis",
-          "3 مجموعات فأكثر ← Kruskal-Wallis"
+          "≥3 (at least 3) indep → Kruskal-Wallis",
+          "≥3 مستقل على الأقل: Kruskal-Wallis"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-102",
       "primaryTopic": "NC-10",
       "tier": "T2",
       "title_en": "Correlation (r vs ρ) — NOT Causation!",
-      "en": "**Pearson r** (linear normal) & **Spearman ρ** (monotonic ordinal/skewed) range **-1 to +1** (0 = no correlation; strength near ±1); **correlation NEVER proves causation!** [Biostats].",
-      "ar": "معامل الارتباط (Pearson r مقابل Spearman ρ): الاتنين قيمتهم من -1 إلى +1 (0 يعني مفيش ارتباط؛ وكل ما يقرب من ±1 الارتباط أقوى). بيرسون (r) للعلاقات الخطية مع بيانات طبيعية، وسبيرمان (ρ) للعلاقات الرتبية أو الملتوية. وأهم قاعدة: الارتباط عمره ما يثبت السببية أبداً!",
-      "why_en": "Quantifies the direction and strength of association between two variables without establishing temporal sequence or excluding confounding factors.",
-      "why_ar": "معامل الارتباط بيقولك هل المتغيرين بيتحركوا مع بعض (طردي وأو عكسي −) وقوة العلاقة قد إيه، بس مبيقولكش مين السبب في مين؛ لأن ممكن يكون فيه عامل تالت مشترك!",
-      "exc_en": "Trap: Thinking r = −0.85 is weaker than r = +0.50 (sign is only DIRECTION — |−0.85| is much stronger!) or reading r² as r (r² = coefficient of determination = % variance explained!).",
-      "exc_ar": "فخ شهير: الارتباط r = −0.85 أقوى بكتير من r = +0.50 لأن السالب معناه «عكسي» مش «ضعيف»! وميتنساش إن الارتباط القوي مش دليل إن الأول بيسبب التاني (ممكن صدفة أو متغير خفي).",
+      "en": "Correlation (Pearson r vs Spearman ρ) — NEVER Proves Causation! (Biostats): Correlation quantifies the STRENGTH and DIRECTION of an association between two variables on a scale from −1.0 to +1.0! (0 = no correlation; −1.0 = perfect negative/inverse correlation; +1.0 = perfect positive correlation; note: r = −0.85 is STRONGER than r = +0.50!). (1) PEARSON r: LINEAR relationship between 2 NORMAL continuous variables! (2) SPEARMAN ρ (rho): MONOTONIC relationship for ORDINAL or SKEWED data! GOLDEN PEBC RULE: CORRELATION NEVER PROVES CAUSATION (watch confounders — e.g., ice-cream sales correlate tightly with drowning, confounded by summer heat!)!",
+      "ar": "معامل الارتباط (Pearson r مقابل Spearman ρ) — الارتباط لا يثبت السببية أبداً! (Biostats): الارتباط يقيس قوة واتجاه العلاقة بين متغيرين بين −1.0 و+1.0! (0 = مفيش علاقة؛ −1.0 = عكسية تامة؛ +1.0 = طردية تامة؛ انتبه: r = −0.85 أقوى من r = +0.50!). (1) بيرسون (Pearson r): علاقة خطية لبيانات طبيعية مستمرة! (2) سبيرمان (Spearman ρ): علاقة رتيبة لبيانات ترتيبية (ordinal) أو ملتوية (skewed)! القاعدة الذهبية: الارتباط عمره ما يثبت السببية (انتبه للعوامل المربكة — زي ارتباط مبيعات الآيس كريم بالغرق بسبب حر الصيف!)!",
+      "why_en": "Classic trick question: 'Which correlation coefficient is STRONGER: r = −0.82 or r = +0.60?' → r = −0.82! Strength depends on DISTANCE from 0 (absolute value), NOT the plus/minus sign!",
+      "why_ar": "تريكة سهلة: «مين أقوى: r = −0.82 ولا r = +0.60؟» ← r = −0.82 أقوى! القوة بتتقاس ببُعد الرقم عن الصفر، والإشارة (موجب/سالب) بتحدد الاتجاه فقط!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Study links higher coffee intake to higher lung cancer risk (r = +0.45, p < 0.01 [less than 0.01]) — does NOT prove causation (confounded by smoking!).\n• Pain score (ordinal!) vs anxiety score (ordinal!) → choose SPEARMAN ρ (NOT Pearson r!).\n**Common Wrong Pick & Why People Fall for It:**\n• Claiming r = +0.60 is stronger than r = −0.82 because it is positive.\n• Using Pearson r on ordinal/skewed rankings instead of Spearman ρ.\n• Concluding Variable X CAUSES Variable Y solely from a strong correlation.\n**Right Pick & Exact Reason:**\n• Scale: −1.0 to +1.0 (0 = none; distance from 0 = strength, sign = direction!).\n• Pearson r = linear normal continuous | Spearman ρ = ordinal / skewed monotonic!\n• CORRELATION NEVER PROVES CAUSATION (check confounding, temporality, & RCTs)!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• دراسة ربطت القهوة بسرطان الرئة (r = 0.45، p أقل من 0.01) ← لا تثبت السببية (المربك هو التدخين!).\n• علاقة بين مقياس الألم (ترتيبي!) ومقياس القلق (ترتيبي!) ← اختر Spearman ρ مش Pearson r!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• اعتبار r = +0.60 أقوى من r = −0.82 لمجرد إنه موجب.\n• استخدام Pearson r مع بيانات ترتيبية أو ملتوية بدل Spearman ρ.\n• استنتاج إن المتغير X بيسبب Y من مجرد معامل ارتباط قوي.\n**الصح إيه وليه بالتفصيل:**\n• المقياس من −1.0 إلى +1.0 (0 = لا علاقة؛ البعد عن الصفر = القوة، الإشارة = الاتجاه!).\n• بيرسون r = خطي طبيعي مستمر | سبيرمان ρ = ترتيبي أو ملتوي!\n• الارتباط لا يثبت السببية أبداً (راجع المربكات والترتيب الزمني والتجارب العشوائية!)!",
       "subs": [
         [
-          "Pearson r (linear normal) | Spearman ρ (ordinal/skew)",
-          "بيرسون r (خطي طبيعي) | سبيرمان ρ (ترتيبي/ملتوي)"
+          "−1 to +1 (|−0.85| stronger than +0.50!)",
+          "من −1 إلى +1 (−0.85 أقوى من +0.50)"
         ],
         [
-          "Range: −1 to +1 (sign = direction; |value| = strength)",
-          "المدى: −1 لـ +1 (الإشارة اتجاه والرقم قوة)"
+          "Pearson r = normal | Spearman ρ = ordinal",
+          "بيرسون طبيعي | سبيرمان ترتيبي أو ملتوي"
         ],
         [
           "Correlation NEVER proves causation!",
-          "الارتباط عمره ما يثبت السببية أبداً"
+          "الارتباط لا يثبت السببية أبداً"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-103",
       "primaryTopic": "NC-10",
       "tier": "T2",
       "title_en": "Choosing Regression Model by Outcome Type",
-      "en": "**Continuous outcome** (e.g., LDL mmol/L) → **linear regression**; **binary yes/no** (e.g., readmitted) → **logistic regression** (gives OR); **time-to-event** (survival/stroke) → **Cox proportional hazards** (gives HR) [Biostats].",
-      "ar": "اختيار نموذج الانحدار (Regression Model) حسب نوع النتيجة: نتيجة مستمرة (زي مستوى الكوليسترول LDL بالـ mmol/L) → Linear regression. نتيجة ثنائية نعم/لأ (زي دخول المستشفى تاني) → Logistic regression (وبتطلع Odds Ratio). نتيجة مرتبطة بالوقت لحد حدوث الحدث (survival/stroke) → Cox proportional hazards (وبتطلع Hazard Ratio).",
-      "why_en": "Adjusts simultaneously for multiple confounders while respecting the mathematical distribution of the dependent outcome variable.",
-      "why_ar": "الانحدار بيخليك تدرس تأثير الدواء بعد ما «تنظف» أثر عوامل تانية زي السن والتدخين (confounders)، وبتختار نوع المعادلة حسب شكل النتيجة اللي بتقيسها.",
-      "exc_en": "Trap: Matching logistic regression with HR or Cox with OR — remember Logistic → OR (binary) and Cox → HR (time-to-event)!",
-      "exc_ar": "احفظ التوصيلات التلاتة دول زي اسمك في الامتحان: مستمر ← Linear، نعم/لأ ← Logistic (OR)، زمن لحد حدث ← Cox (HR).",
+      "en": "Choosing the Right Regression Model — Linear vs Logistic vs Cox! (Biostats): Pick the regression model in 1 second solely by looking at the DEPENDENT (outcome) variable: (1) CONTINUOUS numeric outcome (e.g., LDL mmol/L, systolic BP mmHg, HbA1c %!) → LINEAR REGRESSION (models slope/mean difference!). (2) BINARY categorical yes/no outcome (e.g., hospital readmission yes/no, cure yes/no!) → LOGISTIC REGRESSION (outputs ODDS RATIO — OR!). (3) TIME-TO-EVENT / survival outcome (e.g., time to stroke, overall survival with censoring!) → COX PROPORTIONAL HAZARDS regression (outputs HAZARD RATIO — HR!)! All 3 can be multivariable to adjust for known confounders!",
+      "ar": "اختيار نموذج الانحدار (Regression) حسب نوع النتيجة! (Biostats): اختار النموذج في ثانية من شكل النتيجة (Outcome): (1) نتيجة رقمية مستمرة (زي LDL بـ mmol/L، الضغط مم زئبق، أو HbA1c %!) ← الانحدار الخطي (Linear regression)! (2) نتيجة ثنائية نعم/لأ (زي دخول المستشفى تاني نعم/لأ، شفاء نعم/لأ!) ← الانحدار اللوجستي (Logistic regression — يطلّع Odds Ratio / OR!)! (3) نتيجة زمن لحد الحدث / البقاء (زي الزمن للجلطة أو الوفاة مع censoring!) ← نموذج كوكس (Cox proportional hazards — يطلّع Hazard Ratio / HR!)! والتلاتة يقدروا يشتغلوا متعددي المتغيرات لضبط المربكات المعروفة!",
+      "why_en": "Instant 3-word match: Continuous number = Linear! Yes/No binary = Logistic (OR)! Time-to-event / censored = Cox (HR)!",
+      "why_ar": "ربط فوري في 3 كلمات بتجيبلك الدرجة في ثانية: رقم مستمر ← Linear! نتيجة ثنائية نعم/لأ ← Logistic (بتطلع OR)! زمن لحدوث الحدث مع censoring ← Cox (بتطلع HR)!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Study predicts 30-day readmission (yes/no) adjusting for age, eGFR, and diabetes → MULTIVARIABLE LOGISTIC regression (outputs adjusted OR!).\n• Oncology study models time to relapse over 5 years adjusting for stage & age → COX proportional hazards (outputs HR!).\n**Common Wrong Pick & Why People Fall for It:**\n• Using linear regression to model a binary yes/no death outcome (use logistic!).\n• Using logistic regression for censored time-to-event survival data (use Cox proportional hazards!).\n• Forgetting multivariable regression adjusts for MEASURED confounders only — NOT unknown/unmeasured ones!\n**Right Pick & Exact Reason:**\n• Continuous outcome (LDL, BP, A1C) → LINEAR regression!\n• Binary yes/no outcome (readmitted, cured) → LOGISTIC regression (OR!)!\n• Time-to-event outcome (censored survival/MI) → COX proportional hazards (HR!)!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• دراسة بتتوقع إعادة دخول المستشفى خلال 30 يوماً (نعم/لأ) مع ضبط السن والكلى ← انحدار لوجستي متعدد (يطلّع OR معدّلة!).\n• دراسة أورام بتحلّل الزمن حتى الانتكاس خلال 5 سنين مع ضبط المرحلة ← نموذج Cox (يطلّع HR!).\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• استخدام الانحدار الخطي لنتيجة ثنائية نعم/لأ (الصح: لوجستي!).\n• استخدام الانحدار اللوجستي لبيانات البقاء المراقَبة زمنياً (الصح: Cox!).\n• الظن إن الانحدار المتعدد يضبط المربكات غير المقاسة (المعروفة المقاسة فقط!).\n**الصح إيه وليه بالتفصيل:**\n• نتيجة رقمية مستمرة (LDL، ضغط، A1C) ← Linear regression!\n• نتيجة ثنائية نعم/لأ (دخول مستشفى/شفاء) ← Logistic regression (OR!)!\n• نتيجة زمن لحد الحدث (بقاء مع censoring) ← Cox proportional hazards (HR!)!",
       "subs": [
         [
-          "Continuous (LDL, BP) → Linear regression",
-          "نتيجة مستمرة (LDL، ضغط) ← Linear"
+          "Continuous (BP/LDL/A1C) → Linear reg",
+          "مستمر (ضغط/LDL/A1C) ← خطي Linear"
         ],
         [
-          "Binary (yes/no) → Logistic regression (gives OR)",
-          "نعم/لأ (binary) ← Logistic (يطلع OR)"
+          "Binary yes/no → Logistic reg (gives OR!)",
+          "ثنائي نعم/لأ ← لوجستي Logistic (OR)"
         ],
         [
-          "Time-to-event → Cox proportional hazards (HR)",
-          "زمن حتى الحدث ← Cox (يطلع HR)"
+          "Time-to-event → Cox PH (gives HR!)",
+          "زمن للحدث ← نموذج Cox (يعطي HR)"
         ]
       ],
       "sourceBook": "CAL",
@@ -2698,67 +2694,67 @@
         "REN"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-104",
       "primaryTopic": "NC-10",
       "tier": "T2",
       "title_en": "Multiple Comparisons & Bonferroni Correction",
-      "en": "Testing **20 outcomes** at α = 0.05 yields **~1 false positive by pure chance** (1 − 0.95^20 ≈ 64% chance of ≥1 Type I error!); fix with **Bonferroni correction** (α_new = 0.05 / # tests) [Biostats].",
-      "ar": "مشكلة المقارنات المتعددة وتصحيح بونفيروني (Bonferroni Correction): لما تختبر 20 نتيجة فرعية مع بعض عند α = 0.05، احتمال يطلعلك إيجابي كاذب واحد على الأقل بالصدفة البحتة بيقفز لحوالي 64% (1 − 0.95^20 ≈ 0.64)! الحل هو تصحيح بونفيروني: α الجديدة = 0.05 ÷ عدد الاختبارات.",
-      "why_en": "Repeated hypothesis testing inflates family-wise Type I error; lowering α per test restores the overall study false-positive risk back toward 5%.",
-      "why_ar": "كل ما تزود عدد الاختبارات الإحصائية في نفس الدراسة، بتزود فرصتك إنك تلاقي نتيجة «دالة» بالصدفة البحتة! فبونفيروني بيشدد شرط الـ p-value عشان يحمي الأبحاث من الصدف الكاذبة.",
-      "exc_en": "Trap: Failing to adjust α (e.g., testing 10 endpoints at p < 0.05 means 40% false-positive risk — Bonferroni requires p < 0.005 for each!) while remembering the trade-off: lower statistical power!",
-      "exc_ar": "مثال سريع: لو عملت 5 اختبارات، بونفيروني بيخلي شرط الدلالة p < 0.01 (يعني 0.05 ÷ 5)! وخلي بالك إن العيب الوحيد لبونفيروني إنه بيصعّب قبول الفروق الحقيقية (بيقلل الـ Power).",
+      "en": "Multiple Comparisons Problem & Bonferroni Correction! (Biostats): Every time you run another hypothesis test at α = 0.05, your chance of hitting a FALSE POSITIVE (Type I error) compounds! Testing 20 independent outcomes/subgroups at α = 0.05 gives a 1 − (0.95)²⁰ ≈ 64% probability of getting AT LEAST ONE spurious 'significant' result (expected ~1 false positive by pure chance alone!). Fix = BONFERRONI CORRECTION: divide your target α by the number of comparisons k → α_new = 0.05 ÷ k (e.g., 5 comparisons → α_new = 0.05 ÷ 5 = 0.01!). Trade-off: stricter α lowers Type I errors yet reduces statistical power (raises Type II / β risk!).",
+      "ar": "مشكلة المقارنات المتعددة وتصحيح بونفيروني (Bonferroni Correction)! (Biostats): كل ما تشغّل اختبار إحصائي زيادة عند α = 0.05، احتمال يطلعلك إيجابي كاذب (Type I error) بيكبر بشكل متراكم! لو اختبرت 20 نتيجة فرعية أو مجموعة عند α = 0.05 ← احتمال تطلعلك نتيجة واحدة «دالة» على الأقل بالصدفة البحتة بيقفز لحوالي 64% (1 − 0.95²⁰ ≈ 0.64)! الحل: تصحيح بونفيروني (Bonferroni) ← اقسم α على عدد المقارنات k: α_new = 0.05 ÷ k (مثلاً 5 مقارنات ← α الجديدة = 0.01!). لكن التمن: خفض α بيقلل Type I لكن بيقلل القوة الإحصائية ويزود خطأ Type II!",
+      "why_en": "Simple calculation PEBC loves: 5 outcomes tested at overall α = 0.05 → Bonferroni threshold per test = 0.05 ÷ 5 = 0.01 (so p = 0.03 is NOT significant after correction!)!",
+      "why_ar": "حسبة مضمونة وسهلة جداً: 5 مقارنات عند α = 0.05 ← حد بونفيروني لكل اختبار = 0.05 ÷ 5 = 0.01 (فلو نتيجة طلعت p = 0.03 بتعتبر غير دالة بعد التصحيح!)!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Trial compares 10 secondary endpoints without adjusting α = 0.05; 1 hits p = 0.04 → Bonferroni requires α = 0.05 ÷ 10 = 0.005 (NOT significant — high Type I risk!).\n• Question computes family-wise Type I risk for 20 tests at α = 0.05: 1 − 0.95^20 ≈ 64%!\n**Common Wrong Pick & Why People Fall for It:**\n• Accepting 1 'p = 0.04' result out of 20 unplanned subgroup tests as strong proof (64% chance of pure luck!).\n• Multiplying α by k instead of dividing by k in Bonferroni correction.\n• Forgetting Bonferroni correction lowers statistical power (increases Type II β risk!).\n**Right Pick & Exact Reason:**\n• 20 tests at α = 0.05 → ~64% chance of ≥ 1 (at least 1) Type I false positive (1 − 0.95²⁰)!\n• Bonferroni correction: α_new = 0.05 ÷ (# of comparisons k)!\n• Trade-off: cuts Type I error, yet reduces power / raises Type II (β) error!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• تجربة قاست 10 نتائج ثانوية عند α = 0.05 وواحدة طلعت p = 0.04 ← بونفيروني يشترط 0.05 ÷ 10 = 0.005 (إذن غير دالة!).\n• احتمال ظهور خطأ Type I واحد على الأقل عند 20 اختباراً عند 0.05 ≈ 64%!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• قبول نتيجة واحدة p = 0.04 وسط 20 اختباراً فرعياً غير مخطط لها كدليل قوي!\n• ضرب α في عدد الاختبارات بدل القسمة عليه في تصحيح بونفيروني.\n• نسيان إن تشديد α يخفض القوة الإحصائية ويزود خطأ Type II.\n**الصح إيه وليه بالتفصيل:**\n• 20 اختباراً عند 0.05 ← احتمال ≈ 64% لظهور ≥ 1 خطأ Type I على الأقل بالصدفة!\n• تصحيح بونفيروني: α الجديدة = 0.05 ÷ عدد المقارنات!\n• المقابل: يقلل Type I لكنه يخفض القوة ويزيد Type II!",
       "subs": [
         [
-          "20 tests at α=0.05 → ~64% chance of ≥1 false +ve",
-          "20 اختبار عند α=0.05 ← احتمال 64% لخطأ كاذب"
+          "20 tests at 0.05 → 64% chance ≥1 (at least 1)",
+          "20 اختباراً عند 0.05 ← 64% احتمال إيجابي كاذب"
         ],
         [
-          "Bonferroni: α_new = 0.05 ÷ number of tests",
+          "Bonferroni: α_new = 0.05 ÷ # of tests",
           "بونفيروني: α الجديدة = 0.05 ÷ عدد الاختبارات"
         ],
         [
-          "Trade-off: protects α, reduces power (↑ Type II)",
-          "المقابل: بيحمي α بس بيقلل القوة الإحصائية"
+          "Trade-off: ↓ Type I, ↑ Type II (↓ power)",
+          "المقابل: يقلل Type I ويزيد Type II"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-105",
       "primaryTopic": "NC-10",
       "tier": "T2",
       "title_en": "Interquartile Range (IQR) & Outliers",
-      "en": "**IQR = Q3 (75th percentile) − Q1 (25th percentile)** captures the **middle 50%** of data and is **resistant to outliers** (unlike range or SD) [Biostats].",
-      "ar": "المدى الربيعي (IQR — Interquartile Range) والقيم الشاذة: IQR بيساوي الربع التالت Q3 (المئين 75) ناقص الربع الأول Q1 (المئين 25)، فبيشمل الـ 50% الوسطانية من البيانات، وبيكون مقاوم للقيم الشاذة (عكس المدى الكلي Range أو الانحراف المعياري SD).",
-      "why_en": "Pairing Median with IQR provides a robust center-and-spread summary for skewed clinical datasets without distortion from extreme outliers.",
-      "why_ar": "لأن الـ IQR بيتجاهل أقل 25% وأعلى 25% من البيانات، فأي رقم شاذ مجنون في الطرفين مبيأثرش عليه خالص، وده بيخليه الزميل المثالي للوسيط (Median).",
-      "exc_en": "Trap: Mistaking IQR for the entire data range (Max − Min) or confusing Q1–Q3 (middle 50%) with ±1 SD (middle 68% in normal distributions).",
-      "exc_ar": "خلي بالك: IQR = الربع التالت ناقص الأول (الـ 50% اللي في النص)، ومش هي المدى الكلي (أكبر رقم ناقص أصغر رقم) اللي بيتأثر فوراً بأي قيمة شاذة.",
+      "en": "Interquartile Range (IQR = Q3 − Q1) — Resistant to Outliers! (Biostats): Quantify spread cleanly for SKEWED data or extreme outliers using the INTERQUARTILE RANGE: IQR = Q3 (75th percentile) − Q1 (25th percentile)! It captures the MIDDLE 50% of all observations! Unlike total Range (Max − Min) or Standard Deviation (SD) — which explode when a single extreme outlier enters — BOTH the MEDIAN and IQR stay ROCK-SOLID resistant to outliers! Always report Median + IQR for skewed hospital stays, costs, wait times, or lab values!",
+      "ar": "المدى الربيعي (IQR = Q3 − Q1) — مقاوم للقيم الشاذة! (Biostats): قيس تشتت البيانات الملتوية أو اللي فيها قيم شاذة باستخدام المدى الربيعي: IQR = الربع الثالث Q3 (المئين 75) ناقص الربع الأول Q1 (المئين 25)! بيغطي الـ 50% الوسطانية من البيانات بالظبط! عكس المدى الكلي (أكبر قيمة − أصغر قيمة) والانحراف المعياري (SD) — اللي بينفجروا لو دخلت قيمة واحدة شاذة! — الوسيط (Median) والمدى الربيعي (IQR) ثابتين ومقاومين جداً للقيم الشاذة! اعرض دائماً Median مع IQR لمدة الإقامة والتكاليف وأوقات الانتظار الملتوية!",
+      "why_en": "Quick box-plot decode: Box bottom = Q1 (25th), line inside box = Median (50th), box top = Q3 (75th), box height = IQR (middle 50%!). Outliers sit beyond whiskers!",
+      "why_ar": "افهم الرسم الصندوقي (Box plot) في ثانية: أسفل الصندوق = Q1 (25%)، الخط جوّه الصندوق = الوسيط (50%)، أعلى الصندوق = Q3 (75%)، وارتفاع الصندوق = IQR (الـ 50% الوسطى!)!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Dataset reports Q1 = 12, Median = 18, Q3 = 30 days (with one outlier = 240 days) → IQR = 30 − 12 = 18 days (middle 50%!), unaffected by 240-day outlier!\n• Asks best pair of summary measures for outlier-heavy healthcare costs (Median + IQR, NOT Mean + SD/Range!).\n**Common Wrong Pick & Why People Fall for It:**\n• Computing IQR as Q3 − Q2 or Max − Min (that is total Range!).\n• Saying IQR captures 95% or 68% of data (those are ±2 SD / ±1 SD — IQR is the MIDDLE 50%!).\n• Reporting Mean ± SD or Range for heavily skewed data containing extreme outliers.\n**Right Pick & Exact Reason:**\n• IQR = Q3 (75th percentile) − Q1 (25th percentile) → captures the MIDDLE 50%!\n• Median + IQR are RESISTANT to extreme outliers (unlike Mean, SD, and total Range!).\n• On a box plot: box span = IQR; line inside = Median (50th percentile)!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• بيانات إقامة: Q1 = 12، الوسيط = 18، Q3 = 30 يوماً (مع قيمة شاذة 240 يوماً!) ← IQR = 30 − 12 = 18 يوماً (غير متأثر بالـ 240!).\n• أفضل زوج لوصف بيانات تكاليف مليانة قيم شاذة ← الوسيط (Median) مع IQR (مش Mean وSD!).\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• حساب IQR كـ Q3 − Q2 أو أكبر قيمة − أصغر قيمة (ده المدى الكلي Range!).\n• القول إن IQR بيشمل 95% أو 68% من البيانات (دي قواعد SD؛ IQR = الـ 50% الوسطى!).\n• عرض Mean وSD أو Range لبيانات ملتوية بها قيم شاذة ضخمة.\n**الصح إيه وليه بالتفصيل:**\n• IQR = Q3 (المئين 75) − Q1 (المئين 25) ← يغطي الـ 50% الوسطى من البيانات!\n• الوسيط مع IQR مقاومان جداً للقيم الشاذة (عكس Mean وSD وRange!).\n• في Box plot: طول الصندوق = IQR؛ الخط جوّاه = الوسيط!",
       "subs": [
         [
-          "IQR = Q3 (75th %) − Q1 (25th %)",
-          "IQR = Q3 (75%) ناقص Q1 (25%)"
+          "IQR = Q3 (75th) − Q1 (25th) = middle 50%",
+          "IQR = Q3 − Q1 (الـ 50% الوسطى بالبيانات)"
         ],
         [
-          "Covers middle 50% of observations",
-          "يغطي منتصف البيانات (50% الوسطانية)"
+          "Resistant to outliers (pair w/ Median!)",
+          "مقاوم للقيم الشاذة (يُعرض مع الوسيط)"
         ],
         [
-          "Resistant to outliers (report with Median)",
-          "مقاوم للقيم الشاذة (يتكتب مع الوسيط Median)"
+          "Range & SD inflate wildly w/ outliers!",
+          "Range وSD يتأثران بشدة بالقيم الشاذة"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: PEBC Biostatistics Core / CMAJ EBM)"
     },
     {
       "id": "CAL-106",
