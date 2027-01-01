@@ -17,17 +17,21 @@
         "E": "Overlap full doses 1 month"
       },
       "ans": "A",
-      "why_ar": "SSRI → SSRI: direct switch غالبًا. washout 5 أسابيع لـfluoxetine → MAOI.",
+      "why_ar": "دواء sertraline ودواء citalopram الاتنين من نفس العيلة (SSRI) وليهم آلية وعمر نصف متشابهين. عشان كده التحويل المباشر (وقف sertraline وبدء citalopram بجرعة مكافئة تاني يوم) غالباً آمن وبيقلل خطر الانتكاسة أو أعراض الانقطاع.",
       "wrong": {
-        "B": "طويل.",
-        "C": "washout مطلوب مع MAOI أو fluoxetine؛ بين SSRIs قصيرة التحويل مباشر.",
-        "D": "fluoxetine/MAOI.",
-        "E": "serotonin syndrome."
+        "B": "A 3-month cross-taper is needlessly slow for two routine SSRIs.\nالتدرج على 3 شهور بطيء جداً بدون داعي.",
+        "C": "A 2-week washout applies to MAOIs, not routine SSRI-to-SSRI switches.\nالانتظار أسبوعين ده مع MAOI مش بين اتنين SSRI.",
+        "D": "A 5-week washout applies only when switching from fluoxetine to an MAOI.\nالانتظار 5 أسابيع فقط من fluoxetine إلى MAOI.",
+        "E": "Overlapping full doses for a month raises serotonin syndrome risk.\nأخذ جرعتين كاملتين مع بعض لمدة شهر بيرفع خطر متلازمة السيروتونين."
       },
-      "trap_ar": "washout.",
+      "trap_ar": "فخ الامتحان: إنك تختار انتظار أسبوعين أو 5 أسابيع بين اتنين SSRI؛ المدد دي بتاعة MAOI فقط ومش لازمة هنا.",
       "source": "CANMAT 2023",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Both sertraline and citalopram are SSRIs with similar half-lives and mechanisms. Therefore, a direct switch (stop sertraline and start citalopram at an equivalent dose the next day) is generally safe and minimizes relapse or withdrawal.",
+      "rule_en": "(1) SSRI to SSRI switch (excluding fluoxetine or high-dose paroxetine to MAOI): direct switch at equivalent dose next day is usually appropriate (or brief cross-taper if high dose or sensitive patient). (2) Washout rules belong strictly to MAOIs: 14 days for standard SSRI/SNRI/MAOI, and 5 weeks from fluoxetine to an MAOI.",
+      "rule_ar": "(1) التحويل بين اتنين SSRI: غالباً تحويل مباشر تاني يوم بجرعة مكافئة (أو cross-taper بسيط مع الجرعات العالية أو paroxetine). (2) فترات الانتظار (washout) دي مخصوصة لـ MAOI: 14 يوم بشكل عام، و5 أسابيع من fluoxetine إلى MAOI.",
+      "trap_en": "Exam trap: picking a 2-week or 5-week washout for a routine SSRI-to-SSRI switch. Those long washouts leave patients untreated and belong strictly to MAOI switches."
     },
     {
       "id": "RQ-CNS-038",
@@ -41,17 +45,21 @@
         "E": "Bupropion"
       },
       "ans": "B",
-      "why_ar": "MAOI → 14 يوم. fluoxetine → MAOI: 5 أسابيع.",
+      "why_ar": "دواء phenelzine مثبط غير قابل للانعكاس لإنزيم MAO. الجسم بيحتاج 14 يوم على الأقل بعد وقفه عشان يصنّع إنزيم MAO جديد؛ بداية أي مضاد اكتئاب سيروتونيني قبل المدة دي بتعرض المريض لمتلازمة السيروتونين القاتلة.",
       "wrong": {
-        "A": "مش MAOI؛ مش محتاج 14 يوم.",
-        "C": "بيتحول ليه مباشرة من غير washout طويل؛ الـ 14 يوم للـ MAOI.",
-        "D": "بيتحول ليه مباشرة من غير washout طويل؛ الـ 14 يوم للـ MAOI.",
-        "E": "مش serotonergic."
+        "A": "Mirtazapine does not require a 14-day washout before switching to non-MAOI antidepressants.\nدواء mirtazapine مش محتاج انتظار 14 يوم مع غير MAOI.",
+        "C": "Citalopram is an SSRI that can usually be direct-switched or cross-tapered with non-MAOIs.\nدواء citalopram مش محتاج 14 يوم إلا قبل MAOI.",
+        "D": "Sertraline is an SSRI that only requires a 14-day washout before starting an MAOI, not other SSRIs.\nدواء sertraline يحتاج 14 يوم قبل MAOI فقط.",
+        "E": "Bupropion inhibits dopamine/norepinephrine rather than serotonin and needs no 14-day washout.\nدواء bupropion مش سيروتونيني ومش محتاج انتظار 14 يوم."
       },
-      "trap_ar": "fluoxetine (الاتجاه العكسي).",
+      "trap_ar": "فخ الامتحان: اقرأ اتجاه السؤال كويس؛ الدواء اللي محتاج 14 يوم قبل بداية أي سيروتونيني تاني هو phenelzine.",
       "source": "CANMAT 2023",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Phenelzine is an irreversible monoamine oxidase inhibitor (MAOI). The body needs at least 14 days after stopping phenelzine to regenerate fresh monoamine oxidase enzyme; starting a serotonergic antidepressant earlier risks life-threatening serotonin syndrome.",
+      "rule_en": "(1) Stopping irreversible MAOI (phenelzine, tranylcypromine) to ANY serotonergic drug: wait at least 14 days. (2) Stopping standard SSRI/SNRI to MAOI: wait 14 days. (3) Stopping fluoxetine to MAOI: wait at least 5 weeks (because norfluoxetine stays active for weeks).",
+      "rule_ar": "(1) من MAOI غير انتقائي (phenelzine أو tranylcypromine) إلى أي دواء سيروتونيني: انتظر 14 يوم على الأقل. (2) من معظم SSRI/SNRI إلى MAOI: انتظر 14 يوم. (3) من fluoxetine إلى MAOI: انتظر 5 أسابيع على الأقل.",
+      "trap_en": "Exam trap: picking citalopram or sertraline because SSRIs require waiting before MAOIs — read the exact direction in the stem: requires a washout BEFORE starting another serotonergic antidepressant (that points directly to phenelzine!)."
     },
     {
       "id": "RQ-CNS-040",
@@ -65,17 +73,21 @@
         "E": "Can reduce seizures in refractory epilepsy, especially in children"
       },
       "ans": "E",
-      "why_ar": "keto diet له دليل في refractory epilepsy.",
+      "why_ar": "النظام الغذائي الكيتوني (عالي الدهون ومنخفض الكربوهيدرات جداً) له دليل طبي مثبت كعلاج مساعد لتقليل عدد النوبات في الصرع المقاوم للأدوية، خصوصاً عند الأطفال.",
       "wrong": {
-        "A": "العكس؛ له دليل في تقليل النوبات المقاومة خصوصاً في الأطفال.",
-        "B": "أساسًا للأطفال.",
-        "C": "فيه دليل في الصرع المقاوم.",
-        "D": "مش بديل كامل."
+        "A": "The ketogenic diet reduces rather than worsens seizures in refractory epilepsy.\nبيقلل النوبات مش بيزودها.",
+        "B": "It is actually best established in children (though also used selectively in adults).\nدليله الأقوى في الأطفال مش الكبار فقط.",
+        "C": "There is solid randomized and clinical evidence supporting its use in refractory epilepsy.\nفيه دليل علمي قوي ومثبت ليه.",
+        "D": "It is adjunctive therapy and rarely replaces all antiseizure medications.\nهو علاج مساعد ونادراً ما يغني عن كل الأدوية."
       },
-      "trap_ar": "مبالغة.",
+      "trap_ar": "فخ الامتحان: إنك تختار إنه بيغني عن كل الأدوية (غلط، هو علاج مساعد) أو مالوش دليل طبي.",
       "source": "Epilepsy literature",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A ketogenic (high-fat, very-low-carbohydrate) diet has established clinical evidence as an adjunctive option to reduce seizure frequency in drug-resistant (refractory) epilepsy, especially in children.",
+      "rule_en": "(1) Ketogenic diet: evidence-based adjunct for refractory epilepsy (especially pediatric syndromes such as Lennox-Gastaut, Dravet, or GLUT1 deficiency). (2) Always supervised medically/dietitian due to GI upset, dyslipidemia, kidney stones, growth effects, and risk of ketosis; does NOT replace all antiseizure meds routinely.",
+      "rule_ar": "(1) النظام الكيتوني: خيار مساعد مثبت للصرع المقاوم خصوصاً في الأطفال. (2) يتطبق فقط تحت إشراف طبي وأخصائي تغذية، ولا يلغي أدوية الصرع بالكامل.",
+      "trap_en": "Exam trap: picking replaces all antiepileptics (false — it is adjunctive!) or has no evidence."
     },
     {
       "id": "RQ-CNS-042",
@@ -89,17 +101,21 @@
         "E": "Diaphoresis"
       },
       "ans": "C",
-      "why_ar": "SS: حرارة، عرق، إسهال، clonus، mydriasis، agitation.",
+      "why_ar": "العلامات الكلاسيكية لمتلازمة السيروتونين هي: ارتفاع الحرارة، الرعشة/الـ clonus وزيادة الانعكاسات، التهيج، التعرق الغزير، الإسهال، وسرعة النبض واتساع حدقة العين. أما زغللة العين (blurred vision) فهي من أعراض التسمم الكولينرجي المضاد (anticholinergic) مش السيروتونين.",
       "wrong": {
-        "A": "من علامات serotonin syndrome المعروفة، فمش هو الاستثناء.",
-        "B": "من علامات serotonin syndrome المعروفة، فمش هو الاستثناء.",
-        "D": "من علامات serotonin syndrome المعروفة، فمش هو الاستثناء.",
-        "E": "من علامات serotonin syndrome المعروفة، فمش هو الاستثناء."
+        "A": "Hyperthermia is a classic dangerous sign of serotonin syndrome.\nارتفاع الحرارة عرض أساسي وخطير في متلازمة السيروتونين.",
+        "B": "Clonus and hyperreflexia are the hallmark neuromuscular diagnostic features of serotonin syndrome.\nالـ clonus وزيادة الانعكاسات أهم علامة تشخيصية ليه.",
+        "D": "Diarrhea reflects excess gut serotonin stimulation (classic feature).\nالإسهال علامة كلاسيكية لزيادة السيروتونين في الأمعاء.",
+        "E": "Diaphoresis (sweating) is a classic autonomic feature (contrasting dry skin in anticholinergic toxicity).\nالتعرق الغزير علامة كلاسيكية عكس جفاف الجلد في مضاد الكولين."
       },
-      "trap_ar": "EXCEPT.",
+      "trap_ar": "فخ الامتحان: إنك تختار الإسهال؛ السيروتونين بيزود حركة الأمعاء فالإسهال علامة كلاسيكية جداً، أما الزغللة فمضاد كولين.",
       "source": "Hunter criteria",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Classic features of serotonin syndrome include hyperthermia, clonus/hyperreflexia, agitation, diaphoresis, diarrhea, tachycardia, and mydriasis (dilated pupils). Blurred vision is typical of ANTICHOLINERGIC toxicity, NOT serotonin syndrome.",
+      "rule_en": "(1) Serotonin syndrome triad (Hunter criteria): autonomic instability (hyperthermia, diaphoresis, tachycardia, diarrhea), neuromuscular excess (CLONUS, hyperreflexia, tremor), and mental status change (agitation, confusion). (2) Contrast anticholinergic toxicity: dry skin/mouth, urinary retention, constipation, blurred vision, delirium (no clonus, normal reflexes). (3) Contrast NMS: lead-pipe rigidity, bradykinesia, antipsychotics.",
+      "rule_ar": "(1) ثلاثي متلازمة السيروتونين: خلل ذاتي (حرارة، عرق، تسارع قلب، إسهال)، زيادة عضلية عصبية (clonus وزيادة انعكاسات)، وتغير وعي (تهيج ولخبطة). (2) فرق عن التسمم المضاد للكولين: جفاف جلد وفم، احتباس بول، إمساك، وزغللة عين. (3) فرق عن NMS: تيبس شديد (lead-pipe) مع مضادات الذهان.",
+      "trap_en": "Exam trap: picking diarrhea thinking GI symptoms do not fit — serotonin drives rapid gut motility (diarrhea = classic!), whereas anticholinergics cause constipation and blurred vision."
     },
     {
       "id": "RQ-CNS-054",
@@ -113,17 +129,21 @@
         "E": "Maintenance"
       },
       "ans": "C",
-      "why_ar": "ambivalent مع خلال 6 شهور = contemplation.",
+      "why_ar": "حسب نموذج مراحل التغيير، الشخص اللي معترف بالمشكلة وبيفكر يبطل خلال 6 شهور بس لسه متردد ومش متأكد يبقى في مرحلة التفكير (contemplation).",
       "wrong": {
-        "A": "مش ناوي خالص.",
-        "B": "ناوي خلال شهر وعنده خطة.",
-        "D": "بطّل فعلًا.",
-        "E": "مبطّل أكتر من 6 شهور."
+        "A": "Precontemplation describes someone not considering change within 6 months.\nما قبل التفكير لما ما يكونش بيفكر في الإقلاع خالص خلال 6 شهور.",
+        "B": "Preparation describes readiness to quit within the next 30 days with active planning.\nالتحضير لما يكون جاهز يبطل خلال 30 يوم.",
+        "D": "Action means the patient has already actively quit (less than 6 months).\nالتنفيذ يعني بطّل فعلاً أقل من 6 شهور.",
+        "E": "Maintenance means sustained cessation for 6 months or longer.\nالصيانة يعني بطّل بقاله 6 شهور أو أكتر."
       },
-      "trap_ar": "preparation.",
+      "trap_ar": "فخ الامتحان: إنك تختار التحضير (لازم خلال 30 يوم) أو ما قبل التفكير (رافض أصلاً).",
       "source": "Transtheoretical model",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In the Transtheoretical Model (Stages of Change), a person who acknowledges a problem and considers quitting within the next 6 months — yet feels ambivalent ('not sure') — is in the CONTEMPLATION stage.",
+      "rule_en": "(1) Precontemplation: not considering quitting in the next 6 months (raise awareness). (2) Contemplation: considering quitting within 6 months, ambivalent (explore pros and cons). (3) Preparation: ready within 30 days (set quit date, make plan). (4) Action: quit less than 6 months ago. (5) Maintenance: quit 6 months or longer.",
+      "rule_ar": "(1) precontemplation: مش ناوي خلال 6 شهور. (2) contemplation: بيفكر خلال 6 شهور بس متردد (نناقش المميزات والعيوب). (3) preparation: جاهز خلال 30 يوم (نحدد ميعاد وخطة). (4) action: بطّل أقل من 6 شهور. (5) maintenance: بطّل 6 شهور أو أكتر.",
+      "trap_en": "Exam trap: picking preparation (requires intent within 30 days / taking concrete steps) or precontemplation (no intent to quit)."
     },
     {
       "id": "RQ-CNS-068",
@@ -137,17 +157,21 @@
         "E": "Bupropion"
       },
       "ans": "E",
-      "why_ar": "bupropion، mirtazapine، vortioxetine.",
+      "why_ar": "دواء bupropion (بيشتغل على النورأدرينالين والدوبامين مش السيروتونين) ملوش تأثير سيروتونيني مباشر، وعشان كده هو أقل مضاد اكتئاب يسبب ضعف جنسي (وكمان mirtazapine وvortioxetine قليلين).",
       "wrong": {
-        "A": "عالي.",
-        "B": "عالي.",
-        "C": "من الأعلى.",
-        "D": "عالي."
+        "A": "Clomipramine (strong serotonergic TCA) causes very high rates of sexual dysfunction.\nدواء clomipramine من أعلى الأدوية في الضعف الجنسي.",
+        "B": "Sertraline commonly causes SSRI-related sexual dysfunction.\nدواء sertraline بيسبب ضعف جنسي بشكل شائع.",
+        "C": "Paroxetine has the highest sexual dysfunction rate among SSRIs.\nدواء paroxetine هو الأعلى بين SSRIs في الضعف الجنسي.",
+        "D": "Venlafaxine (SNRI) commonly causes sexual dysfunction.\nدواء venlafaxine بيسبب ضعف جنسي بشكل شائع."
       },
-      "trap_ar": "sertraline.",
+      "trap_ar": "فخ الامتحان: إنك تختار paroxetine أو clomipramine — دول من أكتر الأدوية اللي بتعمل ضعف جنسي!",
       "source": "CANMAT 2023",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Bupropion (a norepinephrine-dopamine reuptake inhibitor, NDRI) has no direct serotonergic mechanism and therefore causes the LEAST sexual dysfunction among antidepressants (other low-risk options include mirtazapine and vortioxetine).",
+      "rule_en": "(1) Antidepressants with lowest sexual dysfunction: bupropion, mirtazapine, vortioxetine, moclobemide. (2) Highest sexual dysfunction: paroxetine, clomipramine, sertraline, venlafaxine, fluoxetine, citalopram. (3) Never give bupropion with seizure history or eating disorders (anorexia/bulimia).",
+      "rule_ar": "(1) أقل مضادات الاكتئاب في الضعف الجنسي: bupropion، mirtazapine، vortioxetine. (2) الأعلى: paroxetine، clomipramine، venlafaxine، sertraline. (3) ممنوع bupropion مع التشنجات أو اضطرابات الأكل.",
+      "trap_en": "Exam trap: picking paroxetine or clomipramine — those are actually among the WORST offenders for sexual side effects!"
     },
     {
       "id": "RQ-CNS-071",
@@ -161,17 +185,21 @@
         "E": "1 day"
       },
       "ans": "C",
-      "why_ar": "لو مفيش تحسن ≥20% بعد 2–4 أسابيع → optimize.",
+      "why_ar": "حسب إرشادات CANMAT الكندية، مضادات الاكتئاب بتظهر أول تحسن عادة خلال 2 إلى 4 أسابيع، بينما الأثر الكامل غالباً بيحتاج 6 إلى 8 أسابيع على جرعة مناسبة.",
       "wrong": {
-        "A": "التحسن يبدأ 2–4 أسابيع.",
-        "B": "مش فوري.",
-        "D": "متأخر جدًا.",
-        "E": "محتاج أسابيع."
+        "A": "Waiting 12 weeks is far too long before evaluating response.\nالانتظار 12 أسبوع طويل جداً.",
+        "B": "Antidepressants do not relieve depression immediately.\nمضادات الاكتئاب مش بتشتغل فوراً.",
+        "D": "6 months is near the minimum continuation phase after remission, not onset time.\nستة شهور دي مدة الاستمرار بعد التحسن.",
+        "E": "One day is far too early for mood improvement.\nيوم واحد بدري جداً."
       },
-      "trap_ar": "'لازم 8 أسابيع قبل أي تعديل'.",
+      "trap_ar": "فخ الامتحان: إنك تتوقع مفعول فوري أو تستنى 12 أسبوع أو 6 شهور قبل ما تقيم الفعالية.",
       "source": "CANMAT 2023",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under CANMAT guidelines, antidepressants typically produce early symptom improvement within 2 to 4 weeks, while full therapeutic response generally requires 6 to 8 weeks on an adequate dose.",
+      "rule_en": "(1) Timeline: side effects start first (days 1 to 7); early improvement 2 to 4 weeks (if less than 20 to 25 percent improvement at 2 to 4 weeks on adequate dose, optimize or switch per CANMAT); full response 6 to 8 weeks. (2) Continue 6 to 9 months after first episode remission to prevent relapse.",
+      "rule_ar": "(1) الجدول الزمني: الأعراض الجانبية تظهر الأول (أول أسبوع)؛ التحسن المبكر 2 إلى 4 أسابيع (لو مفيش تحسن 20 إلى 25 بالمئة نراجع أو نغير الجرعة)؛ الأثر الكامل 6 إلى 8 أسابيع. (2) الاستمرار 6 إلى 9 شهور بعد التحسن لمنع الانتكاسة.",
+      "trap_en": "Exam trap: picking immediately or waiting 12 weeks/6 months before adjusting an ineffective dose."
     },
     {
       "id": "RQ-CNS-090",
@@ -185,17 +213,21 @@
         "E": "Venlafaxine"
       },
       "ans": "C",
-      "why_ar": "mirtazapine بيزود الشهية والنوم.",
+      "why_ar": "في مريض سرطان رئة بيعاني من فقدان شهية ونحافة شديدة واكتئاب حاد، دواء mirtazapine مثالي لأنه بيفتح الشهية وبيزود الوزن، وبيقلل الغثيان (بيقفل 5-HT3)، وكمان بيحسن النوم.",
       "wrong": {
-        "A": "بيقلل الشهية.",
-        "B": "anticholinergic.",
-        "D": "بيقلل الشهية.",
-        "E": "مالوش ميزة هنا."
+        "A": "Bupropion suppresses appetite and promotes weight loss, worsening cancer cachexia.\nدواء bupropion بيقلل الشهية والوزن فبيسوء الحالة.",
+        "B": "Paroxetine is anticholinergic and causes sexual dysfunction without mirtazapine's anti-nausea/appetite niche.\nدواء paroxetine أقل ملائمة هنا من mirtazapine.",
+        "D": "Fluoxetine is activating and can reduce appetite early, worsening cachexia.\nدواء fluoxetine ممكن يقلل الشهية وينزل الوزن.",
+        "E": "Venlafaxine frequently causes nausea and lacks strong appetite stimulation.\nدواء venlafaxine بيعمل غثيان ومش فاتح للشهية."
       },
-      "trap_ar": "bupropion (بيستخدم للتدخين).",
+      "trap_ar": "فخ الامتحان: إنك تختار bupropion (ده بيسد النفس ويزود خسسان الوزن في مريض أورام!).",
       "source": "CANMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In a patient with lung cancer (NSCLC), anorexia/cachexia, and severe depression, mirtazapine is ideal because its H1/5-HT2C blockade stimulates appetite and promotes weight gain, its 5-HT3 blockade reduces nausea, and it improves sleep.",
+      "rule_en": "(1) Mirtazapine clinical niche: depression + insomnia + anorexia/weight loss/cachexia/nausea (e.g., cancer or frail elderly). (2) Take at bedtime; note lower doses (7.5 to 15 mg) are often more sedating than higher doses (30 to 45 mg). (3) Avoid bupropion in anorexia/weight loss!",
+      "rule_ar": "(1) دور mirtazapine المثالي: اكتئاب مع أرق وفقدان شهية ونحافة أو غثيان (زي مرضى الأورام أو كبار السن). (2) يتاخد قبل النوم؛ الجرعات الصغيرة (7.5 إلى 15 مج) غالباً منومة أكتر من العالية. (3) تجنب bupropion مع النحافة وفقدان الشهية!",
+      "trap_en": "Exam trap: picking bupropion (which reduces appetite and worsens weight loss in cachexia!)."
     },
     {
       "id": "RQ-CNS-096",
@@ -209,17 +241,21 @@
         "E": "Paroxetine"
       },
       "ans": "E",
-      "why_ar": "paroxetine: anticholinergic + discontinuation مع وزن.",
+      "why_ar": "دواء paroxetine هو أقوى دواء بين عائلة SSRI في التأثير المضاد للكولين (anticholinergic)، وده بيعمل جفاف فم، إمساك، احتباس بول، زغللة، ومشاكل ذاكرة عند كبار السن (تحذير Beers Criteria).",
       "wrong": {
-        "A": "قليل.",
-        "B": "قليل.",
-        "C": "قليل.",
-        "D": "قليل."
+        "A": "Fluvoxamine is famous for potent CYP1A2/2C19 inhibition, not anticholinergic potency.\nدواء fluvoxamine مشهور بتثبيط CYP1A2 و2C19.",
+        "B": "Sertraline has minimal anticholinergic effect (may even cause mild loose stools).\nدواء sertraline تأثيره المضاد للكولين ضعيف جداً.",
+        "C": "Citalopram has minimal anticholinergic effects (main issue is dose-dependent QT prolongation).\nدواء citalopram مشكلته الأساسية QT مش anticholinergic.",
+        "D": "Escitalopram is well tolerated with minimal anticholinergic action.\nدواء escitalopram نقي جداً وتأثيره المضاد للكولين ضعيف."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "فخ الامتحان: إنك تختار sertraline أو escitalopram؛ دول الأنظف والأخف، أما paroxetine فهو الأعلى anticholinergic.",
       "source": "Beers",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Paroxetine has the strongest muscarinic (anticholinergic) receptor blockade among the SSRIs, leading to dry mouth, constipation, urinary retention, blurred vision, and cognitive impairment in older adults (Beers Criteria warning).",
+      "rule_en": "(1) Paroxetine is the 'problem SSRI' for seniors: highest anticholinergic effect, strongest CYP2D6 inhibition (avoid with tamoxifen!), highest sexual dysfunction, weight gain, shortest half-life (severe discontinuation), and pregnancy cardiac risk (avoid in pregnancy). (2) Preferred SSRIs in elderly: sertraline, escitalopram, or citalopram.",
+      "rule_ar": "(1) paroxetine هو أصعب SSRI في كبار السن: أعلى anticholinergic، أقوى تثبيط لـ CYP2D6 (ممنوع مع tamoxifen!)، أعلى ضعف جنسي وزيادة وزن، أعراض انقطاع شديدة، ومش مفضل في الحمل. (2) المفضلين في المسنين: sertraline أو escitalopram أو citalopram.",
+      "trap_en": "Exam trap: picking sertraline or escitalopram — those are the cleanest SSRIs, whereas paroxetine carries the heaviest anticholinergic burden."
     },
     {
       "id": "RQ-CNS-128",
@@ -233,17 +269,21 @@
         "E": "Hypoglycemia only"
       },
       "ans": "D",
-      "why_ar": "QT + CYP1A2/3A4 inhibition.",
+      "why_ar": "دواء ciprofloxacin بيطوّل موجة QT (تأثير إضافي خطير مع الميثادون يزود خطر Torsades de Pointes) وكمان بيثبط CYP1A2/3A4 فيرفع مستوى الميثادون في الدم (فيزيد النعاس وتثبيط التنفس وإطالة QT).",
       "wrong": {
-        "A": "العكس.",
-        "B": "فيه.",
-        "C": "عرض جانبي معروف لـ FQ بس مش التداخل الأهم مع methadone.",
-        "E": "FQ ممكن تأثر على السكر بس الأخطر هنا QT مع مستوى methadone."
+        "A": "CYP inhibition raises methadone levels rather than lowering them.\nتثبيط الإنزيمات بيرفع الميثادون مش بينزله.",
+        "B": "This is a serious, well-known cardiac and pharmacokinetic interaction.\nده تفاعل خطير ومشهور جداً.",
+        "C": "Focusing only on tendons misses life-threatening QT prolongation and Torsades de Pointes.\nالتركيز على الأوتار فقط بيفوت خطر توقف القلب من QT.",
+        "E": "Dysglycemia is a secondary warning, missing the critical methadone QT interaction.\nاضطراب السكر تحذير عام لكنه بيفوت التفاعل القلبي الأخطر مع الميثادون."
       },
-      "trap_ar": "tendon.",
+      "trap_ar": "فخ الامتحان: إنك تختار تمزق الأوتار فقط أو هبوط السكر فقط وتتجاهل خطر إطالة QT ورفع الميثادون.",
       "source": "Interactions",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ciprofloxacin both prolongs the QT interval (additive risk with methadone for Torsades de Pointes) AND inhibits CYP1A2/CYP3A4 modestly, which can elevate methadone levels (increasing sedation, respiratory depression, and further QT prolongation).",
+      "rule_en": "(1) Methadone + fluoroquinolone (ciprofloxacin/moxifloxacin): avoid if possible due to additive QT prolongation + CYP inhibition; monitor ECG/QTc and signs of opioid toxicity (sedation, slowed breathing) if unavoidable. (2) Also note methadone QT risk with macrolides (azithromycin/clarithromycin), ondansetron, haloperidol, citalopram, fluconazole.",
+      "rule_ar": "(1) الميثادون مع الفلوروكينولونات (ciprofloxacin أو moxifloxacin): نتجنبهم لو أمكن بسبب إطالة QT المتراكمة ورفع مستوى الميثادون؛ لو مضطرين نتابع ECG وأعراض زيادة الأفيون. (2) أدوية تانية بتطوّل QT مع الميثادون: الماكروليدات، ondansetron، haloperidol، citalopram، fluconazole.",
+      "trap_en": "Exam trap: picking tendon rupture only or hypoglycemia only — ignoring the dual QT and methadone-level interaction!"
     },
     {
       "id": "RQ-CNS-139",
@@ -257,17 +297,21 @@
         "E": "Overlap full doses 1 month"
       },
       "ans": "C",
-      "why_ar": "paroxetine قصير → discontinuation.",
+      "why_ar": "دواء paroxetine عمره النصفي قصير ومالوش ناتج فعال وكمان مضاد للكولين، فإيقافه فجأة بيعمل متلازمة انقطاع شديدة جداً (FINISH). عشان كده التحويل إلى venlafaxine بيتم بتدرج متقاطع (cross-taper).",
       "wrong": {
-        "A": "discontinuation.",
-        "B": "ده للفلوكستين؛ هيعمل انسحاب.",
-        "D": "جرعة عالية فجأة مع وقف paroxetine فجأة = آثار جانبية وdiscontinuation.",
-        "E": "خطر serotonin syndrome."
+        "A": "Abruptly stopping paroxetine triggers severe discontinuation syndrome; 2-week washout is only for MAOIs.\nالوقف المفاجئ بيعمل أعراض انقطاع شديدة.",
+        "B": "A 5-week washout is strictly for fluoxetine to an MAOI.\nالانتظار 5 أسابيع ده من fluoxetine إلى MAOI فقط.",
+        "D": "Direct switching to a double dose of venlafaxine risks serotonin excess, hypertension, and nausea.\nالتحويل لضعف الجرعة فوراً خطر جداً.",
+        "E": "Overlapping full doses for 1 month raises serotonin syndrome risk.\nجمع الجرعتين كاملتين شهر كامل بيرفع خطر متلازمة السيروتونين."
       },
-      "trap_ar": "washout.",
+      "trap_ar": "فخ الامتحان: إنك تختار انتظار أسبوعين أو 5 أسابيع — ده بيدخل المريض في أعراض انقطاع عنيفة وانتكاسة.",
       "source": "CANMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Paroxetine has a short half-life with no active metabolite and high anticholinergic activity, making abrupt cessation infamous for severe SSRI discontinuation syndrome (FINISH). Switching to venlafaxine requires a gentle cross-taper.",
+      "rule_en": "(1) Never stop paroxetine or venlafaxine abruptly! (2) High-risk SSRI/SNRI switches: cross-taper carefully over 1 to 4 weeks (monitoring for both withdrawal and serotonin excess). (3) Washout (14 days / 5 weeks) is only for MAOIs.",
+      "rule_ar": "(1) ممنوع أبداً وقف paroxetine أو venlafaxine فجأة! (2) التحويل بينهم يتم بـ cross-taper تدريجي على 1 إلى 4 أسابيع مع مراقبة أعراض الانقطاع والسيروتونين. (3) فترات الانتظار الطويلة لـ MAOI فقط.",
+      "trap_en": "Exam trap: picking a 2-week or 5-week washout — causes horrible withdrawal AND relapse!"
     },
     {
       "id": "RQ-CNS-142",
@@ -281,17 +325,21 @@
         "E": "Dissociation/euphoria, hallucinations, tachycardia, hypertension; serotonin syndrome with SSRIs"
       },
       "ans": "E",
-      "why_ar": "DXM: NMDA antagonist → dissociation.",
+      "why_ar": "بجرعات عالية غير طبية، دواء dextromethorphan (DXM) بيشتغل كمقفل لمستقبلات NMDA (زي الكيتامين) ومثبط لإعادة امتصاص السيروتونين، وده بيؤدي إلى انفصال عن الواقع، نشوة، هلاوس، تسارع قلب، وارتفاع ضغط — وكمان متلازمة سيروتونين لو معاه SSRI أو MAOI.",
       "wrong": {
-        "A": "مش متوقع.",
-        "B": "فيه dissociation وtachycardia وخطر serotonin، مش sedation بس.",
-        "C": "ده شكل تسمم الأفيونات؛ DXM بيعمل تسارع وضغط عالي.",
-        "D": "الجرعة العالية بتعمل dissociation وهلاوس مش إمساك بس."
+        "A": "DXM abuse does not classically present as hypoglycemia.\nمش بيظهر بهبوط سكر.",
+        "B": "High-dose DXM produces prominent dissociation, hallucinations, and sympathetic stimulation, not sedation only.\nالجرعات العالية بتعمل هلاوس وانفصال وتهيج مش نعاس فقط.",
+        "C": "Bradycardia and miosis describe pure opioid toxicity (morphine/heroin/fentanyl), not high-dose DXM.\nبطء القلب وضيق الحدقة ده تسمم أفيون نقي مش DXM.",
+        "D": "Constipation only describes mild opioid effect and misses DXM's dissociative/sympathetic toxicity.\nالإمساك فقط بيفوّت أعراض الانفصال والقلب الخطيرة."
       },
-      "trap_ar": "opioid.",
+      "trap_ar": "فخ الامتحان: إنك تختار بطء النبض وضيق الحدقة باعتباره مشتق أفيون! بالعكس، DXM بيعمل انفصال وهلاوس وتسارع قلب وضغط عالي.",
       "source": "DXM misuse",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "At high recreational doses, dextromethorphan (DXM) acts as an NMDA receptor antagonist (similar to ketamine/PCP) and serotonin reuptake inhibitor, leading to dissociation, euphoria, hallucinations, tachycardia, hypertension — and serotonin syndrome if combined with SSRIs/MAOIs.",
+      "rule_en": "(1) DXM toxicity (high dose / 'robotripping'): dissociation, hallucinations, agitation, tachycardia, hypertension, dilated pupils, ataxia. (2) Severe risk: serotonin syndrome when combined with SSRIs, SNRIs, MAOIs, or linezolid. (3) Contrast pure opioid overdose (bradycardia, miosis, respiratory depression, constipation).",
+      "rule_ar": "(1) تسمم DXM بجرعات عالية: انفصال عن الواقع، هلاوس، تهيج، تسارع قلب، ضغط عالي، اتساع حدقة. (2) خطر شديد لمتلازمة السيروتونين مع SSRI أو SNRI أو MAOI. (3) قارن بتسمم الأفيون النقي (بطء قلب، ضيق حدقة، تثبيط تنفس، إمساك).",
+      "trap_en": "Exam trap: picking bradycardia and miosis because DXM is a cough suppressant related to morphine! Unlike classic opioids, DXM causes dissociation, tachycardia, and hypertension."
     },
     {
       "id": "RQ-CNS-154",
@@ -305,17 +353,21 @@
         "E": "Citalopram"
       },
       "ans": "B",
-      "why_ar": "mirtazapine: مفيش bleeding/QT كبير/مفيش BP.",
+      "why_ar": "المريض عمره 71 سنة وعنده مرض شرايين تاجية وفشل قلب وقرحة معدة سابقة وماشي على أسبرين. أدوية SSRI بترفع خطر نزيف المعدة مع الأسبرين، وamitriptyline سام للقلب وعالي anticholinergic، وvenlafaxine بيرفع الضغط. عشان كده mirtazapine هو الأفضل والأأمن هنا.",
       "wrong": {
-        "A": "تداخلات كتير.",
-        "C": "سام للقلب.",
-        "D": "بيرفع الضغط.",
-        "E": "QT ونزيف مع ASA وقرحة سابقة."
+        "A": "Fluoxetine adds upper GI bleeding risk with ASA and has potent CYP interactions/long half-life in older adults.\nدواء fluoxetine بيزود نزيف المعدة مع الأسبرين وعنده تفاعلات كتير.",
+        "C": "Amitriptyline is strongly contraindicated/Beers-listed in older adults with CAD and HFrEF (orthostasis, arrhythmia, delirium).\nدواء amitriptyline خطر جداً في المسنين ومرضى القلب.",
+        "D": "Venlafaxine can raise BP/HR and adds GI bleeding risk with ASA.\nدواء venlafaxine بيرفع الضغط ويزود خطر النزيف.",
+        "E": "Citalopram raises GI bleed risk with ASA and carries dose-dependent QT prolongation risk (max 20 mg/day above age 60).\nدواء citalopram بيزود نزيف المعدة وعنده تحذير QT (حد أقصى 20 مج فوق 60 سنة)."
       },
-      "trap_ar": "sertraline (مش في الاختيارات).",
+      "trap_ar": "فخ الامتحان: إنك تختار citalopram أو fluoxetine تلقائياً وتنسى قرحة المعدة مع الأسبرين وخطر QT في كبار السن.",
       "source": "CANMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "This 71-year-old has CAD, HFrEF, and a prior GI ulcer on ASA. SSRIs (fluoxetine, citalopram) increase upper GI bleeding risk when combined with ASA, amitriptyline causes cardiotoxicity/anticholinergic delirium, and venlafaxine can raise blood pressure. Therefore, mirtazapine is the safest and best option (minimal GI bleeding, minimal QT risk, no BP surge).",
+      "rule_en": "(1) SSRIs + ASA/NSAIDs/anticoagulants impair platelet serotonin uptake and raise upper GI bleed risk (add PPI if SSRI is required). (2) Mirtazapine avoids significant platelet bleeding risk, QT prolongation, and BP elevation — great fit for CAD + HFrEF + prior ulcer.",
+      "rule_ar": "(1) أدوية SSRI مع الأسبرين أو المسكنات أو المسيلات بترفع خطر نزيف المعدة (بنضيف PPI لو مضطرين ليها). (2) دواء mirtazapine بيتفادى خطر النزيف وQT وارتفاع الضغط فمثالي للحالة دي.",
+      "trap_en": "Exam trap: picking citalopram or fluoxetine automatically — missing the prior GI ulcer on ASA (platelet bleeding synergy!) and citalopram's QT limit in older adults (max 20 mg over age 60!)."
     },
     {
       "id": "RQ-CNS-167",
@@ -356,17 +408,21 @@
         "E": "Stroke"
       },
       "ans": "A",
-      "why_ar": "paroxetine قصير t½.",
+      "why_ar": "الدوخة وإحساس كهرباء المخ (brain zaps) والعصبية بعد الوقف المفاجئ لـ paroxetine هي متلازمة الانقطاع الكلاسيكية (FINISH). الحل الصحيح هو إعادة الدواء (الأعراض بتختفي خلال يوم أو اتنين) وبعدين سحبه ببطء على أسابيع.",
       "wrong": {
-        "B": "فيه fever/clonus.",
-        "C": "مش النمط ده.",
-        "D": "خلال أيام = discontinuation.",
-        "E": "مش متوافق مع الصورة."
+        "B": "Serotonin syndrome occurs with excess serotonergic drugs (fever, clonus), not after stopping paroxetine.\nمتلازمة السيروتونين بتحصل من زيادة الدواء مش بعد وقفه.",
+        "C": "Withdrawal seizures are classic for alcohol/benzodiazepines, not SSRIs.\nتشنجات الانسحاب دي بتاعة الكحول والبنزوديازيبينات مش SSRIs.",
+        "D": "Relapse develops gradually over weeks to months without acute dizziness/brain zaps.\nالانتكاسة بتيجي ببطء على أسابيع ومفيش معاها كهرباء في المخ.",
+        "E": "Acute bilateral brain zaps right after stopping paroxetine indicate SSRI discontinuation, not stroke.\nإحساس الكهرباء بعد وقف paroxetine مباشرة علامة انقطاع مش جلطة."
       },
-      "trap_ar": "relapse.",
+      "trap_ar": "فخ الامتحان: الخلط بين متلازمة الانقطاع (بعد وقف مفاجئ مع كهرباء في المخ) وبين متلازمة السيروتونين أو انتكاسة الاكتئاب.",
       "source": "CANMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dizziness, 'brain zaps' (electric-shock sensations), and irritability right after abruptly stopping short-half-life paroxetine are classic SSRI discontinuation syndrome (mnemonic: FINISH). The right action is to restart paroxetine (symptoms usually resolve in 1 to 2 days) and then taper slowly over weeks.",
+      "rule_en": "(1) FINISH mnemonic: Flu-like symptoms, Insomnia, Nausea, Imbalance (dizziness), Sensory disturbances ('brain zaps'), Hyperarousal (irritability/anxiety). (2) Highest risk: paroxetine and venlafaxine (lowest risk: fluoxetine). (3) Fix: reinstate previous dose and taper slowly (or bridge with fluoxetine if stubborn).",
+      "rule_ar": "(1) اختصار FINISH: أعراض شبيهة بالإنفلونزا، أرق، غثيان، دوخة/عدم اتزان، تنميل/صدمات كهربائية في الراس، وعصبية/قلق. (2) الأعلى خطورة: paroxetine وvenlafaxine. (3) العلاج: نرجع الدواء ونسحبه ببطء على أسابيع.",
+      "trap_en": "Exam trap: confusing discontinuation syndrome (abrupt STOP + brain zaps) with serotonin syndrome (excess/NEW serotonergic drug + fever/clonus) or depression relapse (gradual return over weeks, no brain zaps)."
     },
     {
       "id": "RQ-CNS-174",
@@ -434,17 +490,21 @@
         "E": "Amoxicillin + PPI"
       },
       "ans": "B",
-      "why_ar": "تجميع دوائين QT = أعلى خطر TdP.",
+      "why_ar": "الجمع بين دوائين الاتنين بيطوّلوا موجة QT — وهما citalopram مع ondansetron — بيعمل أعلى خطر متراكم لاضطراب ضربات القلب القاتل (Torsades de Pointes).",
       "wrong": {
-        "A": "خطر بسيط.",
-        "C": "مفيش QT.",
-        "D": "مفيش QT.",
-        "E": "مفيش QT."
+        "A": "Neither sertraline nor acetaminophen carries major QT-prolonging risk.\nملهمش خطر QT كبير.",
+        "C": "Atorvastatin and ASA do not prolong the QT interval.\nمش بيطولوا QT.",
+        "D": "Metformin and ramipril do not prolong QT.\nمش بيطولوا QT.",
+        "E": "Amoxicillin and PPIs do not carry major direct QT prolongation (though chronic PPIs can lower Mg2+).\nمش بيطولوا QT بشكل مباشر زي citalopram مع ondansetron."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: باقي التركيبات كلها مفيهاش ولا دواء معروف بإطالة QT.",
       "source": "CredibleMeds",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Combining TWO known QT-prolonging drugs — citalopram plus ondansetron — creates the highest additive risk for QT prolongation and Torsades de Pointes (TdP).",
+      "rule_en": "(1) Major Health Canada QT-prolonging drugs to watch for stacking: citalopram/escitalopram, ondansetron, domperidone, fluoroquinolones, macrolides, azoles (fluconazole), amiodarone/sotalol, haloperidol/quetiapine, methadone. (2) Also correct low K+ and low Mg2+ immediately (major TdP amplifiers!).",
+      "rule_ar": "(1) أهم الأدوية اللي بتطوّل QT ونمنع تجميعها: citalopram/escitalopram، ondansetron، domperidone، الفلوروكينولونات، الماكروليدات، fluconazole، amiodarone/sotalol، haloperidol، الميثادون. (2) نصلح نقص البوتاسيوم والمغنيسيوم فوراً!",
+      "trap_en": "Exam trap: note none of the other pairs contain even one major QT-prolonging drug!"
     },
     {
       "id": "RQ-CNS-177",
@@ -458,17 +518,21 @@
         "E": "Hyperkalemia"
       },
       "ans": "D",
-      "why_ar": "domperidone وcitalopram الاتنين بيطولوا QT.",
+      "why_ar": "دواء citalopram ودواء domperidone الاتنين عليهم تحذيرات واضحة من Health Canada بخصوص إطالة موجة QT وخطر Torsades de Pointes. الجمع بينهم بيزود جداً خطر عدم انتظام القلب الخطير.",
       "wrong": {
-        "A": "الدومبيريدون/الستالوبرام مش بيعملوا هبوط سكر.",
-        "B": "الدومبيريدون مش سيروتونيني.",
-        "C": "مش التداخل الأساسي؛ الخطر QT.",
-        "E": "مش تداخل بينهم."
+        "A": "Neither drug typically causes hypoglycemia.\nمش بيعملوا هبوط سكر.",
+        "B": "Domperidone is a D2 antagonist, not serotonergic, so QT prolongation (not serotonin syndrome) is the hazard.\nالخطر هو إطالة QT مش متلازمة السيروتونين.",
+        "C": "Domperidone does not increase bleeding risk with citalopram specifically.\nمش تفاعل نزيف.",
+        "E": "Hyperkalemia is not the signature risk; in fact hypokalemia would worsen their shared QT danger.\nمش ارتفاع بوتاسيوم؛ بالعكس نقص البوتاسيوم بيزود خطر QT."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: إنك تختار متلازمة السيروتونين؛ دواء domperidone مقفل لمستقبلات الدوبامين مش سيروتونيني!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Both citalopram and domperidone carry explicit Health Canada warnings for dose-dependent QT prolongation and Torsades de Pointes. Using them together creates additive cardiac arrhythmia risk.",
+      "rule_en": "(1) Domperidone Health Canada max: 30 mg/day; avoid with strong CYP3A4 inhibitors, age over 60/heart disease, or other QT-prolonging drugs (like citalopram). (2) Citalopram Health Canada max: 40 mg/day (20 mg/day if age over 60, hepatic impairment, or CYP2C19 inhibitors/poor metabolizers).",
+      "rule_ar": "(1) domperidone حسب Health Canada: حد أقصى 30 مج/يوم؛ نتجنبه مع مثبطات CYP3A4 أو أمراض القلب أو أدوية QT زي citalopram. (2) citalopram: حد أقصى 40 مج/يوم (20 مج لو فوق 60 سنة أو ضعف كبد أو مثبطات CYP2C19).",
+      "trap_en": "Exam trap: picking serotonin syndrome — domperidone is a peripheral D2 antagonist, NOT a serotonergic agent!"
     },
     {
       "id": "RQ-CNS-182",
@@ -482,17 +546,21 @@
         "E": "Stop abruptly and start next day at high dose"
       },
       "ans": "C",
-      "why_ar": "SNRI → SSRI: cross-taper لتجنب discontinuation؛ مش محتاج washout طويل.",
+      "why_ar": "دواء venlafaxine عمره النصفي قصير وبيعمل أعراض انقطاع شديدة لو وقف فجأة. عشان كده التحويل منه إلى fluoxetine لازم يتم بتدرج متقاطع (cross-taper) أو سحب تدريجي لـ venlafaxine مع بداية fluoxetine.",
       "wrong": {
-        "A": "ده للـ MAOI.",
-        "B": "ازدواج وخطر serotonin.",
-        "D": "ده للعكس (fluoxetine → MAOI).",
-        "E": "discontinuation."
+        "A": "A 14-day washout is reserved for MAOIs.\nالانتظار 14 يوم ده مع MAOI فقط.",
+        "B": "Long-term combination of full-dose venlafaxine plus fluoxetine increases serotonin syndrome risk without routine benefit.\nجمعهم على طول بيرفع خطر متلازمة السيروتونين.",
+        "D": "A 5-week washout applies only after stopping fluoxetine before an MAOI.\nالانتظار 5 أسابيع فقط بعد fluoxetine وقبل MAOI.",
+        "E": "Abrupt cessation causes severe venlafaxine withdrawal and high-dose fluoxetine worsens side effects.\nالوقف المفاجئ بيعمل أعراض انقطاع عنيفة."
       },
-      "trap_ar": "wait.",
+      "trap_ar": "فخ الامتحان: إنك تختار انتظار 5 أسابيع (ده العكس: بعد وقف fluoxetine قبل MAOI فقط!).",
       "source": "CANMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Venlafaxine has a very short half-life and high risk of severe discontinuation syndrome if stopped abruptly. Therefore, switching from venlafaxine 150 mg to fluoxetine should be done via a cross-taper (or gradual taper of venlafaxine while initiating fluoxetine).",
+      "rule_en": "(1) Venlafaxine (SNRI) to SSRI: cross-taper slowly to avoid severe discontinuation (watch for serotonin excess). (2) Long washouts (14 days / 5 weeks) are reserved strictly for MAOIs.",
+      "rule_ar": "(1) من venlafaxine إلى SSRI: تدرج متقاطع بطيء لمنع أعراض الانقطاع مع مراقبة السيروتونين. (2) فترات الانتظار الطويلة لـ MAOI فقط.",
+      "trap_en": "Exam trap: picking wait 5 weeks (reversed! 5 weeks is only stopping FLUOXETINE before an MAOI) or stop abruptly."
     },
     {
       "id": "RQ-CNS-187",
@@ -506,17 +574,21 @@
         "E": "Low doses (10–25 mg at bedtime) are usually well tolerated; start low, go slow; side effects often fade"
       },
       "ans": "E",
-      "why_ar": "جرعة TCA للألم أقل بكتير من الاكتئاب؛ start low go slow.",
+      "why_ar": "في علاج آلام الأعصاب زي ألم ما بعد الحزام الناري (PHN)، دواء amitriptyline بيتكتب بجرعات أقل بكتير (10 إلى 25 مج قبل النوم) مقارنة بالاكتئاب (100 إلى 150 مج). البدء بجرعة صغيرة والزيادة ببطء وأخده قبل النوم بيخليه محتمل جداً والأعراض غالباً بتخف.",
       "wrong": {
-        "A": "مش دقيق.",
-        "B": "بيعمل نعاس فالأحسن بالليل.",
-        "C": "وصمة وغلط.",
-        "D": "عرض بسيط بيتحسن."
+        "A": "Even low doses can cause dry mouth or drowsiness initially; claiming rare at any dose is misleading.\nالآثار الجانبية شائعة بالجرعات العالية وممكن تظهر بسيط في الأول.",
+        "B": "Taking amitriptyline in the morning causes marked daytime sedation.\nأخده الصبح بيعمل نعاس شديد طول اليوم.",
+        "C": "Telling a PHN patient they are depressed is incorrect and breaks therapeutic rapport.\nده خطأ طبي وتواصل سيئ مع المريض.",
+        "D": "Mild dry mouth is manageable (sugar-free candy, water sips) and is not a reason to stop effective pain therapy.\nجفاف الفم البسيط يتعالج ومش سبب لوقف العلاج."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: إنك تختار الصبح (بيعمل نعاس شديد ووقوع بالنهار!) أو الوقف لمجرد جفاف الفم.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For neuropathic pain such as postherpetic neuralgia (PHN), amitriptyline is prescribed at much LOWER doses (10 to 25 mg at bedtime) than for depression (100 to 150 mg or higher). Starting low, going slow, and taking it at bedtime improves tolerability and side effects often fade.",
+      "rule_en": "(1) Reassure neuropathic-pain patients: low-dose TCA (prefer nortriptyline/desipramine in older adults over amitriptyline due to lower anticholinergic burden) treats nerve pain directly, NOT depression! (2) Take at bedtime, start low and go slow, manage dry mouth with sugar-free gum/sips of water (do NOT tell patient to stop abruptly).",
+      "rule_ar": "(1) طمّن المريض إن الجرعة الصغيرة دي لعلاج ألم الأعصاب مش عشان اكتئاب (ويفضل nortriptyline عن amitriptyline في كبار السن لأنه أخف anticholinergic). (2) يتاخد قبل النوم، نبدأ صغير ونرفع ببطء، ونعالج جفاف الفم بلُبان خالي من السكر أو رشفات مياه.",
+      "trap_en": "Exam trap: picking take in the morning (causes heavy daytime sedation and falls!) or stop if dry mouth."
     },
     {
       "id": "RQ-CNS-197",
@@ -530,17 +602,21 @@
         "E": "CBT and regular aerobic exercise"
       },
       "ans": "E",
-      "why_ar": "CBT ورياضة aerobic first-line non-drug للقلق.",
+      "why_ar": "العلاج المعرفي السلوكي (CBT) والرياضة الهوائية المنتظمة هما الاتنين علاجات غير دوائية خط أول مثبتة علمياً لاضطرابات القلق حسب CANMAT.",
       "wrong": {
-        "A": "بيزود القلق.",
-        "B": "العكس.",
-        "C": "بيسوء القلق.",
-        "D": "مش علاج."
+        "A": "Caffeine is a stimulant that worsens anxiety, tremor, and insomnia.\nالكافيين بيزود القلق والرعشة والأرق.",
+        "B": "Avoiding all activity worsens avoidance behaviour and anxiety.\nتجنب النشاط بيزود القلق.",
+        "C": "Alcohol causes rebound anxiety, sleep disruption, and substance-use risk.\nالكحول بيعمل ارتداد قلق وإدمان.",
+        "D": "Bed rest has no benefit for anxiety disorders.\nالراحة في السرير ملهاش فايدة للقلق."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: الكحول بيهدي مؤقتاً لكنه بيعمل ارتداد قلق أسوأ وإدمان.",
       "source": "CANMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Cognitive-behavioural therapy (CBT) and regular aerobic exercise are both evidence-based first-line non-pharmacologic treatments for anxiety disorders under CANMAT guidelines.",
+      "rule_en": "(1) First-line non-drug anxiety management: CBT, regular aerobic exercise, mindfulness/relaxation, sleep hygiene, minimizing caffeine/alcohol. (2) Avoid substances that worsen or mask anxiety (caffeine, alcohol, nicotine).",
+      "rule_ar": "(1) علاجات القلق غير الدوائية الخط الأول: CBT، الرياضة الهوائية، تمارين الاسترخاء، تنظيم النوم، وتقليل الكافيين والكحول. (2) تجنب الكافيين والكحول لأنهم بيزودوا القلق.",
+      "trap_en": "Exam trap: alcohol temporarily relaxes yet causes rebound anxiety, poor sleep, and dependence."
     },
     {
       "id": "RQ-CNS-207",
@@ -554,17 +630,21 @@
         "E": "Vitamin D deficiency"
       },
       "ans": "C",
-      "why_ar": "RLS: اعمل ferritin؛ لو أقل من 75 mcg/L ابدأ iron. أسباب تانية: CKD، حمل، أدوية (antihistamines، antidepressants، antipsychotics، metoclopramide).",
+      "why_ar": "نقص مخزون الحديد في المخ سبب شائع وقابل للعلاج لمتلازمة تململ الساقين (RLS). الإرشادات بتوصي بفحص الفيريتين وبدء الحديد لو الفيريتين أقل من 75 مكج/لتر.",
       "wrong": {
-        "A": "مش سبب معروف للـ RLS.",
-        "B": "مش سبب معروف لـ RLS؛ الحديد هو اللي بيتعالج.",
-        "D": "بيعمل neuropathy مش RLS.",
-        "E": "مش السبب الكلاسيكي."
+        "A": "Calcium deficiency is not the classic correctable cause of RLS.\nنقص الكالسيوم مش السبب الكلاسيكي لـ RLS.",
+        "B": "Zinc deficiency is not the main reversible cause of RLS.\nنقص الزنك مش السبب الأساسي.",
+        "D": "Vitamin B12 deficiency causes peripheral neuropathy/anemia, not classic low-ferritin RLS.\nنقص B12 بيعمل التهاب أعصاب وأنيميا مش هو نقص RLS الكلاسيكي.",
+        "E": "Vitamin D deficiency is not the primary reversible RLS target.\nنقص فيتامين D مش الهدف الأساسي."
       },
-      "trap_ar": "B12 علشان أعراض في الرجلين؛ الإجابة iron.",
+      "trap_ar": "فخ الامتحان: إنك تستنى الفيريتين ينزل تحت 15 (حد الأنيميا العادية)؛ في RLS الحد أعلى وهو 75 مكج/لتر!",
       "source": "AASM 2024 / TC · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Brain iron deficiency is a common, reversible cause of restless legs syndrome (RLS). Guidelines recommend checking serum ferritin and initiating iron therapy when ferritin is below 75 mcg/L (or transferrin saturation below 20 percent).",
+      "rule_en": "(1) RLS workup: check ferritin! Treat with iron if ferritin is below 75 mcg/L (even if hemoglobin is normal — no frank anemia needed!). (2) Aggravating drugs to review: first-gen antihistamines (diphenhydramine), SSRIs/SNRIs, mirtazapine, antipsychotics, metoclopramide. (3) Updated first-line chronic RLS note: alpha-2-delta ligands (gabapentin/pregabalin) are now favored over dopamine agonists (pramipexole/ropinirole) due to augmentation!",
+      "rule_ar": "(1) فحص RLS: قيس الفيريتين! ندي حديد لو أقل من 75 مكج/لتر حتى لو الهيموجلوبين طبيعي. (2) أدوية بتزود RLS: مضادات الهيستامين القديمة، SSRIs، mirtazapine، مضادات الذهان، وmetoclopramide. (3) التحديث الحديث: أدوية gabapentin وpregabalin مفضلة دلوقتي على pramipexole بسبب ظاهرة augmentation!",
+      "trap_en": "Exam trap: assuming ferritin must be below 15 to 30 mcg/L (general anemia cutoff) or picking vitamin B12/magnesium by reflex."
     },
     {
       "id": "RQ-CNS-210",
@@ -605,17 +685,21 @@
         "E": "3 hours"
       },
       "ans": "D",
-      "why_ar": "LRCUG: 6 ساعات على الأقل بعد الاستنشاق؛ أطول بعد الأكل (edibles). Health Canada: ممكن يمتد 24 ساعة.",
+      "why_ar": "حسب الإرشادات الكندية لتقليل مخاطر القنب (LRCUG) وHealth Canada، لازم الانتظار 6 ساعات على الأقل بعد استنشاق أو تدخين القنب قبل السواقة — ومدة أطول بعد الأكل (edibles) لأن التأثير ممكن يمتد لحد 24 ساعة.",
       "wrong": {
-        "A": "التأثير على القيادة بيستمر ساعات (≥6 ساعات).",
-        "B": "قصير.",
-        "C": "الإحساس مش مقياس.",
-        "E": "قصير."
+        "A": "30 minutes is dangerously short; THC peak impairment lasts hours.\nنص ساعة فترة خطرة جداً.",
+        "B": "1 hour is far too short after inhaling cannabis.\nساعة واحدة غير كافية تماماً.",
+        "C": "Subjective feeling does not reliably reflect driving impairment.\nالإحساس الشخصي مش مقياس موثوق للقدرة على السواقة.",
+        "E": "3 hours is shorter than the Canadian 6-hour minimum guideline.\nثلاث ساعات أقل من الحد الكندي (6 ساعات على الأقل)."
       },
-      "trap_ar": "4 ساعات من أرقام قديمة.",
+      "trap_ar": "فخ الامتحان: إنك تختار 3 ساعات أو إن المريض يسوق لو حاسس إنه كويس؛ الشعور الشخصي خادع وسرعة رد الفعل بتفضل بطيئة.",
       "source": "LRCUG 2017 / Health Canada · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under Canada's Lower-Risk Cannabis Use Guidelines (LRCUG) and Health Canada advisories, wait AT LEAST 6 hours after inhaling/smoking cannabis before driving — and wait longer after edibles (impairment lasts longer and can extend up to 24 hours).",
+      "rule_en": "(1) Canadian cannabis driving guidance: wait at least 6 hours after inhaled/smoked cannabis; wait longer after oral edibles (some people remain impaired up to 24 hours). (2) Do NOT drive if combining cannabis with alcohol (multiplicative impairment!).",
+      "rule_ar": "(1) إرشاد السواقة الكندي للقنب: 6 ساعات على الأقل بعد الاستنشاق؛ ومدة أطول بعد المأكولات (edibles) لحد 24 ساعة. (2) ممنوع السواقة لو القنب متاخد مع الكحول (التأثير بيتضاعف!).",
+      "trap_en": "Exam trap: picking 3 hours or driving is fine if they feel OK (subjective feeling misses delayed reaction time!)."
     },
     {
       "id": "RQ-CNS-245",
@@ -629,17 +713,21 @@
         "E": "Bulk-forming psyllium"
       },
       "ans": "C",
-      "why_ar": "docusate لوحده مش فعال؛ bulk ممكن يسوء مع شرب قليل.",
+      "why_ar": "الإمساك الناتج عن الأفيونات (OIC) سببه بطء حركة الأمعاء وزيادة امتصاص المياه. عشان كده علاجه والوقاية منه بتكون بملين محفز (senna أو bisacodyl) أو ملين أسموزي (PEG 3350 أو lactulose) أو الاتنين مع بعض — مش docusate لوحده ومش الألياف الكتير.",
       "wrong": {
-        "A": "مش لازم من غير red flags.",
-        "B": "stool softener لوحده ضعيف في إمساك الأفيون.",
-        "D": "loperamide بيعمل إمساك أكتر.",
-        "E": "خطر انحشار مع الأفيونات."
+        "A": "Routine OIC after 3 days can be treated immediately with proper laxatives (refer if red flags like obstruction/severe pain).\nممكن يتعالج بملينات صح طالما مفيش علامات انسداد.",
+        "B": "Docusate alone has no proven efficacy over placebo in opioid-induced constipation.\nدواء docusate لوحده غير فعال حسب الدراسات.",
+        "D": "Loperamide is an antidiarrheal opioid agonist that severely worsens constipation.\nدواء loperamide مضاد إسهال وهيزود الإمساك جداً.",
+        "E": "Bulk-forming psyllium can worsen bloating/gas and risk impaction when opioid-slowed motility and poor fluid intake coexist.\nالألياف ممكن تزود الغازات وتعمل انسداد مع الأفيون وقلة السوائل."
       },
-      "trap_ar": "docusate.",
+      "trap_ar": "فخ الامتحان: إنك تختار docusate لوحده (عادة قديمة ثبت فشلها!) أو ألياف psyllium (بتعمل غازات وخطر انسداد مع الأفيون!).",
       "source": "Canadian palliative · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Opioid-induced constipation (OIC) is caused by reduced gut motility and increased fluid absorption via mu-opioid receptors. Therefore, treat and prevent OIC with a stimulant laxative (senna or bisacodyl) and/or an osmotic laxative (PEG 3350 or lactulose) — NOT docusate alone or bulk fibre.",
+      "rule_en": "(1) Prophylaxis whenever starting chronic opioids: osmotic (PEG 3350) and/or stimulant (senna/bisacodyl). (2) NEVER rely on docusate alone (no better than placebo!). (3) Avoid bulk-forming psyllium in low fluid intake/poor motility/opioids (risk of bowel impaction/gas!). (4) Note: 'start low, go slow' does NOT produce tolerance to OIC.",
+      "rule_ar": "(1) الوقاية مع أي أفيون مزمن: ملين أسموزي (PEG 3350) أو محفز (senna/bisacodyl). (2) ممنوع الاعتماد على docusate لوحده (فعاليته زي البلاسيبو!). (3) تجنب ألياف psyllium في مريض الأفيون أو قلة السوائل (ممكن تعمل انسداد وغازات!). (4) الإمساك من الأفيون مش بيحصل له تعوّد (tolerance).",
+      "trap_en": "Exam trap: picking docusate alone (old outdated habit!) or bulk-forming psyllium (worsens gas/distension and risks impaction in opioid patients!)."
     },
     {
       "id": "RQ-CNS-268",
@@ -653,17 +741,21 @@
         "E": "Fresh yogurt (in moderation)"
       },
       "ans": "E",
-      "why_ar": "الممنوع: aged cheese، tap beer، fava beans، cured meats، soy sauce، sauerkraut (tyramine). الزبادي الطازج بكمية معتدلة مسموح غالباً.",
+      "why_ar": "المرضى اللي بياخدوا MAOI غير انتقائي (phenelzine) لازم يتجنبوا الأطعمة المعتقة والمخمرة الغنية بالتيرامين لتفادي أزمة ارتفاع ضغط قاتلة. أما منتجات الألبان الطازجة غير المعتقة زي الزبادي الطازج (باعتدال) فمسموحة عموماً.",
       "wrong": {
-        "A": "غلط؛ tyramine + dopa.",
-        "B": "غلط؛ tyramine عالي.",
-        "C": "غلط: صويا صوص والصويا المخمّرة غنية بالتيرامين، ومع MAOI تعمل أزمة ارتفاع ضغط (hypertensive crisis).",
-        "D": "غلط؛ أعلى tyramine."
+        "A": "Fava (broad) bean pods contain levodopa/tyramine and can trigger hypertensive crisis.\nالفول (fava beans) ممكن يعمل أزمة ضغط.",
+        "B": "Draft (tap) beer is high in tyramine and must be avoided.\nالبيرة غير المبسترة غنية بالتيرامين وممنوعة.",
+        "C": "Soy sauce and fermented soy products are rich in tyramine.\nالصويا صوص والمخمر غني بالتيرامين.",
+        "D": "Aged cheese is the classic trigger for MAOI hypertensive crisis.\nالجبن المعتق هو المحفز الكلاسيكي لأزمة الضغط."
       },
-      "trap_ar": "\"yogurt مخمّر\" = ممنوع — لأ.",
+      "trap_ar": "فخ الامتحان: إنك تفتكر كل الألبان ممنوعة عشان اسمها تفاعل الجبن! الجبن المعتق فقط هو الخطر، الزبادي الطازج مسموح.",
       "source": "CPS phenelzine monograph · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Patients taking non-selective MAOIs (phenelzine, tranylcypromine) must avoid tyramine-rich aged, fermented, or cured foods to prevent hypertensive crisis ('cheese reaction'). Fresh unaged dairy products like fresh yogurt (in moderation) contain minimal tyramine and are generally acceptable.",
+      "rule_en": "(1) Avoid (high tyramine): aged cheeses, tap/draft/unpasteurized beer, soy sauce/fermented soy, fava bean pods, cured/smoked meats, sauerkraut, yeast extracts. (2) Acceptable (fresh): fresh yogurt, milk, cream cheese, cottage cheese (when fresh and properly refrigerated).",
+      "rule_ar": "(1) ممنوع (تيرامين عالي): الجبن المعتقة، البيرة غير المبسترة (tap beer)، الصويا صوص والمخمر، قرون الفول (fava beans)، اللحوم المدخنة والمقددة، الكرنب المخلل. (2) مسموح (طازج): الزبادي الطازج، اللبن، الجبن الكريمي والقريش الطازجة.",
+      "trap_en": "Exam trap: thinking ALL dairy is banned because of the nickname 'cheese reaction'! Only AGED cheese is dangerous; fresh yogurt/milk is fine."
     },
     {
       "id": "RQ-CNS-278",
@@ -677,17 +769,21 @@
         "E": "Tamsulosin"
       },
       "ans": "C",
-      "why_ar": "tolterodine (antimuscarinic للمثانة) بيعدّي للمخ ويعمل نسيان وتشوّش عند الكبار (Beers/STOPP). حتى لو أقل من oxybutynin، الـ anticholinergic burden بيتجمع.",
+      "why_ar": "دواء tolterodine مضاد كولين للمثانة وبيعدي للحاجز الدماغي فبيأثر على الذاكرة، وبيسبب نسيان وتشوّش عند كبار السن (تحذير Beers وSTOPP).",
       "wrong": {
-        "A": "غلط: acetaminophen بجرعات عادية مالوش تأثير معرفي.",
-        "B": "غلط: doxazosin بيعمل دوخة وهبوط ضغط وضعي، مش نسيان.",
-        "D": "غلط: finasteride أعراضه جنسية، مش معرفية.",
-        "E": "غلط: tamsulosin أعراضه دوخة وقذف رجعي، ومش بيأثر على الذاكرة."
+        "A": "Acetaminophen is non-anticholinergic and does not cause progressive confusion.\nالباراسيتامول مش بيعمل تشوّش ذاكرة.",
+        "B": "Doxazosin causes orthostatic hypotension/syncope rather than anticholinergic forgetfulness.\nدواء doxazosin بيعمل هبوط ضغط مع الوقوف مش نسيان.",
+        "D": "Finasteride (5-alpha-reductase inhibitor) reduces prostate size and does not cause anticholinergic delirium.\nدواء finasteride مش بيعمل تشوّش ذهني.",
+        "E": "Tamsulosin is uroselective alpha-1A blocker (dizziness, retrograde ejaculation), not anticholinergic confusion.\nدواء tamsulosin مش بيعمل تشوّش anticholinergic."
       },
-      "trap_ar": "دور على أي anticholinergic عند كبير السن بيتلخبط.",
+      "trap_ar": "فخ الامتحان: إنك تتهم tamsulosin أو doxazosin (دول بيعملوا دوخة وهبوط ضغط مش تشوّش anticholinergic).",
       "source": "Beers Criteria 2023; CUA BPH guideline · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Tolterodine is a urinary antimuscarinic (anticholinergic) that crosses the blood-brain barrier and impairs central cholinergic memory pathways, causing forgetfulness and confusion in older adults (Beers Criteria / STOPP warning).",
+      "rule_en": "(1) Overactive bladder anticholinergics (oxybutynin, tolterodine, solifenacin): cause dry mouth, constipation, urinary retention, blurred vision, AND cognitive decline/delirium in older adults (avoid per Beers!). (2) Note: oxybutynin carries the highest CNS burden; mirabegron (beta-3 agonist) avoids anticholinergic delirium (check BP).",
+      "rule_ar": "(1) مضادات الكولين للمثانة (oxybutynin، tolterodine، solifenacin): بتعمل جفاف فم، إمساك، احتباس بول، زغللة، ونسيان وتشوّش في كبار السن. (2) بديل أفضل لتفادي التشوّش: mirabegron (نراقب الضغط).",
+      "trap_en": "Exam trap: blaming alpha-1 blockers (tamsulosin/doxazosin — orthostatic hypotension/dizziness, NOT anticholinergic confusion) or finasteride."
     },
     {
       "id": "RQ-CNS-287",
@@ -701,17 +797,21 @@
         "E": "Ciprofloxacin"
       },
       "ans": "E",
-      "why_ar": "ciprofloxacin بيثبط CYP1A2 → الكافيين (وtheophylline) يزيد.",
+      "why_ar": "دواء ciprofloxacin مثبط قوي لإنزيم CYP1A2، وده بيبطّئ تكسير الكافيين (وكمان theophylline وtizanidine وclozapine)، ويؤدي إلى ارتفاع مستواه وظهور توتر ورعشة وخفقان.",
       "wrong": {
-        "A": "غلط: penicillin V بيطلع من الكلى ومش بيثبط CYP1A2، فمستوى الكافيين ما بيتغيرش.",
-        "B": "غلط: amoxicillin مالوش تأثير على إنزيمات الكبد اللي بتكسّر الكافيين.",
-        "C": "غلط: clindamycin مش مثبط لـ CYP1A2، فمش بيرفع الكافيين.",
-        "D": "غلط: cephalexin بيطلع من الكلى ومالوش تداخل مع الكافيين."
+        "A": "Penicillin V does not inhibit CYP1A2.\nمش بيثبط CYP1A2.",
+        "B": "Amoxicillin does not inhibit CYP1A2.\nمش بيثبط CYP1A2.",
+        "C": "Clindamycin does not inhibit CYP1A2.\nمش بيثبط CYP1A2.",
+        "D": "Cephalexin does not inhibit CYP1A2.\nمش بيثبط CYP1A2."
       },
-      "trap_ar": "اختيار clarithromycin (3A4)؛ الكافيين على 1A2.",
+      "trap_ar": "فخ الامتحان: لا تخلط بين ciprofloxacin (CYP1A2) وبين الماكروليدات (CYP3A4).",
       "source": "Ciprofloxacin monograph · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ciprofloxacin is a potent inhibitor of CYP1A2, which slows the hepatic clearance of caffeine (and theophylline/tizanidine/clozapine), leading to elevated caffeine levels, jitteriness, insomnia, and palpitations.",
+      "rule_en": "(1) Classic CYP1A2 inhibitors on PEBC: ciprofloxacin and fluvoxamine! (2) Classic CYP1A2 substrates: caffeine, theophylline, tizanidine (contraindicated with ciprofloxacin!), clozapine, olanzapine.",
+      "rule_ar": "(1) أشهر مثبطي CYP1A2 في الامتحان: ciprofloxacin وfluvoxamine! (2) أشهر الأدوية المعتمدة عليه: الكافيين، theophylline، tizanidine (ممنوع مع ciprofloxacin!)، clozapine، olanzapine.",
+      "trap_en": "Exam trap: confusing ciprofloxacin (CYP1A2 inhibitor) with standard beta-lactams or macrolides (CYP3A4 inhibitors like clarithromycin)."
     },
     {
       "id": "RQ-CNS-295",
@@ -725,17 +825,21 @@
         "E": "Mirtazapine"
       },
       "ans": "B",
-      "why_ar": "bupropion (NDRI) محايد أو بيقلل الوزن، وsexual dysfunction قليلة. ممنوع مع التشنجات واضطرابات الأكل.",
+      "why_ar": "دواء bupropion (NDRI) محايد للوزن أو بيساعد على نزول وزن بسيط (وكمان أقل ضعف جنسي)، عشان كده هو أقل دواء في الاختيارات ممكن يزود الوزن.",
       "wrong": {
-        "A": "غلط: TCAs بتزود الوزن (antihistamine).",
-        "C": "غلط: الـ MAOIs بتزود الوزن.",
-        "D": "غلط: paroxetine أكتر SSRI بيزود الوزن.",
-        "E": "غلط: mirtazapine بيزود الشهية والوزن بشكل واضح."
+        "A": "Amitriptyline causes marked weight gain (H1 blockade).\nدواء amitriptyline بيزود الوزن جداً.",
+        "C": "Phenelzine (MAOI) commonly causes substantial weight gain.\nدواء phenelzine بيزود الوزن بشكل واضح.",
+        "D": "Paroxetine carries the highest weight-gain risk among SSRIs.\nدواء paroxetine هو الأعلى في زيادة الوزن بين SSRIs.",
+        "E": "Mirtazapine strongly stimulates appetite and causes major weight gain.\nدواء mirtazapine بيفتح الشهية جداً ويزود الوزن."
       },
-      "trap_ar": "نسيان إن bupropion ممنوع لو عندها bulimia/anorexia.",
+      "trap_ar": "فخ الامتحان: إنك تختار mirtazapine أو paroxetine — دول أكتر اتنين بيزودوا الوزن!",
       "source": "CANMAT 2023 · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Bupropion (NDRI) is weight-neutral or promotes modest weight loss (and causes minimal sexual dysfunction), making it the least likely antidepressant among these choices to cause weight gain.",
+      "rule_en": "(1) Weight-neutral / weight-loss antidepressants: bupropion, vortioxetine, fluoxetine (initially). (2) High weight-gain antidepressants: mirtazapine, paroxetine, amitriptyline/TCAs, phenelzine/MAOIs. (3) Avoid bupropion in seizures or eating disorders (anorexia/bulimia).",
+      "rule_ar": "(1) محايد أو بينزل الوزن: bupropion، vortioxetine. (2) عالية زيادة الوزن: mirtazapine، paroxetine، amitriptyline، phenelzine. (3) ممنوع bupropion مع التشنجات أو اضطرابات الأكل.",
+      "trap_en": "Exam trap: picking mirtazapine or paroxetine — those are the TWO biggest weight-gain culprits on the list!"
     },
     {
       "id": "RQ-CNS-300",
@@ -749,17 +853,21 @@
         "E": "Moclobemide"
       },
       "ans": "C",
-      "why_ar": "الـ SSRIs (وvenlafaxine) أكتر مضادات اكتئاب بتعمل SIADH/hyponatremia، خصوصاً في كبار السن وأول أسابيع ومع المدرات. mirtazapine وbupropion أقل.",
+      "why_ar": "عائلة SSRIs كلها (ممثلة هنا بـ fluoxetine) وكذلك SNRIs زي venlafaxine هي أكتر مضادات اكتئاب مرتبطة بـ SIADH ونقص الصوديوم في الدم، خصوصاً في كبار السن والسيدات والوزن القليل ومع مدرات الثيازيد.",
       "wrong": {
-        "A": "غلط: bupropion خطره الأساسي seizures، مش hyponatremia.",
-        "B": "غلط: mirtazapine من الأقل في hyponatremia، وبيتختار بديل لو حصلت مع SSRI.",
-        "D": "غلط: trazodone بجرعة صغيرة للنوم مش مشهور بالـ hyponatremia.",
-        "E": "غلط: moclobemide مش من الأدوية المعروفة بالـ hyponatremia."
+        "A": "Bupropion has lower SIADH/hyponatremia risk than SSRIs.\nدواء bupropion خطر نقص الصوديوم معاه أقل من SSRIs.",
+        "B": "Mirtazapine has lower hyponatremia risk and is often used after SSRI-induced SIADH.\nدواء mirtazapine أقل خطراً وغالباً بديل آمن.",
+        "D": "Low-dose trazodone carries lower SIADH risk than SSRIs.\nجرعة صغيرة من trazodone أقل خطراً.",
+        "E": "Moclobemide (RIMA) is much less classically linked to SIADH than SSRIs.\nدواء moclobemide أقل ارتباطاً بـ SIADH من SSRIs."
       },
-      "trap_ar": "افتكار إن SSRI \"آمن\" فتختار غيره.",
+      "trap_ar": "فخ الامتحان: إنك تختار mirtazapine أو bupropion — دول فعلياً بدائل أأمن بنحول ليها لو حصل نقص صوديوم من SSRI!",
       "source": "CANMAT 2023; Beers/STOPP · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "SSRIs as a class (represented here by fluoxetine) — as well as SNRIs like venlafaxine — are the antidepressants most strongly associated with SIADH and hyponatremia, especially in older adults, females, low body weight, and concurrent thiazide diuretic users.",
+      "rule_en": "(1) Highest SIADH/hyponatremia risk: SSRIs (citalopram, escitalopram, fluoxetine, paroxetine, sertraline) and SNRIs (venlafaxine, duloxetine). (2) Lower risk alternatives if recurrent SIADH: mirtazapine or bupropion. (3) Check sodium in elderly/thiazide users if new confusion, lethargy, nausea, or falls appear within the first few weeks.",
+      "rule_ar": "(1) الأعلى في خطر نقص الصوديوم SIADH: عائلة SSRIs وSNRIs. (2) بدائل أقل خطورة لو حصل نقص صوديوم متكرر: mirtazapine أو bupropion. (3) نفحص الصوديوم لو ظهر لخبطة أو خمول أو سقوط في أول أسابيع العلاج خصوصاً مع مدرات الثيازيد.",
+      "trap_en": "Exam trap: picking mirtazapine or bupropion — those are actually safer alternatives when switching away from SSRI-induced hyponatremia!"
     },
     {
       "id": "RQ-CNS-302",
@@ -773,17 +881,21 @@
         "E": "Bupropion (monitor BP)"
       },
       "ans": "E",
-      "why_ar": "bupropion (NDRI) تقريباً ما بيعملش ضعف جنسي. ممكن يرفع الضغط شوية، فنراقبه، بس مش ممنوع مع الضغط المتحكم فيه.",
+      "why_ar": "دواء bupropion بيتفادى الضعف الجنسي السيروتونيني تقريباً بالكامل. ومع إنه ممكن يرفع الضغط شوية (فمحتاج متابعة ضغط)، الضغط المرتفع المسيطر عليه مش مانع للاستخدام — عشان كده bupropion هو الاختيار الأفضل هنا.",
       "wrong": {
-        "A": "غلط: venlafaxine بيعمل ضعف جنسي وكمان بيرفع الضغط بالجرعات العالية.",
-        "B": "غلط: paroxetine من أعلى الـ SSRIs في الضعف الجنسي.",
-        "C": "غلط: clomipramine (TCA قوي على السيروتونين) بيعمل ضعف جنسي شديد.",
-        "D": "غلط: الـ SSRIs من أكتر الأدوية اللي بتعمل ضعف جنسي."
+        "A": "Venlafaxine both raises blood pressure and causes frequent sexual dysfunction.\nدواء venlafaxine بيرفع الضغط ويعمل ضعف جنسي.",
+        "B": "Paroxetine has the highest sexual dysfunction rate among SSRIs.\nدواء paroxetine الأعلى ضعفاً جنسياً بين SSRIs.",
+        "C": "Clomipramine causes marked sexual dysfunction and cardiotoxicity.\nدواء clomipramine بيعمل ضعف جنسي شديد.",
+        "D": "Fluoxetine frequently causes SSRI-related sexual dysfunction.\nدواء fluoxetine بيعمل ضعف جنسي بشكل شائع."
       },
-      "trap_ar": "استبعاد bupropion علشان الضغط وهو مش ممنوع.",
+      "trap_ar": "فخ الامتحان: رفض bupropion لمجرد وجود ضغط واختيار venlafaxine بالغلط! الـ venlafaxine بيرفع الضغط أكتر وكمان بيعمل ضعف جنسي!",
       "source": "CANMAT 2023 · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Bupropion avoids serotonergic sexual dysfunction almost completely. Although it can modestly elevate blood pressure (requiring BP monitoring), controlled hypertension is NOT a contraindication — making bupropion the best choice here.",
+      "rule_en": "(1) Best antidepressant for antidepressant-induced sexual dysfunction: bupropion (monitor BP if hypertensive; avoid in uncontrolled hypertension, seizures, or eating disorders). (2) Alternatives: mirtazapine or vortioxetine.",
+      "rule_ar": "(1) الأفضل مع الضعف الجنسي: bupropion (تابع الضغط لو في ضغط؛ ممنوع مع ضغط غير مسيطر عليه أو تشنجات أو اضطرابات أكل). (2) بدائل تانية: mirtazapine أو vortioxetine.",
+      "trap_en": "Exam trap: rejecting bupropion just because the patient has hypertension and picking venlafaxine instead! Venlafaxine raises BP even more AND causes sexual dysfunction!"
     },
     {
       "id": "RQ-CNS-303",
@@ -797,17 +909,21 @@
         "E": "Nitrazepam"
       },
       "ans": "B",
-      "why_ar": "linezolid نفسه MAO inhibitor ضعيف، فممنوع مع MAOIs (زي moclobemide) وبيتجنب مع الأدوية السيروتونينية (SSRIs) والمنشطات الأدرينالية.",
+      "why_ar": "المضاد الحيوي linezolid بيشتغل كمثبط ضعيف وعكسي لإنزيم MAO. الجمع بينه وبين مثبط MAO زي moclobemide (أو الأدوية السيروتونينية) بيعمل خطر شديد لأزمة ارتفاع ضغط ومتلازمة السيروتونين.",
       "wrong": {
-        "A": "غلط: acetaminophen مش سيروتونيني ولا MAOI، فآمن مع linezolid.",
-        "C": "غلط: amlodipine مالوش تفاعل مهم مع linezolid.",
-        "D": "غلط: metformin مالوش تفاعل مهم.",
-        "E": "غلط: nitrazepam مش سيروتونيني ومالوش تفاعل مهم."
+        "A": "Acetaminophen does not interact with linezolid.\nالباراسيتامول مش بيتفاعل مع linezolid.",
+        "C": "Amlodipine does not have an MAOI/serotonin interaction with linezolid.\nدواء amlodipine مالوش تفاعل هنا.",
+        "D": "Metformin does not share a serotonin/MAO interaction with linezolid.\nالميتفورمين مالوش تفاعل سيروتونيني مع linezolid.",
+        "E": "Nitrazepam does not trigger serotonin syndrome or hypertensive crisis with linezolid.\nدواء nitrazepam مش بيعمل متلازمة سيروتونين مع linezolid."
       },
-      "trap_ar": "نسيان إن linezolid نفسه MAOI.",
+      "trap_ar": "فخ الامتحان: التعامل مع linezolid كمضاد حيوي عادي ونسيان إنه مثبط MAO!",
       "source": "Linezolid (Zyvoxam) monograph · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Linezolid is an oxazolidinone antibiotic that acts as a weak, reversible, non-selective MAO inhibitor. Combining it with an MAOI such as moclobemide (or serotonergic drugs) creates a serious risk of hypertensive crisis and serotonin syndrome.",
+      "rule_en": "(1) Linezolid = antibiotic with hidden MAOI activity! (2) Avoid with MAOIs (moclobemide, phenelzine, selegiline) and serotonergic agents (SSRIs, SNRIs, tramadol, meperidine, DXM) plus avoid excess tyramine foods. (3) If unavoidable in life-threatening MRSA/VRE, stop serotonergic drug and monitor closely for serotonin syndrome.",
+      "rule_ar": "(1) دواء linezolid مضاد حيوي فيه نشاط MAOI خفي! (2) نتجنبه مع مثبطات MAO (زي moclobemide وphenelzine) والأدوية السيروتونينية (SSRIs، SNRIs، tramadol) ونتجنب الأكل الغني بالتيرامين. (3) لو مفيش بديل في عدوى خطيرة نتابع متلازمة السيروتونين بدقة.",
+      "trap_en": "Exam trap: treating linezolid like a routine antibiotic — ALWAYS remember its hidden MAOI property!"
     },
     {
       "id": "RQ-CNS-313",
@@ -821,17 +937,21 @@
         "E": "Fluoxetine"
       },
       "ans": "A",
-      "why_ar": "متلازمة الانقطاع (FINISH) أشهر مع الأدوية قصيرة نصف العمر: venlafaxine وparoxetine. fluoxetine نصف عمره طويل جداً (norfluoxetine) فبيوقف نفسه تدريجياً.",
+      "why_ar": "الدوخة وإحساس كهرباء المخ والعصبية والأعراض الشبيهة بالإنفلونزا بعد الوقف المفاجئ دي متلازمة الانقطاع (FINISH)، وأكتر دوائين مشهورين بيها هما venlafaxine وparoxetine لقصر عمرهم النصفي.",
       "wrong": {
-        "B": "غلط: mirtazapine ممكن يعمل أعراض بسيطة بس مش النموذج الكلاسيكي.",
-        "C": "غلط: vortioxetine نصف عمره طويل (~66 ساعة) وأعراض انقطاعه قليلة.",
-        "D": "غلط: bupropion مش serotonergic وأعراض انقطاعه قليلة.",
-        "E": "غلط: fluoxetine نصف عمره طويل فأعراض الانقطاع نادرة."
+        "B": "Mirtazapine has a longer half-life and much lower withdrawal risk than venlafaxine.\nخطر الانقطاع أقل بكتير من venlafaxine.",
+        "C": "Vortioxetine has a ~66-hour half-life, making severe abrupt discontinuation much less likely.\nعمره النصفي طويل فأعراض الانقطاع أقل بكتير.",
+        "D": "Bupropion rarely causes classic SSRI/SNRI 'brain zap' discontinuation syndrome.\nنادراً ما يعمل أعراض الانقطاع دي.",
+        "E": "Fluoxetine has a very long half-life (active norfluoxetine) and is least likely to cause discontinuation syndrome.\nدواء fluoxetine هو الأقل احتمالاً لعمل متلازمة الانقطاع."
       },
-      "trap_ar": "اختيار fluoxetine لأنه أشهر SSRI.",
+      "trap_ar": "فخ الامتحان: إنك تختار fluoxetine — ده العكس تماماً وأقل واحد بيعمل أعراض انقطاع!",
       "source": "CANMAT 2023 MDD · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dizziness, electric-shock sensations ('brain zaps'), irritability, and flu-like symptoms right after stopping an antidepressant describe classic discontinuation syndrome (FINISH), which is MOST common and severe with short-half-life agents: venlafaxine and paroxetine.",
+      "rule_en": "(1) Highest discontinuation risk: venlafaxine, desvenlafaxine, paroxetine. (2) Lowest risk: fluoxetine (self-tapering due to norfluoxetine's very long half-life!). (3) Also note vortioxetine has a long half-life (~66 h).",
+      "rule_ar": "(1) أعلى خطر لأعراض الانقطاع: venlafaxine وdesvenlafaxine وparoxetine. (2) أقل خطر: fluoxetine (لأن ناتجه norfluoxetine عمره النصفي طويل جداً فكأنه بيسحب نفسه بالتدريج).",
+      "trap_en": "Exam trap: picking fluoxetine — fluoxetine is the exact OPPOSITE (least likely to cause withdrawal!)."
     },
     {
       "id": "RQ-CNS-314",
@@ -845,17 +965,21 @@
         "E": "Restart at a lower dose and stop after 2 days"
       },
       "ans": "C",
-      "why_ar": "الحل: نرجّع الدوا (الأعراض بتختفي خلال يوم أو اتنين) وبعدين تقليل بطيء على أسابيع (أو بديل fluoxetine لو التقليل صعب). وننبّه إن الإيقاف المفاجئ غلط.",
+      "why_ar": "أفضل علاج لأعراض انقطاع venlafaxine هو إرجاع الدواء للجرعة الفعالة السابقة (الأعراض بتختفي غالباً خلال يوم أو اتنين) وبعدين سحبه ببطء على عدة أسابيع.",
       "wrong": {
-        "A": "غلط: bupropion مش serotonergic فما بيمنعش أعراض انقطاع venlafaxine.",
-        "B": "غلط: مش محتاج جرعة أعلى؛ نرجّع للجرعة اللي كانت فعالة.",
-        "D": "غلط: الأعراض مزعجة وممكن تطول؛ الرجوع للدوا والتقليل البطيء أحسن.",
-        "E": "غلط: الإيقاف بعد يومين هيرجّع الأعراض."
+        "A": "Switching immediately to bupropion does not relieve serotonergic withdrawal.\nالتحويل إلى bupropion مش بيوقف أعراض الانقطاع السيروتونيني.",
+        "B": "Using a higher dose than before adds unnecessary adverse effects.\nالجرعة الأعلى من السابق ملهاش داعي.",
+        "D": "Doing nothing prolongs distressing withdrawal symptoms unnecessarily.\nعدم التدخل بيسيب المريض يتعذب من الأعراض.",
+        "E": "Stopping again after 2 days triggers immediate rebound discontinuation.\nوقفه بعد يومين فقط بيرجع الأعراض فوراً."
       },
-      "trap_ar": "\"reassurance only\" مع إن الأعراض شديدة.",
+      "trap_ar": "فخ الامتحان: إنك تختار التطمين فقط أو ترجعه يومين وتوقفه تاني (الأعراض هترجع فوراً!).",
       "source": "CANMAT 2023 MDD · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The best management for venlafaxine discontinuation symptoms is to restart venlafaxine at the previous effective dose (symptoms usually resolve within 24 to 48 hours) and then taper slowly over several weeks.",
+      "rule_en": "(1) Manage bothersome SSRI/SNRI discontinuation: reinstate the last tolerated dose, wait for symptoms to resolve, then taper much more slowly over weeks (for venlafaxine, occasionally open XR capsule/count beads under pharmacist guidance or cross-taper to fluoxetine if needed).",
+      "rule_ar": "(1) علاج أعراض الانقطاع المزعجة: ارجع آخر جرعة فعالة، استنى الأعراض تختفي، وبعدين اسحب بالتدريج البطئ جداً على أسابيع (وممكن في الحالات الصعبة جسر بـ fluoxetine).",
+      "trap_en": "Exam trap: picking reassure only and do nothing (leaves severe distress ongoing) or restarting for only 2 days then stopping again (symptoms just bounce right back!)."
     },
     {
       "id": "RQ-CNS-317",
@@ -869,17 +993,21 @@
         "E": "Give double today to make up for the missed doses"
       },
       "ans": "B",
-      "why_ar": "القاعدة الكندية: لو فات 3 جرعات متتالية أو أكتر (methadone) نوقف ونكلم الطبيب علشان الـ tolerance بيقل، والجرعة المعتادة ممكن تعمل overdose قاتل. الطبيب بيقرر تقليل الجرعة وإعادة التدرج.",
+      "why_ar": "حسب الإرشادات الكندية للميثادون، تفويت 3 جرعات يومية متتالية أو أكتر معناه فقدان التحمل (tolerance) للأفيونات. إعطاء الجرعة المعتادة كاملة بعد 4 أيام غياب فيه خطر جرعة زائدة وتوقف تنفس قاتل — عشان كده نوقف الصرف ونكلم الطبيب لإعادة التقييم وتعديل الجرعة.",
       "wrong": {
-        "A": "غلط: الجرعة المعتادة بعد فقد الـ tolerance ممكن تعمل تثبيط تنفس وموت.",
-        "C": "غلط: الـ carry ممنوع لمريض غير مستقر فوّت جرعات.",
-        "D": "غلط: ده قرار سلامة مش اختيار المريض؛ الطبيب لازم يعيد التقييم.",
-        "E": "غلط: مفيش تعويض للجرعات الفايتة؛ مضاعفة الجرعة خطر جداً."
+        "A": "Giving the usual full dose after 4 missed days risks fatal overdose due to lost tolerance.\nإعطاء الجرعة كاملة بعد 4 أيام غياب خطر جرعة زائدة قاتلة.",
+        "C": "Early carries are prohibited after missed doses and instability.\nإعطاء جرعات للبيت ممنوع تماماً بعد الغياب.",
+        "D": "Pharmacists must withhold unsafe doses rather than deferring overdose decisions to the patient.\nمش بنسيب المريض يقرر في جرعة ممكن تقتله.",
+        "E": "Doubling methadone after lost tolerance is rapidly fatal.\nمضاعفة الميثادون قاتلة فوراً."
       },
-      "trap_ar": "\"patient autonomy\" مع إن السلامة هي الأساس هنا.",
+      "trap_ar": "فخ الامتحان: إنك تختار تشرح المخاطر وتسيب المريض يقرر (ممنوع! أمان المريض مسؤولية الصيدلي!) أو تضاعف الجرعة.",
       "source": "CAMH/provincial methadone dispensing standards · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under Canadian methadone OAT guidelines, missing 3 or more consecutive daily doses leads to loss of opioid tolerance. Giving the usual full dose after 4 missed days risks a fatal respiratory-depression overdose — therefore, HOLD the dose and contact the prescriber for reassessment and dose adjustment.",
+      "rule_en": "(1) Canadian methadone missed-dose rule: 1 or 2 consecutive missed days usually resume usual dose (verify no intoxication); 3 consecutive missed days = HOLD and contact prescriber (often halve dose or restart lower!). (2) 4 or more consecutive missed days (like here): definitely HOLD and refer for prescriber reassessment (may need full restart!). (3) Never give extra/early carries or double doses.",
+      "rule_ar": "(1) قاعدة الميثادون الكندية: غياب يوم أو يومين غالباً يكمل الجرعة العادية؛ غياب 3 أيام متتالية أو أكتر = نوقف الصرف ونكلم الطبيب لتعديل الجرعة! (2) ممنوع تماماً مضاعفة الجرعة أو إعطاء جرعات مبكرة للبيت (carries).",
+      "trap_en": "Exam trap: picking explain risks and let patient decide (pharmacist cannot shift fatal overdose liability to patient!) or give double to make up."
     },
     {
       "id": "RQ-CNS-323",
@@ -893,17 +1021,21 @@
         "E": "Escitalopram to sertraline"
       },
       "ans": "A",
-      "why_ar": "من MAOI غير انتقائي لأي serotonergic = 14 يوم علشان إنزيم MAO يتجدد (serotonin syndrome). من fluoxetine لـ MAOI = 5 أسابيع (نصف عمر طويل). بين SSRIs غالباً direct switch أو cross-taper.",
+      "why_ar": "دواء phenelzine مثبط غير قابل للانعكاس لإنزيم MAO ومحتاج فترة انتظار 14 يوم على الأقل بعد وقفه قبل بداية أي دواء سيروتونيني (زي escitalopram) عشان الإنزيم يتجدد ونمنع متلازمة السيروتونين.",
       "wrong": {
-        "B": "غلط: بين SSRIs ممكن تحويل مباشر.",
-        "C": "غلط: venlafaxine لـ SSRI بيتعمل cross-taper من غير washout طويل.",
-        "D": "غلط: fluoxetine لـ bupropion مفيش washout إجباري (بس انتباه لـ CYP2D6).",
-        "E": "غلط: نفس الكلام؛ تحويل مباشر عادةً."
+        "B": "Sertraline to citalopram is a routine SSRI swap (direct switch, no 14-day washout).\nتحويل مباشر مش محتاج 14 يوم.",
+        "C": "Venlafaxine to escitalopram uses cross-tapering, not a 14-day washout.\nبيتم بـ cross-taper مش انتظار 14 يوم.",
+        "D": "Fluoxetine to bupropion needs no 14-day washout because bupropion is non-serotonergic.\nدواء bupropion مش سيروتونيني ومش محتاج انتظار 14 يوم.",
+        "E": "Escitalopram to sertraline is a routine SSRI switch.\nتحويل مباشر بين اتنين SSRI."
       },
-      "trap_ar": "نسيان إن الـ 5 أسابيع لـ fluoxetine → MAOI مش العكس.",
+      "trap_ar": "فخ الامتحان: إنك تختار fluoxetine إلى bupropion (دواء bupropion مش MAOI ومش سيروتونيني!).",
       "source": "CANMAT 2023; Clinical switching references · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Phenelzine is an irreversible MAOI that requires at least a 14-day washout after stopping before initiating any serotonergic antidepressant (such as escitalopram), allowing the body to regenerate monoamine oxidase and preventing serotonin syndrome.",
+      "rule_en": "(1) Irreversible MAOI to serotonergic drug: wait at least 14 days. (2) Standard SSRI/SNRI to MAOI: wait 14 days. (3) Fluoxetine to MAOI: wait at least 5 weeks. (4) Routine SSRI/SNRI swaps without MAOI: direct switch or cross-taper (no 14-day washout).",
+      "rule_ar": "(1) من MAOI إلى سيروتونيني: 14 يوم. (2) من SSRI/SNRI عادي إلى MAOI: 14 يوم. (3) من fluoxetine إلى MAOI: 5 أسابيع. (4) التحويل العادي بين SSRI/SNRI من غير MAOI مش محتاج 14 يوم.",
+      "trap_en": "Exam trap: picking fluoxetine to bupropion (bupropion is NOT an MAOI and NOT serotonergic — no 14-day washout needed!)."
     },
     {
       "id": "RQ-CNS-337",
@@ -917,17 +1049,21 @@
         "E": "SSRIs work immediately like benzodiazepines"
       },
       "ans": "A",
-      "why_ar": "CANMAT: بداية التحسن خلال 2–4 أسابيع، والتأثير الكامل 6–8 أسابيع. لو مفيش أي تحسن بعد 2–4 أسابيع على جرعة مناسبة نفكر في تعديل.",
+      "why_ar": "عند بداية SSRI، الأعراض الجانبية (زي الغثيان أو القلق أو الأرق) غالباً بتظهر في الأول، وممكن يبدأ تحسن بسيط في أسبوع إلى أسبوعين، لكن المفعول الكامل عادة بياخد 4 إلى 8 أسابيع على جرعة مناسبة.",
       "wrong": {
-        "B": "غلط: مش لازم 6 شهور؛ 6 شهور مدة الاستمرار بعد التحسن.",
-        "C": "غلط: مفيش مضاد اكتئاب بيشتغل خلال 2–3 أيام.",
-        "D": "غلط: أسبوع بدري جداً للحكم على فشل مضاد الاكتئاب.",
-        "E": "غلط: الـ SSRIs مش بتشتغل فوراً زي البنزو."
+        "B": "6 months is near the minimum maintenance duration after remission, not onset of improvement.\nستة شهور دي مدة الاستمرار بعد التحسن.",
+        "C": "Full recovery does not occur in 2 to 3 days.\nالتحسن الكامل مش بيحصل في يومين أو تلاتة.",
+        "D": "1 week is far too early to declare treatment failure.\nأسبوع واحد بدري جداً للحكم بالفشل.",
+        "E": "SSRIs work gradually over weeks, unlike fast-acting benzodiazepines.\nمضادات الاكتئاب بطيئة مش فورية زي المهدئات."
       },
-      "trap_ar": "الحكم بالفشل بدري.",
+      "trap_ar": "فخ الامتحان: إنك تختار إنه بيشتغل فوراً زي البنزوديازيبينات أو إنه فشل بعد أسبوع واحد.",
       "source": "CANMAT 2023 MDD · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When starting an SSRI, adverse effects (nausea, jitteriness, insomnia) often appear in the first days, some early improvement may begin in 1 to 2 weeks, and full therapeutic benefit usually takes 4 to 8 weeks on an adequate dose.",
+      "rule_en": "(1) Counsel patients upfront at day 1: side effects come FIRST and fade over 1 to 2 weeks; mood improves gradually (2 to 4 weeks early, 6 to 8 weeks full per CANMAT). (2) Do NOT abandon an SSRI after just 1 week unless severe safety concern (e.g., suicidality, mania, allergy).",
+      "rule_ar": "(1) نفهّم المريض من أول يوم: الأعراض الجانبية بتظهر الأول وتخف خلال أسبوع لأسبوعين؛ وتحسن المزاج تدريجي (2 إلى 4 أسابيع أولي، و6 إلى 8 أسابيع كامل حسب CANMAT). (2) مش بنوقف الدواء بعد أسبوع لمجرد إن التحسن لسه ما بانش.",
+      "trap_en": "Exam trap: picking SSRIs work immediately like benzodiazepines or declaring failure at 1 week."
     },
     {
       "id": "RQ-CNS-363",
@@ -941,17 +1077,21 @@
         "E": "Antipsychotics (anticholinergic effect)"
       },
       "ans": "E",
-      "why_ar": "جفاف الفم = تأثير anticholinergic: antipsychotics (خصوصاً القديمة وclozapine رغم إنه بيعمل sialorrhea)، TCAs، antihistamines، oxybutynin.",
+      "why_ar": "مضادات الذهان (خصوصاً القديمة منخفضة القوة زي chlorpromazine، وبعض الحديثة زي olanzapine وquetiapine) بتقفل المستقبلات المسكارينية وده بيؤدي إلى جفاف الفم كأثر anticholinergic كلاسيكي.",
       "wrong": {
-        "A": "غلط: الـ PPI مش معروف بجفاف الفم كعرض أساسي.",
-        "B": "غلط: الـ ACEI أشهر أعراضها كحة جافة وتغير التذوق، مش جفاف الفم.",
-        "C": "غلط: aminoglycosides سميتها كلى وودن، مش جفاف فم.",
-        "D": "غلط: metformin أعراضه معدية وطعم معدني، مش جفاف الفم."
+        "A": "PPIs are not classically associated with prominent dry mouth.\nمثبطات الحموضة مش مشهورة بجفاف الفم.",
+        "B": "ACE inhibitors classically cause dry cough, not anticholinergic xerostomia.\nمثبطات ACE مشهورة بالكحة الجافة مش جفاف الفم.",
+        "C": "Aminoglycosides cause nephrotoxicity and ototoxicity, not dry mouth.\nالـ aminoglycosides مشهورة بالكلى والسمع.",
+        "D": "Metformin causes GI upset/diarrhea, not anticholinergic xerostomia.\nالميتفورمين مشهور بأعراض المعدة والإسهال."
       },
-      "trap_ar": "الخلط بين الكحة الجافة من ACEI وجفاف الفم.",
+      "trap_ar": "فخ الامتحان: إنك تختار مثبطات ACE (دول مشهورين بالكحة الجافة مش جفاف الفم!).",
       "source": "CPS drug monographs (anticholinergic effects) · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Antipsychotics (especially first-generation low-potency agents like chlorpromazine and atypicals like olanzapine/quetiapine) block muscarinic receptors, leading to xerostomia (dry mouth) as a classic anticholinergic effect.",
+      "rule_en": "(1) Classic drugs causing xerostomia (anticholinergic): antipsychotics, TCAs, paroxetine, first-gen antihistamines, bladder antimuscarinics, ipratropium. (2) Clozapine paradox: strongly anticholinergic yet classically causes hypersalivation (sialorrhea)!",
+      "rule_ar": "(1) أشهر الأدوية المسببة لجفاف الفم: مضادات الذهان، TCAs، paroxetine، مضادات الهيستامين القديمة، مضادات كولين المثانة. (2) مفارقة clozapine: رغم إنه anticholinergic إلا إنه مشهور بزيادة اللعاب (sialorrhea)!",
+      "trap_en": "Exam trap: picking ACE inhibitors (famous for dry COUGH, not dry mouth!)."
     },
     {
       "id": "RQ-CNS-374",
@@ -965,17 +1105,21 @@
         "E": "The pharmacist"
       },
       "ans": "B",
-      "why_ar": "الموافقة من المريض لو هو قادر (capacity). لو مش قادر → substitute decision maker حسب ترتيب المقاطعة. في الطوارئ الحقيقية من غير SDM ممكن العلاج يتعمل لمصلحة المريض.",
+      "why_ar": "الموافقة المستنيرة على مذيب الجلطات (alteplase) لازم تتاخد من المريض نفسه لو هو واعي وقادر على اتخاذ القرار (capable). لو مش قادر، تتاخد من متخذ القرار البديل (SDM) حسب الترتيب القانوني للمقاطعة (غالباً الزوج/الزوجة الأول).",
       "wrong": {
-        "A": "غلط: البنت مش أول SDM لو الزوجة موجودة، ولو المريض قادر هو اللي يقرر.",
-        "C": "غلط: الزوجة SDM بس لما المريض يفقد القدرة.",
-        "D": "غلط: الاستثناء في الطوارئ بس لو مفيش حد يوافق، مش قاعدة.",
-        "E": "غلط: الصيدلي مش صاحب القرار ولا الـ SDM."
+        "A": "A capable patient decides personally, and a daughter does not bypass the patient or spouse.\nالمريض القادر هو صاحب القرار.",
+        "C": "A spouse decides only if the patient lacks capacity.\nالزوجة بتقرر فقط لو المريض غير قادر.",
+        "D": "Consent is required whenever possible (true emergency implied-consent applies only if incapable and no SDM is reachable in time).\nالموافقة مطلوبة طالما ممكنة.",
+        "E": "A pharmacist cannot provide treatment consent for a patient.\nالصيدلي مالوش حق يوافق نيابة عن المريض."
       },
-      "trap_ar": "افتراض إن الأسرة هي اللي تقرر حتى لو المريض واعي.",
+      "trap_ar": "فخ الامتحان: إنك تختار الزوجة دايماً أو الابنة دايماً من غير ما تتأكد الأول هل المريض نفسه قادر على القرار ولا لأ.",
       "source": "Canadian consent law principles; NAPRA ethics · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Informed consent for thrombolysis (alteplase) must come from the PATIENT if they have decision-making capacity. If the patient lacks capacity (e.g., severe stroke), consent is obtained from the legally authorized substitute decision-maker (SDM) per provincial hierarchy (often spouse/partner first).",
+      "rule_en": "(1) Consent rule across Canada: assess patient CAPACITY first — capable patient ALWAYS decides (age alone or stroke label does not strip capacity!). (2) If incapable, consult SDM hierarchy (power of attorney for personal care, spouse/partner, child/parent). (3) Pharmacist does not give consent on a patient's behalf.",
+      "rule_ar": "(1) قاعدة الموافقة في كندا: قيّم أهلية المريض الأول — لو قادر فهو صاحب القرار الوحيد! (2) لو غير قادر، نرجع لمتخذ القرار البديل حسب القانون. (3) الصيدلي مش بيوافق بدلاً من المريض.",
+      "trap_en": "Exam trap: picking always the wife or always the daughter without checking whether the patient is capable first!"
     },
     {
       "id": "RQ-CNS-375",
@@ -989,17 +1133,21 @@
         "E": "After 2 weeks only"
       },
       "ans": "C",
-      "why_ar": "Canadian Stroke Best Practice: بعد alteplase نستنى 24 ساعة ونعمل أشعة تأكد مفيش نزيف، بعدين ASA (160 mg loading). لو مفيش alteplase نبدأ ASA على طول بعد استبعاد النزيف.",
+      "why_ar": "حسب الإرشادات الكندية للسكتة الدماغية، مضاد الصفائح (زي أسبرين تحميل 160 مج ثم 81 مج يومياً) لازم يتأجل 24 ساعة بعد إعطاء alteplase الوريدي، ومش بيبدأ إلا بعد أشعة مقطعية/رنين جديدة تأكد إن مفيش نزيف في المخ.",
       "wrong": {
-        "A": "غلط: ASA مع alteplase بيزود خطر النزيف في المخ.",
-        "B": "غلط: ASA قبل alteplase مش موصى بيه وبيزود النزيف.",
-        "D": "غلط: الـ antiplatelet أساسي للوقاية الثانوية بعد السكتة.",
-        "E": "غلط: التأخير أسبوعين بيزود خطر سكتة تانية؛ البداية بعد 24 ساعة."
+        "A": "Giving ASA simultaneously with alteplase sharply raises intracranial hemorrhage risk.\nإعطاء الأسبرين مع alteplase بيعمل خطر نزيف مخ قاتل.",
+        "B": "Pre-treating with ASA before alteplase increases bleeding risk.\nإعطائه قبل alteplase بيزود خطر النزيف.",
+        "D": "Secondary prevention with antiplatelets IS required after the 24-hour hemorrhage-exclusion window.\nالوقاية بالأسبرين ضرورية بعد مرور 24 ساعة والتأكد من عدم وجود نزيف.",
+        "E": "Waiting 2 weeks leaves the patient unprotected against early recurrent stroke.\nالانتظار أسبوعين بيسيب المريض عرضة لجلطة متكررة."
       },
-      "trap_ar": "نسيان قاعدة الـ 24 ساعة بعد thrombolysis.",
+      "trap_ar": "فخ الامتحان: إنك تختار إعطاء الأسبرين فوراً مع alteplase؛ ده بيرفع جداً خطر نزيف المخ القاتل!",
       "source": "Canadian Stroke Best Practice Recommendations (acute stroke) · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under Canadian Stroke Best Practice guidelines, antiplatelet therapy (such as ASA 160 mg loading then 81 mg daily) must be DELAYED for 24 hours after IV alteplase AND started only after a repeat CT/MRI rules out intracranial hemorrhage.",
+      "rule_en": "(1) Acute ischemic stroke WITH IV thrombolysis (alteplase/tenecteplase): hold ASA/antiplatelets and anticoagulants for 24 hours; repeat neuroimaging first to exclude hemorrhage; then load ASA 160 mg and continue 81 mg daily. (2) Acute ischemic stroke WITHOUT thrombolysis: start ASA immediately (after CT excludes hemorrhage).",
+      "rule_ar": "(1) بعد مذيب الجلطات الوريدي (alteplase): ممنوع الأسبرين لمدة 24 ساعة، ونعمل أشعة تأكد مفيش نزيف، وبعدها ندي 160 مج تحميل ثم 81 مج يومياً. (2) من غير مذيب جلطات: نبدأ الأسبرين فوراً بعد أشعة تستبعد النزيف.",
+      "trap_en": "Exam trap: picking immediately with alteplase — giving ASA right alongside alteplase dramatically increases fatal intracranial hemorrhage!"
     },
     {
       "id": "RQ-CNS-379",
@@ -1013,17 +1161,21 @@
         "E": "Ignore it since he is just stressed"
       },
       "ans": "C",
-      "why_ar": "كلام الانتحار = طوارئ محتملة. نسأل عن خطة ووسيلة، نحترم خصوصيته ونطلب إذنه نكلم دكتوره. لو فيه خطر فوري، السرية ليها استثناء لحماية حياته (911/crisis line 9-8-8).",
+      "why_ar": "أي كلام عن الانتحار لازم يتاخد بجدية تامة. الصيدلي لازم يقيّم الخطر الفوري (هل في خطة أو وسيلة)، يحافظ على ثقة المريض، ويطلب إذنه للتواصل العاجل مع طبيبه — ولو في خطر داهم على حياته، يُكسر الحفاظ على السرية بالقدر اللازم فقط للاتصال بالطوارئ (911).",
       "wrong": {
-        "A": "غلط: الوعد بالسرية الكاملة ممكن يضيع فرصة إنقاذ حياته.",
-        "B": "غلط: إبلاغ الزوجة من غير موافقته بيكسر الثقة مش أول خطوة لو مفيش خطر فوري.",
-        "D": "غلط: مضادات الاكتئاب بروشتة ومش حل فوري للخطر.",
-        "E": "غلط: أي كلام عن الانتحار لازم ياخد بجدية."
+        "A": "Promising complete secrecy and doing nothing risks preventable loss of life.\nالوعد بالسرية المطلقة وعدم التصرف خطر مميت.",
+        "B": "Bypassing the patient immediately without first assessing safety and seeking permission breaks trust unnecessarily unless emergency intervention is required.\nإخبار الزوجة فوراً من وراه بيكسر الثقة قبل تقييم الخطر.",
+        "D": "There is no OTC shelf antidepressant for acute suicidal crisis.\nمفيش دواء بدون وصفة لحالة انتحار.",
+        "E": "Suicidal statements must never be dismissed as routine stress.\nكلام الانتحار ممنوع تماماً يتجاهل."
       },
-      "trap_ar": "الاختيار بين \"سرية مطلقة\" و\"إبلاغ فوري\"؛ الصح تقييم مع إذن مع تحويل.",
+      "trap_ar": "فخ الامتحان: إنك توعد بسرية مطلقة (خطر مميت!) أو تكلم زوجته من وراه فوراً من غير ما تقيّم الموقف وتطلب إذنه.",
       "source": "NAPRA Code of Ethics; 9-8-8 Suicide Crisis Helpline · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Statements of suicidal ideation must ALWAYS be taken seriously. The pharmacist should assess immediate safety (plan, intent, means), maintain trust, and ask permission to urgently contact the physician — and if immediate danger exists, breach confidentiality strictly as needed to summon emergency services (911).",
+      "rule_en": "(1) Duty to protect / imminent self-harm exception to confidentiality: never promise absolute secrecy when someone is suicidal. (2) Stepwise compassionate response: listen non-judgmentally, ask directly about plan/means/intent, keep patient safe/engaged, involve prescriber with permission (or 911/crisis line immediately if imminent danger).",
+      "rule_ar": "(1) استثناء واجب الحماية في السرية: ممنوع توعد بسرية مطلقة مع كلام انتحار! (2) خطوات التعامل: استمع بهدوء وتعاطف، اسأل عن الخطة والوسيلة، اطلب إذنه تكلم الطبيب، ولو في خطر فوري اتصل بـ 911 أو خط الأزمات فوراً.",
+      "trap_en": "Exam trap: picking promise complete secrecy (dangerous breach of duty of care!) or telling the wife immediately behind his back without first assessing safety and asking permission."
     },
     {
       "id": "RQ-CNS-393",
@@ -1064,17 +1216,21 @@
         "E": "Dispense XL 300 mg once daily"
       },
       "ans": "D",
-      "why_ar": "كانت بتاخد 300 mg/day، والروشتة الجديدة 150 mg/day: تقليل جرعة للنص ممكن يكون غلط في الـ conversion. لازم تكلم الطبيب قبل الصرف.",
+      "why_ar": "المريضة كانت بتاخد bupropion SR 150 مج مرتين يومياً (مجموع 300 مج/يوم)، لكن الروشتة الجديدة مكتوبة XL 150 مج مرة يومياً (مجموع 150 مج/يوم — نص الجرعة!) ومن غير ما الدكتور يقولها إنه هيغير الجرعة. ده احتمال قوي لخطأ تحويل، عشان كده لازم نتصل بالطبيب نتأكد قبل الصرف.",
       "wrong": {
-        "A": "XL مرة واحدة في اليوم؛ مرتين خطأ ويزوّد خطر التشنج.",
-        "B": "الصرف من غير تأكيد ممكن يقلل الجرعة للنص غلط.",
-        "C": "ما ينفعش تغيّر الروشتة من غير موافقة الطبيب.",
-        "E": "XL 300 هو المكافئ، لكن تغيير الجرعة من غير موافقة مش من حقك."
+        "A": "Bupropion XL is a once-daily extended-release formulation and must not be told to take twice daily.\nدواء XL بيتاخد مرة واحدة يومياً مش مرتين.",
+        "B": "Dispensing an unexplained 50 percent dose drop risks depression relapse.\nصرف نص الجرعة من غير تأكيد بيعرض المريضة لانتكاسة.",
+        "C": "Dispensing SR instead of a written XL prescription without authorization violates prescription integrity.\nتبديل التركيبة بدون موافقة الطبيب خطأ.",
+        "E": "Changing the written 150 mg prescription to 300 mg without prescriber confirmation exceeds safe verification.\nرفع الجرعة على الروشتة من نفسك بدون تأكيد الطبيب خطأ."
       },
-      "trap_ar": "الفرق SR (مرتين) و XL (مرة) بيخبّي تغيير في الجرعة الكلية.",
+      "trap_ar": "فخ الامتحان: إنك تصرف XL 300 مج من نفسك أو تصرف 150 زي ما هي (نص الجرعة بيعمل انتكاسة!). اتصل بالطبيب الأول.",
       "source": "Dose discrepancy · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The patient previously received bupropion SR 150 mg BID (total 300 mg/day), yet the new prescription is bupropion XL 150 mg once daily (total 150 mg/day — a 50 percent drop) without any reported change discussed by the physician. That strongly suggests a potential prescribing/conversion error, so contact the prescriber to confirm BEFORE dispensing.",
+      "rule_en": "(1) Bupropion SR vs XL conversion: equivalent total daily dose (SR 150 mg BID = 300 mg/day matches XL 300 mg once daily — NOT XL 150 mg daily!). (2) Never change formulation/dose independently without prescriber confirmation unless within provincial adaptation rules and clinically verified.",
+      "rule_ar": "(1) التحويل بين bupropion SR وXL: بنفس المجموع اليومي (SR 150 مرتين = 300 مج/يوم تقابل XL 300 مج مرة يومياً مش 150!). (2) ممنوع تعدل الجرعة أو تصرف من نفسك قبل تأكيد الطبيب.",
+      "trap_en": "Exam trap: picking dispense XL 300 mg once daily on your own or dispense as written (half dose risks relapse!). Verify with the prescriber first."
     },
     {
       "id": "RQ-CNS-396",
@@ -1088,17 +1244,21 @@
         "E": "Take the missed dose now and skip tomorrow morning"
       },
       "ans": "B",
-      "why_ar": "لو قرب ميعاد الجرعة الجاية، اسكب الجرعة الفايتة. ممنوع الجرعتين قريبين (لازم ≥ 8 ساعات بين جرعات SR) لأن خطر التشنج مرتبط بالجرعة والذروة.",
+      "why_ar": "جرعات bupropion SR لازم يكون بينها 8 ساعات على الأقل عشان نتجنب ارتفاع القمة اللي بتقلل عتبة التشنجات. لما المريضة تفتكر جرعة 8 الصبح الساعة 5 العصر (قبل جرعة 8 بالليل بـ 3 ساعات بس)، لازم تفوّت الجرعة الفائتة وتاخد جرعة 8 بالليل في ميعادها — ممنوع تضاعف.",
       "wrong": {
-        "A": "الجرعتين مع بعض = 300 mg مرة واحدة، يرفع خطر التشنج.",
-        "C": "5 PM و 8 PM أقل من 8 ساعات بين الجرعتين، خطر تشنج.",
-        "D": "مضاعفة الجرعة المسائية أخطر حاجة بسبب التشنجات.",
-        "E": "تأجيل الجدول ولخبطة اليوم الجاي مش ضروري؛ الأبسط تسكب."
+        "A": "Taking both doses together markedly increases seizure risk.\nأخذ الجرعتين مع بعض بيرفع جداً خطر التشنجات.",
+        "C": "Spacing only 3 hours (5 PM to 8 PM) violates the 8-hour rule and raises seizure risk.\nفرق 3 ساعات بس بيخالف قاعدة 8 ساعات ويزود خطر التشنجات.",
+        "D": "300 mg single dose of SR increases seizure risk.\nجرعة 300 مج مرة واحدة من SR بتزود خطر التشنجات.",
+        "E": "Skipping tomorrow morning disrupts the schedule unnecessarily when simply skipping the missed dose suffices.\nتفويت جرعة الصبح الجاية ملوش داعي."
       },
-      "trap_ar": "bupropion = seizure risk؛ ما تضاعفش أبداً.",
+      "trap_ar": "فخ الامتحان: إنك تختار تاخدها دلوقتي الساعة 5 وتاخد 8 بالليل (فرق 3 ساعات فقط — خطر تشنجات!).",
       "source": "Missed dose counselling · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Bupropion SR doses must be spaced AT LEAST 8 hours apart to prevent excessive peak concentrations that lower the seizure threshold. Remembering the 8 AM dose at 5 PM (only 3 hours before the 8 PM dose) means you must SKIP the missed dose and take the 8 PM dose as scheduled — never double up.",
+      "rule_en": "(1) Bupropion SR spacing: minimum 8 hours between doses (max 150 to 200 mg single dose depending on indication; max 300 to 400 mg/day; avoid late evening to reduce insomnia). (2) Dose-related seizure risk — NEVER double up missed doses! (3) Contraindicated in seizure disorder or anorexia/bulimia.",
+      "rule_ar": "(1) الفاصل الزمني لـ bupropion SR: 8 ساعات على الأقل بين الجرعتين لتقليل خطر التشنجات. (2) ممنوع أبداً مضاعفة الجرعات الفائتة! (3) ممنوع مع التشنجات أو اضطرابات الأكل.",
+      "trap_en": "Exam trap: picking take now and take 8 PM (only 3 hours apart — directly provokes seizures!)."
     },
     {
       "id": "RQ-CNS-401",
@@ -1112,17 +1272,21 @@
         "E": "Venlafaxine"
       },
       "ans": "B",
-      "why_ar": "Mirtazapine بيوقف 5-HT3 receptors فعنده أقل غثيان (بل مضاد للغثيان)، بس بيزوّد الشهية والوزن والنعاس.",
+      "why_ar": "دواء mirtazapine بيقفل مستقبلات 5-HT3 (نفس مستقبلات ondansetron)، عشان كده هو مضاد للغثيان وأقل مضاد اكتئاب في القائمة يسبب غثيان.",
       "wrong": {
-        "A": "Fluvoxamine من أكتر الـ SSRIs غثياناً.",
-        "C": "Paroxetine بيعمل غثيان في البداية زي باقي الـ SSRIs.",
-        "D": "Sertraline بيعمل غثيان وإسهال شائع.",
-        "E": "Venlafaxine غثيانه عالي خصوصاً في البداية والجرعات العالية."
+        "A": "Fluvoxamine frequently causes GI nausea.\nدواء fluvoxamine مشهور بالغثيان.",
+        "C": "Paroxetine commonly causes nausea early in therapy.\nدواء paroxetine بيسبب غثيان في البداية.",
+        "D": "Sertraline has notable early GI upset (nausea/diarrhea).\nدواء sertraline بيعمل غثيان وإسهال.",
+        "E": "Venlafaxine carries one of the highest nausea rates among antidepressants.\nدواء venlafaxine من أعلاهم في الغثيان."
       },
-      "trap_ar": "mirtazapine = أقل غثيان وأقل sexual dysfunction، لكن وزن ونعاس.",
+      "trap_ar": "فخ الامتحان: إنك تختار sertraline أو venlafaxine؛ دول مشهورين جداً بالغثيان!",
       "source": "Antidepressant selection · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Mirtazapine blocks 5-HT3 serotonin receptors (the same receptor blocked by ondansetron), which actually makes it anti-nausea and the LEAST likely antidepressant here to cause nausea.",
+      "rule_en": "(1) Mirtazapine mechanism highlights: alpha-2 antagonist (boosts NE/5-HT) + 5-HT3 blocker (low nausea!) + H1/5-HT2C blocker (sedation, appetite increase, weight gain) + low sexual dysfunction. (2) Contrast SSRIs/SNRIs (fluvoxamine, sertraline, venlafaxine): frequent early nausea.",
+      "rule_ar": "(1) مميزات mirtazapine: قفل 5-HT3 (أقل غثيان ومضاد للقيء)، قفل H1/5-HT2C (نوم وفتح شهية ووزن)، وأقل ضعف جنسي. (2) بالعكس SSRIs وSNRIs بتعمل غثيان متكرر في الأول.",
+      "trap_en": "Exam trap: picking sertraline or venlafaxine — venlafaxine and fluvoxamine are actually famous for high nausea rates!"
     },
     {
       "id": "RQ-CNS-402",
@@ -1136,17 +1300,21 @@
         "E": "Sertraline at high dose"
       },
       "ans": "B",
-      "why_ar": "Citalopram/escitalopram أقل تثبيط للـ CYP (2C9/2C19/1A2). بس كل الـ SSRIs بتزوّد خطر النزيف pharmacodynamically (platelet serotonin)، فلازم INR ومراقبة نزيف.",
+      "why_ar": "بين عائلة SSRIs، دواء citalopram (وescitalopram) هو الأقل تثبيطاً لإنزيمات CYP المسؤولة عن تكسير الوارفارين. لكن خد بالك إن كل SSRIs لسه بترفع خطر النزيف دوائياً (تأثير على الصفائح)، فبرضه نتابع INR وأعراض النزيف.",
       "wrong": {
-        "A": "Fluoxetine بيثبط 2C9 ويطول تأثيره (half-life طويل).",
-        "C": "Fluvoxamine بيثبط CYP1A2 و 2C9 بقوة، يرفع INR.",
-        "D": "Paroxetine تفاعله الأساسي 2D6، بس عنده تقارير رفع INR.",
-        "E": "Sertraline بالجرعات العالية ممكن يثبط CYP2C9/2C19 بدرجة ما."
+        "A": "Fluoxetine inhibits CYP2C9/2C19/2D6 and raises warfarin levels/INR.\nدواء fluoxetine بيثبط CYP2C9 ويرفع INR.",
+        "C": "Fluvoxamine strongly inhibits CYP1A2/2C19 and markedly elevates INR.\nدواء fluvoxamine بيرفع INR بقوة.",
+        "D": "Paroxetine inhibits CYP2D6 strongly and causes more interactions than citalopram.\nدواء paroxetine تفاعلاته أكتر من citalopram.",
+        "E": "High-dose sertraline inhibits CYP enzymes more than citalopram and carries higher interaction risk.\nالجرعة العالية من sertraline تفاعلها أعلى من citalopram."
       },
-      "trap_ar": "حتى citalopram يزوّد النزيف؛ الفرق في الـ PK بس.",
+      "trap_ar": "فخ الامتحان: إنك تختار fluoxetine أو fluvoxamine؛ دول بيرفعوا INR جداً!",
       "source": "SSRI–warfarin · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among SSRIs, citalopram (and escitalopram) causes the LEAST CYP2C9/CYP2C19/CYP1A2 pharmacokinetic inhibition of warfarin metabolism. Note that ALL SSRIs still increase pharmacodynamic bleeding risk (impaired platelet aggregation), so monitor INR and bleeding signs regardless.",
+      "rule_en": "(1) Cleanest SSRIs with warfarin (lowest CYP interaction): citalopram, escitalopram (and low-dose sertraline). (2) WORST SSRIs with warfarin: FLUVOXAMINE (strong CYP1A2/2C19) and FLUOXETINE (CYP2C9/2C19/2D6) — raise INR sharply! (3) All SSRIs still carry platelet-bleeding synergy with warfarin (consider PPI gastroprotection).",
+      "rule_ar": "(1) أقل SSRIs تفاعلاً دوائياً مع الوارفارين: citalopram وescitalopram. (2) الأسوأ: fluvoxamine وfluoxetine (بيرفعوا INR جداً بتثبيط CYP!). (3) الكل لسه بيزود خطر النزيف عن طريق الصفائح، فلازم متابعة INR وعلامات النزيف.",
+      "trap_en": "Exam trap: picking fluoxetine or fluvoxamine — those inhibit CYP2C9/2C19/1A2 and spike INR dangerously!"
     },
     {
       "id": "RQ-CNS-403",
@@ -1160,17 +1328,21 @@
         "E": "Cephalosporins (e.g., cephalexin)"
       },
       "ans": "C",
-      "why_ar": "الـ fluoroquinolones عندها تحذيرات Health Canada عن آثار نفسية وعصبية (قلق، اكتئاب، ذهان، neuropathy) بالإضافة للأوتار و aortic aneurysm.",
+      "why_ar": "الفلوروكينولونات (زي ciprofloxacin وlevofloxacin وmoxifloxacin) عليها تحذيرات واضحة من Health Canada بخصوص آثار عصبية ونفسية خطيرة — منها الاكتئاب والذهان واللخبطة والقلق والأرق وأفكار الانتحار — بالإضافة لإصابات الأوتار والأعصاب الطرفية.",
       "wrong": {
-        "A": "Penicillins نادراً ما تعمل اكتئاب أو آثار نفسية.",
-        "B": "Tetracyclines مشكلتها photosensitivity و intracranial hypertension.",
-        "D": "Macrolides أشهر مشكلة QT و CYP3A4 مش الاكتئاب.",
-        "E": "Cephalosporins مش مرتبطة بالاكتئاب؛ ممكن تشنج بجرعات عالية جداً بس."
+        "A": "Penicillins do not carry this Health Canada neuropsychiatric class warning.\nالبنسلين ملوش التحذير النفسي ده.",
+        "B": "Tetracyclines cause photosensitivity and GI/esophageal upset, not this warning.\nالتتراسيكلين مشهور بالحساسية للشمس مش التحذير ده.",
+        "D": "Macrolides are noted for QT prolongation and CYP3A4 interactions, not this class warning.\nالماكروليدات مشهورة بـ QT وتفاعلات CYP3A4.",
+        "E": "Cephalosporins do not carry this fluoroquinolone neuropsychiatric warning.\nالسيفالوسبورينات ملهاش التحذير ده."
       },
-      "trap_ar": "مضادات حيوية ممكن تسبب أعراض نفسية؛ FQ + mefloquine الأشهر.",
+      "trap_ar": "فخ الامتحان: تفتكر التحذير ده لأدوية النفسية فقط؛ الفلوروكينولونات من أشهر تحذيرات Health Canada في المضادات الحيوية!",
       "source": "Drug-induced depression · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Fluoroquinolones (such as ciprofloxacin, levofloxacin, and moxifloxacin) carry explicit Health Canada warnings for serious and potentially disabling neuropsychiatric adverse effects — including depression, psychosis, delirium, agitation, insomnia, and suicidal thoughts — in addition to tendinopathy and peripheral neuropathy.",
+      "rule_en": "(1) Health Canada Fluoroquinolone serious warning cluster: tendinopathy/rupture, peripheral neuropathy, CNS/neuropsychiatric (depression, psychosis, hallucinations, delirium), aortic aneurysm/dissection, dysglycemia (hypo/hyper), QT prolongation, myasthenia gravis worsening. (2) Reserve for infections without safer alternatives.",
+      "rule_ar": "(1) تحذيرات Health Canada الخطيرة للفلوروكينولونات: تمزق الأوتار، اعتلال الأعصاب، آثار نفسية وعصبية (اكتئاب، ذهان، هلاوس)، تمدد الشريان الأورطي، اضطراب السكر، إطالة QT، وتفاقم الوهن العضلي. (2) تُحجز للحالات اللي مفيهاش بديل أأمن.",
+      "trap_en": "Exam trap: thinking neuropsychiatric effects belong only to older psychiatric drugs — fluoroquinolones are a classic Health Canada antibiotic exam favorite!"
     },
     {
       "id": "RQ-CNS-406",
@@ -1184,17 +1356,21 @@
         "E": "Liver function tests and CBC with platelets"
       },
       "ans": "E",
-      "why_ar": "Valproate: hepatotoxicity (خصوصاً أطفال تحت 2 سنة مع أدوية تانية)، thrombocytopenia، pancreatitis. المتابعة LFTs + CBC/platelets، وأحياناً ammonia لو فيه confusion.",
+      "why_ar": "حمض الفالبرويك (valproic acid) عنده مخاطر كبيرة لسمية الكبد (خصوصاً الأطفال تحت سنتين مع أدوية تانية) ونقص الصفائح الدموية المرتبط بالجرعة. عشان كده أهم تحاليل متابعة هي وظائف الكبد (LFTs) وصورة الدم مع الصفائح (CBC with platelets).",
       "wrong": {
-        "A": "TSH متابعة أساسية للـ lithium مش لـ valproate.",
-        "B": "البوتاسيوم مش متابعة روتينية مع valproate.",
-        "C": "الكلى مش الأساس في متابعة valproate.",
-        "D": "INR مش روتيني؛ بس مع warfarin يتابع لأنه بيزيح من البروتين."
+        "A": "TSH monitoring is classic for lithium (and amiodarone), not valproic acid.\nمتابعة TSH مشهورة مع الليثيوم مش الفالبرويك.",
+        "B": "Serum potassium is not the primary toxicity monitor for valproic acid.\nالبوتاسيوم مش المتابعة الأساسية للفالبرويك.",
+        "C": "Valproic acid is hepatically cleared; renal function only misses liver and platelet risks.\nوظائف الكلى لوحدها بتفوت الكبد والصفائح.",
+        "D": "INR alone is less direct than LFTs and CBC with platelets for routine valproate surveillance.\nالـ INR لوحده أقل شمولاً من LFTs والصفائح."
       },
-      "trap_ar": "valproate = كبد مع صفايح مع بنكرياس مع أمونيا.",
+      "trap_ar": "فخ الامتحان: إنك تختار TSH فقط (ده الليثيوم!) أو وظائف الكلى فقط.",
       "source": "Valproate monitoring · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Valproic acid (divalproex) carries major risks of hepatotoxicity (especially children under 2 years on polytherapy) and dose-dependent thrombocytopenia/bleeding. Therefore, baseline and periodic liver function tests (LFTs) and CBC with platelets are the MOST important lab monitoring tests.",
+      "rule_en": "(1) Valproic acid key monitoring: LFTs (hepatotoxicity), CBC with platelets (thrombocytopenia), serum ammonia if altered mental status/lethargy (hyperammonemic encephalopathy even with normal LFTs!), pregnancy test (strictly avoid in pregnancy — highest neural tube defect risk!), lipase if severe abdominal pain. (2) Serum valproate trough: 50 to 100 mcg/mL (350 to 700 mcmol/L).",
+      "rule_ar": "(1) متابعة الفالبرويك: إنزيمات الكبد، صورة الدم والصفائح، الأمونيا لو حصل خمول أو لخبطة (حتى لو الكبد طبيعي!)، واختبار حمل (ممنوع تماماً في الحمل لخطر تشوهات الأنبوب العصبي!). (2) المستوى العلاجي: 350 إلى 700 ميكرومول/لتر.",
+      "trap_en": "Exam trap: picking TSH only (that is LITHIUM!) or renal function only (lithium/gabapentin)."
     },
     {
       "id": "RQ-CNS-447",
@@ -1235,17 +1411,21 @@
         "E": "Wait until the usual prescriber returns"
       },
       "ans": "B",
-      "why_ar": "3 أيام فايتة = tolerance أقل، والجرعة العادية خطر overdose. ما تصرفش، وكلّم الطبيب البديل (on-call/covering) يعيد التقييم ويقلل الجرعة. من 2018 أي practitioner يقدر يكتب methadone من غير exemption فيدرالي (حسب متطلبات المقاطعة).",
+      "why_ar": "تفويت 3 جرعات ميثادون متتالية معناه فقدان التحمل (tolerance) للأفيون. حتى لو الطبيب المعتاد في إجازة، الصيدلي لازم يوقف صرف الجرعة ويكلم الطبيب البديل (on-call) عشان يعيد التقييم ويعدل الجرعة بأمان.",
       "wrong": {
-        "A": "الجرعة الكاملة بعد 3 أيام فايتة ممكن تعمل overdose.",
-        "C": "وقف العلاج بيزوّد خطر الانتكاس والوفاة من الـ opioid.",
-        "D": "الـ walk-in من غير تنسيق بيكسر استمرارية الرعاية ومراجعة الجرعة.",
-        "E": "الانتظار لحد رجوع الطبيب بيعرض المريض لانسحاب وانتكاس."
+        "A": "Giving the usual full dose after 3 missed days risks fatal overdose.\nإعطاء الجرعة كاملة بعد 3 أيام غياب خطر جرعة زائدة قاتلة.",
+        "C": "Stopping methadone treatment permanently harms the patient and drives relapse.\nوقف العلاج نهائياً بيضر المريض ويدفعه للانتكاسة.",
+        "D": "Sending to a random walk-in without communicating breaks continuity and safety in OAT.\nإرساله لعيادة عشوائية من غير تنسيق بيخل بأمان العلاج.",
+        "E": "Waiting indefinitely for the usual prescriber causes severe withdrawal; contact the covering prescriber today.\nانتظار الطبيب المعتاد بيعرضه لانسحاب شديد؛ تواصل مع البديل فوراً."
       },
-      "trap_ar": "\"needs methadone license\" قديم؛ دلوقتي مفيش exemption من 2018.",
+      "trap_ar": "فخ الامتحان: إنك تختار انتظار رجوع الدكتور المعتاد (بيضطره للانسحاب والانتكاسة) أو إعطاء الجرعة كاملة (خطر وفاة!).",
       "source": "Methadone · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Missing 3 consecutive daily methadone doses triggers loss of opioid tolerance. Even when the usual prescriber is away, the pharmacist MUST hold the dose and contact the covering (on-call) prescriber to reassess and safely adjust the dose.",
+      "rule_en": "(1) Canadian methadone missed-dose rule: 3 or more consecutive missed doses = HOLD and contact prescriber (or covering/on-call prescriber!). (2) Do NOT send away untreated without connecting to care/on-call physician, and NEVER dispense the full tolerance-lost dose.",
+      "rule_ar": "(1) القاعدة الكندية: 3 جرعات متتالية فائتة أو أكتر = وقف الصرف وكلم الطبيب الأصلي أو البديل (on-call)! (2) ممنوع تدي الجرعة كاملة (خطر وفاة) وممنوع تطرد المريض من غير تواصل مع الطبيب البديل.",
+      "trap_en": "Exam trap: picking wait until the usual prescriber returns (forces avoidable withdrawal and illicit-opioid relapse!) or give full dose (fatal overdose!)."
     },
     {
       "id": "RQ-CNS-454",
@@ -1259,17 +1439,21 @@
         "E": "ASA 325 mg daily"
       },
       "ans": "C",
-      "why_ar": "السكتة بسبب AF = embolic، والوقاية بالـ anticoagulant، مش antiplatelet. الـ DOAC مفضل في كندا (CCS / Heart and Stroke)، والـ warfarin لو فيه صمام ميكانيكي أو mitral stenosis متوسط/شديد.",
+      "why_ar": "السكتة الدماغية في مريض عنده رجفان أذيني (AF) سببها جلطة قلبية. عشان كده الوقاية الثانوية طويلة المدى لازم تكون بمضاد تجلط فموي — والمفضل هو DOAC (زي apixaban أو rivaroxaban أو edoxaban أو dabigatran)؛ والوارفارين بـ INR من 2 إلى 3 فقط لو DOAC غير مناسب.",
       "wrong": {
-        "A": "ASA + dipyridamole للسكتة غير القلبية، مش للـ AF.",
-        "B": "الـ clopidogrel antiplatelet برضو، ومش كفاية لسكتة embolic.",
-        "D": "الـ ASA أضعف بكتير من الـ OAC في السكتة الناتجة عن AF.",
-        "E": "الجرعة الأعلى من الـ ASA مش أفضل وما تحلش مشكلة الجلطة من القلب."
+        "A": "ASA plus dipyridamole is for non-cardioembolic stroke, far inferior to OAC in AF.\nغير كافي إطلاقاً للوقاية مع الرجفان الأذيني.",
+        "B": "Clopidogrel alone does not adequately prevent cardioembolic stroke in AF.\nدواء clopidogrel مش كافي في الرجفان الأذيني.",
+        "D": "ASA 81 mg is far inferior to anticoagulation for secondary stroke prevention in AF.\nالأسبرين أضعف بكتير من مضادات التجلط في الرجفان الأذيني.",
+        "E": "ASA 325 mg adds bleeding risk without matching anticoagulant protection in AF.\nالأسبرين 325 بيزود النزيف من غير ما يعوض مضاد التجلط."
       },
-      "trap_ar": "سكتة مع AF = anticoagulant؛ سكتة بدون AF = antiplatelet.",
+      "trap_ar": "فخ الامتحان: إنك تختار أسبرين أو clopidogrel لمجرد إنه سؤال سكتة! وجود الرجفان الأذيني بيقلب العلاج فوراً لمضاد تجلط (DOAC)!",
       "source": "Canadian Stroke Best Practices · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "An ischemic stroke in a patient with atrial fibrillation is cardioembolic. Therefore, long-term secondary prevention requires an ORAL ANTICOAGULANT — preferably a DOAC (apixaban, rivaroxaban, edoxaban, or dabigatran) under CCS/Canadian Stroke guidelines (warfarin INR 2.0 to 3.0 only if a DOAC is unsuitable, such as mechanical valve or moderate-to-severe mitral stenosis).",
+      "rule_en": "(1) Ischemic stroke WITH non-valvular AF: oral anticoagulant (DOAC preferred over warfarin). (2) Non-cardioembolic ischemic stroke WITHOUT AF: antiplatelet therapy (ASA, clopidogrel, or ASA/dipyridamole; short-term DAPT for minor stroke/high-risk TIA). (3) NEVER substitute antiplatelets for anticoagulation in AF stroke!",
+      "rule_ar": "(1) سكتة دماغية مع رجفان أذيني غير صمامي: مضاد تجلط (DOAC مفضل على الوارفارين). (2) سكتة غير قلبية بدون رجفان أذيني: مضاد صفائح (أسبرين أو clopidogrel). (3) ممنوع أبداً نكتفي بمضاد صفائح بدل مضاد تجلط مع الرجفان الأذيني!",
+      "trap_en": "Exam trap: picking clopidogrel or ASA because it is a stroke question — the presence of atrial fibrillation immediately flips prevention from antiplatelet to oral anticoagulant (DOAC)!"
     },
     {
       "id": "RQ-CNS-457",
@@ -1283,17 +1467,21 @@
         "E": "After 6 months"
       },
       "ans": "D",
-      "why_ar": "CANMAT: أول تحسن عادة خلال 2–4 أسابيع (عدم التحسن بعد 2–4 أسابيع على جرعة مناسبة بيقلل فرصة الاستجابة)، والاستجابة الكاملة 6–8 أسابيع. الأعراض الجسدية (نوم، طاقة) بتتحسن قبل المزاج.",
+      "why_ar": "حسب إرشادات CANMAT، أول تحسن متوقع مع fluoxetine (ومعظم SSRIs) بيكون خلال 2 إلى 4 أسابيع، والاستجابة الكاملة بتاخد غالباً 6 إلى 8 أسابيع قبل ما نحكم إن الدواء فشل.",
       "wrong": {
-        "A": "مفيش مضاد اكتئاب بيشتغل من أول جرعة.",
-        "B": "2–3 أيام بدري جداً؛ مضادات الاكتئاب محتاجة أسابيع.",
-        "C": "12 أسبوع متأخر؛ التقييم بعد 2–4 أسابيع.",
-        "E": "6 شهور متأخر جداً للتقييم الأولي، ده مدة العلاج بعد الاستجابة."
+        "A": "SSRIs never produce full mood recovery after the first dose.\nمش بيشتغل فوراً من أول جرعة.",
+        "B": "2 to 3 days is too soon (side effects may appear, not mood recovery).\nيومين أو تلاتة بدري جداً.",
+        "C": "12 weeks is longer than the usual 6 to 8 week full-response window.\nمدة 12 أسبوع أطول من المعتاد.",
+        "E": "6 months represents maintenance continuation after recovery, not initial onset.\nستة شهور دي مدة الاستمرار بعد التحسن."
       },
-      "trap_ar": "\"4 أسابيع بسبب half-life\"؛ الأهم: 2–4 أسابيع تحسن، 6–8 كامل.",
+      "trap_ar": "فخ الامتحان: إنك تختار 2 إلى 3 أيام أو 12 أسبوع.",
       "source": "CANMAT 2023 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under CANMAT guidelines, initial improvement with fluoxetine (and other SSRIs) is expected within about 2 to 4 weeks, while full therapeutic response typically requires 6 to 8 weeks on an adequate dose before judging treatment failure.",
+      "rule_en": "(1) CANMAT timeline: early improvement (20 to 25 percent or more reduction in symptoms) by 2 to 4 weeks predicts remission; full response by 6 to 8 weeks. (2) Optimize dose or switch if no early improvement after 2 to 4 weeks at therapeutic dose.",
+      "rule_ar": "(1) تحسن أولي (20 إلى 25 بالمئة أو أكتر) خلال 2 إلى 4 أسابيع؛ استجابة كاملة خلال 6 إلى 8 أسابيع. (2) لو مفيش تحسن أولي بعد 2 إلى 4 أسابيع على جرعة علاجية نراجع أو نغير الخطة.",
+      "trap_en": "Exam trap: picking 2 to 3 days or 12 weeks/6 months."
     },
     {
       "id": "RQ-CNS-470",
@@ -1307,17 +1495,21 @@
         "E": "3 days"
       },
       "ans": "A",
-      "why_ar": "الفلوكستين ومستقلبه norfluoxetine نص عمرهم طويل جدًا → لازم 5 أسابيع على الأقل قبل MAOI (خطر serotonin syndrome). باقي الـ SSRIs: أسبوعين. ومن MAOI لأي SSRI: أسبوعين.",
+      "why_ar": "دواء fluoxetine وناتجه الفعال norfluoxetine ليهم عمر نصفي طويل جداً (norfluoxetine من 4 إلى 16 يوم). عشان كده بعد وقف fluoxetine 40 مج يومياً، لازم الانتظار 5 أسابيع على الأقل قبل بداية phenelzine (مثبط MAO) لتفادي متلازمة السيروتونين القاتلة.",
       "wrong": {
-        "B": "24 ساعة قليل جدًا وخطر serotonin syndrome عالي.",
-        "C": "أسبوعين تكفي لباقي الـ SSRIs بس مش للفلوكستين.",
-        "D": "أسبوع واحد ما يكفيش مع الفلوكستين.",
-        "E": "3 أيام ما تكفيش لخروج النورفلوكستين."
+        "B": "24 hours risks fatal serotonin syndrome.\nمدة 24 ساعة قاتلة.",
+        "C": "2 weeks applies to shorter-half-life SSRIs (sertraline, citalopram, paroxetine), NOT fluoxetine (5 weeks).\nأسبوعين دي للأنواع التانية مش fluoxetine.",
+        "D": "1 week leaves abundant active norfluoxetine in circulation.\nأسبوع واحد غير كافي تماماً.",
+        "E": "3 days risks severe fatal serotonin syndrome.\nثلاثة أيام خطر قاتل."
       },
-      "trap_ar": "تطبيق قاعدة الأسبوعين على الفلوكستين.",
+      "trap_ar": "فخ الامتحان: إنك تختار أسبوعين؛ دي قاعدة باقي SSRIs مش fluoxetine! دواء fluoxetine بالذات محتاج 5 أسابيع.",
       "source": "CPS monograph (fluoxetine) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Fluoxetine and its active metabolite norfluoxetine have an extraordinarily long half-life (norfluoxetine: 4 to 16 days). Therefore, after stopping fluoxetine 40 mg daily, you must wait AT LEAST 5 weeks before starting phenelzine (an MAOI) to prevent fatal serotonin syndrome.",
+      "rule_en": "(1) Fluoxetine to MAOI washout: AT LEAST 5 weeks! (2) Other SSRIs/SNRIs to MAOI: at least 14 days. (3) Stopping irreversible MAOI to any serotonergic drug: at least 14 days.",
+      "rule_ar": "(1) من fluoxetine إلى MAOI: 5 أسابيع على الأقل! (2) من باقي SSRIs/SNRIs إلى MAOI: 14 يوم. (3) من MAOI إلى أي دواء سيروتونيني: 14 يوم.",
+      "trap_en": "Exam trap: picking 2 weeks (the rule for EVERY other SSRI, NOT fluoxetine!)."
     },
     {
       "id": "RQ-CNS-477",
@@ -1331,17 +1523,21 @@
         "E": "Menthol lozenges"
       },
       "ans": "C",
-      "why_ar": "الدكستروميثورفان serotonergic مع الفلوكستين (ومثبط CYP2D6 بيرفع مستواه) = خطر serotonin syndrome. البدائل: honey، lozenges، guaifenesin لو بلغم.",
+      "why_ar": "دواء dextromethorphan (DXM) بيزود السيروتونين وبيتكسر بإنزيم CYP2D6. ودواء fluoxetine سيروتونيني وكمان مثبط قوي لـ CYP2D6 — الجمع بينهم بيرفع DXM في الدم وبيعمل خطر متلازمة السيروتونين. عشان كده لازم نتجنب DXM بدون وصفة.",
       "wrong": {
-        "A": "العسل آمن للكبار ومفيش تفاعل، وده مش الجواب الصحيح.",
-        "B": "الجوايفينيسين expectorant ومش serotonergic.",
-        "D": "الـ saline آمن ومفيش تفاعل، وده مش الجواب الصحيح.",
-        "E": "أقراص المنثول آمنة مع الفلوكستين."
+        "A": "Honey (for adults/children over 1 year) is a safe soothing cough option with no serotonin interaction.\nالعسل للبالغين آمن تماماً.",
+        "B": "Guaifenesin is an expectorant with no serotonergic interaction with fluoxetine.\nدواء guaifenesin مالوش تفاعل سيروتونيني.",
+        "D": "Saline nasal spray is safe and non-interacting.\nبخاخ الملح آمن تماماً.",
+        "E": "Menthol lozenges soothe the throat safely without serotonin risk.\nأقراص المنتول آمنة تماماً."
       },
-      "trap_ar": "افتكار إن أدوية الكحة OTC كلها آمنة.",
+      "trap_ar": "فخ الامتحان: إنك تفتكر أدوية الكحة اللي من غير روشتة آمنة دايماً! دايماً شيك على كلمة DM في أدوية الكحة مع مضادات الاكتئاب.",
       "source": "CPS / Patient Self-Care cough · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dextromethorphan (DXM) inhibits serotonin reuptake AND is metabolized by CYP2D6. Fluoxetine is BOTH serotonergic AND a potent CYP2D6 inhibitor — combining them elevates DXM levels and carries a real risk of serotonin syndrome. Avoid DXM OTC cough syrups.",
+      "rule_en": "(1) Avoid DXM with SSRIs (especially CYP2D6 inhibitors fluoxetine/paroxetine), SNRIs, MAOIs, and linezolid due to serotonin syndrome risk. (2) Safer OTC cough comfort options for adults: honey, warm fluids, saline spray, menthol lozenges, or guaifenesin (no serotonergic risk).",
+      "rule_ar": "(1) تجنب DXM مع SSRIs (خصوصاً fluoxetine وparoxetine) وSNRIs وMAOIs وlinezolid بسبب خطر متلازمة السيروتونين. (2) بدائل آمنة للكحة للبالغين: عسل، سوائل دافية، بخاخ محلول ملح، أقراص استحلاب منتول، أو guaifenesin.",
+      "trap_en": "Exam trap: thinking OTC cough syrups are harmless! Always screen DM / dextromethorphan labels against antidepressants."
     },
     {
       "id": "RQ-CNS-495",
@@ -1355,17 +1551,21 @@
         "E": "No special first-dose monitoring"
       },
       "ans": "B",
-      "why_ar": "Fingolimod أول جرعة ممكن تعمل bradycardia وAV block، فلازم مراقبة النبض والضغط (+ ECG قبل وبعد) 6 ساعات على الأقل. كمان: macular edema (فحص عين بعد 3–4 شهور) وعدوى، وVZV antibodies قبل البداية.",
+      "why_ar": "دواء fingolimod (لعلاج التصلب المتعدد MS) بيحفز مستقبلات S1P1 في القلب مع أول جرعة فبيعمل بطء نبض مؤقت وAV block. عشان كده كل المرضى محتاجين مراقبة للنبض والضغط كل ساعة لمدة 6 ساعات على الأقل مع تخطيط قلب (ECG) قبل الجرعة وبعد 6 ساعات.",
       "wrong": {
-        "A": "Fingolimod مش بيأثر على السكر بشكل يحتاج مراقبة كل ساعة.",
-        "C": "إنزيمات الكبد بتتابع، لكن مش هي خطر أول جرعة.",
-        "D": "البوتاسيوم مش هو مشكلة fingolimod.",
-        "E": "غلط: الـ monograph الكندي بيطلب first-dose observation."
+        "A": "Hourly blood glucose is not the required fingolimod first-dose monitor.\nسكر الدم مش هو المتابعة المطلوبة.",
+        "C": "Liver enzymes are checked periodically, not 2 hours after the first dose.\nإنزيمات الكبد دورية مش بعد ساعتين.",
+        "D": "Serum potassium is not the signature first-dose observation parameter.\nالبوتاسيوم مش المراقبة الأساسية لأول جرعة.",
+        "E": "Mandatory 6-hour first-dose cardiac monitoring is a core Health Canada safety requirement.\nالمراقبة القلبية 6 ساعات إجبارية تماماً."
       },
-      "trap_ar": "اختيار LFTs لأنها monitoring معروف، لكن خطر أول جرعة قلبي.",
+      "trap_ar": "فخ الامتحان: إنك تنسى مراقبة أول جرعة 6 ساعات؛ ده أشهر سؤال أمان لدواء fingolimod!",
       "source": "Gilenya (fingolimod) Canadian product monograph · Q&A Focus 2019 handwritten recall (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Fingolimod (an S1P receptor modulator for relapsing MS) stimulates cardiac S1P1 receptors on initial dosing, causing transient BRADYCARDIA and AV conduction block. Therefore, ALL patients require first-dose monitoring of heart rate and blood pressure hourly for AT LEAST 6 hours (with baseline and 6-hour ECG).",
+      "rule_en": "(1) Fingolimod first-dose monitoring: baseline ECG + hourly HR/BP for at least 6 hours + repeat ECG at 6 hours (extend monitoring if HR drops below 45 bpm or is at lowest point at hour 6!). (2) Also check varicella immunity (vaccine before starting if non-immune), ophthalmology exam (macular edema), CBC/LFTs, and avoid live vaccines. (3) If missed doses exceed 14 days (early on) or specific gaps, repeat 6-hour first-dose observation!",
+      "rule_ar": "(1) مراقبة أول جرعة لـ fingolimod: ECG قبل الجرعة، نبض وضغط كل ساعة لمدة 6 ساعات على الأقل، وECG تاني بعد 6 ساعات. (2) كمان نتأكد من مناعة الجديري المائي، فحص قاع العين (وذمة بقعة صفراء)، CBC وLFTs، ومنع اللقاحات الحية. (3) لو فاتت جرعات طويلة قد نحتاج إعادة المراقبة!",
+      "trap_en": "Exam trap: picking no special first-dose monitoring or serum potassium only — missing first-dose bradycardia/AV block is a classic MS safety error."
     },
     {
       "id": "RQ-CNS-496",
@@ -1379,17 +1579,21 @@
         "E": "Serotonin syndrome"
       },
       "ans": "B",
-      "why_ar": "Chlorpromazine هو الدواء المعتمد للـ intractable hiccups. الحقن IM بيعمل alpha-blockade → هبوط ضغط وضعي، فالمريض يفضل نايم حوالي 30 دقيقة ونتابع الضغط. (كمان sedation وanticholinergic effects.)",
+      "why_ar": "دواء chlorpromazine مضاد ذهان قديم ومعتمد لعلاج الفواق المستعصي (intractable hiccups). الحقن بالعضل (IM) بيعمل قفل قوي لمستقبلات ألفا-1 فيؤدي إلى هبوط ضغط شديد عند الوقوف — عشان كده لازم نسيب المريض مستلقي ونراقب ضغطه كويس بعد الحقنة.",
       "wrong": {
-        "A": "العكس: بيعمل هبوط ضغط مش ارتفاع.",
-        "C": "Hyperglycemia مش أثر فوري مهم لجرعة IM واحدة.",
-        "D": "مفيش علاقة بين جرعة chlorpromazine وفشل كلوي حاد.",
-        "E": "Serotonin syndrome مش أثر متوقع لـ chlorpromazine لوحده."
+        "A": "Chlorpromazine blocks alpha-1 receptors and lowers BP; it causes hypotension, not hypertensive crisis.\nبيقفل ألفا-1 ويوطي الضغط مش بيرفعه.",
+        "C": "Acute hypoglycemia/hyperglycemia within 30 min is not the main IM chlorpromazine concern.\nالخطر المباشر هو هبوط الضغط مش السكر.",
+        "D": "Acute kidney injury is not the immediate post-IM risk.\nمش إصابة كلى حادة.",
+        "E": "Chlorpromazine does not cause serotonin syndrome (it is a D2/alpha-1 antagonist).\nمش بيعمل متلازمة سيروتونين."
       },
-      "trap_ar": "نسيان إن الـ phenothiazines بتعمل orthostatic hypotension قوي بالحقن.",
+      "trap_ar": "فخ الامتحان: إنك تختار أزمة ضغط مرتفع (العكس تماماً، بيوطي الضغط جداً!).",
       "source": "Chlorpromazine Canadian product monograph · Q&A Focus 2019 recall (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Chlorpromazine is a low-potency first-generation antipsychotic approved for intractable hiccups. Parenteral (IM) administration causes potent alpha-1 adrenergic blockade, leading to pronounced ORTHOSTATIC HYPOTENSION — keep the patient lying flat and monitor blood pressure closely afterward.",
+      "rule_en": "(1) Low-potency FGAs (chlorpromazine): high alpha-1 blockade (orthostatic hypotension!), high anticholinergic (dry mouth, constipation, urinary retention), high H1 (sedation), photosensitivity. (2) After IM chlorpromazine: keep supine for at least 30 to 60 minutes and monitor BP.",
+      "rule_ar": "(1) مضادات الذهان القديمة منخفضة القوة (chlorpromazine): قفل ألفا-1 عالي (هبوط ضغط شديد)، anticholinergic عالي، نعاس شديد، وحساسية للشمس. (2) بعد الحقن بالعضل يفضل مستلقي 30 إلى 60 دقيقة مع متابعة الضغط.",
+      "trap_en": "Exam trap: picking hypertensive crisis (opposite — alpha-1 blockade causes hypotension!) or serotonin syndrome."
     },
     {
       "id": "RQ-CNS-078",
@@ -18898,5 +19102,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 233
+  "goldEnrichedCount": 313
 }
