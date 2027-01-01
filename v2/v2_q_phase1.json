@@ -1523,17 +1523,21 @@
         "E": "Ezetimibe"
       },
       "ans": "E",
-      "why_ar": "CCS: ezetimibe ثم PCSK9i.",
+      "why_ar": "في الوقاية الثانوية (بعد جلطة/حدث قلبي) لو الـ LDL لسه أعلى من الهدف على أقصى ستاتين، CCS 2021 بتوصي بإضافة ezetimibe الأول، وبعده مثبط PCSK9 (ومعاه NILEMDO® المعتمد في كندا فبراير 2026).",
       "wrong": {
-        "A": "ازدواج؛ مفيش فايدة.",
-        "B": "icosapent بس لـTG.",
-        "C": "مش بيقلل الأحداث مع الستاتين.",
-        "D": "مفيش فايدة على الأحداث."
+        "A": "Combining two statins duplicates toxicity without added benefit.\nجمع اتنين ستاتين بيزوّد السمية من غير فايدة.",
+        "B": "OTC omega-3 lacks CV outcome benefit (only prescription icosapent ethyl targets elevated TG 1.5–5.6 mmol/L).\nأوميجا 3 العادية ملهاش دليل قلبي (Vascepa® فقط للـ TG المرتفع).",
+        "C": "Fenofibrate did not reduce CV events when added to statins (ACCORD-Lipid) and targets TG > 10 mmol/L.\nfenofibrate مزوّدش الحماية القلبية مع الستاتين.",
+        "D": "Niacin adds adverse effects without reducing CV events on statin therapy (AIM-HIGH/HPS2-THRIVE).\nniacin مالوش فايدة قلبية مع الستاتين ويزوّد الآثار الجانبية."
       },
-      "trap_ar": "fibrate.",
+      "trap_ar": "اختيار fenofibrate أو niacin فوق الستاتين — الاتنين مالهمش فايدة مثبتة على أحداث القلب لـ LDL العالي.",
       "source": "CCS 2021",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "CCS 2021 ladder (ezetimibe → PCSK9i); HC approved NILEMDO® (bempedoic acid) Feb 2026 & NEXLIZET® Dec 2026 as non-statin options.",
+      "why_en": "In secondary prevention (post-CV event) with LDL still above threshold on max tolerated statin, CCS 2021 recommends adding ezetimibe first, followed by a PCSK9 inhibitor if still above threshold (note: bempedoic acid / NILEMDO® also approved Feb 2026 in Canada).",
+      "rule_en": "CCS 2021 LDL add-on ladder: max tolerated statin → ezetimibe → PCSK9i (evolocumab/alirocumab; inclisiran option). Secondary prevention threshold: LDL ≥ 1.8 mmol/L (or non-HDL ≥ 2.4 / ApoB ≥ 0.7).",
+      "rule_ar": "سلم خفض LDL (CCS 2021): أقصى ستاتين ← ezetimibe ← PCSK9i. عتبة الوقاية الثانوية: LDL ≥ 1.8 mmol/L (أو non-HDL ≥ 2.4 أو ApoB ≥ 0.7).",
+      "trap_en": "Picking fenofibrate or niacin as a statin add-on — neither improves CV outcomes on top of statin therapy for high LDL."
     },
     {
       "id": "RQ-CVS-033",
@@ -1547,17 +1551,21 @@
         "E": "Switch to pravastatin"
       },
       "ans": "C",
-      "why_ar": "secondary prevention.",
+      "why_ar": "مريض ما بعد CABG يعتبر وقاية ثانوية (ASCVD). جرعة rosuvastatin 10 mg متوسطة فقط، والمطلوب ستاتين عالي الشدة (rosuvastatin 20–40 mg أو atorvastatin 40–80 mg) مع ASA مدى الحياة.",
       "wrong": {
-        "A": "العكس: محتاج جرعة أعلى.",
-        "B": "مفيش فايدة قلبية مثبتة.",
-        "D": "محتاج high-intensity.",
-        "E": "pravastatin أضعف؛ هو محتاج high intensity."
+        "A": "Stopping statin therapy post-CABG removes proven mortality benefit.\nإيقاف الستاتين بعد CABG بيفقد المريض حماية مهمة للحياة.",
+        "B": "Fenofibrate does not substitute for high-intensity statin therapy in ASCVD.\nfenofibrate مش بديل للستاتين عالي الشدة.",
+        "D": "Rosuvastatin 10 mg is under-dosed (moderate-intensity) for established post-CABG ASCVD.\nجرعة 10 mg غير كافية لوقاية ثانوية.",
+        "E": "Pravastatin is low-to-moderate intensity and cannot achieve high-intensity LDL lowering.\npravastatin أضعف ومينفعش يغطي الشدة العالية."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "الاطمئنان لمجرد إن المريض بياخد statin من غير مراجعة الشدة (10 mg rosuvastatin متوسط مش عالي!).",
       "source": "CCS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Post-CABG is established ASCVD (secondary prevention). Rosuvastatin 10 mg is only moderate-intensity — escalate to high-intensity statin (rosuvastatin 20–40 mg or atorvastatin 40–80 mg) plus lifelong low-dose ASA.",
+      "rule_en": "High-intensity statins (≥ 50% LDL reduction): rosuvastatin 20–40 mg/day or atorvastatin 40–80 mg/day. Standard for ASCVD/post-CABG/post-MI.",
+      "rule_ar": "الستاتين عالي الشدة (يخفض LDL ≥ 50%): rosuvastatin 20–40 mg أو atorvastatin 40–80 mg — أساس الوقاية الثانوية.",
+      "trap_en": "Accepting any statin dose as 'good enough' post-CABG without checking intensity tier (10 mg rosuvastatin = moderate, NOT high!)."
     },
     {
       "id": "RQ-CVS-036",
@@ -1571,17 +1579,21 @@
         "E": "Switch to a statin not metabolized by CYP3A4 (rosuvastatin, moderate dose)"
       },
       "ans": "E",
-      "why_ar": "amiodarone يثبط 3A4.",
+      "why_ar": "amiodarone بيثبّط CYP3A4 وبيرفع مستوى atorvastatin ويعمل ألم عضلات؛ الحل التحويل لستاتين مش معتمد على CYP3A4 زي rosuvastatin (أو pravastatin).",
       "wrong": {
-        "A": "أسوأ: CYP3A4 وممنوع 80 mg، ومع amiodarone الحد 20.",
-        "B": "بيزود خطر اعتلال العضلات.",
-        "C": "ألم عضلي مع تداخل CYP3A4 = خطر myopathy/rhabdo.",
-        "D": "الأسهل تغيير الستاتين."
+        "A": "Simvastatin is heavily CYP3A4-dependent; 80 mg is restricted and max with amiodarone is 20 mg.\nأسوأ خيار: simvastatin بيتأثر بشدة بـ CYP3A4 وحدّه 20 mg مع amiodarone.",
+        "B": "Adding fenofibrate compounds myopathy/rhabdomyolysis risk.\nإضافة fenofibrate بتزوّد خطر تكسير العضلات.",
+        "C": "Continuing atorvastatin 80 mg with muscle pain and CYP3A4 inhibition risks rhabdomyolysis.\nالاستمرار مع ألم عضلات وتداخل دوائي خطر rhabdomyolysis.",
+        "D": "Switching the statin is safer and simpler than discontinuing rhythm-control amiodarone.\nتغيير الستاتين أسهل وأأمن من إيقاف amiodarone."
       },
-      "trap_ar": "simvastatin.",
+      "trap_ar": "اختيار simvastatin 80 mg (ممنوع!) أو إيقاف amiodarone بدل تغيير الستاتين.",
       "source": "Interactions",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Amiodarone inhibits CYP3A4 (raising atorvastatin/simvastatin exposure and myopathy risk). Switch from high-dose atorvastatin 80 mg to a non-CYP3A4 statin such as rosuvastatin (or pravastatin) at an appropriate dose.",
+      "rule_en": "With amiodarone: prefer rosuvastatin or pravastatin (minimal CYP3A4 interaction). If using simvastatin, MAX dose is 20 mg/day (avoid 40–80 mg!).",
+      "rule_ar": "مع amiodarone: الأفضل rosuvastatin أو pravastatin. ولو simvastatin، الحد الأقصى 20 mg/يوم.",
+      "trap_en": "Picking simvastatin 80 mg (restricted/contraindicated!) or stopping life-sustaining amiodarone when switching the statin is safer and simpler."
     },
     {
       "id": "RQ-CVS-044",
@@ -1595,17 +1607,21 @@
         "E": "Switch to niacin"
       },
       "ans": "D",
-      "why_ar": "statin intolerance.",
+      "why_ar": "مع ألم العضلات على rosuvastatin 40 mg وLDL لسه عالي: نقلّل جرعة الستاتين ونضيف ezetimibe (ونصعّد لـ PCSK9i أو bempedoic acid لو لسه عالي).",
       "wrong": {
-        "A": "gemfibrozil مع ستاتين = خطر rhabdomyolysis.",
-        "B": "الجرعة الأعلى 40؛ وهيزود الألم.",
-        "C": "هيفقد الحماية القلبية؛ الصح جرعة أقل مع ezetimibe.",
-        "E": "مفيش فايدة قلبية مثبتة."
+        "A": "Gemfibrozil inhibits statin glucuronidation/OATP1B1 — severe rhabdomyolysis risk.\ngemfibrozil مع الستاتين خطر rhabdomyolysis شديد.",
+        "B": "40 mg is already the maximum rosuvastatin dose and would worsen myalgia.\n40 mg هي الجرعة القصوى أصلًا وتزود الألم.",
+        "C": "Stopping all lipid therapy leaves the patient unprotected against CV events.\nإيقاف كل العلاج بيفقد الحماية القلبية.",
+        "E": "Niacin lacks CV benefit on statin therapy and carries significant adverse effects.\nniacin مالوش فايدة قلبية مثبتة."
       },
-      "trap_ar": "gemfibrozil.",
+      "trap_ar": "اختيار gemfibrozil (خطر rhabdomyolysis شديد) أو إيقاف كل علاج الدهون للأبد.",
       "source": "CCS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For myalgia on high-dose rosuvastatin 40 mg with LDL still above threshold, lower the statin dose (rechallenge) and add ezetimibe — escalating to a PCSK9 inhibitor (or bempedoic acid / NILEMDO® in 2026) if still uncontrolled.",
+      "rule_en": "Statin intolerance strategy (CCS 2021): dechallenge → lower-dose / alternate-day / different statin + ezetimibe → PCSK9i. NEVER add gemfibrozil!",
+      "rule_ar": "استراتيجية عدم تحمل الستاتين: إيقاف مؤقت ثم جرعة أقل/يوم بعد يوم أو ستاتين تاني مع ezetimibe ← PCSK9i. ممنوع إضافة gemfibrozil!",
+      "trap_en": "Choosing gemfibrozil (high rhabdomyolysis risk!) or abandoning all lipid-lowering therapy permanently."
     },
     {
       "id": "RQ-CVS-058",
@@ -1619,17 +1635,21 @@
         "E": "Continue"
       },
       "ans": "B",
-      "why_ar": "3A4 inhibitor.",
+      "why_ar": "clarithromycin مثبط قوي لـ CYP3A4 وبيرفع atorvastatin؛ الأنسب إيقاف الستاتين مؤقتًا طول الـ 10 أيام (أو استخدام azithromycin بدله).",
       "wrong": {
-        "A": "هيزود خطر rhabdo.",
-        "C": "هيزود الخطر.",
-        "D": "أسوأ؛ simvastatin ممنوع مع clarithromycin.",
-        "E": "clarithromycin مثبط قوي لـ 3A4 = خطر اعتلال عضلات."
+        "A": "Gemfibrozil dramatically worsens rhabdomyolysis risk.\ngemfibrozil بيزوّد خطر تكسير العضلات بشدة.",
+        "C": "Doubling atorvastatin greatly amplifies myopathy/rhabdomyolysis risk.\nمضاعفة الجرعة تزوّد خطر السمية العضلية.",
+        "D": "Simvastatin is strictly contraindicated with clarithromycin (worse CYP3A4 interaction!).\nsimvastatin أسوأ وممنوع مع clarithromycin.",
+        "E": "Continuing high-dose atorvastatin with clarithromycin carries preventable myopathy risk.\nالاستمرار بدون تعديل يعرّض المريض لاعتلال العضلات."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "التحويل لـ simvastatin (تفاعله أشد وممنوع تمامًا مع clarithromycin!).",
       "source": "Interactions",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clarithromycin is a strong CYP3A4 inhibitor that raises atorvastatin exposure and myopathy risk — temporarily hold the statin during the 10-day course (or switch the antibiotic to azithromycin).",
+      "rule_en": "Short strong CYP3A4 inhibitor course + atorvastatin/simvastatin/lovastatin → HOLD statin temporarily OR switch to azithromycin. Rosuvastatin/pravastatin need no hold.",
+      "rule_ar": "كورس قصير لمثبط CYP3A4 قوي مع atorvastatin/simvastatin/lovastatin ← وقفه مؤقتًا أو استخدم azithromycin.",
+      "trap_en": "Switching to simvastatin (even STRONGER CYP3A4 interaction — strictly contraindicated with clarithromycin!)."
     },
     {
       "id": "RQ-CVS-086",
@@ -1643,17 +1663,21 @@
         "E": "All statins equally"
       },
       "ans": "B",
-      "why_ar": "rosuvastatin و pravastatin مش معتمدين على CYP3A4.",
+      "why_ar": "rosuvastatin (ومعاه pravastatin) الأقل اعتمادًا على CYP3A4 مع مثبطات البروتياز (ملحوظة: بعض الـ PIs بتأثر على OATP1B1/BCRP فبنبدأ بجرعة أقل).",
       "wrong": {
-        "A": "جزئيًا CYP3A4 فمحتاج جرعة قليلة وحذر.",
-        "C": "3A4 قوي – ممنوع.",
-        "D": "3A4 قوي – ممنوع.",
-        "E": "simva/lova ممنوعين؛ rosuva الأقل."
+        "A": "Atorvastatin is partially CYP3A4-metabolized and requires strict dose limits/caution with PIs.\natorvastatin معتمد جزئيًا على CYP3A4 ويحتاج حذرًا.",
+        "C": "Lovastatin is heavily CYP3A4-dependent and contraindicated with protease inhibitors.\nlovastatin ممنوع مع مثبطات البروتياز.",
+        "D": "Simvastatin is heavily CYP3A4-dependent and contraindicated with protease inhibitors.\nsimvastatin ممنوع مع مثبطات البروتياز.",
+        "E": "Statins differ sharply in CYP3A4 liability — they are NOT equal.\nالستاتينات مختلفة جدًا في تفاعل CYP3A4."
       },
-      "trap_ar": "atorvastatin لأنه 'الأشهر'.",
+      "trap_ar": "اختيار atorvastatin لأنه الأشهر ونسيان إنه بيتكسر جزئيًا بـ CYP3A4.",
       "source": "Statin monographs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Rosuvastatin (and pravastatin) undergoes minimal CYP3A4 metabolism, giving the lowest CYP3A4 interaction burden with protease inhibitors (note: still check specific PI monograph — some PIs inhibit OATP1B1/BCRP and cap rosuvastatin at 10–20 mg!).",
+      "rule_en": "CYP3A4 statin trap: simvastatin & lovastatin = CONTRAINDICATED with strong CYP3A4 inhibitors/PIs; atorvastatin = dose-limited; pravastatin/rosuvastatin = minimal CYP3A4 (check PI-specific OATP/BCRP caps!).",
+      "rule_ar": "simvastatin وlovastatin ممنوعين مع مثبطات البروتياز؛ atorvastatin بحد جرعة؛ rosuvastatin وpravastatin الأقل تفاعلًا عبر CYP3A4.",
+      "trap_en": "Picking atorvastatin because it is the 'most common' statin, overlooking that it is partially CYP3A4-metabolized."
     },
     {
       "id": "RQ-CVS-096",
@@ -1667,17 +1691,21 @@
         "E": "Atorvastatin 80 mg with no monitoring"
       },
       "ans": "D",
-      "why_ar": "amiodarone بيثبط 3A4 → rosuvastatin/pravastatin؛ simvastatin حد أقصى 20 mg.",
+      "why_ar": "بسبب تثبيط amiodarone لإنزيم CYP3A4، الأفضل اختيار rosuvastatin (أو pravastatin) لأنه مش بيعتمد على CYP3A4.",
       "wrong": {
-        "A": "مع amiodarone الحد الأقصى 20 mg.",
-        "B": "CYP3A4 وخطر اعتلال عضلات.",
-        "C": "ممنوع.",
-        "E": "مش الأفضل؛ rosuvastatin مش بيتأثر."
+        "A": "Simvastatin 40 mg exceeds the 20 mg/day max with amiodarone.\nيتجاوز الحد الأقصى المسموح (20 mg) مع amiodarone.",
+        "B": "Lovastatin is strongly CYP3A4-dependent with high myopathy risk.\nlovastatin يعتمد على CYP3A4 وخطر اعتلال عضلات.",
+        "C": "Simvastatin 80 mg is restricted and strictly avoided with amiodarone.\nجرعة 80 mg ممنوعة مع amiodarone.",
+        "E": "High-dose atorvastatin 80 mg without monitoring carries unnecessary CYP3A4 myopathy risk.\nجرعة 80 mg بدون متابعة غير مفضلة."
       },
-      "trap_ar": "atorvastatin.",
+      "trap_ar": "اختيار simvastatin 40/80 mg (فوق الحد المسموح 20 mg) أو atorvastatin 80 بدون متابعة.",
       "source": "Statin monographs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because amiodarone inhibits CYP3A4, rosuvastatin (or pravastatin) is the preferred statin choice with the lowest CYP3A4 myopathy risk.",
+      "rule_en": "Amiodarone + statin: prefer rosuvastatin/pravastatin. Max simvastatin = 20 mg/day; avoid simvastatin 40–80 mg and unmonitored atorvastatin 80 mg.",
+      "rule_ar": "amiodarone مع ستاتين: فضّل rosuvastatin أو pravastatin، والحد الأقصى لـ simvastatin هو 20 mg/يوم.",
+      "trap_en": "Choosing atorvastatin 80 mg 'with no monitoring' or simvastatin 40/80 mg (exceeds max 20 mg!)."
     },
     {
       "id": "RQ-CVS-101",
@@ -1691,17 +1719,21 @@
         "E": "Assess symptoms, check CK, hold the statin; rechallenge or switch"
       },
       "ans": "E",
-      "why_ar": "hold + CK مع اسأل عن البول الغامق؛ rechallenge بجرعة أقل أو statin تاني.",
+      "why_ar": "عند ظهور ألم عضلات مع الستاتين: قيّم الأعراض (واسأل عن البول الغامق)، اطلب تحليل CK (وTSH)، وأوقف الستاتين مؤقتًا تمهيدًا لإعادة التجربة أو التبديل.",
       "wrong": {
-        "A": "يزود الألم العضلي وخطر myopathy.",
-        "B": "أغلب المرضى بيستحملوا rechallenge أو statin تاني.",
-        "C": "بيزود myopathy.",
-        "D": "خطر rhabdomyolysis."
+        "A": "Doubling the dose worsens myalgia and risks rhabdomyolysis.\nمضاعفة الجرعة تزوّد الألم وخطر تكسير العضلات.",
+        "B": "Permanently stopping all statins forfeits CV protection; most tolerate a rechallenge/switch.\nالإيقاف النهائي خطأ؛ أغلب المرضى يتحملون بديلًا أو جرعة أقل.",
+        "C": "Adding fenofibrate increases myopathy risk.\nfenofibrate يزوّد خطر اعتلال العضلات.",
+        "D": "Ignoring muscle pain risks missing evolving myositis or rhabdomyolysis.\nتجاهل الأعراض خطر rhabdomyolysis."
       },
-      "trap_ar": "وقف نهائي.",
+      "trap_ar": "منع كل الستاتينات للأبد من أول ألم — أغلب المرضى بيتحملوا جرعة أقل أو نوع بديل.",
       "source": "CCS dyslipidemia statin intolerance",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When a patient reports muscle aches on a statin, assess symptoms (symmetry, dark urine), check serum CK (plus TSH/secondary causes), and temporarily hold the statin while planning a rechallenge or switch.",
+      "rule_en": "SAMS workup (CCS 2021): assess symptoms + dark urine + CK + secondary causes (hypothyroidism, vit D, DDIs, exercise) → hold/dechallenge → rechallenge lower dose, alternate-day, or different statin.",
+      "rule_ar": "خطوات SAMS: تقييم الأعراض والبول الغامق وتحليل CK واستبعاد نقص الغدة الدرقية والتفاعلات ← وقف مؤقت ← إعادة تجربة بجرعة أقل أو نوع تاني.",
+      "trap_en": "Permanently banning all statins after one episode of myalgia — most patients tolerate a lower dose or alternative statin on rechallenge."
     },
     {
       "id": "RQ-CVS-119",
@@ -1715,17 +1747,21 @@
         "E": "LDL cholesterol"
       },
       "ans": "E",
-      "why_ar": "المعايير: waist، TG، HDL، BP، FPG.",
+      "why_ar": "الـ LDL مش من معايير متلازمة التمثيل الغذائي (metabolic syndrome). المعايير الخمسة: محيط الوسط، الدهون الثلاثية TG، HDL منخفض، ضغط عالي، وسكر صائم عالي.",
       "wrong": {
-        "A": "ده معيار من معايير الـ metabolic syndrome، فمش هو الاستثناء.",
-        "B": "ده معيار من معايير الـ metabolic syndrome، فمش هو الاستثناء.",
-        "C": "ده معيار من معايير الـ metabolic syndrome، فمش هو الاستثناء.",
-        "D": "ده معيار من معايير الـ metabolic syndrome، فمش هو الاستثناء."
+        "A": "Elevated fasting glucose (≥ 5.6 mmol/L) IS a metabolic syndrome criterion.\nالسكر الصائم أحد المعايير الخمسة.",
+        "B": "Elevated triglycerides (≥ 1.7 mmol/L) IS a metabolic syndrome criterion.\nالدهون الثلاثية أحد المعايير الخمسة.",
+        "C": "Low HDL (< 1.0 men / < 1.3 women) IS a metabolic syndrome criterion.\nانخفاض HDL أحد المعايير الخمسة.",
+        "D": "Increased waist circumference IS a metabolic syndrome criterion.\nزيادة محيط الوسط أحد المعايير الخمسة."
       },
-      "trap_ar": "HDL.",
+      "trap_ar": "اختيار HDL بالغلط؛ انخفاض HDL من المعايير بينما LDL مش منهم.",
       "source": "Metabolic syndrome",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "LDL cholesterol is NOT one of the 5 diagnostic criteria for metabolic syndrome. The 5 criteria are abdominal obesity (waist), elevated triglycerides, low HDL, elevated BP, and elevated fasting glucose.",
+      "rule_en": "Metabolic syndrome (≥ 3 of 5): waist (> 102 M / > 88 F, ethnic-adjusted), TG ≥ 1.7 mmol/L, HDL (< 1.0 M / < 1.3 F), BP ≥ 130/85 mmHg, FPG ≥ 5.6 mmol/L.",
+      "rule_ar": "متلازمة التمثيل الغذائي (3 من 5): الوسط، TG ≥ 1.7، HDL منخفض، الضغط ≥ 130/85، والسكر الصائم ≥ 5.6.",
+      "trap_en": "Picking HDL because people mix up 'good vs bad cholesterol' — low HDL IS a criterion; LDL is NOT."
     },
     {
       "id": "RQ-CVS-121",
@@ -1739,17 +1775,21 @@
         "E": "PCSK9 inhibitor"
       },
       "ans": "A",
-      "why_ar": "TG >10 → fibrate أول. غير كده statin.",
+      "why_ar": "لما الدهون الثلاثية تعدّي 10 mmol/L (هنا 12)، الأولوية الفورية هي منع التهاب البنكرياس الحاد — ابدأ بـ fibrate الأول (مع نظام قليل الدهون ومنع الكحول وتظبيط السكر).",
       "wrong": {
-        "B": "مش مستخدم في كندا ومفيش فايدة قلبية.",
-        "C": "بيقلل LDL بس مش TG.",
-        "D": "بيعلّي TG.",
-        "E": "بيقلل LDL مش TG."
+        "B": "Niacin is rarely used in Canada due to side effects and lack of CV outcome benefit.\nniacin غير مفضل ومش مستخدم في كندا.",
+        "C": "Ezetimibe primarily lowers LDL (~18–20%), with minimal triglyceride reduction.\nezetimibe بيقلل LDL مش TG.",
+        "D": "Bile acid sequestrants can actually INCREASE triglycerides — avoid here!\nمضادات الأحماض الصفراوية بتعلي TG!",
+        "E": "PCSK9 inhibitors lower LDL markedly but have limited TG reduction and do not address acute pancreatitis risk.\nPCSK9i للـ LDL مش لـ TG > 10."
       },
-      "trap_ar": "statin دايمًا أول.",
+      "trap_ar": "اختيار الستاتين تلقائيًا ونسيان عتبة TG > 10 mmol/L لمنع البنكرياس.",
       "source": "CCS dyslipidemia",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When triglycerides exceed 10 mmol/L (here 12 mmol/L), acute pancreatitis prevention takes immediate priority — start a fibrate first (plus very-low-fat diet, alcohol avoidance, and glycemic control).",
+      "rule_en": "TG > 10 mmol/L = acute pancreatitis emergency → FIBRATE first (+ strict low-fat diet/DM control). If TG < 10 mmol/L → statin first! Never pair gemfibrozil with a statin.",
+      "rule_ar": "TG > 10 mmol/L ← fibrate الأول لمنع التهاب البنكرياس. TG أقل من 10 ← statin الأول.",
+      "trap_en": "Applying 'statin is always first-line' blindly and missing the TG > 10 mmol/L pancreatitis threshold."
     },
     {
       "id": "RQ-CVS-138",
@@ -1763,17 +1803,21 @@
         "E": "Ezetimibe for TG"
       },
       "ans": "D",
-      "why_ar": "دراسة REDUCE-IT وCCS 2021: لو مريض ASCVD (أو سكري مع عوامل خطر) على أعلى جرعة statin ولسه الـ TG مرتفع (1.5–5.6 mmol/L)، نضيف icosapent ethyl (Vascepa®) 2 g BID لتقليل الأحداث القلبية (مع مراقبة AF والنزيف).",
+      "why_ar": "حسب REDUCE-IT وCCS 2021، مريض ASCVD على أعلى ستاتين ولسه TG بين 1.5–5.6 mmol/L (هنا 5) يستفيد من إضافة icosapent ethyl (Vascepa®) بجرعة 2 g مرتين يوميًا.",
       "wrong": {
-        "A": "مفيش فايدة.",
-        "B": "مش نفس icosapent ethyl ولا نفس الجرعة/الدليل.",
-        "C": "مفيش فايدة قلبية مثبتة.",
-        "E": "بيقلل LDL مش TG."
+        "A": "Niacin showed no CV outcome benefit when added to statins.\nniacin مالوش فايدة قلبية مع الستاتين.",
+        "B": "OTC omega-3/fish oil products are NOT equivalent to purified prescription icosapent ethyl (4 g/day).\nأوميجا 3 العادية مش بديل لـ Vascepa®.",
+        "C": "Fenofibrate lacks proven CV event reduction on top of statin therapy (ACCORD-Lipid).\nfenofibrate مبيقللش أحداث القلب فوق الستاتين.",
+        "E": "Ezetimibe targets LDL, not residual elevated TG CV risk.\nezetimibe للـ LDL مش للـ TG."
       },
-      "trap_ar": "fibrate.",
+      "trap_ar": "اختيار fenofibrate أو أوميجا 3 من الصيدلية (التركيب والدليل مختلفين تمامًا).",
       "source": "CCS 2021",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per REDUCE-IT and CCS 2021, patients with ASCVD (or DM with CV risk factors) who have persistent TG 1.5–5.6 mmol/L despite max tolerated statin benefit from adding prescription icosapent ethyl (Vascepa®) 2 g BID.",
+      "rule_en": "CCS 2021 Vascepa® criteria: ASCVD (or DM + ≥ 1 risk factor) + max statin + TG 1.5–5.6 mmol/L → icosapent ethyl 2 g BID (counsel on AF & bleeding; OTC fish oil ≠ Vascepa®!).",
+      "rule_ar": "شروط Vascepa® (CCS 2021): ASCVD أو سكري مع خطر، على أقصى ستاتين، وTG بين 1.5–5.6 ← 2 g BID (راقب الرجفان الأذيني والنزيف؛ أوميجا 3 العادية مش بديل!).",
+      "trap_en": "Picking fenofibrate (no CV event reduction on statins) or OTC omega-3 supplements (different purity/formulation — EPA-only vs EPA/DHA)."
     },
     {
       "id": "RQ-CVS-157",
@@ -1787,17 +1831,21 @@
         "E": "No interaction"
       },
       "ans": "A",
-      "why_ar": "خطر myopathy/rhabdo؛ أعلى مع CYP3A4 statins.",
+      "why_ar": "جمع colchicine مع الستاتين بيعمل خطر مضاعف لاعتلال العضلات/rhabdomyolysis (خصوصًا مع CKD أو ستاتينات CYP3A4) — استخدم أقل جرعة وراقب ألم العضلات.",
       "wrong": {
-        "B": "مش الآلية؛ الخطر myopathy إضافي.",
-        "C": "العكس ممكن (بعض statins ترفعه)؛ الخطر myopathy.",
-        "D": "الاتنين مابيعملوش hyperK.",
-        "E": "فيه خطر اعتلال عضلات إضافي."
+        "B": "Colchicine does not lower statin exposure; the hazard is additive muscle toxicity.\nمش الآلية؛ الخطر اعتلال عضلات إضافي.",
+        "C": "Statins do not decrease colchicine levels (some may even slightly raise them).\nبالعكس الخطر ارتفاع السمية العضلية.",
+        "D": "Neither agent classically causes hyperkalemia.\nمبيعملوش ارتفاع بوتاسيوم.",
+        "E": "Clinically important additive myopathy/rhabdomyolysis risk IS well documented.\nفي تفاعل حقيقي وموثق."
       },
-      "trap_ar": "\"no interaction\".",
+      "trap_ar": "اختيار 'مفيش تفاعل' باعتبار إن كورس النقرس قصير.",
       "source": "CPS · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Combining colchicine with a statin creates additive myopathy/rhabdomyolysis risk (especially with CYP3A4-metabolized statins or CKD) — use the lowest effective colchicine dose and monitor closely for muscle pain/dark urine.",
+      "rule_en": "Colchicine + statin = additive myopathy (especially CKD / CYP3A4 statins / P-gp inhibitors). Monitor muscle symptoms & adjust colchicine dose for renal function.",
+      "rule_ar": "colchicine مع statin = خطر myopathy إضافي (أشد مع الفشل الكلوي وستاتينات CYP3A4).",
+      "trap_en": "Assuming acute short-course gout colchicine has 'no interaction' with chronic statins."
     },
     {
       "id": "RQ-CVS-158",
@@ -1811,17 +1859,21 @@
         "E": "Pravastatin"
       },
       "ans": "B",
-      "why_ar": "CYP3A4: simva > lova > atorva. rosuva/prava مش 3A4.",
+      "why_ar": "من بين الاختيارات، atorvastatin هو اللي بيتكسر بـ CYP3A4 وبيتفاعل مع الجريب فروت (والأقوى أصلًا simvastatin وlovastatin). الباقي مش معتمد على CYP3A4.",
       "wrong": {
-        "A": "glucuronidation.",
-        "C": "بيتكسر بـ 2C9.",
-        "D": "بيتكسر جزئيًا بـ 2C9 مش 3A4.",
-        "E": "مش بيتكسر بـ CYP."
+        "A": "Pitavastatin undergoes mainly glucuronidation — minimal CYP3A4/grapefruit effect.\npitavastatin عن طريق glucuronidation ومش 3A4.",
+        "C": "Fluvastatin is metabolized mainly by CYP2C9, not CYP3A4.\nfluvastatin بيتكسر بـ CYP2C9 مش 3A4.",
+        "D": "Rosuvastatin has minimal CYP metabolism (minor CYP2C9) — safe with grapefruit.\nrosuvastatin مش معتمد على CYP3A4.",
+        "E": "Pravastatin is NOT CYP-metabolized — no grapefruit interaction.\npravastatin مش بيتكسر بـ CYP."
       },
-      "trap_ar": "rosuvastatin.",
+      "trap_ar": "الخلط بين rosuvastatin (مش 3A4) وatorvastatin (3A4).",
       "source": "CPS · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among the choices listed, atorvastatin is CYP3A4-metabolized and interacts with grapefruit juice (though simvastatin and lovastatin interact even MORE strongly). Rosuvastatin, pravastatin, pitavastatin, and fluvastatin avoid major CYP3A4 interaction.",
+      "rule_en": "Grapefruit–statin rank (CYP3A4): simvastatin ≈ lovastatin (strongest — avoid!) > atorvastatin (moderate — avoid > 1 L/d). Non-CYP3A4 safe picks: rosuvastatin, pravastatin, fluvastatin, pitavastatin.",
+      "rule_ar": "تفاعل الجريب فروت مع الستاتين: simvastatin وlovastatin الأقوى ← atorvastatin متوسط ← rosuvastatin وpravastatin وfluvastatin وpitavastatin آمنة.",
+      "trap_en": "Confusing rosuvastatin (minimal CYP2C9) with atorvastatin (CYP3A4)."
     },
     {
       "id": "RQ-CVS-166",
@@ -1835,17 +1887,21 @@
         "E": "Temporarily hold the statin during the 14-day course (or use a regimen without clarithromycin)"
       },
       "ans": "E",
-      "why_ar": "clarithromycin strong CYP3A4 inhibitor → rhabdo. وقف مؤقت للـ statin آمن.",
+      "why_ar": "clarithromycin في كورس H. pylori (14 يوم) مثبط قوي لـ CYP3A4 ويعرض المريض لـ rhabdomyolysis مع simvastatin/atorvastatin — وقف الستاتين مؤقتًا طول الـ 14 يوم آمن جدًا (أو بدّل لبروتوكول بدون clarithromycin).",
       "wrong": {
-        "A": "الـ PPI مش طرف في التداخل.",
-        "B": "clarithro بيرفع مستوى statin أصلاً.",
-        "C": "lovastatin برضه CYP3A4 وممنوع.",
-        "D": "خطر rhabdomyolysis (CYP3A4)."
+        "A": "PPIs are required for H. pylori eradication and are not the cause of this statin interaction.\nالـ PPI ضروري ومش طرف في التداخل.",
+        "B": "Clarithromycin already INCREASES statin levels; doubling would be dangerous.\nمضاعفة الجرعة خطر شديد.",
+        "C": "Lovastatin is also CYP3A4-metabolized and strictly contraindicated with clarithromycin.\nlovastatin ممنوع برضو مع clarithromycin.",
+        "D": "Ignoring this interaction risks severe myopathy/rhabdomyolysis.\nتجاهل التداخل يعرّض المريض لـ rhabdomyolysis."
       },
-      "trap_ar": "يغير الـ statin بشكل دائم.",
+      "trap_ar": "التحويل لـ lovastatin (ممنوع برضو!) أو إيقاف الـ PPI بدون سبب.",
       "source": "CAG H. pylori 2016 · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clarithromycin (part of 14-day H. pylori therapy) is a strong CYP3A4 inhibitor that risks rhabdomyolysis with simvastatin/atorvastatin — temporarily hold the statin for 14 days (safe!) or choose a non-clarithromycin H. pylori regimen.",
+      "rule_en": "14-day clarithromycin H. pylori triple/quad therapy + simvastatin/lovastatin/atorvastatin → HOLD statin temporarily during therapy (or switch to BMT non-clarithromycin quadruple therapy!).",
+      "rule_ar": "كورس H. pylori بـ clarithromycin مع ستاتين CYP3A4 ← أوقف الستاتين مؤقتًا طول الـ 14 يوم (أو استخدم بروتوكول رباعي بدون clarithromycin).",
+      "trap_en": "Switching permanently to another CYP3A4 statin (lovastatin!) or needlessly stopping the PPI."
     },
     {
       "id": "RQ-CVS-174",
@@ -1859,17 +1915,21 @@
         "E": "After symptoms resolve: rechallenge a lower dose/different statin, or ezetimibe if statin-intolerant"
       },
       "ans": "E",
-      "why_ar": "CCS statin intolerance: rechallenge بجرعة أقل، وإلا ezetimibe/PCSK9i.",
+      "why_ar": "بعد ما أعراض التهاب العضلات تهدى، CCS 2021 بتوصي بإعادة تجربة جرعة أقل أو ستاتين مختلف، وإضافة ezetimibe أو PCSK9i لو لسه غير محتمل.",
       "wrong": {
-        "A": "لازم حماية قلبية: جرعة أقل/statin تاني/ezetimibe/PCSK9i.",
-        "B": "نفس الشدة وفورًا قبل ما الأعراض تروح.",
-        "C": "خطر rhabdo مع statin.",
-        "D": "خطر myopathy عالي وجرعة ممنوعة."
+        "A": "Leaving a high-risk patient with zero lipid therapy forfeits CV protection.\nمنع كل علاج الدهون يفقد الحماية القلبية.",
+        "B": "Immediate high-intensity atorvastatin before symptom resolution risks recurrent severe myositis.\nالبدء الفوري بجرعة عالية قبل التحسن خطر.",
+        "C": "Gemfibrozil carries high myopathy/rhabdomyolysis risk (especially near statins).\ngemfibrozil يزوّد خطر تكسير العضلات.",
+        "D": "Simvastatin 80 mg is restricted due to unacceptably high myopathy risk.\nsimvastatin 80 mg جرعة ممنوعة/مقيّدة."
       },
-      "trap_ar": "simvastatin 80.",
+      "trap_ar": "اختيار simvastatin 80 أو gemfibrozil أو التوقف التام عن علاج الكوليسترول.",
       "source": "CCS 2021 · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "After statin-associated myositis resolves, CCS 2021 recommends rechallenging with a lower dose or different statin (e.g., pravastatin/rosuvastatin, even alternate-day), and adding ezetimibe/PCSK9i if statin-intolerant.",
+      "rule_en": "Post-myositis pathway: wait for symptoms/CK to resolve → rechallenge lower dose or hydrophilic/different statin ± ezetimibe → PCSK9i (or bempedoic acid / NILEMDO® 2026).",
+      "rule_ar": "بعد تحسن الـ myositis: جرعة أقل أو نوع مختلف ± ezetimibe ← PCSK9i (أو bempedoic acid).",
+      "trap_en": "Jumping straight to simvastatin 80 mg (restricted!), gemfibrozil (rhabdo!), or giving up on lipid lowering forever."
     },
     {
       "id": "RQ-CVS-182",
@@ -1883,17 +1943,21 @@
         "E": "Avoid large amounts (e.g., >1 L/day); small amounts are unlikely to matter – or use a statin not affected (rosuvastatin/pravastatin)"
       },
       "ans": "E",
-      "why_ar": "atorvastatin CYP3A4 (تأثير متوسط)؛ simvastatin/lovastatin أشد. grapefruit بيثبط CYP3A4 المعوي لأيام، فالفصل بالساعات ماينفعش.",
+      "why_ar": "الجريب فروت بيثبط إنزيم CYP3A4 في الأمعاء لمدة 24–72 ساعة، ففصل الموعد ساعتين مش بينفع. مع atorvastatin ننصح بتجنب الكميات الكبيرة (> 1 لتر/يوم)، والكميات الصغيرة غالبًا آمنة.",
       "wrong": {
-        "A": "غلط؛ فيه تداخل.",
-        "B": "مبالغة؛ الكميات الصغيرة مش مشكلة.",
-        "C": "غلط؛ بيزيد التركيز أصلاً.",
-        "D": "غلط؛ التثبيط بيستمر ~24–72 ساعة."
+        "A": "Atorvastatin IS moderately affected by CYP3A4 grapefruit inhibition.\nفي تفاعل متوسط مع atorvastatin.",
+        "B": "Complete statin cessation is an overreaction when dietary intake is easily moderated.\nوقف الستاتين بالكامل مبالغة.",
+        "C": "Grapefruit raises statin levels; increasing the dose worsens toxicity.\nالجريب فروت بيرفع مستوى الستاتين أصلًا.",
+        "D": "Gut CYP3A4 inhibition persists 24–72 hours, so 2-hour spacing fails completely.\nالتثبيط بيستمر 24–72 ساعة فالفصل مبيفيدش."
       },
-      "trap_ar": "\"space them apart\".",
+      "trap_ar": "تطبيق قاعدة الفصل ساعتين على تداخل CYP3A4 المعوي.",
       "source": "CPS · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Grapefruit irreversibly inhibits intestinal CYP3A4 for ~24–72 hours, so separating doses by 2 hours does NOT work. Moderate atorvastatin interaction means advising against large quantities (> 1 L/day); small amounts are rarely problematic (or switch to rosuvastatin/pravastatin).",
+      "rule_en": "Grapefruit irreversibly kills gut CYP3A4 (takes 24–72 h to regenerate) → NEVER tell patients to 'space by 2 hours'. Avoid completely with simvastatin/lovastatin; limit large volumes with atorvastatin.",
+      "rule_ar": "تثبيط الجريب فروت بيستمر 24–72 ساعة ← ممنوع تقول 'افصل ساعتين'. امنعه مع simvastatin/lovastatin، وقلله مع atorvastatin.",
+      "trap_en": "Picking 'separate by 2 hours' — that only fixes GI binding/chelation interactions, NOT irreversible CYP3A4 inhibition."
     },
     {
       "id": "RQ-CVS-201",
@@ -1907,17 +1971,21 @@
         "E": "Mild constipation"
       },
       "ans": "B",
-      "why_ar": "ألم عضلات مع بول غامق = rhabdomyolysis (myoglobinuria) → وقف الستاتين وتحليل CK ووظائف كلى فوراً.",
+      "why_ar": "البول الغامق (لون الشاي أو الكولا) مع ألم عضلات علامة خطيرة على rhabdomyolysis (myoglobinuria) ← وقف الستاتين فورًا وتقييم طارئ للـ CK ووظائف الكلى!",
       "wrong": {
-        "A": "غلط: مالوش أي معنى طبي هنا.",
-        "C": "غلط: الكحة عرض ACEi مش statin.",
-        "D": "غلط: الوزن مالوش علاقة بالـ myopathy.",
-        "E": "غلط: مش علامة rhabdomyolysis."
+        "A": "Increase in height is unrelated and clinically nonsensical here.\nملوش أي معنى طبي هنا.",
+        "C": "Dry cough is a classic ACEi side effect, not statin rhabdomyolysis.\nالكحة الجافة عرض ACEi مش ستاتين.",
+        "D": "Mild weight gain is not a warning sign of rhabdomyolysis.\nملوش علاقة بـ rhabdomyolysis.",
+        "E": "Mild constipation is not a sign of statin muscle breakdown.\nمش علامة تكسير عضلات."
       },
-      "trap_ar": "افتكار إن أي ألم عضلات بسيط؛ البول الغامق = طوارئ.",
+      "trap_ar": "الاستهانة بألم العضلات وتفويت إن البول الغامق علامة طوارئ.",
       "source": "CCS dyslipidemia 2021 – statin intolerance · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dark, tea- or cola-coloured urine alongside muscle pain signals myoglobinuria from rhabdomyolysis — a medical emergency risking acute kidney injury. Stop the statin immediately and send for urgent CK and renal assessment.",
+      "rule_en": "Rhabdomyolysis red-flag triad: severe muscle pain/weakness + dark (cola/tea) urine + markedly elevated CK (> 10× ULN) → STOP statin immediately + urgent medical care/IV hydration.",
+      "rule_ar": "علامات خطر rhabdomyolysis: ألم/ضعف عضلات شديد مع بول غامق وCK عالي ← طوارئ فورًا ووقف الستاتين.",
+      "trap_en": "Downplaying muscle aches as mild/routine and missing dark urine as the red-flag marker of renal myoglobinuria."
     },
     {
       "id": "RQ-CVS-203",
@@ -1958,17 +2026,21 @@
         "E": "Statin"
       },
       "ans": "B",
-      "why_ar": "الـ thiazides معروفة إنها بتعمل ضعف جنسي (وكمان beta-blockers). السكر نفسه عامل، بس السؤال عن الدوا. البديل للضغط: ACEI/ARB (ومفيدين كمان في السكر).",
+      "why_ar": "من بين الأدوية الموجودة، HCTZ (مدر ثيازيد) هو أشهر سبب دوائي للضعف الجنسي (ومعاه بعض beta-blockers). التحويل لـ ACEi/ARB مناسب ومفيد لكلى السكري.",
       "wrong": {
-        "A": "غلط: glyburide مش معروف إنه بيعمل ED.",
-        "C": "غلط: السكر عامل مهم، بس في دوا في القائمة معروف إنه بيساهم ولازم نراجعه.",
-        "D": "غلط: metformin مالوش علاقة بالضعف الجنسي.",
-        "E": "غلط: الـ statins مش سبب معروف وواضح للضعف الجنسي."
+        "A": "Glyburide is not classically associated with erectile dysfunction.\nglyburide مش معروف إنه بيعمل ED.",
+        "C": "Diabetes contributes, but blaming DM alone overlooks a reversible drug culprit (HCTZ).\nالسكر عامل فعلاً، لكن لازم تراجع HCTZ.",
+        "D": "Metformin does not cause erectile dysfunction.\nmetformin ملوش علاقة بالضعف الجنسي.",
+        "E": "Statins are not an established major cause of erectile dysfunction.\nالستاتين مش سبب واضح للضعف الجنسي."
       },
-      "trap_ar": "رمي المشكلة كلها على السكر وتفويت الدوا اللي ممكن يتغير.",
+      "trap_ar": "إلقاء اللوم بالكامل على السكري وتفويت مراجعة HCTZ.",
       "source": "Hypertension Canada; drug-induced ED · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among the listed drugs, hydrochlorothiazide (thiazide diuretic) is the classic drug-induced contributor to erectile dysfunction (along with non-selective/older beta-blockers). Switching HTN therapy to an ACEi/ARB is both ED-neutral and renoprotective in diabetes.",
+      "rule_en": "Drug-induced ED suspects (CV): thiazides, older beta-blockers (atenolol/propranolol), spironolactone, clonidine. ED-neutral/friendly options: ACEi, ARB, CCB (and nebivolol).",
+      "rule_ar": "أدوية الضغط اللي بتعمل ضعف جنسي: الثيازيد، بيتا بلوكر القديمة، spironolactone. المحايدة: ACEi وARB وCCB.",
+      "trap_en": "Blaming everything on diabetes alone and missing a reversible medication culprit (HCTZ)."
     },
     {
       "id": "RQ-CVS-225",
@@ -1982,17 +2054,21 @@
         "E": "Tell her the statin is mandatory"
       },
       "ans": "D",
-      "why_ar": "التواصل المرتكز على المريض: الأول نعترف بالقلق ونفهمه، وبعدين نشرح إن الألم الحقيقي من الستاتين قليل والأعراض كتير بتبقى nocebo، وفيه خيارات (جرعة أقل، نوع تاني، متابعة).",
+      "why_ar": "التواصل المهني المرتكز على المريض يبدأ بالاعتراف بقلقها واستكشافه الأول، وبعدين توضيح المخاطر الحقيقية والخيارات المتاحة معها (جرعة أقل، نوع تاني، متابعة).",
       "wrong": {
-        "A": "غلط: الرد ده بيتجاهل خوفها ومش دقيق بالكامل.",
-        "B": "غلط: التقليل من القلق بيقلّل الثقة والالتزام.",
-        "C": "غلط: لسه ما اتكلمناش معاها؛ القرار المشترك الأول.",
-        "E": "غلط: المريضة ليها حق القرار (autonomy)."
+        "A": "Dismissing her fear with a partially inaccurate 'dose-related only' claim breaks rapport.\nيتجاهل قلقها ومش دقيق بالكامل.",
+        "B": "Minimizing worry ('don't worry') undermines trust and adherence.\nالتقليل من الخوف بيضعف الثقة والالتزام.",
+        "C": "Reporting her as 'refusing' before exploring her concerns is premature.\nبدري جدًا قبل ما تناقش معاها.",
+        "E": "Statins are never mandatory — respect patient autonomy.\nالستاتين مش إجباري؛ احترم قرار المريضة."
       },
-      "trap_ar": "الطمأنة السريعة بدل الاستماع.",
+      "trap_ar": "الطمأنة السريعة أو الوعظ قبل الاستماع الحقيقي لمخاوف المريضة.",
       "source": "Patient-centred communication; CCS 2021 dyslipidemia · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Patient-centred communication starts by acknowledging and exploring her concern before providing balanced risk/benefit facts and collaborative options (lower dose, alternate statin, monitoring, or shared follow-up).",
+      "rule_en": "Communication rule (hesitant/reluctant patient): (1) Empathize & explore beliefs/fears FIRST → (2) educate clearly (address nocebo/actual low SAMS rate) → (3) shared decision-making & follow-up.",
+      "rule_ar": "مع مريض متردد: (1) اعترف بقلقه وافهمه الأول ← (2) اشرحله الحقائق بوضوح ← (3) قرار مشترك ومتابعة.",
+      "trap_en": "Jumping straight into reassurance ('it's rare, don't worry') or lecturing before listening to the patient's fear."
     },
     {
       "id": "RQ-CVS-241",
@@ -2006,17 +2082,21 @@
         "E": "Lovastatin"
       },
       "ans": "A",
-      "why_ar": "pravastatin مش بيتكسر بـ CYP3A4 (زي rosuvastatin تقريباً)، فمش بيتأثر بمثبطات 3A4. simvastatin و lovastatin الأكتر تأثراً.",
+      "why_ar": "pravastatin مش بيتكسر بإنزيم CYP3A4 (زي rosuvastatin)، فمش بيتأثر بمثبطات CYP3A4.",
       "wrong": {
-        "B": "مش ده: simvastatin بيتكسر بـ 3A4 ويتأثر.",
-        "C": "مش ده: فيه واحد مش بيتأثر وهو pravastatin.",
-        "D": "مش ده: atorvastatin بيتكسر بـ 3A4 جزئياً.",
-        "E": "مش ده: lovastatin بيتكسر بـ 3A4 ويتأثر."
+        "B": "Simvastatin is strongly CYP3A4-metabolized and susceptible to inhibitors.\nsimvastatin بيتكسر بـ 3A4 ويتأثر.",
+        "C": "Pravastatin IS an exception — it bypasses CYP3A4.\nفيه استثناء وهو pravastatin.",
+        "D": "Atorvastatin is partially CYP3A4-metabolized.\natorvastatin بيتأثر جزئيًا بـ 3A4.",
+        "E": "Lovastatin is strongly CYP3A4-metabolized.\nlovastatin بيتكسر بـ 3A4 ويتأثر."
       },
-      "trap_ar": "نسيان إن pravastatin و rosuvastatin مش 3A4.",
+      "trap_ar": "تفويت كلمة EXCEPT أو نسيان إن pravastatin وrosuvastatin مش 3A4.",
       "source": "Statin monographs · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Pravastatin is NOT metabolized via CYP3A4 (unlike simvastatin, lovastatin, and partially atorvastatin), so it is unaffected by CYP3A4 inhibitors such as ciprofloxacin.",
+      "rule_en": "Non-CYP3A4 statins (safe with CYP3A4 inhibitors): pravastatin & rosuvastatin (also fluvastatin/pitavastatin). CYP3A4-dependent: simvastatin > lovastatin > atorvastatin.",
+      "rule_ar": "الستاتينات اللي مش بتتكسر بـ CYP3A4: pravastatin وrosuvastatin. المعتمدة على 3A4: simvastatin وlovastatin وatorvastatin.",
+      "trap_en": "Missing the word EXCEPT or forgetting which two major statins bypass CYP3A4 (pravastatin & rosuvastatin)."
     },
     {
       "id": "RQ-CVS-252",
@@ -2030,17 +2110,21 @@
         "E": "HDL and triglycerides"
       },
       "ans": "D",
-      "why_ar": "الثيازايد (خصوصاً جرعات عالية) ممكن تزود LDL والدهون الثلاثية شوية، وكمان السكر وحمض اليوريك والكالسيوم. ده مش سبب لعدم استخدامها بالجرعات القليلة.",
+      "why_ar": "مدرات الثيازيد (خصوصًا بالجرعات العالية) ممكن ترفع LDL والدهون الثلاثية TG شوية، بالإضافة للسكر وحمض اليوريك والكالسيوم.",
       "wrong": {
-        "A": "غلط: الثيازايد مش بيزود HDL (الكويس).",
-        "B": "غلط: الـ TG بتزيد مش بتقل مع الثيازايد.",
-        "C": "غلط: الثيازايد مش بتنزل الدهون؛ ممكن ترفعها شوية.",
-        "E": "غلط: HDL مش بيزيد؛ الزيادة في LDL والـ TG."
+        "A": "Thiazides do not selectively raise HDL.\nمبيزودوش HDL.",
+        "B": "Triglycerides tend to RISE (not fall) with thiazides.\nالـ TG بترتفع مش بتقل.",
+        "C": "Thiazides do not lower lipids; they mildly elevate LDL and TG.\nمش بتخفض الدهون؛ بترفع LDL وTG قليلًا.",
+        "E": "HDL does not rise; LDL and TG increase modestly.\nالزيادة في LDL وTG مش HDL."
       },
-      "trap_ar": "افتكار إن كل أدوية الضغط محايدة للدهون.",
+      "trap_ar": "افتراض إن أدوية الضغط كلها محايدة على الدهون.",
       "source": "Thiazide product monographs; Hypertension Canada · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Thiazide diuretics (especially at higher doses) can modestly increase BOTH LDL cholesterol and triglycerides (as well as glucose, uric acid, and calcium), though low-dose benefit still outweighs this effect in most patients.",
+      "rule_en": "Thiazide metabolic effects: ↑ LDL, ↑ TG, ↑ glucose, ↑ uric acid, ↑ Ca²⁺; ↓ K⁺, ↓ Na⁺, ↓ Mg²⁺.",
+      "rule_ar": "آثار الثيازيد الأيضية: بيزوّد LDL وTG وسكر ويوريك وكالسيوم، ويقلل K وNa وMg.",
+      "trap_en": "Assuming all antihypertensives are lipid-neutral or flipping TG direction."
     },
     {
       "id": "RQ-CVS-254",
@@ -2054,17 +2138,21 @@
         "E": "HDL cholesterol"
       },
       "ans": "D",
-      "why_ar": "FRS: السن، الجنس، الكوليسترول الكلي، HDL، الضغط الانقباضي (وهل متعالج)، التدخين، السكر. CCS بيضاعف الخطر لو فيه تاريخ عائلي مبكر. الـ hs-CRP مش جزء منه.",
+      "why_ar": "تحليل hs-CRP مش جزء من حساب Framingham Risk Score. مكونات FRS: السن، الجنس، الكوليسترول الكلي، HDL، الضغط الانقباضي (وهل بيتعالج)، التدخين، والسكري.",
       "wrong": {
-        "A": "مش ده: الضغط الانقباضي جزء أساسي من FRS.",
-        "B": "مش ده: الكوليسترول الكلي جزء أساسي من FRS.",
-        "C": "مش ده: التدخين من المكونات الأساسية في حساب FRS.",
-        "E": "مش ده: الـ HDL من مكونات FRS (كل ما يقل الخطر يزيد)."
+        "A": "Systolic BP (plus treatment status) IS a core FRS variable.\nالضغط الانقباضي مكون أساسي في FRS.",
+        "B": "Total cholesterol IS a core FRS variable.\nالكوليسترول الكلي مكون أساسي في FRS.",
+        "C": "Current smoking status IS a core FRS variable.\nالتدخين مكون أساسي في FRS.",
+        "E": "HDL cholesterol IS a core FRS variable (higher HDL lowers risk).\nالـ HDL مكون أساسي في FRS."
       },
-      "trap_ar": "اختيار التاريخ العائلي، وهو بيضاعف الخطر في نسخة CCS.",
+      "trap_ar": "تذكر دور hs-CRP الثانوي والخلط بينه وبين معادلة FRS الأساسية.",
       "source": "CCS Dyslipidemia Guideline 2021 · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "High-sensitivity C-reactive protein (hs-CRP) is NOT an input in the Framingham Risk Score (FRS). FRS uses age, sex, total cholesterol, HDL, systolic BP (treated vs untreated), smoking, and diabetes.",
+      "rule_en": "FRS inputs (7): age, sex, total cholesterol, HDL, SBP (treated/untreated), smoking, diabetes. CCS 2021 DOUBLES FRS (×2) for premature CVD family history (1st-degree: M < 55, F < 65).",
+      "rule_ar": "مكونات FRS السبعة: السن، الجنس، الكوليسترول الكلي، HDL، الضغط الانقباضي، التدخين، السكر. CCS بتضاعف النتيجة لو فيه تاريخ عائلي مبكر.",
+      "trap_en": "Remembering 'hs-CRP helps stratify borderline risk' and mistaking it for a core FRS equation input."
     },
     {
       "id": "RQ-CVS-272",
@@ -2078,17 +2166,21 @@
         "E": "Vital signs"
       },
       "ans": "C",
-      "why_ar": "S = كلام المريض (أعراض، تاريخ التدخين). O = القياسات والتحاليل (ضغط، دهون). A = التقييم/الحسابات وتحديد المشكلة (FRS). P = الخطة.",
+      "why_ar": "في توثيق SOAP، حسابات التقييم زي Framingham Risk Score وتفسير المشكلة الدوائية (DTP) مكانها خانة Assessment.",
       "wrong": {
-        "A": "غلط: الشكوى من المريض Subjective.",
-        "B": "غلط: التدخين اللي المريض بيقوله Subjective.",
-        "D": "غلط: نتايج التحاليل Objective.",
-        "E": "غلط: العلامات الحيوية قياسات = Objective."
+        "A": "Patient-reported chest pain belongs in Subjective (S).\nشكوى المريض = Subjective.",
+        "B": "Patient-reported smoking history belongs in Subjective (S).\nتاريخ التدخين من المريض = Subjective.",
+        "D": "Raw lipid panel lab results belong in Objective (O).\nنتائج التحاليل = Objective.",
+        "E": "Vital signs are objective measurements (O).\nالعلامات الحيوية = Objective."
       },
-      "trap_ar": "FRS بيستخدم أرقام Objective لكنه تقييم = Assessment.",
+      "trap_ar": "وضع FRS في Objective عشان فيه أرقام؛ التفسير والحساب = Assessment!",
       "source": "Pharmacy documentation (SOAP) · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In SOAP documentation, clinical calculations, risk interpretation (e.g., Framingham Risk Score), and identifying the drug-therapy problem (DTP) belong in the Assessment section.",
+      "rule_en": "SOAP: S = symptoms/patient-reported history | O = measurable labs/vitals | A = interpretation/risk scores/DTPs | P = therapy plan/goals/follow-up.",
+      "rule_ar": "SOAP: S كلام المريض | O التحاليل والقياسات | A التقييم والـ FRS والمشكلة الدوائية | P الخطة والمتابعة.",
+      "trap_en": "Placing FRS under Objective just because it uses numeric lab values — the computed SCORE + clinical judgment is Assessment!"
     },
     {
       "id": "RQ-CVS-288",
@@ -2102,17 +2194,21 @@
         "E": "Continue both; the pain will go away"
       },
       "ans": "B",
-      "why_ar": "النياسين بجرعات عالية مع الستاتين بيزوّد خطر الـ myopathy. وقف المنتج العشبي وحوّل للطبيب يقيّم (CK، شدة الأعراض) ويقرر يكمل الستاتين ولا يوقفه مؤقتاً. النياسين مش مفيد كإضافة للستاتين حسب الأدلة.",
+      "why_ar": "النياسين بجرعات عالية مع الستاتين بيزوّد خطر اعتلال العضلات بدون فايدة قلبية؛ أوقف المنتج العشبي وحوّل للطبيب للتقييم وطلب CK قبل أي قرار في الستاتين.",
       "wrong": {
-        "A": "زيادة الستاتين بتزود خطر الـ myopathy.",
-        "C": "إيقاف الستاتين نهائياً قرار الطبيب بعد التقييم.",
-        "D": "المسكّن بيخبي العرض ومش بيعالج السبب.",
-        "E": "تجاهل ألم العضلات مع تداخل معروف ممكن يوصل لـ rhabdomyolysis."
+        "A": "Increasing atorvastatin worsens myopathy risk.\nزيادة الستاتين تزوّد خطر اعتلال العضلات.",
+        "C": "Permanently discontinuing the statin is a prescriber decision after clinical/CK assessment.\nإيقاف الستاتين نهائيًا قرار الطبيب بعد التقييم.",
+        "D": "Acetaminophen masks warning symptoms while leaving the hazardous combination active.\nالمسكن يخفي العرض والخطر مستمر.",
+        "E": "Ignoring myalgia during a known interaction risks progression to rhabdomyolysis.\nتجاهل الألم قد يتطور لـ rhabdomyolysis."
       },
-      "trap_ar": "\"عادي هيروح\"؛ ستاتين مع نياسين مع ألم عضلات = وقف العشبي مع تحويل.",
+      "trap_ar": "الاستهانة بالألم أو تغطيته بمسكن مع الاستمرار على التداخل.",
       "source": "Statin myopathy · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "High-dose niacin adds myopathy risk when combined with statins (without CV outcome benefit). Stop the unnecessary herbal niacin product and refer to the physician to evaluate muscle symptoms and check CK before deciding on the statin.",
+      "rule_en": "Herbal/OTC niacin + statin + myalgia → discontinue OTC niacin, assess red flags (dark urine!), refer for CK/physician evaluation; never stop essential statin permanently on your own.",
+      "rule_ar": "ستاتين مع نياسين وألم عضلات ← أوقف النياسين، اسأل عن البول الغامق، وحوّل للطبيب لعمل CK.",
+      "trap_en": "Dismissing intermittent aches ('it'll pass') or masking symptoms with acetaminophen while continuing the offending combination."
     },
     {
       "id": "RQ-CVS-296",
@@ -2126,17 +2222,21 @@
         "E": "Concurrent beta-blocker"
       },
       "ans": "C",
-      "why_ar": "عوامل خطر الـ myopathy: الفشل الكلوي، الـ hypothyroidism غير المعالج، كبار السن، الستات صغيرات الحجم، الجرعات العالية، مثبطات CYP3A4 (مع simva/lova/atorva)، الـ gemfibrozil، والكحول.",
+      "why_ar": "مرض الكلى المزمن (CKD) من عوامل الخطر المعروفة لزيادة اعتلال العضلات (myopathy) مع الستاتينات.",
       "wrong": {
-        "A": "كبار السن هما الأكتر عرضة، مش الصغيرين.",
-        "B": "الستات (وخصوصاً صغيرات الحجم) أكتر عرضة، مش الرجالة.",
-        "D": "الـ cholestyramine بيقلل امتصاص الستاتين، مش بيزوّد سميته.",
-        "E": "الـ beta-blockers مالهاش تداخل مع الستاتينات."
+        "A": "Older age (especially ≥ 65–75 y), not younger age, increases myopathy risk.\nكبار السن هم الأكثر عرضة.",
+        "B": "Female sex (especially small/frail frame) carries higher risk than male sex.\nالسيدات أكثر عرضة من الرجال.",
+        "D": "Cholestyramine decreases statin GI absorption (separate doses) rather than raising toxicity.\ncholestyramine يقلل الامتصاص مش يزوّد السمية.",
+        "E": "Beta-blockers do not increase statin myopathy risk.\nبيتا بلوكر مالوش تداخل مع الستاتين."
       },
-      "trap_ar": "gemfibrozil وCYP3A4 inhibitors وCKD وhypothyroid = myopathy.",
+      "trap_ar": "اختيار cholestyramine بالغلط؛ ده بيقلل امتصاص الستاتين مش بيزوّد سميته.",
       "source": "Statin myopathy · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Chronic kidney disease (CKD) decreases drug/metabolite clearance and increases susceptibility to statin-associated myopathy and rhabdomyolysis.",
+      "rule_en": "SAMS risk factors: CKD, untreated hypothyroidism, older age, small/frail body frame, female sex, high dose, alcohol excess, CYP3A4 inhibitors, gemfibrozil, amiodarone, cyclosporine.",
+      "rule_ar": "عوامل خطر myopathy: الفشل الكلوي CKD، كسل الغدة الدرقية غير المعالج، كبار السن، السيدات صغيرات الحجم، الجرعات العالية، والتفاعلات الدوائية.",
+      "trap_en": "Confusing binding resins (cholestyramine — lowers statin absorption!) with drugs that elevate statin toxicity."
     },
     {
       "id": "RQ-CVS-301",
@@ -2150,17 +2250,21 @@
         "E": "Give him more documents until he agrees"
       },
       "ans": "A",
-      "why_ar": "بعد ما وضحت الفوايد والمخاطر، القرار المستنير للمريض (autonomy). ادعم خطته وحدد متابعة (مثلاً تحليل دهون بعد 3 شهور) واعرض تراجعوا تاني.",
+      "why_ar": "بعد شرح الفوائد والمخاطر بوضوح، احترم قرار المريض المستنير (autonomy) بتجربة نمط الحياة الأول، وادعم خطته وحدد موعد متابعة للتحاليل (مثلاً بعد 3 شهور).",
       "wrong": {
-        "B": "الرأي التاني مش ضروري؛ المريض فهم وقرر.",
-        "C": "ده مش عدم التزام؛ ده قرار مستنير مؤقت.",
-        "D": "الإصرار بعد شرح كافي بيتعارض مع احترام الـ autonomy.",
-        "E": "الضغط بالأوراق لحد ما يوافق ده إقناع قسري."
+        "B": "A second opinion is unnecessary when the patient understands options and makes an informed choice.\nالرأي التاني مش ضروري.",
+        "C": "Making an informed choice after counseling is NOT 'non-compliance'.\nده قرار مستنير مش عدم التزام.",
+        "D": "Insisting overrides patient autonomy after appropriate counseling.\nالإصرار ينتهك استقلالية المريض.",
+        "E": "Handing out papers until he gives in is coercive persuasion, not shared decision-making.\nالضغط بالأوراق إكراه غير مهني."
       },
-      "trap_ar": "\"أكتر أدلة\" تبان كويسة؛ بعد الشرح = respect autonomy.",
+      "trap_ar": "اختيار الضغط بالأوراق لحد ما يوافق — ده ضد احترام استقلالية المريض.",
       "source": "Ethics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Once benefits and risks have been clearly explained, respecting the patient's informed decision (autonomy) to trial lifestyle first — while supporting the plan and scheduling follow-up lipids (e.g., 3 months) — builds trust and long-term adherence.",
+      "rule_en": "Shared decision-making: inform neutrally → respect informed autonomy → set objective follow-up date (e.g., repeat lipid panel in 3 months) to revisit therapy together.",
+      "rule_ar": "القرار المشترك: شرح متوازن ← احترام استقلالية المريض ← خطة متابعة واضحة (مثلاً تحاليل بعد 3 شهور).",
+      "trap_en": "Choosing 'give more documents until he agrees' — persistent pressure violates autonomy and feels coercive."
     },
     {
       "id": "RQ-CVS-311",
@@ -2174,17 +2278,21 @@
         "E": "Niacin"
       },
       "ans": "A",
-      "why_ar": "الستاتين أول خط لخفض الـ LDL وتقليل الأحداث القلبية (CCS dyslipidemia)، وبيقلل الـ TG كمان. الـ fibrate للـ TG العالي جداً (أكتر من 10 mmol/L) لمنع البنكرياس. الـ niacin مالوش فايدة إضافية.",
+      "why_ar": "مع ارتفاع LDL وارتفاع بسيط في TG (أقل من 10 mmol/L)، الستاتين (زي rosuvastatin) هو خط أول لتقليل LDL وأحداث القلب.",
       "wrong": {
-        "B": "الـ cholestyramine بيرفع الـ TG ومش اختيار أول.",
-        "C": "الـ fenofibrate للـ TG العالي جداً، ومش بيقلل الأحداث القلبية كالستاتين.",
-        "D": "الأوميجا 3 العادية مش بديل للستاتين.",
-        "E": "الـ niacin ما أثبتش فايدة على الأحداث القلبية وأعراضه كتير."
+        "B": "Cholestyramine can raise triglycerides and is not first-line.\ncholestyramine ممكن يرفع TG ومش خط أول.",
+        "C": "Fenofibrate is reserved for severe hypertriglyceridemia (> 10 mmol/L), not routine mild TG.\nfenofibrate للـ TG العالي جدًا (> 10).",
+        "D": "OTC omega-3 supplements are not substitutes for statin CV protection.\nأوميجا 3 العادية مش بديل للستاتين.",
+        "E": "Niacin lacks CV outcome benefit and carries frequent adverse effects.\nniacin مالوش فايدة قلبية مثبتة."
       },
-      "trap_ar": "TG عالي يشد للـ fibrate؛ لو LDL عالي = statin الأول.",
+      "trap_ar": "اختيار fenofibrate لمجرد قراءة TG مرتفع مع إن الأولوية هنا للـ LDL والستاتين.",
       "source": "CCS dyslipidemia 2021 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "With elevated LDL and only mildly elevated triglycerides (< 10 mmol/L), a statin (e.g., rosuvastatin) is first-line to lower LDL, reduce CV events, and modestly reduce TG.",
+      "rule_en": "Initial lipid drug rule: LDL-driven / TG < 10 mmol/L → STATIN first. TG > 10 mmol/L → FIBRATE first (pancreatitis prevention).",
+      "rule_ar": "قاعدة البداية: LDL عالي أو TG < 10 ← statin الأول | TG > 10 ← fibrate الأول.",
+      "trap_en": "Getting distracted by 'elevated triglycerides' and picking fenofibrate prematurely when TG isn't > 10 mmol/L."
     },
     {
       "id": "RQ-CVS-329",
@@ -2198,17 +2306,21 @@
         "E": "Untreated hypothyroidism"
       },
       "ans": "E",
-      "why_ar": "عوامل خطر myopathy مع الستاتين: سن متقدم، جسم صغير/frail، ستات، hypothyroidism غير معالج، CKD، أمراض كبد، كحول، جرعة عالية، تفاعلات (CYP3A4 inhibitors، gemfibrozil، cyclosporine، amiodarone).",
+      "why_ar": "كسل الغدة الدرقية غير المعالج (hypothyroidism) عامل خطر كلاسيكي لألم العضلات مع الستاتين وكمان سبب لارتفاع الكوليسترول — لازم نفحص TSH!",
       "wrong": {
-        "A": "الجسم الصغير هو الخطر، مش الكبير.",
-        "B": "الستات أكثر عرضة لأعراض العضلات من الرجالة مش العكس.",
-        "C": "الضغط مش عامل خطر معروف للـ myopathy.",
-        "D": "السن الكبير هو اللي بيزود الخطر، مش الصغير."
+        "A": "Small/frail body frame, not large frame, increases SAMS risk.\nالجسم الصغير/الضعيف هو الخطر مش الكبير.",
+        "B": "Female sex carries higher SAMS risk than male sex.\nالسيدات أكثر عرضة من الرجال.",
+        "C": "Hypertension is not a direct risk factor for statin myopathy.\nالضغط مش عامل خطر مباشر لاعتلال العضلات.",
+        "D": "Older age, not young age, increases SAMS risk.\nالسن الكبير هو الخطر مش الصغير."
       },
-      "trap_ar": "نسيان الـ hypothyroidism كعامل خطر.",
+      "trap_ar": "نسيان كسل الغدة الدرقية كسبب مزدوج لارتفاع الدهون وألم العضلات.",
       "source": "CCS dyslipidemia / statin intolerance · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Untreated hypothyroidism is a classic reversible risk factor for statin-associated muscle symptoms (and secondary hypercholesterolemia!) — always check TSH during SAMS workup.",
+      "rule_en": "Always rule out hypothyroidism (check TSH!) BEFORE escalating statins for high LDL or labeling a patient statin-intolerant.",
+      "rule_ar": "افحص TSH قبل ما ترفع جرعة الستاتين أو تحكم إن المريض مش متحمل الستاتين.",
+      "trap_en": "Missing hypothyroidism — treating the thyroid often resolves BOTH the elevated LDL and muscle aches!"
     },
     {
       "id": "RQ-CVS-330",
@@ -2222,17 +2334,21 @@
         "E": "A patient with eGFR 45"
       },
       "ans": "D",
-      "why_ar": "CCS 2021: فحص الدهون لكل الرجالة والستات ≥40 سنة (أو post-menopausal)، وبغض النظر عن السن لو فيه: CKD (eGFR <60 أو ACR ≥3)، سكر، ضغط، ED، inflammatory diseases (psoriasis، RA)، HIV، تدخين، تاريخ عائلي، سمنة، preeclampsia. eGFR 85 من غير albuminuria مش CKD عالي الخطورة.",
+      "why_ar": "حسب CCS 2021، مرض الكلى يستوجب فحص الدهون بأي سن لو eGFR < 60 أو ACR ≥ 3 — شاب 30 سنة بـ eGFR 85 بدون زلال مبيستوفيش الشرط تلقائيًا.",
       "wrong": {
-        "A": "الصدفية مرض التهابي مرتبط بخطر قلبي وعامل للفحص.",
-        "B": "السن 50 أعلى من حد الـ 40 للفحص.",
-        "C": "الـ ED علامة خطر قلبي وعامل للفحص.",
-        "E": "eGFR أقل من 60 CKD ومحتاج فحص دهون."
+        "A": "Psoriasis is a chronic inflammatory disease qualifying for screening at any age.\nالصدفية مرض التهابي يؤهل للفحص بأي عمر.",
+        "B": "Age ≥ 40 qualifies routinely (she is 50).\nالسن 50 فوق عتبة الـ 40 للفحص الروتيني.",
+        "C": "Erectile dysfunction is a vascular risk marker qualifying for screening.\nالضعف الجنسي مؤشر خطر قلبي يؤهل للفحص.",
+        "E": "eGFR 45 (< 60 mL/min/1.73 m²) clearly qualifies for lipid screening.\neGFR < 60 يؤهل للفحص فورًا."
       },
-      "trap_ar": "افتكار إن أي تشخيص CKD يكفي حتى بوظيفة طبيعية.",
+      "trap_ar": "الظن إن أي كلمة CKD تكفي من غير ما تشوف قيمة eGFR وACR.",
       "source": "CCS dyslipidemia 2021 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under CCS 2021 screening criteria, CKD triggers lipid screening regardless of age when eGFR < 60 mL/min/1.73 m² OR ACR ≥ 3 mg/mmol — a 30-year-old with eGFR 85 and NO albuminuria does not meet that threshold automatically.",
+      "rule_en": "CCS 2021 lipid screening: ALL adults ≥ 40 y (or postmenopausal). Any age if: DM, HTN, CKD (eGFR < 60 or ACR ≥ 3), smoking, obesity, family hx, ED, HIV, inflammatory dx (RA/psoriasis/SLE), preeclampsia/GDM.",
+      "rule_ar": "فحص الدهون (CCS 2021): الكل ≥ 40 سنة، أو أي عمر مع سكري، ضغط، CKD (eGFR < 60 أو ACR ≥ 3)، تدخين، سمنة، ED، صدفية/روماتويد، أو HIV.",
+      "trap_en": "Assuming any label of 'CKD' automatically qualifies regardless of eGFR/ACR values."
     },
     {
       "id": "RQ-CVS-009",
