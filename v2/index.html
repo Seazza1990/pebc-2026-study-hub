@@ -209,34 +209,37 @@
   .note-box .en-line { direction: ltr; text-align: left; margin-bottom: 4px; }
   .note-box .ar-line { direction: rtl; text-align: right; }
   .trap-wrap {
-    margin-top: 8px; padding: 9px; border-radius: 12px;
+    margin-top: 10px; padding: 11px; border-radius: 13px;
     background: color-mix(in srgb, var(--bg) 52%, transparent);
     border: 1px solid var(--line);
   }
   .trap-head {
-    display: flex; align-items: center; justify-content: space-between; gap: 6px;
-    font-size: 11.4px; font-weight: 800; color: var(--gold); margin-bottom: 7px;
-    padding-bottom: 5px; border-bottom: 1px dashed var(--line);
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    font-size: 12px; font-weight: 800; color: var(--gold); margin-bottom: 9px;
+    padding-bottom: 6px; border-bottom: 1px dashed var(--line);
   }
   .trap-step {
-    border-radius: 9px; padding: 8px 9px; margin-bottom: 6px;
-    font-size: 12.1px; line-height: 1.54;
+    border-radius: 11px; padding: 10px 12px; margin-bottom: 9px;
+    font-size: 13px; line-height: 1.66;
   }
   .trap-step:last-child { margin-bottom: 0; }
-  .trap-step.bait { background: var(--gold-soft); border-inline-start: 3px solid var(--gold); }
-  .trap-step.wrong { background: var(--red-soft); border-inline-start: 3px solid var(--red); }
-  .trap-step.right { background: var(--green-soft); border-inline-start: 3px solid var(--green); }
+  .trap-step.bait { background: var(--gold-soft); border-inline-start: 4px solid var(--gold); }
+  .trap-step.wrong { background: var(--red-soft); border-inline-start: 4px solid var(--red); }
+  .trap-step.right { background: var(--green-soft); border-inline-start: 4px solid var(--green); }
   .trap-lbl-en {
-    direction: ltr; text-align: left; font-size: 11px; font-weight: 800;
-    letter-spacing: 0.01em; margin-bottom: 2px; opacity: 0.95;
+    direction: ltr; text-align: left; font-size: 12px; font-weight: 800;
+    letter-spacing: 0.01em; margin-bottom: 5px; opacity: 0.96;
   }
   .trap-step.bait .trap-lbl-en, .trap-step.bait .trap-lbl-ar { color: var(--gold); }
   .trap-step.wrong .trap-lbl-en, .trap-step.wrong .trap-lbl-ar { color: var(--red); }
   .trap-step.right .trap-lbl-en, .trap-step.right .trap-lbl-ar { color: var(--green); }
-  .trap-en { direction: ltr; text-align: left; margin-bottom: 5px; }
-  .trap-lbl-ar { direction: rtl; text-align: right; font-size: 11px; font-weight: 800; margin-bottom: 2px; opacity: 0.95; }
-  .trap-ar { direction: rtl; text-align: right; }
-  .trap-divider { height: 1px; background: var(--line); margin: 5px 0; opacity: 0.7; }
+  .trap-en { direction: ltr; text-align: left; margin-bottom: 8px; font-size: 13px; line-height: 1.62; unicode-bidi: isolate; }
+  .trap-lbl-ar { direction: rtl; text-align: right; font-size: 12.2px; font-weight: 800; margin-bottom: 5px; opacity: 0.96; }
+  .trap-ar { direction: rtl; text-align: right; font-size: 13.7px; line-height: 1.78; unicode-bidi: isolate; }
+  .trap-bul { position: relative; margin-bottom: 4px; padding-inline-start: 14px; }
+  .trap-bul:last-child { margin-bottom: 0; }
+  .trap-bul::before { content: "•"; position: absolute; inset-inline-start: 2px; font-weight: 900; opacity: 0.85; }
+  .trap-divider { height: 1px; background: var(--line); margin: 8px 0; opacity: 0.75; }
   .rule-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-top: 10px; padding-top: 9px; border-top: 1px solid var(--line); }
   .act-btn {
     border: 1px solid var(--line); background: var(--card2); border-radius: 10px;
@@ -554,18 +557,42 @@
   }
   function parseTrapParts(txt) {
     if (!txt) return null;
-    const lines = String(txt).split(/\n+/).map(l => l.trim()).filter(Boolean);
+    const raw = String(txt).replace(/\r\n/g, "\n").trim();
+    const lines = raw.split(/\n+/).map(l => l.trim()).filter(Boolean);
     if (lines.length < 3) return null;
-    const out = [];
-    for (let i = 0; i < 3; i++) {
-      const m = lines[i].match(/^\*\*([^*]+)\*\*\s*(.*)$/);
-      if (!m) return null;
-      out.push({ lbl: m[1].replace(/:$/, "").trim(), body: m[2].trim() });
+    // Detect labeled step-header lines (**Header:** ...)
+    const hdrRe = /^\*\*([^*]+?):?\*\*\s*(.*)$/;
+    const knownHdr = /^(Examiner's Bait|Common Wrong|Right Pick|الممتحن بيحط|الناس بتغلط|الصح إيه)/i;
+    const groups = [];
+    for (const ln of lines) {
+      const m = ln.match(hdrRe);
+      if (m && (knownHdr.test(m[1].trim()) || groups.length < 3 && !ln.startsWith("•"))) {
+        if (groups.length < 3 && (knownHdr.test(m[1].trim()) || !groups.length || lines.length === 3)) {
+          groups.push({ lbl: m[1].replace(/:$/, "").trim(), lines: m[2].trim() ? [m[2].trim()] : [] });
+          continue;
+        }
+      }
+      if (!groups.length) return null;
+      groups[groups.length - 1].lines.push(ln);
     }
-    if (lines.length > 3) {
-      out[2].body += "\n" + lines.slice(3).join("\n");
+    if (groups.length !== 3) return null;
+    return groups.map(g => ({ lbl: g.lbl, body: g.lines.join("\n").trim() }));
+  }
+  function fmtTrapBody(s) {
+    const raw = String(s || "").trim();
+    if (!raw) return "";
+    // Prefer explicit newlines / bullet lines
+    let parts = raw.split(/\n+/).map(x => x.trim()).filter(Boolean);
+    if (parts.length === 1) {
+      // Split single dense lines cleanly on " • " or " — OR " or " | " outside parens for easy scanning
+      if (raw.includes(" • ")) parts = raw.split(/\s+•\s+/);
+      else if (raw.includes(" | ")) parts = raw.split(/\s+\|\s+/);
+      else if (/\s+—\s+OR\s+|\s+—\s+أو\s+/.test(raw)) parts = raw.split(/\s+—\s+(?=OR\s+|أو\s+)/);
     }
-    return out;
+    if (parts.length > 1) {
+      return parts.map(p => `<div class="trap-bul">${fmt(p.replace(/^[•\-*]\s*/, "").trim())}</div>`).join("");
+    }
+    return fmt(raw);
   }
   function buildTrapHTML(enText, arText) {
     if (!enText && !arText) return "";
@@ -586,10 +613,10 @@
         ${meta.map((m, i) => `
           <div class="trap-step ${m.cls}">
             <div class="trap-lbl-en">${m.icon} ${i + 1}. ${esc(enP[i].lbl)}</div>
-            <div class="trap-en">${fmt(enP[i].body)}</div>
+            <div class="trap-en">${fmtTrapBody(enP[i].body)}</div>
             <div class="trap-divider"></div>
             <div class="trap-lbl-ar">${m.icon} ${i + 1}. ${esc(arP[i].lbl)}</div>
-            <div class="trap-ar">${fmt(arP[i].body)}</div>
+            <div class="trap-ar">${fmtTrapBody(arP[i].body)}</div>
           </div>`).join("")}
       </div>`;
     }
