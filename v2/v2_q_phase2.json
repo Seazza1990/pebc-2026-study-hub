@@ -2444,17 +2444,21 @@
         "E": "About 36 g"
       },
       "ans": "C",
-      "why_ar": "500/TDD = 500/50 = 10 g/unit. (1800 rule = correction).",
+      "why_ar": "قاعدة 500 بتحسب نسبة الإنسولين للكربوهيدرات (ICR) عن طريق قسمة 500 على إجمالي جرعة الإنسولين اليومية (TDD). هنا المجموع 50 وحدة، فقسمة 500 على 50 بتدي 10 جم كربوهيدرات لكل وحدة إنسولين سريع.",
       "wrong": {
-        "A": "500÷50=10 مش 5.",
-        "B": "حساب غلط؛ 500 ÷ 50 = 10 g لكل وحدة.",
-        "D": "حساب غلط؛ 500÷50=10.",
-        "E": "ده ناتج قاعدة 1800 (1800/50 = 36) وده لحساسية الإنسولين بالـ mg/dL، مش نسبة الكارب."
+        "A": "5 g/unit would correspond to a TDD of 100 units, not 50 units.\nرقم 5 جم بيوافق جرعة يومية 100 وحدة مش 50 وحدة.",
+        "B": "1 g/unit would correspond to an extreme TDD of 500 units.\nرقم 1 جم بيوافق جرعة 500 وحدة وده مش واقعي هنا.",
+        "D": "25 g/unit would correspond to a TDD of 20 units (500 divided by 20).\nرقم 25 جم بيوافق جرعة يومية 20 وحدة مش 50 وحدة.",
+        "E": "36 is the US 1800-rule correction factor in mg/dL (1800 divided by 50), not the 500 carb-ratio rule.\nرقم 36 ده ناتج قاعدة 1800 الأمريكية بالـ mg/dL مش قاعدة 500."
       },
-      "trap_ar": "1800 rule.",
+      "trap_ar": "فخ الامتحان: الخلط بين قاعدة 500 (لحساب الكربوهيدرات) وقاعدة 1800 الأمريكية (لحساب التصحيح). الاختيار 36 ده ناتج 1800 على 50 وموجود فخ عشان يوقع اللي بيستخدم القانون الغلط.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The 500 rule estimates the insulin-to-carbohydrate ratio (ICR) for rapid-acting insulin by dividing 500 by total daily insulin dose (TDD). With TDD equal to 50 units, 500 divided by 50 equals 10 g of carbohydrate covered by 1 unit of rapid-acting insulin.",
+      "rule_en": "(1) 500 rule (carb ratio): 500 divided by TDD equals grams of carbohydrate covered by 1 unit of rapid-acting insulin (here 500 / 50 = 10 g/unit). (2) 100 rule in mmol/L (Canada): 100 divided by TDD equals the mmol/L drop from 1 unit of rapid-acting insulin (equivalent to the US 1800 rule in mg/dL).",
+      "rule_ar": "(1) قاعدة 500 (نسبة الكربوهيدرات): 500 على إجمالي الجرعة اليومية = عدد جرامات الكربوهيدرات اللي بتغطيها وحدة واحدة سريعة (هنا 500 على 50 = 10 جم). (2) قاعدة 100 في كندا (بوحدة mmol/L): 100 على إجمالي الجرعة اليومية = مقدار نزول السكر لوحدة واحدة (يقابل قاعدة 1800 الأمريكية بوحدة mg/dL).",
+      "trap_en": "Exam trap: confusing the 500 rule with the 100 rule (SI correction factor) or 1800 rule (US correction factor). Here 1800 divided by 50 equals 36, which is placed as distractor E specifically to catch students using the wrong formula."
     },
     {
       "id": "RQ-END-010",
@@ -2468,17 +2472,21 @@
         "E": "Decrease the lunch rapid-acting dose"
       },
       "ans": "E",
-      "why_ar": "الهبوط بعد الغدا = جرعة الغدا كبيرة.",
+      "why_ar": "سكر الدم 3.0 مليمول/لتر بعد الغداء بساعتين بيعكس إن جرعة الإنسولين السريع قبل الغداء كانت عالية زيادة، لأن باقي القراءات كويسة بين 7.0 و8.8. عشان كده نقلل جرعة الإنسولين السريع بتاعة الغداء.",
       "wrong": {
-        "A": "العكس: الهبوط بعد الغدا معناه جرعة الغدا كتير فنقللها.",
-        "B": "basal بيأثر على الصيام.",
-        "C": "جرعة الفطار مش هي المسؤولة عن سكر بعد الغدا، وكمان الزيادة هتزود الهبوط.",
-        "D": "المشكلة في جرعة الغدا بس؛ وقف كل الـ bolus = سكر عالي بعد باقي الوجبات."
+        "A": "Increasing the lunch bolus would worsen post-lunch hypoglycemia.\nزيادة جرعة الغداء هتسوّئ الهبوط أكتر.",
+        "B": "Bedtime basal governs overnight and fasting readings, which are not low here.\nالقاعدي بالليل بيتحكم في قراءة الصائم مش هبوط بعد الغداء.",
+        "C": "Breakfast bolus controls post-breakfast glucose, not post-lunch lows.\nجرعة الفطار مسؤولة عن بعد الفطار مش بعد الغداء.",
+        "D": "Stopping all bolus doses causes marked hyperglycemia at every meal.\nإيقاف جميع جرعات السريع بيعمل ارتفاع شديد بعد كل وجبة."
       },
-      "trap_ar": "تعديل basal.",
+      "trap_ar": "فخ الامتحان: تقليل الإنسولين القاعدي عشان هبوط بعد الغداء. القاعدي مسؤول عن الصائم، أما السريع قبل الغداء فهو المسؤول عن بعد الغداء.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Blood glucose of 3.0 mmol/L two hours after lunch reflects excessive rapid-acting insulin action from the pre-lunch mealtime dose, because all other readings are within 7.0 to 8.8 mmol/L. Therefore, decrease the lunch rapid-acting bolus dose.",
+      "rule_en": "(1) Pattern-management rule: always fix hypoglycemia FIRST before raising other doses. (2) Match timing to insulin: 2-hour post-meal glucose matches that meal's rapid-acting bolus; fasting glucose matches bedtime basal insulin.",
+      "rule_ar": "(1) قاعدة تعديل الأنماط: عالج هبوط السكر الأول دايماً قبل ما ترفع أي جرعة تانية. (2) اربط التوقيت بالدواء: سكر بعد الوجبة بساعتين بيعكس جرعة السريع قبل نفس الوجبة؛ وسكر الصائم بيعكس الإنسولين القاعدي.",
+      "trap_en": "Exam trap: lowering bedtime basal insulin for a daytime post-lunch low. Basal insulin controls fasting/between-meal glucose, whereas lunch bolus controls post-lunch glucose."
     },
     {
       "id": "RQ-END-016",
@@ -2492,17 +2500,21 @@
         "E": "Switch to metformin"
       },
       "ans": "A",
-      "why_ar": "honeymoon مؤقت؛ مانوقفش الإنسولين.",
+      "why_ar": "في مرحلة شهر العسل (honeymoon phase) بعد تشخيص السكر النوع الأول، بيحصل تحسن مؤقت في خلايا بيتا فبتقل حاجة الجسم للإنسولين لمدة أسابيع لشهور. عشان كده بنقلل الجرعة حسب الحاجة ونتابع السكر عن قرب، لكن ممنوع أبداً نوقف الإنسولين تماماً.",
       "wrong": {
-        "B": "الاحتياج قل (honeymoon)، فالزيادة = هبوط.",
-        "C": "الهبوط المتكرر خطر؛ لازم تقليل الجرعة ومتابعة.",
-        "D": "إيقاف الإنسولين في النوع الأول = خطر DKA؛ نقلل بس.",
-        "E": "النوع الأول لازم إنسولين؛ الـhoneymoon مؤقت."
+        "B": "Increasing insulin during falling requirements worsens hypoglycemia.\nزيادة الإنسولين مع قلة الاحتياج هتزود الهبوط.",
+        "C": "Ignoring low glucose readings exposes the patient to severe hypoglycemia.\nتجاهل القراءات المنخفضة بيعرض المريض لهبوط شديد.",
+        "D": "Stopping insulin completely risks diabetic ketoacidosis once endogenous production falters.\nوقف الإنسولين تماماً بيعمل خطر الحمض الكيتوني.",
+        "E": "Type 1 diabetes requires ongoing insulin replacement; metformin cannot replace it.\nالنوع الأول محتاج إنسولين باستمرار والميتفورمين مش بديل ليه."
       },
-      "trap_ar": "وقف الإنسولين.",
+      "trap_ar": "فخ الامتحان: إنك تختار وقف الإنسولين أو التحويل لميتفورمين لأن القراءات بقت طبيعية أو واطية مؤقتاً. التدمير المناعي لسه مستمر فإيقاف الإنسولين بيعمل خطر حمض كيتوني.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "During the honeymoon phase of newly diagnosed type 1 diabetes, transient partial recovery of beta-cell function reduces insulin requirements for weeks to months. Therefore, reduce the insulin dose as needed and monitor closely, but NEVER stop insulin completely.",
+      "rule_en": "(1) Honeymoon phase in new T1DM: temporary endogenous insulin recovery leads to lower insulin needs and hypoglycemia if doses are unchanged. (2) Action: cautiously reduce insulin doses with frequent SMBG/CGM, reassure the patient that requirements will rise again later, and NEVER discontinue insulin entirely (prevents DKA).",
+      "rule_ar": "(1) مرحلة شهر العسل في النوع الأول الجديد: استعادة مؤقتة لجزء من وظيفة خلايا بيتا بتقلل الاحتياج وتعمل هبوط لو الجرعة فضلت ثابتة. (2) التصرف: نقلل الجرعة بحذر مع قياس متكرر، ونفهم المريض إنها فترة مؤقتة، وممنوع نوقف الإنسولين تماماً عشان ما يحصلش حمض كيتوني.",
+      "trap_en": "Exam trap: picking stop insulin or switch to metformin because blood glucose is temporarily normal/low. Autoimmune beta-cell destruction continues, so stopping insulin invites DKA."
     },
     {
       "id": "RQ-END-024",
@@ -2516,17 +2528,21 @@
         "E": "Stop insulin"
       },
       "ans": "C",
-      "why_ar": "dawn = زوّد basal بالليل؛ Somogyi = قلل.",
+      "why_ar": "ظاهرة الفجر (dawn phenomenon) هي ارتفاع سكر الصائم الصبح بدري بسبب زيادة طبيعية في هرمون النمو والكورتيزول من غير ما يحصل هبوط سكر بالليل. عشان كده الحل الصحيح هو زيادة جرعة الإنسولين القاعدي بتاعة النوم أو تأخيرها شوية.",
       "wrong": {
-        "A": "ده علاج Somogyi (هبوط ليلي) مش dawn؛ في dawn نزوّد.",
-        "B": "تأثيرها على النهار مش الفجر.",
-        "D": "مش هيأثر على صيام الصبح.",
-        "E": "هيرفع السكر أكتر."
+        "A": "Decreasing bedtime basal is for Somogyi rebound (documented 3 a.m. hypoglycemia), not Dawn phenomenon.\nتقليل القاعدي بالليل ده لحالة Somogyi اللي فيها هبوط الساعة 3 الفجر، مش ظاهرة الفجر.",
+        "B": "Morning NPH targets daytime/pre-supper glucose rather than overnight fasting elevation.\nجرعة NPH الصبح بتغطي النهار مش ارتفاع الصائم.",
+        "D": "Lunch bolus affects post-lunch readings, not fasting glucose the next morning.\nجرعة الغداء ملهاش علاقة بسكر الصائم تاني يوم.",
+        "E": "Stopping insulin causes severe hyperglycemia and risks DKA.\nوقف الإنسولين بيعمل ارتفاع شديد وخطر حمض كيتوني."
       },
-      "trap_ar": "الخلط مع Somogyi.",
+      "trap_ar": "فخ الامتحان: عكس Dawn وSomogyi! افتكر: لو مفيش هبوط بالليل (Dawn) يبقى نرفع القاعدي؛ لو في هبوط الساعة 3 الفجر (Somogyi) يبقى نقلل القاعدي.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The dawn phenomenon is an early-morning rise in fasting glucose driven by physiologic surges of growth hormone and cortisol WITHOUT preceding nocturnal hypoglycemia. Therefore, the appropriate adjustment is to increase the bedtime basal insulin dose (or move it later).",
+      "rule_en": "(1) Distinguish the two causes of high fasting BG by checking a 3 a.m. glucose reading: if 3 a.m. is NORMAL or HIGH, it is Dawn phenomenon, so INCREASE bedtime basal insulin. (2) If 3 a.m. is LOW (hypoglycemia), it is Somogyi rebound effect, so DECREASE bedtime basal insulin (or move NPH to bedtime).",
+      "rule_ar": "(1) نفرّق بين سببين لارتفاع الصائم بقياس السكر الساعة 3 الفجر: لو 3 الفجر طبيعي أو عالي يبقى دي ظاهرة الفجر (Dawn) والحل نرفع القاعدي بالليل. (2) لو 3 الفجر منخفض (هبوط) يبقى ده تأثير Somogyi والحل نقلل القاعدي بالليل (أو ننقل NPH لوقت النوم).",
+      "trap_en": "Exam trap: reversing Dawn and Somogyi! Easy trick: Dawn equals Dry (no night low, no sweating) so Dial UP basal; Somogyi equals Sweat at 3 a.m. so Step DOWN basal."
     },
     {
       "id": "RQ-END-026",
@@ -2540,17 +2556,21 @@
         "E": "NPH and regular"
       },
       "ans": "A",
-      "why_ar": "glargine/detemir مايتخلطوش.",
+      "why_ar": "أنواع الإنسولين القاعدي الحديثة زي glargine (الـ pH بتاعه حمضي) وdetemir وdegludec ممنوع تماماً خلطها في نفس السرنجة مع أي إنسولين تاني، لأن اختلاف الـ pH أو التفاعل الكيميائي بيغير امتصاصها ومدتها بشكل غير متوقع.",
       "wrong": {
-        "B": "مسموح خلطهم في سرنجة واحدة (NPH مع regular أو rapid).",
-        "C": "مسموح خلطهم في سرنجة واحدة (NPH مع regular أو rapid).",
-        "D": "مسموح خلطهم في سرنجة واحدة (NPH مع regular أو rapid).",
-        "E": "مسموح خلطهم في سرنجة واحدة (NPH مع regular أو rapid)."
+        "B": "Regular insulin and NPH can safely be mixed in the same syringe (draw regular first).\nالإنسولين العادي وNPH ينفع يتخلطوا عادي (نسحب الشفاف الأول).",
+        "C": "Aspart (clear) and NPH (cloudy) may be mixed together when injected promptly.\nدواء aspart وNPH ينفع يتخلطوا مع بعض ويتحقنوا فوراً.",
+        "D": "Lispro and NPH can be mixed in the same syringe (clear before cloudy).\nدواء lispro وNPH ينفع يتخلطوا مع بعض.",
+        "E": "NPH and regular insulin are a classic mixable combination.\nالـ NPH والعادي تركيبة كلاسيكية ينفع تتخلط."
       },
-      "trap_ar": "NPH.",
+      "trap_ar": "فخ الامتحان: الاعتقاد إن الإنسولين السريع مش بيتخلط مع NPH. السريع بيتخلط عادي مع NPH، أما القاعدي الحديث (glargine، detemir، degludec) فممنوع خلطه نهائياً.",
       "source": "Insulin PMs",
       "flag2026": false,
-      "auditNote": "Canada 2025–2026 note: Insulin detemir (Levemir®) was discontinued in Canada in 2025. Active basal insulins in Canada include glargine (U100/U300) and degludec (Tresiba®)."
+      "auditNote": "Canada 2025–2026 note: Insulin detemir (Levemir®) was discontinued in Canada in 2025. Active basal insulins in Canada include glargine (U100/U300) and degludec (Tresiba®).",
+      "why_en": "Basal insulin analogues such as glargine (acidic pH ~4) and detemir (and degludec) must NEVER be mixed in the same syringe with any other insulin because altering pH or zinc/binding kinetics unpredictably changes absorption and duration of action.",
+      "rule_en": "(1) NEVER mix in the same syringe: glargine, detemir, or degludec with any other insulin. (2) CAN mix in the same syringe: NPH with regular, lispro, aspart, or glulisine (draw CLEAR rapid/regular FIRST, then CLOUDY NPH second — clear before cloudy).",
+      "rule_ar": "(1) ممنوع أبداً خلطهم في نفس السرنجة: glargine أو detemir أو degludec مع أي إنسولين تاني. (2) ينفع يتخلطوا: NPH مع الإنسولين العادي أو السريع (نسحب الشفاف الأول وبعدين العكر NPH).",
+      "trap_en": "Exam trap: thinking rapid analogues cannot mix with NPH. Rapid analogues (lispro, aspart) CAN be mixed with NPH; it is the long-acting basal analogues (glargine, detemir, degludec) that can never be mixed."
     },
     {
       "id": "RQ-END-032",
@@ -2564,17 +2584,21 @@
         "E": "Switch to premix only"
       },
       "ans": "C",
-      "why_ar": "basal plus.",
+      "why_ar": "لما سكر الصائم يكون مضبوط على glargine لكن قراءات ما بعد الأكل لسه عالية، زيادة الإنسولين القاعدي بتعمل هبوط بالليل من غير ما تعالج الارتفاع اللي بعد الوجبات. الخطوة الصح هي نظام basal-plus بإضافة حقنة إنسولين سريع قبل أكبر وجبة.",
       "wrong": {
-        "A": "overbasalization.",
-        "B": "قاعدي تاني مش هيعالج سكر بعد الأكل.",
-        "D": "الصيام مظبوط؛ نحافظ عليه.",
-        "E": "premix أقل مرونة وأكتر هبوط؛ الأحسن نضيف bolus قبل أكبر وجبة."
+        "A": "Increasing glargine when fasting BG is already good causes nocturnal hypoglycemia without addressing post-meal highs.\nرفع glargine والصائم أصلاً كويس بيعمل هبوط بالليل من غير ما يحل ارتفاع بعد الأكل.",
+        "B": "Adding NPH adds another basal/intermediate peak rather than matching mealtime spikes.\nإضافة NPH مش بتغطي ارتفاع بعد الأكل بدقة وبتزود خطر الهبوط.",
+        "D": "Stopping glargine causes severe fasting hyperglycemia.\nوقف glargine بيعمل ارتفاع شديد في الصائم.",
+        "E": "Switching to premix only loses dosing flexibility and carries higher hypoglycemia risk.\nالتحويل لمخلوط فقط بيقلل المرونة ويزود خطر الهبوط."
       },
-      "trap_ar": "زيادة glargine.",
+      "trap_ar": "فخ الامتحان: إنك تختار زيادة glargine (بيعمل هبوط بالليل) أو التحويل لإنسولين مخلوط أقل مرونة.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When fasting glucose is well controlled on basal glargine yet post-meal readings remain elevated, adding more basal insulin risks nocturnal hypoglycemia without fixing mealtime spikes. The basal-plus step-up is to add one rapid-acting insulin dose before the largest meal.",
+      "rule_en": "(1) Controlled fasting BG + high postprandial BG: add rapid-acting insulin before the largest meal (typically ~4 units or 10 percent of basal dose). (2) Alternative non-insulin option in T2DM if not already used: add a GLP-1 RA or SGLT2i instead of bolus insulin to lower weight and hypoglycemia risk.",
+      "rule_ar": "(1) صائم مضبوط ومعاه ارتفاع بعد الأكل: نضيف إنسولين سريع قبل أكبر وجبة (غالباً 4 وحدات أو 10 بالمئة من القاعدي). (2) في النوع التاني ممكن كمان نفكر في GLP-1 RA أو SGLT2i بدل السريع لو مش مستخدم لتقليل الوزن وخطر الهبوط.",
+      "trap_en": "Exam trap: picking increase glargine (leads to over-basalization and overnight lows) or switch to premix (loses flexibility)."
     },
     {
       "id": "RQ-END-035",
@@ -2615,17 +2639,21 @@
         "E": "Monitor glucose closely, eat carbohydrate, inform prescriber, document"
       },
       "ans": "E",
-      "why_ar": "راقب وامنع hypo.",
+      "why_ar": "إعطاء 10 وحدات NPH بدل 4 وحدات ده خطأ جرعة (مرتين ونص زيادة) بيعرض المريض لهبوط سكر متأخر لأن ذروة NPH بعد 4 إلى 10 ساعات. عشان كده لازم نراقب السكر عن قرب، وندي نشويات حسب الحاجة، ونبلغ الطبيب، ونوثق الخطأ بشفافية.",
       "wrong": {
-        "A": "زيادة الإنسولين هتزود الهبوط.",
-        "B": "لو مفيش هبوط لأ.",
-        "C": "لازم متابعة وإبلاغ.",
-        "D": "الإنسولين حقن؛ القيء مالوش معنى."
+        "A": "Giving more NPH multiplies the overdose danger.\nإعطاء جرعة زيادة من NPH بيضاعف الخطر.",
+        "B": "Glucagon is reserved for severe hypoglycemia when a patient cannot swallow oral carbs, not prophylactic after an error.\nالجلوكاجون للهبوط الشديد لما المريض ما يقدرش يبلع، مش وقائي.",
+        "C": "Ignoring a 2.5-fold insulin error risks severe hypoglycemia and breaches professional duty.\nتجاهل الخطأ خطر على حياة المريض ومخالف للأخلاقيات المهنية.",
+        "D": "Inducing vomiting does not remove injected subcutaneous insulin.\nالتقيؤ ملوش أي أثر على إنسولين اتحقن تحت الجلد."
       },
-      "trap_ar": "glucagon فورًا.",
+      "trap_ar": "فخ الامتحان: إنك تختار جلوكاجون فوراً (ده للهبوط الشديد مع فقدان الوعي) أو تحفيز القيء (ملوش أي معنى مع حقنة!).",
       "source": "Error management",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Giving 10 units of NPH instead of 4 units is a 2.5-fold dosing error that places the patient at risk of delayed hypoglycemia (NPH peaks in 4 to 10 hours). Therefore, monitor glucose closely, give carbohydrate intake/snacks as needed, inform the prescriber, and document the medication error transparently.",
+      "rule_en": "(1) Insulin overdose error response: prioritize patient safety (serial BG checks across the drug's peak window, proactive carbs if trending low), notify prescriber/caregiver, and complete incident reporting/documentation for CQI (system prevention). (2) Do NOT administer glucagon prophylactically to a conscious patient with normal glucose.",
+      "rule_ar": "(1) التصرف عند خطأ جرعة إنسولين: أمان المريض أولاً (قياس سكر متكرر في وقت ذروة الدواء مع نشويات لو السكر بيقل)، إبلاغ الطبيب أو المرافق، وتوثيق الخطأ في سجل الحوادث لمنع تكراره. (2) مش بندي جلوكاجون وقائياً لمريض واعي وسكره طبيعي.",
+      "trap_en": "Exam trap: picking give glucagon now (glucagon is for severe hypoglycemia with impaired consciousness/inability to swallow) or induce vomiting (completely useless for injected insulin!)."
     },
     {
       "id": "RQ-END-037",
@@ -2666,17 +2694,21 @@
         "E": "Regular insulin only"
       },
       "ans": "C",
-      "why_ar": "10 units basal.",
+      "why_ar": "لما نبدأ إنسولين في مريض سكر نوع تاني غير مضبوط على الحبوب (ومن غير أعراض حادة شديدة)، Diabetes Canada بتوصي بالبدء بجرعة إنسولين قاعدي واحدة قبل النوم حوالي 10 وحدات يومياً (أو 0.1 إلى 0.2 وحدة/كجم/يوم) ونرفعها تدريجياً حسب قراءة سكر الصائم.",
       "wrong": {
-        "A": "جرعة كبيرة جدًا وخطر هبوط.",
-        "B": "مش البداية المعتادة.",
-        "D": "جرعة كبيرة جدًا للبداية؛ نبدأ basal 10 وحدات.",
-        "E": "البداية بإنسولين قاعدي."
+        "A": "Starting 50 units of premixed insulin poses severe hypoglycemia risk.\nالبدء بـ 50 وحدة إنسولين مخلوط بيعمل خطر هبوط شديد جداً.",
+        "B": "Bolus-only regimens ignore fasting hyperglycemia and require multiple daily injections right away.\nالجرعات السريعة فقط مش بتعالج الصائم ومحتاجة حقن متعددة من أول يوم.",
+        "D": "1 unit/kg basal-bolus is far too high for routine insulin initiation in T2DM.\nجرعة 1 وحدة/كجم عالية جداً للبداية العادية في النوع التاني.",
+        "E": "Regular insulin only is outdated and increases mealtime hypoglycemia risk.\nالإنسولين العادي لوحده نظام قديم وبيزود خطر الهبوط."
       },
-      "trap_ar": "weight-based كبير.",
+      "trap_ar": "فخ الامتحان: إنك تختار 50 وحدة مخلوط (جرعة خطرة جداً) أو 1 وحدة/كجم من الأول (مبالغ فيه للنوع التاني المستقر).",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When initiating insulin in a patient with type 2 diabetes who remains uncontrolled on oral agents (and is not acutely catabolic), Diabetes Canada recommends starting a single bedtime basal insulin dose at 10 units daily (or 0.1 to 0.2 units/kg/day) and titrating upward (for example, by 1 unit daily) based on fasting blood glucose.",
+      "rule_en": "(1) Basal initiation in T2DM: start 10 units at bedtime (or 0.1 to 0.2 units/kg/day) and titrate by 1 unit/day until FPG hits 4.0 to 7.0 mmol/L (continue metformin and usually SGLT2i/GLP-1 RA; consider lowering SU). (2) Note: weight-based full basal-bolus (0.5 to 1.0 units/kg/day) is typical for T1DM or acute severe decompensation, not routine T2DM add-on.",
+      "rule_ar": "(1) بداية الإنسولين القاعدي في النوع التاني: 10 وحدات قبل النوم (أو 0.1 إلى 0.2 وحدة/كجم/يوم) ونزود وحدة واحدة يومياً لحد ما الصائم يوصل 4.0 إلى 7.0 مليمول/لتر. (2) نظام basal-bolus الكامل بجرعة كبيرة ده للنوع الأول أو الحالات الحادة الشديدة مش للبداية العادية في النوع التاني.",
+      "trap_en": "Exam trap: picking premix 50 units (dangerous severe overdose!) or full 1 unit/kg basal-bolus (overly aggressive starter regimen for stable T2DM)."
     },
     {
       "id": "RQ-END-042",
@@ -2717,17 +2749,21 @@
         "E": "Decrease the lunch bolus"
       },
       "ans": "E",
-      "why_ar": "جرعة الغدا.",
+      "why_ar": "حدوث هبوط سكر بعد الغداء بساعتين بينما باقي قراءات اليوم كويسة بيحدد بوضوح إن جرعة الإنسولين السريع قبل الغداء هي الزيادة. عشان كده نقلل جرعة السريع بتاعة الغداء.",
       "wrong": {
-        "A": "مالوش علاقة وهيعمل هبوط.",
-        "B": "القراءات التانية كويسة؛ المشكلة bolus الغدا.",
-        "C": "مش حل؛ هيعمل هبوط أكتر لو أخد الإنسولين.",
-        "D": "العكس: هيزود الهبوط."
+        "A": "Breakfast bolus affects post-breakfast glucose, not 2 hours after lunch.\nجرعة الفطار بتأثر على بعد الفطار مش بعد الغداء.",
+        "B": "Basal insulin governs fasting/between-meal glucose, not isolated post-lunch lows.\nالإنسولين القاعدي مسؤول عن الصائم وبين الوجبات مش هبوط بعد الغداء.",
+        "C": "Skipping lunch with active bolus insulin would cause severe hypoglycemia.\nتفويت الغداء مع جرعة إنسولين سريع هيعمل هبوط خطير جداً.",
+        "D": "Increasing the lunch bolus would worsen hypoglycemia.\nزيادة جرعة الغداء هتسوّئ الهبوط."
       },
-      "trap_ar": "basal.",
+      "trap_ar": "فخ الامتحان: إنك تختار تفويت وجبة الغداء (ده بيزود الهبوط!) أو تعديل الإنسولين القاعدي.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Hypoglycemia 2 hours after lunch with other readings stable pinpoints an excessive pre-lunch rapid-acting bolus dose. Therefore, decrease the lunch bolus.",
+      "rule_en": "(1) Always address lows first. (2) 2-hour post-meal glucose directly reflects the rapid-acting insulin taken before that specific meal.",
+      "rule_ar": "(1) عالج هبوط السكر الأول دايماً. (2) قراءة بعد الوجبة بساعتين بتعكس مباشرة جرعة الإنسولين السريع اللي اتاخدت قبل نفس الوجبة.",
+      "trap_en": "Exam trap: picking skip lunch (never skip meals as a fix for excessive insulin — fix the dose!) or adjusting basal insulin."
     },
     {
       "id": "RQ-END-047",
@@ -2741,17 +2777,21 @@
         "E": "Not routinely needed"
       },
       "ans": "E",
-      "why_ar": "مش insulin ولا SU.",
+      "why_ar": "مريض سكر نوع تاني ماشي على ميتفورمين لوحده وتراكميه مستقر عنده خطر هبوط قليل جداً. حسب إرشادات Diabetes Canada، قياس السكر المنزلي اليومي (SMBG) مش مطلوب بشكل روتيني لأنه بيزود التكلفة والعبء من غير فايدة مثبتة على النتائج.",
       "wrong": {
-        "A": "مش مطلوب روتينياً.",
-        "B": "مش مطلوب.",
-        "C": "مش مطلوب مع دوا مش بيعمل هبوط.",
-        "D": "مش مطلوب."
+        "A": "Twice-daily testing is unnecessary in stable metformin monotherapy with low hypoglycemia risk.\nالقياس مرتين يومياً مالوش داعي في حالة مستقرة على ميتفورمين.",
+        "B": "Mandatory weekly 7-point profiles are excessive for stable metformin-only T2DM.\nعمل جدول 7 قراءات أسبوعياً إجباري مبالغ فيه لمريض مستقر على ميتفورمين.",
+        "C": "Four-times-daily testing is typical of intensive insulin regimens, not metformin alone.\nالقياس 4 مرات يومياً لمرضى الإنسولين المكثف مش الميتفورمين لوحده.",
+        "D": "Continuous glucose monitoring is not routinely indicated for stable metformin monotherapy.\nأجهزة المراقبة المستمرة مش مطلوبة روتينياً للميتفورمين لوحده."
       },
-      "trap_ar": "daily.",
+      "trap_ar": "فخ الامتحان: إنك تختار مرتين يومياً أو CGM لمجرد إن القياس الكتير شكله أحسن. الإرشادات الكندية (Choosing Wisely) بتمنع القياس الروتيني الزيادة للمستقر على ميتفورمين.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A patient with type 2 diabetes on metformin monotherapy with stable A1C has minimal hypoglycemia risk. Under Diabetes Canada guidance, routine daily self-monitoring of blood glucose (SMBG) is NOT routinely recommended because it adds cost and burden without improving outcomes.",
+      "rule_en": "(1) Routine daily SMBG IS recommended for: insulin users (basal-bolus 3 or more times/day), sulfonylureas/meglitinides, pregnancy, acute illness/steroids, or changing therapy. (2) Routine daily SMBG is NOT required for: stable non-insulin monotherapy without hypoglycemia risk (metformin, SGLT2i, GLP-1 RA, DPP-4i, TZD, acarbose).",
+      "rule_ar": "(1) القياس اليومي مهم في: مستخدمي الإنسولين (3 مرات أو أكتر مع basal-bolus)، السلفونيل يوريا وmeglitinides، الحمل، المرض الحاد أو الكورتيزون، أو وقت تعديل العلاج. (2) القياس اليومي مش مطلوب روتينياً مع: الميتفورمين لوحده أو الأدوية اللي مش بتعمل هبوط في حالة مستقرة.",
+      "trap_en": "Exam trap: picking twice daily or CGM required just because checking more sounds thorough. Choose wisely (Choosing Wisely Canada / Diabetes Canada): reserve frequent SMBG for patients who use it to prevent lows or guide dosing."
     },
     {
       "id": "RQ-END-048",
@@ -2765,17 +2805,21 @@
         "E": "Hypoglycemia"
       },
       "ans": "B",
-      "why_ar": "DKA بسكر قريب من الطبيعي.",
+      "why_ar": "ألم بطن وغثيان وضيق تنفس في مريض بياخد مثبط SGLT2 (empagliflozin) وسكره طالع حاجة بسيطة بس (9.0 مليمول/لتر) دي الصورة الكلاسيكية للحمض الكيتوني السكري بسكر قريب من الطبيعي (euglycemic DKA) — ودي حالة طوارئ تستدعي المستشفى فوراً.",
       "wrong": {
-        "A": "تشخيص غلط ممكن يأخر علاج DKA.",
-        "C": "الأعراض (ضيق نفس+ألم بطن) مع SGLT2i = euDKA حتى لو السكر طبيعي.",
-        "D": "الصورة (ألم بطن مع ضيق تنفس) = euglycemic DKA مش جفاف بس.",
-        "E": "السكر 9 مش واطي؛ الأعراض دي euglycemic DKA."
+        "A": "Dyspnea plus abdominal pain on empagliflozin must never be dismissed as benign gastroenteritis.\nضيق التنفس مع ألم البطن على empagliflozin ما ينفعش يتصنف كنزلة معوية بسيطة.",
+        "C": "UTI does not explain dyspnea and systemic ketoacidosis features.\nالتهاب المسالك مش بيفسر ضيق التنفس وعلامات الحموضة.",
+        "D": "Dehydration alone misses the life-threatening ketoacidosis requiring insulin and IV fluids.\nاعتباره جفاف فقط بيفوت خطورة الحمض الكيتوني اللي محتاج طوارئ.",
+        "E": "Glucose of 9.0 mmol/L is above normal, not hypoglycemia.\nسكر 9.0 مليمول/لتر مش هبوط سكر."
       },
-      "trap_ar": "السكر طبيعي = مفيش DKA.",
+      "trap_ar": "فخ الامتحان: إنك تستبعد الـ DKA وتختار نزلة معوية عشان السكر 9.0 فقط! مثبطات SGLT2 بتخرج السكر في البول فالسكر بيبان قريب من الطبيعي رغم إن الحمض الكيتوني شغال وخطير.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Abdominal pain, nausea, and dyspnea in a patient taking an SGLT2 inhibitor (empagliflozin) with only mildly elevated glucose (9.0 mmol/L) is classic euglycemic diabetic ketoacidosis (euDKA) — a medical emergency requiring urgent hospital assessment (check ketones/anion gap/pH).",
+      "rule_en": "(1) Euglycemic DKA clue: SGLT2 inhibitor + GI pain/nausea/vomiting/dyspnea + normal or mildly elevated glucose (often below 14 mmol/L). (2) Immediate action: stop SGLT2i, check blood/urine ketones, refer to emergency care immediately. (3) Prevention: hold SGLT2i on sick days (SADMANS) and 3 to 4 days before major surgery (canagliflozin/empagliflozin/dapagliflozin: 3 days; ertugliflozin: 4 days per Health Canada).",
+      "rule_ar": "(1) مفتاح التشخيص: مثبط SGLT2 مع ألم بطن وغثيان وقيء وضيق تنفس مع سكر طبيعي أو مرتفع حاجة بسيطة (أقل من 14 مليمول/لتر غالباً). (2) التصرف: إيقاف مثبط SGLT2، فحص الكيتونات، والتحويل للطوارئ فوراً. (3) الوقاية: إيقافه وقت المرض (SADMANS) وقبل العمليات الكبيرة بـ 3 أيام (4 أيام لـ ertugliflozin).",
+      "trap_en": "Exam trap: picking gastroenteritis or dehydration only because glucose is only 9.0 mmol/L! SGLT2 inhibitors keep plasma glucose low via glucosuria while ketosis rapidly builds up."
     },
     {
       "id": "RQ-END-050",
@@ -2789,17 +2833,21 @@
         "E": "14 days"
       },
       "ans": "B",
-      "why_ar": "28 يوم.",
+      "why_ar": "أغلب أقلام الإنسولين المفتوحة بتتحفظ في حرارة الغرفة لمدة 28 يوم بعد أول استخدام. من أهم الاستثناءات: insulin detemir (42 يوم) وinsulin degludec (56 يوم / 8 أسابيع).",
       "wrong": {
-        "A": "أقل من الحقيقي.",
-        "C": "برة التلاجة 28 يوم بس للأغلب.",
-        "D": "أطول من المسموح.",
-        "E": "أقل؛ معظمها 28 يوم."
+        "A": "7 days is far too short for standard insulin pens.\nسبعة أيام مدة قصيرة جداً على أقلام الإنسولين.",
+        "C": "1 year applies only to unopened refrigerated vials/pens prior to expiry, never in-use pens.\nسنة كاملة دي للأقلام غير المفتوحة في الثلاجة قبل الصلاحية مش المفتوحة.",
+        "D": "90 days exceeds validated room-temperature stability for insulin pens.\nمدة 90 يوم أطول من صلاحية الأقلام المفتوحة.",
+        "E": "14 days applies to products like room-temp dulaglutide (Trulicity), not most insulin pens.\nمدة 14 يوم دي مثلاً لـ Trulicity مش أغلب أقلام الإنسولين."
       },
-      "trap_ar": "30 يوم.",
+      "trap_ar": "فخ الامتحان: إنك تختار 14 يوم أو 90 يوم. احفظ الترتيب السهل: الأغلب 28، ثم detemir 42، ثم degludec 56.",
       "source": "Insulin PMs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Most in-use insulin pens may be stored at room temperature (up to 25 to 30 degrees Celsius depending on brand) for 28 days after first use. Key exceptions include insulin detemir (42 days) and insulin degludec (56 days / 8 weeks).",
+      "rule_en": "(1) Unopened insulin: fridge 2 to 8 degrees Celsius until expiry; never freeze. (2) In-use room-temp discard limits: most insulins (lispro, aspart, glulisine, glargine, NPH, regular) = 28 days; detemir (Levemir) = 42 days; degludec (Tresiba) = 56 days (8 weeks). Note: some Canadian brand monographs allow slightly longer room-temp limits (always verify specific monograph).",
+      "rule_ar": "(1) الإنسولين قبل الفتح: الثلاجة من 2 إلى 8 درجات لحد تاريخ الصلاحية، وممنوع يتجمد. (2) بعد الفتح في حرارة الغرفة: معظم الأنواع 28 يوم؛ دواء detemir = 42 يوم؛ ودواء degludec = 56 يوم (8 أسابيع).",
+      "trap_en": "Exam trap: picking 14 days (thinking short stability) or 90 days (way too long!). Memorize 28 default, 42 detemir, 56 degludec."
     },
     {
       "id": "RQ-END-054",
@@ -2813,17 +2861,21 @@
         "E": "At least 3 times daily including pre- and post-prandial"
       },
       "ans": "E",
-      "why_ar": "≥3 مرات.",
+      "why_ar": "المرضى اللي ماشيين على نظام إنسولين متعدد الجرعات (basal-bolus) محتاجين قياسات متكررة عشان يظبطوا جرعات الأكل والقاعدي بأمان ويكتشفوا الهبوط بدري. عشان كده Diabetes Canada بتوصي بقياس السكر 3 مرات يومياً على الأقل تشمل قبل وبعد الوجبات.",
       "wrong": {
-        "A": "قليل جدًا ومش آمن.",
-        "B": "ضروري لتعديل الجرعات.",
-        "C": "قليل جدًا لمريض بيعدّل جرعاته؛ لازم 3 مرات يوميًا على الأقل.",
-        "D": "الـ bolus محتاج قياس قبل/بعد الأكل لتعديل الجرعات."
+        "A": "Monthly checks are completely inadequate for adjusting basal-bolus insulin.\nالقياس الشهري غير كافي تماماً لمستخدمي الإنسولين المكثف.",
+        "B": "Skipping monitoring on basal-bolus insulin risks severe unrecognized hypoglycemia.\nعدم القياس مع basal-bolus خطر شديد للهبوط غير المكتشف.",
+        "C": "Once weekly cannot safely guide multiple daily insulin doses.\nمرة أسبوعياً ما تنفعش لتظبيط حقن متعددة يومياً.",
+        "D": "Fasting-only checks miss post-meal excursions and bolus-related hypoglycemia.\nقياس الصائم فقط بيفوت هبوط وارتفاع ما بعد الوجبات."
       },
-      "trap_ar": "fasting only.",
+      "trap_ar": "فخ الامتحان: إنك تختار قياس الصائم فقط؛ ده بيفوت تماماً ارتفاعات وهبوط ما بعد الوجبات.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Patients using basal-bolus (multiple daily injection) insulin need frequent readings to adjust mealtime and basal doses safely and detect hypoglycemia. Therefore, Diabetes Canada recommends SMBG at least 3 times daily, including both pre- and post-prandial checks.",
+      "rule_en": "(1) Basal-bolus insulin or pump: test at least 3 times daily (often 4 or more times/day, or use CGM), including pre- and post-meal checks plus before driving/exercise if at risk. (2) Always contrast with stable metformin monotherapy (routine daily SMBG not needed).",
+      "rule_ar": "(1) مع نظام basal-bolus أو المضخة: قياس 3 مرات يومياً على الأقل (وغالباً 4 أو أكتر، أو جهاز CGM) وتشمل قبل وبعد الأكل وقبل السواقة أو الرياضة. (2) قارنها بمريض ميتفورمين مستقر (القياس اليومي مش مطلوب روتينياً).",
+      "trap_en": "Exam trap: picking fasting only — that misses postprandial spikes and mealtime bolus lows entirely!"
     },
     {
       "id": "RQ-END-056",
@@ -2837,17 +2889,21 @@
         "E": "Honey in mouth"
       },
       "ans": "D",
-      "why_ar": "مش بالفم.",
+      "why_ar": "المريض الفاقد للوعي بسبب هبوط سكر شديد ما يقدرش يبلع بأمان، فأي حاجة بالفم بتعمل خطر اختناق ودخول للرئة. عشان كده ندي حقنة جلوكاجون 1 مج تحت الجلد أو بالعضل (أو بخاخ الأنف Baqsimi بجرعة 3 مج) ونتصل بـ 911 فوراً.",
       "wrong": {
-        "A": "طوارئ؛ لازم glucagon.",
-        "B": "فاقد الوعي ممكن يشرق (aspiration).",
-        "C": "هيزود الهبوط وممكن يموت.",
-        "E": "خطر الشرقة في فاقد الوعي."
+        "A": "Waiting risks permanent brain injury or death from severe hypoglycemia.\nالانتظار بيعمل خطر تلف دائم في المخ أو وفاة.",
+        "B": "Oral juice in an unconscious patient creates high aspiration and choking risk.\nالعصير بالفم لمريض فاقد للوعي بيعمل خطر اختناق.",
+        "C": "Giving insulin would fatally worsen severe hypoglycemia.\nإعطاء إنسولين هيزود الهبوط وممكن يقتل المريض.",
+        "E": "Putting honey in the mouth of an unconscious patient is unsafe due to aspiration risk and unreliable absorption.\nوضع العسل في فم مريض فاقد للوعي خطر بسبب الاختناق وعدم ضمان الامتصاص."
       },
-      "trap_ar": "juice.",
+      "trap_ar": "فخ الامتحان: إنك تختار عصير أو عسل في الفم! ممنوع تماماً وضع أي أكل أو شرب في فم مريض فاقد للوعي بسبب خطر الاختناق.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "An unconscious patient with severe hypoglycemia cannot swallow safely, so giving anything by mouth risks aspiration and choking. Therefore, administer glucagon 1 mg SC/IM (or nasal glucagon 3 mg, Baqsimi) and call 911 immediately.",
+      "rule_en": "(1) Conscious and able to swallow: 15-15 rule (15 g fast-acting carb orally). (2) Unconscious, seizing, or unable to swallow at home: glucagon 1 mg SC/IM OR intranasal glucagon 3 mg (Baqsimi), place in recovery position, and call 911. (3) Once awake and swallowing safely, give oral carbs to replenish glycogen. (4) Note: glucagon may be less effective in heavy alcohol use or prolonged starvation (depleted liver glycogen).",
+      "rule_ar": "(1) واعي وقادر على البلع: قاعدة 15-15 (15 جم سكر سريع بالفم). (2) فاقد للوعي أو بيتشنج أو غير قادر على البلع: جلوكاجون 1 مج تحت الجلد/عضل أو بخاخ أنف 3 مج (Baqsimi)، وضعه على جنبه (recovery position)، والاتصال بـ 911 فوراً. (3) أول ما يفوق ويبلع بأمان ندي نشويات بالفم. (4) افتكر إن الجلوكاجون ممكن يكون أقل فعالية مع الكحول الكتير أو الجوع الطويل.",
+      "trap_en": "Exam trap: picking oral juice or honey in the mouth! Never put liquids or food inside the mouth of an unconscious patient."
     },
     {
       "id": "RQ-END-057",
@@ -2861,17 +2917,21 @@
         "E": "Potassium binder"
       },
       "ans": "A",
-      "why_ar": "fluids أول.",
+      "why_ar": "الجفاف الشديد هو أخطر تهديد فوري للحياة في الحمض الكيتوني السكري (DKA). عشان كده الأولوية الأولى هي المحاليل الوريدية (0.9 بالمئة NaCl)؛ ونبدأ الإنسولين الوريدي فقط بعد التأكد إن البوتاسيوم 3.3 مليمول/لتر أو أكثر، مع تعويض البوتاسيوم.",
       "wrong": {
-        "B": "السوايل هي الأولوية؛ البيكربونات بس لو pH <7.",
-        "C": "لازم K والسوائل.",
-        "D": "المريض محتاج IV.",
-        "E": "العكس: الإنسولين بينزّل البوتاسيوم فبنعوّضه."
+        "B": "Bicarbonate is not routine first-line therapy in DKA (only reserved for severe pH below ~6.9 to 7.0).\nالبيكربونات مش علاج أول في DKA.",
+        "C": "IV fluid resuscitation comes first, and potassium must be verified at 3.3 mmol/L or higher before insulin (bolus is also avoided in modern protocols).\nالمحاليل بتيجي الأول ولازم التأكد إن البوتاسيوم 3.3 أو أكثر قبل الإنسولين.",
+        "D": "DKA patients require IV resuscitation and monitoring, not oral fluids alone.\nمرضى DKA محتاجين محاليل وريدية ومتابعة مستشفى مش شرب بالفم.",
+        "E": "Potassium binders worsen total-body potassium depletion once insulin drives K into cells.\nأدوية سحب البوتاسيوم هتعمل نقص بوتاسيوم قاتل أول ما الإنسولين يشتغل."
       },
-      "trap_ar": "insulin أول.",
+      "trap_ar": "فخ الامتحان: إنك تختار إعطاء الإنسولين الأول! الإنسولين قبل المحاليل وقبل الاطمئنان على البوتاسيوم ممكن يعمل هبوط ضغط حاد وتوقف قلب.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Severe volume depletion is the most immediate life-threatening feature of DKA. Therefore, the FIRST priority is IV fluid resuscitation (0.9 percent NaCl); start IV regular insulin only after confirming potassium is 3.3 mmol/L or higher, and replace potassium appropriately.",
+      "rule_en": "(1) DKA priority order (Diabetes Canada): FIRST IV crystalloid fluids (0.9 percent NaCl). (2) SECOND check serum potassium: if K below 3.3 mmol/L, HOLD insulin and replace K first (insulin drives K intracellularly and causes fatal arrhythmias!); if K 3.3 to 5.2, start IV insulin and add K to IV fluids; if K above 5.2, start insulin without K and recheck. (3) Bicarbonate is NOT routinely given (only considered in life-threatening severe acidosis such as pH below 6.9 to 7.0).",
+      "rule_ar": "(1) ترتيب أولويات DKA: أولاً محاليل وريدية (0.9 بالمئة NaCl). (2) ثانياً فحص البوتاسيوم: لو أقل من 3.3 مليمول/لتر نأجل الإنسولين ونعوض البوتاسيوم الأول (لأن الإنسولين بيدخله الخلايا فيعمل عدم انتظام قلب قاتل)؛ لو من 3.3 إلى 5.2 نبدأ الإنسولين ونضيف بوتاسيوم للمحاليل؛ لو أعلى من 5.2 نبدأ الإنسولين بدون بوتاسيوم ونعيد القياس. (3) البيكربونات مش بتتعطى روتينياً.",
+      "trap_en": "Exam trap: picking insulin bolus first! Insulin before fluids and before checking K below 3.3 risks vascular collapse and fatal cardiac arrest."
     },
     {
       "id": "RQ-END-061",
@@ -2885,17 +2945,21 @@
         "E": "Thigh fastest; NPH in abdomen"
       },
       "ans": "C",
-      "why_ar": "abdomen > arm > thigh > buttock.",
+      "why_ar": "امتصاص الإنسولين تحت الجلد أسرع وأثبت من البطن، وبعدين أعلى الذراع، ثم الفخذ، وأبطأ حاجة الأرداف. عشان كده اختيار البطن للإنسولين السريع والفخذ (أبطأ) لـ NPH قبل النوم مناسب لتقليل الذروة الليلية.",
       "wrong": {
-        "A": "البطن الأسرع والفخذ أبطأ لـNPH الليل.",
-        "B": "البطن الأسرع.",
-        "D": "فيه فرق: البطن > الذراع > الفخذ/المقعدة.",
-        "E": "العكس: البطن الأسرع والفخذ الأبطأ (مناسب لـ NPH بالليل)."
+        "A": "The abdomen absorbs faster than the upper arm.\nالبطن أسرع في الامتصاص من الذراع.",
+        "B": "The buttock is actually the slowest absorption site.\nالأرداف هي فعلياً أبطأ مكان في الامتصاص.",
+        "D": "There is a clinically meaningful difference in absorption speed across anatomical regions.\nفيه فرق واضح ومهم بين مناطق الحقن.",
+        "E": "This completely reverses the abdomen (fastest) and thigh (slower) order.\nده عكس الترتيب الصح بين البطن والفخذ."
       },
-      "trap_ar": "no difference.",
+      "trap_ar": "فخ الامتحان: عكس البطن والفخذ! افتكر: البطن هي الأسرع، والفخذ والأرداف أبطأ.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Subcutaneous insulin absorbs fastest and most consistently from the abdomen, followed by the upper arm, thigh, and buttock. Therefore, choosing the abdomen for rapid-acting mealtime insulin and the thigh (slower) for bedtime NPH is appropriate to reduce overnight peaks.",
+      "rule_en": "(1) Absorption speed fastest to slowest: Abdomen, Upper arm, Thigh, Buttock. (2) Keep mealtime rapid-acting injections consistent in one region (usually abdomen) and bedtime NPH/intermediate in slower sites (thigh/buttock), rotating injection spots within each region to prevent lipohypertrophy. (3) Exercising a limb speeds absorption from that site.",
+      "rule_ar": "(1) سرعة الامتصاص من الأسرع للأبطأ: البطن، ثم الذراع، ثم الفخذ، ثم الأرداف. (2) ثبت منطقة الحقن للسريع (البطن غالباً) والبطيء لـ NPH (الفخذ أو الأرداف) مع تبديل النقطة داخل كل منطقة لمنع تكتلات الجلد. (3) تحريك وتمرين طرف معين بيسرع امتصاص الإنسولين منه.",
+      "trap_en": "Exam trap: reversing abdomen and thigh! Remember: Abdomen equals Active/Fastest; Buttock/Thigh equals Slow/Bedtime."
     },
     {
       "id": "RQ-END-062",
@@ -2909,17 +2973,21 @@
         "E": "Basal + 1 bolus"
       },
       "ans": "C",
-      "why_ar": "premix ثابت.",
+      "why_ar": "الإنسولين المخلوط (premixed) بيثبت نسبة السريع والمتوسط مع بعض (زي 30/70). ولأن المريض مش بيقدر يعدل جرعة الأكل والقاعدي لوحدهم، فهو أقل نظام إنسولين مرونة.",
       "wrong": {
-        "A": "نظام مرن بيسمح بتغيير الجرعة حسب الأكل والمواعيد؛ الأقل مرونة هو premix.",
-        "B": "نظام مرن بيسمح بتغيير الجرعة حسب الأكل والمواعيد؛ الأقل مرونة هو premix.",
-        "D": "نظام مرن بيسمح بتغيير الجرعة حسب الأكل والمواعيد؛ الأقل مرونة هو premix.",
-        "E": "نظام مرن بيسمح بتغيير الجرعة حسب الأكل والمواعيد؛ الأقل مرونة هو premix."
+        "A": "Rapid-acting insulin with carb counting provides high mealtime flexibility.\nالسريع مع حساب الكربوهيدرات بيدي مرونة عالية جداً.",
+        "B": "Insulin pumps offer the highest flexibility for basal rates, meals, and exercise.\nالمضخة بتدي أعلى مرونة ممكنة.",
+        "D": "Basal-bolus allows independent titration of basal and meal doses.\nنظام basal-bolus بيسمح بتعديل كل جزء لوحده.",
+        "E": "Basal plus 1 bolus is more flexible to adjust independently than fixed-ratio premix.\nنظام القاعدي مع جرعة سريعة واحدة أكتر مرونة من النسبة الثابتة."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "فخ الامتحان: الاعتقاد إن حقن أقل معناها مرونة أكتر. في الحقيقة، المخلوط حقنه أقل لكن مرونته أقل لأنه بيجبر المريض يلتزم بمواعيد وكميات أكل ثابتة.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Premixed insulin locks rapid/short-acting and intermediate insulins into a fixed ratio (such as 30/70). Because the patient cannot adjust mealtime and basal components independently, premixed insulin is the LEAST flexible regimen.",
+      "rule_en": "(1) Most flexible insulin regimens: insulin pump and basal-bolus with carbohydrate counting (adjust meals/exercise freely). (2) Least flexible: premixed insulin (fixed ratio, requires consistent meal timing/size and sometimes snacks).",
+      "rule_ar": "(1) أكتر الأنظمة مرونة: المضخة ونظام basal-bolus مع حساب الكربوهيدرات. (2) أقل الأنظمة مرونة: الإنسولين المخلوط لأنه بنسبة ثابتة ومحتاج مواعيد وكميات أكل ثابتة.",
+      "trap_en": "Exam trap: thinking fewer injections means more flexibility. Actually, fewer injections via premix means LESS flexibility because fixed ratios force fixed meal times."
     },
     {
       "id": "RQ-END-064",
@@ -2933,17 +3001,21 @@
         "E": "Eat dinner, take the usual rapid/regular dose, reduce or omit bedtime NPH, check BG overnight"
       },
       "ans": "E",
-      "why_ar": "NPH مش هيغطي الوجبة؛ وهيزود الليل.",
+      "why_ar": "المريض حقن NPH متوسط المفعول بدل الإنسولين العادي قبل العشاء. الـ NPH مش هيغطي ارتفاع العشاء دلوقتي وهيوصل ذروته بالليل (بعد 4 إلى 10 ساعات). عشان كده ياكل العشاء، وياخد جرعته المعتادة من السريع/العادي لتغطية الوجبة، ويقلل أو يوقف NPH بتاعة النوم عشان ما يحصلش تضاعف وهبوط بالليل، ويقيس سكره طول الليل.",
       "wrong": {
-        "A": "ممكن يتدار في البيت: ياكل، يقيس، ويقلل جرعة الليل.",
-        "B": "كده بقى جرعتين NPH = هبوط ليلي.",
-        "C": "NPH هيشتغل وهو مش واكل = هبوط.",
-        "D": "هبوط."
+        "A": "An ER visit is unnecessary if the patient is alert, monitors BG overnight, and adjusts bedtime NPH.\nالذهاب للطوارئ مش ضروري طالما المريض واعي وهيتابع سكره بالليل ويعدل جرعة النوم.",
+        "B": "Taking usual bedtime NPH doubles overnight intermediate insulin and causes severe nocturnal lows.\nأخذ NPH النوم العادي بيضاعف الجرعة الليلية ويعمل هبوط شديد.",
+        "C": "Skipping dinner worsens hypoglycemia risk overnight.\nتفويت العشاء بيزود خطر الهبوط بالليل.",
+        "D": "Doubling regular insulin causes severe acute hypoglycemia.\nمضاعفة الإنسولين العادي بتعمل هبوط حاد وخطير."
       },
-      "trap_ar": "bedtime NPH عادي.",
+      "trap_ar": "فخ الامتحان: إنك تختار ياخد NPH بتاعة النوم عادي (هيعمل هبوط شديد بالليل من تضاعف الجرعة) أو يفوت العشاء.",
       "source": "Insulin practice",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The patient injected intermediate-acting NPH instead of regular insulin before dinner. The NPH will NOT cover the immediate dinner spike, and it WILL peak overnight (4 to 10 hours later). Therefore, eat dinner, take the usual rapid/regular dose to cover dinner, reduce or omit bedtime NPH (to avoid double overnight basal), and check BG overnight.",
+      "rule_en": "(1) Accidental NPH substituted for pre-dinner regular: treat two separate gaps — (a) immediate dinner lacks short/rapid coverage (give usual meal dose + eat), and (b) overnight now has extra NPH (reduce/skip bedtime NPH + check BG overnight). (2) Monitor closely and keep carbs at bedside.",
+      "rule_ar": "(1) لو اتاخد NPH غلط قبل العشاء بدل العادي: عندك حاجتين: (أ) العشاء ملهوش تغطية سريعة (ياكل وياخد جرعة العادي/السريع المعتادة)، و(ب) الليل فيه NPH زيادة (يقلل أو يفوت NPH بتاعة النوم ويقيس بالليل). (2) خلي نشويات سريعة جنب السرير.",
+      "trap_en": "Exam trap: picking take bedtime NPH as usual (causes severe overnight hypoglycemia from doubled NPH) or skip dinner (causes lows from both extra basal and missed carbs)."
     },
     {
       "id": "RQ-END-065",
@@ -2957,17 +3029,21 @@
         "E": "Supper NPH"
       },
       "ans": "B",
-      "why_ar": "NPH الصبح بيغطي العصر.",
+      "why_ar": "على نظام NPH مرتين (الفطار والعشاء) مع إنسولين عادي، قراءة قبل العشاء بتكون بعد حوالي 8 إلى 10 ساعات من الفطار، وده بالظبط وقت عمل NPH بتاعة الصبح. عشان كده ارتفاع سكر قبل العشاء باستمرار بيتصلح بزيادة NPH الصبح.",
       "wrong": {
-        "A": "مش هيأثر على سكر قبل العشا.",
-        "C": "بيأثر على بعد العشا.",
-        "D": "regular الفطار بيأثر على قبل الغدا بس.",
-        "E": "NPH العشا بيأثر على الليل والصيام، مش قبل العشا."
+        "A": "Bedtime snack affects overnight/fasting glucose, not the following afternoon's pre-supper reading.\nسناك قبل النوم بيأثر على الليل والصائم مش قبل عشاء تاني يوم.",
+        "C": "Supper regular has not been given yet at pre-supper testing time.\nجرعة العشاء العادي لسه ما اتاخدتش وقت قياس قبل العشاء.",
+        "D": "Breakfast regular peaks 2 to 4 hours after breakfast and wears off long before supper.\nعادي الفطار بينتهي مفعوله قبل العشاء بكتير.",
+        "E": "Supper NPH controls overnight and fasting glucose the next morning, not pre-supper.\nجرعة NPH العشاء مسؤولة عن الليل والصائم تاني يوم مش قبل العشاء."
       },
-      "trap_ar": "supper.",
+      "trap_ar": "فخ الامتحان: إنك تختار جرعة العشاء عشان قراءة قبل العشاء عالية! جرعة العشاء أصلاً لسه ما اتاخدتش وقت ما القراءة دي اتقاست.",
       "source": "Insulin action",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "On twice-daily NPH (breakfast and supper) plus regular, pre-supper blood glucose occurs roughly 8 to 10 hours after breakfast, which falls right under the action curve of morning NPH. Therefore, consistently high pre-supper BG is corrected by increasing morning NPH.",
+      "rule_en": "(1) Twice-daily NPH + regular mapping: morning regular controls post-breakfast/pre-lunch; morning NPH controls afternoon/pre-supper; supper regular controls post-supper/bedtime; supper NPH controls overnight/fasting next morning. (2) Always check for hypoglycemia elsewhere first before raising any dose.",
+      "rule_ar": "(1) خريطة نظام NPH مرتين مع عادي: العادي الصبح = بعد الفطار وقبل الغداء؛ NPH الصبح = العصر وقبل العشاء؛ العادي العشاء = بعد العشاء وقبل النوم؛ NPH العشاء = بالليل والصائم تاني يوم. (2) تأكد دايماً إن مفيش هبوط في مكان تاني قبل ما تزود أي جرعة.",
+      "trap_en": "Exam trap: picking supper regular or supper NPH for a PRE-supper high. Those have not even been injected yet when the pre-supper reading is taken!"
     },
     {
       "id": "RQ-END-066",
@@ -3035,17 +3111,21 @@
         "E": "Switch to NPH"
       },
       "ans": "B",
-      "why_ar": "Toujeo U-300: نفس الوحدات، وغالباً تحتاج زيادة بسيطة.",
+      "why_ar": "التحويل من glargine U-100 (Lantus) إلى glargine U-300 (Toujeo) بيتعمل وحدة بوحدة (unit-to-unit) مرة يومياً في البداية، ومع ذلك المريض غالباً بيحتاج زيادة حوالي 10 إلى 18 بالمئة بعد المتابعة عشان يوصل لنفس ضبط الصائم.",
       "wrong": {
-        "A": "وحدة بوحدة (وممكن أكتر).",
-        "C": "Toujeo مرة واحدة يوميًا.",
-        "D": "التحويل وحدة بوحدة (ممكن يحتاج زيادة بسيطة)، مش الضعف.",
-        "E": "مش المطلوب؛ التحويل لـ Toujeo وحدة بوحدة."
+        "A": "Halving the dose leads to marked hyperglycemia and is incorrect.\nتنصيف الجرعة بيعمل ارتفاع شديد في السكر.",
+        "C": "Toujeo has a longer flatter profile and is given once daily, not twice daily.\nدواء Toujeo مفعوله أطول وبيتاخد مرة واحدة يومياً مش مرتين.",
+        "D": "Doubling the dose causes severe hypoglycemia.\nمضاعفة الجرعة بتعمل هبوط شديد وخطير.",
+        "E": "Switching to NPH is a backward step with higher nocturnal hypoglycemia risk.\nالتحويل لـ NPH خطوة لورا وبتزود الهبوط بالليل."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: إنك تقسم أو تضرب الوحدات عشان كلمة U-300. القلم بيقرأ الوحدات الفعلية مباشرة، فالنص أو الضعف ده خطأ خطير.",
       "source": "Toujeo PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Switching from insulin glargine U-100 (Lantus) to insulin glargine U-300 (Toujeo) is done unit-to-unit once daily initially, though patients often require approximately 10 to 18 percent more total Toujeo units after titration to achieve the same fasting control.",
+      "rule_en": "(1) Lantus (U-100) to Toujeo (U-300): start unit-to-unit once daily; monitor closely and expect roughly 10 to 18 percent higher dose over time. (2) Conversely, switching FROM Toujeo (U-300) TO Lantus (U-100): reduce initial dose by about 20 percent to avoid hypoglycemia! (3) Note: Toujeo's pen dials in UNITS directly (never divide by 3!).",
+      "rule_ar": "(1) من Lantus (U-100) إلى Toujeo (U-300): نبدأ بنفس عدد الوحدات مرة يومياً؛ وغالباً هنحتاج نزود حوالي 10 إلى 18 بالمئة بالتدريج. (2) العكس من Toujeo إلى Lantus: نقلل الجرعة حوالي 20 بالمئة لمنع الهبوط! (3) قلم Toujeo بيقيس بالوحدات مباشرة (ممنوع تقسم الرقم على 3!).",
+      "trap_en": "Exam trap: picking half dose or double dose thinking U-300 means divide or multiply units by 3! Insulin pen dials always show actual delivered UNITS, never volume."
     },
     {
       "id": "RQ-END-092",
@@ -3059,17 +3139,21 @@
         "E": "Increase glargine"
       },
       "ans": "A",
-      "why_ar": "hypoglycemia ليلي/صباحي = basal زيادة → قلل glargine.",
+      "why_ar": "انخفاض السكر نص الليل (3.0 إلى 3.5) وكمان الساعة 6 الصبح (2.5 إلى 5.0) بيدل بوضوح على إن الإنسولين القاعدي بالليل زيادة عن اللزوم. عشان كده لازم نقلل جرعة glargine.",
       "wrong": {
-        "B": "الهبوط ليلي/صباحي = القاعدي.",
-        "C": "فيه هبوط متكرر لازم يتعدل.",
-        "D": "الهبوط ليلي من الـ basal؛ الأكل لوحده مابيحلش السبب.",
-        "E": "العكس: فيه هبوط ليلي."
+        "B": "Lunchtime glulisine wears off in 3 to 5 hours and does not cause midnight or 6 a.m. lows.\nجرعة الغداء السريعة بتخلص بعد 3 إلى 5 ساعات ومالهاش علاقة بهبوط الليل والفجر.",
+        "C": "Making no change leaves recurrent dangerous nocturnal hypoglycemia untreated.\nعدم التغيير بيسيب المريض معرض لهبوط ليلي خطير ومتكرر.",
+        "D": "A snack alone does not fix an excessive basal dose causing lows at both midnight and 6 a.m.\nالسناك لوحده مش حل جذري لزيادة جرعة القاعدي.",
+        "E": "Increasing glargine would cause severe nocturnal hypoglycemia.\nزيادة glargine هتعمل هبوط ليلي شديد."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: إنك تختار إضافة سناك فقط وتسيب جرعة glargine الزيادة شغالة.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Low glucose at both midnight (3.0 to 3.5 mmol/L) and 6 a.m. (2.5 to 5.0 mmol/L) indicates excessive overnight basal insulin activity. Therefore, reduce the glargine dose.",
+      "rule_en": "(1) Overnight and fasting lows point straight to excess basal insulin (glargine). (2) Reduce basal dose (typically by 10 to 20 percent) immediately to fix hypoglycemia first before adjusting mealtime boluses.",
+      "rule_ar": "(1) هبوط الليل والصائم بيشير مباشرة لزيادة الإنسولين القاعدي (glargine). (2) قلل جرعة القاعدي (غالباً 10 إلى 20 بالمئة) فوراً لعلاج الهبوط الأول قبل تعديل جرعات الأكل.",
+      "trap_en": "Exam trap: picking add snack only as a band-aid instead of lowering excessive basal insulin."
     },
     {
       "id": "RQ-END-093",
@@ -3083,17 +3167,21 @@
         "E": "Add bedtime snack only"
       },
       "ans": "B",
-      "why_ar": "fasting = يعكس NPH العشا.",
+      "why_ar": "على نظام NPH وسريع مرتين (الفطار والعشاء)، قراءة سكر الصائم (3.4 إلى 3.7) بتعكس مفعول جرعة NPH بتاعة قبل العشاء طول الليل. عشان كده نقلل NPH قبل العشاء.",
       "wrong": {
-        "A": "بيأثر على الضهر مش الصيام.",
-        "C": "بيأثر على العصر.",
-        "D": "العكس: الصيام واطي.",
-        "E": "ممكن يساعد بس الحل الأساسي تقليل NPH العشا."
+        "A": "Breakfast rapid-acting wears off hours before supper and cannot cause next-morning lows.\nالسريع بتاع الفطار بيخلص قبل العشاء بكتير.",
+        "C": "Breakfast NPH controls pre-supper glucose, not overnight/fasting readings.\nجرعة NPH الفطار مسؤولة عن قبل العشاء مش الصائم.",
+        "D": "Increasing supper NPH would worsen fasting hypoglycemia.\nزيادة NPH العشاء هتسوّئ الهبوط الصبح.",
+        "E": "Adding a snack alone does not fix excessive supper NPH dosing.\nالسناك لوحده مش بيعالج زيادة جرعة NPH العشاء."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: إنك تختار NPH الفطار (دي بتغطي العصر وقبل العشاء مش الصائم).",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "On twice-daily NPH plus rapid-acting insulin before breakfast and supper, fasting glucose (3.4 to 3.7 mmol/L) reflects overnight action of the before-supper NPH dose. Therefore, decrease the before-supper NPH.",
+      "rule_en": "(1) Low fasting BG on BID NPH: lower the before-supper NPH dose (or move it from supper to bedtime so its peak shifts later). (2) Breakfast rapid-acting only controls post-breakfast glucose.",
+      "rule_ar": "(1) هبوط الصائم على نظام NPH مرتين: نقلل NPH قبل العشاء (أو ننقلها لميعاد النوم). (2) السريع بتاع الفطار ملوش علاقة بالصائم.",
+      "trap_en": "Exam trap: picking breakfast NPH (controls pre-supper, not next morning's fasting) or bedtime snack only."
     },
     {
       "id": "RQ-END-094",
@@ -3107,17 +3195,21 @@
         "E": "Fasting first: increase before-supper (or move to bedtime) NPH"
       },
       "ans": "E",
-      "why_ar": "صلّح الـ fasting الأول لأنه بيأثر على باقي اليوم.",
+      "why_ar": "لما يكون الصائم (13 إلى 15) وقبل العشاء (16 إلى 17) الاتنين عاليين ومفيش هبوط، قاعدة تعديل الأنماط بتقول صلّح الصائم الأول لأنه الأساس اللي بيتبني عليه باقي اليوم. عشان كده نرفع NPH قبل العشاء (أو ننقلها لوقت النوم).",
       "wrong": {
-        "A": "هيرفع السكر أكتر.",
-        "B": "نصلّح الصيام الأول لأنه بيرفع اليوم كله.",
-        "C": "نعدّل حاجة واحدة (الصيام أولاً).",
-        "D": "السكر عالي؛ مش هنقلل."
+        "A": "Stopping rapid insulin worsens overall hyperglycemia.\nوقف الإنسولين السريع بيسوّئ ارتفاع السكر.",
+        "B": "Daytime/pre-supper highs should be adjusted after fasting glucose is brought under control.\nارتفاع قبل العشاء بيتعدل بعد ما نصلح الصائم الأول.",
+        "C": "Adjusting both insulins at once obscures cause and effect and raises hypoglycemia risk.\nتعديل الاتنين مع بعض بيصعّب تقييم الأثر ويزود خطر الهبوط.",
+        "D": "Decreasing breakfast insulin worsens hyperglycemia.\nتقليل جرعة الفطار هيزود السكر أكتر."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: إنك تختار قبل العشاء الأول عشان رقمه أعلى شوية (16–17)، أو تزود الاتنين مع بعض. القاعدة: الصائم الأول وتعديل واحد في المرة.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When both fasting (13 to 15 mmol/L) and pre-supper (16 to 17 mmol/L) readings are high with no hypoglycemia present, Diabetes Canada pattern management teaches to FIX FASTING FIRST because high fasting sets the baseline for the whole day. Increase the before-supper NPH (or move it to bedtime).",
+      "rule_en": "(1) Pattern-management priority hierarchy: (1) Fix hypoglycemia FIRST; (2) Fix FASTING hyperglycemia SECOND; (3) Fix daytime/postprandial hyperglycemia LAST. (2) Change ONE insulin component at a time so you can evaluate results cleanly.",
+      "rule_ar": "(1) ترتيب الأولويات في تعديل الإنسولين: (1) الهبوط أولاً؛ (2) ارتفاع الصائم ثانياً؛ (3) ارتفاع النهار أو بعد الأكل ثالثاً. (2) غيّر مكون واحد بس في المرة الواحدة عشان تقدر تقيم النتيجة صح.",
+      "trap_en": "Exam trap: picking both at once or pre-supper first (because 16 to 17 is slightly higher than 13 to 15!). Always fix fasting first before touching daytime doses."
     },
     {
       "id": "RQ-END-095",
@@ -3131,17 +3223,21 @@
         "E": "Decrease dinner lispro"
       },
       "ans": "A",
-      "why_ar": "صلّح الـ hypoglycemia الأول؛ post-lunch 4.2 = lispro الغدا كتير.",
+      "why_ar": "دايماً بنصلّح الهبوط أو القراءة الواطية الأول قبل ما نزود أي جرعة تانية. هنا قراءة بعد الغداء 4.2 مليمول/لتر (واطية جداً وقريبة من الهبوط) بعد جرعة lispro الغداء 12 وحدة، عشان كده تقليلها حوالي وحدتين هو الخطوة الأولى الأأمن.",
       "wrong": {
-        "B": "نصلّح الهبوط الأول.",
-        "C": "نصلّح الهبوط الأول قبل أي زيادة.",
-        "D": "فيه هبوط بعد الغدا لازم يتصلّح.",
-        "E": "بعد العشا 9 مش واطي."
+        "B": "Increasing NPH before addressing the post-lunch low risks pushing post-lunch glucose into overt hypoglycemia.\nرفع NPH قبل علاج نزول بعد الغداء بيزود خطر الهبوط.",
+        "C": "Increasing breakfast lispro ignores the more urgent post-lunch low reading.\nزيادة lispro الفطار بتتجاهل النزول الأخطر بعد الغداء.",
+        "D": "Leaving a post-lunch 4.2 mmol/L unaddressed risks symptomatic hypoglycemia.\nترك قراءة 4.2 بعد الغداء من غير تعديل بيعرض المريض للهبوط.",
+        "E": "Dinner lispro controls post-dinner/bedtime readings (9 and 7.2), not post-lunch.\nجرعة العشاء مسؤولة عن بعد العشاء والنوم مش بعد الغداء."
       },
-      "trap_ar": "fasting.",
+      "trap_ar": "فخ الامتحان: إنك تختار زيادة NPH أو الفطار عشان أرقام 8.5 و11 أعلى. افتكر قاعدة الأمان: صلّح أوطى قراءة الأول.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Always fix hypoglycemia FIRST before raising doses for elevated readings. Here, the post-lunch reading of 4.2 mmol/L is low/borderline-low after pre-lunch lispro 12 units (highest risk among all listed readings), so decreasing pre-lunch lispro by about 2 units is the safest first step.",
+      "rule_en": "(1) Fix lows / near-lows (post-lunch 4.2 mmol/L) FIRST before raising doses for fasting 8.5 or post-breakfast 11. (2) Post-lunch glucose matches pre-lunch rapid-acting lispro; trim by roughly 10 to 20 percent (~2 units from 12 units).",
+      "rule_ar": "(1) عالج القراءات الواطية (4.2 بعد الغداء) الأول قبل ما ترفع جرعة الصائم أو الفطار. (2) قراءة بعد الغداء بتعكس lispro قبل الغداء؛ نقللها حوالي 10 إلى 20 بالمئة (وحدتين من 12).",
+      "trap_en": "Exam trap: picking increase NPH or increase breakfast lispro because 8.5 and 11 are higher numbers. Remember safety first: treat the lowest/near-hypoglycemic point before raising anything."
     },
     {
       "id": "RQ-END-096",
@@ -3155,17 +3251,21 @@
         "E": "Eat a carbohydrate snack and check BG every 1–2 h overnight"
       },
       "ans": "E",
-      "why_ar": "regular بدل NPH = ذروة أسرع → snack وفحص كل 1–2 ساعة.",
+      "why_ar": "حقن الإنسولين العادي (قصير المفعول) قبل النوم بدل NPH بيخلي الذروة تحصل بعد 2 إلى 4 ساعات بدل نص الليل، وده بيعمل خطر هبوط سكر في أول الليل. عشان كده لازم ياكل وجبة خفيفة نشويات ويقيس سكره كل 1 إلى 2 ساعة بالليل.",
       "wrong": {
-        "A": "ممكن يتدار بالأكل والقياس المتكرر.",
-        "B": "regular بيعمل peak بعد 2–4 ساعات = هبوط أثناء النوم.",
-        "C": "غلط؛ المطلوب كارب ومتابعة.",
-        "D": "كده جرعتين إنسولين = هبوط شديد."
+        "A": "Calling 911 immediately is unnecessary for a 12-unit mix-up in an alert patient who can eat carbs and monitor closely.\nالاتصال بـ 911 مش ضروري فوراً طالما المريض واعي ويقدر ياكل ويتابع سكره.",
+        "B": "Going straight to sleep ignores the peak of regular insulin in 2 to 4 hours and risks severe nocturnal lows.\nالنوم فوراً خطر جداً بسبب ذروة الإنسولين العادي بعد 2 إلى 4 ساعات.",
+        "C": "Skipping breakfast the next morning does not address early-night regular insulin action.\nتفويت فطار تاني يوم ملوش علاقة بذروة الإنسولين العادي بالليل.",
+        "D": "Injecting NPH on top immediately adds more overnight insulin and increases hypoglycemia risk.\nحقن NPH فوقه فوراً بيزود خطر الهبوط بالليل."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: إنك تختار ينام عادي (خطر هبوط قاتل) أو يتصل بـ 911 فوراً رغم إنه واعي ويقدر ياكل ويتابع سكره.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Regular (short-acting) insulin injected at bedtime instead of NPH peaks in 2 to 4 hours rather than overnight (4 to 10 hours), creating a clear risk of early-night hypoglycemia. Therefore, eat a carbohydrate snack and check blood glucose every 1 to 2 hours overnight.",
+      "rule_en": "(1) Regular insulin given at bedtime by mistake: eat carbs proactively, monitor BG every 1 to 2 hours across the 2 to 6 hour window, keep fast-acting sugar at bedside. (2) Do NOT stack bedtime NPH on top right away without prescriber guidance if uncertain, and do NOT simply go to sleep.",
+      "rule_ar": "(1) لو اتاخد إنسولين عادي غلط قبل النوم: ياكل نشويات فوراً، يقيس السكر كل 1 إلى 2 ساعة، ويخلي سكر سريع جنب السرير. (2) ممنوع ينام من غير مراقبة أو ياخد جرعة إضافية عشوائياً.",
+      "trap_en": "Exam trap: picking go to sleep (life-threatening nocturnal hypoglycemia) or call 911 immediately (unnecessary when alert and able to eat and monitor safely, unless severe symptoms/unable to manage)."
     },
     {
       "id": "RQ-END-103",
@@ -3179,17 +3279,21 @@
         "E": "Decrease morning NPH"
       },
       "ans": "D",
-      "why_ar": "hypo الساعة 3 بالليل ثم fasting عالي = rebound → قلل NPH بالليل (أو انقله لوقت النوم أو حوّل لـ basal analog).",
+      "why_ar": "ارتفاع سكر الصائم (12 إلى 14) ومعاه هبوط متوثق الساعة 3 الفجر (3.0) هو الصورة الكلاسيكية لتأثير Somogyi (جرعة NPH بالليل زيادة بتعمل هبوط بالليل، وبعدين هرمونات الجسم المضادة بترفع السكر الصبح). عشان كده لازم نقلل جرعة NPH بتاعة النوم.",
       "wrong": {
-        "A": "هيزود الـ hypo.",
-        "B": "ممكن يساهم بس الـ NPH أكبر تأثير الساعة 3.",
-        "C": "هيزود الهبوط الليلي؛ المشكلة NPH الليل.",
-        "E": "NPH الصبح مش بيأثر على الليل؛ المسؤول NPH النوم."
+        "A": "Increasing bedtime NPH worsens the dangerous 3 a.m. hypoglycemia.\nزيادة NPH بالليل هتسوّئ هبوط الساعة 3 الفجر الخطير.",
+        "B": "Supper rapid insulin covers post-supper glucose, not the 3 a.m. low.\nالسريع قبل العشاء بيخلص بدري ومالوش علاقة بهبوط 3 الفجر.",
+        "C": "Adding a sulfonylurea adds dangerous hypoglycemia with no role here.\nإضافة سلفونيل يوريا بتزود الهبوط ومش مناسبة.",
+        "E": "Morning NPH affects the daytime/pre-supper period, not 3 a.m.\nجرعة NPH الصبح مسؤولة عن النهار مش 3 الفجر."
       },
-      "trap_ar": "fasting عالي → يزود الـ NPH؛ لازم تشوف قراية الساعة 3.",
+      "trap_ar": "فخ الامتحان: إنك تختار زيادة NPH بالليل عشان الصائم 12 إلى 14؛ ده هيخلي هبوط الساعة 3 الفجر أخطر بكتير!",
       "source": "Diabetes Canada · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "High fasting glucose (12 to 14 mmol/L) accompanied by documented hypoglycemia at 3 a.m. (3.0 mmol/L) is classic Somogyi rebound effect (excess bedtime NPH triggers nocturnal low, followed by counter-regulatory hormones driving morning hyperglycemia). Therefore, DECREASE the bedtime NPH dose.",
+      "rule_en": "(1) 3 a.m. BG 3.0 mmol/L + high fasting BG = Somogyi effect: DECREASE bedtime basal/NPH (or switch to flatter basal analogue like glargine/degludec). (2) Contrast Dawn phenomenon (normal/high 3 a.m. BG + high fasting): INCREASE bedtime basal.",
+      "rule_ar": "(1) سكر 3 الفجر 3.0 مليمول/لتر مع صائم عالي = تأثير Somogyi: قلل NPH بالليل (أو حوّل لقاعدي أثبت زي glargine أو degludec). (2) قارن بظاهرة الفجر (3 الفجر طبيعي/عالي مع صائم عالي): زود القاعدي.",
+      "trap_en": "Exam trap: picking increase bedtime NPH because fasting is 12 to 14 — that makes the 3 a.m. hypoglycemia far more dangerous!"
     },
     {
       "id": "RQ-END-105",
@@ -3203,17 +3307,21 @@
         "E": "Temporary partial recovery of beta-cell function → insulin needs fall; reduce insulin dose to avoid hypoglycemia but do not stop it"
       },
       "ans": "E",
-      "why_ar": "بعد بداية الأنسولين الاحتياج يقل مؤقتًا (أسابيع لشهور). نقلل الجرعة ونكمل.",
+      "why_ar": "بعد بداية الإنسولين في السكر النوع الأول الجديد، تحسن سمية السكر بيسمح باستعادة مؤقتة لجزء من وظيفة خلايا بيتا (مرحلة شهر العسل)، فبتقل حاجة الجسم للإنسولين. عشان كده نقلل الجرعة لتجنب الهبوط بس ممنوع نوقفه.",
       "wrong": {
-        "A": "T1DM لازم insulin.",
-        "B": "خطر هبوط؛ لازم قياس وتقليل.",
-        "C": "خطر DKA لاحقًا.",
-        "D": "العكس: الاحتياج بيقل مؤقتًا."
+        "A": "Oral agents cannot replace insulin in autoimmune type 1 diabetes.\nالحبوب مش بتعوض الإنسولين في النوع الأول.",
+        "B": "Keeping unchanged doses without monitoring invites repeated hypoglycemia.\nتثبيت الجرعة من غير مراقبة بيعرض المريض لهبوط متكرر.",
+        "C": "Stopping insulin completely risks diabetic ketoacidosis.\nإيقاف الإنسولين تماماً بيعمل خطر الحمض الكيتوني.",
+        "D": "Insulin needs temporarily FALL, not rise, during the honeymoon phase.\nالاحتياج للإنسولين بيقل مؤقتاً مش بيزيد في شهر العسل."
       },
-      "trap_ar": "\"stop insulin\".",
+      "trap_ar": "فخ الامتحان: إنك تختار وقف الإنسولين أو التحويل لحبوب. النوع الأول يظل نقص إنسولين مناعي.",
       "source": "Diabetes Canada · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "After starting insulin in newly diagnosed type 1 diabetes, reduced glucotoxicity allows temporary partial recovery of beta-cell function (the honeymoon phase), so insulin requirements drop. Therefore, reduce the insulin dose to prevent hypoglycemia, but DO NOT stop it.",
+      "rule_en": "(1) Honeymoon phase lasts weeks to months (occasionally longer). (2) Reduce insulin cautiously with close monitoring; warn patient that insulin requirements will increase again when beta-cell recovery fades; never stop insulin completely.",
+      "rule_ar": "(1) مرحلة شهر العسل بتستمر أسابيع لشهور. (2) نقلل الإنسولين بحذر مع مراقبة، ونفهم المريض إن الاحتياج هيرجع يعلى تاني، وممنوع نوقفه تماماً.",
+      "trap_en": "Exam trap: picking stop insulin or switch to oral agents — T1DM remains autoimmune insulin deficiency."
     },
     {
       "id": "RQ-END-121",
@@ -3227,17 +3335,21 @@
         "E": "Repaglinide"
       },
       "ans": "A",
-      "why_ar": "Diabetes Canada: DKA → IV regular insulin 0.1 U/kg/h مع سوائل وبوتاسيوم؛ ونبدأ basal SC قبل إيقاف الـ IV بساعتين.",
+      "why_ar": "الإنسولين العادي (regular / قصير المفعول) هو النوع المعتمد للتنقيط الوريدي المستمر (غالباً 0.1 وحدة/كجم/ساعة) في علاج الحمض الكيتوني السكري (DKA) بعد المحاليل الوريدية والتأكد إن البوتاسيوم 3.3 أو أكثر.",
       "wrong": {
-        "B": "غلط: glargine basal طويل المفعول ومش بيتدي IV؛ بيتدي SC قبل إيقاف الـ infusion.",
-        "C": "غلط: degludec basal طويل جداً ومش IV.",
-        "D": "غلط: NPH معلّق (suspension) ومينفعش IV أبداً.",
-        "E": "غلط: repaglinide أقراص بالفم، ومالوش دور في DKA (والـ DKA أصلاً نقص أنسولين)."
+        "B": "Insulin glargine is strictly subcutaneous and must never be given IV.\nدواء glargine تحت الجلد فقط وممنوع في الوريد.",
+        "C": "Insulin degludec is strictly subcutaneous and cannot be infused IV.\nدواء degludec تحت الجلد فقط وممنوع في الوريد.",
+        "D": "NPH is a cloudy suspension and must NEVER be injected intravenously.\nالـ NPH معلق عكر وممنوع تماماً يتحقن بالوريد.",
+        "E": "Repaglinide is an oral tablet with no role in DKA emergency treatment.\nدواء repaglinide حبوب ومالوش أي دور في طوارئ DKA."
       },
-      "trap_ar": "اختيار basal insulin؛ IV = regular (أو rapid analog) بس.",
+      "trap_ar": "فخ الامتحان: إنك تختار glargine أو NPH للوريد؛ الأنواع القاعدية والعكرة تحت الجلد فقط.",
       "source": "Diabetes Canada CPG – hyperglycemic emergencies · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Regular (short-acting human) insulin is the standard insulin given as a continuous IV infusion (typically 0.1 units/kg/h) for diabetic ketoacidosis (DKA) after IV fluid resuscitation and confirming potassium is 3.3 mmol/L or higher.",
+      "rule_en": "(1) Only short-acting/rapid-acting soluble insulins (standard: regular human insulin) are given IV. (2) Never give NPH, glargine, detemir, or degludec intravenously. (3) Transition off IV insulin by giving SC basal insulin ~2 hours BEFORE stopping the IV infusion (prevents rebound DKA).",
+      "rule_ar": "(1) الإنسولين الشفاف قصير المفعول (العادي regular) هو المعتمد للحقن/التنقيط الوريدي في DKA. (2) ممنوع تماماً إعطاء NPH أو glargine أو degludec في الوريد. (3) عند الانتقال، ندي القاعدي تحت الجلد قبل وقف الوريدي بحوالي ساعتين عشان ما يحصلش ارتداد للـ DKA.",
+      "trap_en": "Exam trap: picking glargine or NPH for IV infusion — cloudy NPH and basal analogues are SC-only!"
     },
     {
       "id": "RQ-END-123",
@@ -3251,17 +3363,21 @@
         "E": "Increase the bedtime snack only and change nothing"
       },
       "ans": "B",
-      "why_ar": "NPH العشا بيوصل ذروته الساعة 2–3 الصبح → هبوط ليلي. الحل: تقليل NPH العشا أو تأخيره لميعاد النوم.",
+      "why_ar": "لما NPH يتاخد قبل العشاء، بيوصل ذروته بعد 4 إلى 10 ساعات يعني حوالي الساعة 2 أو 3 الفجر، وده بيعمل هبوط بالليل. تقليل NPH العشاء أو نقلها لميعاد النوم بيمنع الهبوط الليلي مباشرة.",
       "wrong": {
-        "A": "غلط: زيادة NPH العشا تسوء الهبوط.",
-        "C": "غلط: regular العشا بيأثر على بعد الأكل مباشرة، وزيادته تسوء الهبوط.",
-        "D": "غلط: NPH الصبح بيأثر على العصر/قبل العشا، مش الليل.",
-        "E": "غلط: سناك ممكن يساعد مؤقتاً بس السبب في الجرعة."
+        "A": "Increasing supper NPH worsens nocturnal hypoglycemia.\nزيادة NPH العشاء بتسوء الهبوط الليلي.",
+        "C": "Increasing supper regular insulin raises early-night hypoglycemia risk.\nزيادة عادي العشاء بتزود خطر الهبوط.",
+        "D": "Breakfast NPH controls pre-supper glucose, not overnight lows.\nجرعة NPH الفطار بتغطي قبل العشاء مش الليل.",
+        "E": "Relying only on snacks without reducing excessive insulin is suboptimal and adds weight gain.\nالاعتماد على سناك فقط بدون تقليل الإنسولين الزيادة حل غير أمثل."
       },
-      "trap_ar": "افتكار إن الهبوط الصبح = الجرعة الصبح.",
+      "trap_ar": "فخ الامتحان: إنك تختار سناك زيادة فقط من غير ما تصلح جرعة أو توقيت NPH العشاء.",
       "source": "Diabetes Canada – insulin therapy · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When NPH is injected before supper, it peaks roughly 4 to 10 hours later — often around 2 to 3 a.m. — causing nocturnal hypoglycemia. Decreasing the supper NPH dose (or moving it later to bedtime) directly prevents overnight lows.",
+      "rule_en": "(1) Nocturnal hypoglycemia on pre-supper NPH: either decrease the pre-supper NPH dose OR move NPH from supper to bedtime (delays peak toward morning). (2) Alternative: switch to a peakless basal analogue (glargine/degludec).",
+      "rule_ar": "(1) هبوط ليلي مع NPH قبل العشاء: يا إما نقلل الجرعة أو ننقلها لميعاد النوم عشان الذروة تتأخر شوية. (2) بديل ممتاز: التحويل لقاعدي أثبت زي glargine أو degludec.",
+      "trap_en": "Exam trap: picking increase bedtime snack only and change nothing — never rely on extra calories alone to cover excess NPH."
     },
     {
       "id": "RQ-END-126",
@@ -3275,17 +3391,21 @@
         "E": "Detemir and regular"
       },
       "ans": "D",
-      "why_ar": "regular + NPH ينفع يتخلطوا (clear before cloudy). glargine وdetemir وdegludec ممنوع خلطهم مع أي أنسولين.",
+      "why_ar": "الإنسولين العادي (الشفاف regular) والـ NPH (العكر) ينفع يتخلطوا في نفس السرنجة. لازم دايماً نسحب الشفاف (العادي/السريع) الأول وبعدين العكر (NPH) التاني.",
       "wrong": {
-        "A": "غلط: glargine ممنوع يتخلط.",
-        "B": "غلط: glargine pH حمضي وبيتغير مفعوله لو اتخلط.",
-        "C": "غلط: degludec ممنوع يتخلط.",
-        "E": "غلط: detemir ممنوع يتخلط."
+        "A": "Glargine must never be mixed with NPH due to pH incompatibility.\nممنوع خلط glargine مع NPH لاختلاف الـ pH.",
+        "B": "Glargine must never be mixed with rapid-acting insulin.\nممنوع خلط glargine مع السريع.",
+        "C": "Degludec must never be mixed with NPH.\nممنوع خلط degludec مع NPH.",
+        "E": "Detemir must never be mixed with regular insulin.\nممنوع خلط detemir مع الإنسولين العادي."
       },
-      "trap_ar": "افتكار إن أي أنسولين \"صافي\" ينفع يتخلط.",
+      "trap_ar": "فخ الامتحان: إنك تختار خلط glargine أو detemir؛ فقط NPH هو اللي بيتخلط مع القصير أو السريع.",
       "source": "Diabetes Canada – insulin therapy · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Regular (clear) insulin and NPH (cloudy) insulin can be mixed in the same syringe. Always draw up the CLEAR (regular/rapid) insulin FIRST, then the CLOUDY (NPH) insulin second ('clear before cloudy' / RN = Regular then NPH).",
+      "rule_en": "(1) Mixable with NPH: regular, lispro, aspart, glulisine (clear before cloudy so NPH never contaminates the clear vial!). (2) NEVER mix: glargine, detemir, or degludec with any other insulin.",
+      "rule_ar": "(1) القابل للخلط مع NPH: العادي، lispro، aspart، glulisine (الشفاف الأول عشان ما نلوثش زجاجة الشفاف بالـ NPH). (2) ممنوع خلطه نهائياً: glargine، detemir، degludec.",
+      "trap_en": "Exam trap: picking detemir and regular or glargine and rapid. Only NPH pairs in a syringe with short/rapid insulins."
     },
     {
       "id": "RQ-END-135",
@@ -3299,17 +3419,21 @@
         "E": "Reduce the insulin dose (with closer glucose monitoring); needs will rise again later"
       },
       "ans": "E",
-      "why_ar": "في الـ honeymoon البنكرياس بيرجع يطلع إنسولين مؤقتاً، فالاحتياج بيقل ونقلّل الجرعة علشان hypoglycemia. بس ما نوقفش الإنسولين لأن الاحتياج هيرجع.",
+      "why_ar": "أثناء فترة شهر العسل المؤقتة في السكر النوع الأول الجديد، استعادة جزء من خلايا بيتا بتقلل الاحتياج للإنسولين وتعمل هبوط متكرر. عشان كده نقلل الجرعة مع مراقبة أقرب، ونوضح للمريض إن الاحتياج هيرجع يعلى تاني.",
       "wrong": {
-        "A": "غلط: زيادة الإنسولين هتزوّد نوبات الهبوط في الفترة دي.",
-        "B": "غلط: metformin مش بديل للإنسولين في النوع الأول.",
-        "C": "غلط: نفس الجرعة مع هبوط متكرر خطر.",
-        "D": "غلط: النوع الأول محتاج إنسولين دايمًا؛ الفترة دي مؤقتة."
+        "A": "Increasing insulin worsens frequent hypoglycemia.\nزيادة الإنسولين بتزود الهبوط المتكرر.",
+        "B": "Metformin does not replace basal insulin in type 1 diabetes.\nالميتفورمين مش بديل للإنسولين في النوع الأول.",
+        "C": "Keeping the same dose perpetuates dangerous hypoglycemia.\nتثبيت الجرعة بيستمر معاه الهبوط الخطير.",
+        "D": "Stopping insulin permanently leads to DKA when the honeymoon phase ends.\nإيقاف الإنسولين نهائياً بيؤدي لـ DKA لما الفترة المؤقتة تخلص."
       },
-      "trap_ar": "افتكار إن السكر \"خف\" فنوقف الإنسولين.",
+      "trap_ar": "فخ الامتحان: إيقاف الإنسولين بشكل دائم بيعرض المريض لخطر الحمض الكيتوني أول ما التحسن المؤقت يخلص.",
       "source": "Diabetes Canada 2018 · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "During the temporary honeymoon period of newly diagnosed type 1 diabetes, partial beta-cell recovery lowers insulin needs and triggers frequent lows. Therefore, reduce the insulin dose with closer glucose monitoring, explaining that requirements will rise again later.",
+      "rule_en": "(1) Honeymoon phase: reduce insulin dose cautiously, monitor closely, do NOT stop permanently or switch to oral drugs. (2) Educate patient and family that this is a transient recovery phase.",
+      "rule_ar": "(1) فترة شهر العسل: قلل الإنسولين بحذر وتابع السكر كويس، وممنوع توقفه دايماً أو تحول لحبوب. (2) وضح للمريض إنها فترة تحسن مؤقتة.",
+      "trap_en": "Exam trap: stopping insulin permanently puts the patient directly in harm's way once endogenous insulin fades."
     },
     {
       "id": "RQ-END-147",
@@ -3323,17 +3447,21 @@
         "E": "Hyperglycemia"
       },
       "ans": "A",
-      "why_ar": "أي إنسولين = أشهر وأهم عرض هبوط السكر (وكمان زيادة وزن وتفاعل مكان الحقن/lipohypertrophy لو ما غيرش المكان).",
+      "why_ar": "هبوط السكر (hypoglycemia) هو أشهر وأهم عرض جانبي لإنسولين glargine (ولكل أنواع الإنسولين)، مع زيادة الوزن وتكتل الجلد في مكان الحقن لو المريض مش بيبدل الأماكن.",
       "wrong": {
-        "B": "غلط: الفطريات التناسلية عرض SGLT2 inhibitors زي empagliflozin.",
-        "C": "غلط: lactic acidosis مرتبط بـ metformin مع فشل كلوي، مش بالإنسولين.",
-        "D": "غلط: الإسهال عرض metformin وGLP-1 RA، مش الإنسولين.",
-        "E": "غلط: الإنسولين بيعالج ارتفاع السكر، مش بيسببه."
+        "B": "Genital mycotic infections are classic for SGLT2 inhibitors, not insulin glargine.\nالالتهابات الفطرية التناسلية دي مع SGLT2i مش الإنسولين.",
+        "C": "Lactic acidosis is linked to metformin, not insulin.\nالحماض اللاكتيكي مع الميتفورمين مش الإنسولين.",
+        "D": "Diarrhea is typical of metformin or acarbose, not glargine.\nالإسهال مع الميتفورمين أو acarbose مش glargine.",
+        "E": "Hyperglycemia indicates underdosing or illness rather than a drug adverse effect of insulin.\nارتفاع السكر معناه نقص جرعة مش عرض جانبي للدواء."
       },
-      "trap_ar": "نسيان إن lipohypertrophy (مش lipodystrophy الضمور) هي مشكلة مكان الحقن مع الأنسولين البشري الحديث.",
+      "trap_ar": "فخ الامتحان: الخلط بين الإنسولين وبين SGLT2i (فطريات تناسلية) أو الميتفورمين (حماض لاكتيكي وإسهال).",
       "source": "Lantus product monograph; Diabetes Canada CPG · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Hypoglycemia is the most common and clinically important adverse effect of insulin glargine (and of all insulin preparations), along with weight gain and injection-site lipohypertrophy if sites are not rotated.",
+      "rule_en": "(1) Most common adverse effect of ALL insulins: hypoglycemia (though glargine has lower nocturnal lows than NPH). (2) Other classic effects: weight gain, lipohypertrophy (rotate sites; never inject into lumps).",
+      "rule_ar": "(1) أشهر عرض جانبي لكل أنواع الإنسولين: هبوط السكر (رغم إن glargine أقل هبوطاً بالليل من NPH). (2) آثار تانية مشهورة: زيادة وزن وتكتلات الجلد مكان الحقن (لازم تبديل الأماكن).",
+      "trap_en": "Exam trap: confusing glargine with SGLT2i (mycotic infections) or metformin (lactic acidosis / diarrhea)."
     },
     {
       "id": "RQ-END-159",
@@ -3347,17 +3475,21 @@
         "E": "Stop all evening exercise permanently"
       },
       "ans": "A",
-      "why_ar": "سكر وقت النوم بيعكس جرعة الـ rapid-acting قبل العشا. نقللها (10–20%) أو نراجع الأكل/الرياضة بالليل.",
+      "why_ar": "سكر قبل النوم بيكون بعد العشاء بحوالي 2 إلى 4 ساعات وبيعكس بشكل أساسي جرعة الإنسولين السريع قبل العشاء. عشان كده نقلل جرعة السريع بتاعة العشاء (حوالي 10 إلى 20 بالمئة) ونراجع كمية الأكل أو المجهود بالليل.",
       "wrong": {
-        "B": "غلط: glargine بيأثر على سكر الصيام الصبح أكتر، وزيادته هتزود الهبوط.",
-        "C": "غلط: تخطي الوجبة هيزود الهبوط مع الـ insulin.",
-        "D": "غلط: جرعة الفطار بتأثر على سكر قبل الغدا.",
-        "E": "غلط: الرياضة مفيدة؛ نظبط الجرعة أو ناخد سناك بدل الإيقاف."
+        "B": "Increasing bedtime glargine would worsen overnight hypoglycemia.\nزيادة glargine قبل النوم هتعمل هبوط خطير طول الليل.",
+        "C": "Skipping supper with active mealtime insulin triggers severe hypoglycemia.\nتفويت العشاء مع جرعة إنسولين سريع هيعمل هبوط شديد.",
+        "D": "Breakfast rapid-acting wears off long before bedtime.\nسريع الفطار بيخلص مفعوله قبل النوم بكتير.",
+        "E": "Permanently stopping evening exercise is unnecessary; adjust insulin or carbs instead.\nمنع الرياضة بالليل نهائياً غلط؛ نظبط الإنسولين أو الكربوهيدرات بدل كده."
       },
-      "trap_ar": "نظبط الـ insulin اللي \"شغال\" وقت القراءة الغلط.",
+      "trap_ar": "فخ الامتحان: إنك تختار زيادة glargine بالليل؛ ده بيعمل هبوط شديد طول الليل ومالوش علاقة بعلاج هبوط وقت النوم.",
       "source": "Diabetes Canada (insulin adjustment) · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Bedtime blood glucose occurs roughly 2 to 4 hours after supper and primarily reflects the supper (evening meal) rapid-acting insulin dose. Therefore, reduce the supper rapid-acting dose (typically by 10 to 20 percent) and review evening meal size or exercise.",
+      "rule_en": "(1) Match timing directly: bedtime BG reflects supper rapid-acting bolus; fasting BG reflects bedtime glargine/basal. (2) Fix hypoglycemia first by lowering the responsible mealtime bolus.",
+      "rule_ar": "(1) اربط التوقيت صح: سكر وقت النوم بيعكس سريع العشاء؛ وسكر الصائم بيعكس القاعدي بالليل. (2) عالج الهبوط أولاً بتقليل جرعة السريع المسؤولة.",
+      "trap_en": "Exam trap: picking increase bedtime glargine (glargine does not fix a bedtime low, and raising it would cause severe overnight hypoglycemia!)."
     },
     {
       "id": "RQ-END-160",
@@ -3371,17 +3503,21 @@
         "E": "Give Humalog Mix25 20 units twice daily without contacting anyone"
       },
       "ans": "D",
-      "why_ar": "الـ Mix50 = 50% سريع + 50% متوسط، يعني 20 وحدة = 10 + 10. الـ Mix25 بيغير النسبة (5 سريع + 15 متوسط) فبيأثر على سكر بعد الأكل. كلم الطبيب واقترح بديل بنفس النسبة (lispro + NPH منفصلين)، مع counselling ومتابعة السكر.",
+      "why_ar": "دواء Humalog Mix50 بيتكون من 50 بالمئة lispro سريع و50 بالمئة متوسط المفعول. يعني 20 وحدة بتساوي 10 سريع مع 10 متوسط. التواصل مع الطبيب للتحويل إلى 10 وحدات lispro مع 10 وحدات NPH مرتين يومياً بيحافظ على نفس النسبة بالظبط.",
       "wrong": {
-        "A": "NPH لوحده بيشيل الجزء السريع، فالسكر بعد الأكل هيعلى.",
-        "B": "وقف الأنسولين خطر DKA أو ارتفاع شديد في السكر.",
-        "C": "Lispro لوحده بيشيل الجزء القاعدي، وده خطر ارتفاع السكر بين الوجبات وبالليل.",
-        "E": "الـ Mix25 نسبته مختلفة (25/75)، فهيقل السريع ويزيد المتوسط من غير موافقة."
+        "A": "NPH 20 units BID alone omits all rapid-acting mealtime coverage.\nإعطاء NPH 20 وحدة لوحده بيلغي التغطية السريعة للوجبات.",
+        "B": "Skipping insulin until backorder resolves risks severe hyperglycemia and DKA.\nتوقيف الإنسولين خطر جداً وممكن يعمل ارتفاع شديد أو حمض كيتوني.",
+        "C": "Lispro 20 units BID alone causes major post-meal lows and omits basal/intermediate coverage.\nإعطاء lispro 20 وحدة لوحده بيعمل هبوط شديد ومفيش تغطية بين الوجبات.",
+        "E": "Humalog Mix25 has a 25/75 ratio (5 U rapid + 15 U intermediate), which changes dosing and requires prescriber authorization.\nدواء Mix25 نسبته مختلفة (5 سريع و15 متوسط) فما ينفعش يتصرف من غير موافقة الطبيب."
       },
-      "trap_ar": "\"نفس عدد الوحدات من mix تاني\"؛ لازم نفس النسبة مع تواصل مع الطبيب.",
+      "trap_ar": "فخ الامتحان: إنك تختار Mix25 من غير ما ترجع للطبيب؛ ده تغيير في النسبة والتركيبة ممكن يعمل ارتفاع بعد الأكل وهبوط بين الوجبات.",
       "source": "Insulin substitution · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Humalog Mix50 contains 50 percent rapid-acting lispro and 50 percent intermediate-acting lispro protamine. Therefore, 20 units of Mix50 equals 10 units rapid-acting plus 10 units intermediate-acting. Contacting the prescriber to switch to 10 units lispro plus 10 units NPH twice daily preserves the exact same ratio.",
+      "rule_en": "(1) Premix ratio math: always split total units into exact rapid/short versus intermediate components (Mix50 20 U = 10 U rapid + 10 U intermediate). (2) Do NOT substitute Humalog Mix25 (25 percent rapid = 5 U rapid + 15 U intermediate) without prescriber authorization because the ratio changes markedly.",
+      "rule_ar": "(1) حساب نسب الإنسولين المخلوط: قسّم المجموع لنفس النسبة (20 وحدة Mix50 = 10 سريع مع 10 متوسط). (2) ممنوع تبدل إلى Mix25 من نفسك لأن نسبته مختلفة (5 سريع مع 15 متوسط) وده هيغير التحكم في السكر.",
+      "trap_en": "Exam trap: picking Humalog Mix25 without contacting anyone — switching ratios independently alters post-meal and fasting control without prescriber approval!"
     },
     {
       "id": "RQ-END-162",
@@ -3395,17 +3531,21 @@
         "E": "Mixing increases cancer risk"
       },
       "ans": "D",
-      "why_ar": "الـ glargine (وdetemir وdegludec) ما يتخلطوش مع أي أنسولين تاني لأن الـ pH بتاعهم مختلف وده بيغير المفعول. الـ NPH بس هو اللي يتخلط مع الـ regular أو rapid (clear before cloudy).",
+      "why_ar": "إنسولين glargine متصمم عند pH حمضي عشان يترسب ببطء تحت الجلد ويدي مفعول ثابت لمدة 24 ساعة. خلطه مع أي إنسولين تاني بيغير الـ pH ويخرب شكل الامتصاص بشكل غير متوقع، عشان كده ممنوع تماماً خلطه في نفس السرنجة.",
       "wrong": {
-        "A": "قاعدة clear before cloudy للـ NPH، مش للـ glargine.",
-        "B": "الخلط والتخزين بيغيروا مفعول الـ glargine تماماً.",
-        "C": "حتى لو على طول، الخلط بيغير الامتصاص والمفعول.",
-        "E": "مفيش ارتباط بين الخلط والسرطان؛ السبب الـ pH."
+        "A": "Clear-before-cloudy applies only to NPH plus regular/rapid, never glargine.\nقاعدة الشفاف قبل العكر تنطبق على NPH فقط مش glargine.",
+        "B": "Glargine must never be premixed or stored with another insulin.\nممنوع خلط أو تخزين glargine مع أي إنسولين تاني.",
+        "C": "Even immediate injection does not prevent pH-related precipitation and erratic absorption.\nحتى الحقن الفوري مش بيمنع تغير الامتصاص بسبب اختلاف الـ pH.",
+        "E": "The contraindication to mixing is altered pharmacology/pH, not cancer risk.\nمنع الخلط سببه تغير المفعول والـ pH مش خطر سرطان."
       },
-      "trap_ar": "clear before cloudy = NPH فقط؛ basal analogs ما يتخلطوش.",
+      "trap_ar": "فخ الامتحان: إنك تختار اسحب الشفاف الأول؛ القاعدة دي تنطبق على NPH مع العادي فقط مش مع glargine.",
       "source": "Insulin glargine · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Insulin glargine is formulated at an acidic pH (~4) so it precipitates slowly in subcutaneous tissue for flat 24-hour absorption. Mixing it with any other insulin (such as regular insulin) alters the pH and unpredictably changes the release profile, so glargine must NEVER be mixed in the same syringe.",
+      "rule_en": "(1) Never mix glargine, detemir, or degludec with any other insulin in the same syringe — inject separately at different sites. (2) Only NPH can be mixed with regular or rapid-acting analogues (draw clear before cloudy).",
+      "rule_ar": "(1) ممنوع خلط glargine أو detemir أو degludec مع أي إنسولين تاني — كل واحد في حقنة لوحده وفي مكان مختلف. (2) الوحيد اللي بيتخلط مع العادي أو السريع هو NPH (الشفاف الأول ثم العكر).",
+      "trap_en": "Exam trap: picking mix only if drawn clear first — that rule works for NPH plus regular, NEVER for glargine!"
     },
     {
       "id": "RQ-END-167",
@@ -3419,17 +3559,21 @@
         "E": "Eat chocolate or ice cream"
       },
       "ans": "C",
-      "why_ar": "Diabetes Canada: سكر أقل من 4 وهو واعي = 15 g كربوهيدرات سريعة (أقراص جلوكوز أفضل، أو 3/4 كوب عصير)، ويعيد القياس بعد 15 دقيقة ويكرر لو لسه أقل من 4. بعدها وجبة خفيفة لو الوجبة الجاية بعد أكتر من ساعة. الشوكولاتة والآيس كريم فيهم دهون بتبطّأ الامتصاص.",
+      "why_ar": "سكر 3.2 مليمول/لتر مع أعراض أدرينالية (رعشة وعرق) في مريض واعي ويقدر يبلع ده هبوط سكر خفيف لمتوسط. حسب Diabetes Canada بنطبق قاعدة 15-15: ياخد 15 جم كربوهيدرات سريعة (يفضل أقراص جلوكوز، أو 3/4 كوب عصير) ويعيد القياس بعد 15 دقيقة.",
       "wrong": {
-        "A": "هو واعي ويقدر يبلع، فالعلاج بالفم أول.",
-        "B": "الـ glucagon للي فاقد الوعي أو مش قادر يبلع.",
-        "D": "وجبة كبيرة بطيئة الامتصاص ومش بتعالج الهبوط بسرعة.",
-        "E": "الدهون في الشوكولاتة والآيس كريم بتأخر امتصاص السكر."
+        "A": "An alert patient who can swallow should be treated immediately on site with 15 g oral fast-acting carbs first.\nالمريض الواعي يتعالج فوراً بالسكر السريع بالفم مش بالانتظار للذهاب للطوارئ.",
+        "B": "Glucagon is for severe hypoglycemia with impaired consciousness or inability to swallow.\nالجلوكاجون للهبوط الشديد مع فقدان الوعي أو عدم القدرة على البلع.",
+        "D": "A large mixed meal absorbs too slowly to rapidly reverse acute hypoglycemia.\nالوجبة الكبيرة بتمتص ببطء ومش مناسبة للعلاج الفوري للهبوط.",
+        "E": "Chocolate and ice cream contain fat that slows carbohydrate absorption and delays recovery.\nالشوكولاتة والآيس كريم فيهم دهون بتبطئ امتصاص السكر وتأخر الإفاقة."
       },
-      "trap_ar": "ice cream \"سكر\"؛ الصح: glucose tablets مع قاعدة 15/15.",
+      "trap_ar": "فخ الامتحان: إنك تختار شوكولاتة أو آيس كريم (الدهون بتأخر الامتصاص جداً) أو حقنة جلوكاجون (دي لفاقد الوعي).",
       "source": "Diabetes Canada ch.14 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Glucose 3.2 mmol/L with adrenergic symptoms (shakiness, sweating) in an alert patient who can swallow is mild-to-moderate hypoglycemia. Under Diabetes Canada guidelines, apply the 15-15 rule: take 15 g of fast-acting carbohydrate (glucose tablets preferred, or 175 mL juice/regular pop) and recheck BG in 15 minutes.",
+      "rule_en": "(1) Mild-to-moderate hypoglycemia (BG below 4.0 mmol/L, alert): 15 g fast-acting carb (glucose tabs, 15 mL honey/sugar, 175 mL juice/regular soft drink, 6 Life Savers); recheck in 15 min; repeat if still below 4.0. (2) Once above 4.0 mmol/L, eat usual meal or a carb-plus-protein snack if next meal is more than 1 hour away. (3) Avoid chocolate/ice cream (fat slows glucose absorption!).",
+      "rule_ar": "(1) هبوط خفيف لمتوسط (سكر أقل من 4.0 والمريض واعي): 15 جم سكر سريع (أقراص جلوكوز، ملعقة كبيرة عسل أو سكر، 3/4 كوب عصير)، عيد القياس بعد 15 دقيقة، وكرر لو لسه تحت 4.0. (2) أول ما يطلع فوق 4.0 ياكل وجبته أو سناك خفيف لو الوجبة الجاية بعد أكتر من ساعة. (3) تجنب الشوكولاتة والآيس كريم لأن الدهون بتبطئ امتصاص السكر!",
+      "trap_en": "Exam trap: picking chocolate or ice cream (high fat delays absorption dangerously) or glucagon (reserved for severe hypoglycemia when unable to swallow)."
     },
     {
       "id": "RQ-END-183",
@@ -3443,17 +3587,21 @@
         "E": "Skip the breakfast dose"
       },
       "ans": "A",
-      "why_ar": "الـ regular insulin بيبلغ ذروته بعد 2–4 ساعات → جرعة وقت النوم من غير وجبة = nocturnal hypoglycemia. الحل: شيل/قلل جرعة الـ regular بالليل (البازال glargine يغطي الليل). السناك كحل دائم بيزود الوزن ومش بيعالج السبب. علاج النوبة نفسها: 15 g سكر سريع.",
+      "why_ar": "الإنسولين العادي (قصير المفعول) بيوصل ذروته بعد 2 إلى 4 ساعات. حقن 20 وحدة منه قبل النوم من غير وجبة بيسبب هبوط سكر متوقع بالليل حوالي الساعة 2 الفجر. عشان كده لازم نوقف أو نقلل جرعة الإنسولين العادي بتاعة النوم.",
       "wrong": {
-        "B": "زيادة الجلارجين هتزود الهبوط بالليل.",
-        "C": "إضافة سلفونيل يوريا هتزود خطر الهبوط.",
-        "D": "السناك الدائم بيداري المشكلة وبيزود الوزن من غير ما يعالج السبب.",
-        "E": "جرعة الفطار مش هي سبب الهبوط الساعة 2 بالليل."
+        "B": "Increasing glargine adds even more overnight insulin and worsens the 2 a.m. lows.\nزيادة glargine بتزود الهبوط بالليل أكتر.",
+        "C": "Adding a sulfonylurea worsens severe nocturnal hypoglycemia.\nإضافة سلفونيل يوريا هتسوّئ الهبوط الليلي.",
+        "D": "Routine candy nightly treats symptoms rather than removing the inappropriate bedtime regular insulin.\nأكل حلوى كل ليلة بيخبي خطأ الجرعة ومش حل صحيح.",
+        "E": "Skipping breakfast insulin does not fix the 2 a.m. hypoglycemia.\nتفويت جرعة الفطار ملوش علاقة بهبوط الساعة 2 الفجر."
       },
-      "trap_ar": "حل الهبوط بالأكل بدل تعديل الإنسولين.",
+      "trap_ar": "فخ الامتحان: إنك تختار أكل حلويات كل ليلة كحل دائم بدل ما توقف الجرعة الغلط اللي بتسبب الهبوط.",
       "source": "Diabetes Canada 2018/2025 insulin · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Regular (short-acting) insulin peaks in 2 to 4 hours. Injecting 20 units of regular insulin at bedtime without a meal causes predictable nocturnal hypoglycemia around 2 a.m. Therefore, stop or reduce the bedtime regular insulin dose.",
+      "rule_en": "(1) Short/rapid-acting insulin is meant to cover meals (or cautious correction), NOT scheduled routinely at bedtime without food. (2) Bedtime coverage should come from basal insulin (glargine/degludec/NPH), not regular insulin.",
+      "rule_ar": "(1) الإنسولين القصير أو السريع مخصص للوجبات مش روتينياً قبل النوم من غير أكل. (2) التغطية الليلية وظيفة الإنسولين القاعدي مش الإنسولين العادي.",
+      "trap_en": "Exam trap: picking eat candy every night as routine — fixing a dangerous prescribing error with nightly candy is inappropriate and hides the root problem."
     },
     {
       "id": "RQ-END-190",
@@ -3467,17 +3615,21 @@
         "E": "It has the lowest hypoglycemia risk of all insulins"
       },
       "ans": "C",
-      "why_ar": "الـ premixed النسبة فيه ثابتة، والـ regular والـ NPH ليهم peaks → لازم مواعيد أكل ثابتة وأحيانًا snacks. صعب تعدّل جزء واحد من غير التاني.",
+      "why_ar": "الإنسولين البشري المخلوط (زي 30/70) فيه نسبة ثابتة بين مكونين ليهم ذروة واضحة. عشان كده بيحتاج مواعيد أكل ثابتة وغالباً وجبات خفيفة (snacks) عشان نتجنب الهبوط.",
       "wrong": {
-        "A": "الـ peakless ده وصف basal analog زي glargine/degludec مش premixed.",
-        "B": "مفيش premixed أسبوعي؛ ده icodec (basal) مش premixed.",
-        "D": "النسبة الثابتة بتصعّب التعديل اليومي حسب الرياضة.",
-        "E": "بالعكس، الـ peaks بتاعة NPH وregular بتزود الهبوط مقارنة بالـ analogs."
+        "A": "Glargine and degludec provide flatter profiles; premixed NPH/regular has pronounced peaks.\nالـ 30/70 ليه ذروات واضحة ومش مسطح.",
+        "B": "Premixed insulin is injected daily (typically twice daily), never once weekly.\nالمخلوط بيتحقن يومياً مش أسبوعياً.",
+        "D": "Premixed insulin is difficult to adjust for variable exercise because the ratio is fixed.\nصعب تعديل المخلوط للرياضة لأن النسبة ثابتة.",
+        "E": "Premixed insulin carries higher hypoglycemia risk than flat basal analogues.\nالمخلوط خطر هبوطه أعلى من القاعدي الحديث."
       },
-      "trap_ar": "افتكار إن premixed \"أسهل\" فهو أأمن؛ هو أسهل في الحقن بس أقل مرونة.",
+      "trap_ar": "فخ الامتحان: إنك تختار مسطح بدون ذروة (ده glargine/degludec) أو أقل خطر هبوط (غلط).",
       "source": "Diabetes Canada 2018/2020 pharmacotherapy (insulin types) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Premixed human insulin (such as NPH/regular 30/70) locks both components in a fixed ratio with distinct peaks. Therefore, it requires consistent meal timing and often scheduled snacks to avoid hypoglycemia.",
+      "rule_en": "(1) Premixed human insulin (30/70): fixed ratio, clear NPH and regular peaks, least flexible, requires regular meal timing/carb amounts. (2) Contrast basal analogues (glargine/degludec): much flatter, lower nocturnal hypoglycemia.",
+      "rule_ar": "(1) الإنسولين المخلوط 30/70: نسبة ثابتة، ذروات واضحة، أقل مرونة، ومحتاج مواعيد وكميات أكل ثابتة. (2) قارن بالقاعدي الحديث (glargine وdegludec): مسطح أكتر وأقل هبوطاً بالليل.",
+      "trap_en": "Exam trap: picking flat peakless profile (describes glargine/degludec) or lowest hypoglycemia risk (false — premixed has higher risk than basal analogues)."
     },
     {
       "id": "RQ-END-191",
@@ -3491,17 +3643,21 @@
         "E": "About 24 units once daily (total daily NPH reduced by about 20%)"
       },
       "ans": "E",
-      "why_ar": "لما نحوّل من NPH مرتين يوميًا لـ glargine مرة يوميًا: المجموع 30 وحدة، ونقلّل حوالي 20% → 24 وحدة، لتقليل خطر الـ hypoglycemia (خصوصًا الليلي). بعد كده نعدّل حسب السكر الصايم.",
+      "why_ar": "لما نحوّل من NPH مرتين يومياً إلى glargine مرة يومياً، بنقلل المجموع اليومي حوالي 20 بالمئة لتقليل خطر هبوط السكر. هنا 15 وحدة مرتين = 30 وحدة في اليوم؛ لو قللنا 20 بالمئة تبقى حوالي 24 وحدة glargine مرة واحدة يومياً.",
       "wrong": {
-        "A": "نفس المجموع ممكن يعمل hypoglycemia؛ الـ monograph بيقول نقلّل ~20%.",
-        "B": "الزيادة عكس التوصية، وده مش الجواب الصحيح.",
-        "C": "Glargine basal طويل المفعول بيتاخد مرة يوميًا عادةً.",
-        "D": "15 = جرعة NPH واحدة بس، وده تقليل 50% كتير."
+        "A": "Same total (30 units) applies when converting from once-daily NPH, whereas twice-daily NPH calls for a 20 percent reduction.\nنفس المجموع (30 وحدة) لما نحوّل من NPH مرة واحدة مش مرتين.",
+        "B": "Increasing by 20 percent would cause significant hypoglycemia.\nالزيادة 20 بالمئة بتعمل خطر هبوط كبير.",
+        "C": "Glargine is typically dosed once daily, not split 7.5 units BID.\nدواء glargine بيتاخد مرة يومياً مش مقسم نصين.",
+        "D": "15 units cuts the total daily dose in half (50 percent), leading to marked hyperglycemia.\nجرعة 15 وحدة بتنقص المجموع للنص فبتعمل ارتفاع شديد."
       },
-      "trap_ar": "نقل نفس الجرعة الكلية من غير تقليل.",
+      "trap_ar": "فخ الامتحان: إنك تختار 30 وحدة (دي قاعدة التحويل من NPH مرة واحدة مش مرتين!) أو 15 وحدة (نقص 50 بالمئة بيعمل ارتفاع).",
       "source": "Lantus (insulin glargine) Canadian monograph · MG Comprehensive / Marian calculations (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When switching from TWICE-daily NPH to ONCE-daily insulin glargine, reduce the total daily NPH dose by approximately 20 percent to minimize hypoglycemia risk. Here, NPH 15 units BID equals 30 units/day; 30 minus 20 percent equals about 24 units of glargine once daily.",
+      "rule_en": "(1) Switch ONCE-daily NPH to glargine U-100: usually 1-to-1 (same units). (2) Switch TWICE-daily NPH to once-daily glargine U-100: reduce TOTAL daily NPH by 20 percent (here 30 times 0.8 = 24 units). (3) Titrate cautiously based on fasting glucose.",
+      "rule_ar": "(1) التحويل من NPH مرة واحدة يومياً إلى glargine: نفس الجرعة (1 إلى 1). (2) التحويل من NPH مرتين يومياً إلى glargine مرة يومياً: قلل المجموع اليومي 20 بالمئة (هنا 30 في 0.8 = 24 وحدة). (3) ارفع بالتدريج بعد كده حسب الصائم.",
+      "trap_en": "Exam trap: picking 30 units (the 1-to-1 rule for ONCE-daily NPH, NOT twice-daily!) or 15 units (cutting by 50 percent, causing hyperglycemia)."
     },
     {
       "id": "RQ-END-007",
@@ -7744,5 +7900,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 183
+  "goldEnrichedCount": 222
 }
