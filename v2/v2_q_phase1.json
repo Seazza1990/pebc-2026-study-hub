@@ -17,17 +17,21 @@
         "E": "Waist circumference (abdominal obesity)"
       },
       "ans": "E",
-      "why_ar": "بطل تدخين من 7 سنين. الوسط >102 cm عند الرجالة = target.",
+      "why_ar": "المريض بطّل تدخين من 7 سنين، فمبقاش عامل حالي يتعدل. محيط الوسط عنده 105 cm (الحد الأعلى للرجال ≤ 102 cm)، وده سمنة بطنية قابلة للتعديل.",
       "wrong": {
-        "A": "السن مش قابل للتعديل.",
-        "B": "مش risk factor مهم.",
-        "C": "بطّل من 7 سنين، فده مش عامل خطر حالي يتعدل.",
-        "D": "مش قابل للتعديل."
+        "A": "Age is a non-modifiable cardiovascular risk factor.\nالسن مش قابل للتعديل.",
+        "B": "Two coffees/day is not a major modifiable CVD risk factor.\nكوبين قهوة يوميًا مش عامل خطر قلبي مهم.",
+        "C": "He quit smoking 7 years ago, so it is no longer an active target.\nبطّل تدخين من 7 سنين، فمش هدف تعديل حالي.",
+        "D": "Premature CVD family history increases risk but cannot be modified.\nالتاريخ العائلي بيزوّد الخطر لكنه مش قابل للتعديل."
       },
-      "trap_ar": "smoking.",
+      "trap_ar": "الطالب بيشوف كلمة smoker فيختار C فورًا وينسى إنه بطّل من 7 سنين. اقرا الزمن كويس!",
       "source": "CCS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "He already quit smoking 7 years ago, so smoking is no longer a current modifiable target. A male waist circumference > 102 cm (his is 105 cm) indicates abdominal obesity and IS an active modifiable cardiovascular risk factor.",
+      "rule_en": "Abdominal obesity cutoffs (Caucasian/standard Canadian reference): waist > 102 cm in men, > 88 cm in women. Always target CURRENT modifiable risk factors.",
+      "rule_ar": "حدود محيط الوسط: > 102 cm في الرجال و> 88 cm في السيدات (ممكن تقل في بعض الأعراق). دايمًا ركّز على عوامل الخطر الحالية القابلة للتعديل.",
+      "trap_en": "Candidates skim 'smoker' and pick C without noticing 'quit 7 years ago'. Read the time frame carefully before picking a risk factor."
     },
     {
       "id": "RQ-CVS-020",
@@ -41,17 +45,21 @@
         "E": "Hydrochlorothiazide only option"
       },
       "ans": "A",
-      "why_ar": "Hypertension Canada: ACEi + DHP-CCB مفضل على ACEi + thiazide في DM.",
+      "why_ar": "في مريض السكري اللي على ACEi ومحتاج دواء إضافي، إضافة amlodipine (DHP-CCB) متفوقة على إضافة HCTZ في دراسة ACCOMPLISH لتقليل أحداث القلب.",
       "wrong": {
-        "B": "مش أول خيارات الإضافة؛ rebound hypertension وآثار مركزية.",
-        "C": "مش أول اختيار ومفيش دلالة.",
-        "D": "ACEi + ARB ممنوع (فشل كلوي وبوتاسيوم عالي).",
-        "E": "ممكن، بس ACCOMPLISH أثبت إن ACEi+amlodipine أحسن."
+        "B": "Clonidine is reserved for resistant HTN due to sedation and rebound hypertension.\nclonidine مش خط أول أو ثاني؛ بيعمل دوخة وrebound hypertension.",
+        "C": "Beta-blockers are not first-line add-ons for uncomplicated DM hypertension without compelling cardiac indication.\nمش إضافة أولى بدون دلالة قلبية محددة.",
+        "D": "Dual ACEi + ARB blockade is contraindicated/not recommended (AKI, hyperkalemia, syncope).\nممنوع جمع ACEi مع ARB لخطر الفشل الكلوي وارتفاع البوتاسيوم.",
+        "E": "A thiazide-like diuretic is acceptable, but calling HCTZ the 'only option' is wrong — amlodipine outperformed HCTZ in ACCOMPLISH.\nممكن إضافة مدر ثيازيد-لايك، لكن جملة 'الخيار الوحيد' غلط وأملوديبين تفوق على HCTZ في ACCOMPLISH."
       },
-      "trap_ar": "ACEi + ARB.",
+      "trap_ar": "اختيار إضافة ARB بحجة حماية الكلى؛ الجمع بين ACEi وARB بيزوّد البوتاسيوم والفشل الكلوي من غير فايدة.",
       "source": "Hypertension Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In patients with diabetes and hypertension needing add-on therapy to an ACEi, adding a long-acting DHP-CCB (amlodipine) is supported over ACEi + HCTZ by the ACCOMPLISH trial (lower CV events/mortality).",
+      "rule_en": "Dual therapy add-ons to ACEi/ARB: DHP-CCB or thiazide-like diuretic (ACCOMPLISH favoured ACEi + amlodipine over ACEi + HCTZ in high-risk/DM patients). NEVER combine ACEi + ARB.",
+      "rule_ar": "الإضافة الصح مع ACEi أو ARB هي DHP-CCB أو thiazide-like (دراسة ACCOMPLISH فضّلت ACEi مع amlodipine في السكري/الخطر العالي). وممنوع جمع ACEi مع ARB.",
+      "trap_en": "Picking 'Add an ARB' hoping for extra renal protection — dual RAAS blockade increases hyperkalemia, AKI, and hypotension with zero added benefit."
     },
     {
       "id": "RQ-CVS-041",
@@ -92,17 +100,21 @@
         "E": "Candesartan"
       },
       "ans": "E",
-      "why_ar": "candesartan (CHARM) وvalsartan.",
+      "why_ar": "من بين كل الـ ARBs الموجودة في الاختيارات، candesartan هو الوحيد اللي ليه دليل قوي في فشل القلب HFrEF (تجربة CHARM، بجانب valsartan وlosartan).",
       "wrong": {
-        "A": "مفيش دليل في HF.",
-        "B": "مفيش دليل في HF.",
-        "C": "مفيش دليل في HFrEF.",
-        "D": "مفيش دليل في HFrEF."
+        "A": "Eprosartan lacks HFrEF mortality/morbidity trial evidence.\neprosartan مالوش دليل في HFrEF.",
+        "B": "Olmesartan lacks HFrEF outcome evidence (and carries rare sprue-like enteropathy risk).\nolmesartan مالوش دليل في HFrEF.",
+        "C": "Irbesartan is proven in diabetic nephropathy/HTN, not HFrEF.\nirbesartan دليله في الكلى السكرية والضغط مش HFrEF.",
+        "D": "Telmisartan is proven for CV risk reduction/HTN, not primary HFrEF evidence.\ntelmisartan دليله في تقليل خطر القلب والضغط مش HFrEF."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "افتراض إن كل الـ ARBs زي بعض في فشل القلب؛ في HFrEF لازم تختار دواء له دليل تجريبي محدد زي candesartan.",
       "source": "CCS HF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among the listed ARBs, ONLY candesartan has strong mortality/morbidity outcome evidence in HFrEF (CHARM trials; along with valsartan and losartan outside this list).",
+      "rule_en": "Evidence-based ARBs for HFrEF (CCS): candesartan, valsartan, losartan (only when ACEi/ARNI cannot be tolerated).",
+      "rule_ar": "الـ ARBs المعتمدة بدليل في HFrEF (CCS): هي candesartan وvalsartan وlosartan فقط عند عدم تحمل ACEi أو ARNI.",
+      "trap_en": "Assuming all ARBs are interchangeable in heart failure (class-effect assumption). Only specific studied agents should replace valsartan in HFrEF."
     },
     {
       "id": "RQ-CVS-048",
@@ -143,17 +155,21 @@
         "E": "Beta-blocker"
       },
       "ans": "C",
-      "why_ar": "ACEi لوحده أقل فعالية مع angioedema أكتر.",
+      "why_ar": "لو هنبدأ بدواء واحد لمريض بشرته سوداء بدون دلالة ملزمة (لا سكري ولا كلى ولا فشل قلب)، نفضّل thiazide-like أو DHP-CCB طويل المفعول عن ACEi لوحده.",
       "wrong": {
-        "A": "مش أول خط.",
-        "B": "استجابة أقل لوحده عند المرضى السود.",
-        "D": "مش أول خيارات الإضافة؛ rebound hypertension وآثار مركزية.",
-        "E": "مش أول خط بدون دلالة."
+        "A": "Alpha-blockers are not first-line HTN drugs (higher HF risk in ALLHAT).\nحاصرات ألفا مش خط أول للضغط (زادت فشل القلب في ALLHAT).",
+        "B": "ACEi monotherapy gives less BP lowering and carries ~3× higher angioedema risk in Black patients.\nاستجابة أقل كدواء منفرد مع خطر angioedema أعلى.",
+        "D": "Clonidine is a central alpha-agonist reserved for resistant HTN due to rebound risk.\nclonidine للضغط المقاوم فقط بسبب النعاس وrebound hypertension.",
+        "E": "Beta-blockers are not first-line for uncomplicated hypertension without cardiac indication.\nبيتا بلوكر مش خط أول بدون دلالة قلبية."
       },
-      "trap_ar": "ACEi.",
+      "trap_ar": "اختيار ACEi تلقائيًا كخط أول، ونسيان إن السؤال محدد 'monotherapy بدون دلالات ملزمة' في مريض أسود.",
       "source": "Hypertension Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "HC 2025 favours initial dual SPC for most adults; if monotherapy is used in Black adults without compelling indications, prefer DHP-CCB or thiazide-like.",
+      "why_en": "When selecting initial monotherapy in Black adults WITHOUT compelling indications (no CKD/albuminuria, DM, or HF), a thiazide/thiazide-like diuretic or long-acting DHP-CCB is preferred over ACEi/ARB monotherapy.",
+      "rule_en": "Lower-renin physiology yields weaker BP response to ACEi/ARB monotherapy and higher ACEi-induced angioedema risk in Black patients. Note: Hypertension Canada 2025 now favours low-dose dual SPC for most adults.",
+      "rule_ar": "استجابة ACEi لوحده أقل مع خطر angioedema أعلى. ملحوظة 2025: Hypertension Canada بقت تفضّل بداية بقرص مزدوج SPC لمعظم البالغين.",
+      "trap_en": "Automatically choosing ACEi because it is commonly taught as 'default first-line'. Always scan for race/comorbidity qualifiers when monotherapy is asked."
     },
     {
       "id": "RQ-CVS-052",
@@ -167,17 +183,21 @@
         "E": "Atorvastatin"
       },
       "ans": "E",
-      "why_ar": "SADMANS: وقف ACEi/metformin/SU/NSAID. statin عادي.",
+      "why_ar": "في الفشل الكلوي الحاد (AKI) أو الجفاف، أدوية الكوليسترول زي atorvastatin مبتأثرش على الكلى وممكن تستمر بأمان.",
       "wrong": {
-        "A": "بيقلل ضغط الترشيح الكلوي؛ يتوقف مؤقتًا.",
-        "B": "lactic acidosis.",
-        "C": "بيتراكم فيعمل هبوط سكر.",
-        "D": "سام للكلى."
+        "A": "Ramipril (ACEi) dilates the efferent arteriole and worsens AKI/hyperkalemia — hold temporarily.\nramipril بيقلل ضغط الترشيح الكلوي ويزوّد AKI والبوتاسيوم، فيتوقف مؤقتًا.",
+        "B": "Metformin accumulates in AKI and raises lactic acidosis risk — hold (eGFR < 30 stop).\nmetformin بيتراكم في AKI ويزوّد خطر lactic acidosis.",
+        "C": "Glyburide has active renally cleared metabolites causing severe prolonged hypoglycemia in AKI.\nglyburide بيتراكم في الكلى ويعمل هبوط سكر شديد وطويل.",
+        "D": "Ibuprofen (NSAID) constricts the afferent arteriole and directly worsens AKI.\nibuprofen بيقبض الشريان الوارد للكلى ويزوّد الفشل الكلوي الحاد."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "إيقاف كل الأدوية المزمنة وقت AKI احتياطًا؛ الـ statin مش ضمن قائمة SADMANS.",
       "source": "Sick-day rules",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "During acute kidney injury (AKI) or dehydrating illness, statins like atorvastatin do NOT impair renal hemodynamics or accumulate dangerously and may be continued safely.",
+      "rule_en": "SADMANS sick-day hold rule (volume depletion/AKI): Sulfonylureas, ACEi, Diuretics, Metformin, ARBs, NSAIDs, SGLT2 inhibitors (euglycemic DKA risk).",
+      "rule_ar": "قاعدة SADMANS للتوقف المؤقت في الجفاف/AKI: السلفونيل يوريا، ACEi، مدرات البول، metformin، ARB، مضادات الالتهاب NSAIDs، ومثبطات SGLT2.",
+      "trap_en": "Stopping all chronic meds during AKI out of caution — statins do NOT belong on the SADMANS hold list."
     },
     {
       "id": "RQ-CVS-063",
@@ -191,17 +211,21 @@
         "E": "ARB"
       },
       "ans": "C",
-      "why_ar": "ACEi + ARB ممنوع.",
+      "why_ar": "لو مريض سكري على ACEi وعنده حساسية من amlodipine، البديل الصح للإضافة هو مدر بول thiazide-like زي indapamide أو chlorthalidone.",
       "wrong": {
-        "A": "مش مفضل كإضافة بدون دلالة.",
-        "B": "مش أول خيارات الإضافة؛ rebound hypertension وآثار مركزية.",
-        "D": "alpha-blocker مش من الخيارات الأولى (ALLHAT).",
-        "E": "ACEi + ARB ممنوع."
+        "A": "Atenolol is not preferred as an add-on without angina, HF, or post-MI indication.\natenolol مش إضافة أولى بدون دلالة قلبية.",
+        "B": "Clonidine is reserved for resistant HTN due to CNS side effects and rebound hypertension.\nclonidine للضغط المقاوم فقط لخطر النعاس وrebound.",
+        "D": "Doxazosin is not first/second-line due to orthostatic hypotension and higher HF risk (ALLHAT).\ndoxazosin مش خط أول أو ثاني وزوّد فشل القلب في ALLHAT.",
+        "E": "Combining ACEi + ARB increases AKI, hyperkalemia, and hypotension without CV benefit.\nجمع ACEi مع ARB ممنوع لأنه بيزوّد AKI والبوتاسيوم بدون فايدة."
       },
-      "trap_ar": "ARB.",
+      "trap_ar": "اختيار ARB عشان السكري؛ الجمع بين ACEi وARB مضر وممنوع.",
       "source": "Hypertension Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When a diabetic patient on an ACEi cannot take amlodipine, the appropriate evidence-based add-on is a thiazide-like diuretic (indapamide or chlorthalidone).",
+      "rule_en": "Core antihypertensive combinations: ACEi (or ARB) combined with either a DHP-CCB or a thiazide-like diuretic. NEVER pair ACEi + ARB.",
+      "rule_ar": "التركيبات الأساسية: ACEi (أو ARB) مع DHP-CCB أو thiazide-like diuretic. ممنوع جمع ACEi مع ARB.",
+      "trap_en": "Choosing ARB to stay 'renal-protective' in diabetes. Dual RAAS blockade causes harm (ONTARGET/VA NEPHRON-D)."
     },
     {
       "id": "RQ-CVS-064",
@@ -215,17 +239,21 @@
         "E": "Refuse"
       },
       "ans": "A",
-      "why_ar": "continuity مع معالجة المشكلة.",
+      "why_ar": "المريض ماشي على العلاج من سنين وضغطه مظبوط؛ الأنسب صرف كمية قصيرة (bridge) لمنع انقطاع العلاج مع التواصل مع الطبيب المناوب لتعديل التداخل.",
       "wrong": {
-        "B": "وقف الاتنين = ارتفاع الضغط؛ الصح bridge مع كلّم الطبيب.",
-        "C": "أكتر من اللازم؛ bridge قصير والتواصل.",
-        "D": "مش قرارك لوحدك.",
-        "E": "رفض الصرف يقطع العلاج فجأة."
+        "B": "Stopping both drugs risks acute rebound hypertension and cardiovascular decompensation.\nإيقاف الاتنين فجأة يعرّض المريض لارتفاع ضغط حاد.",
+        "C": "A 1-year refill perpetuates an inappropriate ACEi + ARB regimen without review.\nصرف سنة كاملة بيستمر على خطأ علاجي بدون مراجعة.",
+        "D": "Unilaterally stopping a chronic prescriber-ordered drug without communication bypasses collaborative care.\nممنوع توقف الدواء لوحدك من غير الرجوع للطبيب المناوب.",
+        "E": "Refusing any supply risks treatment interruption and patient harm.\nرفض الصرف بالكامل يقطع العلاج ويعرّض المريض للخطر."
       },
-      "trap_ar": "الرفض.",
+      "trap_ar": "الرفض التام يرفع الضغط فجأة، والتوقيف المنفرد من غير إبلاغ الطبيب يتجاوز الصلاحيات.",
       "source": "Continuity of care",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "He has taken this controlled regimen for years; abruptly stopping causes rebound hypertension. Provide a short bridge supply to maintain continuity while proactively contacting the covering prescriber to resolve the inappropriate dual RAAS blockade.",
+      "rule_en": "Continuity of care + collaboration: avoid abrupt withdrawal of chronic BP therapy while actively addressing the drug-therapy problem with the prescriber.",
+      "rule_ar": "موازنة استمرارية العلاج مع حل المشكلة: متقطعش دواء ضغط مزمن فجأة، وفي نفس الوقت بلّغ الطبيب بالـ ACEi مع ARB لتعديله.",
+      "trap_en": "Either refusing flatly (harming the patient acutely) or unilaterally stopping a chronic Rx drug without prescriber communication."
     },
     {
       "id": "RQ-CVS-067",
@@ -239,17 +267,21 @@
         "E": "Talking during measurement"
       },
       "ans": "E",
-      "why_ar": "الكلام بيرفع. الكافيين خلال 30 دقيقة بس.",
+      "why_ar": "الكلام أثناء قياس الضغط بيرفع القراءة بحوالي 10 mmHg، وده التفسير الأقوى لارتفاع قراءة العيادة عن البيت.",
       "wrong": {
-        "A": "ده الوضع الصح.",
-        "B": "مالوش علاقة بقياس الدراع.",
-        "C": "ده تكنيك صح (أول زيارة)، مش سبب قراءة عالية.",
-        "D": "تأثيره خفيف؛ الكلام أثناء القياس بيرفع أكتر."
+        "A": "Arm supported at heart level is the CORRECT technique (below heart reads falsely high).\nالذراع في مستوى القلب هو الوضع الصحيح.",
+        "B": "Calf size has no effect on brachial artery blood pressure measurement.\nحجم الساق مالوش علاقة بقياس ضغط الذراع.",
+        "C": "Measuring both arms on an initial visit is recommended guideline practice.\nقياس الذراعين في أول زيارة تكنيك صح.",
+        "D": "Caffeine is avoided for 30 minutes prior; 1 hour before has far less acute impact than active talking.\nتجنّب الكافيين قبل القياس بـ 30 دقيقة فقط؛ الكلام أثناء القياس أقوى أثرًا."
       },
-      "trap_ar": "caffeine.",
+      "trap_ar": "اختيار الكافيين؛ السؤال كاتب قبل القياس بساعة، وده برّه نافذة الـ 30 دقيقة.",
       "source": "Hypertension Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Talking during BP measurement acutely raises systolic/diastolic readings by ~10 mmHg and explains a falsely elevated office reading compared with normal home BP.",
+      "rule_en": "Proper BP measurement technique: seated quietly 5 min, NO talking, feet flat, back supported, arm at heart level, correct cuff size, empty bladder, no caffeine/smoking/exercise for 30 min prior.",
+      "rule_ar": "القياس الصحيح: راحة 5 دقايق بدون كلام، القدمين على الأرض، الظهر مسنود، الذراع مستوى القلب، cuff مناسب، مثانة فاضية، بدون كافيين أو تدخين قبل 30 دقيقة.",
+      "trap_en": "Picking caffeine — the stem specifically says '1 hour before', outside the standard 30-minute avoidance window."
     },
     {
       "id": "RQ-CVS-068",
@@ -263,17 +295,21 @@
         "E": "Laxative"
       },
       "ans": "D",
-      "why_ar": "deprescribing الوقائي.",
+      "why_ar": "في الرعاية التلطيفية (الهدف راحة المريض وجودة الحياة)، نوقف الأدوية الوقائية اللي فايدتها بعيدة زي ASA منخفض الجرعة.",
       "wrong": {
-        "A": "للأعراض فيكمل.",
-        "B": "بيحسن الأعراض (غثيان) فيكمل.",
-        "C": "للألم فيكمل.",
-        "E": "للأعراض فيكمل."
+        "A": "Clonazepam treats distressing anxiety symptoms and should be continued.\nclonazepam بيسيطر على القلق فيستمر.",
+        "B": "Ondansetron relieves nausea and directly supports quality of life.\nondansetron بيخفف الغثيان فيستمر.",
+        "C": "Acetaminophen/codeine manages pain and must continue for comfort.\nمهم لتسكين الألم فيستمر.",
+        "E": "Laxatives prevent opioid-induced constipation and remain essential for comfort.\nالملين مهم لمنع إمساك المسكنات فيستمر."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "إيقاف المهدئات أو المسكنات بحجة الأعراض الجانبية، مع إن الهدف هنا راحة المريض فقط.",
       "source": "Deprescribing",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In palliative care focused solely on comfort/quality of life, stop preventive medications with long time-to-benefit and bleeding risk such as low-dose ASA.",
+      "rule_en": "Palliative deprescribing principle: discontinue preventive therapies (e.g., primary-prevention ASA, statins) while maintaining all symptom-relief agents (pain, nausea, anxiety, constipation).",
+      "rule_ar": "في التلطيف: اوقف الأدوية الوقائية طويلة المدى، وكمّل كل أدوية الأعراض (الألم، الغثيان، القلق، الإمساك).",
+      "trap_en": "Stopping sedating/controlled drugs like clonazepam or codeine out of habit, forgetting that symptom control IS the primary goal in palliative care."
     },
     {
       "id": "RQ-CVS-078",
@@ -287,17 +323,21 @@
         "E": "Talking"
       },
       "ans": "B",
-      "why_ar": "cuff كبير → أقل.",
+      "why_ar": "الكم (cuff) الكبير زيادة عن حجم الذراع بيطلّع قراءة ضغط أقل من الحقيقي (falsely low).",
       "wrong": {
-        "A": "الكم الصغير بيعلّي القراءة.",
-        "C": "الدراع تحت القلب بيعلّي القراءة.",
-        "D": "المثانة المليانة بتعلّي القراءة.",
-        "E": "الكلام بيعلّي القراءة."
+        "A": "A cuff that is too small yields a FALSELY HIGH reading.\nالكم الصغير بيعلّي القراءة.",
+        "C": "Arm held below heart level raises hydrostatic pressure — FALSELY HIGH reading.\nالذراع تحت مستوى القلب بيعلّي القراءة.",
+        "D": "A full bladder activates sympathetic tone — FALSELY HIGH reading.\nالمثانة الممتلئة بتعلّي القراءة.",
+        "E": "Talking during measurement yields a FALSELY HIGH reading.\nالكلام أثناء القياس بيعلّي القراءة."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "الخلط بين الكم الصغير والكبير؛ كل الأخطاء الشائعة التانية بترفع الضغط.",
       "source": "BP measurement",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A cuff that is too large for the patient's arm underestimates arterial occlusion pressure, producing a FALSELY LOW BP reading.",
+      "rule_en": "Cuff-size rule: too SMALL = falsely HIGH; too LARGE = falsely LOW. Bladder length ~80% and width ~40% of arm circumference.",
+      "rule_ar": "احفظها: كم صغير = قراءة عالية غلط | كم كبير = قراءة واطية غلط.",
+      "trap_en": "Mixing up direction of cuff-size error vs other measurement errors (which almost all push BP UP)."
     },
     {
       "id": "RQ-CVS-084",
@@ -311,17 +351,21 @@
         "E": "Accurate if taken on the left arm"
       },
       "ans": "A",
-      "why_ar": "cuff صغير = قراءة عالية غلط؛ cuff كبير = واطية غلط. كمان كافيين/تدخين/كلام خلال 30 دقيقة بيعلّوا القراءة.",
+      "why_ar": "الكم الصغير بيحتاج ضغط نفخ أعلى عشان يضغط على الشريان، فبيطلّع قراءة عالية غلط (falsely high).",
       "wrong": {
-        "B": "ده لو الـ cuff كبير.",
-        "C": "التكرار مش بيصلح الغلط.",
-        "D": "الاتنين بيتأثروا.",
-        "E": "الذراع مش الحل."
+        "B": "Falsely low occurs when the cuff is too LARGE.\nالقراءة الواطية الغلط بتحصل مع الكم الكبير.",
+        "C": "Systematic cuff-size error persists no matter how many times it is repeated.\nالتكرار بنفس الكم الغلط بيدي نفس الغلط.",
+        "D": "Both systolic and diastolic pressures are overestimated.\nالقراءتين الانقباضي والانبساطي بيعليوا.",
+        "E": "Using the left arm does not correct an undersized cuff.\nتغيير الذراع مش بيحل مشكلة مقاس الكم."
       },
-      "trap_ar": "الخلط بين صغير وكبير.",
+      "trap_ar": "الخلط بين صغير وكبير أو افتكار إن إعادة القياس بتصلح الغلط.",
       "source": "Hypertension Canada BP measurement",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A cuff that is too small requires higher inflation pressure to compress the artery, causing a FALSELY HIGH systolic and diastolic reading.",
+      "rule_en": "Small cuff = HIGH reading (both SBP & DBP); large cuff = LOW reading. Repeating with the same wrong cuff never fixes the error.",
+      "rule_ar": "كم صغير = قراءة عالية للانقباضي والانبساطي، والتكرار بنفس الكم غلط مش هيصلحها.",
+      "trap_en": "Confusing small vs large cuff or assuming repeating the reading averages out systematic error."
     },
     {
       "id": "RQ-CVS-098",
@@ -362,17 +406,21 @@
         "E": "Measures 24-hour BP"
       },
       "ans": "C",
-      "why_ar": "AOBP بيقيس والمريض لوحده → white coat أقل.",
+      "why_ar": "جهاز AOBP بياخد عدة قراءات والمريض قاعد لوحده في هدوء، فبيقلل تأثير المعطف الأبيض (white-coat effect).",
       "wrong": {
-        "A": "مش بديل.",
-        "B": "مش الميزة.",
-        "D": "ده ABPM أو القياس المنزلي.",
-        "E": "ده ABPM."
+        "A": "AOBP supplements rather than replaces out-of-office home/ABPM monitoring.\nمش بديل كامل للقياس المنزلي أو ABPM.",
+        "B": "AOBP devices cost more than manual sphygmomanometers; cost is not the main benefit.\nالسعر مش الميزة الأساسية.",
+        "D": "Masked hypertension (normal office, high out-of-office) requires ABPM or HBPM.\nده دور ABPM أو القياس المنزلي مش AOBP.",
+        "E": "Continuous 24-hour daytime/nocturnal BP is measured by ABPM, not AOBP.\nقياس 24 ساعة ده ABPM مش AOBP."
       },
-      "trap_ar": "masked.",
+      "trap_ar": "الخلط بين white-coat وmasked hypertension.",
       "source": "Hypertension Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Automated office BP (AOBP) takes multiple readings with the patient seated alone and quiet, minimizing the white-coat alerting response.",
+      "rule_en": "AOBP reduces white-coat hypertension in clinic; ABPM (24-h) or HBPM (home) are still needed to confirm out-of-office BP and detect masked hypertension.",
+      "rule_ar": "AOBP بيقلل الـ white coat في العيادة، أما كشف الـ masked hypertension أو قياس 24 ساعة فيحتاج ABPM أو قياس منزلي HBPM.",
+      "trap_en": "Confusing white-coat (high in office, normal out) with masked hypertension (normal in office, high out)."
     },
     {
       "id": "RQ-CVS-110",
@@ -386,17 +434,21 @@
         "E": "Switch to ACEi without consulting"
       },
       "ans": "B",
-      "why_ar": "مايوقفش فجأة (ضغط)؛ استبدال.",
+      "why_ar": "خطر إيقاف valsartan فجأة (ارتفاع ضغط أو سكتة) أكبر بكتير من خطر الشوائب على المدى القصير؛ المريض يكمل لحد ما ياخد منتج بديل غير مسحوب.",
       "wrong": {
-        "A": "مالوش أي منطق.",
-        "C": "لازم بديل مش يكمل الدفعة المسحوبة.",
-        "D": "الخطر من التوقف (ارتفاع الضغط) أكبر من الشوائب على المدى القصير.",
-        "E": "لازم prescriber."
+        "A": "Doubling the dose increases both hypotension and nitrosamine exposure.\nمضاعفة الجرعة تزوّد الهبوط والتعرض للشوائب.",
+        "C": "Ignoring a Health Canada recall leaves the patient on an affected lot indefinitely.\nتجاهل السحب غلط ولازم توفير بديل.",
+        "D": "Abrupt cessation causes rebound/uncontrolled BP, which poses much higher immediate danger.\nالتوقف الفوري خطر جدًا على الضغط والقلب.",
+        "E": "Therapeutic class switching (ARB to ACEi) requires prescriber authorization (or provincial adaptation authority).\nالتحويل لـ ACEi يحتاج طبيب أو صلاحية تعديل موثقة."
       },
-      "trap_ar": "وقف فورًا.",
+      "trap_ar": "اختيار التوقف فورًا بمجرد قراءة كلمة recalled؛ قارن دايمًا بين خطر الانقطاع الحاد والخطر طويل المدى.",
       "source": "Health Canada recall advice",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Short-term risk from stopping valsartan abruptly (uncontrolled BP, stroke, HF decompensation) far exceeds the tiny chronic cancer risk from trace nitrosamines; continue taking it until replaced with an unaffected product.",
+      "rule_en": "Health Canada nitrosamine recall rule (valsartan, ranitidine-type Rx): NEVER stop essential chronic meds abruptly — arrange an unaffected DIN/brand or prescriber-authorized therapeutic alternative.",
+      "rule_ar": "قاعدة Health Canada مع سحب الشوائب: ممنوع توقف دواء الضغط المزمن فجأة — وفّر بديل غير متأثر أو تواصل مع الطبيب.",
+      "trap_en": "Reflexively picking 'stop immediately' because of the word 'recalled'. Always weigh acute withdrawal risk vs chronic impurity risk."
     },
     {
       "id": "RQ-CVS-124",
@@ -410,17 +462,21 @@
         "E": "Another ACE inhibitor"
       },
       "ans": "B",
-      "why_ar": "cough من bradykinin → ARB.",
+      "why_ar": "كحة ACEi الجافة سببها تراكم bradykinin (أثر للفئة كلها). الحل الأمثل هو التحويل لـ ARB.",
       "wrong": {
-        "A": "بيغطي العرض بدل ما يشيل السبب.",
-        "C": "بيغطي العرض.",
-        "D": "محتاج علاج الضغط.",
-        "E": "الكحة أثر الفئة كلها (bradykinin)."
+        "A": "Codeine masks symptoms unnecessarily and does not stop bradykinin buildup.\ncodeine بيغطي العرض ومش بيشيل السبب.",
+        "C": "Dextromethorphan is ineffective against bradykinin-mediated ACEi cough.\ndextromethorphan غير فعال مع كحة ACEi.",
+        "D": "Stopping all antihypertensives leaves BP uncontrolled unnecessarily.\nإيقاف كل أدوية الضغط بيترك الضغط عالي.",
+        "E": "Cough is a class effect of all ACE inhibitors; another ACEi recurs.\nالكحة أثر مشترك لكل الـ ACE inhibitors."
       },
-      "trap_ar": "ACEi تاني.",
+      "trap_ar": "اختيار ACEi تاني أو علاج الكحة بأدوية مهدئة بدل تغيير الفئة.",
       "source": "Hypertension Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "ACEi-induced dry cough is mediated by bradykinin accumulation (class effect). Switching to an ARB preserves RAAS blockade without inhibiting bradykinin breakdown.",
+      "rule_en": "ACEi dry cough = bradykinin class effect → switch to an ARB. Note: switching to another ACEi will NOT stop the cough; antitussives fail.",
+      "rule_ar": "كحة ACEi = bradykinin → بدّل لـ ARB (تغيير لـ ACEi تاني أو أخذ دواء كحة مش بيحلها).",
+      "trap_en": "Picking another ACEi or masking the symptom with dextromethorphan/codeine instead of fixing the drug class."
     },
     {
       "id": "RQ-CVS-128",
@@ -434,17 +490,21 @@
         "E": "Asthma – add ICS"
       },
       "ans": "A",
-      "why_ar": "ACEi.",
+      "why_ar": "كحة جافة مستمرة ومتحسنتش بمضاد حيوي مع lisinopril = كحة ACEi الكلاسيكية؛ بدّل لـ ARB (بتختفي غالبًا خلال 1–4 أسابيع).",
       "wrong": {
-        "B": "ما اتحسنش بالمضاد؛ السبب ACEi.",
-        "C": "مش التفسير الأقرب.",
-        "D": "مش التفسير الأقرب.",
-        "E": "مش التفسير الأقرب."
+        "B": "Lack of response to antibiotics argues strongly against bacterial bronchitis.\nعدم التحسن بالمضاد ينفي غالبًا العدوى البكتيرية.",
+        "C": "GERD is less likely than a classic lisinopril adverse effect without heartburn symptoms.\nأقل احتمالًا من lisinopril بدون أعراض ارتجاع.",
+        "D": "Postnasal drip would typically include nasal/throat clearing clues; lisinopril is the obvious culprit.\nأقل وضوحًا من الكحة الدوائية لـ lisinopril.",
+        "E": "Starting ICS without asthma features treats a prescribing cascade rather than the cause.\nإضافة بخاخة ربو بدون دلالة غلط."
       },
-      "trap_ar": "antibiotic تاني.",
+      "trap_ar": "التعامل مع عرض جانبي دوائي كعدوى بكتيرية مستمرة.",
       "source": "Hypertension Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Persistent dry cough unresponsive to antibiotics in a patient taking lisinopril is classic ACEi-induced cough — switch to an ARB (usually resolves in 1–4 weeks, up to 3 months).",
+      "rule_en": "Prescribing cascade trap: always review the medication profile for ACEi before adding antibiotics/ICS/PPI for persistent dry cough.",
+      "rule_ar": "دايمًا راجع الأدوية الأول قبل ما تعالج الكحة الجافة بمضادات حيوية أو أدوية حساسية.",
+      "trap_en": "Treating a drug adverse effect as a refractory infection instead of stopping the offending ACEi."
     },
     {
       "id": "RQ-CVS-131",
@@ -458,17 +518,21 @@
         "E": "Ejection click"
       },
       "ans": "C",
-      "why_ar": "S3.",
+      "why_ar": "صوت S3 gallop علامة امتلاء البطين المرهق بالسوائل، ويدل على فشل قلب ونبئ بسوء الحالة (poor prognosis).",
       "wrong": {
-        "A": "صوت طبيعي.",
-        "B": "علامة mitral stenosis.",
-        "D": "صوت طبيعي.",
-        "E": "علامة صمام."
+        "A": "S1 (mitral/tricuspid closure) is a normal heart sound.\nصوت طبيعي لغلق الصمامات.",
+        "B": "Opening snap indicates mitral stenosis, not systolic HF prognosis.\nعلامة ضيق الصمام الميترالي.",
+        "D": "S2 (aortic/pulmonic closure) is a normal heart sound.\nصوت طبيعي لغلق الصمامين الأورطي والرئوي.",
+        "E": "Ejection click suggests valvular stenosis (e.g., aortic/pulmonic), not HF gallop.\nعلامة خلل صمامي مش صوت فشل قلب."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الخلط بين أصوات الصمامات وS3 gallop.",
       "source": "CCS HF",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "An S3 ventricular gallop (rapid filling into a stiff/volume-overloaded LV) is a classic sign of decompensated systolic heart failure and poor prognosis in adults > 40 years.",
+      "rule_en": "Heart sound quick ID: S1/S2 = normal; S3 = volume overload / HF poor prognosis; S4 = stiff ventricle (HTN/LVH); opening snap = mitral stenosis.",
+      "rule_ar": "تمييز أصوات القلب: S1 وS2 طبيعيان | S3 فشل قلب واحتقان | S4 تيبس بطين/ضغط | opening snap ضيق صمام ميتراالي.",
+      "trap_en": "Confusing opening snap or ejection click with heart-failure ventricular gallop."
     },
     {
       "id": "RQ-CVS-134",
@@ -482,17 +546,21 @@
         "E": "Waist circumference (abdominal obesity)"
       },
       "ans": "E",
-      "why_ar": "BMI 24 بس waist عالي.",
+      "why_ar": "رغم إن الـ BMI طبيعي (24.0 kg/m²)، محيط الوسط 105 cm (أعلى من 102 cm للرجال)، وده عامل خطر قابل للتعديل!",
       "wrong": {
-        "A": "مش قابل للتعديل.",
-        "B": "التاريخ العائلي مش قابل للتعديل.",
-        "C": "مش قابل للتعديل.",
-        "D": "مش قابل للتعديل."
+        "A": "Sex is non-modifiable.\nالجنس غير قابل للتعديل.",
+        "B": "Family history is non-modifiable.\nالتاريخ العائلي غير قابل للتعديل.",
+        "C": "Height is non-modifiable.\nالطول غير قابل للتعديل.",
+        "D": "Age is non-modifiable.\nالسن غير قابل للتعديل."
       },
-      "trap_ar": "BMI طبيعي فيطمن.",
+      "trap_ar": "حساب BMI الطبيعي والاطمئنان مع تجاهل السمنة البطنية.",
       "source": "Obesity Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Even though his BMI is normal (85 ÷ 1.88² = 24.0 kg/m²), his waist circumference is 105 cm (> 102 cm male threshold) — central adiposity IS a modifiable risk factor to target.",
+      "rule_en": "Normal BMI does NOT exclude cardiometabolic risk when waist circumference exceeds > 102 cm (men) or > 88 cm (women).",
+      "rule_ar": "الـ BMI الطبيعي مش بيطمن لو محيط الوسط > 102 cm (رجال) أو > 88 cm (سيدات).",
+      "trap_en": "Calculating BMI ≈ 24 and assuming weight/obesity isn't an issue — waist circumference captures visceral fat."
     },
     {
       "id": "RQ-CVS-135",
@@ -506,17 +574,21 @@
         "E": "Always at bedtime"
       },
       "ans": "A",
-      "why_ar": "TIME 2022.",
+      "why_ar": "دراسة TIME (2022) أثبتت إن جرعة المساء مش أفضل من الصباح في حماية القلب؛ المهم توحيد الموعد يوميًا لضمان الالتزام.",
       "wrong": {
-        "B": "مش ضروري.",
-        "C": "مش ضروري.",
-        "D": "مالوش علاقة؛ ACEi مش CYP3A4.",
-        "E": "TIME trial: النوم مش أفضل."
+        "B": "Morning-only dosing is not required for ACE inhibitors (unlike diuretics for nocturia).\nمش شرط الصبح فقط.",
+        "C": "Most ACEi may be taken with or without food (captopril/perindopril exceptions: empty stomach).\nمش شرط قبل الأكل لكل الـ ACEi.",
+        "D": "ACE inhibitors are not metabolized by CYP3A4 — no grapefruit interaction.\nمفيش تفاعل مع الجريب فروت.",
+        "E": "TIME 2022 found no CV benefit for routine bedtime dosing over morning.\nTIME 2022 أثبتت إن النوم مش أفضل."
       },
-      "trap_ar": "bedtime.",
+      "trap_ar": "اختيار 'دايمًا قبل النوم' اعتمادًا على دراسات قديمة عكستها TIME 2022.",
       "source": "TIME trial; HC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The TIME trial (Lancet 2022, > 21,000 patients) proved evening dosing of antihypertensives is NOT superior to morning dosing for major CV outcomes. Take at whatever consistent time maximizes adherence.",
+      "rule_en": "Antihypertensive timing (TIME 2022): morning = evening for CV outcomes. Exception: start diuretics in the morning (avoid nocturia) and first-dose ACEi/alpha-blocker optionally at bedtime if hypotension risk.",
+      "rule_ar": "التوقيت (TIME 2022): الصباح زي المساء في الفاعلية؛ الاستثناء العملي إن مدرات البول تتاخد الصبح عشان التبول الليلي.",
+      "trap_en": "Picking 'always at bedtime' based on older chronotherapy studies (Hygia) that TIME 2022 did not confirm."
     },
     {
       "id": "RQ-CVS-143",
@@ -530,17 +602,21 @@
         "E": "Hydralazine"
       },
       "ans": "D",
-      "why_ar": "non-DHP بيبطّأ.",
+      "why_ar": "diltiazem من عائلة non-DHP CCB وبيبطّأ ضربات القلب (عقد SA وAV) فمبيعملش reflex tachycardia.",
       "wrong": {
-        "A": "بيسبب reflex tachycardia (موسّع شرايين) فمش هو الإجابة.",
-        "B": "بيسبب reflex tachycardia (موسّع شرايين) فمش هو الإجابة.",
-        "C": "بيسبب reflex tachycardia (موسّع شرايين) فمش هو الإجابة.",
-        "E": "بيسبب reflex tachycardia (موسّع شرايين) فمش هو الإجابة."
+        "A": "Nifedipine (DHP-CCB) causes potent arterial vasodilation and reflex tachycardia.\nnifedipine موسّع شرايين قوي يسبب تسارع انعكاسي.",
+        "B": "Minoxidil causes marked reflex tachycardia (often paired with a beta-blocker + loop diuretic).\nminoxidil يسبب تسارع نبض شديد.",
+        "C": "Amlodipine causes less reflex tachycardia than nifedipine, yet as a DHP-CCB it can still raise HR slightly.\nأقل من nifedipine لكنه يظل DHP-CCB.",
+        "E": "Hydralazine is a direct arterial vasodilator causing prominent reflex tachycardia.\nhydralazine موسّع شرايين مباشر يعمل تسارع انعكاسي."
       },
-      "trap_ar": "amlodipine.",
+      "trap_ar": "الخلط بين amlodipine (تأثير أخف) وdiltiazem (بيبطّأ القلب فعليًا).",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Diltiazem is a non-dihydropyridine CCB that acts on SA/AV nodal tissue to SLOW heart rate rather than trigger reflex tachycardia.",
+      "rule_en": "Vasodilators causing reflex tachycardia: hydralazine, minoxidil, short-acting DHP-CCBs (nifedipine; much less with amlodipine). Heart-rate-lowering CCBs: diltiazem & verapamil.",
+      "rule_ar": "موسّعات الشرايين (hydralazine وminoxidil وnifedipine) بتعمل تسارع نبض انعكاسي، عكس diltiazem وverapamil.",
+      "trap_en": "Lumping all CCBs together or picking amlodipine (less common than nifedipine, but still a DHP vasodilator — diltiazem actively lowers HR)."
     },
     {
       "id": "RQ-CVS-145",
@@ -554,17 +630,21 @@
         "E": "Hyperglycemia (also ↑ uric acid, ↓K, ↓Na)"
       },
       "ans": "E",
-      "why_ar": "thiazide: ↑glucose، ↑uric acid، ↑Ca، ↓K، ↓Na، ↓Mg.",
+      "why_ar": "الثيازيد بيعلي السكر (بسبب نقص البوتاسيوم اللي بيقلل إفراز الإنسولين)، وبيرفع حمض اليوريك والكالسيوم ويقلل K وNa وMg.",
       "wrong": {
-        "A": "العكس: بيرفع السكر.",
-        "B": "العكس: بيقلل البوتاسيوم.",
-        "C": "thiazide بيقلل.",
-        "D": "العكس: بيرفع حمض اليوريك."
+        "A": "Thiazides raise blood glucose rather than lower it.\nالعكس: بيرفع السكر.",
+        "B": "Thiazides cause hypokalemia, not hyperkalemia.\nالعكس: بيقلل البوتاسيوم.",
+        "C": "Thiazides cause HYPOcalciuria (retain calcium); loops cause hypercalciuria.\nالثيازيد بيقلل خروج الكالسيوم في البول.",
+        "D": "Thiazides raise serum uric acid and can precipitate gout.\nالعكس: بيرفع حمض اليوريك."
       },
-      "trap_ar": "none.",
+      "trap_ar": "عكس الكالسيوم؛ الثيازيد بيقلل نزوله في البول (مفيد لحصوات الكالسيوم).",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Thiazide/thiazide-like diuretics impair glucose tolerance (via hypokalemia-reduced insulin secretion) causing hyperglycemia — along with ↑ uric acid, ↑ calcium, ↓ K⁺, ↓ Na⁺, and ↓ Mg²⁺.",
+      "rule_en": "Thiazide metabolic signature: HYPER-glycemia, HYPER-uricemia (gout), HYPER-calcemia; HYPO-kalemia, HYPO-natremia, HYPO-magnesemia.",
+      "rule_ar": "تأثيرات الثيازيد: بيرفع سكر ويوريك وكالسيوم، وبيوطّي بوتاسيوم وصوديوم ومغنيسيوم.",
+      "trap_en": "Reversing calcium (thiazides REDUCE urinary calcium — unlike loop diuretics which INCREASE calciuria)."
     },
     {
       "id": "RQ-CVS-150",
@@ -578,17 +658,21 @@
         "E": "Switch telmisartan to hydrochlorothiazide"
       },
       "ans": "B",
-      "why_ar": "Hypertension Canada: ممنوع ACEI + ARB (hyperkalemia، AKI، hypotension، من غير فايدة). الضغط واطي → اشيل الـ ARB.",
+      "why_ar": "المريض عنده هبوط ودوخة بسبب جمع ramipril مع telmisartan؛ الحل إيقاف telmisartan تمامًا لإلغاء التداخل.",
       "wrong": {
-        "A": "الحل إزالة السبب (ACEi+ARB) مش إضافة دواء يرفع الضغط.",
-        "C": "لسه الاتنين مع بعض.",
-        "D": "لسه الاتنين مع بعض.",
-        "E": "الضغط واطي؛ مش محتاج دواء تاني."
+        "A": "Adding a vasopressor treats an iatrogenic drug duplication instead of fixing the cause.\nإضافة دواء يرفع الضغط مش حل للخطأ الدوائي.",
+        "C": "Reducing telmisartan still leaves harmful dual ACEi + ARB blockade active.\nلسه الاتنين متجمعين مع بعض.",
+        "D": "Reducing ramipril still leaves harmful dual ACEi + ARB blockade active.\nلسه الاتنين متجمعين مع بعض.",
+        "E": "Switching to HCTZ adds another BP-lowering drug to a hypotensive patient (BP 110/70 with syncope).\nالضغط أصلًا واطي وفيه إغماء."
       },
-      "trap_ar": "تقليل الجرعة علشان \"أمان\"؛ المشكلة duplication لازم تتشال.",
+      "trap_ar": "تخفيض الجرعة بدل إزالة الدواء المكرر تمامًا.",
       "source": "Hypertension Canada 2025 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "He has symptomatic hypotension/syncope on inappropriate dual RAAS blockade (ramipril + telmisartan). Stop telmisartan completely to remove the harmful ACEi + ARB duplication.",
+      "rule_en": "Dual ACEi + ARB is NOT recommended (Hypertension Canada 2025, CCS): raises AKI, hyperkalemia, and hypotension/syncope without added efficacy.",
+      "rule_ar": "جمع ACEi مع ARB غير موصى به أبدًا (Hypertension Canada 2025 وCCS) لأنه بيزوّد الفشل الكلوي والبوتاسيوم والهبوط.",
+      "trap_en": "Lowering one dose 'to be safe' instead of discontinuing the duplicate RAAS agent completely."
     },
     {
       "id": "RQ-CVS-151",
@@ -602,17 +686,21 @@
         "E": "Hydrochlorothiazide"
       },
       "ans": "C",
-      "why_ar": "DHP-CCB بيعمل peripheral edema (dose-related، مش بيستجيب للـ diuretic كويس).",
+      "why_ar": "amlodipine بيعمل توسع في الشريانيات فبيسبب تورم الكاحلين (dose-related، مبيستجيبش كويس للمدرات).",
       "wrong": {
-        "A": "statins مابتعملش وذمة رجلين.",
-        "B": "angioedema مش ankle edema.",
-        "D": "مش بيعمل edema.",
-        "E": "diuretic بيقلل."
+        "A": "Atorvastatin is associated with myalgia/transaminitis, not ankle edema.\nstatins مبتعملش تورم كاحل.",
+        "B": "Ramipril causes angioedema/cough, not typical bilateral ankle edema (actually reduces CCB edema).\nramipril بيعمل angioedema مش تورم كاحلين (بل بيخففه!).",
+        "D": "Telmisartan does not cause ankle edema.\nلا يسبب تورم كاحل.",
+        "E": "Hydrochlorothiazide reduces fluid retention rather than causing edema.\nمدر للبول بيقلل السوائل."
       },
-      "trap_ar": "angioedema من ACEI ≠ ankle edema.",
+      "trap_ar": "الخلط بين angioedema بتاع ACEi وتورم الكاحلين بتاع amlodipine.",
       "source": "CPS · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Amlodipine (DHP-CCB) causes dose-dependent precapillary arteriolar vasodilation leading to bilateral peripheral/ankle edema (responds poorly to diuretics; improved by adding ACEi/ARB or lowering dose).",
+      "rule_en": "DHP-CCB ankle edema ≠ heart failure/angioedema. Best fixes: lower DHP-CCB dose, switch to non-DHP, or add/optimize ACEi/ARB.",
+      "rule_ar": "تورم كاحل DHP-CCB مش حساسية ومش احتباس سوائل قلبي؛ حله تقليل الجرعة أو إضافة/تظبيط ACEi/ARB.",
+      "trap_en": "Confusing ACEi angioedema (lip/tongue/airway swelling) with CCB bilateral ankle edema."
     },
     {
       "id": "RQ-CVS-175",
@@ -626,17 +714,21 @@
         "E": "500 mg/day"
       },
       "ans": "D",
-      "why_ar": "Hypertension Canada: ~2000 mg/day.",
+      "why_ar": "توصية Hypertension Canada هي حوالي 2,000 mg صوديوم يوميًا (يعني تقريبًا 5 جرام ملح طعام أو معلقة صغيرة).",
       "wrong": {
-        "A": "عالي جدًا؛ الهدف حوالي 2000 mg.",
-        "B": "أقل من الهدف ومش واقعي.",
-        "C": "تقليل الملح بيخفض الضغط.",
-        "E": "قليل جداً وممكن يضر."
+        "A": "3,500 mg/day matches average high Canadian intake and exceeds target.\nأعلى بكتير من الهدف.",
+        "B": "1,000 mg/day is overly restrictive and impractical for most adults.\nأقل من الهدف ومش واقعي.",
+        "C": "Dietary sodium restriction meaningfully lowers BP and is core guideline care.\nتقليل الصوديوم فعّال وموصى بيه.",
+        "E": "500 mg/day is dangerously low and unrealistic.\nقليل جدًا وغير عملي."
       },
-      "trap_ar": "1500 (أمريكي).",
+      "trap_ar": "الخلط بين هدف 1,500 الأمريكي أو الخلط بين الصوديوم والملح الكلي.",
       "source": "Hypertension Canada · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Hypertension Canada recommends targeting approximately 2,000 mg of sodium per day (~5 g table salt; ~1 tsp) to lower blood pressure.",
+      "rule_en": "Canadian sodium target = ~2,000 mg/day (~5 g salt; ~87 mmol Na). Remember: 1 g table salt ≈ 400 mg sodium.",
+      "rule_ar": "هدف الصوديوم الكندي: ~2,000 mg/يوم (= 5 g ملح). ملحوظة حسابية: 1 g ملح ≈ 400 mg صوديوم.",
+      "trap_en": "Picking 1,500 mg (older/stricter US AHA optimal goal) or confusing sodium (mg) with total table salt (g)."
     },
     {
       "id": "RQ-CVS-189",
@@ -650,17 +742,21 @@
         "E": "Uncomplicated hypertension"
       },
       "ans": "D",
-      "why_ar": "AHA/CCS: prosthetic valve، previous IE، some congenital heart disease، cardiac transplant valvulopathy.",
+      "why_ar": "وقاية التهاب شغاف القلب قبل الأسنان (AHA 2021 المعتمدة في كندا) بتكون لأعلى خطورة فقط زي الصمام الصناعي.",
       "wrong": {
-        "A": "غلط؛ مش high risk للـ IE.",
-        "B": "غلط؛ stents مش indication.",
-        "C": "غلط؛ MVP مش indication.",
-        "E": "غلط؛ الضغط مالوش علاقة."
+        "A": "Hypertrophic cardiomyopathy is NOT a high-risk indication for dental IE prophylaxis.\nمش من الحالات عالية الخطورة.",
+        "B": "Coronary artery stents do NOT require dental IE prophylaxis.\nدعامات الشرايين مش محتاجة وقاية أسنان.",
+        "C": "Mitral valve prolapse no longer requires IE prophylaxis.\nMVP مبقاش يحتاج وقاية.",
+        "E": "Uncomplicated hypertension carries no indication for IE prophylaxis.\nالضغط البسيط مالوش علاقة."
       },
-      "trap_ar": "MVP.",
+      "trap_ar": "اختيار MVP (اتشالت من الوقاية من سنين).",
       "source": "AHA 2021 (endorsed in Canada) · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "AHA 2021 (endorsed in Canada) restricts dental infective endocarditis prophylaxis to HIGHEST-risk cardiac conditions — including prosthetic heart valves (or prosthetic material used for valve repair).",
+      "rule_en": "Only 4 high-risk groups get dental IE prophylaxis: (1) prosthetic valve/repair material, (2) previous IE, (3) specific unrepaired/recent congenital heart disease, (4) cardiac transplant with valvulopathy.",
+      "rule_ar": "4 حالات فقط ليها وقاية أسنان: صمام صناعي، IE سابق، عيوب خلقية محددة، وزراعة قلب باعتلال صمامي.",
+      "trap_en": "Picking mitral valve prolapse (MVP) — prophylaxis for MVP was removed years ago."
     },
     {
       "id": "RQ-CVS-190",
@@ -674,17 +770,21 @@
         "E": "Verapamil"
       },
       "ans": "D",
-      "why_ar": "DHP vasodilation → reflex tachycardia.",
+      "why_ar": "felodipine من عائلة DHP-CCB وبيوسّع الشرايين بدون ما يبطّأ القلب، فبيحصل تسارع نبض انعكاسي (reflex tachycardia).",
       "wrong": {
-        "A": "غلط؛ beta-blocker بيبطئ القلب.",
-        "B": "غلط؛ ACEi مالوش تأثير على الـ HR.",
-        "C": "غلط؛ non-DHP بيبطئ القلب.",
-        "E": "غلط؛ verapamil non-DHP بيبطئ."
+        "A": "Metoprolol (beta-blocker) directly decreases heart rate.\nبيتا بلوكر بيبطّأ القلب.",
+        "B": "Enalapril (ACEi) does not cause significant reflex tachycardia.\nACEi مبيعملش تسارع نبض.",
+        "C": "Diltiazem (non-DHP CCB) slows SA/AV conduction and lowers HR.\ndiltiazem بيبطّأ القلب.",
+        "E": "Verapamil (non-DHP CCB) slows SA/AV conduction and lowers HR.\nverapamil بيبطّأ القلب."
       },
-      "trap_ar": "كل الـ CCBs زي بعض.",
+      "trap_ar": "افتراض إن كل الـ CCBs بتعمل نفس التأثير على ضربات القلب.",
       "source": "CPS · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Felodipine is a dihydropyridine (DHP) CCB that causes peripheral arterial vasodilation with minimal direct SA/AV nodal depression, leading to reflex sympathetic tachycardia.",
+      "rule_en": "DHP-CCBs (-dipines) = vascular selective → reflex tachycardia + ankle edema. Non-DHPs (diltiazem, verapamil) = nodal selective → bradycardia/AV block.",
+      "rule_ar": "DHP-CCBs (-dipine) = توسع شرايين وتسرّع نبض وتورم كاحل. Non-DHPs = تبطيء ضربات القلب.",
+      "trap_en": "Treating all CCBs as if they have identical heart-rate effects."
     },
     {
       "id": "RQ-CVS-194",
@@ -698,17 +798,21 @@
         "E": "There is no interaction"
       },
       "ans": "C",
-      "why_ar": "alpha-blocker + PDE5 inhibitor = vasodilation مضاعف → هبوط ضغط وقوع. المونوجراف: المريض يكون مستقر على alpha-blocker ونبدأ بأقل جرعة (25 mg).",
+      "why_ar": "جمع alpha-blocker مع PDE5 inhibitor بيسبب توسع أوعية مزدوج وهبوط ضغط انتصابي؛ مسموح فقط لو مستقر على terazosin ونبدأ بأقل جرعة (25 mg).",
       "wrong": {
-        "A": "غلط: PDE5 inhibitors مش بتسوء BPH، وtadalafil نفسه معتمد لعلاج BPH.",
-        "B": "غلط: 25 mg هي الجرعة المقصودة للبداية مع alpha-blocker عشان الأمان، مش غلطة.",
-        "D": "غلط: الممنوع المطلق هو nitrates/riociguat؛ مع alpha-blockers ينفع بحذر.",
-        "E": "غلط: في تداخل حقيقي (additive hypotension) لازم ينتبه له."
+        "A": "PDE5 inhibitors do not worsen BPH (tadalafil is actually approved for BPH symptoms).\nمش بتسوء BPH بل tadalafil معتمد ليها.",
+        "B": "25 mg is the exact recommended starting dose of sildenafil with an alpha-blocker.\nجرعة 25 mg مقصودة وموصى بيها للبداية الآمنة.",
+        "D": "Absolute contraindication applies to nitrates/riociguat — NOT alpha-blockers.\nالمنع المطلق للنترات مش للـ alpha-blockers.",
+        "E": "Clinically important additive orthostatic hypotension DOES occur.\nفي تفاعل حقيقي (هبوط ضغط) ولازم التنبيه."
       },
-      "trap_ar": "خلط alpha-blocker بالـ nitrates (ممنوع مطلقاً) أو تجاهل التداخل.",
+      "trap_ar": "الخلط بين احتياط alpha-blocker والمنع المطلق بتاع النترات.",
       "source": "Sildenafil (Viagra) Canadian product monograph · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Alpha-blockers (terazosin) plus PDE5 inhibitors (sildenafil) produce additive vasodilation and symptomatic orthostatic hypotension — permissible ONLY if stable on the alpha-blocker and initiated at the lowest PDE5 dose (sildenafil 25 mg).",
+      "rule_en": "PDE5 inhibitor interactions: ABSOLUTE CI = nitrates (24 h for sildenafil/vardenafil, 48 h for tadalafil) & riociguat. Alpha-blockers = RELATIVE precaution (stable + lowest dose + warn dizziness).",
+      "rule_ar": "تفاعلات PDE5: ممنوع مطلق = نترات (24 ساعة sildenafil/vardenafil و48 ساعة tadalafil) وriociguat. أما alpha-blockers = احتياط (استقرار وأقل جرعة).",
+      "trap_en": "Calling alpha-blockers 'absolutely contraindicated' (that's nitrates!) or dismissing 25 mg as subtherapeutic."
     },
     {
       "id": "RQ-CVS-204",
@@ -722,17 +826,21 @@
         "E": "Smoking cessation"
       },
       "ans": "A",
-      "why_ar": "DASH بيقلل الضغط ~11 mmHg. وقف التدخين أهم حاجة لتقليل خطر القلب الكلي، بس مش بيقلل الضغط المزمن بشكل كبير. الاتنين لازم يتنصحوا.",
+      "why_ar": "أقوى تدخل بيقلل **رقم الضغط** هنا هو نظام DASH (~11 mmHg). وقف التدخين أهم لصحة القلب ككل، لكن أثره على رقم الضغط المزمن أقل بكتير.",
       "wrong": {
-        "B": "غلط: مفيش دليل إن مكملات vitamin C بتقلل الضغط، ومش موجودة في توصيات Hypertension Canada.",
-        "C": "غلط: مش تدخل معتمد للضغط.",
-        "D": "غلط: الكافيين تأثيره صغير ومؤقت.",
-        "E": "غلط: مهم جداً للخطر الكلي، بس السؤال عن رقم الضغط."
+        "B": "Vitamin C supplements have no proven meaningful antihypertensive effect.\nمفيش دليل قوي إن فيتامين C بينزّل الضغط.",
+        "C": "Reducing screen time is not a recognized guideline intervention for lowering BP.\nمش تدخل معتمد لخفض الضغط.",
+        "D": "Caffeine causes only small transient BP rises; complete elimination isn't a major BP-lowering strategy.\nتأثير الكافيين خفيف ومؤقت.",
+        "E": "Vital for total CV risk, but chronic BP mmHg drops far more with the DASH diet.\nالأهم للخطر الكلي، بس أقل في خفض رقم الضغط المزمن."
       },
-      "trap_ar": "اختيار وقف التدخين لأنه \"الأهم\"؛ اقرا السؤال: بيقيس إيه؟",
+      "trap_ar": "اختيار وقف التدخين تلقائيًا من غير ما تاخد بالك إن السؤال محدد 'خفض رقم الضغط'.",
       "source": "Hypertension Canada · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among the listed lifestyle changes, the DASH diet lowers systolic BP the MOST (~11 mmHg SBP reduction). Smoking cessation is crucial for overall CV mortality/events but produces minimal sustained drop in chronic BP numbers.",
+      "rule_en": "Read the exact outcome asked: BP mmHg drop → DASH (~11 mmHg), weight loss (~1 mmHg/kg), sodium reduction, exercise. Overall CV/mortality drop → smoking cessation #1.",
+      "rule_ar": "ركّز السؤال بيسأل عن إيه: خفض رقم الضغط ← DASH الأول؛ تقليل خطر الوفاة والجلطات ← وقف التدخين الأول.",
+      "trap_en": "Reflexively choosing smoking cessation because it is the 'most important overall health change' without noticing the capitalized BLOOD PRESSURE target."
     },
     {
       "id": "RQ-CVS-212",
@@ -746,17 +854,21 @@
         "E": "Tamsulosin"
       },
       "ans": "A",
-      "why_ar": "في المرضى السود، الـ ACEI/ARB لوحدهم أقل فعالية في خفض الضغط، فالأفضل CCB أو thiazide-like. لو محتاج دوا تاني نضيف ACEI/ARB.",
+      "why_ar": "عند اختيار علاج منفرد لمريض أسود بضغط غير معقّد، نفضّل DHP-CCB طويل المفعول (amlodipine) أو thiazide-like عن ACEi/ARB لوحدهم.",
       "wrong": {
-        "B": "غلط: الـ beta-blockers مش خط أول في الضغط غير المعقد، وatenolol بالذات.",
-        "C": "غلط: الـ ACEI لوحده أقل فعالية في المرضى السود (وكمان angioedema أكتر).",
-        "D": "غلط: الـ ARB لوحده نفس المشكلة.",
-        "E": "غلط: tamsulosin للبروستاتا، مش علاج ضغط."
+        "B": "Beta-blockers (especially atenolol) are not first-line for uncomplicated hypertension.\nبيتا بلوكر مش خط أول وخصوصًا atenolol.",
+        "C": "ACEi monotherapy has lower BP efficacy and higher angioedema risk in Black adults.\nاستجابة أقل كدواء وحيد مع خطر angioedema أعلى.",
+        "D": "ARB monotherapy is less effective in low-renin uncomplicated HTN in Black adults.\nنفس الفعالية الأقل كعلاج منفرد.",
+        "E": "Tamsulosin is uroselective for BPH and is NOT an antihypertensive.\ntamsulosin للبروستاتا مش لعلاج الضغط."
       },
-      "trap_ar": "اختيار ACEI لأنه خط أول \"عادةً\".",
+      "trap_ar": "اختيار ACEi أو ARB كعادة عامة أو الخلط مع tamsulosin.",
       "source": "Hypertension Canada guideline · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "HC 2025 favours initial dual SPC for most adults; if choosing monotherapy in Black adults without compelling indications, prefer DHP-CCB or thiazide-like.",
+      "why_en": "When initiating monotherapy in a Black adult with uncomplicated HTN (no CKD/DM/HF), Hypertension Canada recommends a long-acting DHP-CCB (amlodipine) or thiazide-like diuretic over ACEi/ARB alone.",
+      "rule_en": "Uncomplicated HTN in Black adults (monotherapy): DHP-CCB or thiazide-like first (ACEi/ARB added second if needed). HC 2025 also favours low-dose dual SPC for most adults.",
+      "rule_ar": "الضغط غير المعقّد في المرضى السود (دواء منفرد): DHP-CCB أو thiazide-like الأول. (وتحديث HC 2025 يفضّل حبة واحدة مزدوجة SPC لمعظم البالغين).",
+      "trap_en": "Picking perindopril/candesartan by habit or confusing tamsulosin (prostate alpha-1A blocker) with HTN therapy."
     },
     {
       "id": "RQ-CVS-218",
@@ -770,17 +882,21 @@
         "E": "Unnecessary drug therapy"
       },
       "ans": "D",
-      "why_ar": "الجرعة المعتادة لـ HCTZ في الضغط 12.5–25 mg. فوق كده الفايدة بتزيد قليل جداً بس الـ hypokalemia وارتفاع السكر واليوريك أسيد بيزيدوا. الحل: نقلّل الجرعة (أو نغيّر لـ chlorthalidone/indapamide).",
+      "why_ar": "جرعة HCTZ 50 mg فوق السقف الفعّال للضغط (12.5–25 mg/يوم)، فبتزود نقص البوتاسيوم والآثار الجانبية بأقل فايدة إضافية → الدواء جرعته عالية.",
       "wrong": {
-        "A": "غلط: نقص البوتاسيوم من جرعة عالية مش واطية.",
-        "B": "غلط: amlodipine ما بيأثرش على البوتاسيوم؛ مفيش DDI هنا.",
-        "C": "غلط: الحل الأول تقليل الجرعة مش إضافة دوا.",
-        "E": "غلط: المريض محتاج علاج الضغط، فالدوا مش زيادة."
+        "A": "Hypokalemia reflects excessive thiazide dose, not underdosing.\nنقص البوتاسيوم من جرعة عالية مش واطية.",
+        "B": "Amlodipine does not alter potassium — there is no DDI here.\namlodipine مبيأثرش على البوتاسيوم.",
+        "C": "Reduce the excessive dose first rather than layering another drug (e.g., K supplement) unnecessarily.\nالأصل تقليل الجرعة الزايدة مش إضافة دواء تاني.",
+        "E": "The patient still needs antihypertensive therapy; the dose, not the indication, is excessive.\nالعلاج مطلوب، المشكلة في الجرعة العالية."
       },
-      "trap_ar": "افتكار إن أي عرض جانبي = ADR وخلاص؛ السبب هنا الجرعة.",
+      "trap_ar": "تخيّل تفاعل بين HCTZ وamlodipine ونسيان إن جرعة 50 mg عالية.",
       "source": "Hypertension Canada 2020/2025 · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Hydrochlorothiazide 50 mg/day exceeds its flat antihypertensive dose-response ceiling (12.5–25 mg/day), adding marked hypokalemia/metabolic adverse effects with minimal extra BP lowering → 'Dose too high'.",
+      "rule_en": "HCTZ HTN ceiling = 25 mg/day (12.5–25 mg). Above 25 mg, lower dose (or switch to chlorthalidone/indapamide) and optimize combination therapy rather than pushing HCTZ to 50 mg.",
+      "rule_ar": "سقف HCTZ للضغط هو 25 mg/يوم؛ فوق كده قلل الجرعة أو بدّل لـ indapamide/chlorthalidone.",
+      "trap_en": "Blaming a fictitious HCTZ–amlodipine interaction instead of catching the supratherapeutic 50 mg HCTZ dose."
     },
     {
       "id": "RQ-CVS-240",
@@ -794,17 +910,21 @@
         "E": "Pantoprazole"
       },
       "ans": "B",
-      "why_ar": "NSAIDs بتحبس الملح والماية وبتقلّل تأثير خافضات الضغط، فتزوّد التورم. الـ DHP-CCB نفسه سبب التورم الأساسي.",
+      "why_ar": "ibuprofen (NSAID) بيقلل prostaglandins الكلى فيحبس ملح ومية ويزوّد تورم الكاحلين ويرفع الضغط.",
       "wrong": {
-        "A": "غلط: atorvastatin مالوش علاقة بتورم الكاحل؛ أشهر أعراضه ألم العضلات وارتفاع إنزيمات الكبد.",
-        "C": "غلط: ASA بجرعة قليلة تأثيره على احتباس الملح بسيط.",
-        "D": "غلط: acetaminophen مش بيحبس الماية.",
-        "E": "غلط: pantoprazole مش بيحبس سوائل ولا بيعمل تورم؛ مشاكله نقص المغنيسيوم وB12 والكسور مع الاستخدام الطويل."
+        "A": "Atorvastatin does not cause sodium retention or ankle edema.\nمالوش علاقة بتورم الكاحل.",
+        "C": "Low-dose ASA (81 mg) has minimal renal prostaglandin/fluid-retention impact.\nتأثير ASA المنخفض بسيط جدًا.",
+        "D": "Acetaminophen does not retain sodium/water and is preferred for mild pain in HTN.\nacetaminophen مبيحبسش سوائل.",
+        "E": "Pantoprazole does not cause fluid retention/edema.\nلا يسبب احتباس سوائل أو تورم."
       },
-      "trap_ar": "نسيان إن الـ NSAID الـ OTC سبب شائع للتورم وارتفاع الضغط.",
+      "trap_ar": "تجاهل إن ibuprofen متاح بدون روشتة وبيزوّد التورم والضغط.",
       "source": "Hypertension Canada · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among the added OTC/Rx drugs, ibuprofen (NSAID) inhibits renal prostaglandins, causing sodium and water retention that worsens peripheral edema and raises BP.",
+      "rule_en": "NSAIDs blunt antihypertensive efficacy, promote edema, and form the 'triple whammy' AKI risk when combined with ACEi/ARB + diuretic.",
+      "rule_ar": "الـ NSAIDs بترفع الضغط وتحبس السوائل وتعمل triple whammy لو اتجمعت مع ACEi/ARB مع مدر بول.",
+      "trap_en": "Missing over-the-counter ibuprofen as an unrecognized driver of worsening edema/BP (acetaminophen is the safer analgesic)."
     },
     {
       "id": "RQ-CVS-242",
@@ -818,17 +938,21 @@
         "E": "The DASH diet has strong evidence for lowering BP"
       },
       "ans": "E",
-      "why_ar": "Hypertension Canada: DASH، تقليل الصوديوم، النشاط البدني، إنقاص الوزن، تقليل الكحول، كلهم بيخفضوا الضغط. DASH أقوى دليل بين الأنظمة الغذائية.",
+      "why_ar": "نظام DASH (خضار، فاكهة، حبوب كاملة، ألبان قليلة الدسم، ملح قليل) له أقوى دليل علمي لخفض الضغط.",
       "wrong": {
-        "A": "غلط: مفيش دليل قوي طويل المدى لأنظمة low-carb على الضغط.",
-        "B": "غلط: تقليل الملح فعال ومثبت إنه بيقلل الضغط، وHypertension Canada بتوصي بيه لكل مرضى الضغط.",
-        "C": "غلط: الكافيين بكمية معتدلة مش ممنوع.",
-        "D": "غلط: إنقاص الوزن من أقوى التدخلات غير الدوائية لخفض الضغط، وده منصوص عليه في Hypertension Canada."
+        "A": "Low-carb diets lack strong long-term BP-lowering evidence compared with DASH.\nمفيش دليل طويل المدى بقوة DASH.",
+        "B": "Sodium reduction (~2,000 mg/day) is strongly proven to lower BP.\nتقليل الملح فعّال جدًا وموصى بيه.",
+        "C": "Moderate coffee intake is generally permissible and does not need total elimination.\nالقهوة باعتدال مش ممنوعة.",
+        "D": "Weight loss is one of the strongest non-pharmacologic BP interventions (~1 mmHg/kg).\nإنقاص الوزن من أقوى التدخلات غير الدوائية."
       },
-      "trap_ar": "اختيار \"low-carb\" عشان مشهور.",
+      "trap_ar": "اختيار low-carb لشُهرته أو منع القهوة تمامًا بدون دليل.",
       "source": "Hypertension Canada lifestyle · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The DASH dietary pattern (fruits, vegetables, whole grains, low-fat dairy, reduced sodium) has the strongest clinical evidence among diets for lowering BP.",
+      "rule_en": "Proven BP-lowering diet = DASH (~11 mmHg SBP reduction with sodium restriction).",
+      "rule_ar": "أقوى نظام غذائي مثبت للضغط هو DASH (~11 mmHg انخفاض في الانقباضي).",
+      "trap_en": "Choosing trendy low-carb diets or extreme 'zero coffee' advice over evidence-based DASH."
     },
     {
       "id": "RQ-CVS-246",
@@ -842,17 +966,21 @@
         "E": "Long-acting dihydropyridine CCB (e.g., amlodipine)"
       },
       "ans": "D",
-      "why_ar": "Hypertension Canada: الخط الأول = thiazide/thiazide-like، ACEI، ARB، long-acting CCB، أو single-pill combination. الـ beta-blocker مش خط أول لو العمر ≥ 60 من غير compelling indication.",
+      "why_ar": "البيتا بلوكر مش خط أول في الضغط غير المعقّد لمن هم ≥ 60 سنة (زيادة خطر السكتة الدماغية مقارنة بباقي الفئات) إلا لو فيه دلالة قلبية ملزمة.",
       "wrong": {
-        "A": "مش ده: thiazide-like خط أول ومناسب جداً للمسنين.",
-        "B": "مش ده: ARB خط أول لارتفاع الضغط.",
-        "C": "مش ده: ACEI خط أول لارتفاع الضغط.",
-        "E": "مش ده: long-acting DHP CCB خط أول وممتاز للمسنين."
+        "A": "Indapamide (thiazide-like diuretic) is an ideal first-line option in older adults.\nخط أول ممتاز للمسنين.",
+        "B": "ARBs are guideline-recommended first-line options.\nخط أول معتمد للضغط.",
+        "C": "ACE inhibitors are guideline-recommended first-line options.\nخط أول معتمد للضغط.",
+        "E": "Amlodipine (long-acting DHP-CCB) is an ideal first-line option in older adults.\nخط أول ممتاز للمسنين."
       },
-      "trap_ar": "اختيار furosemide أو beta-blocker للمسن.",
+      "trap_ar": "اختيار beta-blocker تلقائيًا؛ انتبه للسن ≥ 60 وعدم وجود مرض قلبي.",
       "source": "Hypertension Canada Guidelines (2020) · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Beta-blockers are NOT recommended as first-line monotherapy for uncomplicated hypertension in adults aged ≥ 60 years (higher stroke risk vs other classes) unless a compelling indication exists (HFrEF, angina, post-MI, AF).",
+      "rule_en": "Uncomplicated HTN ≥ 60 y: avoid beta-blockers as first-line. First-line classes = thiazide-like, ACEi, ARB, long-acting DHP-CCB (HC 2025 favours dual SPC).",
+      "rule_ar": "الضغط ≥ 60 سنة بدون دلالة قلبية: ابعد عن beta-blocker كخط أول.",
+      "trap_en": "Picking beta-blocker out of familiarity — always check patient age (≥ 60 y) and absence of compelling indications."
     },
     {
       "id": "RQ-CVS-247",
@@ -866,17 +994,21 @@
         "E": "Decreased heart rate"
       },
       "ans": "D",
-      "why_ar": "جرعة زيادة من ARB = هبوط ضغط → reflex tachycardia. وكمان مأخدش gliclazide فالسكر هيعلى شوية مش هيقل.",
+      "why_ar": "valsartan 320 mg دواء ضغط فيسبب هبوط ضغط مع تسارع ضربات قلب انعكاسي (reflex tachycardia)، وبما إنه مأخدش gliclazide فالسكر ممكن يعلى مش يهبط.",
       "wrong": {
-        "A": "غلط: المريض ماأخدش gliclazide، فالمتوقع ارتفاع مش هبوط السكر.",
-        "B": "غلط: valsartan بينزل الضغط الانقباضي مش بيرفعه.",
-        "C": "غلط: valsartan بينزل الضغط الانبساطي مش بيرفعه.",
-        "E": "غلط: ARB مش بيبطئ القلب؛ الهبوط بيعمل زيادة نبض انعكاسية."
+        "A": "He did NOT take gliclazide; missing it risks hyperglycemia, not hypoglycemia.\nمأخدش gliclazide فالمتوقع ارتفاع السكر مش هبوطه.",
+        "B": "Valsartan lowers systolic BP rather than elevating it.\nبيوطّي الانقباضي مش بيرفعه.",
+        "C": "Valsartan lowers diastolic BP rather than elevating it.\nبيوطّي الانبساطي مش بيرفعه.",
+        "E": "ARBs do not depress SA/AV conduction; hypotension drives reflex tachycardia.\nالـ ARB مبيبطّأش القلب؛ الهبوط بيزوّد النبض انعكاسيًا."
       },
-      "trap_ar": "اختيار هبوط السكر وناسي إن الدوا اللي أخده ضغط مش سكر.",
+      "trap_ar": "اختيار هبوط السكر لمجرد قراءة كلمة gliclazide في السؤال.",
       "source": "Valsartan product monograph (overdose) · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Taking valsartan 320 mg (an ARB) causes blood pressure lowering (hypotension) with compensatory reflex tachycardia. Because he missed gliclazide, blood glucose will tend to RISE, not fall.",
+      "rule_en": "Wrong-drug ingestion rule: identify the pharmacology of the drug ACTUALLY swallowed (valsartan), plus the consequence of omitting the intended drug (gliclazide).",
+      "rule_ar": "في أخطاء البلع: احسب أثر الدواء اللي اتاخد فعليًا (valsartan) مع أثر الدواء اللي اتفوّت (gliclazide).",
+      "trap_en": "Selecting 'hypoglycemia' just because gliclazide appears in the sentence."
     },
     {
       "id": "RQ-CVS-248",
@@ -890,17 +1022,21 @@
         "E": "Ibuprofen (sodium and water retention)"
       },
       "ans": "E",
-      "why_ar": "الـ NSAIDs بتحبس الملح والمية وبترفع الضغط وبتقلل مفعول أدوية الضغط. الصوديوم في docusate كمية صغيرة جداً.",
+      "why_ar": "ibuprofen (NSAID) بيحبس الصوديوم والماية في الكلى، فده السبب الأقوى للتورم المحيطي هنا.",
       "wrong": {
-        "A": "غلط: الألياف مش بتعمل احتباس سوائل.",
-        "B": "غلط: مفيش تداخل معروف بين ibuprofen وdocusate.",
-        "C": "غلط: docusate كمية الصوديوم فيه قليلة جداً ومش بتعمل وذمة.",
-        "D": "غلط: لازم ندور على سبب دوائي قبل ما نقول سن."
+        "A": "Dietary fiber does not cause peripheral edema.\nالألياف مبتعملش احتباس سوائل.",
+        "B": "There is no clinically significant interaction between ibuprofen and docusate.\nمفيش تفاعل معروف بينهم.",
+        "C": "Docusate sodium contains only trivial amounts of sodium (~few mg) and does not cause edema.\nكمية الصوديوم فيها ضئيلة جدًا.",
+        "D": "Always rule out drug-induced causes (ibuprofen!) before attributing edema to aging.\nلازم نستبعد السبب الدوائي الأول."
       },
-      "trap_ar": "اختيار docusate sodium علشان كلمة sodium.",
+      "trap_ar": "الوقوع في كلمة sodium جوه docusate sodium مع إن كميتها ضئيلة جدًا.",
       "source": "NSAID product monographs; Hypertension Canada · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ibuprofen (NSAID) inhibits renal prostaglandins, promoting sodium and fluid retention that presents as peripheral edema and worsened BP control.",
+      "rule_en": "Always suspect OTC NSAIDs in hypertensive patients with new edema, rising BP, or worsening kidney function.",
+      "rule_ar": "شك دايمًا في الـ NSAIDs بدون روشتة عند ظهور تورم أو ارتفاع ضغط مفاجئ.",
+      "trap_en": "Picking 'docusate sodium' simply because it contains the word 'sodium' — the sodium amount is clinically negligible."
     },
     {
       "id": "RQ-CVS-251",
@@ -914,17 +1050,21 @@
         "E": "Combine routinely in diabetic nephropathy"
       },
       "ans": "C",
-      "why_ar": "ONTARGET وغيرها: ACEI + ARB = أعراض أكتر (هايبركاليميا، فشل كلوي حاد، هبوط) من غير فايدة. Hypertension Canada وCCS بيقولوا لا. في HF بنستخدم ARNI (sacubitril/valsartan) بدل ACEI، مش معاه.",
+      "why_ar": "دراسات ONTARGET وVA NEPHRON-D أثبتت إن جمع ACEi مع ARB بيزوّد البوتاسيوم والهبوط والفشل الكلوي الحاد من غير فايدة.",
       "wrong": {
-        "A": "غلط: لو ACEI مش كفاية نضيف thiazide أو CCB مش ARB.",
-        "B": "غلط: رقم الضغط مش مبرر للجمع؛ نضيف class مختلف.",
-        "D": "غلط: بعد الجلطة ACEI أو ARB، مش الاتنين (VALIANT ما أثبتش فايدة).",
-        "E": "غلط: الجمع في اعتلال الكلى السكري زاد الضرر في VA NEPHRON-D."
+        "A": "Add a different class (DHP-CCB or thiazide-like) rather than an ARB.\nضيف DHP-CCB أو thiazide-like مش ARB.",
+        "B": "High BP level does not justify dual RAAS blockade.\nرقم الضغط مش مبرر للجمع.",
+        "D": "Post-MI uses an ACEi OR an ARB — VALIANT showed no added benefit with both.\nبعد الجلطة ACEi أو ARB فقط (VALIANT).",
+        "E": "VA NEPHRON-D stopped early due to AKI/hyperkalemia in diabetic nephropathy.\nزاد الفشل الكلوي والبوتاسيوم في اعتلال الكلى السكري."
       },
-      "trap_ar": "افتكار إن تثبيط مزدوج = حماية أكتر.",
+      "trap_ar": "الظن إن تثبيط RAAS مرتين يعني حماية مضاعفة للقلب أو الكلى.",
       "source": "Hypertension Canada 2020; CCS HF 2021 · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "ONTARGET and VA NEPHRON-D demonstrated that dual ACEi + ARB therapy increases hyperkalemia, hypotension, and AKI without reducing CV or renal outcomes — NOT recommended.",
+      "rule_en": "NEVER combine ACEi + ARB (or ACEi + ARNI within 36 h!). Add a DHP-CCB or thiazide-like diuretic for uncontrolled BP.",
+      "rule_ar": "ممنوع جمع ACEi مع ARB (أو ACEi مع ARNI بدون فاصل 36 ساعة!).",
+      "trap_en": "Assuming 'double RAAS blockade = double protection' in diabetic nephropathy or post-MI."
     },
     {
       "id": "RQ-CVS-255",
@@ -992,17 +1132,21 @@
         "E": "Restrict potassium intake"
       },
       "ans": "B",
-      "why_ar": "Hypertension Canada: رياضة هوائية 30–60 دقيقة 4–7 أيام، نزول وزن (BMI 18.5–24.9، وسط < 102/88 سم)، صوديوم ~2000 mg/يوم، DASH وغني بالبوتاسيوم، كحول ≤ 2/يوم (والأقل أحسن).",
+      "why_ar": "الرياضة الهوائية المعتدلة (30–60 دقيقة، 4–7 أيام أسبوعيًا) مع إنقاص الوزن ركن أساسي في توصيات Hypertension Canada.",
       "wrong": {
-        "A": "غلط: 500 mg صوديوم قليل جداً ومش عملي؛ الهدف حوالي 2000 mg.",
-        "C": "غلط: الرياضة المعتدلة آمنة ومفيدة ومش لازم نستنى.",
-        "D": "غلط: 3 مشروبات يومياً فوق الحد؛ الأقل أحسن.",
-        "E": "غلط: البوتاسيوم في الأكل بيساعد ينزل الضغط (إلا لو فيه فشل كلوي أو أدوية بترفعه)."
+        "A": "500 mg/day sodium is overly extreme and impractical; Canadian target is ~2,000 mg/day.\nقليل جدًا وغير عملي؛ الهدف ~2,000 mg/يوم.",
+        "C": "Moderate aerobic exercise is safe and therapeutic for most patients — no need to defer until fully controlled.\nالرياضة المعتدلة آمنة ومفيدة.",
+        "D": "3 drinks/day (21/week) far exceeds CCSA 2023 guidance (≥ 7/week increases BP/CVD risk; ≤ 2/occasion max).\nأعلى بكتير من حدود CCSA 2023.",
+        "E": "Dietary potassium helps LOWER BP (avoid only in CKD/hyperkalemia or on K⁺-retaining drugs).\nالبوتاسيوم الغذائي بيساعد ينزل الضغط إلا مع الفشل الكلوي."
       },
-      "trap_ar": "افتكار إن البوتاسيوم لازم يقل مع الضغط.",
+      "trap_ar": "الظن إن البوتاسيوم ممنوع للضغط العادي، أو استخدام حدود كحول قديمة (CCSA 2023 أشد بكتير!).",
       "source": "Hypertension Canada 2020 (health behaviour) · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "Updated alcohol reference to CCSA 2023 Canada's Guidance on Alcohol and Health (1–2/wk low risk; ≥ 7/wk high CVD/BP risk; less is better).",
+      "why_en": "Moderate aerobic exercise (30–60 min on 4–7 days/week) plus weight reduction is a core evidence-based Hypertension Canada lifestyle recommendation alongside DASH, ~2,000 mg sodium/day, and reduced alcohol.",
+      "rule_en": "HC lifestyle pillars: aerobic 30–60 min 4–7 d/wk, weight loss (BMI 18.5–24.9; waist < 102/88 cm), DASH, Na ~2,000 mg/d, dietary K⁺ (if no CKD/hyperkalemia), alcohol per CCSA 2023 (0 safest; 1–2/wk low risk; ≥ 7/wk high BP/CVD risk!).",
+      "rule_ar": "أركان نمط الحياة: رياضة 30–60 دقيقة 4–7 أيام، إنقاص وزن، DASH، صوديوم ~2,000 mg، بوتاسيوم غذائي (بدون فشل كلوي)، وكحول حسب CCSA 2023 (صفر الأأمن، 1–2/أسبوع خطر منخفض، ≥ 7/أسبوع خطر ضغط وقلب عالٍ!).",
+      "trap_en": "Thinking potassium should be restricted in uncomplicated HTN or relying on outdated '≤ 3 drinks/day' limits (CCSA 2023 is much stricter!)."
     },
     {
       "id": "RQ-CVS-268",
@@ -1016,17 +1160,21 @@
         "E": "Wear them only at night"
       },
       "ans": "A",
-      "why_ar": "الشراب الضاغط بيتلبس الصبح قبل ما الرجل تورم، ويتقلع بالليل. درجات خفيفة (15–20 mmHg) OTC، والدرجات الأعلى محتاجة قياس ± روشتة.",
+      "why_ar": "الشراب الضاغط بيتلبس الصبح قبل النزول من السرير (قبل ما الرجل تورم) ويتقلع وقت النوم.",
       "wrong": {
-        "B": "غلط: بعد التورم الفايدة أقل؛ يتلبس قبل ما الرجل تتورم.",
-        "C": "غلط: الدرجات الخفيفة بتتباع من غير روشتة.",
-        "D": "غلط: لفه عند الركبة بيعمل tourniquet ويقلل الدورة.",
-        "E": "غلط: وقت النوم الرجل مرفوعة ومافيش ضغط وريدي؛ اللبس النهار."
+        "B": "Applying after evening swelling traps edema and reduces efficacy.\nبعد التورم الفايدة أقل بكتير.",
+        "C": "Low-grade stockings (15–20 mmHg) are available OTC without a prescription.\nالدرجات الخفيفة متاحة بدون روشتة.",
+        "D": "Rolling down at the knee creates a constricting tourniquet that worsens venous stasis.\nاللف عند الركبة بيضغط ويعيق الدورة.",
+        "E": "Overnight wear is unnecessary (legs are elevated/horizontal); wear during waking/standing hours.\nمش محتاج يتلبس بالليل وقت النوم."
       },
-      "trap_ar": "الاختيار القديم \"high compression needs Rx\" صح للدرجات العالية بس.",
+      "trap_ar": "ثني الشراب عند الركبة أو لبسه بعد ما الرجل تورم بالليل.",
       "source": "Patient Self-Care (varicose veins) · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Graduated compression stockings should be put on in the morning BEFORE getting out of bed (when leg edema is minimal) and removed at bedtime when lying flat.",
+      "rule_en": "Compression stockings: put on FIRST THING in the morning, smooth flat (never roll down at knee — tourniquet effect!), remove at night. Mild (15–20 mmHg) = OTC; higher grades require measuring ± Rx.",
+      "rule_ar": "الشراب الضاغط: الصبح أول ما تصحى، من غير ما يتلف عند الركبة، ويتقلع بالليل. الخفيف (15–20 mmHg) OTC.",
+      "trap_en": "Rolling the cuff down for comfort (causes venous tourniquet!) or applying after evening swelling sets in."
     },
     {
       "id": "RQ-CVS-274",
@@ -1040,17 +1188,21 @@
         "E": "Double the simvastatin dose"
       },
       "ans": "A",
-      "why_ar": "الـ clarithromycin مثبط قوي لـ CYP3A4، والـ simvastatin (وlovastatin) contraindicated معاه لخطر rhabdomyolysis. الحل: مضاد حيوي بديل (azithromycin تداخله ضعيف) أو إيقاف الستاتين مؤقتاً طول الكورس. فصل الجرعات مش بيحل تداخل CYP.",
+      "why_ar": "clarithromycin مثبط قوي لـ CYP3A4 وبيرفع simvastatin لمستوى يسبب rhabdomyolysis؛ تواصل مع الطبيب للتحويل لـ azithromycin أو إيقاف simvastatin مؤقتًا.",
       "wrong": {
-        "B": "تداخل الـ CYP3A4 مش بيتحل بفصل المواعيد، الإنزيم متثبط طول اليوم.",
-        "C": "حتى الكورس القصير ممكن يعمل rhabdomyolysis مع simvastatin.",
-        "D": "تغيير الستاتين نهائياً قرار علاجي محتاج الطبيب، والمشكلة مؤقتة.",
-        "E": "زيادة الجرعة بتزود خطر الـ myopathy أكتر."
+        "B": "Separating doses by 2 hours does NOT stop systemic CYP3A4 inhibition.\nفصل المواعيد مبيحلش تثبيط CYP3A4.",
+        "C": "Even a 7-day course can precipitate severe myopathy/rhabdomyolysis.\nحتى الكورس القصير خطر جدًا.",
+        "D": "Permanently switching statins requires prescriber authorization for a temporary 7-day antibiotic.\nتغيير الستاتين نهائيًا يحتاج الطبيب.",
+        "E": "Doubling simvastatin magnifies rhabdomyolysis risk dramatically.\nمضاعفة الجرعة تضاعف خطر تكسير العضلات."
       },
-      "trap_ar": "\"separate by 2 h\" للتداخلات الامتصاصية بس، مش لتداخلات CYP.",
+      "trap_ar": "تطبيق قاعدة ساعتين على تداخل CYP3A4 — دي للامتصاص فقط!",
       "source": "Simvastatin monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clarithromycin is a strong CYP3A4 inhibitor that dramatically elevates simvastatin levels and risks rhabdomyolysis — contact the prescriber to switch to azithromycin (preferred) or temporarily hold simvastatin during therapy.",
+      "rule_en": "Strong CYP3A4 inhibitors (clarithromycin, itraconazole, ketoconazole, ritonavir) + simvastatin/lovastatin = CONTRAINDICATED! Separating doses by 2 h does NOT prevent hepatic CYP inhibition.",
+      "rule_ar": "ممنوع clarithromycin مع simvastatin أو lovastatin. فصل الجرعات ساعتين مش بيحل تفاعل إنزيمات الكبد CYP.",
+      "trap_en": "Picking 'separate by 2 hours' — that only works for GI chelation/absorption interactions (e.g., FQ + calcium), NOT CYP3A4 inhibition."
     },
     {
       "id": "RQ-CVS-285",
@@ -1064,17 +1216,21 @@
         "E": "Give the twice-daily dose this time only"
       },
       "ans": "D",
-      "why_ar": "تغيير الجرعة لازم يتأكد من الطبيب ويتوثق (روشتة أو أمر شفهي من الطبيب)، مش على كلام المريض. ده كمان بيفسر الصرف المبكر.",
+      "why_ar": "الصرف المبكر مع كلام المريض إن الدكتور غيّر الجرعة لازم يتأكد من الطبيب نفسه وتاخد روشتة/أمر موثّق قبل الصرف.",
       "wrong": {
-        "A": "الرفض من غير تواصل بيأخر العلاج؛ الأسهل تتصل بالطبيب.",
-        "B": "تغيير الجرعة على كلام المريض من غير تأكيد مخالف للمعايير.",
-        "C": "تجاهل كلام المريض ممكن يكون غلط لو الطبيب فعلاً غيّر الجرعة.",
-        "E": "إعطاء جرعة جديدة مؤقتة برضو تغيير بدون تأكيد."
+        "A": "Refusing without calling delays care unnecessarily; contact the prescriber directly.\nالتواصل مع الطبيب أسرع وأفضل للمريض.",
+        "B": "Changing directions solely on patient report violates dispensing standards.\nتغيير الجرعة بدون تأكيد الطبيب مخالف.",
+        "C": "Ignoring the report risks underdosing if the prescriber truly doubled the dose.\nتجاهل كلام المريض قد يؤخر جرعة صحيحة.",
+        "E": "Even a one-time unverified dose change bypasses required authorization.\nحتى لمرة واحدة لازم تأكيد الطبيب."
       },
-      "trap_ar": "refuse مقابل contact؛ الصح: verify مع الطبيب.",
+      "trap_ar": "الرفض التام أو تعديل الجرعة على كلام المريض بدون تأكيد.",
       "source": "Dispensing · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "An early refill accompanied by a patient-reported dose change requires contacting the prescriber to confirm and obtain an updated prescription before dispensing.",
+      "rule_en": "Never double/change a chronic prescription dose based solely on patient verbal report — verify with the prescriber and document.",
+      "rule_ar": "ممنوع تعدّل جرعة روشتة بناءً على كلام المريض لوحده — لازم تأكيد موثّق من الطبيب.",
+      "trap_en": "Choosing either flat refusal (delays care) or trusting the patient blindly without verifying."
     },
     {
       "id": "RQ-CVS-286",
@@ -1088,17 +1244,21 @@
         "E": "Low-carbohydrate (keto) diet"
       },
       "ans": "D",
-      "why_ar": "Hypertension Canada بتوصي بالـ DASH diet (خضار، فاكهة، ألبان قليلة الدسم، حبوب كاملة، صوديوم قليل)، وبينزّل الضغط حوالي 11/6 mmHg. بالإضافة لتقليل الصوديوم لأقل من 2000 mg/day ونشاط بدني وتقليل الكحول.",
+      "why_ar": "نظام DASH (فاكهة، خضار، ألبان قليلة الدسم، قليل الصوديوم) له أقوى دليل علمي لخفض الضغط الإضافي.",
       "wrong": {
-        "A": "الصيام المتقطع لوحده مش توصية أساسية في إرشادات الضغط.",
-        "B": "النظام عالي البروتين مش التوصية المثبتة للضغط.",
-        "C": "الـ gluten-free مالوش علاقة بالضغط إلا لو فيه celiac.",
-        "E": "الـ keto مالوش دليل قوي كالـ DASH في تقليل الضغط."
+        "A": "Intermittent fasting alone is not a primary guideline dietary pattern for HTN.\nالصيام المتقطع مش توصية أساسية للضغط.",
+        "B": "High-protein diets are not the proven Hypertension Canada dietary recommendation.\nالنظام عالي البروتين مش التوصية المثبتة.",
+        "C": "Gluten-free diets only apply to celiac disease/sensitivity, not hypertension.\nخالٍ من الجلوتين للسيلياك فقط.",
+        "E": "Keto lacks strong long-term evidence comparable to DASH for BP lowering.\nالكيتو مالوش دليل قوي زي DASH."
       },
-      "trap_ar": "\"balanced diet\" عام؛ الاسم المطلوب = DASH.",
+      "trap_ar": "الوقوع في الدايت المشهورة زي الكيتو أو الصيام المتقطع بدل DASH.",
       "source": "Hypertension Canada · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The DASH dietary pattern (rich in fruits, vegetables, whole grains, low-fat dairy, and low sodium) has the strongest clinical evidence for additional BP reduction.",
+      "rule_en": "DASH + sodium ~2,000 mg/day lowers BP ~11/6 mmHg (strongest guideline dietary pattern).",
+      "rule_ar": "نظام DASH مع تقليل الصوديوم يخفض الضغط بحوالي 11/6 mmHg.",
+      "trap_en": "Falling for popular fad diets (keto, intermittent fasting) instead of DASH."
     },
     {
       "id": "RQ-CVS-302",
@@ -1112,17 +1272,21 @@
         "E": "NSAIDs increase prostaglandins and cause diuresis"
       },
       "ans": "B",
-      "why_ar": "الـ NSAIDs بتقلل الـ prostaglandins في الكلى، فبيحصل احتباس صوديوم وماية وضغط أعلى، وفيه خطر AKI وhyperkalemia (خصوصاً ACEi/ARB + diuretic + NSAID = triple whammy). في النقرس الحاد ممكن colchicine أو corticosteroid بدل NSAID لو لزم.",
+      "why_ar": "الـ NSAIDs (زي indomethacin) بتثبّط prostaglandins الكلى فبتحبس صوديوم ومية وتضعف مفعول captopril وترفع خطر AKI والبوتاسيوم.",
       "wrong": {
-        "A": "نزيف المعدة من الـ NSAID لوحده، مش تداخل مع الـ captopril.",
-        "C": "الـ captopril ما بيزوّدش تأثير الـ indomethacin المضاد للالتهاب.",
-        "D": "فيه تداخل مهم إكلينيكياً على الضغط والكلى.",
-        "E": "الـ NSAIDs بتقلل الـ prostaglandins، مش بتزودهم."
+        "A": "GI bleeding is an independent NSAID toxicity, not the ACEi–NSAID mechanism.\nنزيف المعدة من NSAID نفسه مش من تفاعله مع captopril.",
+        "C": "Captopril does not potentiate indomethacin's anti-inflammatory effect.\ncaptopril مبيزوّدش مفعول indomethacin.",
+        "D": "A clinically major renal/BP interaction definitely exists.\nفي تفاعل مهم جدًا على الضغط والكلى.",
+        "E": "NSAIDs INHIBIT (not increase) prostaglandins, causing retention (not diuresis).\nالعكس: بتقلل الـ prostaglandins وتحبس السوائل."
       },
-      "trap_ar": "اتجاه الـ prostaglandin؛ NSAID = أقل PG = احتباس.",
+      "trap_ar": "عكس اتجاه الـ prostaglandin؛ NSAIDs بتقللها فالشريان الوارد بيضيق!",
       "source": "ACEi-NSAID interaction · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "NSAIDs (indomethacin) inhibit renal prostaglandin synthesis, causing sodium/water retention, blunting ACEi BP lowering, and raising AKI and hyperkalemia risk.",
+      "rule_en": "ACEi/ARB + NSAID = blunted BP effect + ↑ AKI/hyperkalemia (+ diuretic = 'triple whammy'). For acute gout in HTN/CKD, consider short steroid or colchicine instead.",
+      "rule_ar": "تفاعل ACEi مع NSAID: احتباس سوائل وارتفاع ضغط وخطر AKI وبوتاسيوم (مع مدر بول = triple whammy). بديل النقرس: كولشيسين أو كورتيكوستيرويد.",
+      "trap_en": "Reversing prostaglandin direction — NSAIDs DECREASE vasodilatory renal prostaglandins (PGs keep afferent arteriole open!)."
     },
     {
       "id": "RQ-CVS-303",
@@ -1163,17 +1327,21 @@
         "E": "Liver"
       },
       "ans": "E",
-      "why_ar": "الأعضاء المستهدفة للضغط: القلب (LVH، HF، CAD)، المخ (سكتة)، الكلى، العين (retinopathy)، والشرايين. الكبد مش من أعضاء الضغط المستهدفة.",
+      "why_ar": "أعضاء التلف المستهدفة من الضغط هي: القلب، المخ، الكلى، العين، والشرايين الكبيرة — الكبد مش منهم.",
       "wrong": {
-        "A": "مش ده: الضغط من أهم أسباب الفشل الكلوي المزمن.",
-        "B": "مش ده: الشرايين والمخ بيتأثروا (تصلب، سكتة).",
-        "C": "مش ده: القلب بيتأثر بـ LVH وHF وCAD.",
-        "D": "مش ده: العين بيحصل فيها hypertensive retinopathy."
+        "A": "Hypertension is a leading cause of chronic kidney disease.\nالضغط سبب رئيسي لمرض الكلى المزمن.",
+        "B": "Brain/large arteries suffer stroke, atherosclerosis, and aneurysms.\nالمخ والشرايين بيتأثروا بالسكتة والتصلب.",
+        "C": "The heart develops LVH, heart failure, and CAD.\nالقلب بيتأثر بـ LVH وفشل القلب والجلطات.",
+        "D": "The eyes develop hypertensive retinopathy.\nالعين بيحصل فيها اعتلال شبكية."
       },
-      "trap_ar": "EXCEPT؛ الكبد مش target organ.",
+      "trap_ar": "عدم الانتباه لكلمة EXCEPT في آخر السؤال.",
       "source": "Hypertension Canada · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Classic hypertensive target-organ damage affects the heart (LVH/HF/CAD), brain (stroke), kidneys (CKD), eyes (retinopathy), and large arteries — NOT the liver.",
+      "rule_en": "HTN target organs (5): Heart, Brain, Kidneys, Eyes (retina), Arteries (PAD/aortic). Liver is NOT a primary HTN target organ.",
+      "rule_ar": "أعضاء تلف الضغط الخمسة: القلب والمخ والكلى والعين والشرايين (الكبد لأ).",
+      "trap_en": "Missing the word EXCEPT at the end of the stem."
     },
     {
       "id": "RQ-CVS-308",
@@ -1187,17 +1355,21 @@
         "E": "eGFR"
       },
       "ans": "D",
-      "why_ar": "متابعة الـ ACEi/ARB: كرياتينين وeGFR وبوتاسيوم قبل البداية وبعد 1–2 أسبوع، بالإضافة للضغط. ارتفاع الكرياتينين لحد 30% مقبول. وظائف الكبد مش جزء من المتابعة الروتينية.",
+      "why_ar": "متابعة بداية ACEi بتكون للضغط والكرياتينين وeGFR والبوتاسيوم (خلال 1–2 أسبوع)؛ وظائف الكبد مش مطلوبة روتينيًا.",
       "wrong": {
-        "A": "الكرياتينين بيتابع لأن الـ ACEi ممكن يقلل الـ GFR.",
-        "B": "الضغط هو الهدف الأساسي من العلاج.",
-        "C": "البوتاسيوم ممكن يعلى مع الـ ACEi فلازم يتابع.",
-        "E": "الـ eGFR جزء أساسي من متابعة وظائف الكلى."
+        "A": "SCr is essential to detect acute GFR drop (acceptable rise ≤ 30%).\nالكرياتينين أساسي لمراقبة الكلى.",
+        "B": "BP confirms therapeutic efficacy and rules out hypotension.\nالضغط هو الهدف الأساسي.",
+        "C": "K⁺ is essential because reduced aldosterone causes hyperkalemia.\nالبوتاسيوم أساسي لخطر ارتفاعه.",
+        "E": "eGFR tracks kidney function alongside SCr.\neGFR جزء أساسي من متابعة الكلى."
       },
-      "trap_ar": "LEAST؛ الكبد مش من متابعة الـ ACEi.",
+      "trap_ar": "الخلط مع متابعة الكبد للستاتين أو تفويت كلمة LEAST.",
       "source": "Hypertension Canada · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Baseline and 1–2 week follow-up monitoring for ACE inhibitors focuses on BP, SCr, eGFR, and serum K⁺ — liver function tests are NOT routinely required.",
+      "rule_en": "ACEi/ARB early lab check (1–2 wk; up to 2–4 wk): SCr, eGFR, K⁺ + BP. Up to 30% SCr rise is acceptable if stable.",
+      "rule_ar": "متابعة ACEi/ARB خلال 1–2 أسبوع: كرياتينين وeGFR وبوتاسيوم وضغط؛ ارتفاع الكرياتينين حتى 30% مقبول.",
+      "trap_en": "Confusing ACEi monitoring with statin/amiodarone/warfarin monitoring or missing LEAST."
     },
     {
       "id": "RQ-CVS-309",
@@ -1211,17 +1383,21 @@
         "E": "Captopril"
       },
       "ans": "E",
-      "why_ar": "الـ captopril الأكل بيقلل امتصاصه (حوالي 30–40%)، فيتاخد قبل الأكل بساعة. الـ perindopril برضو يفضل قبل الأكل. باقي الـ ACEi مع أو من غير أكل.",
+      "why_ar": "الأكل بيقلل امتصاص captopril بنسبة 30–40%، فيتاخد على معدة فاضية (قبل الأكل بساعة). وبرضو perindopril يفضّل قبل الأكل.",
       "wrong": {
-        "A": "الـ ramipril ممكن يتاخد مع أو من غير أكل.",
-        "B": "الـ lisinopril امتصاصه مش بيتأثر بالأكل.",
-        "C": "الـ fosinopril مش بيتأثر كتير بالأكل.",
-        "D": "الـ enalapril مش بيتأثر بالأكل."
+        "A": "Ramipril may be taken with or without food.\nramipril مع أو بدون أكل.",
+        "B": "Lisinopril absorption is unaffected by food.\nlisinopril مش بيتأثر بالأكل.",
+        "C": "Fosinopril may be taken with or without food.\nfosinopril مش بيتأثر بشكل مهم.",
+        "D": "Enalapril absorption is unaffected by food.\nenalapril مش بيتأثر بالأكل."
       },
-      "trap_ar": "captopril (وperindopril) = معدة فاضية.",
+      "trap_ar": "افتراض إن كل الـ ACEi زي بعض؛ captopril الاستثناء الكلاسيكي.",
       "source": "ACE inhibitors · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Food decreases captopril absorption by ~30–40%, so it should be taken on an empty stomach (1 hour before meals). Perindopril is also ideally taken before food.",
+      "rule_en": "ACEi empty-stomach rule: CAPTOPRIL (1 h before meals) & PERINDOPRIL (before meals). Most others (ramipril, lisinopril, enalapril, fosinopril) = with or without food.",
+      "rule_ar": "معدة فاضية مع ACEi: هي captopril (قبل الأكل بساعة) وperindopril؛ الباقي مع أو بدون أكل.",
+      "trap_en": "Assuming all ACE inhibitors are unaffected by food (most are — captopril is the classic exam exception)."
     },
     {
       "id": "RQ-CVS-315",
@@ -1235,17 +1411,21 @@
         "E": "Liver enzymes monthly"
       },
       "ans": "A",
-      "why_ar": "أي ARB/ACEi (حتى مع thiazide) = كرياتينين وبوتاسيوم قبل البداية وبعد 1–2 أسبوع وبعد أي زيادة جرعة. الـ thiazide ممكن يقلل الصوديوم والبوتاسيوم ويرفع الـ uric acid والسكر.",
+      "why_ar": "أي ARB أو ACEi (حتى في تركيبة مع thiazide) محتاج كرياتينين وبوتاسيوم قبل البداية وبعد 1–2 أسبوع من البداية أو رفع الجرعة.",
       "wrong": {
-        "B": "الكرياتينين لوحده بعد سنة متأخر جداً.",
-        "C": "البوتاسيوم لوحده متأخر جداً؛ لازم كرياتينين كمان وبدري.",
-        "D": "لازم متابعة الكلى والأملاح مع الأدوية دي.",
-        "E": "إنزيمات الكبد مش من المتابعة الروتينية للـ ARB/HCTZ."
+        "B": "Waiting 1 year misses early AKI and skips potassium.\nمتأخر جدًا ومفيش بوتاسيوم.",
+        "C": "6 months is too late and omits serum creatinine.\nمتأخر جدًا ومفيش كرياتينين.",
+        "D": "Electrolyte and renal monitoring is mandatory with ARB/HCTZ.\nالمتابعة ضرورية وإلزامية.",
+        "E": "Monthly liver enzymes are NOT indicated for ARB/thiazide.\nإنزيمات الكبد مش مطلوبة روتينيًا."
       },
-      "trap_ar": "التوقيت؛ ACEi/ARB = 1–2 أسبوع.",
+      "trap_ar": "تأخير التحاليل لـ 6 شهور أو سنة؛ مشاكل الكلى والأملاح بتبان بدري.",
       "source": "Hypertension Canada · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Any ACEi or ARB (even combined with HCTZ) requires baseline SCr and K⁺, repeated 1–2 weeks after starting or dose increases (plus watch Na⁺/glucose/uric acid).",
+      "rule_en": "ACEi/ARB + thiazide monitoring: baseline → 1–2 wk SCr/eGFR/K⁺ (and Na⁺ for thiazide). Repeat after every dose escalation.",
+      "rule_ar": "متابعة ARB/ACEi مع thiazide: قبل البداية ثم بعد 1–2 أسبوع (كرياتينين وبوتاسيوم وصوديوم).",
+      "trap_en": "Picking delayed checks (6 mo–1 y) — acute AKI or hyperkalemia/hyponatremia develops early."
     },
     {
       "id": "RQ-CVS-323",
@@ -1259,17 +1439,21 @@
         "E": "Hydrochlorothiazide"
       },
       "ans": "E",
-      "why_ar": "الثيازيد (خاصة بجرعة عالية) بيعلي السكر (hypokalemia بتقلل إفراز الإنسولين). الـ ACEi/ARB والـ CCB محايدين. الـ beta-blocker ممكن يعلي السكر ويخفي أعراض الهبوط (ما عدا العرق).",
+      "why_ar": "HCTZ (خاصة بالجرعات العالية) بيعلي السكر لأن نقص البوتاسيوم بيقلل إفراز الإنسولين.",
       "wrong": {
-        "A": "الـ ARB محايد ومفيد للكلى في السكري.",
-        "B": "الـ ACEi محايد أو مفيد لحساسية الإنسولين.",
-        "C": "الفيراباميل (non-dihydropyridine CCB) محايد على السكر.",
-        "D": "الـ dihydropyridine CCB محايد على السكر."
+        "A": "Candesartan (ARB) is metabolically neutral and renoprotective in diabetes.\ncandesartan محايد ومفيد لكلى السكري.",
+        "B": "Ramipril (ACEi) is metabolically neutral and may improve insulin sensitivity.\nramipril محايد أو مفيد لحساسية الإنسولين.",
+        "C": "Verapamil (non-DHP CCB) is metabolically neutral.\nverapamil محايد على السكر.",
+        "D": "Amlodipine (DHP-CCB) is metabolically neutral.\namlodipine محايد على السكر."
       },
-      "trap_ar": "نسيان إن الثيازيد بيعلي السكر.",
+      "trap_ar": "نسيان إن الثيازيد هو سبب ارتفاع السكر هنا.",
       "source": "Hypertension Canada · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Hydrochlorothiazide (thiazide diuretic, especially ≥ 25 mg) can worsen insulin sensitivity and reduce insulin release (via hypokalemia), causing hyperglycemia.",
+      "rule_en": "Antihypertensive glucose effects: thiazides & non-selective beta-blockers can raise glucose; ACEi/ARB & CCBs are metabolically neutral/favourable.",
+      "rule_ar": "تأثير أدوية الضغط على السكر: الثيازيد بيرفعه؛ ACEi/ARB وCCBs محايدين أو مفيدين.",
+      "trap_en": "Blaming ACEi/ARB/CCB when thiazide diuretics are the classic drug-induced hyperglycemia culprit."
     },
     {
       "id": "RQ-CVS-326",
@@ -1283,17 +1467,21 @@
         "E": "Clindamycin 600 mg as first choice"
       },
       "ans": "C",
-      "why_ar": "الوقاية: amoxicillin 2 g جرعة واحدة قبلها بـ 30–60 دقيقة (أطفال 50 mg/kg). مع الحساسية: azithromycin/clarithromycin 500 mg أو doxycycline 100 mg؛ الكلينداميسين اتشال (AHA 2021) بسبب C. difficile.",
+      "why_ar": "الوقاية القياسية قبل الأسنان (بدون حساسية بنسلين) هي amoxicillin 2 g بالفم جرعة واحدة قبل الإجراء بـ 30–60 دقيقة (الأطفال: 50 mg/kg).",
       "wrong": {
-        "A": "الوقاية جرعة واحدة قبل الإجراء، مش كورس بعده.",
-        "B": "الفانكوميسين مش للوقاية الروتينية في الأسنان.",
-        "D": "السيبرو ضعيف على الـ viridans streptococci.",
-        "E": "الكلينداميسين مبقاش موصى بيه، ومش أول اختيار من غير حساسية."
+        "A": "Prophylaxis is a single pre-procedure dose, NOT a 7-day post-procedure course.\nجرعة واحدة قبل الإجراء مش كورس بعده.",
+        "B": "IV vancomycin is not standard for routine dental prophylaxis in patients who can take PO.\nمش روتيني في الأسنان.",
+        "D": "Ciprofloxacin has poor viridans streptococcal activity and is not recommended.\nضعيف على viridans streptococci.",
+        "E": "Clindamycin was REMOVED in AHA 2021 due to severe C. difficile risk, and he has no PCN allergy.\nاتشال في AHA 2021، والمريض أصلًا معندوش حساسية."
       },
-      "trap_ar": "اختيار الكلينداميسين من الجايدلاين القديمة.",
+      "trap_ar": "اختيار clindamycin من الجايدلاين القديمة أو كورس 7 أيام بعد الإجراء.",
       "source": "AHA 2021 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "Verified vs AHA 2021 (Canadian endorsed): clindamycin removed due to C. difficile; alternatives = azithromycin/clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g (non-severe PCN allergy).",
+      "why_en": "Standard dental infective endocarditis prophylaxis (no penicillin allergy) is amoxicillin 2 g PO as a SINGLE dose 30–60 minutes before the procedure (peds: 50 mg/kg).",
+      "rule_en": "AHA 2021 IE prophylaxis: Amoxicillin 2 g PO × 1 (30–60 min pre). Penicillin allergy: cephalexin 2 g (non-severe, non-IgE), azithromycin/clarithromycin 500 mg, or doxycycline 100 mg. Clindamycin REMOVED (C. difficile risk!).",
+      "rule_ar": "AHA 2021: amoxicillin 2 g جرعة واحدة. مع الحساسية: azithromycin/clarithromycin 500 mg أو doxycycline 100 mg (أو cephalexin 2 g لو حساسية غير شديدة). اتشال clindamycin بسبب C. difficile!",
+      "trap_en": "Choosing clindamycin (outdated pre-2021 guideline!) or a 7-day post-procedure antibiotic course."
     },
     {
       "id": "RQ-CVS-342",
@@ -1307,17 +1495,21 @@
         "E": "There is no interaction"
       },
       "ans": "A",
-      "why_ar": "Clarithromycin مثبط قوي لـ CYP3A4 → tadalafil يعلى جدًا → هبوط ضغط ودوخة (مع الـ ARB كمان). نقترح azithromycin أو doxycycline بدله، أو نقلل/نوقف tadalafil مؤقتًا.",
+      "why_ar": "clarithromycin مثبط قوي لـ CYP3A4 فيرفع tadalafil جدًا ويسبب هبوط ضغط حاد ودوخة (خصوصًا مع candesartan). البديل المفضل azithromycin أو doxycycline.",
       "wrong": {
-        "B": "Clarithromycin مش بيرفع البوتاسيوم بشكل معروف.",
-        "C": "Tadalafil مش بيقلل فعالية المضاد الحيوي.",
-        "D": "Candesartan مش بيتأثر بـ CYP3A4 بشكل مهم.",
-        "E": "فيه تفاعل CYP3A4 مهم وموثق، وده مش الجواب الصحيح."
+        "B": "Clarithromycin is not a recognized cause of hyperkalemia with ARBs (unlike TMP-SMX!).\nclarithromycin مش بيرفع البوتاسيوم (عكس TMP-SMX!).",
+        "C": "Tadalafil does not reduce clarithromycin efficacy.\ntadalafil مبيأثرش على فعالية المضاد.",
+        "D": "Candesartan is not meaningfully affected by CYP3A4 inhibition.\ncandesartan مبيتأثرش بشكل مهم بـ CYP3A4.",
+        "E": "A clinically significant CYP3A4 interaction DOES occur.\nفي تفاعل حقيقي وموثّق."
       },
-      "trap_ar": "التركيز على الضغط بس ونسيان إن السبب هو مثبط CYP3A4.",
+      "trap_ar": "التركيز على candesartan ونسيان إن التفاعل القوي هو clarithromycin مع tadalafil.",
       "source": "Tadalafil monograph (CYP3A4) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clarithromycin is a strong CYP3A4 inhibitor that significantly elevates tadalafil plasma exposure, risking severe hypotension and dizziness (compounded by candesartan). Prefer azithromycin or doxycycline, or adjust/hold tadalafil.",
+      "rule_en": "PDE5 inhibitors (tadalafil, sildenafil) are CYP3A4 substrates → strong CYP3A4 inhibitors (clarithromycin, ritonavir, ketoconazole) raise hypotension/priapism risk. Also: tadalafil + nitrates CI = 48 h!",
+      "rule_ar": "مثبطات CYP3A4 القوية (زي clarithromycin) بترفع tadalafil وتعمل هبوط ضغط. ملحوظة: فاصل tadalafil مع النترات 48 ساعة!",
+      "trap_en": "Focusing on candesartan–clarithromycin (no classic DDI) and missing the strong CYP3A4–tadalafil interaction."
     },
     {
       "id": "RQ-CVS-022",
