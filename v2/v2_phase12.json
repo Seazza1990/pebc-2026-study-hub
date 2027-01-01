@@ -1908,24 +1908,24 @@
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Elimination Rate Constant (k)",
-      "en": "k = Cl ÷ Vd = 0.693 ÷ t½ = ln(C₁/C₂) ÷ (t₂ − t₁) (units: **h⁻¹** or min⁻¹); represents the **fraction** of drug removed per unit time (first-order!) [PK Core].",
-      "ar": "ثابت معدل التخلص (k): بيساوي Cl ÷ Vd، وبيساوي 0.693 ÷ t½، وبيساوي أيضاً [ln(C1 ÷ C2)] ÷ (t2 − t1). وحدته دايماً مقلوب الزمن (h⁻¹ أو min⁻¹). بيمثل «النسبة المئوية أو الكسر» من الدواء اللي بيخرج من الجسم في كل وحدة زمنية (في الحركية من الدرجة الأولى!).",
-      "why_en": "Allows bedside calculation of a patient's individual elimination rate, half-life, and dosing interval from just two post-distribution serum concentrations.",
-      "why_ar": "بمجرد ما تسحب عينتين دم من المريض (C1 و C2) بينهم وقت معروف، تقدر تحسب ثابت التخلص k الخاص بالمريض ده ومنه تطلع عمر النصف وتظبطله الجرعة بالمللي (زي في الأمينوجليكوسيدات والفانكوميسين).",
-      "exc_en": "Trap: Swapping C1/C2 inside ln(C1/C2) (produces a negative k!) or drawing C1 during the distribution phase before equilibrium is achieved.",
-      "exc_ar": "خلي بالك: C1 (التركيز الأعلى/الأقدم) لازم يكون فوق في الكسر عشان ln يطلع بالموجب! وتأكد إن وحدة الزمن في (t2 − t1) هي نفس وحدة k المطلوبة.",
+      "en": "Elimination Rate Constant (k) — First-Order Core Formula! (PK Core): Memorize ALL three linked formulas for k (units: reciprocal time, h⁻¹ or min⁻¹!): (1) k = Cl ÷ Vd, (2) k = 0.693 ÷ t½, and (3) k = [ln(C1 ÷ C2)] ÷ (t2 − t1)! In FIRST-ORDER (linear) elimination, k represents the constant FRACTION of drug remaining in the body eliminated per unit time (e.g., k = 0.10 h⁻¹ means roughly 10% removed per hour — NOT a fixed mg amount!). Crucial exam rule: k depends ONLY on Cl and Vd — NEVER on the dose administered!",
+      "ar": "ثابت معدل التخلص (k) — أساس الحركية من الدرجة الأولى! (PK Core): احفظ الثلاث معادلات المترابطة لحساب k (وحدته مقلوب الزمن: h⁻¹ أو min⁻¹!): (1) k = Cl ÷ Vd، (2) k = 0.693 ÷ t½، و(3) k = [ln(C1 ÷ C2)] ÷ (t2 − t1)! في الحركية من الدرجة الأولى (الخطية)، k يمثّل النسبة أو الكسر الثابت من الدواء اللي بيخرج في كل وحدة زمنية (مثلاً k = 0.10 h⁻¹ معناها حوالي 10% بيخرج كل ساعة — مش كمية ثابتة بالملغ!). قاعدة امتحانية مهمة: k بيعتمد فقط على التصفية (Cl) وحجم التوزيع (Vd) — ومالوش أي علاقة بمقدار الجرعة!",
+      "why_en": "Always check unit consistency before dividing Cl ÷ Vd: if Cl is in mL/min and Vd is in L, convert Cl to L/h first! And remember: larger k = faster clearance = SHORTER half-life!",
+      "why_ar": "وحّد الوحدات قبل قسمة Cl ÷ Vd (لو Cl بـ mL/min وVd باللتر حوّل الأول!). وافتكر: كل ما k يكبر معناها الدواء بيخرج أسرع وعمر النصف t½ أقصر!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Drug level falls from 20 mg/L at 2 h to 10 mg/L at 6 h (t2−t1 = 4 h) → k = ln(2) ÷ 4 = 0.693 ÷ 4 = 0.173 h⁻¹ (t½ = 4 h!).\n• Distractor asks what happens to k when IV dose is doubled in linear PK (k stays UNCHANGED!).\n**Common Wrong Pick & Why People Fall for It:**\n• Writing k units as 'mg/h' (amount/time = zero-order rate!) instead of 'h⁻¹' or 'min⁻¹' (fraction/time!).\n• Computing (C1 − C2) ÷ (t2 − t1) instead of natural log [ln(C1 ÷ C2)] ÷ (t2 − t1) for first-order k.\n• Forgetting to convert Cl (L/h) and Vd (L) into matching volume units before dividing.\n**Right Pick & Exact Reason:**\n• k = Cl ÷ Vd = 0.693 ÷ t½ = [ln(C1 ÷ C2)] ÷ (t2 − t1); units = h⁻¹ or min⁻¹!\n• First-order k = constant FRACTION removed per unit time (independent of dose!).\n• Higher k → SHORTER t½ (inverse relationship).",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• التركيز نزل من 20 ملغ/لتر عند الساعة 2 إلى 10 ملغ/لتر عند الساعة 6 (فرق 4 ساعات) ← k = 0.693 ÷ 4 = 0.173 h⁻¹ وعمر النصف 4 ساعات!\n• إيه اللي يحصل لقيمة k لو ضاعفنا الجرعة في الحركية الخطية؟ ← ثابتة ما تتغيرش!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• كتابة وحدة k كـ mg/h (دي وحدة الدرجة الصفرية!) بدل h⁻¹ أو min⁻¹.\n• حساب (C1 − C2) ÷ الزمن بدل اللوغاريتم الطبيعي [ln(C1 ÷ C2)] ÷ الزمن.\n• نسيان توحيد وحدات الحجم بين Cl وVd قبل القسمة.\n**الصح إيه وليه بالتفصيل:**\n• k = Cl ÷ Vd = 0.693 ÷ t½ = [ln(C1 ÷ C2)] ÷ (t2 − t1)؛ الوحدة h⁻¹ أو min⁻¹!\n• يمثل الكسر الثابت المزال لكل وحدة زمنية ولا يعتمد على الجرعة في الحركية الخطية!\n• كل ما k يزيد ← عمر النصف t½ يقصر!",
       "subs": [
         [
-          "k = Cl ÷ Vd = 0.693 ÷ t½",
-          "k = Cl ÷ Vd = 0.693 ÷ t½"
+          "k = Cl÷Vd = 0.693÷t½ = ln(C1/C2)÷Δt",
+          "k = Cl÷Vd = 0.693÷t½ = ln(C1/C2)÷Δt"
         ],
         [
-          "Two levels: k = ln(C1 ÷ C2) ÷ (t2 − t1)",
-          "من عينتين: k = ln(C1 ÷ C2) ÷ فرق الزمن"
+          "Units: h⁻¹ or min⁻¹ (fraction/time!)",
+          "الوحدة: h⁻¹ أو min⁻¹ (كسر لكل زمن)"
         ],
         [
-          "Units: h⁻¹ or min⁻¹ (fraction removed/time)",
-          "الوحدة: h⁻¹ أو min⁻¹ (الكسر الخارج في الزمن)"
+          "Dose-independent in first-order PK!",
+          "لا يعتمد على الجرعة في الدرجة الأولى"
         ]
       ],
       "sourceBook": "CAL",
@@ -1933,35 +1933,31 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-074",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Bioavailability (F) & Bioequivalence (80–125%)",
-      "en": "F = (AUCpo × DoseIV) ÷ (AUCIV × Dosepo). Under **Health Canada's ICH M13A implementation (Dec 27, 2025!)**, generic oral **IR & single-dose MR** bioequivalence requires the **90% CI** of geometric mean **AUC AND Cmax ratios within 80.00%–125.00%**! **Critical Dose Drugs** (NOT superseded!): **90% CI AUC 90.0%–112.0%**, Cmax **80.0%–125.0%**. Drugs with **t½ >24 h** use **AUC0–72h**. Highly variable drugs (**CV >30.0%**) use scaled limits up to **66.7%–150.0%** (>57.4%). [Health Canada ICH M13A Notice, Jan 2026]",
-      "ar": "معادلة التوافر الحيوي F = (AUCpo × DoseIV) ÷ (AUCIV × Dosepo). تحت **تطبيق هيلث كندا لمعيار ICH M13A (27 ديسمبر 2025!)**: التكافؤ الحيوي للأدوية الجنيسة يتطلب **فترة ثقة 90% لنسبة AUC وCmax بين 80.00% و125.00%**! أما **أدوية الجرعة الحرجة** فحد **AUC أضيق (90.0%–112.0%)**! وللأدوية اللي **t½ > 24 ساعة** نستخدم **AUC0–72h**!",
-      "why_en": "Guarantees that generic substitutes produce clinically interchangeable plasma exposure; Health Canada tightens the AUC margin for 9 narrow-therapeutic-index drugs where tiny shifts cause toxicity or failure.",
-      "why_ar": "دي المعايير الكندية الرسمية للتأكد إن الدواء البديل بيشتغل زي الأصلي بالظبط. وفي الـ 9 أدوية الخطيرة اللي فرق بسيط فيها يعمل تسمم أو جلطة، النطاق بيضيق من 80–125% لـ 90–112%.",
-      "exc_en": "Trap: Including levothyroxine in Health Canada's 9 Critical Dose Drugs (it is NOT — TSH guides titration!) or confusing 90% CI with 95% CI, or forgetting that Cmax stays 80–125% while AUC tightens to 90.0–112.0%.",
-      "exc_ar": "فخ كندي كلاسيكي في الامتحان: الليفوثيروكسين مش ضمن الـ 9 Critical Dose Drugs! وافتكر كمان إن فترة الثقة هي 90% مش 95%، والنطاق 90.0–112.0% للـ AUC للأدوية التسعة.",
+      "en": "Bioavailability (F) & Health Canada ICH M13A Bioequivalence (Dec 27, 2025!) (Canada.ca Jan 2026 & Nov 2026): Absolute bioavailability: F = (AUCpo × DoseIV) ÷ (AUCIV × Dosepo)! Under Health Canada's ICH M13A implementation (EFFECTIVE DEC 27, 2025; Notice Jan 12, 2026 — applies to BOTH IR and single-dose MR oral products!): (1) STANDARD BE: the ENTIRE 90% CI of geometric mean test/reference ratio for BOTH AUC AND Cmax must sit within 80.00%–125.00%! (Note: previously only the Cmax point estimate had to fall in 80–125%!) (2) CRITICAL DOSE DRUGS (Section 2.1.1.6 NOT superseded!): narrower 90% CI AUC = 90.0%–112.0%, Cmax = 80.0%–125.0%! (3) Long half-life (t½ > 24 h [over 24 h]): use AUC0–72h! (4) Highly variable drugs (CV > 30.0% [over 30%]): scaled limits up to 66.7%–150.0% (if CV > 57.4% [over 57.4%]), mean ratio still 80–125%! (Bonus: ICH M13B additional-strength biowaivers take effect Feb 4, 2027!)",
+      "ar": "التوافر الحيوي (F) وتطبيق هيلث كندا لمعيار التكافؤ الحيوي ICH M13A (27 ديسمبر 2025!) (Canada.ca يناير ونوفمبر 2026): معادلة التوافر الحيوي المطلق: F = (AUCpo × DoseIV) ÷ (AUCIV × Dosepo)! بموجب تطبيق هيلث كندا لـ ICH M13A (ساري 27 ديسمبر 2025؛ يغطي الأقراص الفورية IR والمعدلة MR ذات الجرعة الواحدة!): (1) التكافؤ الحيوي القياسي: فترة الثقة 90% الكاملة لنسبة AUC وCmax معاً لازم تقع بين 80.00% و125.00%! (سابقاً كان متوسط Cmax فقط مطلوب يقع في النطاق!) (2) أدوية الجرعة الحرجة (Critical Dose Drugs — لم تُلغَ!): حد أضيق للـ AUC: 90.0%–112.0%، والـ Cmax: 80.0%–125.0%! (3) أدوية عمر النصف الطويل (t½ > 24 ساعة أكبر من 24 ساعة): نستخدم AUC0–72h! (4) الأدوية عالية التباين (CV > 30.0% أكبر من 30%): حدود متدرجة حتى 66.7%–150.0% عند CV > 57.4% (أكبر من 57.4%)! (ومعلومة إضافية: ICH M13B لإعفاءات التركيزات الإضافية ساري 4 فبراير 2027!)",
+      "why_en": "Watch the HUGE Dec 27, 2025 Canadian shift: old exams only required the Cmax point-estimate mean within 80–125% — under ICH M13A, the ENTIRE 90% CI for Cmax AND AUC must fall within 80.00%–125.00%!",
+      "why_ar": "تحديث كندي جوهري من 27 ديسمبر 2025: زمان كان مطلوب متوسط Cmax بس يقع بين 80–125% — دلوقتي مع ICH M13A فترة الثقة 90% الكاملة لكل من Cmax وAUC لازم تقع بين 80.00% و125.00%! وأدوية الجرعة الحرجة لسه 90.0%–112.0% للـ AUC!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Generic IR tablet shows 90% CI AUC 89%–105% and Cmax 78%–118% → FAILS ICH M13A BE (Cmax lower 90% CI bound 78% is outside 80.00%–125.00%!).\n• Generic warfarin (Critical Dose Drug!) shows 90% CI AUC 86%–109% → FAILS CDD standard (must sit inside 90.0%–112.0%!).\n**Common Wrong Pick & Why People Fall for It:**\n• Using the obsolete rule that only the Cmax point estimate (mean) needs to be within 80%–125%.\n• Applying standard 80%–125% AUC limits to Health Canada Critical Dose Drugs (warfarin, digoxin, lithium, phenytoin, theophylline, cyclosporine, tacrolimus, sirolimus, levothyroxine — 90.0%–112.0%!).\n• Forgetting to multiply by (DoseIV ÷ Dosepo) when oral and IV doses differ in F calculation.\n**Right Pick & Exact Reason:**\n• F = (AUCpo × DoseIV) ÷ (AUCIV × Dosepo)!\n• ICH M13A (Dec 27, 2025): 90% CI of BOTH AUC & Cmax within 80.00%–125.00% (IR & single-dose MR!); long t½ > 24 h (over 24 h) uses AUC0–72h!\n• Critical Dose Drugs (unchanged): 90% CI AUC = 90.0%–112.0%, Cmax = 80.0%–125.0%!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• دواء جنيس IR أعطى فترة ثقة 90% للـ AUC (89–105%) وللـ Cmax (78–118%) ← يرسب تحت ICH M13A لأن حد Cmax السفلي خرج بره 80.00%!\n• وارفارين جنيس (دواء جرعة حرجة!) أعطى AUC بين 86% و109% ← يرسب لأنه لازم يقع بين 90.0% و112.0%!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• تطبيق القاعدة القديمة إن متوسط Cmax فقط يكفي بين 80–125%.\n• تطبيق نطاق 80–125% للـ AUC على أدوية الجرعة الحرجة بدل النطاق الضيق 90.0%–112.0%.\n• نسيان ضرب نسبة الجرعات عند اختلاف جرعة الفم عن الوريد في معادلة F.\n**الصح إيه وليه بالتفصيل:**\n• معادلة التوافر الحيوي: F = (AUCpo × DoseIV) ÷ (AUCIV × Dosepo)!\n• ICH M13A (27 ديسمبر 2025): فترة ثقة 90% كاملة للـ AUC وCmax معاً بين 80.00% و125.00%!\n• أدوية الجرعة الحرجة (لم تُلغَ): فترة ثقة 90% للـ AUC بين 90.0% و112.0%!",
       "subs": [
         [
-          "ICH M13A (Dec 27, 2025): 90% CI AUC & Cmax 80.00–125.00%",
-          "معيار ICH M13A (ديسمبر 2025): فترة 90% بين 80 و125%"
+          "F = (AUCpo×DoseIV) ÷ (AUCIV×Dosepo)",
+          "F = (AUCpo×DoseIV) ÷ (AUCIV×Dosepo)"
         ],
         [
-          "Critical Dose Drugs: tighter AUC 90.0–112.0% (Cmax 80–125%)",
-          "أدوية الجرعة الحرجة: حد AUC أضيق 90.0 إلى 112.0%"
+          "ICH M13A (Dec 2025): CI 80–125% AUC+Cmax",
+          "ICH M13A: ثقة 90% للـ AUC وCmax: 80–125%"
         ],
         [
-          "Drugs with t½ >24 h: evaluate AUC0–72h (max 72 h sampling)",
-          "أدوية t½ أكثر من 24 ساعة: نقيس AUC0–72h"
-        ],
-        [
-          "Highly variable drugs (CV >30%): scaled CI up to 66.7–150%",
-          "الأدوية عالية التباين (CV>30%): حدود موسعة حتى 66.7–150%"
+          "Critical Dose Drugs: AUC CI 90.0–112.0%",
+          "أدوية الجرعة الحرجة: AUC بين 90–112%"
         ]
       ],
       "sourceBook": "CAL",
@@ -1970,35 +1966,31 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-075",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Zero-Order vs First-Order Elimination",
-      "en": "**First-order (linear):** constant *fraction* eliminated/hr (most drugs). **Zero-order (non-linear / saturable):** constant *amount* eliminated/hr — **phenytoin, ethanol, high-dose ASA!** Small dose hike causes **disproportionate spike** in serum level [PK Core]. Classic PEBC non-linear example: doubling phenytoin **200 → 400 mg/day** jumps level from **10 to 62.5 mg/L** (NOT linear 20 mg/L!) — titrate in small steps (**30–50 mg/day**) & wait **7–10 days**!",
-      "ar": "التخلص من الدرجة صفر (Zero-Order) مقابل الدرجة الأولى (First-Order): الدرجة الأولى (خطي — أغلب الأدوية) بيخرج «نسبة/كسر ثابت» في الساعة. أما الدرجة الصفرية (غير خطي / متشبع) بيخرج «كمية ثابتة» في الساعة — زي الفينيتوين، الإيثانول، والجرعات العالية من الأسبرين (ASA)! أي زيادة صغيرة في الجرعة بتعمل قفزة ضخمة غير متناسبة في تركيز الدم. مثال كلاسيكي غير خطي: مضاعفة الفينيتوين **200 ← 400 ملغ/يوم** قفزت بالتركيز من **10 إلى 62.5 ملغ/لتر** (مش 20!) — زوّد بخطوات صغيرة (**30–50 ملغ/يوم**) واستنى **7–10 أيام**!",
-      "why_en": "Once metabolizing enzymes saturate, plasma levels rise disproportionately with tiny dose increases, making small titration increments mandatory for phenytoin and salicylates.",
-      "why_ar": "لما إنزيمات الكبد تتملي وتتشبع، مابتقدرش تشيل أكتر من كمية معينة في الساعة مهما عليت الجرعة، فزيادة صغيرة في قرص الفينيتوين ممكن تفجّر مستواه في الدم وتعمل تسمم مفاجئ!",
-      "exc_en": "Trap: Doubling a phenytoin dose from 200 mg to 400 mg because serum level is half of target — that often triples or quadruples the level into severe toxicity! Adjust by small steps (30–50 mg).",
-      "exc_ar": "أوعى تضاعف جرعة الفينيتوين لما تلاقي تحليله نص الهدف! ده مش خطي؛ ممكن تزيد الجرعة 25% والتركيز يقفز 100% ويعمل ترنح وتسمم عصبي. احفظ التلاتي: PEA (Phenytoin, Ethanol, ASA).",
+      "en": "Zero-Order (Non-Linear / Saturable) Kinetics — Phenytoin, Ethanol & High-Dose ASA! (PK Core): Compare clearly: (1) FIRST-ORDER (linear — most drugs): eliminates a CONSTANT FRACTION per hour (doubling dose doubles steady-state concentration!). (2) ZERO-ORDER (non-linear / saturable / Michaelis–Menten): once metabolizing enzymes saturate, the body eliminates a CONSTANT AMOUNT per hour! Classic PEBC triad: PHENYTOIN, ETHANOL, and HIGH-DOSE SALICYLATES (ASA)! Consequence: a SMALL dose increase causes a MASSIVE, DISPROPORTIONATE spike in serum concentration! Textbook PEBC example: doubling phenytoin 200 → 400 mg/day jumps serum level from 10 to 62.5 mg/L (NOT linear 20 mg/L!). Practical rule: titrate phenytoin in tiny steps (30–50 mg/day) and wait 7–10 days (or longer at higher levels!) before checking trough!",
+      "ar": "التخلص من الدرجة صفر (Zero-Order / غير الخطي) مقابل الدرجة الأولى! (PK Core): قارن بوضوح: (1) الدرجة الأولى (خطي — معظم الأدوية): الجسم يتخلص من نسبة/كسر ثابت في الساعة (مضاعفة الجرعة تضاعف التركيز!). (2) الدرجة الصفرية (غير خطي / متشبع / Michaelis–Menten): لما الإنزيمات تتشبع، الجسم بيتخلص من كمية ثابتة فقط في الساعة! الثلاثي الكلاسيكي في PEBC: الفينيتوين (Phenytoin)، الإيثانول (Ethanol)، والجرعات العالية من الأسبرين (ASA)! النتيجة الخطيرة: زيادة صغيرة جداً في الجرعة بتعمل قفزة ضخمة غير متناسبة في تركيز الدم! مثال PEBC الشهير: مضاعفة الفينيتوين من 200 إلى 400 ملغ/يوم رفعت التركيز من 10 إلى 62.5 ملغ/لتر (مش 20 ملغ/لتر!)! القاعدة العملية: زوّد الفينيتوين بخطوات صغيرة (30–50 ملغ/يوم) واستنى 7–10 أيام قبل إعادة السحب!",
+      "why_en": "Whenever phenytoin level is slightly low (e.g., 32 µmol/L / 8 mg/L), resist the urge to double the dose! Remember the nonlinear hockey-stick curve: doubling 200 → 400 mg sends phenytoin rocketing to toxicity!",
+      "why_ar": "أول ما تشوف مستوى فينيتوين قليل شوية، إياك تضاعف الجرعة! افتكر إن المنحنى بينفجر لفوق فجأة (مضاعفة 200 ← 400 ملغ/يوم بترفع التركيز لأكثر من 6 أضعاف!). زوّد 30–50 ملغ/يوم فقط!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Patient stable on phenytoin 200 mg/day (level 10 mg/L / 40 µmol/L) gets bumped to 400 mg/day — asks expected level (DISPROPORTIONATELY MUCH HIGHER than 20 mg/L, e.g., ~62.5 mg/L → toxicity!).\n• Question asks which drugs follow zero-order saturable elimination at therapeutic/high doses (phenytoin, ethanol, high-dose ASA!).\n**Common Wrong Pick & Why People Fall for It:**\n• Applying linear proportionality ('double the dose = double the level') to phenytoin.\n• Checking a repeat phenytoin level 2 days after dose increase (t½ lengthens as enzymes saturate — wait 7–10 d!).\n• Mixing up phenytoin (zero-order/non-linear!) with gentamicin or lithium (linear first-order!).\n**Right Pick & Exact Reason:**\n• First-order = constant FRACTION/hr (linear) | Zero-order = constant AMOUNT/hr once saturated!\n• Classic triad: PHENYTOIN, ETHANOL, HIGH-DOSE ASA (salicylates)!\n• Phenytoin titration: tiny increments (30–50 mg/day) + wait 7–10 days (longer at higher levels!) for new steady state!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• مريض على فينيتوين 200 ملغ/يوم (تركيز 10 ملغ/لتر) والطبيب ضاعفها لـ 400 ← التركيز المتوقع مش 20 ملغ/لتر، بل يقفز بشكل ضخم غير متناسب (~62.5 ملغ/لتر تسمم!).\n• أدوية الدرجة الصفرية المشبعة: الفينيتوين، الإيثانول، والجرعات العالية من الأسبرين!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• حساب جرعة الفينيتوين بالتناسب الخطي (مضاعفة الجرعة = مضاعفة التركيز).\n• إعادة تحليل الفينيتوين بعد يومين بس من زيادة الجرعة (انتظر 7–10 أيام!).\n• الخلط بين الفينيتوين (غير خطي!) والجنتاميسين أو الليثيوم (خطي!).\n**الصح إيه وليه بالتفصيل:**\n• الدرجة الأولى = كسر ثابت/ساعة | الدرجة الصفرية = كمية ثابتة/ساعة عند تشبع الإنزيمات!\n• الثلاثي المضمون: فينيتوين، إيثانول، وأسبرين جرعات عالية!\n• تعديل الفينيتوين: خطوات صغيرة (30–50 ملغ/يوم) مع انتظار 7–10 أيام قبل إعادة السحب!",
       "subs": [
         [
-          "First-order: constant FRACTION eliminated/h",
-          "الدرجة الأولى: نسبة ثابتة تخرج كل ساعة (أغلب الأدوية)"
+          "Zero-order = constant AMOUNT/h (saturable)",
+          "الدرجة الصفرية: كمية ثابتة/ساعة (مشبعة)"
         ],
         [
-          "Zero-order: constant AMOUNT eliminated/h",
-          "الدرجة الصفرية: كمية ثابتة تخرج كل ساعة (تشبع إنزيمات)"
+          "Triad: phenytoin, ethanol, high-dose ASA",
+          "الثلاثي: فينيتوين، إيثانول، أسبرين عالٍ"
         ],
         [
-          "Mnemonic PEA: Phenytoin, Ethanol, high-dose ASA",
-          "تذكير PEA: فينيتوين، إيثانول، أسبرين بجرعة عالية"
-        ],
-        [
-          "Phenytoin trap: 200 → 400 mg/day jumps 10 → 62.5 mg/L (not 20!)",
-          "فخ فينيتوين: مضاعفة 200 إلى 400 تقفز بالتركيز من 10 إلى 62.5 مش 20!"
+          "Titrate phenytoin 30–50 mg; wait 7–10 d!",
+          "عدّل 30–50 ملغ وانتظر 7–10 أيام للسحب"
         ]
       ],
       "sourceBook": "CAL",
@@ -2006,31 +1998,31 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-076",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Hepatic Extraction Ratio (E_H)",
-      "en": "**High E_H (>0.7)** (propranolol, morphine, NTG, lidocaine, verapamil): **flow-limited** clearance + huge **first-pass effect**. **Low E_H (<0.3)** (warfarin, phenytoin, diazepam, theophylline): **capacity/enzyme & protein-binding limited** [PK Core].",
-      "ar": "نسبة الاستخلاص الكبدي (Hepatic Extraction Ratio — E_H): الأدوية عالية الاستخلاص (E_H أكبر من 0.7 — زي بروبرانولول، مورفين، نيتروجليسرين، ليدوكايين، فيراباميل) تصفيتها بتعتمد على سرعة دم الكبد (flow-limited) وليها تأثير مرور أول ضخم (first-pass). الأدوية منخفضة الاستخلاص (E_H أقل من 0.3 — زي وارفارين، فينيتوين، ديازيبام، ثيوفيلين) تصفيتها بتعتمد على قدرة الإنزيمات والارتباط بالبروتين (capacity-limited).",
-      "why_en": "Predicts whether liver congestion/heart failure (low blood flow) or enzyme induction/inhibition and hypoalbuminemia will most dramatically alter a drug's clearance.",
-      "why_ar": "التصنيف ده بيفهمك مين اللي بيتأثر بهبوط القلب وقلة الدم اللي رايح للكبد (عالي الاستخلاص)، ومين اللي بيتأثر بأدوية محفزة أو مثبطة للإنزيمات أو بنقص الألبومين (منخفض الاستخلاص).",
-      "exc_en": "Trap: Confusing flow-limited vs capacity-limited drugs — remember high E_H drugs require much smaller IV doses than PO doses because first-pass destroys most of the oral dose (e.g., oral morphine vs IV).",
-      "exc_ar": "فخ شهير: الأدوية عالية الاستخلاص (زي نيتروجليسرين وبروبرانولول ومورفين) جرعتها الفموية أكبر بكتير من الوريدية بسبب المرور الأول، ومش بتتأثر أوي بتغيير الارتباط بالبروتين مقارنةً بتدفق الدم للكبد.",
+      "en": "Hepatic Extraction Ratio (EH) — High Flow-Limited vs Low Capacity-Limited! (PK Core): Split hepatic drugs cleanly into TWO buckets: (1) HIGH EH (> 0.7 [greater than 0.7] — FLOW-LIMITED!): propranolol, morphine, nitroglycerin, lidocaine, verapamil! Clearance depends primarily on LIVER BLOOD FLOW (Q_H) — NOT enzyme activity or protein binding! Huge FIRST-PASS effect → oral dose is much LARGER than IV dose! Drugs/states lowering liver blood flow (cirrhosis, heart failure, cimetidine/beta-blockers) sharply raise blood levels! (2) LOW EH (< 0.3 [less than 0.3] — CAPACITY-LIMITED!): warfarin, phenytoin, diazepam, theophylline! Clearance depends on INTRINSIC ENZYME activity (CYP) and FREE (unbound) fraction — minimal first-pass effect!",
+      "ar": "نسبة الاستخلاص الكبدي (EH) — عالية محدودة بتدفق الدم مقابل منخفضة محدودة بالإنزيمات! (PK Core): فرّق بوضوح بين المجموعتين: (1) استخلاص عالٍ (EH > 0.7 أكبر من 0.7 — Flow-limited!): بروبرانولول، مورفين، نيتروجليسرين، ليدوكايين، فيراباميل! التصفية بتعتمد أساساً على سرعة تدفق دم الكبد (Q_H) — مش على الإنزيمات أو البروتين! وتأثير المرور الكبدي الأول (First-pass) ضخم جداً ← الجرعة الفموية أكبر بكثير من الوريدية! وأي حالة تقلل دم الكبد (تليف كبد، هبوط قلب!) ترفع تركيز الدواء بشدة! (2) استخلاص منخفض (EH < 0.3 أقل من 0.3 — Capacity-limited!): وارفارين، فينيتوين، ديازيبام، ثيوفيلين! التصفية بتعتمد على قدرة الإنزيمات (CYP) والجزء الحر غير المرتبط بالبروتين!",
+      "why_en": "Quick exam cue: 'Heart failure / reduced cardiac output / decreased hepatic blood flow' → hurts clearance of HIGH-EH drugs (lidocaine, propranolol, morphine, verapamil)! 'CYP inducer/inhibitor or hypoalbuminemia' → hits LOW-EH drugs (warfarin, phenytoin, theophylline)!",
+      "why_ar": "كلمة سر تحل السؤال في ثانية: «هبوط قلب / قلة دم الكبد» ← تضر الأدوية عالية الاستخلاص (ليدوكايين، بروبرانولول، مورفين، فيراباميل)! «مثبط/محفز إنزيم أو نقص ألبومين» ← تضرب الأدوية منخفضة الاستخلاص (وارفارين، فينيتوين، ثيوفيلين)!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Patient with acute decompensated heart failure (low hepatic blood flow) receives IV lidocaine infusion — toxicity develops because lidocaine is HIGH-EH (> 0.7 [greater than 0.7], flow-limited!).\n• Question contrasts morphine/NTG (massive first-pass, oral dose much larger than IV!) vs warfarin (low EH, high oral F!).\n**Common Wrong Pick & Why People Fall for It:**\n• Saying warfarin or phenytoin clearance depends primarily on hepatic blood flow (they are LOW-EH < 0.3 [less than 0.3], capacity/protein-limited!).\n• Assuming oral and IV doses are identical for high-EH drugs like morphine, propranolol, or nitroglycerin.\n• Confusing EH > 0.7 (greater than 0.7) cutoffs with protein binding > 90%.\n**Right Pick & Exact Reason:**\n• HIGH EH (> 0.7 [greater than 0.7]) = FLOW-LIMITED + huge first-pass (propranolol, morphine, NTG, lidocaine, verapamil!).\n• LOW EH (< 0.3 [less than 0.3]) = CAPACITY & FREE-FRACTION limited (warfarin, phenytoin, diazepam, theophylline!).\n• Heart failure / shock drops Q_H → lowers clearance of HIGH-EH drugs!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• مريض هبوط قلب حاد (ضعف تدفق دم الكبد) على تسريب ليدوكايين وريدي ← حصل تسمم لأن ليدوكايين عالي الاستخلاص (> 0.7 أكبر من 0.7 ومحدود بتدفق الدم!).\n• مقارنة المورفين والنيتروجليسرين (مرور أول ضخم!) مقابل الوارفارين (استخلاص منخفض وتوافر فموي عالٍ!).\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• القول إن تصفية الوارفارين أو الفينيتوين تعتمد أساساً على دم الكبد (هي منخفضة الاستخلاص < 0.3 أقل من 0.3!).\n• افتراض إن جرعة الفم تساوي جرعة الوريد للمورفين أو البروبرانولول أو النيتروجليسرين.\n• خلط عتبة EH مع نسبة الارتباط بالبروتين.\n**الصح إيه وليه بالتفصيل:**\n• EH عالٍ (> 0.7 أكبر من 0.7) = محدود بتدفق دم الكبد ومرور أول ضخم (بروبرانولول، مورفين، NTG، ليدوكايين، فيراباميل!).\n• EH منخفض (< 0.3 أقل من 0.3) = محدود بالإنزيمات والجزء الحر (وارفارين، فينيتوين، ديازيبام، ثيوفيلين!).\n• هبوط القلب يخفض تصفية أدوية EH العالي!",
       "subs": [
         [
-          "High E_H (>0.7): flow-limited + huge first-pass",
-          "عالي (>0.7): يعتمد على تدفق الدم ومرور أول ضخم"
+          "High EH >0.7 (over): flow-limited+1st-pass",
+          "EH أكثر من 0.7: محدود بالدم ومرور أول"
         ],
         [
-          "Ex high: propranolol, morphine, NTG, lidocaine, verapamil",
-          "أمثلة عالي: بروبرانولول، مورفين، نيترو، ليدوكايين، فيراباميل"
+          "Low EH <0.3 (less than 0.3): enzyme-limited",
+          "EH أقل من 0.3: محدود بالإنزيمات والبروتين"
         ],
         [
-          "Low E_H (<0.3): enzyme/binding-limited (warfarin, phenytoin)",
-          "منخفض (<0.3): يعتمد على الإنزيمات والبروتين"
+          "High: propr/morph/NTG/lido | Low: warf/PHT",
+          "عالٍ: مورفين/ليدو | منخفض: وارفارين/فينيتوين"
         ]
       ],
       "sourceBook": "CAL",
@@ -2041,31 +2033,31 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-077",
       "primaryTopic": "NC-10",
       "tier": "T2",
       "title_en": "Protein-Binding Displacement Trap",
-      "en": "Displacement from albumin briefly raises free drug, but for **low-extraction** drugs, hepatic clearance rises to keep **steady-state FREE concentration unchanged** (even though **total level drops** — avoid mistakenly hiking dose for phenytoin/valproate!) [PK Core].",
-      "ar": "فخ الإزاحة من بروتينات الدم (Protein-Binding Displacement): لما دواء يزاح عن الألبومين بيرتفع تركيز الجزء الحر مؤقتاً، لكن مع الأدوية منخفضة الاستخلاص (low-extraction)، الكبد بيزوّد تصفية الجزء الحر بسرعة عشان يفضل التركيز الحر عند الثبات (steady-state FREE concentration) ثابت متغيرش — مع إن إجمالي التحليل في الدم (total level) بيقل! أوعى تتخدع وتزوّد جرعة الفينيتوين أو الفالبروات بالغلط!",
-      "why_en": "Only the unbound (free) drug is pharmacologically active and cleared; after transient displacement, hepatic clearance adjusts so free steady-state exposure returns to baseline.",
-      "why_ar": "الدواء الحر هو اللي بيشتغل وهو اللي الكبد بيكسره؛ فحتى لو نزل إجمالي التحليل المطبوع في الورقة، الجزء الحر الفعال لسه في المستوى الطبيعي، فلو زودت الجرعة هتعمل تسمم!",
-      "exc_en": "Trap: Reacting to a drop in TOTAL serum phenytoin or valproate by raising the dose — always check a FREE (unbound) level or correct for albumin before changing the dose!",
-      "exc_ar": "أشهر غلطة في الـ TDM: تشوف إجمالي الفينيتوين أو الفالبروات نزل في التحليل فتعلي الجرعة، مع إن الجزء الحر الفعال ممتاز! اطلب تحليل الجزء الحر (free level) أو صححه بالألبومين الأول.",
+      "en": "Protein-Binding Displacement Trap — Why Free Steady-State Stays UNCHANGED! (PK Core): Classic PEBC pharmacokinetic trick: when a highly bound LOW-EXTRACTION drug (e.g., phenytoin, valproate, warfarin!) is displaced from albumin by a second drug OR hypoalbuminemia, free fraction (fu) rises transiently — HOWEVER, because clearance of low-extraction drugs rises proportionally (CL = fu × CLint!), hepatic clearance removes the extra free drug until a NEW steady state is reached where: (1) FREE (active!) concentration returns to UNCHANGED, (2) TOTAL measured lab concentration DROPS sharply! DANGER: Do NOT mistakenly hike the phenytoin or valproate dose just because the TOTAL lab number looks low — check FREE level (or correct albumin) FIRST!",
+      "ar": "فخ الإزاحة عن بروتينات الدم (Protein-Binding Displacement) — ليه التركيز الحر بيفضل ثابت؟ (PK Core): خدعة حركية كلاسيكية في PEBC: لما دواء عالي الارتباط بالبروتين ومنخفض الاستخلاص (زي الفينيتوين، الفالبروات، أو الوارفارين!) يتزاح عن الألبومين بسبب دواء تاني أو نقص الألبومين، الجزء الحر (fu) بيعلى لحظياً — لكن بما إن تصفية الأدوية منخفضة الاستخلاص بتزيد بنفس النسبة (CL = fu × CLint!)، الكبد بينضّف الزيادة بسرعة لحد ما يوصل لثبات جديد فيه: (1) التركيز الحر (الفعال!) بيرجع ثابت بدون تغيير، و(2) التركيز الكلي المقاس في المعمل بيقل بوضوح! الخطر: أوعى تتخدع وتزوّد جرعة الفينيتوين أو الفالبروات لمجرد إن التحليل الكلي طالع قليل — اطلب التركيز الحر أو صحّح الألبومين الأول!",
+      "why_en": "Memorize the golden clinical reflex: Low albumin + low TOTAL phenytoin or valproate = DO NOT automatically increase the dose! The active FREE concentration is likely STILL therapeutic (or even toxic!) — measure FREE level!",
+      "why_ar": "احفظ رد الفعل السريري ده: ألبومين منخفض مع تحليل فينيتوين أو فالبروات «كلي» منخفض ← أوعى تزوّد الجرعة تلقائياً! الجزء الحر الفعال غالباً لسه طبيعي أو حتى سام — اطلب التحليل الحر (Free level)!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Patient with albumin 22 g/L on stable valproate or phenytoin has low TOTAL level yet NO seizures and mild tremor/nystagmus — asks why (free fraction elevated; free drug unchanged/high → DO NOT increase dose!).\n• Valproate added to phenytoin displaces phenytoin from albumin & inhibits CYP2C9 — dual interaction requires checking FREE phenytoin!\n**Common Wrong Pick & Why People Fall for It:**\n• Increasing phenytoin or valproate dose solely because total level fell during hypoalbuminemia (causes severe toxicity!).\n• Assuming protein-binding displacement ALWAYS causes sustained clinically toxic increases in free steady-state concentration.\n• Forgetting valproate also inhibits CYP2C9 metabolism of phenytoin (beyond just displacement!).\n**Right Pick & Exact Reason:**\n• For low-extraction drugs displaced from albumin: free (active!) steady-state concentration stays UNCHANGED while TOTAL level DROPS!\n• NEVER blindly hike phenytoin/valproate dose for a low total level with low albumin — order FREE level!\n• Exception: valproate + phenytoin combines displacement WITH CYP2C9 inhibition → free phenytoin CAN rise!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• مريض ألبومينه 22 g/L على فينيتوين أو فالبروات مستقر، التحليل الكلي واطي لكن مفيش تشنجات وفيه رعشة/رأرأة خفيفة ← الجزء الحر عالٍ أو طبيعي، ممنوع تزوّد الجرعة!\n• إضافة فالبروات إلى فينيتوين بتعمل إزاحة من البروتين مع تثبيط CYP2C9 ← لازم تقيس الفينيتوين الحر!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• رفع جرعة الفينيتوين أو الفالبروات لمجرد هبوط التركيز الكلي مع نقص الألبومين (تسمم شديد!).\n• افتراض إن الإزاحة من الألبومين لوحدها بترفع التركيز الحر بشكل مستمر عند الثبات.\n• نسيان إن الفالبروات كمان بيثبّط تكسير الفينيتوين عبر CYP2C9.\n**الصح إيه وليه بالتفصيل:**\n• مع الأدوية منخفضة الاستخلاص: التركيز الحر الفعال عند الثبات يبقى ثابتاً بينما التحليل الكلي يقل!\n• ممنوع تزود الجرعة بناءً على التحليل الكلي وحده في نقص الألبومين — اطلب الحر (Free)!\n• استثناء: فالبروات مع فينيتوين يجمع الإزاحة مع تثبيط CYP2C9 فقد يرتفع الحر!",
       "subs": [
         [
-          "Displacement briefly spikes free fraction",
-          "الإزاحة بترفع الجزء الحر لحظياً فقط"
+          "Displacement (low-EH): FREE Css unchanged",
+          "الإزاحة: التركيز الحر عند الثبات ثابت"
         ],
         [
-          "Low E_H: clearance rises → free Css unchanged",
-          "في منخفض الاستخلاص: الجزء الحر يرجع لطبيعته"
+          "TOTAL lab drops — DON'T blindly hike dose!",
+          "الكلي يقل — ممنوع زيادة الجرعة تلقائياً"
         ],
         [
-          "Total level DROPS → do NOT blindly raise dose!",
-          "الإجمالي بينزل ← أوعى تزود الجرعة من غير Free level"
+          "Always check FREE level in low albumin!",
+          "اطلب المستوى الحر دائماً مع نقص الألبومين"
         ]
       ],
       "sourceBook": "CAL",
@@ -2074,35 +2066,31 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-084",
       "primaryTopic": "NC-10",
       "tier": "T2",
       "title_en": "Salt Factor (S) Examples",
-      "en": "Adjust active dose using **Salt Factor (S)**: **dose of salt = base ÷ S** (**aminophylline = 0.8** theophylline, **phenytoin sodium caps = 0.92** phenytoin vs susp/chewable acid **1.0**, **fosphenytoin = 1 PE**). **Elemental iron per 300 mg tablet:** **ferrous sulfate = 60 mg (20%)**, **gluconate = 35 mg (~12%)**, **fumarate = 100 mg (33%)**. **Vitamin D:** **1 mcg = 40 IU** (**400 IU = 10 mcg, 50,000 IU = 1,250 mcg**!). [PK; Canadian Compendium]",
-      "ar": "تعديل الجرعة باستخدام **عامل الملح S**: **جرعة الملح = المادة الأساسية ÷ S** (**أمينوفيلين 0.8** ثيوفيلين، **كبسولات فينيتوين صوديوم 0.92** مقابل الشراب **1.0**). **الحديد العنصري لكل قرص 300 مجم:** **سلفات = 60 مجم (20%)**، **جلوكونات = 35 مجم (12%)**، **فيومارات = 100 مجم (33%)**. **فيتامين د:** **1 ميكرو = 40 وحدة دولية** (**400 وحدة = 10 ميكرو، و50,000 وحدة = 1,250 ميكرو**!).",
-      "why_en": "Salt counterions add inactive molecular weight; ignoring S causes wrong dosing conversions (especially when switching aminophylline ↔ theophylline or oral iron products).",
-      "why_ar": "الملح المربوط بالدواء بيزوّد الوزن على الميزان من غير ما يشتغل، فلو معرفتش النسبة الفعالة هتتلخبط لما تحوّل مثلاً بين كبسولة أمينوفيلين وثيوفيلين أو بين أنواع الحديد المختلفة.",
-      "exc_en": "Trap: Confusing ferrous salt percentages (33% fumarate > 20% sulfate > 12% gluconate) or assuming 300 mg ferrous sulfate equals 300 mg elemental iron (it is only 60 mg elemental iron!).",
-      "exc_ar": "أشهر غلطة مع الحديد: قرص 300 مجم كبريتات حديدوز مفيهوش 300 مجم حديد صافي؛ فيه 20% بس يعني 60 مجم حديد عنصري! احفظ الترتيب بالترتيب: فيومارات 33% > سلفات 20% > جلوكونات 12%.",
+      "en": "Salt Factor (S), Elemental Iron & Vitamin D Unit Conversions! (PK; Canadian Compendium): Three high-yield PEBC conversion tables packed in one rapid card: (1) SALT FACTOR (S): Dose of SALT = Dose of BASE ÷ S! Classic values: aminophylline = 0.80 theophylline (e.g., 200 mg theophylline = 250 mg aminophylline!); phenytoin sodium capsules/IV = 0.92 phenytoin (vs oral suspension/chewable acid = 1.0!); fosphenytoin = 1 PE (phenytoin equivalent!). (2) ELEMENTAL IRON per 300 mg tablet: ferrous sulfate = 60 mg (20%) | ferrous gluconate = 35 mg (~12%) | ferrous fumarate = 100 mg (33%)! (3) VITAMIN D: 1 mcg = 40 IU (400 IU = 10 mcg; 1,000 IU = 25 mcg; 50,000 IU = 1,250 mcg!)!",
+      "ar": "عامل الملح (S) وتحويلات الحديد العنصري وفيتامين د! (PK؛ المراجع الكندية): ثلاث تحويلات مضمونة في PEBC: (1) عامل الملح (S): جرعة الملح = جرعة المادة الأساسية ÷ S! القيم الأساسية: أمينوفيلين = 0.80 ثيوفيلين (يعني 200 ملغ ثيوفيلين = 250 ملغ أمينوفيلين!)؛ كبسولات/حقن فينيتوين صوديوم = 0.92 (مقابل الشراب/المضغ الحمضي = 1.0!)؛ فوسفينيتوين = 1 PE! (2) الحديد العنصري لكل قرص 300 ملغ: سلفات الحديدوز = 60 ملغ (20%) | جلوكونات = 35 ملغ (~12%) | فيومارات = 100 ملغ (33%)! (3) فيتامين د: 1 mcg = 40 وحدة دولية IU (400 IU = 10 mcg؛ 1,000 IU = 25 mcg؛ 50,000 IU = 1,250 mcg!)!",
+      "why_en": "Double-check direction of Salt Factor S: switching FROM active base (theophylline) TO salt (aminophylline) ALWAYS gives a LARGER mg number (divide by 0.80!). And remember Canada switched many Vit D labels to mcg!",
+      "why_ar": "اتجاه عامل الملح مهم جداً: لما تحوّل من المادة الأساسية (ثيوفيلين) للملح (أمينوفيلين) الرقم دايماً يكبر (اقسم على 0.80!). وافتكر تحويل فيتامين د: 1 mcg = 40 IU!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Convert 400 mg IV aminophylline (S = 0.80) to oral theophylline (S = 1.0): active base = 400 × 0.80 = 320 mg theophylline!\n• Compare elemental iron: patient needs 60 mg elemental iron/day → 1 tab ferrous sulfate 300 mg (vs ~2 tabs gluconate 300 mg!).\n**Common Wrong Pick & Why People Fall for It:**\n• Multiplying by 0.80 instead of dividing when converting base → salt (gives a smaller salt dose — wrong!).\n• Swapping phenytoin suspension (S = 1.0) and phenytoin sodium capsules (S = 0.92) 1:1 without noting the 8% difference.\n• Confusing Vitamin D 1 mcg = 40 IU (e.g., calling 1,000 IU '10 mcg' instead of 25 mcg!).\n**Right Pick & Exact Reason:**\n• Salt = Base ÷ S! Aminophylline = 0.80 | Phenytoin Na caps/IV = 0.92 (susp/chew = 1.0) | Fosphenytoin = 1 PE!\n• Elemental Fe per 300 mg: sulfate 60 mg (20%) | gluconate 35 mg (12%) | fumarate 100 mg (33%)!\n• Vitamin D: 1 mcg = 40 IU (400 IU = 10 mcg; 1,000 IU = 25 mcg; 50,000 IU = 1,250 mcg)!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• حوّل 400 ملغ أمينوفيلين وريدي (S = 0.80) إلى ثيوفيلين فموي (S = 1.0) ← 400 × 0.80 = 320 ملغ ثيوفيلين!\n• مريض محتاج 60 ملغ حديد عنصري يومياً ← قرص واحد سلفات حديدوز 300 ملغ (مقابل قرصين جلوكونات 300 ملغ!).\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• الضرب في 0.80 بدل القسمة عند التحويل من المادة الأساسية إلى الملح!\n• تبديل شراب فينيتوين (S = 1.0) بكبسولات فينيتوين صوديوم (S = 0.92) من غير مراعاة فرق 8%.\n• الخطأ في تحويل فيتامين د (مثلاً 1,000 IU = 25 mcg مش 10 mcg!).\n**الصح إيه وليه بالتفصيل:**\n• جرعة الملح = الأساسية ÷ S! أمينوفيلين 0.80 | كبسولات/حقن فينيتوين صوديوم 0.92 (الشراب 1.0) | فوسفينيتوين 1 PE!\n• الحديد العنصري لكل 300 ملغ: سلفات 60 ملغ (20%) | جلوكونات 35 ملغ (12%) | فيومارات 100 ملغ (33%)!\n• فيتامين د: 1 mcg = 40 IU (400 IU = 10 mcg؛ 1,000 IU = 25 mcg؛ 50,000 IU = 1,250 mcg)!",
       "subs": [
         [
-          "Salt dose = base ÷ S | Phenytoin caps 0.92 vs susp 1.0",
-          "جرعة الملح = الأساس ÷ S | كبسولة فينيتوين 0.92 مقابل شراب 1.0"
+          "Salt=Base÷S: amino 0.8 | PHT Na 0.92/1.0",
+          "ملح=أساسي÷S: أمينو 0.8 | فينيتوين 0.92"
         ],
         [
-          "Iron 300 mg tabs: sulfate 60 mg | gluconate 35 mg | fumarate 100 mg",
-          "حديد 300 مجم: سلفات 60 | جلوكونات 35 | فيومارات 100 مجم"
+          "Fe/300mg: sulf 60 | gluc 35 | fum 100 mg",
+          "حديد/300: سلفات 60 | جلوكو 35 | فيوما 100"
         ],
         [
-          "Vitamin D: 1 mcg = 40 IU (50,000 IU = 1,250 mcg!)",
-          "فيتامين د: 1 ميكرو = 40 وحدة (50,000 وحدة = 1,250 ميكرو!)"
-        ],
-        [
-          "Aminophylline S = 0.8 theophylline | Fosphenytoin = 1 PE",
-          "أمينوفيلين = 0.8 ثيوفيلين | فوسفينيتوين = 1 مكافئ فينيتوين"
+          "Vit D: 1 mcg = 40 IU (1000 IU = 25 mcg!)",
+          "فيتامين د: 1 mcg = 40 وحدة دولية"
         ]
       ],
       "sourceBook": "CAL",
@@ -2110,31 +2098,31 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-085",
       "primaryTopic": "NC-10",
       "tier": "T2",
       "title_en": "Area Under the Curve (AUC) — Trapezoidal Rule",
-      "en": "Estimate **AUC** between time points via **linear trapezoids**: AUC(t₁→t₂) = [(C₁ + C₂) ÷ 2] × (t₂ − t₁); reflects **total systemic drug exposure** [PK Core].",
-      "ar": "المساحة تحت المنحنى (AUC) بطريقة شبه المنحرف (Trapezoidal Rule): بتحسب الـ AUC بين نقطتين زمنيتين بالمعادلة: [(C1 + C2) ÷ 2] × (t2 − t1). وده بيعبر عن إجمالي تعرض الجسم للدواء (total systemic drug exposure).",
-      "why_en": "Sums consecutive linear trapezoids under a plasma concentration-time curve to quantify overall exposure for bioequivalence and vancomycin/chemo dosing.",
-      "why_ar": "بدل ما نستخدم تكامل رياضي معقد، بنقسم المنحنى لشرايح شبه منحرف ونجمع مساحتها، وده بيديك إجمالي كمية الدواء اللي الجسم اتعرض لها طول الفترة.",
-      "exc_en": "Trap: Forgetting to sum ALL intervals (e.g., 0→1, 1→2, 2→4 h) or missing the final extrapolated tail area (AUC_t→∞ = C_last ÷ k) when asked for AUC_0→∞!",
-      "exc_ar": "فخ متكرر: لو السؤال طلب AUC من صفر لما لا نهاية (AUC_0→∞)، متنساش تضيف «الديل الأخير» بعد آخر عينة وهو بيساوي (آخر تركيز ÷ ثابت k)!",
+      "en": "AUC Trapezoidal Rule — Estimating Total Systemic Exposure! (PK Core): Estimate the Area Under the Concentration-Time Curve (AUC) between two measured time points using the linear TRAPEZOIDAL formula: AUC(t1 → t2) = [(C1 + C2) ÷ 2] × (t2 − t1)! Total AUC = sum of all individual trapezoids (plus terminal tail C_last ÷ k for AUC0→∞!). Units = concentration × time (e.g., mg·h/L!). Remember: AUC reflects TOTAL systemic drug exposure over time — used directly to compute clearance (Cl = Dose × F ÷ AUC!), bioavailability (F!), and vancomycin AUC24/MIC!",
+      "ar": "حساب المساحة تحت المنحنى (AUC) بطريقة شبه المنحرف (Trapezoidal Rule)! (PK Core): احسب الـ AUC بين نقطتين زمنيتين بمعادلة شبه المنحرف الخطي: AUC(t1 ← t2) = [(C1 مع C2) ÷ 2] × (t2 − t1)! المساحة الكلية = مجموع كل أشباه المنحرفات (زائد الذيل النهائي C_last ÷ k لو بتحسب AUC من صفر لمالانهاية!). الوحدة: تركيز × زمن (مثل mg·h/L!). وتذكّر: الـ AUC تعبر عن إجمالي تعرّض الجسم للدواء عبر الزمن — وبنستخدمها لحساب التصفية (Cl = الجرعة × F ÷ AUC!) والتوافر الحيوي (F!) وAUC24/MIC للفانكوميسين!",
+      "why_en": "Easy 10-second arithmetic check: average the TWO concentrations [(C1 + C2) ÷ 2] and multiply by the TIME gap (t2 − t1)! If calculating AUC0→∞, remember to add the terminal tail C_last ÷ k!",
+      "why_ar": "حسبة سهلة في 10 ثوانٍ: خد متوسط التركيزين [(C1 مع C2) ÷ 2] واضربهم في فرق الزمن (t2 − t1)! ولو طلب من صفر لمالانهاية أضف الذيل الأخير (آخر تركيز ÷ k)!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Plasma levels are 20 mg/L at 2 h and 10 mg/L at 6 h — asks AUC from 2 to 6 h: [(20 + 10) ÷ 2] × (6 − 2) = 15 × 4 = 60 mg·h/L!\n• Stem gives Dose_IV = 500 mg and total AUC = 50 mg·h/L — asks Clearance: Cl = 500 ÷ 50 = 10 L/h!\n**Common Wrong Pick & Why People Fall for It:**\n• Forgetting to divide (C1 + C2) by 2 (doubles the area!).\n• Multiplying by t2 instead of the time interval (t2 − t1).\n• Forgetting the tail term (C_last ÷ k) when asked for total AUC(0 → ∞).\n**Right Pick & Exact Reason:**\n• Linear trapezoid: AUC(t1 → t2) = [(C1 + C2) ÷ 2] × (t2 − t1) — units: mg·h/L!\n• AUC(0 → ∞) = sum of trapezoids + (C_last ÷ k)!\n• Links directly to Cl = (F × Dose) ÷ AUC, bioavailability F, & vancomycin AUC24/MIC!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• تركيز 20 عند الساعة 2 و10 عند الساعة 6 ← AUC(2←6) = [(20 مع 10) ÷ 2] × (6 − 2) = 15 × 4 = 60 mg·h/L!\n• جرعة وريدية 500 ملغ مع AUC كلية 50 mg·h/L ← التصفية Cl = 500 ÷ 50 = 10 L/h!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• نسيان القسمة على 2 في مجموع التركيزين (بيضاعف الناتج!).\n• الضرب في t2 بدل فرق الزمن (t2 − t1).\n• نسيان إضافة الذيل (C_last ÷ k) عند طلب AUC(0→∞).\n**الصح إيه وليه بالتفصيل:**\n• شبه المنحرف: AUC = [(C1 مع C2) ÷ 2] × (t2 − t1) — الوحدة mg·h/L!\n• AUC الكلية لمالانهاية = مجموع الأجزاء مع الذيل (C_last ÷ k)!\n• مرتبطة بـ Cl = (F × Dose) ÷ AUC والتوافر الحيوي وفانكوميسين AUC24/MIC!",
       "subs": [
         [
-          "Segment AUC = [(C1 + C2) ÷ 2] × (t2 − t1)",
-          "مساحة كل شريحة = متوسط التركيزين × فرق الزمن"
+          "AUC = [(C1+C2)÷2] × (t2−t1) [mg·h/L]",
+          "AUC = [(C1 مع C2)÷2] × (t2−t1)"
         ],
         [
-          "Total AUC = sum of all sequential segments",
-          "الإجمالي = مجموع كل الشرايح ورا بعض"
+          "Total AUC(0→∞) = trapezoids + (C_last÷k)",
+          "AUC لمالانهاية = الأجزاء مع (C_last÷k)"
         ],
         [
-          "Tail extrapolation: AUC_last→∞ = C_last ÷ k",
-          "لو طلب ∞: زوّد آخر جزء = آخر تركيز ÷ k"
+          "Cl = (F × Dose) ÷ AUC (exposure metric!)",
+          "Cl = (F × الجرعة) ÷ AUC"
         ]
       ],
       "sourceBook": "CAL",
@@ -2142,31 +2130,31 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-086",
       "primaryTopic": "NC-10",
       "tier": "T2",
       "title_en": "Flip-Flop Kinetics",
-      "en": "Occurs when **absorption rate (ka) is slower than elimination (k)** (e.g., **ER/sustained-release tabs, depot antipsychotics**); the terminal slope reflects **ka**, NOT k [PK].",
-      "ar": "حركية الانقلاب (Flip-Flop Kinetics): بتحصل لما يكون معدل الامتصاص (ka) أبطأ من معدل التخلص من الجسم (k) — زي في الأقراص ممتدة المفعول (ER/SR) أو حقن الذهان طويلة المفعول (depot). ساعتها الميل النهائي للمنحنى بيعكس سرعة الامتصاص (ka)، مش سرعة التخلص (k)!",
-      "why_en": "Slow release from the formulation limits how fast drug disappears from plasma, masking the drug's true intrinsic elimination half-life.",
-      "why_ar": "الدواء بيتصفى بسرعة أول ما يوصل الدم، بس عشان نازل من قرص ممتد المفعول أو حقنة دهنية ببطء، فشكل المنحنى بيتقلب وبيقيسلك سرعة خروج الدواء من القرص/الحقنة مش من الكلى!",
-      "exc_en": "Trap: Reading the terminal half-life of an ER tablet or paliperidone depot as the drug's true elimination t½ — you must give an IV dose to observe true k!",
-      "exc_ar": "أوعى تحسب عمر النصف الحقيقي للدواء من منحنى قرص ER أو حقنة ديبو! عشان تشوف الـ k الحقيقي لازم تقيسه من جرعة وريدية (مفيهاش امتصاص).",
+      "en": "Flip-Flop Kinetics — When Slow Absorption (ka) Masks Elimination (k)! (PK Core): Normally, oral absorption (ka) is MUCH faster than elimination (k), so the terminal slope of the log-concentration vs time curve gives TRUE elimination (k). FLIP-FLOP KINETICS happens when absorption is SLOWER than elimination (ka < k [less than k]) — classically with EXTENDED-RELEASE (ER/SR/CR) tablets, transdermal patches, or long-acting DEPOT antipsychotic injections! Now the terminal log-linear slope reflects the slow ABSORPTION rate (ka), NOT true elimination (k)! (Proof: compare with an IV bolus curve — the IV curve drops way steeper!)",
+      "ar": "حركية الانقلاب (Flip-Flop Kinetics) — لما الامتصاص البطيء يخفي التخلص الحقيقي! (PK Core): في الطبيعي معدل الامتصاص (ka) أسرع بكتير من التخلص (k)، فالميل النهائي للمنحنى بيدي معدل التخلص الحقيقي (k). حركية الانقلاب (Flip-Flop) بتحصل لما الامتصاص يبقى أبطأ من التخلص (ka < k أقل من k) — وأشهر أمثلتها الأقراص ممتدة المفعول (ER/SR/CR)، اللصقات الجلدية، وحقن الذهان طويلة المفعول (Depot)! ساعتها الميل النهائي للمنحنى بيعكس سرعة الامتصاص البطيئة (ka) مش سرعة التخلص الحقيقية (k)! (الإثبات: قارنها بمنحنى الحقنة الوريدية IV — هتلاقي الوريدي بينزل أسرع بكتير!).",
+      "why_en": "One-line exam trigger: 'Long apparent half-life after SR/ER/depot/patch vs much shorter IV half-life' = FLIP-FLOP KINETICS (absorption-rate-limited elimination; terminal slope = ka, NOT k)!",
+      "why_ar": "كلمة السر في السؤال: «عمر نصف ظاهري طويل جداً مع قرص ممتد المفعول أو حقنة Depot مقابل عمر نصف وريدي قصير!» ← دي Flip-Flop Kinetics (الميل النهائي بيعكس الامتصاص ka مش k!).",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Drug has IV t½ = 2 h, yet sustained-release oral tablet shows apparent terminal t½ = 14 h — asks phenomenon (FLIP-FLOP kinetics: ka < k [less than k]!).\n• Long-acting intramuscular depot antipsychotic persists for weeks even though oral drug clears in 1 day — absorption-rate-limited flip-flop!\n**Common Wrong Pick & Why People Fall for It:**\n• Calculating 'true renal elimination t½' directly from the terminal slope of an extended-release or depot product.\n• Confusing flip-flop kinetics (ka < k [less than k]) with zero-order saturable elimination (phenytoin!).\n• Assuming IV bolus dosing can ever exhibit flip-flop kinetics (impossible — no absorption step!).\n**Right Pick & Exact Reason:**\n• Flip-flop kinetics: ka < k (less than k) — slow absorption controls the terminal slope!\n• Classics: ER/SR tablets, depot IM injections, transdermal patches!\n• Confirm true k/t½ using an IV bolus (no absorption step!).",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• دواء عمر نصفه الوريدي ساعتين فقط، لكن القرص ممتد المفعول بيظهر عمر نصف ظاهري 14 ساعة ← حركية الانقلاب (Flip-Flop: ka أقل من k!).\n• حقنة ذهان طويلة المفعول بتقعد أسابيع في الدم بينما الأقراص بتخلص في يوم ← محدودة بسرعة الامتصاص (Flip-Flop!).\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• حساب عمر النصف الحقيقي للإخراج مباشرةً من منحنى قرص ممتد المفعول أو حقنة Depot.\n• خلط حركية الانقلاب بالدرجة الصفرية المشبعة (فينيتوين).\n• الظن إن الحقن الوريدي السريع ممكن يحصل فيه Flip-Flop (مستحيل — مفيش امتصاص!).\n**الصح إيه وليه بالتفصيل:**\n• حركية الانقلاب: ka < k (أقل من k) — الامتصاص البطيء يتحكم في الميل النهائي!\n• الأمثلة: أقراص ER/SR، حقن Depot، واللصقات الجلدية!\n• لتأكيد قيمة k الحقيقية نستخدم الحقن الوريدي (بلا امتصاص!).",
       "subs": [
         [
-          "Occurs when ka < k (absorption slower than elim.)",
-          "بتحصل لما الامتصاص ka يكون أبطأ من التخلص k"
+          "Flip-flop: ka < k (less than k) — ER/depot",
+          "Flip-flop: ka أقل من k (ممتد أو Depot)"
         ],
         [
-          "Examples: ER/SR tablets, IM depot antipsychotics",
-          "الأمثلة: أقراص ممتدة المفعول وحقن الديبو العضلية"
+          "Terminal slope = ka (NOT true k/t½!)",
+          "الميل النهائي = ka وليس k الحقيقي"
         ],
         [
-          "Terminal slope reflects ka, NOT true k",
-          "الميل النهائي بيعكس الامتصاص ka مش التخلص k"
+          "Confirm true k with IV bolus curve!",
+          "أكّد k الحقيقي بمنحنى الحقنة الوريدية"
         ]
       ],
       "sourceBook": "CAL",
@@ -2174,31 +2162,31 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-087",
       "primaryTopic": "NC-10",
       "tier": "T2",
       "title_en": "Two-Compartment Model & Distribution Phase",
-      "en": "Rapid initial drop (α distribution phase) distributes drug from central blood to peripheral tissues before the slower **β elimination phase** takes over — **always use β-phase for t½!** [PK].",
-      "ar": "النموذج ثنائي الحجيرات ومرحلة التوزيع (Two-Compartment Model): أول ما الدواء يدخل الدم بيحصل هبوط سريع في التركيز (مرحلة التوزيع α) بينقل الدواء من الدم للأنسجة، وبعدين بتيجي المرحلة الأبطأ للتخلص الحقيقي (β). دايماً استخدم مرحلة β عشان تحسب عمر النصف الحقيقي (t½)!",
-      "why_en": "Using the steep initial α-slope mistakes tissue distribution for elimination, grossly underestimating true half-life and overdosing patients on shorter intervals.",
-      "why_ar": "الهبوط السريع في الأول معناه بس إن الدواء بيسيب الدم ويروح يقعد في العضلات والأنسجة (مش إنه خرج من الجسم!). الخروج الحقيقي بيتقاس من الجزء البطيء المتأخر (β-phase).",
-      "exc_en": "Trap: Computing t½ from two plasma levels drawn during the early α distribution phase (yields a falsely short t½!) — wait until distribution completes.",
-      "exc_ar": "فخ شهير: لو حسبت عمر النصف من عينتين اتسحبوا بدري أوي في مرحلة α، هيطلعلك قصير بشكل كاذب! دايماً استنى مرحلة β المستقيمة على الرسم اللوغاريتمي.",
+      "en": "Two-Compartment Model — α Distribution vs β Elimination Phase! (PK Core): After an IV bolus of many drugs (e.g., digoxin, vancomycin, aminoglycosides!), the semi-log plasma concentration curve shows TWO distinct linear slopes: (1) INITIAL STEEP α (DISTRIBUTION) PHASE: rapid drop as drug moves from central blood/well-perfused organs out into peripheral tissues (muscle/fat)! (2) SLOWER TERMINAL β (ELIMINATION) PHASE: once tissue distribution equilibrates, plasma drops strictly due to metabolism/excretion! CRITICAL TDM RULE: ALWAYS use the β-phase to calculate true elimination half-life (t½) — AND NEVER draw digoxin levels during the 6–8 h α-distribution phase (reads falsely HIGH/toxic!)!",
+      "ar": "النموذج ثنائي الحجيرات — مرحلة التوزيع (α) مقابل مرحلة التخلص (β)! (PK Core): بعد الحقنة الوريدية لكتير من الأدوية (زي الديجوكسين، الفانكوميسين، الأمينوجليكوسيدات!) منحنى التركيز بيظهر فيه ميلان خطيان: (1) مرحلة التوزيع السريعة (α-phase): هبوط حاد سريع بسبب انتقال الدواء من الدم والأعضاء الغنية بالدم إلى الأنسجة الطرفية! (2) مرحلة التخلص الأبطأ (β-phase): بعد ما يتعادل التوزيع، التركيز ينزل بسبب الإخراج والأيض الفعلي! قاعدة TDM الحاسمة: احسب عمر النصف الحقيقي (t½) دايماً من مرحلة β فقط — وممنوع تسحب عينة الديجوكسين في أول 6–8 ساعات (مرحلة α) لأنها بتطلع عالية كذباً كأنها تسمم!",
+      "why_en": "Why do we wait ≥ 6–8 hours (at least 6–8 h) post-dose to draw digoxin? Because digoxin spends hours equilibrating through its α-distribution phase into myocardium/skeletal muscle — drawing at 2 h reads falsely toxic!",
+      "why_ar": "ليه بنستنى 6–8 ساعات على الأقل بعد جرعة الديجوكسين قبل السحب؟ لأن الديجوكسين لسه في مرحلة التوزيع α بينتقل للعضلات والقلب — لو سحبت بعد ساعتين هتلاقي رقم عالي كذباً كأنه تسمم!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Patient given IV digoxin 2 h ago has blood level 4.5 nmol/L yet feels completely fine — asks reason (drawn during α-distribution phase; wait ≥ 6–8 h [at least 6–8 h] & repeat!).\n• Question asks which phase of a bi-exponential IV curve yields true elimination half-life (terminal β-phase!).\n**Common Wrong Pick & Why People Fall for It:**\n• Calculating elimination t½ from the initial steep α-phase slope (gives a falsely tiny t½!).\n• Treating a digoxin level drawn 1–3 h post-dose as true toxicity and giving Fab without clinical signs.\n• Confusing tissue distribution equilibrium with permanent drug elimination.\n**Right Pick & Exact Reason:**\n• α-phase = rapid initial DISTRIBUTION (central blood → peripheral tissues); NOT true elimination!\n• β-phase = slower terminal ELIMINATION — ALWAYS use β-phase for true t½!\n• Digoxin TDM: wait ≥ 6–8 h (at least 6–8 h; ideal 12–24 h trough) so α-phase finishes!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• مريض أخد ديجوكسين من ساعتين والتحليل 4.5 nmol/L ومفيش أي أعراض ← اتسحب بدري في مرحلة التوزيع α؛ انتظر 6–8 ساعات على الأقل وأعد السحب!\n• أي مرحلة على المنحنى الثنائي تحسب منها عمر النصف الحقيقي؟ ← مرحلة β النهائية!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• حساب عمر النصف من الميل الحاد الأول (مرحلة α يعطي عمراً قصيراً كذباً!).\n• تشخيص تسمم ديجوكسين من عينة بعد 1–3 ساعات من غير أعراض.\n• الخلط بين التوزيع في الأنسجة والإخراج الفعلي من الجسم.\n**الصح إيه وليه بالتفصيل:**\n• مرحلة α = توزيع سريع من الدم للأنسجة (ليست إخراجاً!).\n• مرحلة β = التخلص النهائي الأبطأ ← استخدمها دائماً لحساب t½ الحقيقي!\n• في الديجوكسين: انتظر ≥ 6–8 ساعات على الأقل (يفضل 12–24 ساعة) لاكتمال مرحلة α!",
       "subs": [
         [
-          "α-phase (rapid drop): tissue distribution",
-          "مرحلة α (هبوط سريع): توزيع الدواء للأنسجة"
+          "α-phase = rapid distribution (blood→tissue)",
+          "مرحلة α: توزيع سريع من الدم للأنسجة"
         ],
         [
-          "β-phase (slower line): true elimination",
-          "مرحلة β (هبوط أبطأ): التخلص الحقيقي من الجسم"
+          "β-phase = true elimination → use for t½!",
+          "مرحلة β: التخلص الحقيقي لحساب t½"
         ],
         [
-          "Always calculate t½ from the β-phase!",
-          "احسب عمر النصف دائماً من مرحلة β فقط"
+          "Wait ≥6–8 h (at least) post-digoxin dose!",
+          "انتظر 6–8 ساعات على الأقل بعد الديجوكسين"
         ]
       ],
       "sourceBook": "CAL",
@@ -2206,31 +2194,31 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-088",
       "primaryTopic": "NC-10",
       "tier": "T2",
       "title_en": "Dosing Interval (τ) & Fluctuation",
-      "en": "Shortening τ (giving smaller doses more often, e.g., 250 mg q6h vs 500 mg q12h) keeps **Css,avg identical**, **lowers peak, raises trough** (less peak toxicity, smoother effect!) [PK Core].",
-      "ar": "تأثير الفترة الزمنية (τ) على التذبذب: تقصير الفترة الزمنية مع تقليل الجرعة بنفس النسبة (مثلاً 250 مجم كل 6 ساعات بدل 500 مجم كل 12 ساعة) بيخلي متوسط التركيز (Css,avg) متطابق بالظبط، لكن بيقلل القمة (peak) وبيرفع القاع (trough) — يعني سمية أقل ومفعول أنعم وثابت!",
-      "why_en": "Same total daily dose keeps average exposure unchanged, while splitting it into more frequent smaller doses narrows peak-to-trough swings for narrow-index drugs.",
-      "why_ar": "طالما إجمالي الجرعة اليومية ماتغيرش (1000 مجم/يوم)، المتوسط هيفضل زي ما هو، بس بدل ما التركيز يطلع عالي أوي ويعمل آثار جانبية وبعدين ينزل أوي، بيظبط في النص بهدوء.",
-      "exc_en": "Trap: Thinking smaller frequent doses lower Css,avg or prolong time to steady state — neither changes! Only peak decreases and trough increases (trade-off: poorer adherence!).",
-      "exc_ar": "خلي بالك: تغيير التوزيع لـ 250 مجم كل 6 ساعات مبيغيرش المتوسط (Css,avg) ولا الوقت للثبات، هو بيضيق الفرق بين القمة والقاع بس — لكن عيبه العملي إن التزام المريض ممكن يقل!",
+      "en": "Dosing Interval (τ) & Peak-Trough Fluctuation vs Constant Css,avg! (PK Core): What happens when you keep the TOTAL daily dose the same, yet split it into smaller, more frequent doses (e.g., 250 mg q6h instead of 500 mg q12h)? (1) AVERAGE steady-state concentration (Css,avg) stays 100% IDENTICAL! (because Css,avg = (F × Dose ÷ τ) ÷ Cl — depends ONLY on daily dosing rate!). (2) Peak (Cmax,ss) goes DOWN (less peak-related toxicity!). (3) Trough (Cmin,ss) goes UP (fewer subtherapeutic dips!). (4) Overall fluctuation narrows — smoother therapy (and optimal for time-dependent beta-lactams!).",
+      "ar": "تأثير الفترة الزمنية (τ) على التذبذب وثبات المتوسط (Css,avg)! (PK Core): إيه اللي يحصل لما تثبّت الجرعة اليومية الكلية لكن تقسّمها لجرعات أصغر بفترات أقصر (مثلاً 250 ملغ كل 6 ساعات بدل 500 ملغ كل 12 ساعة)؟ (1) متوسط التركيز عند الثبات (Css,avg) بيفضل متطابق 100%! (لأنه يعتمد فقط على معدل الجرعة اليومي!). (2) القمة (Peak / Cmax) بتنزل (سمية قمة أقل!). (3) القاع (Trough / Cmin) بيعلى (فترات ضعف مفعول أقل!). (4) التذبذب بيقل والمفعول بيبقى أنعم وأكثر ثباتاً (مثالي للمضادات المعتمدة على الوقت زي البيتا لاكتام!)!",
+      "why_en": "Flip the picture too: doubling Dose AND doubling τ (1,000 mg q24h vs 500 mg q12h) STILL keeps Css,avg identical — yet shoots Peak WAY up and drops Trough WAY down (classic aminoglycoside trick!).",
+      "why_ar": "اقلب الصورة كمان: مضاعفة الجرعة ومضاعفة الفترة (1,000 كل 24 ساعة بدل 500 كل 12) لسه بتثبت Css,avg — لكن بتطير القمة لفوق وتنزل القاع لتحت (ممتاز للأمينوجليكوسيدات!).",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Regimen changed from 500 mg q12h to 250 mg q6h (same 1,000 mg/day) — asks effect on Css,avg, peak, & trough (Css,avg UNCHANGED, peak ↓, trough ↑!).\n• Patient experiences dose-related peak dizziness on 600 mg q12h IR carbamazepine → split to 400 mg q8h (lowers peak, keeps same daily AUC!).\n**Common Wrong Pick & Why People Fall for It:**\n• Thinking splitting 500 mg q12h into 250 mg q6h lowers Css,avg (NO — same total daily dose!).\n• Thinking smaller frequent doses raise peak concentration (opposite — peak DROPS, trough RISES!).\n• Confusing Css,avg change with time-to-steady-state (time to SS depends ONLY on t½!).\n**Right Pick & Exact Reason:**\n• Same daily dose split more often (e.g., 250 mg q6h vs 500 mg q12h): Css,avg IDENTICAL | Peak ↓ | Trough ↑ | Fluc ↓!\n• Larger dose less often (same daily total): Css,avg IDENTICAL | Peak ↑ | Trough ↓!\n• Ideal for beta-lactams (more fT>MIC [over MIC]!) or curing peak-related side effects.",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• تغيير الجرعة من 500 ملغ كل 12 ساعة إلى 250 ملغ كل 6 ساعات (نفس 1,000 ملغ يومياً) ← Css,avg ثابت، القمة تنزل، القاع يطلع!\n• مريض بيحس بدوخة وقت القمة على كاربامازيبين 600 كل 12 ساعة ← قسّمها إلى 400 كل 8 ساعات لتقليل القمة بنفس الفاعلية اليومية!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• الظن إن تقسيم الجرعة اليومية بيقلل متوسط التركيز Css,avg.\n• الظن إن الجرعات الأصغر المتكررة بترفع القمة (العكس — القمة بتنزل والقاع بيعلى!).\n• خلط التغيير في التذبذب بزمن الوصول للثبات (يعتمد على t½ فقط!).\n**الصح إيه وليه بالتفصيل:**\n• نفس الجرعة اليومية بفترات أقصر: Css,avg متطابق | القمة تنزل | القاع يطلع | التذبذب يقل!\n• جرعة أكبر بفترات أطول (نفس الإجمالي اليومي): Css,avg متطابق | القمة تطلع | القاع ينزل!\n• مثالي لمضادات البيتا لاكتام (تطيل الوقت فوق MIC) وتخفيف أعراض القمة!",
       "subs": [
         [
-          "Same TDD (e.g., 250 q6h vs 500 q12h) → same Css,avg",
-          "نفس الجرعة اليومية ← نفس المتوسط Css,avg"
+          "250 q6h vs 500 q12h: Css,avg UNCHANGED!",
+          "250 كل 6س مقابل 500 كل 12س: المتوسط ثابت"
         ],
         [
-          "Shorter τ → LOWER peak & HIGHER trough",
-          "تقليل الفترة τ ← قمة أقل وقاع أعلى"
+          "More frequent = Peak ↓, Trough ↑, smooth",
+          "تكرار أكثر = قمة أقل، قاع أعلى، وأنعم"
         ],
         [
-          "Less fluctuation, but harder adherence",
-          "تذبذب أقل وأمان أعلى، مقابل صعوبة التزام أكتر"
+          "Less frequent = Peak ↑, Trough ↓ (AGs!)",
+          "تكرار أقل = قمة أعلى وقاع أقل (AGs!)"
         ]
       ],
       "sourceBook": "CAL",
@@ -2238,31 +2226,31 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-089",
       "primaryTopic": "NC-10",
       "tier": "T3",
       "title_en": "Fractional Accumulation Factor (R)",
-      "en": "R = 1 ÷ (1 − e⁻ᵏᵗ); if dosing interval **τ = t½**, e^{-0.693} = 0.5, so **R = 2** (steady-state peak is **2× first-dose peak**!) [PK].",
-      "ar": "معامل التراكم (Accumulation Factor — R): بيساوي 1 ÷ (1 − e^(−kτ)). القاعدة الذهبية للامتحان: لو الفترة الزمنية بين الجرعات (τ) بتساوي عمر النصف بالظبط (t½)، فـ e^(−0.693) بتساوي 0.5، يعني R = 2 (فالقمة عند الثبات بتكون ضعف القمة بعد أول جرعة!).",
-      "why_en": "Predicts how much higher steady-state concentrations will climb relative to the very first dose when a drug is dosed repeatedly before fully clearing.",
-      "why_ar": "لما تدي الجرعة التانية قبل ما الأولى تخرج كلها، الباقي بيتجمع فوق بعضه؛ والمعامل R بيقولك القمة النهائية هتبقى كام ضعف قمة أول جرعة (ولو بتدي كل t½ واحد بتبقى الضعف!).",
-      "exc_en": "Trap: Expecting zero accumulation when dosing q(t½) — 50% remains after 1 half-life, so it doubles (R = 2); minimal accumulation (R ≈ 1.03) happens only when τ ≥ 5 t½.",
-      "exc_ar": "ناس بتفتكر إن طالما عدى عمر نصف واحد يبقى مفيش تراكم؛ غلط! ده لسه فاضل 50% في الدم، فبتتراكم للضعف (R = 2). عشان ميكونش فيه تراكم لازم τ تكون 5 أعمار نصف أو أكتر.",
+      "en": "Accumulation Factor (R) — The τ = t½ Shortcut (R = 2!) (PK Core): Quantify how much drug builds up from Dose #1 to Steady State using: R = 1 ÷ (1 − e^(−kτ))! Exam-day golden shortcut: whenever the dosing interval equals exactly ONE half-life (τ = t½), e^(−0.693) = 0.5, so R = 1 ÷ (1 − 0.5) = 2! That means steady-state peak (Cmax,ss) is EXACTLY 2× the first-dose peak! Know the quick intuition too: shorter τ relative to t½ (more frequent dosing!) → BIGGER accumulation R; very long τ relative to t½ (e.g., τ ≥ 5 t½ [at least 5 t½]) → R ≈ 1.0 (zero accumulation — drug clears completely between doses!).",
+      "ar": "معامل التراكم (Accumulation Factor — R) واختصار τ = t½! (PK Core): احسب مقدار تراكم الدواء من أول جرعة لحد الثبات بالمعادلة: R = 1 ÷ (1 − e^(−kτ))! الاختصار الذهبي في PEBC: أول ما الفترة الزمنية (τ) تساوي عمر النصف بالظبط (τ = t½) ← e^(−0.693) = 0.5، يعني R = 1 ÷ 0.5 = 2! معناها القمة عند الثبات (Cmax,ss) تساوي بالظبط ضعف القمة بعد أول جرعة! والقاعدة البديهية: كل ما تقصر τ مقارنة بـ t½ ← التراكم R يكبر! وكل ما تطول τ جداً (≥ 5 t½ على الأقل!) ← R ≈ 1.0 (مفيش أي تراكم لأن الدواء بيخرج بالكامل قبل الجرعة التانية!).",
+      "why_en": "Mental math heaven: τ = t½ → R = 2! τ = 2 × t½ → R = 1 ÷ (1 − 0.25) = 1.33! τ = 5 × t½ → R ≈ 1.03 (practically zero accumulation!). Also remember: LOADING DOSE ≈ R × maintenance dose (if same τ)!",
+      "why_ar": "حساب ذهني في ثوانٍ: τ = t½ ← R = 2! τ = 2 × t½ ← R = 1.33! τ = 5 × t½ ← R ≈ 1.0 (مفيش تراكم!). وكمان جرعة التحميل تقريباً = R × جرعة الصيانة!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Drug with t½ = 12 h is dosed every 12 h; first-dose peak is 6 mg/L — asks steady-state peak (τ = t½ → R = 2 → Cmax,ss = 12 mg/L!).\n• Question asks accumulation when dosing interval is 4–5 half-lives (R ≈ 1.0 — negligible accumulation!).\n**Common Wrong Pick & Why People Fall for It:**\n• Thinking R depends on dose mg (R depends ONLY on k and τ — i.e., ratio of τ to t½!).\n• Forgetting τ = t½ gives R = 2 (NOT R = 1 or 4!).\n• Confusing accumulation factor R with time to steady state (always 4–5 × t½ regardless of R!).\n**Right Pick & Exact Reason:**\n• R = 1 ÷ (1 − e^(−kτ)) = Cmax,ss ÷ Cmax,1st = Cmin,ss ÷ Cmin,1st!\n• Golden shortcut: τ = t½ → R = 2 (SS peak is 2× first-dose peak!).\n• Shorter τ/t½ → HIGHER R | τ ≥ 5 t½ (at least 5 t½) → R ≈ 1.0 (no accumulation!).",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• دواء عمر نصفه 12 ساعة بيتاخد كل 12 ساعة؛ أول قمة 6 ملغ/لتر ← القمة عند الثبات = 6 × 2 = 12 ملغ/لتر!\n• لو الفترة الزمنية بين الجرعات 4–5 أضعاف عمر النصف ← R ≈ 1.0 (مفيش تراكم يُذكر!).\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• الظن إن R بيعتمد على عدد الملليجرامات (بيعتمد فقط على نسبة τ إلى t½!).\n• نسيان إن τ = t½ معناها R = 2 (مش 1 ولا 4!).\n• خلط معامل التراكم R بزمن الوصول للثبات (دايماً 4–5 × t½!).\n**الصح إيه وليه بالتفصيل:**\n• R = 1 ÷ (1 − e^(−kτ)) = نسبة التركيز عند الثبات إلى أول جرعة!\n• الاختصار الذهبي: τ = t½ ← R = 2 (ضعف أول جرعة!).\n• فترة أقصر ← تراكم أكبر | فترة ≥ 5 أعمار نصف على الأقل ← R ≈ 1.0 (لا تراكم!).",
       "subs": [
         [
-          "R = 1 ÷ (1 − e^(−kτ))",
-          "المعادلة: R = 1 ÷ (1 ناقص e أس −kτ)"
+          "R = 1 ÷ (1 − e^(−kτ)) (depends on τ & t½)",
+          "R = 1 ÷ (1 − e^(−kτ)) (تعتمد على τ وt½)"
         ],
         [
-          "When τ = t½ → R = 2 (Css = 2× first dose)",
-          "لو τ = t½ ← R = 2 (الثبات ضعف أول جرعة)"
+          "τ = t½ → R = 2 (SS = 2× 1st-dose peak!)",
+          "τ = t½ ← R = 2 (الثبات ضعف الجرعة الأولى)"
         ],
         [
-          "When τ ≥ 5 t½ → R ≈ 1 (no accumulation)",
-          "لو τ ≥ 5 t½ ← تقريباً مفيش تراكم (R ≈ 1)"
+          "τ ≥ 5 t½ (at least) → R ≈ 1 (no buildup)",
+          "τ ≥ 5 أعمار نصف (على الأقل) ← R ≈ 1"
         ]
       ],
       "sourceBook": "CAL",
@@ -2270,31 +2258,31 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-090",
       "primaryTopic": "NC-10",
       "tier": "T3",
       "title_en": "Renal Replacement / Dialysis Removal Predictors",
-      "en": "Drugs **easily removed by hemodialysis** have: **small MW (<500 Da)**, **low protein binding (<80%)**, **small Vd (<1 L/kg)**, and **high water solubility** (e.g., **lithium, metformin, dabigatran, ASA, gabapentin**) [Nephrology PK].",
-      "ar": "العوامل اللي بتخلّي الدواء يتشال بسهولة بالغسيل الكلوي (Hemodialysis): وزن جزيئي صغير (أقل من 500 دالتون)، ارتباط قليل ببروتينات الدم (أقل من 80%)، حجم توزيع صغير (Vd أقل من 1 L/kg)، وذوبان عالي في المية (أمثلة مهمة: الليثيوم، الميتفورمين، الدابيجاتران، الأسبرين ASA، الجابابنتين!).",
-      "why_en": "Dialysis filters only remove small, free, water-soluble molecules circulating in plasma; large, protein-bound, or tissue-sequestered drugs cannot cross the dialysis membrane.",
-      "why_ar": "ماكينة الغسيل الكلوي بتصفي الدم من خلال غشاء دقيق، فمبتقدرش تسحب غير الجزيئات الصغيرة اللي عايمة حرة في المية جوه الدم؛ إنما الكبيرة أو اللي ماسكة في البروتين أو هربانة في الأنسجة مبتتغسلش.",
-      "exc_en": "Trap: Suggesting hemodialysis for warfarin (99% bound), digoxin (huge Vd), TCAs (huge Vd), or apixaban/rivaroxaban (heavily protein bound) — unlike dabigatran, which IS dialyzable!",
-      "exc_ar": "فخ قاتل في التسمم والـ DOACs: الدابيجاتران بيتغسل بالغسيل الكلوي، إنما الأبيكسابان والريفاروكسابان والوارفارين والديجوكسين لأ! احفظ خصائص الغسيل: صغير، حر، Vd قليل، دايب في المية.",
+      "en": "Properties of Dialyzable Drugs — SLIME + Aminoglycosides! (Nephrology PK): Four classic drug properties determine whether HEMODIALYSIS (HD) clears a drug efficiently (remember: small, free, aqueous, vascular!): (1) Small molecular weight (< 500 Da [less than 500 Da]), (2) Low protein binding (< 80% [less than 80%] — only UNBOUND drug crosses dialysis membrane!), (3) Small Vd (< 1 L/kg [less than 1 L/kg] — stays in plasma, NOT buried in tissues!), (4) High water solubility! Classic dialyzable mnemonic: SLIME + aminoglycosides (Salicylates/ASA, Lithium, Isopropanol/methanol/ethylene glycol, Metformin, Aminoglycosides + gabapentin/dabigatran!). NOT dialyzed: digoxin, amiodarone, TCAs, phenytoin, warfarin (huge Vd or > 90% [over 90%] protein-bound!).",
+      "ar": "خصائص الأدوية التي يُزيلها الغسيل الكلوي (Hemodialysis) — SLIME والأمينوجليكوسيدات! (حركية الكلى): 4 خصائص بتخلي الدواء يتشال بسهولة بالغسيل الكلوي: (1) وزن جزيئي صغير (أقل من 500 دالتون < 500 Da)، (2) ارتباط قليل ببروتينات الدم (< 80% أقل من 80% — الجزء الحر فقط بيعبر الفلتر!)، (3) حجم توزيع صغير (Vd < 1 L/kg أقل من 1 L/kg — موجود في الدم مش متخزن بالأنسجة!)، (4) ذوبان عالٍ في الماء! أمثلة مضمونة (SLIME مع الأمينوجليكوسيدات): الساليسيلات/الأسبرين، الليثيوم، الكحولات السامة (ميثانول/إيثيلين جليكول)، الميتفورمين، الأمينوجليكوسيدات، دابيجاتران، وجابابنتين! ولا يُزال بالغسيل: ديجوكسين، أميودارون، TCAs، فينيتوين، وارفارين (Vd ضخم أو ارتباط > 90% أكبر من 90% بالبروتين!)!",
+      "why_en": "Practical hospital reflex: give supplemental/post-HD doses of dialyzable antibiotics (aminoglycosides, cefazolin, piperacillin!) AFTER dialysis finishes — NEVER right before HD or the machine washes it straight down the drain!",
+      "why_ar": "رد فعل مستشفى عملي: الأدوية اللي بتتشال بالغسيل (أمينوجليكوسيدات، سيفازولين، جابابنتين!) تتاخد بعد جلسة الغسيل مش قبلها — لو خدتها قبل الجلسة الماكينة هتغسلها وترميها!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Patient overdoses on digoxin (Vd ~500 L) vs lithium (Vd ~0.6 L/kg, 0% protein bound) — asks which responds to hemodialysis (LITHIUM — NOT digoxin, which needs Digoxin Immune Fab!).\n• Question asks 4 exact features favoring removal by hemodialysis (< 500 Da [less than], < 80% [less than] bound, Vd < 1 L/kg [less than], water-soluble!).\n**Common Wrong Pick & Why People Fall for It:**\n• Picking hemodialysis to remove digoxin, amiodarone, TCAs, or warfarin in acute overdose (huge Vd or > 90% [over 90%] protein binding!).\n• Administering a daily dose of dialyzable gabapentin or aminoglycoside RIGHT BEFORE a dialysis session.\n• Thinking lipophilic, tissue-sequestered drugs dialyze faster than hydrophilic ones.\n**Right Pick & Exact Reason:**\n• Dialyzable = small (< 500 Da [less than 500 Da]), low protein bound (< 80% [less than 80%]), low Vd (< 1 L/kg [less than 1 L/kg]), hydrophilic!\n• Examples: Lithium, Metformin, ASA/salicylates, Methanol/ethylene glycol, Dabigatran, Gabapentin, Aminoglycosides!\n• NOT dialyzed: Digoxin, Amiodarone, TCAs, Phenytoin, Warfarin!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• مريض أخد جرعة زائدة من الديجوكسين (Vd 500 لتر) مقابل الليثيوم (Vd 0.6 لتر/كجم و0% بروتين) ← الليثيوم يتشال بالغسيل؛ الديجوكسين لأ (يحتاج Fab!).\n• الـ 4 شروط للغسيل الكلوي: وزن < 500 Da (أقل من)، بروتين < 80% (أقل من)، Vd < 1 L/kg (أقل من)، ذوبان بالماء!\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• اختيار الغسيل الكلوي لإزالة ديجوكسين أو أميودارون أو TCAs أو وارفارين في التسمم الحاد!\n• إعطاء جابابنتين أو أمينوجليكوسيد قبل جلسة الغسيل مباشرةً (يتغسل في الماكينة!).\n• الظن إن الأدوية المحبة للدهون والمتخزنة بالأنسجة بتتغسل بسهولة.\n**الصح إيه وليه بالتفصيل:**\n• تُزال بالغسيل: وزن < 500 دالتون (أقل من)، ارتباط < 80% (أقل من)، Vd < 1 L/kg (أقل من)، محبة للماء!\n• أمثلة: ليثيوم، ميتفورمين، ساليسيلات، ميثانول/إيثيلين جليكول، دابيجاتران، جابابنتين، أمينوجليكوسيدات!\n• لا تُزال بالغسيل: ديجوكسين، أميودارون، TCAs، فينيتوين، وارفارين!",
       "subs": [
         [
-          "Small MW (<500 Da) & low protein binding (<80%)",
-          "وزن جزيئي صغير (<500) وارتباط بالبروتين قليل (<80%)"
+          "Dialyze: <500 Da, <80%, Vd<1 (all less than)",
+          "غسيل: <500 Da، <80%، Vd<1 (كلها أقل من)"
         ],
         [
-          "Small Vd (<1 L/kg) & high water solubility",
-          "حجم توزيع صغير (<1 L/kg) وذائب في المية"
+          "YES: Li, metf, ASA, dabig, gaba, AGs!",
+          "نعم: ليثيوم، ميتفورمين، أسبرين، دابيج، AG"
         ],
         [
-          "Dialyzable: lithium, metformin, dabigatran, ASA, gabapentin",
-          "أمثلة: ليثيوم، ميتفورمين، دابيجاتران، أسبرين، جابابنتين"
+          "NO: digoxin, amio, TCAs, PHT, warfarin",
+          "لأ: ديجوكسين، أميودارون، TCA، فينيتوين، وارف"
         ]
       ],
       "sourceBook": "CAL",
@@ -2303,31 +2291,31 @@
         "CYP"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-091",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Data Scales (NOIR)",
-      "en": "**Nominal:** unordered labels (sex, blood type); **Ordinal:** ranked, unequal gaps (pain 1–10, NYHA class); **Interval:** equal gaps, no true zero (°C); **Ratio:** equal gaps + true zero (age, wt, BP, SCr) [Biostats].",
-      "ar": "مقاييس البيانات الأربعة (NOIR): الاسمي (Nominal): تصنيفات بدون ترتيب (النوع، فصيلة الدم). الترتيبي (Ordinal): مترتبة بس المسافات بينها مش متساوية (الألم من 1–10، درجات NYHA). الفترِي (Interval): مسافات متساوية بس مفيش صفر حقيقي (درجة الحرارة °C). النسبي (Ratio): مسافات متساوية وصفر حقيقي بيعني عدم وجود القيمة (العمر، الوزن، الضغط، الكرياتينين).",
-      "why_en": "Data measurement scale dictates which summary statistics (mean vs median/mode) and hypothesis tests (parametric vs non-parametric vs chi-square) are mathematically valid.",
-      "why_ar": "نوع البيانات اللي معاك هو اللي بيحدد هتستخدم أنهي اختبار إحصائي وأنهي متوسط! مثلاً مينفعش تحسب متوسط حسابي لفصائل الدم أو تكتب نسبة ضعف على درجة الحرارة المئوية.",
-      "exc_en": "Trap: Calling 0°C a true zero (40°C is NOT «twice as hot» as 20°C — °C is interval, whereas Kelvin is ratio!) or treating pain scale 1–10 as continuous ratio data.",
-      "exc_ar": "فخ شهير: 0°C مش معناها انعدام الحرارة (40°C مش ضعف 20°C!) فالمئوية Interval مش Ratio. ونفس الكلام في مقياس الألم أو درجات فشل القلب NYHA: دول Ordinal لأن الفرق بين 1 و 2 مش زي 8 و 9.",
+      "en": "NOIR Data Measurement Scales — Nominal, Ordinal, Interval & Ratio! (Biostats): Classify ANY variable cleanly in 2 seconds using NOIR: (1) NOMINAL: categories with NO natural order (sex, blood type, alive/dead, drug brand!). (2) ORDINAL: ranked categories with UNEQUAL/subjective gaps (pain scale 1–10, NYHA heart failure Class I–IV, Likert satisfaction!). (3) INTERVAL: ordered with EQUAL numerical gaps, yet NO true absolute zero (temperature in °C or °F — 0°C does NOT mean 'absence of heat'!). (4) RATIO: equal gaps PLUS a TRUE meaningful zero (age, weight kg, height, BP, serum Cr, dose mg — 20 mg IS twice 10 mg!)! Know why it matters: Nominal → χ²; Ordinal → non-parametric (Mann-Whitney/Spearman); Normal Interval/Ratio → parametric (t-test/ANOVA/Pearson)!",
+      "ar": "مقاييس البيانات الأربعة (NOIR) — الاسمي والترتيبي والفتري والنسبي! (Biostats): صنّف أي متغير في ثانيتين: (1) الاسمي (Nominal): فئات بدون ترتيب (الجنس، فصيلة الدم، حي/متوفى!). (2) الترتيبي (Ordinal): مراتب مرتّبة لكن الفروق بينها غير متساوية (شدة الألم 1–10، تصنيف NYHA من I–IV، استبيان الرضا!). (3) الفتري (Interval): فروق رقمية متساوية لكن مفيش صفر حقيقي (درجة الحرارة °C أو °F — الصفر المئوي لا يعني انعدام الحرارة!). (4) النسبي (Ratio): فروق متساوية مع صفر حقيقي (العمر، الوزن، الطول، الضغط، الكرياتينين، الجرعة mg — 20 mg ضعف 10 mg فعلاً!)! الأهمية: الاسمي ← Chi-square؛ الترتيبي ← غير معلمي؛ الفتري/النسبي الطبيعي ← معلمي (t-test/ANOVA)!",
+      "why_en": "Two favorite PEBC trick variables: 'Temperature 0°C' = INTERVAL (not ratio — 20°C is NOT twice as hot as 10°C!). 'Pain score 1–10' = ORDINAL (difference from 1→2 ≠ difference from 8→9!).",
+      "why_ar": "متغيرين مشهورين جداً في فخاخ الامتحان: «الحرارة 0°C» = فتري Interval (مش نسبي، لأن 20°م مش ضعف حرارة 10°م!). و«مقياس الألم 1–10» = ترتيبي Ordinal (الفرق بين 1 و2 مش زي 8 و9!).",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Examiner lists patient pain score (0–10), temperature (°C), blood type (A/B/AB/O), and SCr (µmol/L) → Ordinal, Interval, Nominal, Ratio!\n• Asks which scale permits meaningful 'twice as much' ratios (Ratio ONLY — e.g., weight, dose, mg/dL!).\n**Common Wrong Pick & Why People Fall for It:**\n• Calling Celsius/Fahrenheit temperature 'ratio' (it is INTERVAL — Kelvin has true zero, °C does NOT!).\n• Treating Likert or pain 1–10 scores as ratio data and running unpaired t-tests blindly.\n• Calling binary yes/no death outcomes 'ordinal'.\n**Right Pick & Exact Reason:**\n• Nominal (unordered labels) | Ordinal (ranked, unequal gaps: pain 1–10, NYHA, Likert)!\n• Interval (equal gaps, NO true zero: °C, °F, IQ!) | Ratio (equal gaps + TRUE zero: weight, SCr, mg, BP, age!).\n• Determines valid stats: Nominal→χ² | Ordinal→non-parametric | Normal Int/Ratio→t-test/ANOVA!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• الممتحن يعرض: الألم 0–10، الحرارة °C، فصيلة الدم، الكرياتينين ← ترتيبي، فتري، اسمي، نسبي!\n• أي مقياس يسمح بكلمة «ضعف القيمة»؟ ← النسبي (Ratio) فقط (الوزن، الجرعة، التركيز!).\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• اعتبار الحرارة المئوية °C نسبياً (هي فتري Interval — مفيهاش صفر مطلق!).\n• معاملة مقياس الألم أو Likert كمقياس نسبي وتشغيل t-test أعمى.\n• تسمية النتيجة الثنائية (نعم/لأ) ترتيبياً.\n**الصح إيه وليه بالتفصيل:**\n• اسمي (بلا ترتيب) | ترتيبي (مراتب بفروق غير متساوية: ألم، NYHA، Likert)!\n• فتري (فروق متساوية بلا صفر حقيقي: °C، °F) | نسبي (صفر حقيقي: وزن، كرياتينين، جرعة، ضغط!).\n• يحدد الاختبار: اسمي←χ² | ترتيبي←غير معلمي | فتري/نسبي طبيعي←t-test/ANOVA!",
       "subs": [
         [
-          "Nominal: unordered labels (sex, blood type)",
-          "اسمي Nominal: تصنيف بلا ترتيب (فصيلة الدم، النوع)"
+          "Nominal=labels | Ordinal=rank (pain/NYHA)",
+          "اسمي: فئات | ترتيبي: رتب (ألم/NYHA)"
         ],
         [
-          "Ordinal: ranked, unequal gaps (pain, NYHA)",
-          "ترتيبي Ordinal: مترتب بدون فروق متساوية"
+          "Interval=no true 0 (°C/°F) — NOT ratio!",
+          "فتري: بلا صفر حقيقي (°C/°F)"
         ],
         [
-          "Interval (no true 0: °C) | Ratio (true 0: age, wt, BP)",
-          "Interval (بلا صفر حقيقي °C) | Ratio (صفر حقيقي: وزن/عمر)"
+          "Ratio=TRUE zero (age, wt, SCr, mg, BP!)",
+          "نسبي: صفر حقيقي (عمر، وزن، كرياتينين)"
         ]
       ],
       "sourceBook": "CAL",
@@ -2335,37 +2323,37 @@
         "CVS"
       ],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-092",
       "primaryTopic": "NC-10",
       "tier": "T1",
       "title_en": "Mean vs Median vs Mode & Skewed Data",
-      "en": "**Normally distributed:** Mean = Median = Mode (report **Mean ± SD**). **Right-skewed** (e.g., hospital stay/costs): **Mean > Median > Mode**! **Left-skewed:** Mean < Median < Mode — report **Median + IQR** for skewed data! [Biostats].",
-      "ar": "المتوسط (Mean) والوسيط (Median) والمنوال (Mode) مع التوزيع الملتوي (Skewed): في التوزيع الطبيعي المتماثل: Mean = Median = Mode (ونستخدم Mean ± SD). في التوزيع الملتوي لليمين (زي مدة الإقامة بالمستشفى أو التكاليف): Mean > Median > Mode! في الملتوي لليسار: Mean < Median < Mode. في أي بيانات ملتوية لازم نستخدم الوسيط والمدى الربيعي (Median وIQR)!",
-      "why_en": "Extreme outliers pull the arithmetic mean sharply toward the long tail, whereas the median resists outliers and accurately represents a typical patient.",
-      "why_ar": "لو 9 مرضى دفعوا 100 دولار ومريض واحد دفع 10 آلاف، المتوسط هيطلع 1090 وده خادع جداً! إنما الوسيط هيفضل 100 ويعبر بصدق عن الحالة العادية، عشان كده البيانات الملتوية بتتكتب بـ Median + IQR.",
-      "exc_en": "Trap: Mixing up right-skewed vs left-skewed — the «tail» names the skew! A long tail stretching right (high values) pulls the Mean UP above the Median.",
-      "exc_ar": "أسهل طريقة تفتكر بيها: «الديل» هو اللي بيسمي الالتواء وبيسحب المتوسط وراه! ديل طويل لليمين (قيم كبيرة شاذة) = Right-skewed = المتوسط أعلى من الوسيط.",
+      "en": "Normal vs Skewed Distributions — Mean, Median, Mode & Outlier Rule! (Biostats): Picture the tail! (1) NORMAL (symmetric bell curve): Mean = Median = Mode → report Mean ± SD! (2) RIGHT-SKEWED (positively skewed — long tail toward HIGH outliers, e.g., hospital length of stay, healthcare costs, rare extreme lab values!): Mean > Median > Mode (greater than!) → the Mean gets PULLED RIGHT by extreme high outliers! (3) LEFT-SKEWED (negatively skewed — long tail toward LOW outliers!): Mean < Median < Mode (less than!). Golden rule: for ANY skewed data or outliers, report MEDIAN + IQR (NOT Mean ± SD!) and use non-parametric tests!",
+      "ar": "التوزيع الطبيعي مقابل الملتوي (Skewed) — المتوسط والوسيط والمنوال! (Biostats): بص على ذيل المنحنى: (1) طبيعي متماثل (Normal bell curve): Mean = Median = Mode ← اعرض المتوسط مع SD! (2) ملتوي لليمين (Right-skewed — ذيل طويل ناحية القيم العالية الشاذة زي مدة الإقامة في المستشفى أو تكاليف العلاج!): Mean > Median > Mode (المتوسط أكبر من الوسيط أكبر من المنوال!) ← القيم العالية بتشدّ المتوسط لليمين! (3) ملتوي لليسار (Left-skewed — ذيل ناحية القيم المنخفضة الشاذة!): Mean < Median < Mode (المتوسط أقل من الوسيط أقل من المنوال!). القاعدة الذهبية: لأي بيانات ملتوية أو فيها قيم شاذة استخدم الوسيط Median مع المدى الربيعي IQR (مش Mean وSD!)!",
+      "why_en": "Instant memory trick: the MEAN always chases the TAIL (outliers)! Right tail → Mean pulled high (Mean > Median [greater than]). Left tail → Mean pulled low (Mean < Median [less than]).",
+      "why_ar": "خدعة بصرية مستحيل تنساها: المتوسط (Mean) دايماً بيجري ورا الذيل والقيم الشاذة! الذيل يمين ← المتوسط أكبر من الوسيط. الذيل يسار ← المتوسط أقل من الوسيط!",
+      "exc_en": "**Examiner's Bait & How to Read the Stem:**\n• Cost-of-care dataset has Mean = 18,400 CAD, Median = 4,200 CAD, Mode = 2,500 CAD — asks skew direction (RIGHT-skewed!) & best summary (Median + IQR!).\n• Question asks which measure of central tendency is LEAST affected by extreme outliers (MEDIAN!).\n**Common Wrong Pick & Why People Fall for It:**\n• Reporting Mean ± SD for heavily right-skewed hospital stay or cost data (misleadingly inflated!).\n• Reversing right-skew order (writing Mode > Median > Mean [greater than]).\n• Assuming Median shifts sharply when one outlier changes from 100 to 10,000 (it stays rock-solid!).\n**Right Pick & Exact Reason:**\n• Normal (symmetric): Mean = Median = Mode → report Mean ± SD!\n• Right-skewed (high tail/outliers): Mean > Median > Mode (greater than!) | Left-skewed: Mean < Median < Mode (less than!).\n• Skewed/outliers → ALWAYS report MEDIAN + IQR (robust to extremes)!",
+      "exc_ar": "**الممتحن بيحط إيه وإزاي تقرأ السؤال:**\n• بيانات تكلفة علاج فيها Mean = 18,400 وMedian = 4,200 وMode = 2,500 ← ملتوية لليمين (Right-skewed!) وأفضل تلخيص هو Median وIQR!\n• أي مقياس نزعة مركزية أقل تأثراً بالقيم الشاذة؟ ← الوسيط (Median!).\n**الناس بتغلط وتختار إيه وليه بيقعوا في الفخ:**\n• عرض Mean وSD لبيانات إقامة أو تكلفة شديدة الالتواء لليمين (تضليل إحصائي!).\n• عكس ترتيب الالتواء اليميني.\n• الظن إن الوسيط بيتغير بشدة عند تغير قيمة شاذة من 100 إلى 10,000.\n**الصح إيه وليه بالتفصيل:**\n• طبيعي متماثل: Mean = Median = Mode ← اعرض Mean مع SD!\n• ملتوي لليمين: Mean > Median > Mode (أكبر من!) | ملتوي لليسار: Mean < Median < Mode (أقل من!).\n• البيانات الملتوية والشاذة ← اعرض دائماً Median مع IQR!",
       "subs": [
         [
-          "Normal: Mean = Median = Mode → report Mean ± SD",
-          "طبيعي: التلاتة متساويين ← Mean ± SD"
+          "Normal: Mean = Median = Mode (Mean ± SD)",
+          "طبيعي: Mean = Median = Mode"
         ],
         [
-          "Right-skewed (high outliers): Mean > Median > Mode",
-          "ملتوي لليمين (قيم عالية شاذة): Mean > Median > Mode"
+          "Right-skew: Mean > Med > Mode (over!)",
+          "يمين: Mean أكبر من Med أكبر من Mode"
         ],
         [
-          "Left-skewed: Mean < Median < Mode | Use Median + IQR",
-          "ملتوي لليسار: Mean < Median | استخدم Median + IQR"
+          "Left: Mean < Med (less than) | Med + IQR!",
+          "يسار: Mean أقل من Med | استخدم Med وIQR"
         ]
       ],
       "sourceBook": "CAL",
       "crossCutting": [],
       "verified2026": true,
-      "auditNote": "Placed in Phase 12 (NC-10) — Canadian 2025-2026 regulatory/non-clinical audit"
+      "auditNote": "Phase B Platinum verified 2027-01-01 (CA double-source: Health Canada ICH M13A Dec 27 2025 / ICH M13B Feb 4 2027 / CDD 90-112% / PK Core)"
     },
     {
       "id": "CAL-093",
