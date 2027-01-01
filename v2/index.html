@@ -397,6 +397,43 @@
   .pt-stats { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; margin-top: auto; padding-top: 4px; }
   .pt-bar { height: 5px; border-radius: 999px; background: rgba(148,163,184,0.18); overflow: hidden; margin-top: 4px; width: 100%; }
   .pt-bar > i { display: block; height: 100%; background: linear-gradient(90deg, #0d9488, #2dd4bf); border-radius: 999px; }
+
+  /* === SMART STUDY HUB: Killer Traps + SRS + Mistake Bank (v2-m269) === */
+  .smart-hub { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:12px; }
+  .shub-btn {
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:10px 8px; text-align:center; cursor:pointer; color:var(--text);
+    display:flex; flex-direction:column; align-items:center; gap:3px;
+    transition:transform .12s, border-color .15s;
+  }
+  .shub-btn:active { transform:scale(0.97); }
+  .shub-btn .sh-ic { font-size:20px; line-height:1.1; }
+  .shub-btn .sh-t { font-size:12px; font-weight:700; line-height:1.25; }
+  .shub-btn .sh-s { font-size:10.5px; color:var(--muted); font-weight:600; }
+  .shub-btn.hot { border-color:rgba(249,115,22,0.45); background:linear-gradient(145deg,rgba(249,115,22,0.12),var(--card)); }
+  .shub-btn.srs { border-color:rgba(20,184,166,0.45); background:linear-gradient(145deg,rgba(20,184,166,0.12),var(--card)); }
+  .shub-btn.err { border-color:rgba(239,68,68,0.45); background:linear-gradient(145deg,rgba(239,68,68,0.11),var(--card)); }
+  .srs-row { display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin-top:7px; padding-top:7px; border-top:1px dashed var(--line); }
+  .srs-lbl { font-size:10.5px; color:var(--muted); font-weight:700; margin-inline-end:2px; }
+  .srs-btn { font-size:11px; padding:4px 9px; border-radius:9px; border:1px solid var(--line); background:transparent; color:var(--text); cursor:pointer; font-weight:600; }
+  .srs-btn.hard { border-color:rgba(239,68,68,0.45); color:#f87171; }
+  .srs-btn.good { border-color:rgba(234,179,8,0.45); color:#eab308; }
+  .srs-btn.easy { border-color:rgba(34,197,94,0.45); color:#22c55e; }
+  .srs-btn.on { background:rgba(20,184,166,0.18); border-color:rgba(20,184,166,0.65); }
+  .trap-card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:12px 13px; margin-bottom:10px; }
+  .trap-card.done { opacity:.76; border-color:rgba(34,197,94,0.45); }
+  .trap-hdr { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px; flex-wrap:wrap; }
+  .trap-blk { margin-top:6px; padding:8px 10px; border-radius:10px; font-size:12.6px; line-height:1.55; }
+  .trap-blk.bait { background:rgba(239,68,68,0.09); border:1px solid rgba(239,68,68,0.22); }
+  .trap-blk.why  { background:rgba(234,179,8,0.09); border:1px solid rgba(234,179,8,0.22); }
+  .trap-blk.ok   { background:rgba(34,197,94,0.09); border:1px solid rgba(34,197,94,0.24); }
+  .trap-blk .en-t { direction:ltr; text-align:left; margin-bottom:4px; }
+  .trap-blk .ar-t { direction:rtl; text-align:right; color:var(--text); }
+  .bp-bar-row { display:flex; flex-direction:column; gap:3px; padding:7px 9px; border-radius:10px; background:var(--card); border:1px solid var(--line); margin-bottom:6px; }
+  .bp-top { display:flex; justify-content:space-between; font-size:12px; font-weight:700; }
+  .bp-track { height:6px; border-radius:99px; background:var(--line); overflow:hidden; }
+  .bp-fill { height:100%; background:#ef4444; border-radius:99px; }
+
 </style>
 </head>
 <body>
@@ -458,6 +495,9 @@
     <div id="labs-calc-pane" class="hidden"></div>
     <div id="view-abbrevs" class="hidden"></div>
   </section>
+  <section id="view-traps" class="hidden"></section>
+  <section id="view-srs" class="hidden"></section>
+  <section id="view-mistakes" class="hidden"></section>
 </main>
 
 <nav class="tabbar" aria-label="التنقل الرئيسي">
@@ -476,7 +516,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const LS_KEY = "pebc2026_v2_state_v1";
-  const defaultState = { learned: {}, starred: {}, fin05: {}, mocks: {}, mockStarred: {}, labQuiz: {}, labQuizStar: {}, rq: {}, rqStar: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
+  const defaultState = { learned: {}, starred: {}, fin05: {}, mocks: {}, mockStarred: {}, labQuiz: {}, labQuizStar: {}, rq: {}, rqStar: {}, srs: {}, trapsDone: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
   let STATE = loadState();
   if (STATE.theme === "light") document.body.classList.add("light");
   updateThemeIcon();
@@ -496,6 +536,8 @@
         labQuizStar: p.labQuizStar || {},
         rq: p.rq || {},
         rqStar: p.rqStar || {},
+        srs: p.srs || {},
+        trapsDone: p.trapsDone || {},
         theme: p.theme || "dark",
         expandedPhases: p.expandedPhases || { 0: true, 1: true, 2: true }
       };
@@ -517,6 +559,10 @@
   let RQ_CACHE = {}; // phaseIndex -> questions[]
   let rqFilter = "ALL";
   let rqPage = 0;
+  let TRAPS_DATA = null;
+  let trapsCat = "ALL";
+  let trapsQuery = "";
+  let trapsOnlyTodo = false;
   let labSub = "cards"; // "cards" | "calc" | "abbr"
   let labCat = "ALL";
   let labQuery = "";
@@ -759,6 +805,7 @@
           <button class="act-btn star ${isS ? "on" : ""}" data-act="star" data-id="${esc(r.id)}">${isS ? "⭐ مميزة" : "☆ تمييز"}</button>
           <button class="act-btn" data-act="speak" data-id="${esc(r.id)}">🔊 استمع (EN)</button>
         </div>
+        ${srsRowHTML(r.id)}
       </article>`;
   }
 
@@ -782,6 +829,18 @@
         } else if (act === "speak") {
           const r = ALL_LOADED_RULES.find(x => x.id === id);
           if (r) speakEnglish(`${r.title_en}. ${r.en}`);
+        } else if (act === "srs") {
+          const grade = btn.dataset.grade;
+          rateSRS(id, grade);
+          const row = btn.closest(".srs-row");
+          if (row) {
+            const tmp = document.createElement("div");
+            tmp.innerHTML = srsRowHTML(id);
+            row.replaceWith(tmp.firstElementChild);
+            const cardEl = document.querySelector(`.rule-card [data-id="${CSS.escape(id)}"]`)?.closest(".rule-card");
+            if (cardEl) wireRuleActions(cardEl);
+          }
+          toast(grade === "hard" ? "🔁 اتجدولت بعد يوم واحد" : grade === "good" ? "👍 اتجدولت بعد 3–7 أيام" : "🚀 اتجدولت بعد 14 يوم");
         }
       });
     });
@@ -860,6 +919,23 @@
         </div>
         <div class="prog-bar"><div class="prog-fill" style="width:${Math.max(4, pct)}%"></div></div>
       </div>
+      <div class="smart-hub">
+        <button class="shub-btn hot" id="openTrapsBtn">
+          <span class="sh-ic">🔥</span>
+          <span class="sh-t">160 فخ قاتل</span>
+          <span class="sh-s" id="shTrapsStat">${Object.keys(STATE.trapsDone||{}).length}/160 متقَن</span>
+        </button>
+        <button class="shub-btn srs" id="openSrsBtn">
+          <span class="sh-ic">🔁</span>
+          <span class="sh-t">مراجعة SRS</span>
+          <span class="sh-s" id="shSrsStat">${countDueSRS()} مستحقة اليوم</span>
+        </button>
+        <button class="shub-btn err" id="openMistakesBtn">
+          <span class="sh-ic">🎯</span>
+          <span class="sh-t">بنك الأخطاء</span>
+          <span class="sh-s" id="shErrStat">${countQuickMistakes()} خطأ مسجّل</span>
+        </button>
+      </div>
       <div class="phases-grid">${tilesHTML}</div>
       <div style="margin-top:14px;padding:11px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between">
         <div style="font-size:12px;color:var(--muted)">💾 حفظ واسترجاع تقدمك (القواعد + النجوم + الامتحانات + الـ ${TOPICS_DATA.totalRecallQuestions||3391} سؤال ريكول)</div>
@@ -873,6 +949,9 @@
     $("topics-home").querySelectorAll("[data-openphase]").forEach(b => {
       b.addEventListener("click", () => openPhaseDetail(Number(b.dataset.openphase)));
     });
+    const otb = $("openTrapsBtn"); if (otb) otb.addEventListener("click", () => switchTab("traps"));
+    const osb = $("openSrsBtn"); if (osb) osb.addEventListener("click", () => switchTab("srs"));
+    const omb = $("openMistakesBtn"); if (omb) omb.addEventListener("click", () => switchTab("mistakes"));
     const expBtn = $("exportStateBtn");
     if (expBtn) expBtn.addEventListener("click", () => {
       try {
@@ -2713,12 +2792,344 @@
     $("mNext").addEventListener("click", () => { if (mockPage < pages-1) { mockPage++; renderMockRunner(); window.scrollTo(0,0); }});
   }
 
+
+  // -------------------- SMART STUDY HUB: SRS, 160 KILLER TRAPS & MISTAKE BANK --------------------
+  const DAY_MS = 86400000;
+  function srsRowHTML(id) {
+    const rec = (STATE.srs && STATE.srs[id]) || null;
+    const now = Date.now();
+    let status = "غير مجدولة";
+    if (rec) {
+      const daysLeft = Math.ceil((rec.due - now) / DAY_MS);
+      status = daysLeft <= 0 ? "مستحقة الآن" : `صندوق ${rec.box} · بعد ${daysLeft} ي`;
+    }
+    return `<div class="srs-row">
+      <span class="srs-lbl">🔁 ${esc(status)}:</span>
+      <button class="srs-btn hard ${rec&&rec.box===1?"on":""}" data-act="srs" data-grade="hard" data-id="${esc(id)}">صعبة (1ي)</button>
+      <button class="srs-btn good ${rec&&(rec.box===2||rec.box===3)?"on":""}" data-act="srs" data-grade="good" data-id="${esc(id)}">كويسة (3–7ي)</button>
+      <button class="srs-btn easy ${rec&&rec.box===4?"on":""}" data-act="srs" data-grade="easy" data-id="${esc(id)}">اتحفظت (14ي)</button>
+    </div>`;
+  }
+  function rateSRS(id, grade) {
+    STATE.srs = STATE.srs || {};
+    const prev = STATE.srs[id] || { box: 0 };
+    let box = 1, days = 1;
+    if (grade === "hard") { box = 1; days = 1; }
+    else if (grade === "good") { box = prev.box >= 2 ? 3 : 2; days = box === 2 ? 3 : 7; }
+    else { box = 4; days = 14; }
+    STATE.srs[id] = { box, due: Date.now() + days * DAY_MS, last: Date.now() };
+    saveState();
+  }
+  function countDueSRS() {
+    const s = STATE.srs || {};
+    const now = Date.now();
+    return Object.values(s).filter(x => x && x.due <= now).length;
+  }
+  function countQuickMistakes() {
+    let n = 0;
+    if (typeof FIN05 !== "undefined" && Array.isArray(FIN05)) {
+      n += FIN05.filter(c => STATE.fin05 && STATE.fin05[c.id] && STATE.fin05[c.id] !== c.k).length;
+    }
+    if (typeof LAB_QUIZ !== "undefined" && LAB_QUIZ && Array.isArray(LAB_QUIZ.questions)) {
+      n += LAB_QUIZ.questions.filter(q => STATE.labQuiz && STATE.labQuiz[q.id] && STATE.labQuiz[q.id] !== q.ans).length;
+    }
+    Object.values(RQ_CACHE || {}).forEach(arr => {
+      if (Array.isArray(arr)) n += arr.filter(q => STATE.rq && STATE.rq[q.id] && STATE.rq[q.id] !== q.ans).length;
+    });
+    if (typeof MOCKS_DATA !== "undefined" && MOCKS_DATA) {
+      ["mock1","mock2","mock3"].forEach(k => {
+        const st = STATE.mocks && STATE.mocks[k];
+        if (!st || !Array.isArray(MOCKS_DATA[k])) return;
+        n += MOCKS_DATA[k].filter(q => st[q.id] && st[q.id] !== q.k).length;
+      });
+    }
+    if (typeof MOCK90_DATA !== "undefined" && MOCK90_DATA && Array.isArray(MOCK90_DATA.questions) && STATE.mocks && STATE.mocks.mock90) {
+      n += MOCK90_DATA.questions.filter(q => {
+        const pk = STATE.mocks.mock90[`M90-${q.id}`];
+        return pk && pk !== q.ans;
+      }).length;
+    }
+    return n;
+  }
+
+  async function ensureTrapsLoaded() {
+    if (TRAPS_DATA) return TRAPS_DATA;
+    const res = await fetch(`./v2_traps.json?v=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    TRAPS_DATA = await res.json();
+    return TRAPS_DATA;
+  }
+  async function renderTrapsView() {
+    const el = $("view-traps");
+    if (!TRAPS_DATA) {
+      el.innerHTML = `<div class="hero"><h2>🔥 جاري تحميل الـ 160 فخ قاتل...</h2></div>`;
+    }
+    try {
+      const data = await ensureTrapsLoaded();
+      STATE.trapsDone = STATE.trapsDone || {};
+      const all = data.items || [];
+      const doneCount = all.filter(x => STATE.trapsDone[x.id]).length;
+      const q = trapsQuery.trim().toLowerCase();
+      const shown = all.filter(t => {
+        if (trapsCat !== "ALL" && t.cat !== trapsCat) return false;
+        if (trapsOnlyTodo && STATE.trapsDone[t.id]) return false;
+        if (q) {
+          const hay = `${t.id} ${t.title_en} ${t.title_ar} ${t.trap_en} ${t.trap_ar} ${t.why_en} ${t.why_ar} ${t.right_en} ${t.right_ar} ${t.source}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      const catChips = `<button class="fbtn ${trapsCat==="ALL"?"on":""}" data-tcat="ALL">الكل (${all.length})</button>` +
+        (data.cats||[]).map(c => `<button class="fbtn ${trapsCat===c.id?"on":""}" data-tcat="${esc(c.id)}">${c.icon} ${esc(c.label)}</button>`).join("");
+      const cardsHTML = shown.map(t => {
+        const isD = !!STATE.trapsDone[t.id];
+        return `<article class="trap-card ${isD?"done":""}">
+          <div class="trap-hdr">
+            <div>
+              <div dir="ltr" style="font-weight:800;font-size:13.5px;text-align:left">${esc(t.id)} · ${esc(t.title_en)}</div>
+              <div dir="rtl" style="font-weight:700;font-size:12.8px;color:var(--accent-strong);text-align:right">${esc(t.title_ar)}</div>
+            </div>
+            <button class="act-btn ${isD?"on":""}" data-tdone="${esc(t.id)}">${isD?"✅ متقَن":"⬜ أتقنته"}</button>
+          </div>
+          <div class="trap-blk bait">
+            <div class="en-t"><strong>Trap:</strong> ${esc(t.trap_en)}</div>
+            <div class="ar-t"><strong>الفخ الشائع:</strong> ${esc(t.trap_ar)}</div>
+          </div>
+          <div class="trap-blk why">
+            <div class="en-t"><strong>Why it matters:</strong> ${esc(t.why_en)}</div>
+            <div class="ar-t"><strong>السبب الطبي/القانوني:</strong> ${esc(t.why_ar)}</div>
+          </div>
+          <div class="trap-blk ok">
+            <div class="en-t"><strong>Right rule:</strong> ${esc(t.right_en)}</div>
+            <div class="ar-t"><strong>الصح:</strong> ${esc(t.right_ar)}</div>
+          </div>
+          <div class="audit-line">📚 ${esc(t.source || "")}</div>
+        </article>`;
+      }).join("") || `<div class="hero"><p>مفيش فخاخ مطابقة للفلتر ده.</p></div>`;
+
+      el.innerHTML = `
+        <div class="hero">
+          <div class="hero-top">
+            <div>
+              <h1>🔥 بنك الـ ${all.length} فخ قاتل في PEBC</h1>
+              <p>أهم الفخاخ الكندية المحدّثة (2025–2027) بالإنجليزي بتاع الامتحان فوق العربي المصري مع السبب الطبي والقانوني.</p>
+            </div>
+            <button class="pill" id="trapsBackBtn">↩️ المواضيع</button>
+          </div>
+          <div class="stats-grid" style="grid-template-columns:repeat(3,1fr)">
+            <div class="stat-box"><div class="stat-val">${all.length}</div><div class="stat-lbl">إجمالي الفخاخ</div></div>
+            <div class="stat-box"><div class="stat-val">${doneCount}</div><div class="stat-lbl">أتقنتها</div></div>
+            <div class="stat-box"><div class="stat-val">${shown.length}</div><div class="stat-lbl">معروضة الآن</div></div>
+          </div>
+          <div class="prog-bar"><div class="prog-fill" style="width:${Math.max(3, Math.round(doneCount*100/(all.length||1)))}%"></div></div>
+        </div>
+        <div style="display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap;align-items:center">
+          <input id="trapsSearchInp" value="${esc(trapsQuery)}" placeholder="ابحث جوه الـ 160 فخ (EN أو عربي)..." style="flex:1;min-width:190px;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:13px">
+          <button class="fbtn ${trapsOnlyTodo?"on":""}" id="trapsTodoBtn">غير المتقَنة فقط</button>
+        </div>
+        <div class="chip-row" style="margin-bottom:10px;gap:6px;flex-wrap:wrap">${catChips}</div>
+        ${cardsHTML}`;
+
+      $("trapsBackBtn").addEventListener("click", () => switchTab("topics"));
+      el.querySelectorAll("[data-tcat]").forEach(b => b.addEventListener("click", () => { trapsCat = b.dataset.tcat; renderTrapsView(); }));
+      $("trapsTodoBtn").addEventListener("click", () => { trapsOnlyTodo = !trapsOnlyTodo; renderTrapsView(); });
+      $("trapsSearchInp").addEventListener("input", (e) => {
+        trapsQuery = e.target.value;
+        const pos = e.target.selectionStart;
+        renderTrapsView().then(() => { const ni = $("trapsSearchInp"); if (ni) { ni.focus(); ni.setSelectionRange(pos, pos); } });
+      });
+      el.querySelectorAll("[data-tdone]").forEach(b => b.addEventListener("click", () => {
+        const id = b.dataset.tdone;
+        if (STATE.trapsDone[id]) delete STATE.trapsDone[id]; else STATE.trapsDone[id] = 1;
+        saveState(); renderTrapsView();
+      }));
+    } catch (e) {
+      el.innerHTML = `<div class="hero"><h2>تعذر تحميل v2_traps.json</h2><button class="pill" id="trapsBackBtn">↩️ رجوع</button></div>`;
+      const b = $("trapsBackBtn"); if (b) b.addEventListener("click", () => switchTab("topics"));
+    }
+  }
+
+  function renderSrsView() {
+    const el = $("view-srs");
+    const s = STATE.srs || {};
+    const now = Date.now();
+    const dueIds = Object.keys(s).filter(id => s[id] && s[id].due <= now);
+    const soonIds = Object.keys(s).filter(id => s[id] && s[id].due > now && s[id].box < 4);
+    const mastIds = Object.keys(s).filter(id => s[id] && s[id].box === 4);
+    const dueRules = dueIds.map(id => ALL_LOADED_RULES.find(r => r.id === id)).filter(Boolean);
+    const cardsHTML = dueRules.length
+      ? dueRules.slice(0, 40).map(r => ruleCardHTML(r)).join("")
+      : `<div class="hero"><p style="font-size:13.5px;line-height:1.6">🎉 مفيش قواعد مستحقة للمراجعة دلوقتي! افتح أي موضوع واضغط تحت أي قاعدة على <strong>صعبة (1ي) / كويسة (3–7ي) / اتحفظت (14ي)</strong> عشان تدخل جدول التكرار المتباعد تلقائيًا.</p></div>`;
+
+    el.innerHTML = `
+      <div class="hero">
+        <div class="hero-top">
+          <div>
+            <h1>🔁 مراجعة التكرار المتباعد (SRS)</h1>
+            <p>القواعد الصعبة بترجع لك تلقائيًا بعد يوم، والكويسة بعد 3–7 أيام، واللي اتحفظت بعد 14 يوم.</p>
+          </div>
+          <button class="pill" id="srsBackBtn">↩️ المواضيع</button>
+        </div>
+        <div class="stats-grid" style="grid-template-columns:repeat(3,1fr)">
+          <div class="stat-box"><div class="stat-val">${dueRules.length}</div><div class="stat-lbl">مستحقة الآن</div></div>
+          <div class="stat-box"><div class="stat-val">${soonIds.length}</div><div class="stat-lbl">قيد التثبيت</div></div>
+          <div class="stat-box"><div class="stat-val">${mastIds.length}</div><div class="stat-lbl">صندوق 4 (14ي)</div></div>
+        </div>
+      </div>
+      ${cardsHTML}`;
+    $("srsBackBtn").addEventListener("click", () => switchTab("topics"));
+    wireRuleActions(el);
+  }
+
+  async function renderMistakesView() {
+    const el = $("view-mistakes");
+    el.innerHTML = `<div class="hero"><h2>🎯 جاري تجميع بنك الأخطاء وتحليل نقط الضعف...</h2></div>`;
+    // Ensure phase Q banks are loaded lazily only for phases that have answers in STATE.rq
+    try {
+      const answeredIds = Object.keys(STATE.rq || {});
+      if (answeredIds.length > 0 && Object.keys(RQ_CACHE || {}).length < 13) {
+        await Promise.all([...Array(13).keys()].map(async p => {
+          if (RQ_CACHE[p]) return;
+          try {
+            const res = await fetch(`./v2_q_phase${p}.json?v=${Date.now()}`, { cache: "no-store" });
+            if (res.ok) { const j = await res.json(); RQ_CACHE[p] = j.questions || []; }
+          } catch {}
+        }));
+      }
+      if (typeof MOCKS_DATA === "undefined" || !MOCKS_DATA) {
+        try {
+          const res = await fetch(`./v2_mocks.json?v=${Date.now()}`, { cache: "no-store" });
+          if (res.ok) window._tmpMocks = await res.json();
+        } catch {}
+      }
+      if ((typeof MOCK90_DATA === "undefined" || !MOCK90_DATA) && STATE.mocks && STATE.mocks.mock90 && Object.keys(STATE.mocks.mock90).length > 0) {
+        try {
+          const res = await fetch(`./v2_mock90.json?v=${Date.now()}`, { cache: "no-store" });
+          if (res.ok) window._tmpMock90 = await res.json();
+        } catch {}
+      }
+    } catch {}
+
+    const mistakes = [];
+    const byTopic = {};
+    const addM = (src, id, topic, qText, picked, ans, whyEn, whyAr, clearFn) => {
+      mistakes.push({ src, id, topic, qText, picked, ans, whyEn, whyAr, clearFn });
+      const key = topic || src;
+      byTopic[key] = (byTopic[key] || 0) + 1;
+    };
+
+    Object.entries(RQ_CACHE || {}).forEach(([p, arr]) => {
+      (arr || []).forEach(q => {
+        const picked = STATE.rq && STATE.rq[q.id];
+        if (picked && picked !== q.ans) {
+          addM(`Phase ${p}`, q.id, q.topic || `P${p}`, q.q, picked, q.ans, q.why_en || "", q.why_ar || "", "rq");
+        }
+      });
+    });
+    const mData = (typeof MOCKS_DATA !== "undefined" && MOCKS_DATA) ? MOCKS_DATA : window._tmpMocks;
+    if (mData) {
+      ["mock1","mock2","mock3"].forEach(mk => {
+        const st = (STATE.mocks && STATE.mocks[mk]) || {};
+        (mData[mk] || []).forEach(q => {
+          if (st[q.id] && st[q.id] !== q.k) {
+            addM(mk.toUpperCase(), q.id, q.t || q.u || mk.toUpperCase(), q.q, st[q.id], q.k, q.r || "", q.ra || "", mk);
+          }
+        });
+      });
+      if (Array.isArray(mData.fin05)) {
+        mData.fin05.forEach(c => {
+          const pk = STATE.fin05 && STATE.fin05[c.id];
+          if (pk && pk !== c.k) addM("FIN-05", c.id, "Clinical Case", c.q, pk, c.k, c.r || "", c.ra || "", "fin05");
+        });
+      }
+    }
+    const m90Obj = (typeof MOCK90_DATA !== "undefined" && MOCK90_DATA) ? MOCK90_DATA : window._tmpMock90;
+    const m90 = (m90Obj && Array.isArray(m90Obj.questions)) ? m90Obj.questions : null;
+    if (m90 && STATE.mocks && STATE.mocks.mock90) {
+      m90.forEach(q => {
+        const mid = `M90-${q.id}`;
+        const pk = STATE.mocks.mock90[mid];
+        if (pk && pk !== q.ans) addM("MOCK-90", mid, q.cat || "2026", q.stem || "", pk, q.ans, q.why || "", q.why_ar || "", "mock90");
+      });
+    }
+    if (typeof LAB_QUIZ !== "undefined" && LAB_QUIZ && Array.isArray(LAB_QUIZ.questions)) {
+      LAB_QUIZ.questions.forEach(q => {
+        const pk = STATE.labQuiz && STATE.labQuiz[q.id];
+        if (pk && pk !== q.ans) addM("Lab Quiz", q.id, q.cat || "Labs / SI", q.stem || q.q || "", pk, q.ans, q.re || q.why_en || "", q.ra || q.why_ar || "", "labQuiz");
+      });
+    }
+
+    const sortedTopics = Object.entries(byTopic).sort((a,b) => b[1] - a[1]);
+    const maxC = sortedTopics.length ? sortedTopics[0][1] : 1;
+    const bpHTML = `
+      <div class="trap-card" style="margin-bottom:10px">
+        <div style="font-weight:800;font-size:13px;margin-bottom:6px">📊 أوزان امتحان PEBC الرسمية (مايو 2026) — ركّز أخطاءك حسب الوزن!</div>
+        <div style="font-size:12px;color:var(--muted);line-height:1.6">
+          • <strong>Clinical Care: 50%</strong> &nbsp;|&nbsp; <strong>Distribution: 20%</strong> &nbsp;(معًا = 70% من الامتحان!)<br>
+          • <strong>Professionalism: 12%</strong> &nbsp;|&nbsp; <strong>Knowledge & EBM: 11%</strong> &nbsp;|&nbsp; <strong>Comm: 4%</strong> &nbsp;|&nbsp; <strong>Leadership: 3%</strong>
+        </div>
+      </div>`;
+
+    const radarHTML = sortedTopics.length
+      ? `<div style="margin-bottom:12px"><div style="font-weight:800;font-size:13px;margin-bottom:6px">🔥 أكثر المواضيع اللي غلطت فيها (${sortedTopics.length})</div>` +
+        sortedTopics.slice(0, 10).map(([k, v]) => `
+          <div class="bp-bar-row">
+            <div class="bp-top"><span>${esc(k)}</span><span style="color:#f87171">${v} خطأ</span></div>
+            <div class="bp-track"><div class="bp-fill" style="width:${Math.round(v*100/maxC)}%"></div></div>
+          </div>`).join("") + `</div>`
+      : "";
+
+    const listHTML = mistakes.length
+      ? mistakes.slice(0, 60).map(m => `
+        <article class="trap-card">
+          <div class="trap-hdr">
+            <span class="chip" style="border-color:rgba(239,68,68,0.45);color:#f87171">${esc(m.src)} · ${esc(m.topic)} · ${esc(m.id)}</span>
+            <button class="act-btn" data-clrm="${esc(m.clearFn)}" data-clrid="${esc(m.id)}">🧹 مسح لإعادة الحل</button>
+          </div>
+          <div dir="ltr" style="font-size:13px;font-weight:700;text-align:left;line-height:1.5;margin-bottom:6px">${esc(m.qText)}</div>
+          <div style="font-size:12px;margin-bottom:5px"><span style="color:#f87171">إجابتك: <strong>${esc(m.picked)}</strong></span> &nbsp;|&nbsp; <span style="color:#22c55e">الصح: <strong>${esc(m.ans)}</strong></span></div>
+          ${m.whyEn ? `<div dir="ltr" class="trap-blk ok"><div class="en-t">${esc(m.whyEn)}</div></div>` : ""}
+          ${m.whyAr ? `<div dir="rtl" class="trap-blk why"><div class="ar-t">${esc(m.whyAr)}</div></div>` : ""}
+        </article>`).join("")
+      : `<div class="hero"><p style="font-size:13.5px;line-height:1.6">🎉 ممتاز! مفيش أخطاء مسجّلة دلوقتي! أي سؤال تغلط فيه في الكويزات أو الامتحانات التجريبية هيظهر هنا تلقائيًا متصنّف بالموضوع.</p></div>`;
+
+    el.innerHTML = `
+      <div class="hero">
+        <div class="hero-top">
+          <div>
+            <h1>🎯 بنك الأخطاء ونقط الضعف</h1>
+            <p>بيجمع كل الأسئلة اللي غلطت فيها تلقائيًا من الكويزات والموكس ويرتّبها لك عشان تقفل ثغراتك.</p>
+          </div>
+          <button class="pill" id="mistBackBtn">↩️ المواضيع</button>
+        </div>
+        <div class="stats-grid" style="grid-template-columns:repeat(2,1fr)">
+          <div class="stat-box"><div class="stat-val">${mistakes.length}</div><div class="stat-lbl">إجمالي الأخطاء</div></div>
+          <div class="stat-box"><div class="stat-val">${sortedTopics.length}</div><div class="stat-lbl">مواضيع محتاجة مراجعة</div></div>
+        </div>
+      </div>
+      ${bpHTML}
+      ${radarHTML}
+      ${listHTML}`;
+
+    $("mistBackBtn").addEventListener("click", () => switchTab("topics"));
+    el.querySelectorAll("[data-clrm]").forEach(b => b.addEventListener("click", () => {
+      const store = b.dataset.clrm, id = b.dataset.clrid;
+      if (store === "rq") delete STATE.rq[id];
+      else if (store === "fin05") delete STATE.fin05[id];
+      else if (store === "labQuiz") delete STATE.labQuiz[id];
+      else if (STATE.mocks && STATE.mocks[store]) delete STATE.mocks[store][id];
+      saveState(); renderMistakesView();
+      toast("🧹 تم مسح الإجابة — جاهزة لإعادة الحل!");
+    }));
+  }
+
+
   // -------------------- TAB SWITCHING --------------------
   function switchTab(tab) {
     if (tab === "abbrevs") { tab = "labs"; labSub = "abbr"; }
     activeTab = tab;
     document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.tab === tab));
-    ["topics","cross","mocks","families","search","labs"].forEach(k => {
+    ["topics","cross","mocks","families","search","labs","traps","srs","mistakes"].forEach(k => {
       $(`view-${k}`).classList.toggle("hidden", k !== tab);
     });
     if (tab === "topics") {
@@ -2737,6 +3148,9 @@
     if (tab === "families") renderFamilies();
     if (tab === "search") renderSearch();
     if (tab === "labs") renderLabsHub();
+    if (tab === "traps") renderTrapsView();
+    if (tab === "srs") renderSrsView();
+    if (tab === "mistakes") renderMistakesView();
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 

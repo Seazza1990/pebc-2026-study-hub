@@ -1,9 +1,9 @@
 {
   "phaseIndex": 0,
-  "verifiedDate": "2026-12-29",
-  "source": "PEBC 2026 Phase 0 Gold Practice Bank (v2-m39)",
-  "total": 40,
-  "flagged2026": 40,
+  "verifiedDate": "2027-01-01",
+  "source": "PEBC 2026-2027 Phase 0 Gold Practice Bank (v2-m269 — 60 bilingual worked MCQs)",
+  "total": 60,
+  "flagged2026": 60,
   "questions": [
     {
       "id": "QB-P0-01-G1",
@@ -1124,6 +1124,566 @@
       "source": "PEBC 2026 Phase 0 Gold Practice Bank (v2-m39)",
       "flag2026": true,
       "auditNote": "Hand-crafted Canadian 2026 PEBC-style Gold Bilingual MCQ (Phase 0 foundational skills & troublemakers)."
+    },
+    {
+      "id": "QB-P0-05-S1",
+      "topic": "P0-05",
+      "q": "A 75-year-old woman weighing 132 lb (60 kg) has a stable serum creatinine of 132 µmol/L. Using the OFFICIAL PEBC Part I reference sheet Cockcroft-Gault equation (K = 1.2 male; × 0.85 female = 1.02), what is her estimated CrCl (mL/min)?",
+      "opts": {
+        "A": "66.3 mL/min",
+        "B": "35.5 mL/min",
+        "C": "30.1 mL/min",
+        "D": "25.6 mL/min",
+        "E": "42.4 mL/min"
+      },
+      "ans": "C",
+      "why_en": "Convert 132 lb ÷ 2.2 = 60 kg. Apply the official PEBC Part I reference sheet formula: CrCl = [(140 − 75) × 60 × 1.02] ÷ 132 = 3,978 ÷ 132 = 30.1 mL/min (female factor 0.85 already included inside 1.02 = 1.2 × 0.85!).",
+      "why_ar": "حوّل الوزن الأول: 132 باوند ÷ 2.2 = 60 كجم. وبعدين عوّض في معادلة ورقة PEBC الرسمية: [(140 − 75) × 60 × 1.02] ÷ 132 = 3,978 ÷ 132 = 30.1 مل/دقيقة (معامل الأنثى 0.85 مضروب جاهز جوه 1.02!).",
+      "rule_en": "Official PEBC Part I SI Cockcroft-Gault: male K = 1.2; female = 1.2 × 0.85 = 1.02. Textbooks sometimes print 1.23 / 1.04 (~2.5% higher) — always use the constant printed on your exam sheet and NEVER apply 0.85 twice!",
+      "rule_ar": "معادلة ورقة PEBC الرسمية بالوحدات الكندية SI: الرجل 1.2، الأنثى 1.2 × 0.85 = 1.02. بعض الكتب بتكتب 1.23 و1.04 — التزم بثابت ورقة الامتحان وإياك تضرب 0.85 مرتين!",
+      "wrong": {
+        "A": "Forgot to convert 132 lb to kg (used 132 instead of 60 kg!).\nنسيت تحوّل 132 باوند لكجم!",
+        "B": "Forgot the female × 0.85 factor (used male K = 1.2 instead of 1.02!).\nنسيت تضرب في معامل الأنثى 0.85 (استخدمت 1.2 بدل 1.02)!",
+        "D": "Double-applied the female factor (1.02 × 0.85 = 0.867!).\nضربت معامل الأنثى 0.85 مرتين بالغلط!",
+        "E": "Wrong age subtraction or arithmetic slip.\nخطأ في طرح العمر أو القسمة."
+      },
+      "trap_en": "PEBC distractors are engineered specifically from forgetting lb ÷ 2.2, forgetting × 0.85, or applying × 0.85 twice!",
+      "trap_ar": "المشتتات هنا متصممة بالملّي من نسيان التحويل لكجم، أو نسيان 0.85، أو ضرب 0.85 مرتين!",
+      "source": "PEBC Official Part I Formula Reference Sheet (2026)",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S2",
+      "topic": "P0-05",
+      "q": "A patient with type 1 diabetes uses a Total Daily Dose (TDD) of 50 units of insulin (30 U basal plus 20 U bolus). Before dinner her blood glucose is 14.0 mmol/L (target 6.0 mmol/L) and her meal contains 60 g of carbohydrates. Using CANADIAN SI insulin rules, how many TOTAL units of rapid-acting insulin should she take?",
+      "opts": {
+        "A": "6 units",
+        "B": "4 units",
+        "C": "10 units",
+        "D": "14 units",
+        "E": "8 units"
+      },
+      "ans": "C",
+      "why_en": "Step 1 — ICR (500 rule): 500 ÷ 50 = 10 g/U, so 60 g ÷ 10 = 6 units meal dose. Step 2 — Canadian SI ISF (100 rule!): 100 ÷ 50 = 2.0 mmol/L per unit, so (14.0 − 6.0) ÷ 2.0 = 4 units correction dose. Total = 6 + 4 = 10 units!",
+      "why_ar": "الخطوة 1 — نسبة الكربوهيدرات (500 rule): 500 ÷ 50 = 10 جم لكل وحدة ← 60 ÷ 10 = 6 وحدات للوجبة. الخطوة 2 — معامل التصحيح الكندي SI (قاعدة 100!): 100 ÷ 50 = 2.0 mmol/L لكل وحدة ← (14.0 − 6.0) ÷ 2.0 = 4 وحدات تصحيح. الإجمالي = 10 وحدات!",
+      "rule_en": "Canadian SI Rapid Insulin: ICR = 500 ÷ TDD (g carbs/U); ISF = 100 ÷ TDD (mmol/L drop per U). US TRAP: 1800 ÷ TDD is for mg/dL (1800 ÷ 18 = 100)!",
+      "rule_ar": "قواعد الأنسولين الكندية SI: ICR = 500 ÷ TDD؛ ISF = 100 ÷ TDD (نزول بـ mmol/L لكل وحدة). الفخ الأمريكي: 1800 ÷ TDD ده للـ mg/dL مش mmol/L!",
+      "wrong": {
+        "A": "Counted the meal carbohydrate dose only (6 U) and omitted the correction dose (4 U).\nحسبت جرعة الأكل فقط ونسيت جرعة التصحيح!",
+        "B": "Counted the correction dose only (4 U) and omitted the meal carbohydrate dose (6 U).\nحسبت التصحيح فقط ونسيت جرعة الوجبة!",
+        "D": "Used target 0 or miscalculated correction/TDD using bolus-only instead of basal + bolus.\nخطأ في حساب TDD أو طرح الهدف!",
+        "E": "Arithmetic slip dividing 8.0 mmol/L by wrong ISF.\nغلطة قسمة عند حساب معامل الحساسية ISF."
+      },
+      "trap_en": "Always include BOTH basal and bolus insulin inside TDD — and use the CANADIAN 100 rule (NOT US 1800!) for mmol/L!",
+      "trap_ar": "اجمع القاعدي مع الوجبات جوه TDD دايمًا — واستخدم قاعدة 100 الكندية (مش 1800 الأمريكية!) مع mmol/L!",
+      "source": "Diabetes Canada Clinical Practice Guidelines (SI Units)",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S3",
+      "topic": "P0-05",
+      "q": "A 72-year-old malnourished patient (serum albumin 20 g/L, CrCl 55 mL/min) has a measured total phenytoin level of 28 µmol/L. Using the SI Sheiner-Tozer formula, what is the albumin-corrected phenytoin concentration, and what is the clinical gold standard?",
+      "opts": {
+        "A": "28 µmol/L — double the phenytoin dose immediately",
+        "B": "56 µmol/L (therapeutic 40–80 µmol/L) — prefer measured FREE phenytoin in complex/ICU patients",
+        "C": "14 µmol/L — load phenytoin 20 mg/kg IV",
+        "D": "93 µmol/L — hold all doses immediately",
+        "E": "42 µmol/L — switch to valproate tonight"
+      },
+      "ans": "B",
+      "why_en": "SI Sheiner-Tozer formula (CrCl > 15 mL/min): C_corr = C_meas ÷ [(0.02 × Albumin g/L) + 0.1] = 28 ÷ [(0.02 × 20) + 0.1] = 28 ÷ 0.5 = 56 µmol/L, right inside the therapeutic range (40–80 µmol/L)! Still, measured FREE phenytoin (4–8 µmol/L) is strongly preferred because Sheiner-Tozer mispredicts ~1/3 of ICU/low-albumin cases.",
+      "why_ar": "معادلة Sheiner-Tozer الكندية SI: 28 ÷ [(0.02 × 20) + 0.1] = 28 ÷ 0.5 = 56 µmol/L، يعني جوه النطاق العلاجي (40–80 µmol/L)! ومع كده، قياس الفينيتوين الحر مباشرة (4–8 µmol/L) هو المعيار الأدق لأن المعادلة بتغلط في ثُلث حالات العناية!",
+      "rule_en": "SI Sheiner-Tozer: C_corr = C_meas ÷ [(0.02 × Alb g/L) + 0.1]; use 0.01 instead of 0.02 if CrCl < 10–15 mL/min. Always prefer measured FREE phenytoin (4–8 µmol/L) in hypoalbuminemia, ESRD, pregnancy, or valproate.",
+      "rule_ar": "معادلة Sheiner-Tozer SI: استخدم 0.02 مع الألبومين (أو 0.01 لو CrCl أقل من 10–15)، والأفضل دايمًا قياس الفينيتوين الحر في نقص الألبومين والفشل الكلوي والحمل ومع فالبروات!",
+      "wrong": {
+        "A": "Never double phenytoin blindly on low total level with albumin 20 g/L — Michaelis-Menten saturation kinetics causes severe toxicity!\nإياك تضاعف الجرعة بدون تصحيح الألبومين — حركية الفينيتوين مشبعة وتعمل تسمم حاد!",
+        "C": "Divided wrong direction (multiplied by 0.5 instead of dividing by 0.5!).\nضربت في 0.5 بدل ما تقسم على 0.5!",
+        "D": "Erroneously used the ESRD factor 0.01 × 20 + 0.1 = 0.3 (28 ÷ 0.3 = 93 µmol/L) despite CrCl 55 mL/min!\nاستخدمت معامل الفشل الكلوي 0.01 رغم إن CrCl = 55!",
+        "E": "Unnecessary switch — corrected level is therapeutic.\nتحويل مالوش داعي لأن المستوى المصحح مظبوط تمامًا."
+      },
+      "trap_en": "Remember to use 0.01 (NOT 0.02) ONLY when CrCl < 10–15 mL/min — AND prefer FREE levels whenever available!",
+      "trap_ar": "استخدم 0.01 فقط لو CrCl أقل من 10–15 مل/دقيقة — وفضّل الفينيتوين الحر كل ما يتاح!",
+      "source": "CSHP / 2025 Pharmacokinetic Reviews (SI Units)",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S4",
+      "topic": "P0-05",
+      "q": "An adult inpatient has a measured total serum calcium of 1.85 mmol/L and a serum albumin of 25 g/L. Using the CANADIAN SI calcium-correction formula, what is the albumin-corrected calcium?",
+      "opts": {
+        "A": "1.55 mmol/L",
+        "B": "1.85 mmol/L (no correction needed)",
+        "C": "2.15 mmol/L (normal)",
+        "D": "3.05 mmol/L (hypercalcemic)",
+        "E": "13.85 mmol/L"
+      },
+      "ans": "C",
+      "why_en": "SI Corrected Ca2+ = Measured Ca (mmol/L) + 0.02 × (40 − Albumin g/L) = 1.85 + 0.02 × (40 − 25) = 1.85 + 0.30 = 2.15 mmol/L (within normal 2.15–2.6 mmol/L!). Ionized Ca2+ remains the gold standard for true active calcium.",
+      "why_ar": "تصحيح الكالسيوم الكندي SI: 1.85 + 0.02 × (40 − 25) = 1.85 + 0.30 = 2.15 mmol/L (جوه الطبيعي 2.15–2.6)! والكالسيوم المتأين (ionized Ca2+) هو الأدق دايمًا.",
+      "rule_en": "SI Corrected Ca2+ = Measured Ca + 0.02 × (40 − Alb g/L). US contrast uses + 0.8 × (4 − Alb g/dL) — NEVER apply 0.8 to g/L numbers!",
+      "rule_ar": "في كندا SI: زوّد 0.02 لكل 1 g/L نقص عن 40. الثابت الأمريكي 0.8 خاص بـ g/dL وممنوع استخدامه هنا!",
+      "wrong": {
+        "A": "Subtracted 0.30 instead of adding 0.30.\nطرحت 0.30 بدل ما تجمعها!",
+        "B": "Low albumin lowers bound total calcium — correction or ionized Ca2+ is required before treating.\nنقص الألبومين بيوقّع الكالسيوم الكلي كذبًا فلازم تصحّحه أو تطلب المتأين!",
+        "D": "Used wrong factor 0.08 instead of 0.02.\nاستخدمت معامل 0.08 غلط بدل 0.02!",
+        "E": "Applied US factor 0.8 to SI g/L units (0.8 × 15 = 12!).\nطبّقت الثابت الأمريكي 0.8 على وحدة g/L فطلعت نتيجة خيالية!"
+      },
+      "trap_en": "Don't give IV calcium to an asymptomatic hypoalbuminemic patient — correct Ca2+ (or check ionized Ca2+) FIRST!",
+      "trap_ar": "إياك تدي كالسيوم وريدي لمريض ألبومينه قليل وبدون أعراض قبل ما تصحّح الكالسيوم أو تطلب المتأين!",
+      "source": "PEBC SI Calculations / Canadian Society of Nephrology",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S5",
+      "topic": "P0-05",
+      "q": "A DKA patient presents with Na+ 128 mmol/L, Cl− 94 mmol/L, HCO3− 10 mmol/L, and blood glucose 35.6 mmol/L. What are the (1) Anion Gap and (2) Hyperglycemic Corrected Na+ (SI)?",
+      "opts": {
+        "A": "AG = 24 mmol/L (high); Corrected Na+ = 137 mmol/L (normal)",
+        "B": "AG = 14 mmol/L (normal); Corrected Na+ = 128 mmol/L (low)",
+        "C": "AG = 24 mmol/L (high); Corrected Na+ = 119 mmol/L (severe)",
+        "D": "AG = 28 mmol/L (high); Corrected Na+ = 138.7 mmol/L",
+        "E": "AG = 34 mmol/L (high); Corrected Na+ = 137 mmol/L"
+      },
+      "ans": "A",
+      "why_en": "(1) Standard Anion Gap = Na+ − (Cl− + HCO3−) = 128 − (94 + 10) = 24 mmol/L (normal 8–12 — elevated, MUDPILES!). (2) SI Corrected Na+ = 128 + 0.3 × (35.6 − 5.6) = 128 + 9.0 = 137 mmol/L (normal!). Hyperglycemia causes translocational (hypertonic) hyponatremia — treat DKA with IV NS plus insulin, NOT fluid restriction!",
+      "why_ar": "(1) فجوة الأنيونات = 128 − (94 + 10) = 24 mmol/L (عالية — الطبيعي 8–12!). (2) الصوديوم المصحح SI = 128 + 0.3 × (35.6 − 5.6) = 128 + 9 = 137 mmol/L (طبيعي!). ارتفاع السكر بيعمل تخفيف أسموزي للصوديوم وعلاجه سوائل وأنسولين مش تقييد سوائل!",
+      "rule_en": "AG = Na+ − (Cl− + HCO3−) [8–12 mmol/L; do NOT include K+]. SI Corrected Na+ = Measured Na + 0.3 × (Glucose mmol/L − 5.6). Terminology: hypertonic / translocational hyponatremia (NOT pseudohyponatremia!).",
+      "rule_ar": "فجوة الأنيونات = Na − (Cl مع HCO3) بدون البوتاسيوم! وتصحيح الصوديوم = Na مع 0.3 × (السكر − 5.6).",
+      "wrong": {
+        "B": "Missed subtracting baseline 5.6 and miscalculated anion gap.\nغلط في طرح قيمة السكر الأساسية وفي الفجوة!",
+        "C": "Subtracted 9.0 instead of adding 9.0 to Na+.\nطرحت 9 بدل ما تجمعها على الصوديوم!",
+        "D": "Erroneously added typical K+ (4 mmol/L) into standard AG (shifted range)!\nأضفت البوتاسيوم جوه معادلة الفجوة القياسية!",
+        "E": "Forgot to subtract HCO3− when computing AG (128 − 94 = 34).\nنسيت تطرح HCO3− عند حساب الفجوة!"
+      },
+      "trap_en": "Do NOT fluid-restrict a DKA patient whose raw Na+ is 128 — calculate Corrected Na+ first!",
+      "trap_ar": "ممنوع تقييد السوائل لمريض DKA لمجرد إن صوديومه الخام 128 — احسب المصحح الأول!",
+      "source": "PEBC SI Calculations / Diabetes Canada",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S6",
+      "topic": "P0-05",
+      "q": "A 75 kg hospitalized patient with PE is ordered IV unfractionated heparin: '80 units/kg IV bolus, then start continuous infusion at 18 units/kg/h.' The standard bag contains 25,000 units in 500 mL (50 units/mL). What is the INITIAL continuous infusion pump rate (mL/h)?",
+      "opts": {
+        "A": "120 mL/h",
+        "B": "27.0 mL/h",
+        "C": "13.5 mL/h",
+        "D": "54.0 mL/h",
+        "E": "147.0 mL/h"
+      },
+      "ans": "B",
+      "why_en": "IGNORE the initial 80 units/kg bolus when setting the continuous maintenance infusion rate! Maintenance units/h = 75 kg × 18 units/kg/h = 1,350 units/h. Bag concentration = 25,000 ÷ 500 = 50 units/mL. Pump rate = 1,350 ÷ 50 = 27.0 mL/h!",
+      "why_ar": "تجاهل البولس المبدئي (80 وحدة/كجم) تمامًا عند حساب سرعة المضخة! معدل الصيانة = 75 × 18 = 1,350 وحدة/ساعة. تركيز الكيس = 25,000 ÷ 500 = 50 وحدة/مل. سرعة المضخة = 1,350 ÷ 50 = 27.0 مل/ساعة!",
+      "rule_en": "Continuous IV heparin drip math: (1) Set bolus aside (separate push). (2) Weight × rate (U/kg/h) = U/h. (3) Divide by bag concentration (U/mL) = mL/h (typical adult rate ~15–35 mL/h!).",
+      "rule_ar": "حساب تسريب الهيبارين: اركن البولس على جنب، احسب وحدة/ساعة، واقسم على تركيز الكيس (المعدل الطبيعي للبالغ ~15–35 مل/ساعة).",
+      "wrong": {
+        "A": "That is the bolus volume alone (75 × 80 = 6,000 U ÷ 50 = 120 mL — NOT an hourly drip rate!).\nده حجم البولس نفسه مش معدل الساعة!",
+        "C": "Halved the concentration math (divided by 100 U/mL instead of 50 U/mL!).\nقسمت على تركيز 100 وحدة/مل بدل 50 وحدة/مل!",
+        "D": "Doubled the rate (divided by 25 U/mL or used 2 × infusion).\nضاعفت المعدل مرتين بالخطأ!",
+        "E": "Added the 80 U/kg bolus volume into the first hour's pump rate (120 + 27 = 147 mL/h — dangerous overdose!).\nجمعت البولس جوه معدل الساعة — خطأ جرعة زائدة خطير!"
+      },
+      "trap_en": "Plausibility check: adult UFH infusion rates on 50 U/mL bags are almost always 15–35 mL/h — if you get 147 mL/h, stop and re-check!",
+      "trap_ar": "فحص منطقية سريع: سرعة مضخة الهيبارين للبالغ عادة 15–35 مل/ساعة — لو طلعلك 147 راجع فورًا!",
+      "source": "PEBC Calculations / ISMP Canada",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S7",
+      "topic": "P0-05",
+      "q": "A 2-ion electrolyte salt is 70% dissociated in water at body temperature. What is its van 't Hoff dissociation factor (i) for osmolarity calculations?",
+      "opts": {
+        "A": "0.7",
+        "B": "1.4",
+        "C": "1.7",
+        "D": "2.0",
+        "E": "2.7"
+      },
+      "ans": "C",
+      "why_en": "Partial dissociation formula: i = 1 + α × (n − 1), where α = fraction dissociated (0.7) and n = number of ions per molecule (2). Thus i = 1 + 0.7 × (2 − 1) = 1.7! Remember the 30% undissociated molecules still remain as 0.3 intact particles (0.3 + 0.7 × 2 = 1.7!).",
+      "why_ar": "معادلة التفكك الجزئي: i = 1+α×(n−1) ← 1+0.7×(2−1) = 1.7! لأن 30% من الجزيئات لسه سليمة (0.3) مع 70% متفككة إلى أيونين (1.4) = 1.7!",
+      "rule_en": "Osmolarity mOsm = mmol × i. Complete dissociation: dextrose/urea/mannitol i = 1; NaCl/KCl/NaHCO3/MgSO4 i = 2; CaCl2 i = 3; sodium citrate i = 4. Partial dissociation: i = 1 + α(n − 1).",
+      "rule_ar": "الأسمولارية: mOsm = mmol × i. في التفكك الجزئي: استخدم دايمًا i = 1+α(n−1) وماتنساش الجزيئات غير المتفككة!",
+      "wrong": {
+        "A": "Ignored both ions and intact molecules.\nتجاهلت عدد الأيونات والجزيئات السليمة.",
+        "B": "Classic exam trap: multiplied 0.7 × 2 = 1.4 and forgot the 0.3 undissociated intact molecules!\nالفخ الكلاسيكي: ضربت 0.7 × 2 = 1.4 ونسيت الـ 30% السليمة!",
+        "D": "Assumed 100% complete dissociation instead of 70%.\nافترضت تفكك كامل 100% بدل 70%!",
+        "E": "Erroneously added 1 + 1.7.\nجمعت 1 زيادة بالغلط."
+      },
+      "trap_en": "NEVER multiply α × n alone — 1.4 is ALWAYS the #1 planted PEBC distractor for 70% of a 2-ion salt!",
+      "trap_ar": "إياك تضرب α × n لوحدها — رقم 1.4 دايمًا هو المشتت الأول اللي الممتحن بيزرعه!",
+      "source": "PEBC Pharmaceutical Calculations",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S8",
+      "topic": "P0-05",
+      "q": "A pharmacist prepares a parenteral nutrition additive using 5 mL of concentrated potassium phosphates (KPhos: 3 mmol phosphate/mL, 4.4 mmol K+/mL). How many mmol of elemental potassium (K+) are in that 5 mL dose?",
+      "opts": {
+        "A": "10.0 mmol K+",
+        "B": "15.0 mmol K+",
+        "C": "22.0 mmol K+",
+        "D": "5.0 mmol K+",
+        "E": "44.0 mmol K+"
+      },
+      "ans": "C",
+      "why_en": "Potassium phosphates contains 4.4 mmol K+/mL (more than DOUBLE KCl concentrate at 2 mmol/mL!). Therefore 5 mL × 4.4 mmol K+/mL = 22.0 mmol K+ (and 15 mmol phosphate!). Never push concentrated KPhos or KCl undiluted IV — fatal never-event!",
+      "why_ar": "فوسفات البوتاسيوم (KPhos) تركيزه 4.4 mmol بوتاسيوم لكل مل (أكثر من ضعف تركيز KCl اللي هو 2 mmol/mL!). يعني 5 مل × 4.4 = 22.0 mmol بوتاسيوم (و15 mmol فوسفات!). والحقن المباشر بدون تخفيف حادث قاتل!",
+      "rule_en": "ISMP Canada High-Alert Strengths: KCl concentrate = 2 mmol/mL | Potassium phosphates = 4.4 mmol K+/mL + 3 mmol phosphate/mL | NaHCO3 8.4% = 1 mmol/mL | 0.9% NaCl = 154 mmol/L.",
+      "rule_ar": "تركيزات ISMP عالية الخطورة: KCl = 2 mmol/mL | فوسفات البوتاسيوم = 4.4 mmol K+/mL مع 3 mmol فوسفات/mL | بيكربونات 8.4% = 1 mmol/mL.",
+      "wrong": {
+        "A": "Used KCl strength (2 mmol/mL × 5 = 10 mmol) instead of KPhos (4.4 mmol K+/mL) — underestimates K+ by more than half!\nاستخدمت تركيز KCl (2 mmol/mL) بدل KPhos (4.4) فقللت البوتاسيوم للنص!",
+        "B": "Calculated mmol of PHOSPHATE (3 × 5 = 15 mmol), NOT potassium!\nحسبت كمية الفوسفات (3 × 5 = 15) مش البوتاسيوم!",
+        "D": "Used 1 mmol/mL (NaHCO3 8.4% strength!).\nاستخدمت تركيز البيكربونات 1 mmol/mL!",
+        "E": "Used 10 mL instead of 5 mL.\nضربت في 10 مل بدل 5 مل."
+      },
+      "trap_en": "Always separate phosphate dose (3 mmol/mL) from potassium content (4.4 mmol K+/mL) on every KPhos order!",
+      "trap_ar": "افصل دايمًا الفوسفات (3 mmol/mL) عن البوتاسيوم (4.4 mmol/mL) في كل أمر فوسفات بوتاسيوم!",
+      "source": "ISMP Canada High-Alert Medications",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S9",
+      "topic": "P0-05",
+      "q": "How many milliequivalents (mEq) of calcium are contained in 1 g (1,000 mg) of calcium chloride dihydrate (CaCl2·2H2O, MW = 147 g/mol, valence of Ca2+ = 2)?",
+      "opts": {
+        "A": "6.8 mEq",
+        "B": "13.6 mEq",
+        "C": "20.4 mEq",
+        "D": "27.2 mEq",
+        "E": "4.5 mEq"
+      },
+      "ans": "B",
+      "why_en": "mEq = (mg × valence) ÷ MW = (1,000 × 2) ÷ 147 = 2,000 ÷ 147 = 13.6 mEq! (Note: 1 g CaCl2 10% [10 mL] delivers ~3× the elemental calcium of 1 g Ca gluconate 10% [~4.65 mEq]!)",
+      "why_ar": "المعادلة: mEq = (مجم × التكافؤ) ÷ MW = (1,000 × 2) ÷ 147 = 13.6 mEq! (وخلي بالك: 1 جم كلوريد كالسيوم ≈ 3 أضعاف الكالسيوم العنصري في جلوكونات الكالسيوم!).",
+      "rule_en": "Electrolyte conversion: mEq = (mg × valence) ÷ MW = mmol × valence. Always verify valence = 2 for Ca2+ and Mg2+!",
+      "rule_ar": "معادلة mEq: (مجم × التكافؤ) ÷ الوزن الجزيئي MW. وتأكد دايمًا إن تكافؤ الكالسيوم والمغنيسيوم = 2!",
+      "wrong": {
+        "A": "Forgot valence = 2 (calculated mmol = 1,000 ÷ 147 = 6.8 mmol instead of 13.6 mEq!).\nحسبت mmol ونسيت تضرب في تكافؤ الكالسيوم (2)!",
+        "C": "Multiplied by valence 3 instead of 2.\nضربت في تكافؤ 3 غلط بدل 2!",
+        "D": "Multiplied by 4 instead of 2.\nضربت في 4 غلط بدل 2!",
+        "E": "Approximates 1 g calcium GLUCONATE (~4.65 mEq), NOT calcium chloride (13.6 mEq)!\nده تقريب جلوكونات الكالسيوم مش كلوريد الكالسيوم!"
+      },
+      "trap_en": "CaCl2 10% ≈ 3× elemental calcium of Ca gluconate 10% — never substitute mg-for-mg!",
+      "trap_ar": "كلوريد الكالسيوم 10% ≈ 3 أضعاف جلوكونات الكالسيوم 10% — ممنوع التبديل بنفس المليجرام!",
+      "source": "PEBC Pharmaceutical Calculations",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S10",
+      "topic": "P0-05",
+      "q": "A small 44 kg adult (BSA = 1.38 m²) has a lab-reported eGFR of 52 mL/min/1.73 m². A drug monograph bases its renal dose cutoff at 50 mL/min (non-normalized!). What is her de-indexed absolute GFR (mL/min)?",
+      "opts": {
+        "A": "65.2 mL/min — keep full dose",
+        "B": "52.0 mL/min — keep full dose",
+        "C": "41.5 mL/min — adjust renal dose!",
+        "D": "30.1 mL/min — stop drug",
+        "E": "71.8 mL/min — keep full dose"
+      },
+      "ans": "C",
+      "why_en": "De-index BSA-normalized eGFR when patient BSA differs substantially from 1.73 m²: Absolute GFR = lab eGFR × (patient BSA ÷ 1.73) = 52 × (1.38 ÷ 1.73) = 41.5 mL/min — BELOW the 50 mL/min cutoff!",
+      "why_ar": "فك تنسيب eGFR لما مساحة جسم المريض تبعد عن 1.73 m²: GFR المطلق = 52 × (1.38 ÷ 1.73) = 41.5 مل/دقيقة — يعني أقل من حد الـ 50 ومحتاجة تعديل جرعة!",
+      "rule_en": "De-indexed GFR (mL/min) = eGFR (mL/min/1.73 m²) × BSA ÷ 1.73. Small adults get OVERestimated by lab eGFR; very large adults get UNDERestimated!",
+      "rule_ar": "فك التنسيب: eGFR × (مساحة جسم المريض ÷ 1.73). الأجسام الصغيرة eGFR بيبالغ في كليتها، والأجسام الضخمة بيقلل منها!",
+      "wrong": {
+        "A": "Inverted the BSA ratio (52 × 1.73 ÷ 1.38 = 65.2 mL/min!).\nقلبت النسبة (ضربت في 1.73 وقسمت على 1.38)!",
+        "B": "Accepted indexed eGFR directly without matching units (mL/min vs mL/min/1.73 m²).\nخدت رقم المعمل زي ما هو من غير فك تنسيب!",
+        "D": "Divided 52 by 1.73 without multiplying by 1.38.\nقسمت على 1.73 ونسيت تضرب في BSA (1.38)!",
+        "E": "Multiplied 52 × 1.38 and forgot to divide by 1.73.\nضربت في 1.38 ونسيت تقسم على 1.73!"
+      },
+      "trap_en": "Always match monograph units: mL/min (non-indexed) vs mL/min/1.73 m² (indexed)!",
+      "trap_ar": "طابق دايمًا وحدة نشرة الدواء: mL/min غير المنسوب مقابل mL/min/1.73 m² المنسوب!",
+      "source": "CSN / PEBC SI Calculations",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S11",
+      "topic": "P0-05",
+      "q": "An 83-year-old woman taking lithium carbonate for bipolar disorder presents with shuffling gait, coarse tremor, and mild confusion. Her 12-hour trough serum lithium is 0.9 mmol/L. Per the 2026 Canadian age-specific reference ranges (Ontario Health Sep 16, 2026), what is the MOST appropriate assessment?",
+      "opts": {
+        "A": "Normal therapeutic level — start levodopa for newly diagnosed Parkinson's disease",
+        "B": "Above the ≥ 80 y target range (0.4–0.7 mmol/L) — suspect lithium neurotoxicity / prescribing cascade!",
+        "C": "Subtherapeutic — increase lithium dose today",
+        "D": "Give oral activated charcoal 50 g stat",
+        "E": "Add ibuprofen 400 mg TID for tremor stiffness"
+      },
+      "ans": "B",
+      "why_en": "Ontario Health Sep 16, 2026 / U of T LMP May 2026 age-specific lithium 12-h troughs: < 60 y = maint 0.6–1.0 (acute 0.8–1.2) | 60–79 y = 0.4–0.8 | ≥ 80 y = 0.4–0.7 mmol/L! At 83 years old, 0.9 mmol/L is ELEVATED and classic toxicity mimics parkinsonism/dementia (do NOT add levodopa!).",
+      "why_ar": "حسب نطاقات أونتاريو هيلث سبتمبر 2026: أقل من 60 سنة = 0.6–1.0 (حاد 0.8–1.2) | 60–79 سنة = 0.4–0.8 | 80 سنة فأكبر = 0.4–0.7 mmol/L! فمستوى 0.9 لمريضة 83 سنة عالي، والتسمم بيتنكّر في شكل باركنسون!",
+      "rule_en": "ON Health Sep 16, 2026 Lithium 12-h Troughs: < 60 y 0.6–1.0 (acute 0.8–1.2) | 60–79 y 0.4–0.8 | ≥ 80 y 0.4–0.7 mmol/L | Critical tox ≥ 1.5 mmol/L (dialyzable; NO charcoal!).",
+      "rule_ar": "نطاقات الليثيوم الكندية 2026 حسب العمر: تحت 60 = 0.6–1.0 | 60–79 = 0.4–0.8 | 80 فأكبر = 0.4–0.7 | حرج 1.5 فأكبر (يُغسل كلويًا — ممنوع الفحم النشط!).",
+      "wrong": {
+        "A": "Classic prescribing cascade trap — adding levodopa treats lithium toxicity instead of fixing it!\nفخ شلال الوصفات: ليفودوبا بيعالج عرض التسمم بدل ما يعالج السبب!",
+        "C": "Dangerous dose increase in a symptomatic older adult already above range!\nزيادة جرعة خطيرة جدًا لمريضة فوق النطاق وعندها أعراض تسمم!",
+        "D": "Lithium ions do NOT bind activated charcoal!\nالليثيوم ما بيرتبطش بالفحم النشط نهائيًا!",
+        "E": "NSAIDs (ibuprofen) sharply RAISE lithium levels and worsen toxicity!\nالإيبوبروفين بيرفع مستوى الليثيوم وبيسوء التسمم جدًا!"
+      },
+      "trap_en": "2026 Canadian trap: 0.9 mmol/L looks 'mid-normal' on old adult charts (0.6–1.2) — check the patient's AGE FIRST!",
+      "trap_ar": "فخ 2026: رقم 0.9 بيبان طبيعي على الجداول القديمة — افحص سن المريض الأول!",
+      "source": "Ontario Health Lithium Guidance (Sep 16, 2026)",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S12",
+      "topic": "P0-05",
+      "q": "A clinical trial shows Absolute Risk Reduction (ARR) = 7.0% for stroke prevention and Absolute Risk Increase (ARI) = 6.7% for bleeding. Correctly rounded to whole numbers, what are the NNT and NNH?",
+      "opts": {
+        "A": "NNT = 14, NNH = 15",
+        "B": "NNT = 15, NNH = 14",
+        "C": "NNT = 14, NNH = 14",
+        "D": "NNT = 15, NNH = 15",
+        "E": "NNT = 7, NNH = 7"
+      },
+      "ans": "B",
+      "why_en": "NNT = 1 ÷ 0.07 = 14.29 → ALWAYS round UP to 15 (you must treat 15 whole patients to guarantee 1 stroke prevented!). NNH = 1 ÷ 0.067 = 14.93 → ALWAYS round DOWN to 14 (clinically conservative: harm starts earlier!).",
+      "why_ar": "NNT = 1 ÷ 0.07 = 14.29 ← قرّبه لأعلى دايمًا = 15 (لضمان منع جلطة واحدة كاملة!). NNH = 1 ÷ 0.067 = 14.93 ← قرّبه لأسفل دايمًا = 14 (للأمان السريري لأن الضرر بيظهر بدري!).",
+      "rule_en": "PEBC Biostatistics Rounding Rule: NNT = round UP (ceiling) to next whole integer; NNH = round DOWN (floor) to previous whole integer!",
+      "rule_ar": "قاعدة تقريب الإحصاء في PEBC: NNT لأعلى دايمًا — وNNH لأسفل دايمًا!",
+      "wrong": {
+        "A": "Reversed both rounding directions (classic exam trap!).\nعكست اتجاه التقريب في الاتنين — الفخ الأشهر!",
+        "C": "Rounded NNT down instead of up.\nقرّبت NNT لأسفل بالغلط.",
+        "D": "Rounded NNH up instead of down.\nقرّبت NNH لأعلى بالغلط.",
+        "E": "Reported percentages as counts without taking 1 ÷ ARR or 1 ÷ ARI.\nما قسمتش 1 على الكسر العشري!"
+      },
+      "trap_en": "Standard arithmetic rounding (14.29 → 14, 14.93 → 15) gives the EXACT opposite of the right PEBC answer!",
+      "trap_ar": "التقريب الحسابي العادي بيديك عكس الإجابة الصح بالظبط في الامتحان!",
+      "source": "PEBC Biostatistics / EBM Standards",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S13",
+      "topic": "P0-05",
+      "q": "A hospital outpatient's serum K+ returns 6.4 mmol/L with a laboratory note: 'moderately hemolyzed sample.' The patient feels completely well and an urgent ECG is completely NORMAL. What is the BEST FIRST action?",
+      "opts": {
+        "A": "Administer IV insulin 10 U with D50W immediately",
+        "B": "Repeat a fresh venous/plasma K+ draw without fist clenching or prolonged tourniquet",
+        "C": "Start sodium zirconium cyclosilicate (Lokelma®) 10 g TID immediately",
+        "D": "Begin emergent hemodialysis",
+        "E": "Give IV sodium bicarbonate 8.4% push"
+      },
+      "ans": "B",
+      "why_en": "Asymptomatic patient + NORMAL ECG + hemolyzed draw = classic PSEUDOHYPERKALEMIA (intracellular K+ leaked during phlebotomy!). Repeat a clean venous/plasma draw immediately BEFORE giving insulin/D50W (which would crash true normal K+ and glucose!).",
+      "why_ar": "مريض بدون أعراض مع ECG طبيعي وعينة متحللة = فرط بوتاسيوم كاذب كلاسيكي (pseudohyperkalemia)! أعد سحب عينة جديدة فورًا بدون قبض يد أو ربط طويل قبل ما تدي أنسولين يوقّع البوتاسيوم والسكر الحقيقيين!",
+      "rule_en": "Pseudohyperkalemia triggers: hemolysis, prolonged tourniquet/fist clenching, platelets > 500, WBC > 100. Asymptomatic + normal ECG → REPEAT draw FIRST! True K+ > 6.0 or ECG changes → IV calcium gluconate FIRST!",
+      "rule_ar": "أسباب الكاذب: تحلل العينة، قبض اليد، صفائح فوق 500، أو بيضاء فوق 100. بدون أعراض وECG طبيعي ← أعد العينة الأول!",
+      "wrong": {
+        "A": "IV insulin/D50W on a normal true K+ precipitates life-threatening hypokalemia and arrhythmia!\nالأنسولين مع بوتاسيوم حقيقي طبيعي بيعمل هبوط بوتاسيوم قاتل!",
+        "C": "Unnecessary K+ binder before verifying true elevation.\nرابط بوتاسيوم بدون داعي قبل التأكد من التحليل!",
+        "D": "Hemodialysis is completely inappropriate for an artifact.\nغسيل كلوي لخطأ معملي!",
+        "E": "Unindicated and potentially harmful.\nغير مطلوب وقد يضر."
+      },
+      "trap_en": "Always check symptoms + ECG + sample quality BEFORE firing the hyperkalemia emergency protocol!",
+      "trap_ar": "افحص الأعراض وECG وجودة العينة الأول قبل ما تشغّل بروتوكول طوارئ البوتاسيوم!",
+      "source": "Canadian Society of Nephrology / PEBC Trap",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S14",
+      "topic": "P0-05",
+      "q": "A hospitalized patient on chronic pantoprazole and furosemide keeps having K+ 2.8 mmol/L and Ca2+ 1.85 mmol/L despite 3 days of aggressive oral and IV KCl plus calcium replacement. Which action is MOST likely to fix both deficiencies?",
+      "opts": {
+        "A": "Triple the IV KCl infusion rate immediately",
+        "B": "Check and replace serum magnesium (Mg2+) FIRST",
+        "C": "Add spironolactone 100 mg daily",
+        "D": "Give IV calcitonin",
+        "E": "Switch pantoprazole to high-dose omeprazole"
+      },
+      "ans": "B",
+      "why_en": "Hypomagnesemia (< 0.7 mmol/L — classic from chronic PPIs + loop diuretics!) leaves renal ROMK channels stuck open (wasting K+!) AND blocks PTH secretion/action (lowering Ca2+!). Neither K+ nor Ca2+ will normalize until Mg2+ is replaced FIRST!",
+      "why_ar": "نقص المغنيسيوم (أقل من 0.7 mmol/L — شهير مع PPI المزمن والمدرات!) بيسيب قنوات ROMK الكلوية مفتوحة فتهرب البوتاسيوم وبيعطّل هرمون PTH فيوقّع الكالسيوم! ومش هيتصلّحوا غير لما تعوّض المغنيسيوم الأول!",
+      "rule_en": "Refractory hypokalemia or hypocalcemia → CHECK & REPLACE Mg2+ FIRST! Key culprits: chronic PPIs, loop/thiazide diuretics, alcohol, cisplatin, amphotericin B.",
+      "rule_ar": "نقص بوتاسيوم أو كالسيوم مقاوم للعلاج ← افحص وعوّض المغنيسيوم الأول!",
+      "wrong": {
+        "A": "Fast IV KCl burns veins, risks cardiac arrest, and still leaks out renally without Mg2+!\nزيادة KCl بدون مغنيسيوم خطر ومش هتحل التسريب الكلوي!",
+        "C": "Does not fix the underlying Mg2+ depletion or hypocalcemia.\nمش هيعالج نقص المغنيسيوم أو الكالسيوم.",
+        "D": "Calcitonin LOWERS calcium further — opposite of what's needed!\nكالسيتونين بينزّل الكالسيوم أكتر — عكس المطلوب!",
+        "E": "Omeprazole is another PPI causing the same hypomagnesemia!\nأوميبرازول برضه PPI وهيكمل نفس المشكلة!"
+      },
+      "trap_en": "Look for 'chronic PPI + loop/thiazide + refractory ↓K+/↓Ca2+' — the examiner is screaming 'CHECK Mg2+!'",
+      "trap_ar": "أول ما تشوف «PPI مزمن مع مدر ونقص K/Ca مقاوم» اعرف إن السؤال عايز: افحص المغنيسيوم!",
+      "source": "CSN / RxTx Electrolyte Standards",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-05-S15",
+      "topic": "P0-05",
+      "q": "A hospital safety committee reviews a near-miss where a nurse almost pulled concentrated KCl (2 mmol/mL) and heparin 50,000 units/vial from a general medical ward cabinet instead of saline flush. Per Accreditation Canada / HSO ROP and ISMP Canada, which intervention is STRONGEST?",
+      "opts": {
+        "A": "Email all nursing staff reminding them to read labels twice",
+        "B": "Physically REMOVE concentrated electrolytes and 50,000 U heparin vials from general care units (use premix bags and ≤ 10,000 U/vial + barcode scan)",
+        "C": "Place a yellow highlighter mark next to KCl on the open ward shelf",
+        "D": "Ask the nurse to sign an attendance sheet after a 10-minute huddle",
+        "E": "Keep vials on the ward but store them alphabetically"
+      },
+      "ans": "B",
+      "why_en": "Per ISMP Canada's hierarchy of effectiveness, forcing functions and physical removal from general care units beat warnings/education! Remove KCl ≥ 2 mmol/mL, NaCl > 0.9%, CaCl2 10%, MgSO4 20%, KPhos, and heparin 50,000 U/vial from wards (cap heparin ≤ 10,000 U/vial; supply premix bags + barcode scan!).",
+      "why_ar": "حسب هرم الفاعلية من ISMP Canada، السحب الفعلي والحواجز الإجبارية أقوى بكتير من الإيميلات والتدريب! اسحب التركيزات القاتلة وفيال الهيبارين 50,000 من الأجنحة العامة (سقف 10,000 وحدة مع أكياس جاهزة وباركود!).",
+      "rule_en": "HSO ROP Ward-Stock Rule: Remove KCl ≥ 2 mmol/mL, NaCl > 0.9%, CaCl2 10%, MgSO4 20%, KPhos, and heparin 50,000 U/vial (limit ≤ 10,000 U/vial) from general care units!",
+      "rule_ar": "قاعدة مخزون الأجنحة: اسحب الإلكتروليتات المركّزة وهيبارين 50,000 من الأجنحة العامة وخلّي السقف 10,000 وحدة/فيال مع أكياس جاهزة وباركود!",
+      "wrong": {
+        "A": "Memos/emails sit at the bottom of ISMP's effectiveness hierarchy (weakest fix!).\nالإيميلات والتنبيهات أضعف حل في هرم ISMP!",
+        "C": "Warning stickers/highlighting rely on tired human attention and still fail.\nالملصقات بتفشل مع الإرهاق والزحمة!",
+        "D": "Education/huddles alone cannot reliably prevent look-alike vial grabs.\nالتدريب لوحده مش بيمنع خطأ السحب!",
+        "E": "Alphabetical open shelving WORSENS look-alike selection errors!\nالترتيب الأبجدي المفتوح بيزود الأخطاء!"
+      },
+      "trap_en": "ISMP MCQ shortcut: ALWAYS rank forcing functions / physical removal / automation ABOVE double-checks, labels, and retraining!",
+      "trap_ar": "اختصار أسئلة ISMP: دايمًا قدّم الحواجز الإجبارية والسحب الفعلي والأتمتة على الملصقات والتدريب!",
+      "source": "ISMP Canada / Accreditation Canada HSO ROP",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 SI Math expansion."
+    },
+    {
+      "id": "QB-P0-01-S1",
+      "topic": "P0-01",
+      "q": "A Roman-numeral question states: 'Which of the following are true of CSR SOR/2025-242 (effective Oct 1, 2026)?' I. Federal record retention minimum is 2 years. II. Federal loss/theft reporting deadline is 10 days. III. Federal law always overrides STRICTER provincial college rules. What is the BEST choice?",
+      "opts": {
+        "A": "I only",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I and III only",
+        "E": "I, II, and III"
+      },
+      "ans": "B",
+      "why_en": "Grade independently FIRST: I = TRUE (2 years federal floor under CSR s. 123); II = TRUE (10 days under CSR s. 109(2) / s. 173(2)); III = FALSE (ALWAYS obey the STRICTER rule between federal and provincial!). Deleting every option containing III knocks out C, D, and E instantly — leaving only A vs B!",
+      "why_ar": "قيّم كل جملة لوحدها الأول: I = صح (سنتين فيدرالي المادة 123)؛ II = صح (10 أيام المادتان 109(2) و173(2))؛ III = غلط (دايمًا نمشي على القاعدة الأشد مش الفيدرالي لو كان أرخى!). شطب III يطيّر C وD وE فورًا!",
+      "rule_en": "Federal vs Provincial Tie-Breaker: Federal CSR SOR/2025-242 sets the national MINIMUM floor; provinces may impose STRICTER rules — ALWAYS follow the stricter, more patient-protective rule!",
+      "rule_ar": "قاعدة الأشد: القانون الفيدرالي أرضية الحد الأدنى، والمقاطعة تقدر تشدد فوقه — والصيدلي يمشي دايمًا على الأشد!",
+      "wrong": {
+        "A": "Omits Statement II, which is TRUE (10-day loss/theft deadline under CSR SOR/2025-242).\nنسي الجملة II الصحيحة (بلاغ الفقد والسرقة 10 أيام!).",
+        "C": "Includes Statement III, which is FALSE (federal never relaxes stricter provincial rules).\nتحتوي الجملة III الغلط!",
+        "D": "Includes Statement III, which is FALSE.\nتحتوي الجملة III الغلط!",
+        "E": "Includes Statement III, which is FALSE.\nتحتوي الجملة III الغلط!"
+      },
+      "trap_en": "Proving ONE Roman numeral definitively FALSE knocks out 2–3 answer choices in 5 seconds!",
+      "trap_ar": "إثبات إن رقم روماني واحد غلط بيطيّر اختيارين أو 3 في 5 ثواني!",
+      "source": "CSR SOR/2025-242 (Oct 1, 2026) / PEBC Strategy",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 strategy expansion."
+    },
+    {
+      "id": "QB-P0-01-S2",
+      "topic": "P0-01",
+      "q": "A 6-week-old infant arrives with a rectal temperature of 38.4 °C and mild irritability. What is the CORRECT PEBC referral urgency?",
+      "opts": {
+        "A": "Give acetaminophen drops at home and recheck in 48 hours",
+        "B": "Urgent / same-day emergency medical assessment NOW (rule out serious bacterial infection/sepsis!)",
+        "C": "Fax the family doctor for a routine appointment next week",
+        "D": "Give oral ibuprofen suspension right away",
+        "E": "Recommend saline nose spray only"
+      },
+      "ans": "B",
+      "why_en": "ANY fever ≥ 38.0 °C in an infant < 3 months old is a medical red flag requiring immediate physician / ED assessment to rule out meningitis, UTI, or bacteremia! Plus ibuprofen is NOT recommended under 6 months of age!",
+      "why_ar": "أي سخونية 38.0°C فأكثر في رضيع أقل من 3 شهور علامة خطر عاجلة تستدعي تقييم طبي فوري / طوارئ لاستبعاد التهاب سحايا أو تسمم دم! وكمان إيبوبروفين ممنوع تحت 6 شهور!",
+      "rule_en": "PEBC Same-Day / ED Red Flags: febrile infant < 3 mo, sudden sensorineural hearing loss (SSNHL), contact-lens painful red eye, alkali eye burn (irrigate + 911!), suspected DVT/PE, anaphylaxis, chest pain, FAST stroke.",
+      "rule_ar": "علامات التحويل العاجل: رضيع أقل من 3 شهور بحرارة، فقدان سمع مفاجئ، عين حمراء مع عدسات، حرق عين قلوي (اغسل + 911!)، واشتباه جلطة.",
+      "wrong": {
+        "A": "Dangerous delay in an infant < 3 months — could mask early sepsis!\nتأخير خطير جدًا لرضيع أقل من 3 شهور!",
+        "C": "Routine next-week follow-up is unsafe.\nمتابعة روتينية الأسبوع الجاي غير آمنة تمامًا.",
+        "D": "Ibuprofen is NOT recommended in infants < 6 months (renal/GI safety)!\nإيبوبروفين ممنوع تحت 6 شهور!",
+        "E": "Ignores systemic fever emergency.\nيتجاهل خطر السخونية!"
+      },
+      "trap_en": "Two double traps: < 3 months fever = urgent ED AND < 6 months = NO ibuprofen!",
+      "trap_ar": "فخان في سؤال واحد: حرارة أقل من 3 شهور = طوارئ فورًا، وأقل من 6 شهور = لا إيبوبروفين!",
+      "source": "CPS / PEBC Referral Urgency Standards",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 strategy expansion."
+    },
+    {
+      "id": "QB-P0-01-S3",
+      "topic": "P0-01",
+      "q": "A pharmacist encounters a suspected forged oxycodone prescription at a busy counter while 4 customers stand right behind the patient. What is the BEST immediate professionalism-aligned step?",
+      "opts": {
+        "A": "Loudly announce 'this prescription is fake!' so other customers witness it",
+        "B": "Dispense half the tablets today to avoid conflict",
+        "C": "Stay calm, respectful, and private; do NOT dispense; verify directly with the prescriber; retain/document objectively per provincial law",
+        "D": "Hand the prescription back immediately with no note or prescriber call",
+        "E": "Call 911 while refusing to speak with the prescriber"
+      },
+      "ans": "C",
+      "why_en": "Protect patient privacy, personal safety, and non-judgmental professionalism: quietly step aside, NEVER dispense an unverified suspected forgery, call the prescriber using an INDEPENDENTLY verified phone number (NOT the one printed on the suspicious Rx!), document objectively, and follow college/police rules.",
+      "why_ar": "احمي الخصوصية والسلامة والمهنية: اتكلم بهدوء وبخصوصية، ممنوع تصرف روشتة مشتبه تزويرها، اتصل بالطبيب من رقم متحقّق منه بشكل مستقل (مش الرقم المكتوب على الروشتة المشبوهة!)، ووثّق بموضوعية حسب قانون المقاطعة.",
+      "rule_en": "Suspected forgery protocol: calm + private + non-accusatory, NEVER dispense unverified, verify via independent phone directory (NOT the Rx header!), retain/document objectively, and notify prescriber/college/police as provincially required.",
+      "rule_ar": "بروتوكول التزوير: هدوء وخصوصية بدون اتهام، ممنوع الصرف، تحقق من رقم طبيب مستقل، وتوثيق موضوعي وإبلاغ حسب القانون.",
+      "wrong": {
+        "A": "Breaches privacy, escalates safety risk, and violates professionalism.\nينتهك الخصوصية ويعرض الكل للخطر.",
+        "B": "NEVER dispense controlled drugs on an unverified forged Rx!\nممنوع صرف أي كمية من مخدر بروشتة مشبوهة!",
+        "D": "Allows 'pharmacy-shopping' with an active forged controlled Rx.\nبيسيب المزوّر يلف على صيدليات تانية بنفس الروشتة!",
+        "E": "Verify with the prescriber first unless an immediate safety threat exists.\nتحقق من الطبيب الأول ما لم يوجد خطر عنف فوري."
+      },
+      "trap_en": "Classic trap: calling the phone number printed ON the forged Rx connects you to an accomplice — always look up the clinic independently!",
+      "trap_ar": "الفخ الكلاسيكي: الرقم المكتوب على الروشتة المزورة ممكن يكون رقم شريك — ابحث عن رقم العيادة بشكل مستقل!",
+      "source": "NAPRA / Canadian College Professionalism Standards",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 strategy expansion."
+    },
+    {
+      "id": "QB-P0-01-S4",
+      "topic": "P0-01",
+      "q": "On the official PEBC Pharmacist Qualifying Exam Blueprint (effective May 2026, pebc.ca), which TWO competency areas COMBINED represent 70% of Part I (MCQ)?",
+      "opts": {
+        "A": "Clinical Care (50%) and Professionalism (20%)",
+        "B": "Clinical Care (50%) and Distribution (20%)",
+        "C": "Knowledge & Expertise (40%) and Communication (30%)",
+        "D": "Distribution (40%) and Leadership (30%)",
+        "E": "Clinical Care (35%) and Communication (35%)"
+      },
+      "ans": "B",
+      "why_en": "May 2026 PEBC Part I Blueprint weights: Clinical Care 50% + Distribution 20% = 70%! Then Professionalism 12%, Knowledge & Expertise 11%, Communication & Collaboration 4% (tested mainly in Part II OSCE!), and Leadership & Stewardship 3%.",
+      "why_ar": "توزيع PEBC Part I الرسمي (مايو 2026): الرعاية السريرية 50% مع التوزيع والصرف والحسابات 20% = 70%! بعدهم الاحترافية 12%، المعرفة 11%، التواصل 4% (أساسه في OSCE)، والقيادة 3%.",
+      "rule_en": "May 2026 PEBC Part I Blueprint: Clinical Care 50% | Distribution 20% | Professionalism 12% | Knowledge & Expertise 11% | Communication & Collaboration 4% | Leadership & Stewardship 3%.",
+      "rule_ar": "أوزان مايو 2026: Clinical Care 50% | Distribution 20% | Professionalism 12% | Knowledge 11% | Communication 4% | Leadership 3%.",
+      "wrong": {
+        "A": "Professionalism is 12%, NOT 20%.\nالاحترافية 12% مش 20%.",
+        "C": "Communication is only 4% on Part I MCQ (mainly OSCE!).\nالتواصل 4% بس في Part I MCQ!",
+        "D": "Leadership & Stewardship is only 3%, NOT 30%.\nالقيادة والترشيد 3% فقط!",
+        "E": "Old misconception — Communication is heavily weighted in OSCE, NOT MCQ.\nغلط — التواصل وزنه الكبير في OSCE."
+      },
+      "trap_en": "Don't neglect calculations, compounding, and drug scheduling — Distribution is a full 20% of Part I!",
+      "trap_ar": "ما تهملش الحسابات والتحضير وجدولة الأدوية — محور التوزيع لوحده 20% من الامتحان!",
+      "source": "PEBC Blueprint Ver. 03-2026 (Effective May 2026)",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 strategy expansion."
+    },
+    {
+      "id": "QB-P0-01-S5",
+      "topic": "P0-01",
+      "q": "A 68-year-old man on clozapine 400 mg/day for schizophrenia quits smoking 2 packs/day and switches to nicotine patches (21 mg/day). Which counselling/monitoring action is MOST urgent?",
+      "opts": {
+        "A": "Reassure that nicotine patches prevent any clozapine level change",
+        "B": "Monitor for clozapine toxicity (sedation, drooling, seizures) and coordinate proactive ~25–50% dose reduction because smoke PAHs — NOT nicotine — induce CYP1A2",
+        "C": "Increase clozapine dose by 50% immediately",
+        "D": "Stop clozapine cold turkey today",
+        "E": "Switch to oral erythromycin for prophylaxis"
+      },
+      "ans": "B",
+      "why_en": "Polycyclic aromatic hydrocarbons (PAHs) in burned tobacco smoke — NOT nicotine! — induce CYP1A2. Quitting abruptly removes induction within days, spiking clozapine, olanzapine, and theophylline by +40–60%! Nicotine patches/varenicline/bupropion do NOT prevent this spike.",
+      "why_ar": "هيدروكربونات الدخان المحترق (PAHs) هي اللي بتحفز CYP1A2 — مش النيكوتين! لما المريض يبطّل فجأة، التحفيز يروح فمستوى كلوزابين يقفز 40–60%! ولصقة النيكوتين مش بتمنع الارتفاع ده!",
+      "rule_en": "Smoking cessation CYP1A2 rule: PAHs induce CYP1A2 (NOT nicotine!). Big 3 spikes on quitting: clozapine (seizures!), olanzapine, theophylline — monitor & cut dose ~25–50%!",
+      "rule_ar": "قاعدة الإقلاع عن التدخين وCYP1A2: الدخان المحترق (PAHs) هو المحفز مش النيكوتين — تابع كلوزابين وأولانزابين وثيوفيلين ونزّل الجرعة 25–50%!",
+      "wrong": {
+        "A": "False — NRT patches have ZERO effect on CYP1A2 induction!\nغلط تمامًا — لصقة النيكوتين مالهاش أي تأثير على CYP1A2!",
+        "C": "Increasing clozapine worsens severe seizure/sedation toxicity!\nرفع الجرعة يزود التسمم والتشنجات!",
+        "D": "Abrupt clozapine withdrawal triggers severe cholinergic rebound and psychosis relapse!\nالإيقاف المفاجئ يسبب ارتداد كوليني وانتكاسة شديدة!",
+        "E": "Erythromycin is a CYP3A4 inhibitor with no role here.\nإريثرومايسين ملوش أي دور هنا."
+      },
+      "trap_en": "Same CYP1A2 spike hits theophylline and olanzapine — watch reversely if a patient RESUMES smoking!",
+      "trap_ar": "نفس الفخ بيحصل مع ثيوفيلين وأولانزابين — والعكس لو رجع يدخن مستوياتهم بتقع!",
+      "source": "CAN-ADAPTT / Health Canada / PEBC Core Trap",
+      "flag2026": true,
+      "auditNote": "Added in v2-m269 Phase 0 strategy expansion."
     }
   ]
 }

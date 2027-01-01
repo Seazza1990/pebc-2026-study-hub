@@ -1,7 +1,7 @@
 {
   "version": "2026.12.28-v2-m20",
   "verifiedSources": [
-    "BC Cancer / CSHP Canada (Cockcroft-Gault SI 1.23/1.04 & Sheiner-Tozer 0.02×Alb+0.1)",
+    "BC Cancer / CSHP Canada (Cockcroft-Gault SI 1.2/1.02 official PEBC sheet (textbooks ~1.23/1.04) & Sheiner-Tozer 0.02×Alb+0.1)",
     "NAC Blood Canada & Thrombosis Canada (Warfarin INR, 4F-PCC 25/35/50 IU/kg, no Andexxa in Canada)",
     "Diabetes Canada Ch. 15 & Ch. 29 2025 Update (DKA K+ <3.3, A2 ACR ≥2.0, K+ 5.5–5.9/≥6.0)",
     "Health Canada / GenCAN Clozapine ANC Zones (Green ≥2.0, Yellow 1.5–<2.0, Red <1.5)",
@@ -15,9 +15,9 @@
       "shortName": "CrCl (CG)",
       "unitSI": "mL/min",
       "normalSI": "≥90 (normal); 60–89 (mild); 30–59 (mod); 15–29 (severe); <15 (failure)",
-      "usTrap": "US SCr is mg/dL (divide µmol/L by 88.4). Canada uses constants 1.23 (male) / 1.04 (female) with SCr in µmol/L! Mixing units gives an ~88-fold error.",
+      "usTrap": "US SCr is mg/dL (divide µmol/L by 88.4). Official PEBC Part I sheet uses constants 1.2 (male) / 1.02 (female = 1.2 × 0.85) with SCr in µmol/L (textbooks sometimes cite 1.23 / 1.04, ~2.5% higher — ALWAYS use the constant printed on your exam sheet!). Mixing units gives an ~88-fold error.",
       "whenCalc": "ALWAYS calculate Cockcroft-Gault for drug renal dose adjustments (DOACs, LMWH, antimicrobials, gabapentinoids, digoxin, allopurinol, colchicine, vancomycin) whenever SCr, age, sex, and weight are given. Do NOT blindly substitute lab eGFR for CrCl at decision boundaries!",
-      "formula": "CrCl (mL/min) = [(140 − Age) × Weight (kg) × N] ÷ SCr (µmol/L)   |   N = 1.23 (Male), 1.04 (Female)\nWeight rule: TBW < IBW → use TBW | TBW 100–120% IBW → use IBW (or TBW per monograph) | Obese (TBW > 120% IBW) → use ABW = IBW + 0.4 × (TBW − IBW)",
+      "formula": "CrCl (mL/min) = [(140 − Age) × Weight (kg) × N] ÷ SCr (µmol/L)   |   N = 1.2 (Male), 1.02 (Female = 1.2 × 0.85) [PEBC official sheet; textbooks ~1.23/1.04]\nWeight rule: TBW < IBW → use TBW | TBW 100–120% IBW → use IBW (or TBW per monograph) | Obese (TBW > 120% IBW) → use ABW = IBW + 0.4 × (TBW − IBW)",
       "en": "Measures absolute creatinine clearance (mL/min, NOT indexed to 1.73 m² BSA). Most Health Canada product monographs were derived using Cockcroft-Gault. In extremes of weight (frail elderly <50 kg or obesity), lab eGFR can overestimate/underestimate clearance sharply. Never use Cockcroft-Gault in acute unstable AKI (rapidly shifting SCr).",
       "ar": "بيقيس تصفية الكرياتينين المطلقة (مل/دقيقة) وهو المعيار الرسمي لمعظم تعديلات جرعات الأدوية في كندا. لو المريض وزنه قليل جدًا (أقل من IBW) استخدم الوزن الفعلي؛ لو وزنه زائد أكتر من 120% من IBW استخدم الوزن المعدل (ABW). لا تعتمد على معادلة Cockcroft-Gault لو وظيفة الكلى بتتدهور فجأة (AKI غير مستقر).",
       "giveDrugs": [
@@ -534,7 +534,7 @@
       "name": "Lithium — 12-Hour Trough & Drug Traps",
       "shortName": "Lithium",
       "unitSI": "mmol/L",
-      "normalSI": "Maintenance: 0.6–0.8 · Acute mania: 0.8–1.2 · Toxicity: >1.5 mmol/L (severe >2.0–2.5)",
+      "normalSI": "ON Health Sep 16, 2026 Age-Specific (12-h trough): < 60 y: maint 0.6–1.0 / acute 0.8–1.2 mmol/L (ISBD 0.6–0.8) | 60–79 y: 0.4–0.8 mmol/L | ≥ 80 y: 0.4–0.7 mmol/L | Critical tox ≥ 1.5 mmol/L",
       "usTrap": "mmol/L = mEq/L (no conversion!). Always draw 12 HOURS post-evening dose at steady state (5–7 days)!",
       "whenCalc": "Check baseline SCr/eGFR, TSH, Ca2+, ECG (>40 y), pregnancy test! Repeat level 5–7 days after dose change or starting interacting drugs, then q3–6 mo.",
       "formula": "Mild toxicity (1.5–2.0): coarse tremor, GI/diarrhea, polyuria | Mod (2.0–2.5): ataxia, confusion | Severe (>2.5): seizures, coma → consider HEMODIALYSIS!",

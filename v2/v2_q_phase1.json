@@ -1,6 +1,6 @@
 {
   "phaseIndex": 1,
-  "verifiedDate": "2026-12-28",
+  "verifiedDate": "2027-01-01",
   "source": "Recall Bank v2 (Google Drive, updated Dec 16, 2026) — audited vs Canadian 2025–2026 guidelines",
   "total": 527,
   "flagged2026": 22,
@@ -75,7 +75,10 @@
       "trap_ar": "140/90.",
       "source": "Hypertension Canada",
       "flag2026": true,
-      "auditNote": "Hypertension Canada 2025 update: Dx ≥130/80 mmHg, target SBP <130 mmHg, 1st-line low-dose 2-drug SPC!"
+      "auditNote": "Hypertension Canada 2025 update: Dx ≥130/80 mmHg, target SBP <130 mmHg, 1st-line low-dose 2-drug SPC!",
+      "why_en": "Hypertension Canada 2025 and Diabetes Canada define hypertension as BP ≥ 130/80 mmHg with a target SBP < 130 mmHg (< 130/80 mmHg in diabetes).",
+      "rule_en": "HTN Canada 2025: dx ≥ 130/80 mmHg; diabetes BP target < 130/80 mmHg.",
+      "trap_en": "Using the older 140/90 cutoff delays treatment in high-risk diabetic patients!"
     },
     {
       "id": "RQ-CVS-045",
@@ -123,7 +126,10 @@
       "trap_ar": "SL nifedipine.",
       "source": "Hypertension Canada ⚑",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "Asymptomatic severe BP (180/110 mmHg) with NO acute target-organ damage is hypertensive urgency — arrange prompt physician follow-up within days, NOT rapid IV lowering or sublingual nifedipine!",
+      "rule_en": "Severe BP ≥ 180/120: WITH organ damage = Emergency (ED/IV); WITHOUT = Urgency (oral adjustment & prompt MD follow-up).",
+      "trap_en": "Don't panic and recommend sublingual nifedipine — rapid drops risk watershed stroke!"
     },
     {
       "id": "RQ-CVS-051",
@@ -339,7 +345,10 @@
       "trap_ar": "clonidine/methyldopa لو موجودين.",
       "source": "⚑ older literature",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "Lipophilic beta-blockers (classically propranolol) cross the blood-brain barrier more readily and are classically associated with fatigue, vivid dreams, and depressive symptoms (note modern causal evidence is modest).",
+      "rule_en": "Lipophilic BB (propranolol) = CNS SEs (fatigue, vivid dreams, depression); hydrophilic = less CNS entry.",
+      "trap_en": "Always watch for asthma bronchospasm too — propranolol is non-selective!"
     },
     {
       "id": "RQ-CVS-105",
@@ -939,7 +948,10 @@
       "trap_ar": "إرسال أي ضغط عالي للطوارئ.",
       "source": "Hypertension Canada (hypertensive urgency/emergency) ⚑ · recall May 2014",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "Confirmed BP 175/110 mmHg with zero red-flag symptoms (no chest pain, dyspnea, neuro deficit, or vision loss) warrants prompt physician assessment within days, NOT 911/ED unless symptoms develop.",
+      "rule_en": "Red-flag symptoms decide ED vs prompt outpatient MD referral when BP is markedly elevated.",
+      "trap_en": "Always screen for chest pain, SOB, headache/confusion, and focal weakness first!"
     },
     {
       "id": "RQ-CVS-258",
@@ -963,7 +975,10 @@
       "trap_ar": "تحديث كندا 2025: عتبة 140/90 العامة قديمة — الآن التشخيص ≥130/80 والهدف SBP <130 للجميع (وبخاصة السكري والخطر القلبي العالي).",
       "source": "Diabetes Canada CPG (Treatment of hypertension); Hypertension Canada · recall May 2014",
       "flag2026": true,
-      "auditNote": "Updated to Hypertension Canada 2025 (replaced older general <140/90 wording with Dx ≥130/80 & target SBP <130 mmHg!)."
+      "auditNote": "Updated to Hypertension Canada 2025 (replaced older general <140/90 wording with Dx ≥130/80 & target SBP <130 mmHg!).",
+      "why_en": "Canadian guidelines (Diabetes Canada / Hypertension Canada 2025) target BP < 130/80 mmHg in adults with diabetes when well tolerated.",
+      "rule_en": "Diabetes + HTN Canadian target = < 130/80 mmHg (HTN Canada 2025 universal SBP < 130 mmHg).",
+      "trap_en": "Don't confuse with older European 140/90 targets!"
     },
     {
       "id": "RQ-CVS-259",
@@ -1131,7 +1146,10 @@
       "trap_ar": "تحديث كندا 2025: التشخيص ≥130/80 والهدف SBP <130 ملم زئبق لجميع البالغين (وليس فقط السكري! تم إلغاء عتبة 140/90 العامة القديمة).",
       "source": "Hypertension Canada / Diabetes Canada · PharmacyPrep mock (paraphrased)",
       "flag2026": true,
-      "auditNote": "Updated to Hypertension Canada 2025 across rationale, wrong-option A, and exam trap (Dx ≥130/80 & target SBP <130 mmHg!)."
+      "auditNote": "Updated to Hypertension Canada 2025 across rationale, wrong-option A, and exam trap (Dx ≥130/80 & target SBP <130 mmHg!).",
+      "why_en": "Per Hypertension Canada 2025 and Diabetes Canada, target BP in a 52-year-old with T2D is < 130/80 mmHg (starting low-dose SPC upfront when BP ≥ 140/90 or ≥ 130/80 with high risk!).",
+      "rule_en": "Diabetes + BP 150/94 → immediate pharmacotherapy (low-dose SPC!) targeting < 130/80 mmHg.",
+      "trap_en": "Don't wait 3–6 months of lifestyle alone at BP 150/94 in diabetes!"
     },
     {
       "id": "RQ-CVS-304",
@@ -1731,7 +1749,10 @@
       "trap_ar": "سؤال FALSE/EXCEPT؛ دور على الجملة الغلط.",
       "source": "Pravastatin Canadian monograph ⚑ · recall May 2016",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "Pravastatin should NOT be used in pregnancy! Note 2026 Canadian PM nuance: atorvastatin Mar 2026 PM remains 'contraindicated' while Crestor Feb/Aug 2026 shifted to 'not recommended' — routinely avoid statins in pregnancy and breastfeeding!",
+      "rule_en": "Statins: avoid routinely in pregnancy and breastfeeding; pravastatin is hydrophilic, non-CYP3A4, and taken QHS.",
+      "trap_en": "Don't confuse 'fewer DDIs' with pregnancy safety!"
     },
     {
       "id": "RQ-CVS-206",
@@ -2067,7 +2088,10 @@
       "trap_ar": "no change.",
       "source": "CCS ⚑",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "Breakthrough angina despite adequate beta-blocker (metoprolol 100 mg BID) warrants adding a long-acting nitrate (with 10–12 h nitrate-free interval!) or a DHP-CCB (e.g., amlodipine).",
+      "rule_en": "Chronic stable angina: Step 1 BB (HR 55–60) or CCB → Step 2 add long-acting nitrate (10–12 h off-interval!) or DHP-CCB.",
+      "trap_en": "Always counsel daily 10–12 h nitrate-free interval to prevent tolerance!"
     },
     {
       "id": "RQ-CVS-061",
@@ -2091,7 +2115,10 @@
       "trap_ar": "NYHA vs CCS.",
       "source": "CCS angina ⚑",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "Canadian Cardiovascular Society (CCS) Angina Class III = marked limitation of ordinary physical activity (angina walking 1–2 blocks on level ground or climbing 1 flight of stairs!).",
+      "rule_en": "CCS Angina Classes: I = strenuous only | II = slight limit (> 2 blocks) | III = marked limit (1–2 blocks) | IV = rest!",
+      "trap_en": "Don't confuse Class II (slight) with Class III (1–2 blocks / marked)!"
     },
     {
       "id": "RQ-CVS-062",
@@ -2187,7 +2214,10 @@
       "trap_ar": "hs-CRP لو موجود.",
       "source": "CCS dyslipidemia 2021",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "Per CCS 2021 Dyslipidemia, Coronary Artery Calcium (CAC) scoring helps reclassify intermediate-risk adults (FRS 10–19%) who are hesitant about starting a statin (CAC = 0 supports deferring; CAC > 0 favors statin!).",
+      "rule_en": "CCS 2021 intermediate-risk tie-breaker: CAC score (or Lp(a) ≥ 50 mg/dL / ≥ 100 nmol/L once in a lifetime!).",
+      "trap_en": "CAC is NOT recommended for already-high-risk ASCVD patients (treat them directly!)."
     },
     {
       "id": "RQ-CVS-244",
@@ -2955,7 +2985,10 @@
       "trap_ar": "الاستمرار.",
       "source": "CCS HF",
       "flag2026": true,
-      "auditNote": "Canada trap: Metoprolol succinate ER is NOT marketed in Canada — Canada markets metoprolol tartrate (IR/SR)!"
+      "auditNote": "Canada trap: Metoprolol succinate ER is NOT marketed in Canada — Canada markets metoprolol tartrate (IR/SR)!",
+      "why_en": "Atenolol lacks mortality benefit in HFrEF! Switch to an evidence-based HFrEF beta-blocker — in Canada, bisoprolol or carvedilol (metoprolol succinate XL is NOT marketed in Canada!).",
+      "rule_en": "HFrEF mortality BBs in Canada: bisoprolol or carvedilol ONLY (tartrate & atenolol = NO!).",
+      "trap_en": "Canada-vs-US trap: metoprolol succinate XL is NOT sold in Canada!"
     },
     {
       "id": "RQ-CVS-073",
@@ -3027,7 +3060,10 @@
       "trap_ar": "ARNI.",
       "source": "CCS ⚑",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "After ACEi-induced angioedema resolves, an ARB may be used cautiously with close monitoring because cross-reactivity is low (remember: ARNI/Entresto is STRICTLY CONTRAINDICATED after ANY ACEi or ARB angioedema!).",
+      "rule_en": "Prior ACEi angioedema: STOP ACEi forever; Entresto CI forever; ARB possible only with caution & informed counseling.",
+      "trap_en": "Don't confuse ACEi-to-ARB cough switch (routine) with angioedema (high caution!)."
     },
     {
       "id": "RQ-CVS-081",
@@ -3195,7 +3231,10 @@
       "trap_ar": "flecainide.",
       "source": "CCS ventricular arrhythmia ⚑",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "Beta-blockers are the cornerstone pharmacologic therapy reducing sudden cardiac death / VT-VF recurrence in post-MI and HFrEF patients (alongside ICD when indicated!).",
+      "rule_en": "SCD / VT-VF mortality prevention: beta-blocker + ICD for eligible high-risk patients.",
+      "trap_en": "Avoid Class IC (flecainide/propafenone) in structural heart disease!"
     },
     {
       "id": "RQ-CVS-126",
@@ -3219,7 +3258,10 @@
       "trap_ar": "BP بس.",
       "source": "Error management ⚑",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "A dispensing swap from losartan (raises K+) to furosemide (wastes K+) creates urgent risk of hypokalemia (plus hypotension and hyperglycemia) — monitor serum K+ immediately alongside BP and glucose!",
+      "rule_en": "LASA dispensing error recovery: check patient symptoms + drug-specific lab harm FIRST (furosemide = ↓K+, ↓Na+, ↓Mg2+, ↑glucose!).",
+      "trap_en": "Never forget to notify the prescriber/patient and file an objective ISMP safety report after ensuring patient safety!"
     },
     {
       "id": "RQ-CVS-127",
@@ -3291,7 +3333,10 @@
       "trap_ar": "none.",
       "source": "CCS HF",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "Refractory fluid overload despite high-dose loop + MRA + GDMT responds to sequential nephron blockade by adding a thiazide-like diuretic (e.g., metolazone 2.5–5 mg!) with VERY close K+, Mg2+, and renal monitoring.",
+      "rule_en": "Diuretic resistance in HF: sequential nephron blockade (loop + metolazone) — monitor K+, Mg2+, SCr daily!",
+      "trap_en": "Watch closely for severe hypokalemia, hyponatremia, and AKI!"
     },
     {
       "id": "RQ-CVS-140",
@@ -3387,7 +3432,10 @@
       "trap_ar": "لو metoprolol succinate موجود وbisoprolol موجود: الاتنين صح، بس bisoprolol متاح فعلًا في كندا.",
       "source": "CCS HF · recall May 2019",
       "flag2026": true,
-      "auditNote": "Canada trap: Metoprolol succinate ER is NOT marketed in Canada — Canada markets metoprolol tartrate (IR/SR)!"
+      "auditNote": "Canada trap: Metoprolol succinate ER is NOT marketed in Canada — Canada markets metoprolol tartrate (IR/SR)!",
+      "why_en": "Bisoprolol (along with carvedilol and metoprolol succinate XL — NOT sold in Canada!) is an evidence-based mortality-reducing beta-blocker for HFrEF.",
+      "rule_en": "In Canada, pick bisoprolol or carvedilol for HFrEF (start ONLY when euvolemic!).",
+      "trap_en": "Never pick metoprolol tartrate or atenolol for HFrEF mortality benefit!"
     },
     {
       "id": "RQ-CVS-149",
@@ -5451,7 +5499,10 @@
       "trap_ar": "\"no CYP interactions\" غلط؛ ده dabigatran اللي ماعندوش CYP.",
       "source": "Rivaroxaban monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": true,
-      "auditNote": "Health Canada DPD (DIN 02538539, DHPP 102725): Ondexxya® (andexanet alfa) was Cancelled Post-Market on 2026-08-21 (following US FDA voluntary exit Dec 22, 2025 over ANNEXA-I thrombosis). Use 4F-PCC (Octaplex®/Beriplex®) for FXa-inhibitor major bleeds; Praxbind® is for dabigatran ONLY."
+      "auditNote": "Health Canada DPD (DIN 02538539, DHPP 102725): Ondexxya® (andexanet alfa) was Cancelled Post-Market on 2026-08-21 (following US FDA voluntary exit Dec 22, 2025 over ANNEXA-I thrombosis). Use 4F-PCC (Octaplex®/Beriplex®) for FXa-inhibitor major bleeds; Praxbind® is for dabigatran ONLY.",
+      "why_en": "FALSE statement: rivaroxaban IS metabolized by CYP3A4 AND is a P-gp substrate — avoid combined strong CYP3A4 + P-gp inhibitors (ketoconazole, ritonavir) and strong inducers (rifampin, carbamazepine, phenytoin)!",
+      "rule_en": "Rivaroxaban: strong CYP3A4 + P-gp DDIs! Take 15 mg & 20 mg WITH evening meal!",
+      "trap_en": "Apixaban & rivaroxaban both have dual CYP3A4 + P-gp interactions (unlike dabigatran/edoxaban = mainly P-gp!)."
     },
     {
       "id": "RQ-CVS-321",
@@ -6171,7 +6222,10 @@
       "trap_ar": "andexanet.",
       "source": "Thrombosis Canada",
       "flag2026": true,
-      "auditNote": "Health Canada DPD (DIN 02538539, DHPP 102725): Ondexxya® (andexanet alfa) was Cancelled Post-Market on 2026-08-21 (following US FDA voluntary exit Dec 22, 2025 over ANNEXA-I thrombosis). Use 4F-PCC (Octaplex®/Beriplex®) for FXa-inhibitor major bleeds; Praxbind® is for dabigatran ONLY."
+      "auditNote": "Health Canada DPD (DIN 02538539, DHPP 102725): Ondexxya® (andexanet alfa) was Cancelled Post-Market on 2026-08-21 (following US FDA voluntary exit Dec 22, 2025 over ANNEXA-I thrombosis). Use 4F-PCC (Octaplex®/Beriplex®) for FXa-inhibitor major bleeds; Praxbind® is for dabigatran ONLY.",
+      "why_en": "Idarucizumab (Praxbind) is the specific humanized Fab reversal agent for DABIGATRAN only (restart dabigatran 24 h post-reversal once hemostasis is stable!).",
+      "rule_en": "Reversal match: Dabigatran = Praxbind (idarucizumab) | FXa inhibitors = 4F-PCC (Ondexxya withdrawn Aug 21, 2026!).",
+      "trap_en": "Vitamin K does NOT reverse any DOAC!"
     },
     {
       "id": "RQ-CVS-111",
@@ -6243,7 +6297,10 @@
       "trap_ar": "apixaban.",
       "source": "Thrombosis Canada",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "At CrCl < 15 mL/min, warfarin remains the standard choice (note Thrombosis Canada states DOACs are generally not recommended < 15, though apixaban is the ONLY DOAC sometimes considered with thrombosis specialist input!).",
+      "rule_en": "CG CrCl < 15 mL/min: warfarin standard; dabigatran CI < 30; edoxaban/rivaroxaban not rec < 15.",
+      "trap_en": "ALWAYS calculate actual Cockcroft-Gault CrCl (mL/min), NOT lab eGFR!"
     },
     {
       "id": "RQ-CVS-156",
@@ -6363,7 +6420,10 @@
       "trap_ar": "cimetidine اتنسى إنه inhibitor.",
       "source": "Thrombosis Canada warfarin interactions · recall May 2018",
       "flag2026": true,
-      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text."
+      "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
+      "why_en": "Phenytoin is a potent enzyme inducer — after a brief transient protein-binding INR rise early on, chronic phenytoin typically DECREASES INR (requires warfarin monitoring and often higher warfarin doses!).",
+      "rule_en": "Enzyme inducers (phenytoin, carbamazepine, rifampin, St. John's wort) DECREASE sustained INR!",
+      "trap_en": "Contrast with potent INR boosters: TMP-SMX, metronidazole, fluconazole, amiodarone!"
     },
     {
       "id": "RQ-CVS-184",
@@ -6651,7 +6711,10 @@
       "trap_ar": "الخلط بين IIa وXa.",
       "source": "Thrombosis Canada · recall May 2015",
       "flag2026": true,
-      "auditNote": "Health Canada DPD (DIN 02538539, DHPP 102725): Ondexxya® (andexanet alfa) was Cancelled Post-Market on 2026-08-21 (following US FDA voluntary exit Dec 22, 2025 over ANNEXA-I thrombosis). Use 4F-PCC (Octaplex®/Beriplex®) for FXa-inhibitor major bleeds; Praxbind® is for dabigatran ONLY."
+      "auditNote": "Health Canada DPD (DIN 02538539, DHPP 102725): Ondexxya® (andexanet alfa) was Cancelled Post-Market on 2026-08-21 (following US FDA voluntary exit Dec 22, 2025 over ANNEXA-I thrombosis). Use 4F-PCC (Octaplex®/Beriplex®) for FXa-inhibitor major bleeds; Praxbind® is for dabigatran ONLY.",
+      "why_en": "Dabigatran (Pradaxa) is the ONLY oral direct thrombin (Factor IIa) inhibitor; apixaban, rivaroxaban, and edoxaban inhibit Factor Xa.",
+      "rule_en": "Generic stem shortcut: -gatran = direct thrombin (IIa) | -xaban = Factor Xa inhibitor!",
+      "trap_en": "Normal thrombin time (TT) reliably rules out active dabigatran!"
     },
     {
       "id": "RQ-CVS-232",
@@ -7155,7 +7218,10 @@
       "trap_ar": "vitamin K.",
       "source": "Thrombosis Canada",
       "flag2026": true,
-      "auditNote": "Health Canada DPD (DIN 02538539, DHPP 102725): Ondexxya® (andexanet alfa) was Cancelled Post-Market on 2026-08-21 (following US FDA voluntary exit Dec 22, 2025 over ANNEXA-I thrombosis). Use 4F-PCC (Octaplex®/Beriplex®) for FXa-inhibitor major bleeds; Praxbind® is for dabigatran ONLY."
+      "auditNote": "Health Canada DPD (DIN 02538539, DHPP 102725): Ondexxya® (andexanet alfa) was Cancelled Post-Market on 2026-08-21 (following US FDA voluntary exit Dec 22, 2025 over ANNEXA-I thrombosis). Use 4F-PCC (Octaplex®/Beriplex®) for FXa-inhibitor major bleeds; Praxbind® is for dabigatran ONLY.",
+      "why_en": "Protamine sulfate completely neutralizes unfractionated heparin (UFH; ~1 mg per 100 units UFH within last hour) and only PARTIALLY (~60%) reverses LMWH (enoxaparin/dalteparin).",
+      "rule_en": "Heparin antidote = protamine sulfate (full for UFH, partial for LMWH; ineffective for fondaparinux!).",
+      "trap_en": "Rapid IV protamine causes severe hypotension, bradycardia, and anaphylaxis — infuse slowly!"
     },
     {
       "id": "RQ-ONC_HEME-038",
