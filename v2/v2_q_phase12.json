@@ -13837,17 +13837,22 @@
         "E": "4"
       },
       "ans": "A",
-      "why_ar": "CER = 15%، EER = 11.25%، ARR = 3.75% = 0.0375. NNT = 1/0.0375 = 26.7 → يتقرّب لفوق = 27.",
+      "why_ar": "(1) نسبة الكسور في الكنترول CER = 60 على 400 = 15 بالمئة؛ وفي العلاج EER = 45 على 400 = 11.25 بالمئة. (2) الـ ARR = 15 ناقص 11.25 = 3.75 بالمئة (0.0375). (3) الـ NNT = 1 على 0.0375 = 26.67 نقربها لفوق = 27 مريض!",
       "wrong": {
-        "B": "15 ده نسبة الكسور في الـ control (CER) مش NNT.",
-        "C": "100 لو استخدمت ARR 1% غلط، فده مش الناتج المطلوب في السؤال.",
-        "D": "25 لو قرّبت ARR لـ 4% بدل 3.75%، والـ NNT يتقرب لفوق مش لأقرب رقم مدور.",
-        "E": "4 ده تقريباً الـ ARR بالنسبة المئوية مش الـ NNT."
+        "B": "15 is the control event rate percentage (CER), not NNT.\n15 ده نسبة الكسور في الكنترول مش NNT.",
+        "C": "100 corresponds to ARR 1%, not 3.75%.\n100 دي لـ ARR 1 بالمئة.",
+        "D": "25 arises from prematurely rounding ARR up to 4%.\n25 بتطلع لو قربت ARR لـ 4%.",
+        "E": "4 approximates ARR percentage rather than 1 / ARR.\n4 ده تقريباً الـ ARR مش الـ NNT."
       },
-      "trap_ar": "NNT = 1/ARR (مش 1/RRR) ويتقرب دايماً لفوق.",
+      "trap_ar": "الخيار D (25) قرّب الـ ARR بدري إلى 4% بدل ما يحسب بـ 3.75% الدقيقة!",
       "source": "Biostatistics NNT · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) CER (control fractures) = 60 / 400 = 0.15 (15%). EER (treated fractures) = 45 / 400 = 0.1125 (11.25%). (2) ARR = 15% minus 11.25% = 3.75% (0.0375). (3) NNT = 1 / 0.0375 = 26.67, rounded UP to 27 patients!",
+      "rule_en": "NNT = 1 / (CER minus EER) — always round UP to ensure at least 1 whole event prevented (26.67 becomes 27).",
+      "rule_ar": "الـ NNT = 1 على ARR — قرّب دايماً لفوق (26.67 تصبح 27).",
+      "trap_en": "Trap D (25) rounds ARR to 4% prematurely instead of keeping exact 3.75%!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-168",
@@ -13861,17 +13866,22 @@
         "E": "About 0.72"
       },
       "ans": "E",
-      "why_ar": "Odds (علاج) = 45/355 = 0.127. Odds (control) = 60/340 = 0.176. OR = 0.127/0.176 ≈ 0.72.",
+      "why_ar": "(1) أودز الكسر في العلاج = 45 على 355 = 0.127. (2) أودز الكسر في الكنترول = 60 على 340 = 0.176. (3) نسبة الأرجحية OR = 0.127 على 0.176 = 0.718 يعني حوالي 0.72!",
       "wrong": {
-        "A": "0.0375 ده الـ ARR (الفرق المطلق في الخطر) مش الـ OR.",
-        "B": "0.25 ده الـ RRR (1 − 0.75) مش OR.",
-        "C": "1.39 عكست البسط والمقام (control/treatment).",
-        "D": "0.75 ده الـ relative risk (11.25/15) مش الـ odds ratio."
+        "A": "0.0375 is the ARR (absolute risk difference), not OR.\nده الـ ARR مش OR.",
+        "B": "0.25 is the RRR (1 minus 0.75), not OR.\nده الـ RRR مش OR.",
+        "C": "1.39 flips the odds ratio upside down (control over treatment).\n1.39 مقلوب النسبة الصح.",
+        "D": "0.75 is the Relative Risk (RR), not the Odds Ratio (OR).\n0.75 ده الـ RR مش الـ OR."
       },
-      "trap_ar": "خلط RR و OR. الـ odds = حصلوا/محصلش، مش حصلوا/الكل.",
+      "trap_ar": "الخيار D (0.75) هو الـ RR مش الـ OR (0.72)!",
       "source": "Biostatistics OR · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Treatment odds of fracture = 45 / (400 minus 45) = 45 / 355 = 0.1268. (2) Control odds of fracture = 60 / (400 minus 60) = 60 / 340 = 0.1765. (3) Odds ratio (OR) = 0.1268 / 0.1765 = 0.718, approximately 0.72!",
+      "rule_en": "Odds = events / non-events (NOT events / total); OR = (treated odds) / (control odds).",
+      "rule_ar": "الأودز = اللي حصلهم الحدث على اللي محصلهمش (مش على الكل!)؛ وOR = أودز العلاج على أودز الكنترول.",
+      "trap_en": "Trap D (0.75) is the Relative Risk (11.25 / 15)—not the Odds Ratio (0.72)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-178",
@@ -13885,17 +13895,22 @@
         "E": "18"
       },
       "ans": "B",
-      "why_ar": "ARR = 18% − 8% = 10% = 0.10. NNT = 1/0.10 = 10. يعني تعالج 10 مرضى علشان تمنع حالة واحدة. (RRR = 10/18 = 56%).",
+      "why_ar": "(1) نسبة الحدث في البلاسيبو = 18%؛ وفي العلاج = 8%. (2) الفرق المطلق ARR = 18 ناقص 8 = 10 بالمئة (0.10). (3) الـ NNT = 1 مقسومة على 0.10 = 10 مرضى! (والـ RRR = 10 على 18 = 56%.)",
       "wrong": {
-        "A": "8 هو نسبة الحدث في مجموعة العلاج، مش الـ NNT.",
-        "C": "56% هو الـ RRR (10/18)، مش الـ NNT.",
-        "D": "5 غلط حسابي؛ الصح 1 مقسومة على 0.10 = 10.",
-        "E": "18 نسبة الحدث في الـ placebo، مش الـ NNT."
+        "A": "8 is the treated event rate percentage (EER).\n8 ده نسبة الحدث في العلاج.",
+        "C": "56% is the relative risk reduction (RRR), not NNT.\n56 ده الـ RRR مش الـ NNT.",
+        "D": "5 is an arithmetic error; 1 / 0.10 equals 10.\n5 غلط حسابي.",
+        "E": "18 is the placebo event rate percentage (CER).\n18 ده نسبة الحدث في البلاسيبو."
       },
-      "trap_ar": "NNT = 1/ARR، مش 1/RRR.",
+      "trap_ar": "الخيار C (56) هو الـ RRR مش الـ NNT (10)!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Placebo rate (CER) = 18%; treated rate (EER) = 8%. (2) ARR = 18% minus 8% = 10% (0.10). (3) NNT = 1 / 0.10 = 10 patients! (Check RRR = 10 / 18 = 55.6%.)",
+      "rule_en": "NNT = 1 / ARR (0.10 gives 10). Always subtract percentages first.",
+      "rule_ar": "الـ NNT = 1 مقسومة على ARR (0.10 تعطي 10 مرضى).",
+      "trap_en": "Option C (56) is the RRR percentage (56%), not NNT (10)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-180",
@@ -13909,17 +13924,22 @@
         "E": "75%"
       },
       "ans": "B",
-      "why_ar": "CER = 4%، EER = 3%. ARR = 1%. RRR = ARR/CER = 1/4 = 25%. NNT = 1/0.01 = 100.",
+      "why_ar": "(1) نسبة الجلطة في الكنترول = 4%؛ وفي العلاج = 3%. (2) الـ ARR = 4 ناقص 3 = 1 بالمئة. (3) الـ RRR = ARR مقسومة على CER = 1 على 4 = 25 بالمئة! (والـ RR = 75% والـ NNT = 100.)",
       "wrong": {
-        "A": "100 هو الـ NNT (1/ARR)، مش الـ RRR المطلوبة في السؤال.",
-        "C": "1% هو الـ ARR (الفرق المطلق)، مش الـ RRR المطلوبة في السؤال.",
-        "D": "33% غلط لأنك قسمت على EER بدل CER.",
-        "E": "75% هي الـ relative risk (3/4)، مش الـ RRR."
+        "A": "100 is the NNT (1 / 0.01), not RRR.\n100 ده الـ NNT مش RRR.",
+        "C": "1% is the ARR (absolute difference), not RRR.\n1% ده الـ ARR مش RRR.",
+        "D": "33% wrongly divides ARR by EER (3%) instead of CER (4%).\n33% قسم على EER بدل CER.",
+        "E": "75% is the Relative Risk (RR), not RRR.\n75% ده الـ RR مش RRR."
       },
-      "trap_ar": "RRR = ARR/CER؛ RR = EER/CER.",
+      "trap_ar": "الخيار D (33%) قسم على EER (3%) بدل CER (4%)؛ والخيار E (75%) ده RR مش RRR!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Control stroke rate (CER) = 400 / 10,000 = 4%. Treated rate (EER) = 300 / 10,000 = 3%. (2) ARR = 4% minus 3% = 1%. (3) RRR = ARR / CER = 1% / 4% = 25%! (RR = 3 / 4 = 75%; NNT = 1 / 0.01 = 100.)",
+      "rule_en": "RRR = ARR / CER (1% / 4% = 25%); RR = EER / CER (75%); NNT = 1 / ARR (100).",
+      "rule_ar": "الـ RRR = ARR على CER (25%)؛ الـ RR = EER على CER (75%)؛ الـ NNT = 1 على ARR (100).",
+      "trap_en": "Option D (33%) divides 1% by EER (3%) instead of CER (4%); Option E (75%) is RR, not RRR!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-196",
@@ -13933,17 +13953,22 @@
         "E": "120 mg"
       },
       "ans": "E",
-      "why_ar": "MWQ = SR ÷ acceptable error = 6 mg ÷ 0.05 = 120 mg. أي وزنة أقل من كده الخطأ فيها >5% → استخدم aliquot method.",
+      "why_ar": "(1) أقل وزن مسموح على الميزان (MWQ) = حساسية الميزان (SR) مقسومة على الخطأ المسموح (ككسر عشري). (2) MWQ = 6 مقسومة على 0.05 = 120 مجم! (أقل من كده لازم نستخدم aliquot method.)",
       "wrong": {
-        "A": "30 مج ناتج ضرب بدل قسمة، وده مش الجواب الصحيح.",
-        "B": "300 مج ناتج استخدام خطأ 2%، وده مش الجواب الصحيح.",
-        "C": "60 مج ناتج استخدام خطأ 10%، وده مش الجواب الصحيح.",
-        "D": "12 مج ناتج خطأ في الكسر العشري."
+        "A": "30 mg reflects multiplying 6 by 5 instead of dividing by 0.05.\n30 ناتج ضرب بدل قسمة.",
+        "B": "300 mg reflects a stricter 2% error limit (6 / 0.02).\n300 دي خطأ 2 بالمئة.",
+        "C": "60 mg reflects a looser 10% error limit (6 / 0.10).\n60 دي خطأ 10 بالمئة.",
+        "D": "12 mg results from a 10-fold decimal mistake (6 / 0.50).\n12 غلط في العلامة العشرية."
       },
-      "trap_ar": "الضرب في النسبة بدل القسمة.",
+      "trap_ar": "راجع مكان العلامة العشرية: 6 على 0.05 = 120!",
       "source": "Pharmaceutical calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Minimum Weighable Quantity (MWQ) = Sensitivity Requirement (SR) / maximum acceptable error (decimal). (2) MWQ = 6 mg / 0.05 = 120 mg! Any weight under 120 mg requires the aliquot method.",
+      "rule_en": "MWQ = SR / acceptable % error (decimal) = 6 / 0.05 = 120 mg.",
+      "rule_ar": "معادلة MWQ = SR على نسبة الخطأ العشرية (6 على 0.05 = 120 مجم).",
+      "trap_en": "Watch decimal placement: 6 / 0.05 = 120 (NOT 6 / 0.5 = 12 or 6 / 0.02 = 300).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-216",
@@ -13957,17 +13982,22 @@
         "E": "30 mg"
       },
       "ans": "D",
-      "why_ar": "Minimum weighable quantity = SR / acceptable error = 6 mg / 0.05 = 120 mg.",
+      "why_ar": "(1) أقل كمية يمكن وزنها بدقة مقبولة = حساسية الميزان (6 مجم) مقسومة على 0.05 = 120 مجم. (2) وزن 6 مجم فقط مباشرة يدي خطأ ممكن يوصل 100 بالمئة!",
       "wrong": {
-        "A": "6 mg هي الـ SR نفسها والخطأ هيبقى 100%.",
-        "B": "300 mg يعني خطأ 2% (أكتر من اللازم).",
-        "C": "60 mg يعني خطأ 10%، وده مش الجواب الصحيح.",
-        "E": "30 mg = 6 × 5 (ضرب بدل قسمة)، وده مش الجواب الصحيح."
+        "A": "6 mg equals the SR itself, producing 100% error.\n6 دي الـ SR نفسها (خطأ 100%).",
+        "B": "300 mg corresponds to 2% maximum error.\n300 تعني خطأ 2 بالمئة.",
+        "C": "60 mg corresponds to 10% maximum error.\n60 تعني خطأ 10 بالمئة.",
+        "E": "30 mg mistakenly multiplies 6 by 5.\n30 ضرب في 5 بدل القسمة على 0.05."
       },
-      "trap_ar": "ضرب الـ SR في نسبة الخطأ بدل القسمة.",
+      "trap_ar": "متضربش في 5؛ اضرب SR في 20 (يعني اقسم على 0.05)!",
       "source": "Pharmaceutical calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) MWQ = SR divided by decimal error tolerance = 6 mg divided by 0.05 = 120 mg. (2) Weighing only 6 mg directly produces up to 100% error!",
+      "rule_en": "At 5% max error, MWQ = SR times 20 (6 times 20 = 120 mg).",
+      "rule_ar": "عند خطأ 5% كحد أقصى: MWQ = SR في 20 (6 في 20 = 120 مجم).",
+      "trap_en": "Never multiply SR by 5 (wrong = 30 mg).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-233",
@@ -13981,17 +14011,22 @@
         "E": "The study duration"
       },
       "ans": "D",
-      "why_ar": "الـ dependent variable هو النتيجة اللي بنقيسها وبتتغير بسبب التدخل (هنا الضغط). الـ independent variable هو اللي الباحث بيتحكم فيه (دواء أو placebo).",
+      "why_ar": "(1) المتغير التابع (dependent variable) هو النتيجة اللي بنقيسها عشان نشوف اتأثرت بالتدخل ولا لأ — وهنا هو ضغط الدم! (2) المتغير المستقل (independent variable) هو اللي الباحث بيتحكم فيه (دواء مقابل بلاسيبو).",
       "wrong": {
-        "A": "عدد المرضى حجم العينة، مش متغير نتيجة.",
-        "B": "التوزيع على دواء/placebo هو الـ independent variable.",
-        "C": "السن خاصية للمريض (covariate/confounder محتمل)، مش النتيجة.",
-        "E": "مدة الدراسة جزء من التصميم، مش النتيجة المقاسة."
+        "A": "Number of patients is sample size, not an outcome variable.\nده حجم العينة مش متغير نتيجة.",
+        "B": "Drug versus placebo assignment is the independent variable.\nده الـ independent variable.",
+        "C": "Patient age is a baseline characteristic/potential confounder.\nالسن صفة أساسية مش النتيجة المقاسة.",
+        "E": "Study duration is a design parameter, not the outcome.\nمدة الدراسة جزء من التصميم مش النتيجة."
       },
-      "trap_ar": "عكس الـ dependent والـ independent.",
+      "trap_ar": "احفظها: Dependent = النتيجة اللي بتعتمد على الدواء!",
       "source": "Biostatistics basics · MG Tips (PharmacyPrep, paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The DEPENDENT variable is the outcome measured to see whether it changes in response to the intervention—here, BLOOD PRESSURE! (2) The INDEPENDENT variable is what the investigator manipulates/assigns (drug versus placebo).",
+      "rule_en": "Independent = manipulated cause (drug vs placebo); Dependent = measured outcome (blood pressure).",
+      "rule_ar": "المستقل (independent) = السبب أو التدخل؛ التابع (dependent) = النتيجة المقاسة (ضغط الدم).",
+      "trap_en": "Mnemonic: Dependent depends on the Drug (outcome measured).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-234",
@@ -14005,17 +14040,22 @@
         "E": "Uniform"
       },
       "ans": "C",
-      "why_ar": "لما mean > median > mode الذيل بيكون ناحية اليمين → positive skew (القيم الكبيرة الشاذة بتشد المتوسط لفوق). في التوزيع الطبيعي الثلاثة متساويين.",
+      "why_ar": "(1) لما المتوسط (180) أكبر من الوسيط (140) أكبر من المنوال (110)، ده معناه قيم كبيرة شاذة بتشد المتوسط لليمين — يعني توزيع ملتوي ناحية اليمين (positively/right skewed)! (2) في التوزيع الطبيعي التلاتة متساويين؛ وفي الملتوي يساراً المتوسط أصغر من الوسيط أصغر من المنوال.",
       "wrong": {
-        "A": "Symmetrical لما الثلاثة متساويين.",
-        "B": "Bimodal يعني فيه قمّتين (two modes)، والمعطى mode واحد.",
-        "D": "Negative skew عكسه: mean < median < mode.",
-        "E": "Uniform يعني كل القيم بنفس التكرار، ومالوش mode واضح."
+        "A": "Symmetrical distributions have mean = median = mode.\nفي المتماثل التلاتة متساويين.",
+        "B": "Bimodal distributions display two distinct modes.\nثنائي القمة فيه اتنين mode.",
+        "D": "Negatively (left) skewed has mean < median < mode.\nالالتواء السالب عكسه (mean أقل).",
+        "E": "Uniform distributions have equal frequency across values.\nكل القيم بنفس التكرار في التوزيع المنتظم."
       },
-      "trap_ar": "افتكر إن الـ mean بيروح ناحية الذيل.",
+      "trap_ar": "افتكر القاعدة الذهبية: المتوسط (mean) بيتسحب ناحية الذيل!",
       "source": "Biostatistics basics · MG Tips (PharmacyPrep, paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Because mean (180) exceeds median (140), which exceeds mode (110), extreme high outliers pull the mean toward the RIGHT tail—defining a POSITIVELY (right) skewed distribution! (2) In a normal symmetrical distribution, mean = median = mode; in negatively (left) skewed, mean is less than median, which is less than mode.",
+      "rule_en": "Skew direction follows the mean (tail): Mean > Median > Mode = right (positive) skew; Mean < Median < Mode = left (negative) skew.",
+      "rule_ar": "اتجاه الالتواء يتبع المتوسط (الذيل): Mean أكبر من Median أكبر من Mode = التواء يميني موجب (positive skew).",
+      "trap_en": "Always remember: \"the mean chases the tail!\"",
+      "gold": true
     },
     {
       "id": "RQ-CALC-235",
@@ -14029,17 +14069,22 @@
         "E": "2"
       },
       "ans": "E",
-      "why_ar": "df = (rows − 1) × (columns − 1) = (2 − 1) × (3 − 1) = 2.",
+      "why_ar": "(1) درجات الحرية (df) لجدول chi-square = (عدد الصفوف ناقص 1) مضروب في (عدد الأعمدة ناقص 1). (2) بوجود صفين وتلات أعمدة: df = (2 ناقص 1) في (3 ناقص 1) = 1 في 2 = 2!",
       "wrong": {
-        "A": "5 = rows + columns، مش المعادلة الصح.",
-        "B": "6 = rows × columns، من غير ما تطرح 1 من كل واحد.",
-        "C": "1 صح لجدول 2×2 بس، وده مش الجواب الصحيح.",
-        "D": "3 = عدد الأعمدة لوحده، وده مش الجواب الصحيح."
+        "A": "5 adds rows plus columns rather than subtracting 1 and multiplying.\n5 ده مجموعهم مش المعادلة الصح.",
+        "B": "6 multiplies rows by columns without subtracting 1 from each.\n6 نسي يطرح 1 من كل واحد.",
+        "C": "1 holds only for a 2-by-2 table, not 2-by-3.\n1 لجدول 2 في 2 بس.",
+        "D": "3 counts columns alone.\n3 ده عدد الأعمدة فقط."
       },
-      "trap_ar": "تطبيق df الجدول 2×2 (=1) على أي جدول.",
+      "trap_ar": "الخيار C (1) صح لجدول 2 في 2 بس — هنا الجدول 2 في 3 يعني df = 2!",
       "source": "Biostatistics basics · MG Tips (PharmacyPrep, paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Degrees of freedom (df) for a chi-square contingency table = (rows minus 1) times (columns minus 1). (2) With 2 rows and 3 columns: df = (2 minus 1) times (3 minus 1) = 1 times 2 = 2!",
+      "rule_en": "Chi-square df = (rows minus 1) times (columns minus 1). (Only a 2-by-2 table has df = 1.)",
+      "rule_ar": "معادلة df في chi-square = (الصفوف ناقص 1) في (الأعمدة ناقص 1).",
+      "trap_en": "Option C (df = 1) applies ONLY to 2-by-2 tables—do not memorize df = 1 blindly!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-236",
@@ -14053,17 +14098,22 @@
         "E": "3.0"
       },
       "ans": "C",
-      "why_ar": "المطلوب: OR. الحالات: exposed 15، not 25. الكنترول: exposed 5، not 35. OR = (15 × 35) ÷ (25 × 5) = 525 ÷ 125 = 4.2. يعني odds التعرض عند المرضى 4.2 ضعف.",
+      "why_ar": "(1) جدول case-control: الحالات (40) = 15 متعرض (a) و25 غير متعرض (c). الكنترول (40) = 5 متعرض (b) و35 غير متعرض (d). (2) نسبة الأرجحية OR = (15 في 35) مقسومة على (5 في 25) = 525 على 125 = 4.2!",
       "wrong": {
-        "A": "0.24 هو المقلوب (1/4.2)؛ عكست البسط والمقام.",
-        "B": "7.0 = 35 ÷ 5 بس من غير باقي الجدول.",
-        "D": "2.4 مش ناتج القسمة التبادلية الصح؛ راجع (a×d)/(b×c).",
-        "E": "3.0 = 15 ÷ 5، دي نسبة أعداد المعرّضين مش odds ratio."
+        "A": "0.24 inverts the odds ratio (1 / 4.2).\n0.24 مقلوب الـ OR.",
+        "B": "7.0 divides 35 by 5 alone.\n7.0 قسم جزء من الجدول بس.",
+        "D": "2.4 reflects an arithmetic cross-product error.\n2.4 غلط حسابي.",
+        "E": "3.0 divides 15 by 5, ignoring unexposed counts (not OR).\n3.0 نسبة المعرضين بس مش OR."
       },
-      "trap_ar": "حساب relative risk أو نسبة بسيطة بدل OR في case-control.",
+      "trap_ar": "الخيار E (3.0) قسم 15 على 5 وتجاهل غير المعرضين (25 و35)!",
       "source": "Biostatistics basics · MG Tips (PharmacyPrep, paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Build the case-control 2-by-2 table: Cases (40 total) = 15 exposed (a), 25 unexposed (c). Controls (40 total) = 5 exposed (b), 35 unexposed (d). (2) Odds ratio = (a times d) / (b times c) = (15 times 35) / (5 times 25) = 525 / 125 = 4.2!",
+      "rule_en": "Case-control OR = (a times d) / (b times c) using exposed and unexposed counts in both groups.",
+      "rule_ar": "نسبة الأرجحية OR = (a في d) مقسومة على (b في c).",
+      "trap_en": "Option E (3.0) divides 15 by 5—ignoring the unexposed denominators (25 and 35)!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-009",
@@ -14077,17 +14127,22 @@
         "E": "Patient Self-Care"
       },
       "ans": "C",
-      "why_ar": "IV compatibility = Trissel's/King.",
+      "why_ar": "(1) فحص توافق المحاليل الوريدية (IV compatibility) زي nitroglycerin مع heparin بيتطلب مرجع متخصص هو Trissel (في Micromedex أو Lexicomp) أو King Guide. (2) المراجع العامة ومراجع الـ OTC مفيهاش بيانات توافق وثبات المحاليل.",
       "wrong": {
-        "A": "مرجع أدوية عالمي مش متخصص في التوافق.",
-        "B": "مرجع أمراض عام.",
-        "D": "معلومات للمرضى مش توافق IV.",
-        "E": "مرجع OTC مش توافق حقن."
+        "A": "Martindale covers international drugs rather than dedicated IV Y-site compatibility.\nمرجع دولي عام مش متخصص في التوافق.",
+        "B": "Merck Manual covers disease management, not IV admixture compatibility.\nمرجع أمراض عام.",
+        "D": "CPS patient leaflets omit IV compatibility tables.\nقسم المريض مش لتوافق الحقن.",
+        "E": "Patient Self-Care addresses OTC minor ailments.\nمرجع OTC مش حقن وريدية."
       },
-      "trap_ar": "CPS.",
+      "trap_ar": "متختارش CPS للمريض أو Patient Self-Care في أسئلة توافق الوريد.",
       "source": "Drug information",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Checking IV drug Y-site or admixture compatibility (such as nitroglycerin with heparin) calls for Trissel Handbook on Injectable Drugs (inside Micromedex / Lexicomp IV Compatibility) or the King Guide to Parenteral Admixtures. (2) General drug or self-care books lack comprehensive IV stability and precipitation data.",
+      "rule_en": "IV drug compatibility/stability reference: Trissel (Micromedex / Lexicomp) or King Guide.",
+      "rule_ar": "مرجع توافق الحقن والمحاليل الوريدية: Trissel (في Micromedex أو Lexicomp) أو King Guide.",
+      "trap_en": "Never pick CPS patient info or Patient Self-Care for IV compatibility questions.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-064",
@@ -14101,17 +14156,22 @@
         "E": "Confounding"
       },
       "ans": "A",
-      "why_ar": "إخفاء النتائج السلبية.",
+      "why_ar": "(1) نشر أو ذكر النتائج الإيجابية فقط وإخفاء النتائج السلبية ده تحيز النشر والتقارير (reporting / publication / selective outcome bias). (2) ده بيخدع القارئ ويضخّم الفائدة الحقيقية للدواء في المراجعات العلمية.",
       "wrong": {
-        "B": "تحيز الفحص المبكر (screening).",
-        "C": "تحيز في التذكر.",
-        "D": "تحيز في اختيار المرضى.",
-        "E": "متغير ثالث."
+        "B": "Lead-time bias occurs in screening when earlier detection artificially extends survival duration.\nخاص ببرامج الفحص المبكر.",
+        "C": "Recall bias happens when cases remember past exposures differently than controls.\nتحيز التذكر.",
+        "D": "Selection bias stems from non-comparable group enrollment or randomization failure.\nتحيز اختيار المرضى.",
+        "E": "Confounding occurs when a third variable distorts the exposure-outcome link.\nمتغير ثالث مشوّه للعلاقة."
       },
-      "trap_ar": "selection.",
+      "trap_ar": "متخلطش بين تحيز النشر (reporting bias) وبين تحيز اختيار المرضى (selection bias).",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Selectively publishing or reporting ONLY favourable outcomes while suppressing negative results is reporting bias (publication bias / selective outcome reporting bias). (2) It distorts systematic reviews and overstates true drug benefit.",
+      "rule_en": "Withholding negative results or publishing only positive findings equals reporting/publication bias.",
+      "rule_ar": "نشر الإيجابي فقط وإخفاء السلبي = reporting / publication bias.",
+      "trap_en": "Do not confuse reporting bias (selective publication) with selection bias (unequal study-group recruitment).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-098",
@@ -14125,17 +14185,22 @@
         "E": "CredibleMeds (QTdrugs list)"
       },
       "ans": "E",
-      "why_ar": "CredibleMeds بيصنف الأدوية: known / possible / conditional risk of TdP.",
+      "why_ar": "(1) موقع ومرجع CredibleMeds (قائمة QTdrugs) هو المصدر المتخصص الأول لتصنيف أدوية إطالة QT وخطر Torsades de Pointes إلى: معروف، محتمل، ومشروط. (2) الـ CPS ممكن يذكر تحذير لكنه مش مصنّف خطر الـ TdP بنفس دقة CredibleMeds.",
       "wrong": {
-        "A": "CPS مش دايماً بيصنف خطر TdP؛ CredibleMeds متخصص.",
-        "B": "لتوافق الحقن.",
-        "C": "للأدوية الخطرة.",
-        "D": "لأدوية كبار السن."
+        "A": "CPS monographs lack CredibleMeds systematic TdP risk-tier classification.\nCPS مش متخصص بتصنيف TdP زي CredibleMeds.",
+        "B": "Trissel covers IV compatibility, not QT risk.\nTrissel لتوافق الحقن.",
+        "C": "NIOSH lists hazardous occupational drugs.\nNIOSH للأدوية الخطرة على الطاقم.",
+        "D": "Beers Criteria flags potentially inappropriate medications in older adults.\nBeers لأدوية كبار السن."
       },
-      "trap_ar": "CPS.",
+      "trap_ar": "اربط كل سؤال بمرجعه المتخصص: QT لـ CredibleMeds؛ الوريد لـ Trissel؛ الأعشاب لـ Natural Medicines؛ المسنين لـ Beers!",
       "source": "CredibleMeds",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) CredibleMeds (QTdrugs list) is the premier specialized database categorizing drugs by Torsades de Pointes (TdP) and QT-prolongation risk: Known Risk, Possible Risk, Conditional Risk, and Drugs to Avoid in Congenital Long QT. (2) CPS monographs may note QT warnings, yet do not consistently stratify TdP risk like CredibleMeds.",
+      "rule_en": "QT prolongation / Torsades de Pointes risk reference = CredibleMeds (QTdrugs list).",
+      "rule_ar": "أفضل مرجع لفحص إطالة QT وخطر TdP = CredibleMeds (QTdrugs).",
+      "trap_en": "Always match the niche specialty reference: QT = CredibleMeds; IV = Trissel; Herbs = Natural Medicines; Elderly = Beers.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-099",
@@ -14149,17 +14214,22 @@
         "E": "CredibleMeds"
       },
       "ans": "A",
-      "why_ar": "compatibility.",
+      "why_ar": "(1) لمعرفة هل ينفع خلط حقنتين جوه سرنجة واحدة (syringe compatibility)، المرجع المتخصص الأول هو Trissel Handbook on Injectable Drugs (أو King Guide). (2) الـ CPS مفيهوش بيانات خلط حقن مفصلة زي Trissel.",
       "wrong": {
-        "B": "لكبار السن.",
-        "C": "للأعشاب.",
-        "D": "CPS مفيهوش بيانات compatibility كافية؛ Trissel’s متخصص.",
-        "E": "لـ QT."
+        "B": "Beers covers geriatric medication appropriateness.\nBeers لكبار السن.",
+        "C": "Natural Medicines covers herbal/NHP products.\nNatural Medicines للأعشاب.",
+        "D": "CPS lacks detailed syringe-mixing compatibility data.\nCPS مش شامل لتوافق الحقن.",
+        "E": "CredibleMeds evaluates QT/TdP risk.\nCredibleMeds لإطالة QT."
       },
-      "trap_ar": "CPS.",
+      "trap_ar": "الـ CPS للاستخدامات المعتمدة مش لخلط الحقن!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Checking whether two injectable drugs can be mixed together inside one syringe requires Trissel Handbook on Injectable Drugs (or the King Guide to Parenteral Admixtures). (2) CPS monographs carry limited syringe-admixture compatibility data compared with Trissel.",
+      "rule_en": "Mixing injections in a syringe or Y-site = Trissel Handbook on Injectable Drugs / King Guide.",
+      "rule_ar": "خلط حقنتين في سرنجة أو Y-site = مرجع Trissel أو King Guide.",
+      "trap_en": "CPS is great for Canadian approved indications, NOT syringe admixture compatibility.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-101",
@@ -14173,17 +14243,22 @@
         "E": "Product monograph"
       },
       "ans": "B",
-      "why_ar": "الاستخدامات off-label مش في الـ monograph؛ موجودة في Micromedex/Lexicomp/AHFS.",
+      "why_ar": "(1) المونوجراف الكندي (CPS) بيعرض فقط الاستخدامات المعتمدة من Health Canada؛ للبحث عن الاستخدامات غير المعتمدة (off-label) استخدم مراجع زي Micromedex أو Lexicomp أو AHFS (مع الأدبيات الأولية). (2) الأطباء مسموح ليهم يكتبوا off-label بمبرر طبي، لكن الشركات ممنوع تروّج ليه.",
       "wrong": {
-        "A": "لكبار السن.",
-        "C": "لتوافق الحقن.",
-        "D": "للأدوية الخطرة.",
-        "E": "الاستخدامات المعتمدة بس."
+        "A": "Beers targets older-adult prescribing safety.\nBeers لكبار السن.",
+        "C": "Trissel handles IV compatibility.\nTrissel لتوافق الحقن.",
+        "D": "NIOSH lists hazardous drugs.\nNIOSH للأدوية الخطرة.",
+        "E": "Product monographs include ONLY Health Canada-approved indications.\nالمونوجراف للاستخدام المعتمد فقط."
       },
-      "trap_ar": "monograph.",
+      "trap_ar": "الفخ هو اختيار المونوجراف؛ المونوجراف فيه المعتمد بس مش off-label!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Canadian product monographs (CPS) list ONLY Health Canada-approved indications; to evaluate off-label (unapproved) indications, consult tertiary clinical references such as Micromedex, Lexicomp, or AHFS Drug Information (plus primary literature). (2) Remember: prescribers may legally prescribe off-label when clinically justified, though companies cannot promote off-label.",
+      "rule_en": "Approved indications = CPS/product monograph; Off-label indications = Micromedex / Lexicomp / AHFS (plus primary studies).",
+      "rule_ar": "الاستخدام المعتمد = CPS/مونوجراف؛ الاستخدام off-label = Micromedex / Lexicomp / AHFS.",
+      "trap_en": "Trap E (product monograph) intentionally omits off-label uses!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-102",
@@ -14197,17 +14272,22 @@
         "E": "NIOSH List of Hazardous Drugs (+ product SDS)"
       },
       "ans": "E",
-      "why_ar": "NIOSH بيحدد الأدوية الخطرة (hazardous) وطريقة التعامل؛ NAPRA بتعتمد عليه.",
+      "why_ar": "(1) قائمة NIOSH للأدوية الخطرة (اللي معايير NAPRA بتعتمد عليها) مع نشرات السلامة (SDS) هي المرجع الأساسي لتحديد الأدوية الخطرة وطرق التعامل الآمن والوقاية للطاقم. (2) باقي المراجع مش مخصصة لحماية الطاقم من الأدوية الخطرة.",
       "wrong": {
-        "A": "قاعدة بيانات المنتجات المسوقة.",
-        "B": "مش القائمة الرسمية.",
-        "C": "لـ QT.",
-        "D": "لكبار السن."
+        "A": "DPD lists marketed Canadian DIN products.\nDPD للمنتجات المسوقة فقط.",
+        "B": "CPS is not the official occupational hazardous-drug classification list.\nCPS مش القائمة الرسمية.",
+        "C": "CredibleMeds evaluates QT prolongation.\nCredibleMeds لـ QT.",
+        "D": "Beers reviews inappropriate geriatric medications.\nBeers لكبار السن."
       },
-      "trap_ar": "none.",
+      "trap_ar": "اربط NIOSH دايماً بأمان الطاقم والأدوية الخطرة.",
       "source": "NAPRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The NIOSH List of Hazardous Drugs (referenced directly by NAPRA hazardous compounding standards), alongside product Safety Data Sheets (SDS), defines which drugs pose occupational cytotoxic/reproductive risk and how to handle them safely. (2) DPD, CPS, CredibleMeds, and Beers do not classify workplace hazardous-drug PPE.",
+      "rule_en": "Hazardous-drug classification and staff-safety handling = NIOSH List (+ product SDS), adopted by NAPRA.",
+      "rule_ar": "تصنيف الأدوية الخطرة وحماية العاملين = قائمة NIOSH (مع SDS) المعتمدة من NAPRA.",
+      "trap_en": "Match NIOSH strictly to staff occupational hazard (PPE/BSC/no crushing).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-170",
@@ -14221,17 +14301,22 @@
         "E": "Micromedex"
       },
       "ans": "A",
-      "why_ar": "المنتجات الطبيعية في كندا ليها NPN في LNHPD.",
+      "why_ar": "(1) المنتجات العشبية والطبيعية (NHPs) المرخصة في كندا بيكون لها رقم NPN مكون من 8 أرقام ومسجلة في قاعدة LNHPD التابعة لـ Health Canada. (2) أما قاعدة DPD فمخصصة للأدوية التقليدية اللي ليها DIN مش NPN.",
       "wrong": {
-        "B": "DPD للـ DIN مش NPN.",
-        "C": "جرعات أطفال مش ترخيص كندي.",
-        "D": "أدوية عادية أساسًا.",
-        "E": "مرجع أمريكي/عام."
+        "B": "DPD tracks DIN pharmaceuticals, not herbal NPN products.\nDPD للـ DIN مش الأعشاب.",
+        "C": "Harriet Lane covers pediatric dosing, not Canadian NHP licensing.\nHarriet Lane لجرعات الأطفال مش الترخيص الكندي.",
+        "D": "CPS mainly covers prescription drugs rather than checking NHP licensing.\nCPS للأدوية العادية أساساً.",
+        "E": "Micromedex is not Health Canada official NPN registry.\nمش السجل الكندي للـ NPN."
       },
-      "trap_ar": "DPD.",
+      "trap_ar": "متختارش DPD لمنتج عشبي؛ الأعشاب مكانها LNHPD برقم NPN!",
       "source": "Health Canada LNHPD · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Herbal and natural health products (NHPs) authorized for sale in Canada hold an 8-digit Natural Product Number (NPN) listed in Health Canada Licensed Natural Health Products Database (LNHPD). (2) Drug Product Database (DPD) covers conventional drugs assigned a DIN—NOT herbal NPNs!",
+      "rule_en": "Check authorized herbal/NHP products (NPN) in LNHPD; check drugs (DIN) in DPD; check devices in MDALL.",
+      "rule_ar": "المنتجات الطبيعية (NPN) في LNHPD؛ الأدوية (DIN) في DPD؛ الأجهزة الطبية في MDALL.",
+      "trap_en": "Never pick DPD for an herbal product—DPD is strictly for DIN drugs!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-259",
@@ -14245,17 +14330,22 @@
         "E": "Off-label uses supported by journal articles"
       },
       "ans": "D",
-      "why_ar": "الـ Food and Drugs Act والـ PAAB: الدعاية لازم تلتزم بالـ indications المعتمدة في الـ product monograph من Health Canada. الـ off-label promotion ممنوع.",
+      "why_ar": "(1) بموجب قانون الأغذية والأدوية الكندي وقواعد PAAB، الدعاية الدوائية الموجهة للمهنيين الصحيين لازم تقتصر فقط على الدواعي والادعاءات المعتمدة من Health Canada في الـ product monograph. (2) الترويج لأي استخدام off-label ممنوع تماماً حتى لو فيه أبحاث علمية منشورة بتدعمه!",
       "wrong": {
-        "A": "الجمعيات المهنية مش جهة اعتماد للـ indications.",
-        "B": "وجود مرجع مش كفاية لو الادعاء مش معتمد.",
-        "C": "ادعاءات التفوق لازم تكون مدعومة ومعتمدة، مش أي ادعاء.",
-        "E": "الـ off-label promotion ممنوع حتى لو فيه أبحاث."
+        "A": "Provincial medical associations do not approve drug marketing indications.\nالجمعيات المهنية مش جهة ترخيص.",
+        "B": "Journal references alone do not legalize unapproved promotional claims.\nالمرجع وحده مش بيجيز الدعاية غير المعتمدة.",
+        "C": "Unapproved superiority claims violate PAAB/Health Canada rules.\nادعاءات التفوق غير المعتمدة ممنوعة.",
+        "E": "Promoting off-label indications is prohibited even with journal support.\nالترويج للـ off-label ممنوع تماماً."
       },
-      "trap_ar": "HPB = الاسم القديم لـ Health Canada.",
+      "trap_ar": "حتى وجود بحث علمي مش بيدي الشركة حق تعمل دعاية لاستخدام غير معتمد!",
       "source": "Drug advertising · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under Canada Food and Drugs Act and PAAB advertising code, promotional material directed to healthcare professionals may include ONLY indications and claims approved by Health Canada inside the official product monograph. (2) Off-label promotion is strictly prohibited even when supported by peer-reviewed journal articles!",
+      "rule_en": "Canadian drug advertising (PAAB / Food and Drugs Act): strictly limited to Health Canada-approved monograph indications—NO off-label promotion.",
+      "rule_ar": "إعلانات الأدوية في كندا: تلتزم فقط بالاستخدامات المعتمدة في المونوجراف — وممنوع تماماً الترويج لـ off-label.",
+      "trap_en": "Even having a published journal reference does NOT permit a drug company to advertise an unapproved off-label claim!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-002",
@@ -14269,17 +14359,22 @@
         "E": "A secondary endpoint"
       },
       "ans": "A",
-      "why_ar": "composite = دمج نتايج لزيادة عدد الأحداث.",
+      "why_ar": "(1) النتيجة المركبة (composite endpoint) هي دمج عدة أحداث إكلينيكية في مقياس واحد (مثلاً: جلطة قلب أو سكتة دماغية أو وفاة قلبية) لزيادة عدد الأحداث وتقوية الإحصاء. (2) ولازم دايماً نبص لكل عنصر جوه النتيجة المركبة عشان نعرف إيه بالظبط اللي عمل الفرق.",
       "wrong": {
-        "B": "ده subgroup analysis، مش composite.",
-        "C": "الـcomposite ممكن يكون primary بس تعريفه = دمج كذا نتيجة في واحدة.",
-        "D": "ده surrogate endpoint (مؤشر بديل)، مش دمج نتايج.",
-        "E": "ممكن يكون primary أو secondary؛ التعريف هو الدمج مش الترتيب."
+        "B": "Analyzing a patient slice defines a subgroup analysis.\nده subgroup analysis مش composite.",
+        "C": "A composite endpoint may be primary or secondary, defined by combining multiple events.\nالتعريف هو الدمج مش كونه أولي فقط.",
+        "D": "LDL cholesterol is a surrogate marker, not a composite endpoint.\nده surrogate endpoint.",
+        "E": "Composite endpoints can serve as primary or secondary outcomes.\nممكن تكون أولية أو ثانوية."
       },
-      "trap_ar": "surrogate.",
+      "trap_ar": "متخلطش بين composite (دمج أحداث) وsurrogate (مؤشر بديل زي LDL)!",
       "source": "Evidence-based medicine",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A composite endpoint combines several individual clinical events into ONE single combined outcome (for example, MACE = MI plus stroke plus cardiovascular death) to raise total event count and increase trial statistical power. (2) Always inspect each individual component in a composite endpoint (for example, did MI drive the win, or only a softer hospitalization component?).",
+      "rule_en": "Composite endpoint = multiple outcomes combined into one (always inspect individual components separately).",
+      "rule_ar": "النتيجة المركبة (composite) = دمج عدة نتائج في واحدة (ولازم تراجع كل عنصر لوحده).",
+      "trap_en": "Do not confuse composite endpoint (combined clinical events) with surrogate endpoint (biomarker like LDL).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-020",
@@ -14293,17 +14388,22 @@
         "E": "Cohort study"
       },
       "ans": "B",
-      "why_ar": "هرم الدليل: SR/MA of RCTs > RCT > cohort > case-control > case series > expert opinion.",
+      "why_ar": "(1) المراجعة المنهجية والتحليل التلوي للتجارب العشوائية (SR/MA of RCTs) هي أعلى مستوى دليل علمي. (2) بعدها بالترتيب: RCT، ثم cohort، ثم case-control، ثم case series، وأخيراً رأي الخبراء.",
       "wrong": {
-        "A": "تقارير حالات بدون مقارنة = دليل ضعيف.",
-        "C": "رأي الخبراء أقل مستوى دليل.",
-        "D": "رصدية بأثر رجعي = أقل من RCT والمراجعات.",
-        "E": "رصدية؛ أقوى من case-control بس أقل من RCT ومراجعاته."
+        "A": "Case series lack comparison groups and provide weak evidence.\nدليل وصفي ضعيف.",
+        "C": "Expert opinion sits at the bottom of the evidence pyramid.\nأقل مستوى دليل.",
+        "D": "Retrospective case-control studies carry recall and selection bias.\nدراسة ملاحظة بأثر رجعي.",
+        "E": "Cohort studies rank below RCTs and meta-analyses.\nأقل من RCT ومراجعاتها."
       },
-      "trap_ar": "cohort.",
+      "trap_ar": "دايماً الـ SR/MA للـ RCTs فوق الـ cohort والـ RCT الواحدة.",
       "source": "EBM · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Systematic reviews and meta-analyses of RCTs represent the highest tier of evidence in the EBM hierarchy. (2) Descending order: RCT, cohort, case-control, case series, expert opinion.",
+      "rule_en": "Top of EBM hierarchy: Systematic review / meta-analysis of RCTs.",
+      "rule_ar": "أعلى قمة في هرم الأدلة: Systematic review / meta-analysis of RCTs.",
+      "trap_en": "Never pick cohort or single RCT over a systematic review/meta-analysis of RCTs.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-024",
@@ -14317,17 +14417,22 @@
         "E": "Compendium of Therapeutic Choices"
       },
       "ans": "C",
-      "why_ar": "المؤشرات المعتمدة = monograph.",
+      "why_ar": "(1) لمعرفة إيه الأدوية المعتمدة رسمياً في كندا لمرض معين (زي PTSD)، راجع المونوجراف الكندي في CPS أو قاعدة DPD. (2) أما Therapeutic Choices فبيوصي بالعلاج الإكلينيكي (وحتى خيارات off-label) مش الترخيص الرسمي.",
       "wrong": {
-        "A": "Remington كتاب علم صيدلة وتحضير، مش ترخيص.",
-        "B": "Medline قاعدة أبحاث، مش مصدر ترخيص الأدوية في كندا.",
-        "D": "Martindale للأدوية الدولية، مش اللي اترخص في كندا.",
-        "E": "Therapeutic Choices بيقول العلاج المنصوح بيه، مش الدوا المرخّص رسميًا."
+        "A": "Remington covers pharmaceutical sciences and compounding, not Canadian approvals.\nللعلم الصيدلاني والتركيب مش الترخيص.",
+        "B": "Medline indexes published research rather than Health Canada approvals.\nقاعدة أبحاث مش سجل ترخيص.",
+        "D": "Martindale covers international drugs rather than Canadian-only approved status.\nللأدوية الدولية مش الترخيص الكندي.",
+        "E": "Therapeutic Choices recommends clinical care, which may include off-label therapies.\nمرجع علاجي مش قائمة ترخيص رسمية."
       },
-      "trap_ar": "Therapeutic Choices.",
+      "trap_ar": "انتبه للفرق: Therapeutic Choices بيقترح العلاج؛ إنما CPS/DPD بيثبت الموافقة الرسمية!",
       "source": "CPS · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) To confirm which drugs hold OFFICIAL Health Canada-approved indications (such as PTSD), consult the Canadian product monographs in CPS (e-CPS / RxTx) or Health Canada Drug Product Database (DPD). (2) Therapeutic Choices recommends clinical therapy (including off-label options) rather than strict regulatory licensing.",
+      "rule_en": "Approved Canadian indications = CPS monographs / DPD; Recommended therapy = Therapeutic Choices; International drugs = Martindale.",
+      "rule_ar": "الاستخدامات المعتمدة في كندا = CPS / DPD؛ التوصيات العلاجية = Therapeutic Choices؛ الأدوية الدولية = Martindale.",
+      "trap_en": "Therapeutic Choices guides treatment selection; CPS/DPD proves official Health Canada approval!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-025",
@@ -14341,17 +14446,22 @@
         "E": "Drug Product Database only"
       },
       "ans": "B",
-      "why_ar": "Martindale للأدوية الدولية/غير المسوقة.",
+      "why_ar": "(1) عقار strontium ranelate غير مسوّق في كندا؛ للبحث عن أي دواء دولي أو أجنبي مش موجود في كندا، المرجع الذهبي هو Martindale. (2) أما CPS وDPD ففيهم المنتجات الكندية المسوّقة فقط.",
       "wrong": {
-        "A": "RxFiles مرجع كندي للأدوية المتاحة في كندا؛ للأدوية الأجنبية المرجع Martindale.",
-        "C": "منتجات طبيعية (strontium citrate ممكن\\!) بس مش ranelate.",
-        "D": "CPS فيه الأدوية الكندية بس، والدوا ده مش متاح في كندا.",
-        "E": "DPD للأدوية المرخّصة في كندا، فمش هتلاقيه فيها."
+        "A": "RxFiles compares drugs available in Canada.\nRxFiles للأدوية المتاحة في كندا.",
+        "C": "LNHPD lists authorized Canadian NHPs (not non-marketed strontium ranelate).\nLNHPD للمنتجات الطبيعية مش ranelate.",
+        "D": "CPS lists Canadian-marketed drugs only.\nCPS للمنتجات الكندية فقط.",
+        "E": "DPD tracks Canadian-approved DIN products.\nDPD للمنتجات المرخصة بكندا فقط."
       },
-      "trap_ar": "CPS.",
+      "trap_ar": "انتبه: strontium citrate ممكن يكون منتج طبيعي في LNHPD، لكن الدواء ranelate مكانه Martindale!",
       "source": "References · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Strontium ranelate is NOT marketed in Canada (available historically in Europe/elsewhere). To look up international/non-Canadian drugs, the gold-standard reference is MARTINDALE: The Complete Drug Reference. (2) CPS and DPD contain only Canadian-marketed pharmaceuticals.",
+      "rule_en": "Foreign/international drugs not marketed in Canada = Martindale: The Complete Drug Reference.",
+      "rule_ar": "دواء أجنبي غير مسوّق في كندا = مرجع Martindale.",
+      "trap_en": "Also note the subtle distinction: strontium citrate may appear as an NHP in LNHPD, NOT strontium ranelate!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-028",
@@ -14365,17 +14475,22 @@
         "E": "It shows a trend only"
       },
       "ans": "B",
-      "why_ar": "HR < 1 = خطر أقل؛ RRR = 1 − 0.63 = 37%. الـ CI مش فيه 1 → significant.",
+      "why_ar": "(1) نسبة الخطر HR = 0.63 معناها تقليل خطر الجلطة بنسبة 1 ناقص 0.63 = 37 بالمئة! (2) وبما إن فترة الثقة 95 بالمئة (0.30 إلى 0.80) مش بتشمل الرقم 1، فالنتيجة ليها دلالة إحصائية (statistically significant) مهما كان عرض الفترة! (3) ومينفعش نقارن بفيتامين تالت مدخلش الدراسة أصلاً.",
       "wrong": {
-        "A": "غلط؛ significance من استبعاد 1 مش العرض.",
-        "C": "غلط؛ مقارنة مش موجودة.",
-        "D": "غلط؛ HR أقل من 1.",
-        "E": "غلط؛ trend لما CI يعدي 1."
+        "A": "Statistical significance depends on excluding 1.0, not subjective CI width.\nالدلالة تعتمد على استبعاد 1 مش عرض الفترة.",
+        "C": "An unstudied comparator (vitamin X) cannot be claimed inferior.\nمقارنة غير مدروسة.",
+        "D": "HR below 1.0 indicates reduced hazard, not increased risk.\nHR أقل من 1 يعني تقليل الخطر مش زيادته.",
+        "E": "A \"trend\" applies when the CI crosses 1.0, not when 1.0 is excluded.\nالـ trend لما الفترة تعدي على 1."
       },
-      "trap_ar": "CI عريض = غير significant — لأ، المهم هل فيه 1.",
+      "trap_ar": "الفخ إنك تفتكر عرض الـ CI يلغي الدلالة الإحصائية؛ المهم الوحيد هو هل بتشمل 1 ولا لأ!",
       "source": "Biostatistics · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Hazard Ratio (HR) = 0.63 means a relative hazard reduction of 1 minus 0.63 = 0.37 = 37% reduction in MI risk! (2) Because the 95% confidence interval (0.30 to 0.80) lies completely below 1.0 and EXCLUDES 1.0, the result IS statistically significant regardless of CI width! (3) You cannot conclude superiority over an unstudied vitamin X.",
+      "rule_en": "HR = 0.63 (95% CI 0.30 to 0.80): 37% hazard reduction AND statistically significant because CI excludes 1.0.",
+      "rule_ar": "HR = 0.63 (CI من 0.30 إلى 0.80): تقليل الخطر 37% وذات دلالة إحصائية لأن الفترة لا تشمل 1.",
+      "trap_en": "Option A traps students into thinking \"wide CI = not significant\"—only crossing 1.0 removes significance!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-044",
@@ -14389,17 +14504,22 @@
         "E": "A pharmacy newsletter"
       },
       "ans": "A",
-      "why_ar": "أعلى مستوى دليل = systematic reviews/meta-analyses of RCTs، ومكانها الأساسي Cochrane Library. الـ DPD لمعلومات تسجيل الدوا في كندا.",
+      "why_ar": "(1) مكتبة كوكرين (Cochrane Library) هي أفضل وأهم مكان للبحث عن المراجعات المنهجية والتحليلات التلوية (systematic reviews) الحديثة. (2) أما قاعدة DPD فلتسجيل المنتجات في كندا مش الأدلة العلاجية.",
       "wrong": {
-        "B": "غلط: الـ DPD قاعدة بيانات Health Canada للمنتجات المسجلة (DIN، الشركة، الحالة)، مش للأدلة العلاجية.",
-        "C": "غلط: الـ monograph بيوصف الدوا المعتمد، ومش بيقارن الأدلة الحديثة.",
-        "D": "غلط: الكتب مصادر ثالثية وبتتأخر عن أحدث الأدلة.",
-        "E": "غلط: الـ newsletter مصدر ثانوي/ثالثي ومختصر، مش أعلى مستوى دليل."
+        "B": "DPD lists marketed Canadian drugs/DINs, not systematic reviews.\nDPD لبيانات التسجيل الكندي مش الأدلة.",
+        "C": "Product monographs summarize approved labeling, not up-to-date systematic reviews.\nالمونوجراف مش مقارنة أدلة حديثة.",
+        "D": "General textbooks lag behind current evidence.\nالكتب ثالثية وبتتأخر.",
+        "E": "Newsletters offer brief summaries rather than rigorous systematic reviews.\nالنشرات ملخصات مش أعلى مستوى دليل."
       },
-      "trap_ar": "اختيار \"Systematic review\" كنوع دليل لما السؤال بيسأل عن مكان البحث.",
+      "trap_ar": "اقرأ المطلوب: لو عايز مكان البحث عن مراجعات منهجية = Cochrane Library.",
       "source": "EBM hierarchy; PEBC drug information competencies · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The Cochrane Library is the premier searchable database housing systematic reviews and meta-analyses of healthcare interventions. (2) DPD tracks drug registration/DINs rather than therapeutic systematic reviews.",
+      "rule_en": "Best place to find systematic reviews/meta-analyses = Cochrane Library.",
+      "rule_ar": "أفضل مكان للبحث عن systematic reviews عالية المستوى = Cochrane Library.",
+      "trap_en": "Read carefully whether the prompt asks for the STUDY TYPE (systematic review) or the DATABASE/PLACE to search (Cochrane Library).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-051",
@@ -14413,17 +14533,22 @@
         "E": "Therapeutic Choices"
       },
       "ans": "A",
-      "why_ar": "لو العرض مش موجود في الـ monograph (وهو أساس الـ CPS)، يبقى ندور في المصادر الأولية (case reports على MEDLINE) ونسأل قسم المعلومات الطبية في الشركة اللي عنده بلاغات مش منشورة.",
+      "why_ar": "(1) لو عرض جانبي جديد مش مذكور في الـ product monograph (وبالتالي مش هيكون في e-CPS ولا نشرة المريض)، ابحث في المصادر الأولية (case reports في MEDLINE) وتواصل مع قسم المعلومات الطبية في الشركة (لأن عندهم بلاغات غير منشورة). (2) المراجع الثالثية بتتأخر في إضافة الأعراض النادرة الجديدة.",
       "wrong": {
-        "B": "غلط: Remington عن علم الصيدلة والتصنيع.",
-        "C": "غلط: الـ CPS بياخد من الـ monograph نفسه، فمش هيكون فيه العرض.",
-        "D": "غلط: النشرة مأخوذة من الـ monograph ومبسطة أكتر.",
-        "E": "غلط: Therapeutic Choices للعلاج والإرشادات، مش أعراض جديدة نادرة."
+        "B": "Remington covers pharmaceutics and compounding, not rare new ADRs.\nRemington للصيدلانيات والتصنيع.",
+        "C": "e-CPS draws directly from the product monograph, so the unlisted ADR will not appear there.\nالـ CPS مأخوذ من المونوجراف نفسه.",
+        "D": "Patient leaflets simplify the monograph even further.\nالنشرة مبسطة أكتر من المونوجراف.",
+        "E": "Therapeutic Choices guides treatment rather than cataloging novel rare ADRs.\nTherapeutic Choices للعلاج مش الأعراض الجديدة النادرة."
       },
-      "trap_ar": "اختيار e-CPS لأنه أول مرجع بنفتحه.",
+      "trap_ar": "متختارش e-CPS تلقائياً؛ الـ CPS أصلاً مبني على المونوجراف فمش هتلاقي فيه العرض الجديد!",
       "source": "Drug information – primary/secondary/tertiary · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a suspected new adverse effect is NOT listed in the product monograph (meaning it will also be absent from e-CPS and leaflets), check PRIMARY literature (case reports via MEDLINE/PubMed) AND contact the manufacturer medical information department (which tracks unpublished post-marketing reports). (2) Tertiary references like CPS, leaflets, and Therapeutic Choices lag behind novel rare ADRs.",
+      "rule_en": "ADR missing from monograph: query MEDLINE/PubMed (case reports) AND the manufacturer medical information department.",
+      "rule_ar": "عرض جانبي غير موجود في المونوجراف: ابحث في MEDLINE وتواصل مع قسم المعلومات الطبية للشركة.",
+      "trap_en": "Do not pick e-CPS out of habit—e-CPS reprints the very same product monograph already checked!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-052",
@@ -14437,17 +14562,22 @@
         "E": "A randomized clinical trial"
       },
       "ans": "D",
-      "why_ar": "المصدر الأولي = بحث أصلي فيه بيانات جديدة (تجربة، case report، دراسة ثبات، دراسة اقتصادية). الـ review article بيلخص أبحاث تانية = مصدر ثانوي/ثالثي.",
+      "why_ar": "(1) ده سؤال NOT: الأدبيات الأولية (primary literature) بتقدم بيانات بحثية أصلية جديدة — زي التجارب السريرية، تقارير الحالات (case reports)، دراسات الثبات، والدراسات الاقتصادية الأصلية. (2) أما المقالة المراجعة (review article) فبتلخص أبحاث غيرها، فمش primary!",
       "wrong": {
-        "A": "غلط: دراسة اقتصادية أصلية = أولي.",
-        "B": "غلط: دراسة الثبات بيانات معملية أصلية = أولي.",
-        "C": "غلط: الـ case report بيوصف حالة جديدة = أولي.",
-        "E": "غلط: التجربة السريرية بحث أصلي = أولي."
+        "A": "An original pharmacoeconomic study reports new data and IS primary literature.\nالدراسة الاقتصادية الأصلية مصدر أولي.",
+        "B": "An original laboratory stability study generates new data and IS primary literature.\nدراسة الثبات بيانات معملية أصلية.",
+        "C": "A case report describes novel clinical patient data and IS primary literature.\nتقرير الحالة مصدر أولي.",
+        "E": "An RCT presents original clinical data and IS primary literature.\nالتجربة السريرية مصدر أولي."
       },
-      "trap_ar": "افتكار إن الـ pharmacoeconomics مش بحث أصلي.",
+      "trap_ar": "افتكر إن دراسات الثبات والدراسات الاقتصادية أبحاث أصلية يعني primary!",
       "source": "Drug information (PEBC) · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this is a NOT question: PRIMARY literature presents ORIGINAL new research data—including RCTs, pharmacoeconomic studies, stability studies, and case reports. (2) A review article summarizes and interprets other studies, so it is NOT primary literature (it is secondary/tertiary).",
+      "rule_en": "Primary = original new data (RCT, cohort, case report, stability, pharmacoeconomic study); Review article = non-primary summary.",
+      "rule_ar": "الأولية (primary) = بيانات جديدة أصلية (RCT وcase report وثبات واقتصاديات)؛ المقالة المراجعة (review article) = ملخص غير أولي.",
+      "trap_en": "Students sometimes forget that stability studies and pharmacoeconomic studies produce original data and ARE primary literature!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-062",
@@ -14461,17 +14591,22 @@
         "E": "CPS / RxTx monographs"
       },
       "ans": "C",
-      "why_ar": "Remington مرجع صيدلانيات (تصنيع، compounding، أشكال صيدلانية)، مش مرجع تداخلات. Lexicomp وStockley متخصصين، والـ CPS فيه قسم تداخلات في كل monograph.",
+      "why_ar": "(1) ده سؤال LEAST useful: مرجع Remington متخصص في الصيدلانيات والتصنيع والتركيب، مش فحص التداخلات الدوائية! (2) أما Stockley وLexicomp وTherapeutic Choices وCPS فكلهم فيهم بيانات تداخلات دوائية.",
       "wrong": {
-        "A": "مش ده: Stockley أشهر مرجع متخصص في التداخلات.",
-        "B": "مش ده: Lexicomp فيه أداة تداخلات قوية ومستخدمة جداً.",
-        "D": "مش ده: Therapeutic Choices بيذكر التداخلات المهمة في جداول العلاج.",
-        "E": "مش ده: الـ CPS monographs فيها قسم Drug Interactions."
+        "A": "Stockley is the classic gold-standard text for drug interactions.\nأشهر مرجع متخصص في التداخلات.",
+        "B": "Lexicomp contains a dedicated clinical interaction checker.\nفيه أداة تداخلات قوية جداً.",
+        "D": "Therapeutic Choices highlights key clinical drug interactions.\nبيذكر التداخلات المهمة في جداوله.",
+        "E": "CPS monographs contain dedicated Drug Interactions sections.\nفيه قسم تداخلات في كل مونوجراف."
       },
-      "trap_ar": "Remington اسم كبير فيبان مناسب لأي سؤال.",
+      "trap_ar": "اسم Remington الضخم بيخدع البعض؛ اربطه دايماً بالصيدلانيات والتركيب فقط!",
       "source": "Drug information resources · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this asks which is LEAST useful for checking drug-drug interactions: Remington (The Science and Practice of Pharmacy) focuses on pharmaceutics, formulation, and compounding—NOT clinical drug interactions! (2) Stockley, Lexicomp (Lexi-Interact), Therapeutic Choices, and CPS monographs all provide drug-interaction content.",
+      "rule_en": "Drug interactions = Stockley, Lexicomp, Micromedex, CPS; Pharmaceutics/compounding/buffers = Remington.",
+      "rule_ar": "التداخلات الدوائية = Stockley وLexicomp وMicromedex؛ الصيدلانيات والتركيب والـ buffers = Remington.",
+      "trap_en": "Remington sounds grand and comprehensive, tempting candidates—always link it strictly to pharmaceutics/compounding.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-071",
@@ -27702,5 +27837,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 894
+  "goldEnrichedCount": 921
 }
