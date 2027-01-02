@@ -22436,17 +22436,22 @@
         "E": "Check expiry at every final product check + stock rotation"
       },
       "ans": "E",
-      "why_ar": "system: final check + rotation.",
+      "why_ar": "(1) صرف إنسولين منتهي الصلاحية خطأ نظامي يمكن منعه وبيعرض المريض لخطر ارتفاع السكر وعدم استقرار حالته. (2) أفضل وقاية هي دمج فحص تاريخ الصلاحية في كل مراجعة نهائية (final check) مع تدوير المخزون بانتظام (FEFO: الأقرب انتهاءً يتصرف الأول).",
       "wrong": {
-        "A": "المرضى محتاجينه؛ الحل فحص الصلاحية.",
-        "B": "لوم الأفراد مش حل؛ لازم حل نظامي يمنع تكرار الخطأ.",
-        "C": "مرة في السنة قليل جدًا.",
-        "D": "دي مسؤولية الصيدلية مش المريض."
+        "A": "Insulin is essential life-saving therapy; removing it harms patients.\nالمرضى محتاجين الإنسولين؛ الحل فحص الصلاحية مش إيقاف توفيره.",
+        "B": "Blaming individuals undermines safety culture and leaves workflow gaps unfixed.\nلوم الأفراد مش حل؛ لازم إصلاح نظامي.",
+        "C": "Checking expiry only once yearly allows expired stock to sit on shelves for months.\nمرة واحدة في السنة قليل جداً.",
+        "D": "Quality assurance belongs to the pharmacy, not the patient.\nدي مسؤولية الصيدلية مش المريض."
       },
-      "trap_ar": "اللوم.",
+      "trap_ar": "ابعد عن لوم الفني أو تحميل المسؤولية للمريض؛ الصيدلي مسؤول عن سلامة كل صرفة.",
       "source": "Medication safety",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Dispensing expired insulin is a preventable system failure endangering glycemic control and patient safety. (2) The most reliable prevention combines verifying expiry dates at every final product check with routine stock rotation (FEFO: first-expired, first-out).",
+      "rule_en": "Prevent expired-drug dispensing: verify expiry at every final product check AND maintain regular stock rotation (FEFO).",
+      "rule_ar": "لمنع صرف أدوية منتهية: افحص الصلاحية عند كل final check زائد تدوير المخزون بانتظام.",
+      "trap_en": "Never pick \"blame the technician\" or \"ask the patient to check\"—the dispensing pharmacist bears final responsibility.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-024",
@@ -22460,17 +22465,22 @@
         "E": "Give them to another patient who needs them"
       },
       "ans": "A",
-      "why_ar": "أي دوا راجع من مريض = post-consumer return → ما يرجعش stock أبداً، يتعزل ويتعدم بأمان.",
+      "why_ar": "(1) أي دواء بيرجع من مريض أو أهل مريض متوفى (post-consumer return) ممنوع تماماً يرجع للمخزون تاني حتى لو العلبة مقفولة، لأن ظروف التخزين مش مضمونة. (2) الصح تقبله للتخلص الآمن فقط: اعزله عن المخزون، وثّقه (طبقاً لدليل Health Canada CS-GD-022 للمخدرات)، وأعدمه بالطريقة المعتمدة.",
       "wrong": {
-        "B": "flushing ممنوع بيئياً، والصيدلية لازم تقبل الإرجاع للتخلص الآمن.",
-        "C": "حتى لو مقفول: مفيش ضمان للتخزين → سلامة المريض.",
-        "D": "الشركة مش بتاخد post-consumer returns؛ ده للمخزون المنتهي بتاع الصيدلية.",
-        "E": "إعادة صرف دوا مريض لمريض تاني ممنوعة قانونياً وأخلاقياً."
+        "B": "Flushing opioids harms the environment, and pharmacies should accept returns for safe disposal.\nالرمي في الصرف ممنوع بيئياً؛ الصيدلية تقبلها للتخلص الآمن.",
+        "C": "Even sealed packages cannot guarantee proper temperature or tampering history once outside pharmacy control.\nحتى لو مقفول، التخزين غير مضمون فممنوع يرجع للمخزون.",
+        "D": "Manufacturers issue credit for pharmacy-held expired stock, not post-consumer returns.\nالشركات مش بتستقبل مرتجعات المرضى.",
+        "E": "Redispensing returned drugs to another patient is illegal and unsafe.\nإعادة صرف دواء مريض لمريض تاني مخالفة قانونية وأخلاقية."
       },
-      "trap_ar": "يختار 'رجّعه للمخزون لو مقفول' عشان يبان توفير.",
+      "trap_ar": "متتخدعش بـ \"رجعه للمخزون لو مقفول\" (خطر أمان) أو \"ارميه في التواليت\" (تلوث بيئي ممنوع).",
       "source": "Health Canada CS-GD-022; NAPRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Any medication returned by a patient or deceased patient family is a post-consumer return and can NEVER be placed back into dispensing inventory—even if sealed—because proper storage conditions cannot be guaranteed. (2) Accept it safely for destruction only, segregate it from stock, document appropriately (following Health Canada CS-GD-022 for opioids), and destroy per protocol.",
+      "rule_en": "Post-consumer returns (even sealed): NEVER return to stock, redispense, or flush; segregate, document, and accept for safe destruction only.",
+      "rule_ar": "الأدوية المرتجعة من المرضى (حتى لو مقفولة): ممنوع ترجع للمخزون أو تتعاد صرفها أو تتدلق في الحمام؛ تتعزل وتُعدم بأمان.",
+      "trap_en": "Do not pick \"return to stock if sealed\" to save money, or \"tell family to flush\" (pollutes Canadian waterways).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-040",
@@ -22484,17 +22494,22 @@
         "E": "Opening inventory + purchases − quantity dispensed − documented losses/destruction = expected closing inventory"
       },
       "ans": "E",
-      "why_ar": "معادلة الجرد المعروفة.",
+      "why_ar": "(1) معادلة جرد ومطابقة المواد الخاضعة للرقابة (Health Canada CS-GD-022): الرصيد الافتتاحي زائد المشتريات ناقص المصروف ناقص الفاقد أو الإعدام الموثق = الرصيد الختامي المتوقع. (2) أي عجز غير مفسّر لازم يتحقق فيه ويُبلّغ عنه لمكتب OCS في Health Canada خلال 10 أيام من الاكتشاف.",
       "wrong": {
-        "A": "ناقص الـ opening.",
-        "B": "ناقصة: الجرد = افتتاحي مع مشتريات − المصروف − الفاقد.",
-        "C": "ناقص الشراء والصرف.",
-        "D": "دي مش معادلة جرد."
+        "A": "Purchases minus sales omits both opening balance and documented losses/destruction.\nناقص الرصيد الافتتاحي والفاقد.",
+        "B": "Closing plus losses omits opening stock, purchases, and dispensed quantities.\nمعادلة ناقصة تماماً.",
+        "C": "Opening minus closing omits purchases, dispensed quantities, and losses.\nناقص المشتريات والمنصرف.",
+        "D": "Dividing dispensed by purchased is a ratio, not an inventory balance equation.\nدي مش معادلة جرد أصلاً."
       },
-      "trap_ar": "ينسى losses.",
+      "trap_ar": "انتبه للخيارات اللي بتنسي الرصيد الافتتاحي أو الفاقد والإعدام الموثق!",
       "source": "CS-GD-022",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Federal controlled-substance inventory reconciliation (Health Canada CS-GD-022) verifies that physical counts match expected stock: Opening inventory plus purchases minus quantity dispensed minus documented losses/destruction equals expected closing inventory. (2) Any unexplained shortage must be investigated and reported to Health Canada OCS within 10 days of discovery.",
+      "rule_en": "CS reconciliation: Opening + Purchases minus Dispensed minus Documented Losses/Destruction equals Expected Closing Inventory.",
+      "rule_ar": "معادلة جرد المخدرات: افتتاحي زائد مشتريات ناقص منصرف ناقص فاقد أو إعدام موثق = ختامي متوقع.",
+      "trap_en": "Watch for formulas omitting opening inventory or documented losses/destruction.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-049",
@@ -22508,17 +22523,22 @@
         "E": "Patient consent (to auto-refill and to be contacted by text)"
       },
       "ans": "E",
-      "why_ar": "الموافقة قبل أي استخدام لمعلومات المريض.",
+      "why_ar": "(1) طبقاً لقوانين الخصوصية الكندية (PIPEDA وقوانين المقاطعات)، تفعيل برنامج التجديد التلقائي وإرسال رسائل SMS للمرضى بيتطلب أولاً موافقة المريض الصريحة. (2) لأن الرسائل ممكن تكشف معلومات صحية على تليفون مشترك، فالموافقة ليها الأولوية على تكلفة السيستم أو التدريب.",
       "wrong": {
-        "A": "ثانوي.",
-        "B": "ثانوي؛ الأساس موافقة المريض.",
-        "C": "ثانوي.",
-        "D": "مش أول اعتبار."
+        "A": "Staff training is secondary to securing legal patient privacy consent.\nالتدريب ثانوي مقارنة بموافقة المريض.",
+        "B": "Software cost cannot supersede patient privacy and consent obligations.\nالتكلفة ثانوية؛ الأساس موافقة المريض.",
+        "C": "Insurance billing rules follow after patient enrollment consent.\nقواعد التأمين خطوة لاحقة.",
+        "D": "Interaction checks remain routine clinical care, not the primary prerequisite for texting/auto-refill.\nمش أول اعتبار قانوني لتفعيل الخدمة."
       },
-      "trap_ar": "cost.",
+      "trap_ar": "التكلفة وتدريب الموظفين عوامل ثانوية؛ الأولوية القانونية هي موافقة المريض.",
       "source": "PIPEDA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under PIPEDA and provincial privacy statutes, enrolling patients in automated refill programs and sending SMS text notifications requires obtaining informed PATIENT CONSENT first. (2) Text messages may reveal sensitive information on shared phones, so explicit opt-in permission takes priority over software cost or training.",
+      "rule_en": "Before launching auto-refill or text reminders, obtain explicit informed patient consent FIRST (PIPEDA privacy standard).",
+      "rule_ar": "قبل تفعيل التجديد التلقائي أو رسائل الموبايل، لازم تاخد موافقة المريض الصريحة الأول.",
+      "trap_en": "Operational items like software cost and staff training always rank behind legal privacy consent.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-065",
@@ -22532,17 +22552,22 @@
         "E": "Give a cheaper drug without telling"
       },
       "ans": "A",
-      "why_ar": "تغيير الـ indication للتغطية = fraud.",
+      "why_ar": "(1) دواء Ozempic مكتوب لإنقاص الوزن والتأمين بيغطيه للسكر فقط. إدخاله في السيستم كأنه للسكر — أو الطلب من الدكتور يكتب \"سكر\" — ده احتيال تأميني (fraud) وخرق للصدق. (2) التصرف الصح: فوترة دقيقة وصادقة، اشرح للمريض إنه مش مغطى للحالة دي، وناقش البدائل الشرعية (الدفع الخاص، طلب special authorization، أو بدائل مغطاة).",
       "wrong": {
-        "B": "احتيال تأميني (fraud): تغيير الدلالة أو بيانات الفاتورة جريمة ومخالفة مهنية.",
-        "C": "ممكن يصرف بفلوس المريض.",
-        "D": "احتيال تأميني (fraud): تغيير الدلالة أو بيانات الفاتورة جريمة ومخالفة مهنية.",
-        "E": "تبديل من غير موافقة غير مسموح."
+        "B": "Asking a prescriber to document a false diagnosis solicits insurance fraud.\nطلب كتابة تشخيص غلط من الطبيب احتيال تأميني.",
+        "C": "Refusing to fill ignores legitimate options such as cash payment or alternatives.\nممكن يصرف على حساب المريض أو بدائل مغطاة.",
+        "D": "Billing a weight-loss prescription as diabetes is explicit insurance fraud.\nفوترته كسكر ده احتيال تأميني صريح.",
+        "E": "Substituting a different drug without consent/authority is unprofessional and illegal.\nالتبديل من غير موافقة غير مسموح."
       },
-      "trap_ar": "'help the patient'.",
+      "trap_ar": "التعاطف مع المريض ومحاولة مساعدته في السعر أبداً مش مبرر للاحتيال التأميني!",
       "source": "Insurance fraud; NAPRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Ozempic (semaglutide) is prescribed here for weight loss, while the patient plan covers it only for type 2 diabetes. Submitting it falsely as diabetes—or asking the doctor to write \"diabetes\"—is insurance FRAUD and breaches veracity. (2) Bill accurately, explain transparently that it is not covered for this indication, and discuss legitimate options (cash pay, special authorization, or covered alternatives).",
+      "rule_en": "Never misrepresent or alter an indication to secure insurance coverage—that constitutes insurance fraud.",
+      "rule_ar": "ممنوع تغيير سبب الاستخدام (indication) للحصول على تغطية تأمينية — ده احتيال تأميني (fraud).",
+      "trap_en": "Sympathy (\"helping the patient afford it\") NEVER excuses fraudulent insurance billing.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-067",
@@ -22556,17 +22581,22 @@
         "E": "Ignore it"
       },
       "ans": "B",
-      "why_ar": "conscientious objection مسموحة بس من غير حكم على المريض ومن غير ما تأخر العلاج.",
+      "why_ar": "(1) رغم إن الصيدلي أو الطالب مسموح ليه برأيه الشخصي أو اعتراضه بالضمير بخصوص الموت الرحيم (MAID)، ممنوع تماماً يفرض رأيه أو يعترض على المريض بشكل يحسسه بالذنب. (2) كمشرف، اتكلم مع الطالب على انفراد بخصوصية وعلّمه احترام قرارات المريض وتقديم الخدمة أو التحويل باحترام ومن غير حكم أخلاقي.",
       "wrong": {
-        "A": "مش دورها.",
-        "C": "رد فعل مبالغ؛ الأنسب توجيه وتعليم على انفراد.",
-        "D": "غير مهني.",
-        "E": "لازم تصحيح."
+        "A": "Directing the patient to file a complaint abdicates the supervisor own mentoring role.\nده مش دور المشرف الأساسي هنا.",
+        "C": "Immediately expelling the student is disproportionate before coaching and remediation.\nرد فعل مبالغ فيه قبل التوجيه والتعليم.",
+        "D": "Agreeing with voicing disapproval reinforces unprofessional conduct.\nغير مهني وضد حقوق المريض.",
+        "E": "Ignoring the incident leaves patient dignity and student training unaddressed.\nلازم توجيه وتصحيح السلوك."
       },
-      "trap_ar": "ignore.",
+      "trap_ar": "ابعد عن العقاب المتطرف (طرد الطالب فوراً) أو التجاهل؛ التوجيه الخاص المهني هو الحل الصح.",
       "source": "NAPRA; Criminal Code MAID",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) While learners and pharmacists may hold personal conscientious views regarding Medical Assistance in Dying (MAID), imposing personal disapproval onto a patient violates patient dignity and NAPRA professionalism. (2) As preceptor/supervisor, speak with the student PRIVATELY to teach respectful boundaries, emphasize respecting patient choices, and reinforce obligations to provide or refer care without judgment.",
+      "rule_en": "Preceptor response to student unprofessional disapproval (for example, MAID): private coaching reinforcing non-judgmental respect and timely referral.",
+      "rule_ar": "رد المشرف على تعبير الطالب عن رفضه الشخصي قدام مريض: توجيه وتعليم على انفراد للتأكيد على احترام القرار وعدم الحكم الأخلاقي.",
+      "trap_en": "Avoid extreme punitive steps (\"remove student from program\") or ignoring the breach; private coaching balances education and standards.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-072",
@@ -22580,17 +22610,22 @@
         "E": "Billing only"
       },
       "ans": "A",
-      "why_ar": "MAR = سجل الإعطاء.",
+      "why_ar": "(1) سجل إعطاء الدواء (MAR) هو السجل الدقيق لكل جرعة اتعطت أو اتأجلت أو رفضها المريض. (2) هدفه الأساسي سلامة المريض: منع نسيان الجرعات أو تكرارها، ومساعدة الفريق الطبي يتابع فعالية العلاج.",
       "wrong": {
-        "B": "مش الهدف.",
-        "C": "ده سجل منفصل للـ narcotics.",
-        "D": "مش الهدف.",
-        "E": "الهدف سلامة المريض."
+        "B": "Insurance reimbursement is not the purpose of a clinical MAR.\nالتأمين مش هدف الـ MAR.",
+        "C": "Narcotic vault security and logs are maintained separately from the MAR.\nسجل المخدرات منفصل.",
+        "D": "Inventory replenishment relies on stock logs rather than patient MARs.\nالجرد مش هدف الـ MAR.",
+        "E": "Clinical patient safety—not billing alone—drives MAR documentation.\nالهدف سلامة المريض مش الفوترة."
       },
-      "trap_ar": "billing.",
+      "trap_ar": "الفوترة وجرد المخدرات سجلات منفصلة؛ الـ MAR هدفه الأساسي سلامة المريض.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The Medication Administration Record (MAR) provides an accurate, real-time log of every dose actually given, held, or refused by the patient. (2) Its core safety purpose is preventing missed or duplicate doses and enabling clinicians to evaluate therapeutic response and adverse effects.",
+      "rule_en": "Purpose of the MAR: accurate dose-administration tracking to prevent omissions/duplicates and monitor response.",
+      "rule_ar": "هدف سجل MAR: توثيق كل جرعة بدقة لمنع النسيان أو التكرار ومتابعة استجابة المريض.",
+      "trap_en": "Billing and narcotic storage logs are separate administrative/legal records—the MAR exists for bedside medication safety.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-089",
@@ -22604,17 +22639,22 @@
         "E": "Forcing function: system accepts weight only in kilograms"
       },
       "ans": "E",
-      "why_ar": "forcing function أقوى.",
+      "why_ar": "(1) إدخال وزن الطفل 40 رطل (lb) على إنه 40 كجم بيسبب جرعة أعلى بأكتر من الضعف (2.2 مرة). (2) أقوى حماية في هرم ISMP هي الحاجز النظامي (forcing function): ضبط السيستم بحيث يقبل الوزن بالكيلوجرام فقط (metric only).",
       "wrong": {
-        "A": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation).",
-        "B": "لوم الأفراد مش حل؛ لازم حل نظامي يمنع تكرار الخطأ.",
-        "C": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation).",
-        "D": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation)."
+        "A": "Retraining depends on human memory and ranks low in ISMP effectiveness.\nالتدريب إجراء ضعيف في هرم ISMP.",
+        "B": "Blaming staff ignores a vulnerable software entry field.\nلوم الأفراد مش حل؛ لازم إصلاح النظام.",
+        "C": "Mental double-checking is error-prone under busy dispensing pressure.\nالفحص بالذاكرة ضعيف.",
+        "D": "Adding a sticker is a weak reminder compared with a software forcing function.\nالملصق أضعف بكتير من forcing function."
       },
-      "trap_ar": "training.",
+      "trap_ar": "التدريب والملصق والذاكرة كلهم أضعف بكتير من الـ forcing function.",
       "source": "ISMP hierarchy",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Entering a child weight of 40 lb as 40 kg causes a 2.2-fold amoxicillin overdose—a classic unit-mix-up error. (2) The strongest ISMP hierarchy intervention is a FORCING FUNCTION: configuring dispensing/EHR software to accept and display weight exclusively in kilograms (metric only).",
+      "rule_en": "Prevent lb-versus-kg dosing errors with a software forcing function restricting weight entry strictly to kilograms.",
+      "rule_ar": "امنع لخبطة الرطل والكيلو بـ forcing function يخلي السيستم يقبل الوزن بالكيلوجرام فقط.",
+      "trap_en": "Training, stickers, and memory double-checks all sit far below a metric-only forcing function in ISMP effectiveness.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-090",
@@ -22628,17 +22668,22 @@
         "E": "Co-pay"
       },
       "ans": "C",
-      "why_ar": "تغيير الدوا نفسه.",
+      "why_ar": "(1) الاستبدال العلاجي (therapeutic interchange) بيبدّل الدواء المكتوب بدواء تاني مختلف كيميائياً من نفس المجموعة (مثلاً PPI مكان PPI مختلف)، عشان كده هو أكتر سياسة بتقيّد استقلالية الطبيب في الوصف. (2) أما الاستبدال الجنيس (generic substitution) فبيستخدم نفس المادة الفعالة بالظبط.",
       "wrong": {
-        "A": "نفس المادة الفعالة.",
-        "B": "مش prescribing.",
-        "D": "تأثير أقل.",
-        "E": "تأثير أقل."
+        "A": "Generic substitution preserves the exact same active ingredient and dose.\nالـ generic نفس المادة الفعالة.",
+        "B": "A dispensing fee cap affects pharmacy revenue rather than prescriber drug choice.\nملوش علاقة باختيار الدواء.",
+        "D": "A 100-day quantity limit affects supply length, not which molecule is prescribed.\nتأثيره أقل لأنه يخص المدة مش نوع الدواء.",
+        "E": "Co-pay shifts patient out-of-pocket cost without replacing the prescribed molecule.\nتأثيره أقل من تغيير الدواء نفسه."
       },
-      "trap_ar": "generic.",
+      "trap_ar": "متخلطش بين الـ generic (نفس الدواء) والـ therapeutic interchange (دواء مختلف).",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Therapeutic interchange replaces a prescribed drug with a chemically DIFFERENT drug in the same therapeutic class (for example, switching one statin or PPI to another)—directly restricting the prescriber original drug choice and autonomy. (2) By contrast, generic substitution provides the exact SAME active ingredient.",
+      "rule_en": "Therapeutic interchange switches to a DIFFERENT active ingredient (most limits prescribing autonomy); generic substitution uses the SAME active ingredient.",
+      "rule_ar": "الـ therapeutic interchange بيبدل الدواء بمادة فعالة مختلفة (الأكثر تقييداً لحرية الطبيب)؛ الـ generic نفس المادة الفعالة.",
+      "trap_en": "Do not confuse generic substitution (bioequivalent same drug) with therapeutic interchange (different drug molecule).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-114",
@@ -22652,17 +22697,22 @@
         "E": "Inventory"
       },
       "ans": "B",
-      "why_ar": "أخطاء الأدوية بتحصل عند الانتقال (دخول/خروج مستشفى)؛ med rec = Required Organizational Practice.",
+      "why_ar": "(1) تسوية الأدوية (medication reconciliation) هي ممارسة تنظيمية إلزامية (Accreditation Canada ROP) بتقارن التاريخ الدوائي الدقيق (BPMH) بالأوامر الجديدة عند كل انتقال (دخول، نقل بين أقسام، خروج). (2) هدفها الأساسي اكتشاف وإصلاح الاختلافات (حذف، تكرار، جرعة غلط) لمنع الأخطاء الدوائية.",
       "wrong": {
-        "A": "الهدف سلامة المريض.",
-        "C": "الهدف سلامة المريض.",
-        "D": "الهدف سلامة المريض.",
-        "E": "الهدف سلامة المريض."
+        "A": "Insurance processing is unrelated to clinical medication reconciliation.\nالهدف سلامة المريض مش التأمين.",
+        "C": "Billing is not the purpose of medication reconciliation.\nالهدف سلامة المريض مش الفوترة.",
+        "D": "Marketing plays no role in transitions-of-care safety.\nالهدف سلامة المريض مش التسويق.",
+        "E": "Inventory tracking does not drive patient medication reconciliation.\nالهدف سلامة المريض مش الجرد."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الهدف دايماً سلامة المريض ومنع الأخطاء مش التأمين أو الفوترة أو الجرد.",
       "source": "Accreditation Canada ROP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Medication reconciliation (a Required Organizational Practice under Accreditation Canada) compares a Best Possible Medication History (BPMH) with new orders at every transition of care (admission, transfer, discharge). (2) Its core goal is detecting and resolving discrepancies (omissions, duplications, wrong doses) to reduce medication errors and patient harm.",
+      "rule_en": "Medication reconciliation reduces discrepancies and medication errors during transitions of care (admission, transfer, discharge).",
+      "rule_ar": "تسوية الأدوية (med rec) هدفها تقليل الاختلافات والأخطاء الدوائية عند انتقال المريض (دخول، نقل، خروج).",
+      "trap_en": "Med rec is a patient-safety clinical process—never an insurance, billing, marketing, or inventory task.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-115",
@@ -22676,17 +22726,22 @@
         "E": "Bigger labels"
       },
       "ans": "A",
-      "why_ar": "لو الـ discharge med rec ما وصلتش للمريض والصيدلية، المريض هيكمل البيت.",
+      "why_ar": "(1) لما دواء زي clomipramine يتوقف جوه المستشفى، المريض بيرجع البيت ويكمل ياخد علبته القديمة لو محدش بلّغه بوضوح. (2) الحل النظامي هو تسوية الأدوية عند الخروج (discharge med rec) وإبلاغ التغييرات بوضوح للمريض ولصيدلية المجتمع.",
       "wrong": {
-        "B": "خطر؛ لازم reconciliation مش وقف كل حاجة.",
-        "C": "لازم reconciliation.",
-        "D": "مالوش علاقة بالخطأ.",
-        "E": "مش بيحل التواصل."
+        "B": "Blanket stopping of all home drugs risks severe withdrawal and uncontrolled chronic disease.\nإيقاف كل الأدوية خطر؛ المطلوب reconciliation.",
+        "C": "Doing nothing leaves transitions-of-care harm unresolved.\nلازم reconciliation لمنع الخطأ.",
+        "D": "Inventory counts do not prevent outpatient continuation of discontinued drugs.\nالجرد ملوش علاقة بالمشكلة.",
+        "E": "Bigger labels do not notify patients or community pharmacies about hospital discontinuations.\nالملصقات الأكبر مش بتحل فجوة التواصل."
       },
-      "trap_ar": "none.",
+      "trap_ar": "إيقاف كل أدوية البيت فجأة خطر جداً؛ الصح مقارنة وتحديد كل دواء بوضوح.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a medication like clomipramine is discontinued during hospitalization, patients frequently continue taking leftover home bottles unless changes are clearly communicated. (2) Structured discharge medication reconciliation—clearly shared with both the patient and the community pharmacy—prevents dangerous unintentional duplication or continued discontinued therapy.",
+      "rule_en": "Prevent home resumption of discontinued hospital drugs via discharge medication reconciliation sent to BOTH the patient and community pharmacy.",
+      "rule_ar": "لمنع استمرار دواء اتوقف في المستشفى: اعمل discharge med rec وبلّغ التغييرات للمريض وصيدلية المجتمع معاً.",
+      "trap_en": "Stopping all home medications blindly risks dangerous abrupt withdrawal or untreated chronic disease.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-117",
@@ -22754,17 +22809,22 @@
         "E": "Contact prescriber to switch to a covered alternative or discuss cash/special authorization; never misrepresent claims"
       },
       "ans": "E",
-      "why_ar": "تغيير التغطية = تواصل مع الواصف؛ أي تلاعب في الـ claim = fraud.",
+      "why_ar": "(1) لما التأمين يوقف تغطية bupropion، ممنوع تماماً أي تلاعب في الفاتورة (تغيير رقم DIN أو اسم المريض) لأن ده احتيال تأميني وجريمة. (2) اتواصل مع الطبيب لبحث بديل مغطى، أو طلب special authorization، أو الدفع الخاص للحفاظ على استمرار العلاج.",
       "wrong": {
-        "A": "احتيال تأميني (fraud): تغيير الدلالة أو بيانات الفاتورة جريمة ومخالفة مهنية.",
-        "B": "احتيال تأميني (fraud): تغيير الدلالة أو بيانات الفاتورة جريمة ومخالفة مهنية.",
-        "C": "التوقف = انتكاس؛ الحل بديل مغطى أو دفع.",
-        "D": "مش حل مستدام."
+        "A": "Billing a different DIN misrepresents the dispensed drug and constitutes insurance fraud.\nالفوترة بـ DIN غلط احتيال تأميني.",
+        "B": "Changing the patient name on a claim is explicit fraud.\nتغيير اسم المريض احتيال تأميني صريح.",
+        "C": "Abruptly stopping bupropion risks depression relapse or withdrawal.\nالإيقاف المفاجئ بيعرض المريض للانتكاس.",
+        "D": "Samples are temporary and unsustainable for chronic maintenance therapy.\nالعينات مش حل مستدام لعلاج مزمن."
       },
-      "trap_ar": "none.",
+      "trap_ar": "التلاعب بـ DIN أو ملف مريض تاني احتيال تأميني تحت أي ظرف.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When an insurer stops covering bupropion, NEVER misrepresent claims (different DIN, different name)—that is illegal insurance fraud. (2) Contact the prescriber to discuss a covered alternative, special authorization, or cash payment to maintain continuous therapy safely.",
+      "rule_en": "Formulary loss of coverage: contact prescriber for covered alternative, special authorization, or cash pay—never falsify claims.",
+      "rule_ar": "عند وقف تغطية دواء: كلّم الطبيب لبديل مغطى أو special authorization أو دفع خاص — وممنوع أي تلاعب بالـ claim.",
+      "trap_en": "Billing another DIN or patient profile is fraud even if the clinical intent feels kind.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-149",
@@ -22778,17 +22838,22 @@
         "E": "No training needed"
       },
       "ans": "A",
-      "why_ar": "NAPRA sterile: إشراف صيدلي مع تدريب وتقييم أولي ودوري لكل الطاقم.",
+      "why_ar": "(1) حسب معايير NAPRA للتحضير المعقم، الصيدلي لازم يشرف على العمل، وكل العاملين (صيادلة وفنيين) لازم يتدربوا ويتقيّموا في البداية وبشكل دوري (لبس معقم، aseptic technique، واختبارات كفاءة دورية). (2) مفيش حاجة اسمها تدريب مرة واحدة وخلاص أو تحضير من غير إشراف.",
       "wrong": {
-        "B": "تحت إشراف صيدلي.",
-        "C": "التحضير المعقم مسؤولية الصيدلية (صيادلة وفنيين مدربين).",
-        "D": "لازم تدريب وتقييم.",
-        "E": "لازم تدريب."
+        "B": "Technicians may compound sterile preparations only under pharmacist oversight.\nلازم تحت إشراف صيدلي.",
+        "C": "Physicians do not staff pharmacy sterile compounding cleanrooms.\nالتحضير المعقم مسؤولية الصيدلية.",
+        "D": "Untrained staff cannot enter cleanrooms or compound sterile products.\nممنوع حد يحضر من غير تدريب وتقييم.",
+        "E": "Formal training and periodic competency assessment are mandatory under NAPRA.\nالتدريب والتقييم إلزاميين."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الفني المرخص والمدرب يقدر يحضّر معقم عادي، لكن دايماً تحت إشراف الصيدلي وبمتابعة دورية.",
       "source": "NAPRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under NAPRA Model Standards for Sterile Compounding, a pharmacist must supervise sterile compounding, and ALL compounding personnel (pharmacists and technicians) must receive initial and periodic competency training and assessment (aseptic technique, garbing, media-fill/gloved fingertip testing). (2) Competence must be verified continuously, not assumed indefinitely.",
+      "rule_en": "NAPRA sterile staffing: pharmacist supervision PLUS initial and ongoing periodic training/assessment of all compounding staff.",
+      "rule_ar": "معايير NAPRA لطاقم التحضير المعقم: إشراف صيدلي زائد تدريب وتقييم أولي ودوري لكل العاملين.",
+      "trap_en": "Trained regulated technicians CAN compound sterile products—but always under pharmacist supervision with documented periodic reassessment.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-162",
@@ -22802,17 +22867,22 @@
         "E": "Tall-man lettering in the pharmacy system and labels plus independent double-check (scan barcode)"
       },
       "ans": "E",
-      "why_ar": "ISMP Canada: tall-man lettering + barcode scanning = system fixes.",
+      "why_ar": "(1) الخلط بين lamotrigine (مضاد صرع) وlamivudine (علاج HIV) مثال شهير لتشابه الأسماء. (2) أقوى حماية نظامية من ISMP Canada هي دمج Tall Man lettering (lamoTRIgine وlamiVUDine) في السيستم والملصقات مع مسح الباركود وفحص مزدوج مستقل.",
       "wrong": {
-        "A": "الخطأ وصل للمريض = لازم تغيير في النظام.",
-        "B": "مش system fix مضمون.",
-        "C": "لوم الأفراد مش حل؛ لازم حل نظامي يمنع تكرار الخطأ.",
-        "D": "كثرة التنبيهات بتعمل alert fatigue ومش بتحل look-alike."
+        "A": "An error reaching a patient mandates proactive system improvement.\nطالما الخطأ وصل للمريض لازم تطوير النظام.",
+        "B": "Adding headcount alone does not eliminate look-alike drug-name errors.\nزيادة العدد لوحدها مش حل نظامي مضمون.",
+        "C": "Blaming individuals undermines reporting and fails to fix selection design.\nلوم الأفراد مش بيمنع التكرار.",
+        "D": "Flagging every bag creates severe alert fatigue without solving LASA similarity.\nتعليم كل كيس بيعمل alert fatigue."
       },
-      "trap_ar": "\"hire more staff\".",
+      "trap_ar": "\"تعيين موظفين أكتر\" أو \"علّم كل الأكياس\" (بيعمل alert fatigue) مش حلول نظامية مضمونة.",
       "source": "ISMP Canada · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Mixing up lamotrigine (anticonvulsant/mood stabilizer) with lamivudine (HIV antiretroviral) is a classic look-alike error. (2) ISMP Canada system-level prevention layers Tall Man lettering (lamoTRIgine / lamiVUDine) inside software and shelf labels WITH barcode scanning and independent double-checks.",
+      "rule_en": "Prevent look-alike data-entry/selection errors using Tall Man lettering PLUS barcode scanning and independent double-check.",
+      "rule_ar": "امنع أخطاء تشابه الأسماء باستخدام Tall Man lettering مع الباركود والفحص المزدوج المستقل.",
+      "trap_en": "\"Hire more staff\" or \"flag every bag\" (causes alert fatigue) do not reliably fix look-alike selection errors.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-177",
@@ -22826,17 +22896,22 @@
         "E": "Reporting a medication incident"
       },
       "ans": "C",
-      "why_ar": "الفني (regulated) يعمل technical tasks؛ الـ counselling والـ clinical judgment للصيدلي.",
+      "why_ar": "(1) في المقاطعات الكندية التي تنظم فنيي الصيدلة (حسب كفاءات NAPRA)، الفني المسجل يقدر يعمل مهام تقنية كتير: جمع BPMH، الفحص التقني النهائي للمنتج، التركيب، والإبلاغ عن حوادث الأدوية. (2) لكن الاستشارة الدوائية والتقييم الإكلينيكي — ومنها ترشيح أدوية OTC للمريض — دي اختصاص حصري للصيدلي وممنوع تفويضها للفني.",
       "wrong": {
-        "A": "الفني يقدر في معظم المقاطعات.",
-        "B": "الفني المسجل يقدر.",
-        "D": "الفني المرخص يقدر.",
-        "E": "الفني يقدر يبلّغ."
+        "A": "Trained regulated technicians can gather Best Possible Medication Histories (BPMH) in most provinces.\nالفني المسجل يقدر يجمع الـ BPMH في أغلب المقاطعات.",
+        "B": "Technical accuracy checks of filled prescriptions are within regulated technician scope.\nالفحص التقني للمنتج ضمن صلاحيات الفني المسجل.",
+        "D": "Trained regulated technicians may perform compounding under pharmacist supervision.\nالفني المرخص يقدر يركّب أدوية.",
+        "E": "All pharmacy team members, including technicians, may report medication incidents.\nالفني يقدر يبلّغ عن أخطاء الأدوية."
       },
-      "trap_ar": "BPMH.",
+      "trap_ar": "أكتر فخ بيوقع فيه الطلبة هو اختيار BPMH أو الفحص التقني! الفني المسجل يقدر يعملهم — الممنوع عليه هو الاستشارة واختيار OTC!",
       "source": "NAPRA technician competencies · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In Canadian regulated-technician provinces (NAPRA competencies), pharmacy technicians perform technical functions such as gathering a BPMH, performing the final technical product check, compounding, and reporting medication incidents. (2) Clinical judgment and patient counselling—including advising on OTC medication selection—are EXCLUSIVELY pharmacist responsibilities and cannot be delegated.",
+      "rule_en": "Pharmacist-only (non-delegable): therapeutic assessment, clinical decisions, and patient counselling (including OTC recommendations).",
+      "rule_ar": "اختصاص حصري للصيدلي (لا يُفوّض): التقييم الإكلينيكي والاستشارة الدوائية (بما فيها نصيحة أدوية OTC).",
+      "trap_en": "Many students underestimate regulated technicians and pick BPMH or technical check; remember technicians CAN perform those—only counselling/clinical judgment is pharmacist-only!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-200",
@@ -22850,17 +22925,22 @@
         "E": "Call the pharmacy manager"
       },
       "ans": "B",
-      "why_ar": "أولوية التعامل مع الـ dispensing error: سلامة المريض اللي اتأذى الأول (إيه اللي خده وتقييم الضرر، تواصل مع الطبيب/السموم)، بعدها المريض التاني، التوثيق والإبلاغ.",
+      "why_ar": "(1) لما مريض غاضب يكتشف إنه أخد دواء باسم مريض تاني بالفعل، أولوية رقم واحد هي سلامته حالاً: اعرف بالظبط أخد إيه وكام جرعة وقيّم هل فيه أي ضرر أو خطر (واتصل بالطبيب أو مركز السموم لو لازم). (2) بعد ما تطمّن عليه، كلّم المريض التاني بخصوص خرق الخصوصية، وبلّغ المدير، واعمل تقرير الحادثة.",
       "wrong": {
-        "A": "غلط: التوثيق ضروري بس مش أول خطوة.",
-        "C": "غلط: الفلوس مش أولوية؛ السلامة الأول.",
-        "D": "غلط: مهم بعدها، بس المريض اللي قدامك خد الدواء فعلاً وهو الأولوية.",
-        "E": "غلط: إبلاغ المدير بيتأجل بعد سلامة المريض."
+        "A": "Incident reports are important documentation yet come after clinical harm assessment.\nالتوثيق مهم لكن مش أول خطوة قبل سلامة المريض.",
+        "C": "Offering a refund ignores urgent medical safety evaluation.\nالفلوس مش أولوية؛ السلامة الأول.",
+        "D": "Notifying the other patient about the privacy breach follows checking the patient who actually ingested wrong pills.\nالمريض التاني خطوة مهمة بعدها؛ اللي قدامك بلع الدواء فعلاً.",
+        "E": "Calling the manager waits until immediate patient risk is addressed.\nإبلاغ المدير بعد تأمين المريض."
       },
-      "trap_ar": "البدء بالإجراءات الإدارية قبل سلامة المريض.",
+      "trap_ar": "اوعى تختار التقرير أو إرجاع الفلوس أو مكالمة المدير قبل ما تتأكد المريض بلع إيه وتطمّن على سلامته!",
       "source": "NAPRA standards; ISMP Canada incident management · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When an angry patient realizes he already took medication labelled for another patient, immediate harm assessment is priority number one: determine EXACTLY which drug and how many doses he swallowed, and assess for toxicity or urgent care needs (contacting physician/poison control if indicated). (2) Only afterward do you notify the other patient (privacy breach), inform management, and file the incident report.",
+      "rule_en": "Patient swallowed another patient drug: FIRST determine exact drug/amount taken and assess harm; THEN notify other patient, manager, and report.",
+      "rule_ar": "لو المريض بلع دواء شخص تاني: أولاً اعرف إيه وكمية قد إيه وقيّم الضرر؛ وبعدين بلّغ المريض التاني والمدير واعمل التقرير.",
+      "trap_en": "Do not jump to refunds, manager calls, or incident reports before checking what the patient actually ingested!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-202",
@@ -22901,17 +22981,22 @@
         "E": "When the patient is under the age of majority"
       },
       "ans": "D",
-      "why_ar": "السرية بتتكسر بدون موافقة بس لما فيه خطر جسيم وشيك على المريض أو غيره، أو بأمر قانوني (court order/warrant). غير كده لازم موافقة.",
+      "why_ar": "(1) طبقاً لقوانين الخصوصية الكندية (PIPEDA وNAPRA)، يجوز كشف بيانات المريض بدون موافقته فقط لو فيه خطر جسيم ووشيك على المريض أو غيره (زي نية انتحار)، أو بأمر قانوني. (2) أما طلبات أصحاب العمل أو التأمين أو ضعف الإدراك البسيط أو الإصابة بـ HIV لوحدها فمش مبررات أبداً.",
       "wrong": {
-        "A": "غلط: أي طرف تالت (شغل أو تأمين) محتاج موافقة المريض المكتوبة، مش من حقه ياخد المعلومة.",
-        "B": "غلط: ضعف الإدراك البسيط مش مبرر؛ بنقيّم الـ capacity أو نتعامل مع الـ substitute decision-maker.",
-        "C": "غلط: إن المريض HIV موجب مش سبب في حد ذاته لكشف معلوماته؛ ده بالعكس معلومة حساسة جداً.",
-        "E": "غلط: القاصر اللي عنده نضج كافي (mature minor) ليه حق السرية زي الكبير."
+        "A": "Employers and insurers require explicit patient consent before receiving health records.\nأي طرف تالت محتاج موافقة المريض المكتوبة.",
+        "B": "Mild cognitive impairment does not abolish privacy; assess capacity for the specific decision.\nضعف الإدراك البسيط مش مبرر لكشف السرية.",
+        "C": "HIV status alone is highly sensitive and does not authorize unauthorized disclosure.\nالإصابة بـ HIV معلومة شديدة السرية ومش مبرر للإفشاء.",
+        "E": "Mature minors retain confidentiality rights despite being under the age of majority.\nالقاصر الناضج ليه حق السرية الكامل."
       },
-      "trap_ar": "افتكار إن أي طلب رسمي أو إن المريض قاصر يبرر كشف المعلومات.",
+      "trap_ar": "متفترضش إن كل اللي تحت 18 سنة ملهومش سرية؛ القاصر الناضج (mature minor) محمي بالسرية!",
       "source": "NAPRA Model Standards of Practice; PIPEDA · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under NAPRA standards and Canadian privacy laws (PIPEDA / provincial acts), disclosure WITHOUT patient consent is permitted when there is significant, imminent risk of serious harm to the patient or others (such as active suicidal intent), or when legally mandated (court order, warrant, child protection, notifiable disease). (2) Third parties, mild cognitive impairment, HIV status alone, or being a mature minor NEVER justify unauthorized disclosure.",
+      "rule_en": "Break confidentiality without consent ONLY for imminent serious risk of harm or legal mandate (court order/warrant/mandatory reporting).",
+      "rule_ar": "تُكسر السرية بدون موافقة فقط في حالة خطر جسيم ووشيك على الحياة أو إلزام قانوني (أمر محكمة/warrant/إبلاغ إلزامي).",
+      "trap_en": "Do not assume \"under age of majority\" strips confidentiality—mature minors hold privacy rights in Canada!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-246",
@@ -22925,17 +23010,22 @@
         "E": "Tell her he got it from sexual contact"
       },
       "ans": "A",
-      "why_ar": "معلومات المريض سرية حتى عن الزوجة. نوجهها تتكلم مع جوزها، ونشجعها تعمل تحليل مع دكتورها. نشجع المريض يبلغ شريكه (partner notification من خلال الصحة العامة).",
+      "why_ar": "(1) حتى الزوجة ممنوع تاخد أي معلومة عن سبب أو طريقة عدوى HIV لزوجها من غير موافقته الصريحة. (2) رد بلطف ومهنية: حافظ على السرية، انصحها تتكلم مع جوزها مباشرة وتتابع مع طبيبها بخصوص الفحص لنفسها (وشجّع المريض لوحده على إبلاغ الشريك عبر الصحة العامة).",
       "wrong": {
-        "B": "غلط: الدكتور كمان مش هيقدر يكلمها عن حالة جوزها من غير موافقته.",
-        "C": "غلط: عرض الملف خرق واضح للخصوصية.",
-        "D": "غلط: الرد ده جاف؛ لازم نحترمها ونوجهها بشكل مهني.",
-        "E": "غلط: ده إفشاء لمعلومات صحية سرية."
+        "B": "His physician also cannot disclose confidential health details to the wife without his consent.\nحتى طبيبه مش مسموح ليه يفشي بياناته من غير موافقته.",
+        "C": "Showing the medication profile directly breaches privacy legislation.\nعرض الملف خرق صريح للخصوصية.",
+        "D": "Saying \"not your business\" is harsh and unprofessional; respond empathetically.\nرد جاف وغير مهني.",
+        "E": "Revealing sexual transmission discloses protected confidential health information.\nده إفشاء لمعلومات صحية سرية."
       },
-      "trap_ar": "الشعور إن الزوجة \"من حقها\" تعرف؛ ده بيتم بموافقة المريض أو الصحة العامة.",
+      "trap_ar": "ابعد عن كشف السر أو الرد الجاف؛ الصح هو التعاطف المحايد والتوجيه المهني.",
       "source": "NAPRA Code of Ethics; privacy legislation · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Even a spouse cannot receive confidential HIV diagnosis or transmission details without the patient explicit consent. (2) Respond empathetically and professionally: preserve confidentiality, advise her to speak directly with her husband, and encourage her to see her own physician regarding testing (while separately encouraging the patient to discuss public-health partner notification).",
+      "rule_en": "HIV spouse inquiry: maintain strict confidentiality, direct her to speak with her husband and her own physician for testing—never reveal transmission details.",
+      "rule_ar": "سؤال الزوجة عن عدوى HIV: حافظ على السرية التامة، وجّهها تكلم جوزها ودكتورها للفحص — وممنوع إفشاء أي تفاصيل.",
+      "trap_en": "Avoid both breaching privacy (\"sexual contact\") AND rude dismissal (\"not your business\"). Supportive neutrality is the gold standard.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-279",
@@ -22949,17 +23039,22 @@
         "E": "New phase 3 efficacy trials"
       },
       "ans": "B",
-      "why_ar": "الـ generic بيتقدم كـ Abbreviated New Drug Submission (ANDS) ويثبت bioequivalence: الـ AUC والـ Cmax في حدود 80–125% (90% CI) مع المرجع الكندي. مش محتاج يعيد تجارب الفعالية.",
+      "why_ar": "(1) في كندا، الدواء الجنيس (generic) بيتقدم عن طريق ملف مختصر (ANDS) وبيتوافق عليه بناءً على دراسات التكافؤ الحيوي (bioequivalence) مقارنة بالدواء المرجعي الكندي (فترة ثقة 90 بالمئة ضمن 80 إلى 125 بالمئة). (2) مش محتاج يعيد تجارب المرحلة الثالثة لأن الفعالية اتثبتت بالفعل في الدواء الأصلي.",
       "wrong": {
-        "A": "بيانات ما بعد التسويق بتيجي بعد الموافقة.",
-        "C": "استبيانات الأطباء مش أساس للموافقة.",
-        "D": "بيانات السمية الحيوانية جزء من الأدوية الجديدة.",
-        "E": "تجارب المرحلة الثالثة للأدوية الجديدة، مش الـ generics."
+        "A": "Post-marketing surveillance occurs after approval, not as the approval basis.\nدي بعد التسويق مش أساس الموافقة.",
+        "C": "Physician surveys do not establish regulatory approval.\nاستبيانات الأطباء مش أساس علمي.",
+        "D": "Preclinical animal toxicity testing characterizes new chemical entities, not standard generics.\nبيانات السمية الحيوانية للأدوية الجديدة.",
+        "E": "New Phase 3 efficacy trials are required for innovator drugs (NDS), not generics (ANDS).\nالمرحلة التالتة للأدوية الجديدة مش الجنيس."
       },
-      "trap_ar": "generic = bioequivalence (ANDS).",
+      "trap_ar": "الأدوية الجديدة بتحتاج تجارب مرحلة ثالثة (NDS)؛ الجنيس بيحتاج bioequivalence فقط (ANDS).",
       "source": "Health Canada generics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In Canada, generic drugs are submitted via an Abbreviated New Drug Submission (ANDS) and approved based on comparative bioavailability (bioequivalence) studies against the Canadian reference product (90% CI for AUC/Cmax criteria within 80 to 125%). (2) Full new phase 3 efficacy trials are unnecessary because safety and efficacy were already proven by the innovator drug.",
+      "rule_en": "Generic approval in Canada: Abbreviated New Drug Submission (ANDS) proving bioequivalence (90% CI within 80 to 125%).",
+      "rule_ar": "ترخيص الدواء الجنيس في كندا: ملف ANDS يثبت التكافؤ الحيوي (bioequivalence: 80 إلى 125 بالمئة).",
+      "trap_en": "Brand innovator drugs require Phase 3 efficacy trials (NDS); generics require bioequivalence (ANDS).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-300",
@@ -22973,17 +23068,22 @@
         "E": "Only purchases are recorded"
       },
       "ans": "D",
-      "why_ar": "الـ perpetual inventory سجل مستمر: الوارد (شراء/مرتجعات) بيتضاف، والمنصرف بيتطرح، والرصيد لازم يطابق العد الفعلي (نعمل reconciliation دوري، وأي فرق → تحقيق/بلاغ فقد).",
+      "why_ar": "(1) الجرد المستمر (perpetual inventory) للمخدرات هو سجل يومي شغّال على طول: كل كمية داخلة (شراء أو مرتجع من القسم) بتتضاف فوراً، وكل كمية منصرفة بتتطرح فوراً. (2) ورغم كده العد الفعلي الدوري (physical count) لسه ضروري جداً لمطابقة الرصيد الفعلي بالسجل.",
       "wrong": {
-        "A": "العد السنوي ده physical count مش perpetual inventory.",
-        "B": "لازم عد فعلي دوري للمطابقة مع السجل.",
-        "C": "المرتجعات من الأقسام لازم تتضاف للرصيد.",
-        "E": "لازم كل الحركات تتسجل مش الشراء بس."
+        "A": "An annual count is a periodic physical inventory, not a perpetual running record.\nالعد السنوي ده periodic count مش perpetual.",
+        "B": "Physical counts remain mandatory periodically to reconcile against the ledger.\nلازم عد فعلي دوري للمطابقة.",
+        "C": "Ward returns MUST be recorded back into the inventory ledger.\nمرتجعات الأقسام لازم تتسجل.",
+        "E": "Recording purchases alone omits dispensed quantities and returns.\nلازم تسجيل كل الحركات مش الشراء فقط."
       },
-      "trap_ar": "الخلط بين perpetual وperiodic inventory.",
+      "trap_ar": "ممنوع تفتكر الجرد المستمر بيغني عن العد الفعلي؛ العد الفعلي هو اللي بيكشف أي عجز أو سرقة!",
       "source": "Narcotic control (federal regs) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A perpetual narcotic inventory is a continuous running ledger: every incoming quantity (purchases and ward returns) is added immediately, and every dispensed/wasted quantity is subtracted immediately. (2) Periodic physical counts are still REQUIRED to reconcile actual stock against the perpetual ledger balance.",
+      "rule_en": "Perpetual inventory equals running ledger (add receipts/returns, subtract dispenses), PLUS periodic physical reconciliation.",
+      "rule_ar": "الجرد المستمر (perpetual): سجل جاري (إضافة الوارد والمرتجع وطرح المنصرف)، مع عد فعلي دوري للمطابقة.",
+      "trap_en": "Never choose \"replaces the need for physical counts\"—discrepancies/theft can only be caught by reconciling against actual physical pills!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-308",
@@ -22997,17 +23097,22 @@
         "E": "25%"
       },
       "ans": "A",
-      "why_ar": "Gross profit = sales − COGS = 50,000. Margin = 50,000 ÷ 250,000 = 20%. (القسمة على المبيعات مش على التكلفة.)",
+      "why_ar": "(1) مجمل الربح = المبيعات ناقص تكلفة البضاعة = 250,000 ناقص 200,000 = 50,000 دولار. (2) هامش مجمل الربح (gross profit margin) = الربح مقسوم على المبيعات (مش التكلفة!): 50,000 على 250,000 = 20 بالمئة!",
       "wrong": {
-        "B": "80% = نسبة COGS من المبيعات، مش الربح.",
-        "C": "12.5% رقم مش ناتج عن أي معادلة صحيحة هنا.",
-        "D": "50% بعيد جدًا؛ الربح خُمس المبيعات بس.",
-        "E": "25% = 50,000 ÷ 200,000 (ده markup على التكلفة، مش margin)."
+        "B": "80% is the COGS-to-sales percentage, not gross margin.\n80 بالمئة دي نسبة التكلفة مش الربح.",
+        "C": "12.5% does not follow from the gross profit formula.\n12.5 حسبة غلط.",
+        "D": "50% grossly overstates the profit share (50,000 is one-fifth of 250,000).\n50 بالمئة غلط؛ الربح خُمس المبيعات بس.",
+        "E": "25% is markup on cost (50,000 / 200,000), NOT gross margin on sales!\n25 بالمئة ده markup على التكلفة مش margin!"
       },
-      "trap_ar": "القسمة على COGS (markup) بدل المبيعات (margin).",
+      "trap_ar": "أشهر فخ مالي: الخيار E (25%) قسم على التكلفة (ده markup مش margin)!",
       "source": "Pharmacy management – financial ratios · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Gross profit = Sales minus COGS = 250,000 minus 200,000 = 50,000 CAD. (2) Gross profit MARGIN divides gross profit by SALES (not COGS!): 50,000 divided by 250,000 = 0.20 = 20%!",
+      "rule_en": "Margin = (Sales minus COGS) / SALES (20%); Markup = (Sales minus COGS) / COGS (25%).",
+      "rule_ar": "الفرق الذهبي: Margin = الربح على المبيعات (20 بالمئة)؛ Markup = الربح على التكلفة (25 بالمئة).",
+      "trap_en": "Trap E (25%) divides 50,000 by COGS (200,000)—that is MARKUP, not MARGIN!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-313",
@@ -23021,17 +23126,22 @@
         "E": "6"
       },
       "ans": "A",
-      "why_ar": "Turnover = COGS ÷ average inventory. المتوسط = (40,000 + 80,000) ÷ 2 = 60,000 → 240,000 ÷ 60,000 = 4 مرات في السنة.",
+      "why_ar": "(1) متوسط المخزون = (أول المدة زائد آخر المدة) مقسوم على 2 = (40,000 زائد 80,000) على 2 = 60,000 دولار. (2) معدل دوران المخزون (turnover) = تكلفة البضاعة المباعة على متوسط المخزون = 240,000 على 60,000 = 4 مرات في السنة!",
       "wrong": {
-        "B": "2 = 240,000 ÷ 120,000 (جمع من غير قسمة على 2).",
-        "C": "5 مش ناتج عن أي معادلة صحيحة، وده مش الجواب الصحيح.",
-        "D": "3 = 240,000 ÷ 80,000 (استخدام المخزون الأخير بس).",
-        "E": "6 = 240,000 ÷ 40,000 (المخزون الأول بس)."
+        "B": "2 divides by the sum (120,000) instead of the average (60,000).\n2 قسم على المجموع من غير قسمة على 2.",
+        "C": "5 does not result from the inventory turnover formula.\n5 حسبة غلط.",
+        "D": "3 uses closing inventory alone (80,000) rather than average.\n3 استخدم آخر المدة فقط.",
+        "E": "6 uses opening inventory alone (40,000) rather than average.\n6 استخدم أول المدة فقط."
       },
-      "trap_ar": "استخدام مخزون واحد بدل المتوسط.",
+      "trap_ar": "إياك تقسم على أول المدة لوحده (6) أو آخر المدة لوحده (3) أو مجموعهم بدون قسمة على 2 (2)!",
       "source": "Pharmacy management – inventory turnover · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Average inventory = (Opening + Closing) divided by 2 = (40,000 + 80,000) divided by 2 = 60,000 CAD. (2) Inventory turnover rate = COGS divided by Average inventory = 240,000 divided by 60,000 = 4 turns per year!",
+      "rule_en": "Inventory turnover = COGS / Average inventory, where Average inventory = (Opening + Closing) / 2.",
+      "rule_ar": "دوران المخزون = تكلفة البضاعة المباعة (COGS) مقسومة على متوسط المخزون (الأول زائد الآخر على 2).",
+      "trap_en": "Never divide by opening alone (E = 6), closing alone (D = 3), or unaveraged sum (B = 2)!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-317",
@@ -23045,17 +23155,22 @@
         "E": "Market-area (trade-area) analysis"
       },
       "ans": "C",
-      "why_ar": "SWOT = Strengths، Weaknesses (داخلي) مع Opportunities، Threats (خارجي). أداة تخطيط استراتيجي.",
+      "why_ar": "(1) تحليل نقاط القوة والضعف الداخلية (Strengths, Weaknesses) مع الفرص والتهديدات الخارجية (Opportunities, Threats) قبل فتح فرع جديد هو تعريف تحليل SWOT. (2) دي أداة تخطيط استراتيجي وإداري، ومختلفة عن أدوات سلامة الأدوية زي FMEA وRCA.",
       "wrong": {
-        "A": "FMEA بتتوقّع الأخطاء في عملية قبل ما تحصل (prospective).",
-        "B": "RCA بتحلّل خطأ حصل بالفعل علشان نعرف سببه.",
-        "D": "Break-even بتحسب المبيعات اللي تغطي التكاليف.",
-        "E": "Market-area analysis بتدرس السكان والمنافسين حوالين الموقع، مش الأربع عناصر دول."
+        "A": "FMEA proactively evaluates potential process failures before errors occur.\nFMEA لتحليل الأخطاء المتوقعة قبل حدوثها.",
+        "B": "RCA retrospectively investigates the cause of an error that already happened.\nRCA لتحليل سبب خطأ حصل بالفعل.",
+        "D": "Break-even analysis calculates sales volume needed to cover total costs.\nنقطة التعادل لتغطية التكاليف مش SWOT.",
+        "E": "Market-area analysis examines local demographics and competitors rather than the four SWOT pillars.\nتحليل السوق للسكان والمنافسين مش العناصر الأربعة."
       },
-      "trap_ar": "الخلط بين أدوات الإدارة وأدوات سلامة الدواء (RCA/FMEA).",
+      "trap_ar": "متخلطش بين SWOT (تخطيط استراتيجي) وبين FMEA/RCA (تحليل أخطاء دوائية).",
       "source": "Pharmacy management basics · MG Tips (PharmacyPrep, paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Evaluating internal Strengths and Weaknesses alongside external Opportunities and Threats before opening a new pharmacy branch is a classic SWOT analysis. (2) It is a strategic business-planning tool, distinct from medication-safety tools (FMEA, RCA).",
+      "rule_en": "SWOT = Strengths, Weaknesses (internal), Opportunities, Threats (external) for strategic business planning.",
+      "rule_ar": "تحليل SWOT: قوة وضعف (داخلي) زائد فرص وتهديدات (خارجي) للتخطيط الاستراتيجي.",
+      "trap_en": "Do not confuse strategic planning (SWOT) with proactive/reactive error analysis (FMEA/RCA) or break-even volume calculations.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-013",
@@ -23096,17 +23211,22 @@
         "E": "Review the information and counselling approach with the student BEFORE the student counsels the next patient"
       },
       "ans": "E",
-      "why_ar": "الـ preceptor مسؤول عن جودة الخدمة للمريض وعن تعليم الطالب. الصح: نراجع المعلومة وطريقة الشرح مع الطالب قبل ما يكلم المريض، ونصحح للمريض اللي اتلخبط.",
+      "why_ar": "(1) دور المشرف (preceptor) بيجمع بين حماية المريض وتطوير الطالب مهنياً. (2) أفضل خطوة للمستقبل هي مراجعة المعلومة وطريقة الشرح مع الطالب قبل ما يقابل المريض الجاي (مع تصحيح اللبس للمريض الأول طبعاً).",
       "wrong": {
-        "A": "غلط: منع الطالب تماماً بيضيّع فرصة التعلم.",
-        "B": "غلط: القراية لوحدها ما بتضمنش إن الطالب يشرح صح للمريض الجاي.",
-        "C": "غلط: إبعاد الطالب بيضيّع هدف التدريب.",
-        "D": "غلط: التجربة والخطأ على حساب المريض مش مقبول."
+        "A": "Permanently barring counselling blocks essential experiential learning.\nمنعه نهائياً بيضيّع فرصة التعلم.",
+        "B": "Passive reading alone does not confirm safe verbal communication skills.\nالقراية لوحدها مش كفاية لضمان شرح سليم.",
+        "C": "Doing all counselling solo defeats the purpose of pharmacy precepting.\nإبعاد الطالب بيضيّع هدف التدريب.",
+        "D": "Trial and error risks confusing or harming real patients.\nالتجربة والخطأ على حساب المريض غير مقبولة."
       },
-      "trap_ar": "اختيار \"مواد قراية\" لأنه يبان حل تعليمي سهل.",
+      "trap_ar": "ابعد عن \"اديه ورق يقرأه بس\" أو \"امنعه من الاستشارة خالص\"؛ التدريب العملي الموجه هو الصح.",
       "source": "NAPRA/AFPC preceptor standards · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) As preceptor, you are simultaneously responsible for patient safety and constructive student learning. (2) Reviewing the clinical content and communication approach WITH the student BEFORE the next patient encounter corrects gaps safely while building student confidence.",
+      "rule_en": "Effective precepting: coach and review drug info/communication approach with the student BEFORE the next patient encounter.",
+      "rule_ar": "التدريب الفعال: راجع المعلومة وأسلوب الشرح مع الطالب قبل استشارة المريض القادم.",
+      "trap_en": "Avoid passive fixes (\"extra reading only\") or excluding the student completely (\"never let student counsel again\").",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-060",
@@ -23120,17 +23240,22 @@
         "E": "Ensure continuity of care by preventing medication discrepancies at transitions (admission, transfer, discharge)"
       },
       "ans": "E",
-      "why_ar": "الـ med rec (Accreditation Canada ROP) = مقارنة BPMH بالأوامر الجديدة عند كل انتقال علشان نلاقي ونصلح الاختلافات (حذف، تكرار، جرعة غلط).",
+      "why_ar": "(1) تسوية الأدوية (med rec) هدفها ضمان استمرارية الرعاية ومنع الاختلافات والأخطاء عند كل انتقال للمريض (دخول، نقل، خروج) بمقارنة الـ BPMH مع الأوامر الجديدة. (2) كده بتكشف أي حذف غير مقصود أو تكرار أو خطأ جرعة.",
       "wrong": {
-        "A": "غلط: الحساسية جزء صغير من الهدف.",
-        "B": "غلط: الـ med rec مش لأغراض الفوترة.",
-        "C": "غلط: بيكمّل شغل الفريق، مش بيلغي تاريخ الطبيب.",
-        "D": "غلط: تقليل التكلفة مش الهدف الأساسي."
+        "A": "Allergy verification is only one small component of med rec.\nالحساسية جزء صغير مش الهدف الكامل.",
+        "B": "Med rec is a clinical safety practice, not insurance billing.\nمش لأغراض الفوترة.",
+        "C": "Med rec collaborates with and strengthens team records rather than erasing physician histories.\nبيكمّل شغل الفريق مش بيلغيه.",
+        "D": "Cost reduction is secondary to preventing dangerous discrepancies.\nتقليل التكلفة مش الهدف الأساسي."
       },
-      "trap_ar": "اختيار هدف جزئي (حساسية أو ADR).",
+      "trap_ar": "متختارش هدف جزئي زي الحساسية فقط أو أهداف مالية زي الفوترة وتقليل التكلفة.",
       "source": "ISMP Canada / Accreditation Canada ROP · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Medication reconciliation ensures continuity and patient safety by comparing a Best Possible Medication History (BPMH) with new orders at every transition of care (admission, transfer, discharge). (2) It catches unintentional omissions, duplications, dosing discrepancies, and interactions.",
+      "rule_en": "Main goal of med rec: continuity of care by preventing medication discrepancies at admission, transfer, and discharge.",
+      "rule_ar": "الهدف الأساسي لـ med rec: استمرارية الرعاية ومنع الأخطاء عند الدخول والنقل والخروج.",
+      "trap_en": "Do not pick narrow partial answers (\"check allergies only\") or financial ones (\"bill insurers / reduce costs\").",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-065",
@@ -23144,17 +23269,22 @@
         "E": "The objectives had no specific, measurable criteria (not SMART)"
       },
       "ans": "E",
-      "why_ar": "الأهداف لازم تكون SMART (محددة، قابلة للقياس، قابلة للتحقيق، مرتبطة، بزمن). من غير معايير قياس كل طرف بيشوفها بطريقته.",
+      "why_ar": "(1) لما يحصل خلاف في التقييم السنوي بين المدير والصيدلي حول تحقيق الأهداف، أشهر سبب جذري إن الأهداف مكانش فيها معايير واضحة وقابلة للقياس (SMART: محددة، قابلة للقياس، واقعية، مرتبطة بالعمل، بزمن محدد). (2) من غير قياس موضوعي، كل طرف بيقيّم بطريقته.",
       "wrong": {
-        "A": "غلط: التدريب مش مذكور ومش لب الخلاف على التقييم.",
-        "B": "غلط: مفيش طريقة نعرف بيها إنه ما اتحسنش من غير قياس.",
-        "C": "غلط: مفيش أي دليل في السؤال إن التقييم كان ظالم عن قصد.",
-        "D": "غلط: التوقيت مش المشكلة الأساسية."
+        "A": "Training attendance is not mentioned as the underlying dispute.\nالتدريب مش مذكور في السؤال.",
+        "B": "Without measurable criteria, neither party can objectively prove whether improvement occurred.\nمفيش طريقة لقياس التحسن أصلاً من غير معايير.",
+        "C": "There is no evidence of intentional unfairness in the vignette.\nمفيش دليل على سوء نية أو ظلم متعمد.",
+        "D": "Annual review timing is standard and not the root disagreement.\nتوقيت التقييم مش المشكلة الأساسية."
       },
-      "trap_ar": "الانحياز لطرف بدل تحديد مشكلة النظام.",
+      "trap_ar": "دور دايماً على الخلل الإداري في النظام (غياب معايير SMART) بدل ما تنحاز لطرف ضد التاني.",
       "source": "Pharmacy management – performance review · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a manager claims objectives were not met and the pharmacist strongly disagrees, the most likely root cause is poorly defined expectations lacking Specific, Measurable, Achievable, Relevant, and Time-bound (SMART) criteria. (2) Without objective measurable benchmarks, performance reviews become subjective disputes.",
+      "rule_en": "Effective performance objectives must be SMART (Specific, Measurable, Achievable, Relevant, Time-bound).",
+      "rule_ar": "أهداف تقييم الأداء لازم تكون SMART (محددة، قابلة للقياس، قابلة للتحقيق، مرتبطة، وبزمن).",
+      "trap_en": "Look for the systemic management flaw (lack of SMART criteria) instead of guessing blame toward either the pharmacist or manager.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-069",
@@ -23168,17 +23298,22 @@
         "E": "Ignore it unless patients complain"
       },
       "ans": "C",
-      "why_ar": "الـ feedback الفعال: خاص، محدد على السلوك، في وقته، وبيشرك الشخص في الحل. العقاب الرسمي بعد ما المحاولات تفشل أو لو فيه مخالفة جسيمة.",
+      "why_ar": "(1) التوجيه الإداري الفعّال (constructive feedback) بيكون على انفراد (خاص)، بيركز على سلوك محدد مش شخصنة، في وقته، وبيشرك الموظف في اقتراح الحل والتحسين. (2) الإجراءات التأديبية الرسمية بتيجي لاحقاً لو السلوك استمر رغم التوجيه.",
       "wrong": {
-        "A": "غلط: الكلام العام قدام الكل مش feedback محدد ومحرج.",
-        "B": "غلط: إدارة السلوك مسؤولية المدير.",
-        "D": "غلط: العقاب الفوري من غير حوار بيضر العلاقة وبيتجاوز الخطوات الصح.",
-        "E": "غلط: بيئة العمل السيئة بتأثر على السلامة والفريق."
+        "A": "Public general announcements fail to address specific behaviour and erode morale.\nالكلام العام قدام الكل محرج ومش فعّال.",
+        "B": "Addressing workplace disrespect is a core manager duty, not left to technicians alone.\nإدارة السلوك مسؤولية المدير.",
+        "D": "Jumping straight to formal discipline skips coaching and fair dialogue.\nالعقاب الفوري بيتخطى خطوات الإدارة الصح.",
+        "E": "Ignoring disrespect harms team culture and increases medication-safety errors.\nبيئة العمل السيئة بتضر السلامة والفريق."
       },
-      "trap_ar": "اختيار العقاب أو التعميم.",
+      "trap_ar": "ابعد عن التعميم في اجتماع جماعي أو العقاب الفوري بدون حوار خاص الأول.",
       "source": "Pharmacy management – feedback · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Effective managerial feedback is PRIVATE, timely, focused on specific observable behaviour (not personal attack), and invites the employee to participate in developing solutions. (2) Reserve formal disciplinary escalation for persistent refusal to change or severe misconduct.",
+      "rule_en": "Constructive feedback rule: private meeting, specific behaviour, invite collaborative solutions BEFORE formal discipline.",
+      "rule_ar": "قواعد التوجيه الفعّال: اجتماع خاص، سلوك محدد، وإشراك الشخص في الحل قبل العقاب الرسمي.",
+      "trap_en": "Avoid vague group announcements (embarrassing and ineffective) or jumping straight to formal discipline.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-070",
@@ -23192,17 +23327,22 @@
         "E": "Medication incident report"
       },
       "ans": "B",
-      "why_ar": "FMEA استباقي: بنحلل خطوات العملية ونتوقع الأخطاء قبل ما تحصل. RCA بعد ما الخطأ يحصل (retrospective).",
+      "why_ar": "(1) تحليل FMEA أداة استباقية (prospective) بنستخدمها قبل حدوث أي خطأ لتحليل خطوات العمل وتوقع مواطن الفشل وبناء حماية من بدري. (2) بينما مراجعة الملفات، وRCA، ومراجعات M&M، وتقارير الحوادث كلها بتحصل بعد ما الخطأ يكون حصل.",
       "wrong": {
-        "A": "غلط: المراجعة الرجعية بتبص على اللي حصل.",
-        "C": "غلط: RCA بيتعمل بعد الحادث لتحليل أسبابه.",
-        "D": "غلط: مراجعة M&M بعد حدوث النتائج.",
-        "E": "غلط: تقرير الحادث بعد ما الخطأ يحصل."
+        "A": "Retrospective chart audits review past events after care occurred.\nالمراجعة الرجعية بعد ما الحدث يحصل.",
+        "C": "Root Cause Analysis (RCA) investigates an incident AFTER it happens.\nالـ RCA بعد وقوع الخطأ مش قبله.",
+        "D": "Morbidity and mortality reviews evaluate outcomes after adverse events occur.\nمراجعة M&M بعد حدوث النتائج.",
+        "E": "Incident reports record errors that have already occurred.\nتقرير الحادثة بعد الخطأ."
       },
-      "trap_ar": "الخلط بين FMEA وRCA.",
+      "trap_ar": "احفظها دايماً: FMEA قبل الخطأ؛ RCA بعد الخطأ!",
       "source": "ISMP Canada · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Failure Mode and Effects Analysis (FMEA) is a PROSPECTIVE tool used BEFORE an error happens to inspect each step of a workflow, predict where failure modes could occur, and add safeguards in advance. (2) Chart audits, RCA, M&M reviews, and incident reports are all RETROSPECTIVE (after an event).",
+      "rule_en": "Prospective (before error): FMEA. Retrospective (after error): RCA, incident report, chart audit, M&M review.",
+      "rule_ar": "استباقي (قبل الخطأ): FMEA. بعد الخطأ (تشخيصي): RCA وتقرير الحادثة والمراجعة الرجعية.",
+      "trap_en": "Memorize: FMEA = proactive prevention; RCA = reactive investigation.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-077",
@@ -23216,17 +23356,22 @@
         "E": "Rely on the wholesaler to send in-date stock"
       },
       "ans": "A",
-      "why_ar": "المسؤولية على الصيدلي في الـ final check: المنتج الصح، الجرعة، وتاريخ الصلاحية. وبجانبها نظام دوري لفحص الصلاحية في المخزون.",
+      "why_ar": "(1) الصيدلي مسؤول مسؤولية مباشرة في المراجعة النهائية (final check) عن المنتج الصحيح والجرعة وتاريخ الصلاحية قبل التسليم. (2) الجرد الدوري مهم كمساعد، لكنه مش بديل عن الفحص وقت كل صرفة.",
       "wrong": {
-        "B": "غلط: نقل المسؤولية للمريض مش مقبول؛ الصيدلي مسؤول عن اللي بيصرفه.",
-        "C": "غلط: الكاشير مش مسؤول عن الـ final check؛ ده دور الصيدلي.",
-        "D": "غلط: الجرد كل 6 شهور قليل ومش بيضمن إن كل صرفة سليمة.",
-        "E": "غلط: الاعتماد على المورد مش كفاية لأن الدوا ممكن يقعد على الرف لحد ما ينتهي."
+        "B": "Asking patients to check shifts pharmacist legal responsibility onto consumers.\nنقل المسؤولية للمريض غير مقبول.",
+        "C": "Cashiers do not perform clinical or final product verification.\nالكاشير مش مسؤول عن الـ final check.",
+        "D": "Checking stock only every 6 months fails to prevent dispensing expired items between counts.\nكل 6 شهور فترة طويلة جداً ومش كافية.",
+        "E": "Stock can expire while sitting on pharmacy shelves long after wholesaler delivery.\nالمورد مش ضامن اللي بيقعد على الرف."
       },
-      "trap_ar": "اختيار حل نظامي بعيد (جرد) بدل التحقق وقت الصرف.",
+      "trap_ar": "ممنوع ترمي المسؤولية على المريض أو الكاشير أو المورد!",
       "source": "NAPRA Model Standards of Practice (product release) · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The dispensing pharmacist holds direct accountability for verifying product identity, strength, and EXPIRY DATE at every final dispensing check. (2) Routine periodic shelf expiry sweeps complement—but never replace—the final check at release.",
+      "rule_en": "Check expiry date at EVERY dispensing and final product check (supported by routine shelf rotation).",
+      "rule_ar": "افحص تاريخ الصلاحية في كل صرفة وعند الـ final check بجانب الجرد وتدوير المخزون.",
+      "trap_en": "Do not shift accountability onto patients, cashiers, or wholesalers.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-105",
@@ -23240,17 +23385,22 @@
         "E": "Deductible"
       },
       "ans": "C",
-      "why_ar": "Co-payment = مبلغ ثابت لكل روشتة. Co-insurance = نسبة مئوية. Deductible = مبلغ تدفعه قبل ما التأمين يبدأ.",
+      "why_ar": "(1) في مصطلحات التأمين الدوائي، الـ co-payment (co-pay) هو مبلغ ثابت بالدولار بيدفعه المريض لكل روشتة (مثلاً 10 دولار للروشتة) والتأمين يكمل الباقي. (2) فرّق بينهم بدقة: co-insurance = نسبة مئوية؛ deductible = مبلغ بتدفعه الأول في السنة قبل بدء التغطية؛ annual maximum = سقف أقصى لما يدفعه التأمين.",
       "wrong": {
-        "A": "Annual maximum = أقصى مبلغ يدفعه التأمين في السنة.",
-        "B": "Co-insurance نسبة مئوية من التكلفة مش مبلغ ثابت.",
-        "D": "Dispensing fee = رسوم الصيدلية نفسها مش طريقة تقسيم.",
-        "E": "Deductible مبلغ سنوي قبل بدء التغطية."
+        "A": "Annual maximum caps total insurer payments per year.\nأقصى مبلغ يدفعه التأمين في السنة.",
+        "B": "Co-insurance charges a percentage of prescription cost, not a fixed dollar fee.\nالـ co-insurance نسبة مئوية مش مبلغ ثابت.",
+        "D": "Dispensing fee is the pharmacy service charge, not the patient cost-sharing structure.\nدي رسوم الصيدلية نفسها.",
+        "E": "Deductible is the initial amount paid out-of-pocket before insurer coverage begins.\nمبلغ سنوي قبل ما التأمين يبدأ يدفع."
       },
-      "trap_ar": "co-pay = ثابت، co-insurance = نسبة.",
+      "trap_ar": "أشهر فخ: الخلط بين co-pay (ثابت) وco-insurance (نسبة)!",
       "source": "Drug plans · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In drug insurance terminology, a CO-PAYMENT (co-pay) is a FIXED dollar amount paid by the patient per prescription (for example, 10 CAD per Rx), with the insurer covering the balance. (2) Distinguish key terms: co-insurance = percentage share; deductible = upfront annual amount paid before coverage starts; annual maximum = yearly insurer payout cap.",
+      "rule_en": "Drug-plan definitions: co-pay = fixed dollar per Rx; co-insurance = % share; deductible = upfront amount before plan pays.",
+      "rule_ar": "تعريفات التأمين: co-pay = مبلغ ثابت؛ co-insurance = نسبة مئوية؛ deductible = مبلغ أولي قبل التغطية.",
+      "trap_en": "Classic pairing trap: students swap co-pay (fixed dollars) and co-insurance (%).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-175",
@@ -23264,17 +23414,22 @@
         "E": "$133"
       },
       "ans": "A",
-      "why_ar": "التكلفة الكلية = 80$.Markupعلىالتكلفة40%=32$. سعر البيع = 80 + 32 = 112$.",
+      "why_ar": "(1) إجمالي التكلفة = 10 زائد 30 زائد 40 = 80 دولار. (2) الـ markup بنسبة 40 بالمئة على التكلفة = 80 في 0.40 = 32 دولار. (3) إجمالي سعر البيع = 80 زائد 32 = 112 دولار!",
       "wrong": {
-        "B": "80$ هو التكلفة من غير markup، وده مش الجواب الصحيح.",
-        "C": "32$ هو مبلغ الـ markup بس مش السعر النهائي.",
-        "D": "120$ = 80 + 40 (أضاف 40 دولار بدل 40%).",
-        "E": "133$ = 80/0.6 (حسب الـ markup على سعر البيع/margin مش على التكلفة)."
+        "B": "80 CAD is raw cost without adding markup.\n80 ده التكلفة فقط.",
+        "C": "32 CAD is the markup dollar amount alone, not final retail price.\n32 ده مبلغ الـ markup بس.",
+        "D": "120 CAD adds 40 dollars rather than 40 percent of 80 CAD.\n120 زود 40 دولار بدل 40 بالمئة.",
+        "E": "133 CAD calculates a 40% gross margin (80 / 0.60) instead of a 40% markup on cost!\n133 حسب margin على البيع مش markup على التكلفة!"
       },
-      "trap_ar": "الخلط بين markup على التكلفة وmargin على سعر البيع.",
+      "trap_ar": "الخيار E (133 دولار) حسب 80 على 0.60 (ده margin 40% على سعر البيع مش markup على التكلفة)!",
       "source": "Pharmacy management math · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total acquisition cost = 10 + 30 + 40 = 80 CAD. (2) Applying a 40% markup ON COST = 80 times 0.40 = 32 CAD. (3) Total retail selling price = 80 + 32 = 112 CAD!",
+      "rule_en": "Markup on cost: Retail = Cost times (1 + markup%). Contrast with Margin on selling price: Retail = Cost / (1 minus margin%).",
+      "rule_ar": "حساب markup على التكلفة: سعر البيع = التكلفة في (1 زائد النسبة). أما margin على البيع: التكلفة مقسومة على (1 ناقص النسبة).",
+      "trap_en": "Trap E (133 CAD) calculates 80 / 0.60 (that is 40% GROSS MARGIN on retail price, NOT 40% markup on cost)!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-184",
@@ -23288,17 +23443,22 @@
         "E": "No change"
       },
       "ans": "D",
-      "why_ar": "Average inventory = (20,000 + 40,000)/2 = 30,000. Turnover = COGS/average inventory = 120,000/30,000 = 4. الفرق = 6 − 4 = 2 (قل).",
+      "why_ar": "(1) متوسط المخزون = (20,000 زائد 40,000) مقسوم على 2 = 30,000 دولار. (2) دوران المخزون هذا العام = 120,000 مقسومة على 30,000 = 4 مرات. (3) التغير مقارنة بالسنة الماضية (6) = قل بمقدار 2 (من 6 إلى 4)!",
       "wrong": {
-        "A": "1 غلط في الحساب، وده مش الجواب الصحيح.",
-        "B": "3 تطلع لو استخدمت المخزون الآخر بس (120,000/40,000).",
-        "C": "الـ turnover قل مش زاد، وده مش الجواب الصحيح.",
-        "E": "فيه تغير واضح (من 6 لـ 4)، وده مش الجواب الصحيح."
+        "A": "A drop of 1 reflects an arithmetic error (new turnover is 4, not 5).\nقل بمقدار 1 حسبة غلط.",
+        "B": "A drop of 3 uses closing inventory alone (120,000 / 40,000 = 3).\nقل بمقدار 3 استخدم آخر المدة فقط.",
+        "C": "Turnover decreased from 6 to 4 rather than increasing.\nالـ turnover قل مش زاد.",
+        "E": "Turnover clearly fell from 6 to 4.\nفيه تغير واضح من 6 إلى 4."
       },
-      "trap_ar": "استخدام مخزون أول أو آخر المدة بدل المتوسط.",
+      "trap_ar": "الخيار B (قل بمقدار 3) قسم على آخر المدة بس (40,000) بدل المتوسط (30,000)!",
       "source": "Pharmacy management math · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Average inventory = (20,000 + 40,000) divided by 2 = 30,000 CAD. (2) This year turnover = COGS / Average inventory = 120,000 / 30,000 = 4 turns. (3) Change from last year (6 turns) to this year (4 turns) = FELL by 2!",
+      "rule_en": "Turnover change: compare COGS / [(Opening + Closing) / 2] against prior year turnover.",
+      "rule_ar": "التغير في دوران المخزون: احسب الجديد باستخدام متوسط المخزون وقارنه بالعام السابق.",
+      "trap_en": "Trap B (fell by 3) uses closing inventory alone (40,000) instead of average inventory (30,000)!",
+      "gold": true
     },
     {
       "id": "QB-NC-13-O01",
@@ -27067,5 +27227,5 @@
       "auditNote": ""
     }
   ],
-  "goldEnrichedCount": 767
+  "goldEnrichedCount": 799
 }
