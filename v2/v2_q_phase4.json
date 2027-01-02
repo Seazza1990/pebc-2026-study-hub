@@ -1108,17 +1108,21 @@
         "E": "Serotonin syndrome (linezolid is a weak MAOI)"
       },
       "ans": "E",
-      "why_ar": "linezolid MAOI ضعيف.",
+      "why_ar": "دواء linezolid مثبط عكسي غير انتقائي لإنزيم MAO. الجمع بينه وبين أدوية السيروتونين زي sertraline (أو SSRIs وSNRIs وtramadol وmeperidine) بيعرض المريض لمتلازمة السيروتونين الخطيرة (رعشة عضلية clonus، حرارة، هياج، سرعة قلب).",
       "wrong": {
-        "A": "مش التداخل.",
-        "B": "مش التداخل؛ الخطر serotonin syndrome.",
-        "C": "فيه تداخل خطير (linezolid MAOI ضعيف).",
-        "D": "المشكلة الأساسية serotonin syndrome."
+        "A": "Nephrotoxicity is characteristic of vancomycin and aminoglycosides, not the key linezolid-sertraline interaction.\nالسمية الكلوية تخص vancomycin والأمينوجليكوزيد مش تفاعل linezolid مع sertraline.",
+        "B": "Hyperkalemia is classically linked to TMP-SMX, not linezolid plus sertraline.\nارتفاع البوتاسيوم خاص بـ TMP-SMX مش تفاعل linezolid.",
+        "C": "Linezolid plus sertraline carries a clinically significant risk of serotonin syndrome.\nالتفاعل حقيقي وخطير ومش آمن بدون متابعة أو بديل.",
+        "D": "QT prolongation is not the signature life-threatening hazard of linezolid plus sertraline (unlike macrolides or fluoroquinolones).\nإطالة QT مش الخطر الأساسي لتفاعل linezolid مع sertraline."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "فخ الامتحان: التعامل مع linezolid كمضاد MRSA عادي ونسيان إنه مثبط لإنزيم MAO.",
       "source": "Linezolid",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Linezolid is a reversible, non-selective monoamine oxidase inhibitor (MAOI). Combining it with serotonergic agents such as sertraline (SSRIs, SNRIs, TCAs, tramadol, meperidine, dextromethorphan) risks life-threatening serotonin syndrome (clonus, hyperreflexia, agitation, fever, tachycardia).",
+      "rule_en": "(1) Linezolid safety rule: screen for SSRIs, SNRIs, MAOIs, TCAs, tramadol, and sympathomimetics; avoid or use an alternative antibiotic (e.g., vancomycin/daptomycin), or stop/monitor closely with washout if essential. (2) Also monitor CBC weekly if duration exceeds 2 weeks (thrombocytopenia) and watch for optic/peripheral neuropathy with prolonged use.",
+      "rule_ar": "(1) قاعدة أمان linezolid: راجع دايماً أدوية السيروتونين (SSRIs وSNRIs وMAOIs وtramadol)؛ فكّر في بديل زي vancomycin أو راقب بحذر شديد لو ضروري. (2) تابع CBC أسبوعياً لو المدة أطول من أسبوعين (نقص صفائح).",
+      "trap_en": "Exam trap: treating linezolid like a simple MRSA antibiotic and forgetting it is a weak MAOI."
     },
     {
       "id": "RQ-ID-007",
@@ -1132,17 +1136,21 @@
         "E": "Arthus reaction"
       },
       "ans": "B",
-      "why_ar": "vasovagal = bradycardia مع شحوب. anaphylaxis = tachycardia + hives/wheeze.",
+      "why_ar": "الشحوب والدوخة وبطء النبض (bradycardia) وهبوط الضغط بدون طفح جلدي أو أزيز صدر خلال دقائق من التطعيم علامات كلاسيكية للإغماء الوعائي المبهمي (vasovagal syncope) مش الحساسية المفرطة. أما anaphylaxis فبتعمل سرعة نبض مع طفح/تورم أو ضيق تنفس وأزيز.",
       "wrong": {
-        "A": "بيظهر بعد أيام.",
-        "C": "بيظهر بعد أسابيع.",
-        "D": "الـ anaphylaxis معاها نبض سريع وطفح/ضيق نفس، مش نبض بطيء.",
-        "E": "تفاعل موضعي في مكان الحقنة."
+        "A": "Serum sickness is a delayed type III hypersensitivity reaction occurring 1 to 2 weeks after exposure, not minutes.\nمرض المصل (serum sickness) تفاعل متأخر بيحصل بعد أسبوع إلى أسبوعين مش بعد دقائق.",
+        "C": "Guillain-Barre syndrome develops over days to weeks with ascending weakness, not minutes after injection.\nمتلازمة Guillain-Barre بتظهر خلال أيام أو أسابيع بضعف صاعد مش خلال دقائق.",
+        "D": "Anaphylaxis characteristically features tachycardia plus hives, flushing, angioedema, or wheezing; bradycardia without skin or respiratory signs points to vasovagal syncope.\nالحساسية المفرطة بتعمل سرعة قلب مع طفح أو أزيز، مش بطء نبض لوحده.",
+        "E": "An Arthus reaction is a localized severe immune-complex swelling at the injection site hours later.\nتفاعل Arthus تورم موضعي متأخر في مكان الحقن بعد ساعات."
       },
-      "trap_ar": "anaphylaxis (لو شك → epinephrine).",
+      "trap_ar": "فخ الامتحان: اختيار anaphylaxis لمجرد وجود هبوط ضغط بعد التطعيم ونسيان بطء النبض وعدم وجود طفح أو ضيق تنفس.",
       "source": "Canadian Immunization Guide",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Pallor, lightheadedness, bradycardia (slow heart rate), hypotension, and absence of hives or wheezing minutes after vaccination classically indicate vasovagal syncope (fainting), NOT anaphylaxis. Anaphylaxis presents with tachycardia, cutaneous findings (urticaria, flushing, angioedema), bronchospasm/wheeze, and/or GI distress.",
+      "rule_en": "(1) Vasovagal vs anaphylaxis pearl: vasovagal equals slow pulse (bradycardia), pale/cool skin, NO hives/wheeze, improves quickly when supine with legs elevated. (2) Anaphylaxis equals fast pulse (tachycardia), hives/flushing/angioedema/wheeze — give IM epinephrine immediately; if genuinely uncertain, treat as anaphylaxis.",
+      "rule_ar": "(1) الفرق بين vasovagal وanaphylaxis: الإغماء المبهمي نبضه بطيء بدون طفح أو أزيز ويتحسن بالاستلقاء ورفع الساقين. (2) الحساسية المفرطة نبضها سريع مع طفح أو تورم أو أزيز — ادي epinephrine عضلي فوراً (ولو شاكك، اتعامل كأنها anaphylaxis).",
+      "trap_en": "Exam trap: picking anaphylaxis (D) whenever hypotension follows a vaccine, missing the telltale slow heart rate and absence of skin/airway signs."
     },
     {
       "id": "RQ-ID-008",
@@ -1156,17 +1164,21 @@
         "E": "Tadalafil (CYP3A4); also simvastatin/atorvastatin"
       },
       "ans": "E",
-      "why_ar": "3A4 inhibitor قوي.",
+      "why_ar": "دواء clarithromycin مثبط قوي جداً لإنزيم CYP3A4 (على عكس azithromycin). عشان كده بيرفع بقوة مستوى أدوية CYP3A4 زي tadalafil (وsildenafil) وsimvastatin وlovastatin وatorvastatin (خطر انحلال عضلات) وcolchicine (سمية قاتلة) وحاصرات الكالسيوم.",
       "wrong": {
-        "A": "مش substrate لـ3A4.",
-        "B": "مفيش تداخل مهم.",
-        "C": "مش التداخل الأهم.",
-        "D": "مفيش تداخل مهم."
+        "A": "Metformin is renally cleared unchanged and does not interact with clarithromycin via CYP3A4.\nدواء metformin بيخرج من الكلى كما هو ومش بيتفاعل مع clarithromycin.",
+        "B": "Amoxicillin does not undergo CYP3A4 metabolism and has no major metabolic interaction with clarithromycin.\nدواء amoxicillin مش بيتكسر بـ CYP3A4.",
+        "C": "Levothyroxine is not a major CYP3A4 substrate affected by clarithromycin.\nدواء levothyroxine مش بيتفاعل بـ CYP3A4 مع clarithromycin.",
+        "D": "Acetaminophen is not significantly affected by clarithromycin CYP3A4 inhibition.\nدواء acetaminophen مش بيتأثر بشكل مهم بـ clarithromycin."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "فخ الامتحان: افتكار إن azithromycin وclarithromycin ليهم نفس تفاعلات CYP3A4.",
       "source": "Interactions",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clarithromycin is a potent CYP3A4 inhibitor (unlike azithromycin). It strongly elevates plasma levels of CYP3A4 substrates such as tadalafil (and sildenafil), simvastatin, lovastatin, atorvastatin (rhabdomyolysis risk), colchicine (fatal toxicity), and calcium channel blockers (amlodipine/diltiazem).",
+      "rule_en": "(1) High-yield macrolide distinction: erythromycin and clarithromycin strongly inhibit CYP3A4 and prolong QT; azithromycin has minimal CYP3A4 inhibition and lower QT risk. (2) Switch clarithromycin to azithromycin when patients take simvastatin, colchicine, PDE5 inhibitors, or tacrolimus/cyclosporine.",
+      "rule_ar": "(1) فرق الماكرولايد المهم: erythromycin وclarithromycin مثبطات قوية لـ CYP3A4 وبيطولوا QT؛ بينما azithromycin تفاعلاته شبه معدومة. (2) حوّل إلى azithromycin لو المريض بياخد ستاتين قوي أو colchicine أو tadalafil.",
+      "trap_en": "Exam trap: assuming azithromycin and clarithromycin share the same CYP3A4 interaction profile."
     },
     {
       "id": "RQ-ID-010",
@@ -1180,17 +1192,21 @@
         "E": "Child-Pugh"
       },
       "ans": "A",
-      "why_ar": "CURB-65/PSI.",
+      "why_ar": "مقياس CURB-65 ومقياس PSI (Pneumonia Severity Index) هما الأدوات المعتمدة لتقييم شدة الالتهاب الرئوي المكتسب من المجتمع (CAP) وتحديد هل المريض يتعالج في البيت ولا يدخل المستشفى أو العناية المركزة.",
       "wrong": {
-        "B": "لخطر السكتة في AF.",
-        "C": "لاحتمال DVT/PE.",
-        "D": "لخطر النزيف.",
-        "E": "لشدة مرض الكبد."
+        "B": "CHADS2/CHA2DS2-VASc scores estimate stroke risk in atrial fibrillation, not pneumonia severity.\nمقياس CHADS2 لخطر الجلطة في الرجفان الأذيني.",
+        "C": "Wells score estimates pretest probability for DVT or pulmonary embolism.\nمقياس Wells لتقييم احتمال الجلطة الوريدية أو الرئوية.",
+        "D": "HAS-BLED estimates major bleeding risk on anticoagulation.\nمقياس HAS-BLED لتقدير خطر النزيف مع مضادات التجلط.",
+        "E": "Child-Pugh grades chronic liver disease/cirrhosis severity.\nمقياس Child-Pugh لتقييم شدة تليف الكبد."
       },
-      "trap_ar": "Wells.",
+      "trap_ar": "فخ الامتحان: الخلط بين مقاييس الالتهاب الرئوي ومقاييس الجلطة (CHADS2) والنزيف (HAS-BLED) وتليف الكبد (Child-Pugh).",
       "source": "CAP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "CURB-65 (Confusion, Urea, Respiratory rate, Blood pressure, age 65 or older) and the Pneumonia Severity Index (PSI) are the validated clinical prediction tools used to assess community-acquired pneumonia (CAP) severity and decide outpatient versus inpatient/ICU site of care.",
+      "rule_en": "(1) CURB-65 quick guide: 0 to 1 means outpatient treatment; 2 means consider short inpatient stay or close monitoring; 3 to 5 means hospitalize (consider ICU for 4 to 5). (2) CRB-65 drops urea for rapid community clinic triage.",
+      "rule_ar": "(1) دليل CURB-65 السريع: صفر إلى 1 = علاج خارجي في البيت؛ 2 = مراقبة أو دخول مستشفى قصير؛ 3 إلى 5 = دخول مستشفى (و4 إلى 5 احتمال عناية مركزة). (2) مقياس CRB-65 بيشيل اليوريا للتقييم السريع في العيادة.",
+      "trap_en": "Exam trap: confusing CAP scores with stroke (CHADS2), bleeding (HAS-BLED), VTE (Wells), or cirrhosis (Child-Pugh)."
     },
     {
       "id": "RQ-ID-011",
@@ -1231,17 +1247,21 @@
         "E": "Low protein, high glucose, lymphocytes"
       },
       "ans": "D",
-      "why_ar": "bacterial: بروتين ↑ جلوكوز ↓ neutrophils.",
+      "why_ar": "التهاب السحايا البكتيري بيتميز بسائل نخاعي عكر مع زيادة ضغط السائل، ارتفاع شديد في خلايا neutrophils، ارتفاع البروتين، انخفاض الجلوكوز (لأن البكتيريا بتستهلكه)، وارتفاع اللاكتات.",
       "wrong": {
-        "A": "ده شكل الفيروسي.",
-        "B": "الجلوكوز بينزل والخلايا neutrophils.",
-        "C": "البكتيري بيغير السائل بشكل واضح.",
-        "E": "العكس تمامًا."
+        "A": "Clear CSF with lymphocyte predominance describes viral (aseptic) meningitis, not bacterial.\nالسائل الصافي مع lymphocytes خاص بالتهاب السحايا الفيروسي.",
+        "B": "High glucose with eosinophils is inconsistent with typical bacterial meningitis.\nالجلوكوز العالي مع eosinophils مش صفة السحايا البكتيرية.",
+        "C": "Normal CSF excludes typical acute bacterial meningitis.\nالسائل الطبيعي بينفي التهاب السحايا البكتيري الحاد.",
+        "E": "Low protein, high glucose, and lymphocytes do not match bacterial meningitis.\nالبروتين الواطي والجلوكوز العالي عكس السحايا البكتيرية تماماً."
       },
-      "trap_ar": "viral pattern.",
+      "trap_ar": "فخ الامتحان: اختيار شكل السائل الفيروسي أو عكس الجلوكوز (في البكتيري الجلوكوز واطي مش عالي).",
       "source": "Labs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Bacterial meningitis classically produces turbid/cloudy CSF with elevated opening pressure, markedly elevated neutrophils (PMNs), high protein, low glucose (bacteria consume glucose), and elevated lactate.",
+      "rule_en": "(1) Bacterial CSF pattern: turbid, PMNs/neutrophils high, protein HIGH, glucose LOW. (2) Viral CSF pattern: clear, lymphocytes high, protein mildly high/normal, glucose NORMAL.",
+      "rule_ar": "(1) سائل السحايا البكتيري: عكر، neutrophils عالية، بروتين عالي، جلوكوز واطي. (2) الفيروسي: صافي، lymphocytes عالية، بروتين طبيعي أو مرتفع قليلاً، جلوكوز طبيعي.",
+      "trap_en": "Exam trap: choosing viral CSF (lymphocytes, clear) or reversing glucose direction (bacterial equals LOW glucose, NOT high)."
     },
     {
       "id": "RQ-ID-014",
@@ -1255,17 +1275,21 @@
         "E": "Amoxicillin"
       },
       "ans": "D",
-      "why_ar": "comorbidity مع حساسية → FQ.",
+      "why_ar": "لمريض خارجي مصاب بـ CAP وعنده مرض مزمن (السكر) مع حساسية شديدة (anaphylaxis) للبنسلين، البيتا لاكتام كلها مستبعدة. الحل المناسب هو فلوروكينولون تنفسي (levofloxacin أو moxifloxacin) لتغطية S. pneumoniae وغير النمطية وسالبة الجرام.",
       "wrong": {
-        "A": "لوحده للصحيح من غير أمراض مصاحبة.",
-        "B": "مقبول بحذر بس مش الأفضل مع anaphylaxis.",
-        "C": "بنسلين وعنده حساسية.",
-        "E": "عنده حساسية بنسلين."
+        "A": "Doxycycline monotherapy is for healthy CAP outpatients without comorbidities; diabetes warrants broader coverage.\nدواء doxycycline لوحده للمريض السليم بدون أمراض مزمنة.",
+        "B": "Cefuroxime plus azithromycin is avoided in penicillin anaphylaxis (especially without allergist clearance/skin testing).\nيُتجنب cefuroxime مع حساسية البنسلين الشديدة.",
+        "C": "Amoxicillin-clavulanate contains penicillin and is strictly contraindicated in penicillin anaphylaxis.\nدواء amoxicillin-clavulanate يحتوي على البنسلين وممنوع تماماً.",
+        "E": "Amoxicillin is strictly contraindicated in penicillin anaphylaxis.\nدواء amoxicillin ممنوع تماماً في الحساسية الشديدة."
       },
-      "trap_ar": "doxycycline.",
+      "trap_ar": "فخ الامتحان: اختيار doxycycline لوحده (للمريض السليم بدون أمراض مزمنة) أو cefuroxime مع حساسية شديدة للبنسلين.",
       "source": "Canadian CAP practice",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For an outpatient with CAP AND a comorbidity (diabetes) plus penicillin anaphylaxis, beta-lactams (amoxicillin, amoxicillin-clavulanate, cefuroxime) are excluded. A respiratory fluoroquinolone (levofloxacin or moxifloxacin) provides single-agent coverage against S. pneumoniae, atypicals, and key gram-negatives.",
+      "rule_en": "(1) Outpatient CAP with comorbidities and true penicillin anaphylaxis: respiratory fluoroquinolone (levofloxacin or moxifloxacin — NOT ciprofloxacin!). (2) Do NOT use doxycycline monotherapy when comorbidities are present if a safer standard regimen applies.",
+      "rule_ar": "(1) مريض CAP خارجي مع أمراض مزمنة وحساسية بنسلين شديدة: فلوروكينولون تنفسي (levofloxacin أو moxifloxacin — مش ciprofloxacin!). (2) لا يُكتفى بـ doxycycline لوحده مع أمراض مزمنة.",
+      "trap_en": "Exam trap: picking doxycycline alone (A, healthy outpatient without comorbidities only) or cefuroxime (B, unsafe in penicillin anaphylaxis)."
     },
     {
       "id": "RQ-ID-019",
@@ -1279,17 +1303,21 @@
         "E": "Group B strep"
       },
       "ans": "D",
-      "why_ar": "pneumococcus.",
+      "why_ar": "بكتيريا Streptococcus pneumoniae هي أشهر سبب لالتهاب السحايا البكتيري في البالغين، وتأتي بعدها Neisseria meningitidis. وفي المرضى فوق 50 سنة أو الحوامل أو ضعاف المناعة لازم نضيف تغطية Listeria بدواء ampicillin.",
       "wrong": {
-        "A": "في حديثي الولادة.",
-        "B": "بعد العمليات/الإصابات.",
-        "C": "بيزيد فوق 50 سنة والحمل وضعف المناعة، بس مش الأشهر.",
-        "E": "في حديثي الولادة."
+        "A": "E. coli is a leading cause in neonates, not typical adults.\nبكتيريا E. coli شائعة في حديثي الولادة مش البالغين.",
+        "B": "S. aureus meningitis is mainly associated with neurosurgery, trauma, or shunts rather than community-acquired adult meningitis.\nبكتيريا S. aureus بعد جراحات المخ أو الصدمات مش السبب المجتمعي الأول.",
+        "C": "Listeria monocytogenes is important in older adults (>50), pregnancy, and immunocompromised hosts, but is not the #1 overall cause.\nبكتيريا Listeria مهمة فوق 50 والحوامل وضعاف المناعة بس مش السبب رقم واحد.",
+        "E": "Group B streptococcus is a neonatal meningitis pathogen, not the typical adult cause.\nبكتيريا Group B strep لحديثي الولادة مش البالغين."
       },
-      "trap_ar": "N. meningitidis.",
+      "trap_ar": "فخ الامتحان: اختيار N. meningitidis لمجرد إن اسمها شبه كلمة meningitis.",
       "source": "Meningitis",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Streptococcus pneumoniae (pneumococcus) is the single most common cause of community-acquired bacterial meningitis in adults, followed by Neisseria meningitidis. In adults over 50, pregnant patients, or immunocompromised hosts, also cover Listeria monocytogenes empirically with ampicillin.",
+      "rule_en": "(1) Adult bacterial meningitis pathogens: S. pneumoniae (number 1), N. meningitidis (young adults/dorms), Listeria (age > 50, pregnancy, immunocompromised). (2) Standard adult empiric therapy: ceftriaxone/cefotaxime plus vancomycin (plus ampicillin if Listeria risk) plus dexamethasone.",
+      "rule_ar": "(1) بكتيريا التهاب السحايا في الكبار: S. pneumoniae الأولى، N. meningitidis في الشباب والسكن الجامعي، وListeria فوق 50 أو الحمل أو ضعف المناعة. (2) العلاج التجريبي: ceftriaxone مع vancomycin (ومعاهم ampicillin لخطر Listeria) مع dexamethasone.",
+      "trap_en": "Exam trap: picking N. meningitidis just because its name resembles 'meningitis', or Listeria as the overall #1 adult cause."
     },
     {
       "id": "RQ-ID-020",
@@ -1303,17 +1331,21 @@
         "E": "Pneumonia severity and site of care"
       },
       "ans": "E",
-      "why_ar": "CAP.",
+      "why_ar": "مقياسا CURB-65 وCRB-65 (النسخة المبسطة للعيادات بدون تحليل اليوريا) أدوات معتمدة لتقييم شدة الالتهاب الرئوي (CAP) وتحديد مكان العلاج (في البيت ولا المستشفى).",
       "wrong": {
-        "A": "ده للالتهاب الرئوي.",
-        "B": "ده GOLD.",
-        "C": "ده CHADS.",
-        "D": "ده qSOFA."
+        "A": "Asthma control uses symptom/SABA questionnaires (e.g., CTS criteria, ACT), not CURB-65.\nتقييم الربو له معايير خاصة مش CURB-65.",
+        "B": "COPD severity uses FEV1 and symptom/exacerbation tools (CAT, mMRC), not CURB-65.\nتقييم شدة COPD بـ FEV1 وCAT وmMRC مش CURB-65.",
+        "C": "Stroke risk in atrial fibrillation uses CHADS2/CHADS-65, not CURB-65.\nخطر الجلطة بيُقاس بـ CHADS-65.",
+        "D": "Sepsis screening uses SOFA/qSOFA and NEWS, not CURB-65.\nتقييم تعفن الدم بيستخدم qSOFA أو SOFA مش CURB-65."
       },
-      "trap_ar": "COPD.",
+      "trap_ar": "فخ الامتحان: الخلط بين مقياس الالتهاب الرئوي ومقاييس الربو أو COPD.",
       "source": "CAP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "CURB-65 and CRB-65 (the simplified community version without blood urea) are validated tools for grading community-acquired pneumonia (CAP) severity and guiding outpatient versus inpatient site of care.",
+      "rule_en": "(1) CURB-65 letters: Confusion, Urea > 7 mmol/L, Respiratory rate 30 or higher, BP < 90/60, age 65 or older. (2) CRB-65 omits Urea for quick outpatient office triage.",
+      "rule_ar": "(1) حروف CURB-65: تشوش، يوريا أكبر من 7، تنفس 30 أو أكثر، ضغط أقل من 90/60، عمر 65 أو أكثر. (2) مقياس CRB-65 بدون اليوريا للتقييم السريع.",
+      "trap_en": "Exam trap: confusing pneumonia severity scoring (CURB-65) with COPD or asthma control scores."
     },
     {
       "id": "RQ-ID-022",
@@ -1327,17 +1359,21 @@
         "E": "Haemophilus influenzae"
       },
       "ans": "D",
-      "why_ar": "G− diplococci = meningococcus.",
+      "why_ar": "المكورات المزدوجة سالبة الجرام (Gram-negative diplococci) في فحص السائل النخاعي بتدل بقوة على بكتيريا Neisseria meningitidis. لازم عزل الرذاذ فوراً مع علاج ceftriaxone وvancomycin ووقاية المخالطين (rifampin أو ciprofloxacin أو ceftriaxone).",
       "wrong": {
-        "A": "gram-positive rods.",
-        "B": "gram-positive clusters.",
-        "C": "gram-positive diplococci.",
-        "E": "G− coccobacilli."
+        "A": "Listeria monocytogenes appears as Gram-positive rods, not Gram-negative diplococci.\nبكتيريا Listeria عصوية موجبة الجرام.",
+        "B": "Staphylococcus aureus appears as Gram-positive cocci in clusters.\nبكتيريا S. aureus كروية موجبة في عناقيد.",
+        "C": "Streptococcus pneumoniae appears as Gram-positive diplococci (lancet-shaped).\nبكتيريا S. pneumoniae مزدوجة موجبة الجرام.",
+        "E": "Haemophilus influenzae appears as small pleomorphic Gram-negative coccobacilli, not diplococci.\nبكتيريا H. influenzae عصوية كروية صغيرة سالبة الجرام."
       },
-      "trap_ar": "pneumococcus.",
+      "trap_ar": "فخ الامتحان: الخلط بين المزدوجة سالبة الجرام (meningitidis) والموجبة (pneumoniae).",
       "source": "Microbiology",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Gram-negative diplococci (typically kidney-bean shaped pairs) seen on CSF Gram stain strongly indicate Neisseria meningitidis (meningococcus). Initiate droplet precautions immediately alongside empiric IV ceftriaxone plus vancomycin and arrange close-contact chemoprophylaxis (rifampin, ciprofloxacin, or ceftriaxone).",
+      "rule_en": "(1) CSF Gram-stain matches: Gram-negative diplococci = N. meningitidis; Gram-positive diplococci = S. pneumoniae; Gram-positive rods = Listeria; Gram-negative coccobacilli = H. influenzae.",
+      "rule_ar": "(1) مطابقة صبغة الجرام في السائل النخاعي: سالبة الجرام مزدوجة = N. meningitidis؛ موجبة مزدوجة = S. pneumoniae؛ عصوية موجبة = Listeria؛ عصوية كروية سالبة = H. influenzae.",
+      "trap_en": "Exam trap: confusing Gram-negative diplococci (N. meningitidis) with Gram-positive diplococci (S. pneumoniae)."
     },
     {
       "id": "RQ-ID-023",
@@ -1351,17 +1387,21 @@
         "E": "Streptococcus pneumoniae"
       },
       "ans": "E",
-      "why_ar": "pneumococcus.",
+      "why_ar": "بكتيريا Streptococcus pneumoniae هي أشهر بكتيريا مسببة للالتهاب الرئوي المكتسب من المجتمع (CAP) سواء خارج أو داخل المستشفى.",
       "wrong": {
-        "A": "أقل (بعد الإنفلونزا).",
-        "B": "أقل.",
-        "C": "للمستشفى/أمراض الرئة المزمنة.",
-        "D": "شائع في الشباب بس مش الأشهر عمومًا."
+        "A": "S. aureus is an uncommon cause of typical CAP (seen post-influenza or in severe MRSA pneumonia).\nبكتيريا S. aureus غير شائعة في CAP المعتاد (أكثر بعد الإنفلونزا).",
+        "B": "Legionella causes severe/atypical CAP less frequently than S. pneumoniae.\nبكتيريا Legionella أقل شيوعاً من S. pneumoniae.",
+        "C": "Pseudomonas causes CAP mainly in patients with structural lung disease (e.g., severe COPD/bronchiectasis) or recent hospitalization.\nبكتيريا Pseudomonas في أمراض الرئة المزمنة أو المستشفيات.",
+        "D": "Mycoplasma is a common atypical cause in young healthy adults, but S. pneumoniae remains the most common bacterial pathogen overall.\nبكتيريا Mycoplasma شائعة في الشباب بس S. pneumoniae هي الأشهر إجمالاً."
       },
-      "trap_ar": "Mycoplasma.",
+      "trap_ar": "فخ الامتحان: اختيار Mycoplasma أو Legionella بدل S. pneumoniae.",
       "source": "CAP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Streptococcus pneumoniae (pneumococcus) is the single most common bacterial pathogen in community-acquired pneumonia across both outpatient and inpatient populations.",
+      "rule_en": "(1) Number-one CAP organism: S. pneumoniae — this is why high-dose amoxicillin is first-line for healthy outpatient CAP. (2) Keep atypicals (Mycoplasma, Chlamydophila, Legionella) in mind when choosing macrolide/doxycycline/FQ coverage.",
+      "rule_ar": "(1) أشهر بكتيريا CAP: هي S. pneumoniae وده سبب إن amoxicillin بجرعة عالية خط أول للمريض السليم. (2) افتكر غير النمطية عند اختيار التغطية الإضافية.",
+      "trap_en": "Exam trap: picking Mycoplasma (D) or Legionella (B) over S. pneumoniae."
     },
     {
       "id": "RQ-ID-027",
@@ -1375,17 +1415,21 @@
         "E": "Give her a pamphlet and end the talk"
       },
       "ans": "D",
-      "why_ar": "CIG: vaccine hesitancy = حوار محترم مع معلومات مع احترام القرار.",
+      "why_ar": "حسب الدليل الكندي للتطعيمات (Canadian Immunization Guide) للتعامل مع التردد تجاه اللقاحات، اتعامل بتعاطف واحترام: اسمع باهتمام، افهم مخاوفها المحددة، قدّم معلومات علمية واضحة عن الفوائد والمخاطر، واحترم قرارها.",
       "wrong": {
-        "A": "غير مهني.",
-        "B": "خارج الموضوع.",
-        "C": "التطعيم مش إجباري قانونياً في معظم المقاطعات.",
-        "E": "مفيش حوار ولا استكشاف لمخاوفها."
+        "A": "Refusing pharmacy care punishes the family, breaches professional ethics, and destroys trust.\nرفض الخدمة بيضر الأسرة وبيدمر الثقة والأخلاقيات المهنية.",
+        "B": "Shifting immediately to telling her to quit smoking ignores her question and feels lecturing and judgmental.\nتحويل الكلام فوراً لإلزامها بوقف التدخين بيتجاهل مخاوفها.",
+        "C": "Vaccines are not universally mandatory by federal Canadian law; claiming so is factually inaccurate and erodes trust.\nالتطعيم مش إلزامي بقانون فيدرالي كندي عام، والكلام ده غير دقيق.",
+        "E": "Handing a pamphlet and shutting down conversation misses the vital dialogue needed to resolve vaccine hesitancy.\nإعطاء مطوية وإنهاء الحوار بيضيع فرصة حل مخاوف الأم."
       },
-      "trap_ar": "يختار 'mandatory'.",
+      "trap_ar": "فخ الامتحان: اختيار الأسلوب الآمر ('إلزامي بالقانون') أو إعطاء مطوية وإنهاء الكلام.",
       "source": "Canadian Immunization Guide – communicating",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per the Canadian Immunization Guide approach to vaccine hesitancy, respond with empathy and respect: listen actively, explore the parent's specific concerns, provide clear evidence-based information about benefits and risks, and respect autonomous decision-making.",
+      "rule_en": "(1) Vaccine hesitancy communication best practice: non-judgmental dialogue, acknowledge feelings, address specific myths with plain facts, leave door open for future follow-up. (2) Never coerce, refuse unrelated pharmacy care, or falsely claim vaccines are universally legally mandatory.",
+      "rule_ar": "(1) أسلوب الحوار الصح مع التردد في اللقاحات: استماع بدون حكم، توضيح علمي هادئ للمخاوف، وترك الباب مفتوح للمتابعة. (2) ممنوع الإجبار أو رفض الخدمة أو ادعاء إلزام قانوني خاطئ.",
+      "trap_en": "Exam trap: picking authoritarian answers ('mandatory by law', C) or dismissive answers ('hand a pamphlet and end the talk', E)."
     },
     {
       "id": "RQ-ID-032",
@@ -1399,17 +1443,21 @@
         "E": "N95 alone"
       },
       "ans": "B",
-      "why_ar": "contact (gloves+gown) مع droplet (mask+eye).",
+      "why_ar": "احتياطات التلامس (contact) بتحتاج قفازات وجاون (رداء)؛ واحتياطات الرذاذ (droplet) بتحتاج كمامة جراحية وواقي للعين. الاتنين مع بعض = قفازات وجاون وكمامة جراحية وواقي عين.",
       "wrong": {
-        "A": "عدوى contact + droplet محتاجة جوانتي وجاون وماسك وحماية عين.",
-        "C": "ناقص حماية الرذاذ.",
-        "D": "ناقص حماية التلامس.",
-        "E": "N95 للـ airborne."
+        "A": "No PPE puts both the vaccinator and subsequent patients at high infection risk.\nعدم ارتداء وقاية بيعرض الكل لخطر العدوى.",
+        "C": "Gloves alone leave clothing, mucous membranes, and airways unprotected from droplet and contact spread.\nالقفازات لوحدها مش بتحمي العين أو الجهاز التنفسي أو الملابس.",
+        "D": "A surgical mask alone misses gown, gloves, and eye protection required for contact plus droplet precautions.\nالكمامة الجراحية لوحدها ناقصة القفازات والرداء وواقي العين.",
+        "E": "An N95 alone addresses airborne transmission only and leaves eyes, skin, and clothes exposed during contact/droplet outbreaks.\nكمامة N95 لوحدها مخصصة للهواء ومش بتغطي التلامس أو العين."
       },
-      "trap_ar": "N95.",
+      "trap_ar": "فخ الامتحان: اختيار N95 لوحدها (دي للانتقال عبر الهواء وبتسيب العين والملابس والإيدين بدون حماية).",
       "source": "IPAC Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Contact precautions require gloves and a gown; droplet precautions require a surgical/procedure mask and eye protection (face shield/goggles). Together, wear gloves, gown, surgical mask, and eye protection.",
+      "rule_en": "(1) PPE matching: Contact = gloves + gown; Droplet = surgical mask + eye protection; Airborne (TB, measles, varicella) = fit-tested N95 respirator in negative-pressure room. (2) Perform hand hygiene before putting on and after removing PPE.",
+      "rule_ar": "(1) مطابقة الوقاية الشخصية: تلامس = قفازات ورداء؛ رذاذ = كمامة جراحية وواقي عين؛ هواء (سل، حصبة، جديري مائي) = كمامة N95. (2) اغسل إيديك قبل وبعد خلع معدات الوقاية.",
+      "trap_en": "Exam trap: picking N95 alone (E), which is for airborne precautions and leaves skin/eyes/clothes unprotected against contact and droplet spread."
     },
     {
       "id": "RQ-ID-034",
@@ -1423,17 +1471,21 @@
         "E": "Ondansetron single low dose + acetaminophen"
       },
       "ans": "D",
-      "why_ar": "clarithromycin (known risk + CYP3A4 inhibitor) مع citalopram (known risk) = جمع مع PK.",
+      "why_ar": "الجمع بين clarithromycin وcitalopram هو الأعلى خطراً لإطالة QT لأن الدوائين ليهم خطر مباشر لتطويل QT، وكمان clarithromycin بيثبط CYP3A4 فبيرفع مستوى citalopram في الدم (خطر مزدوج: حركي ودوائي).",
       "wrong": {
-        "A": "خطر QT بسيط جداً.",
-        "B": "doxycycline مالوش QT.",
-        "C": "amoxicillin مالوش QT.",
-        "E": "ondansetron بس، risk أقل."
+        "A": "Cephalexin does not prolong QT, and sertraline has lower QT risk than citalopram.\nدواء cephalexin مش بيطوّل QT وsertraline أقل خطراً من citalopram.",
+        "B": "Doxycycline does not significantly prolong the QT interval.\nدواء doxycycline مش بيطوّل QT بشكل مهم.",
+        "C": "Amoxicillin does not prolong QT, making azithromycin plus amoxicillin far lower risk than clarithromycin plus citalopram.\nدواء amoxicillin مش بيطوّل QT فالمزيج ده أقل خطورة بكتير.",
+        "E": "Single low-dose ondansetron with acetaminophen (no QT effect) is far lower risk than clarithromycin plus citalopram.\nجرعة واحدة من ondansetron مع acetaminophen أقل خطر بكتير من clarithromycin مع citalopram."
       },
-      "trap_ar": "azithromycin (risk أقل من clarithro ومفيش CYP).",
+      "trap_ar": "فخ الامتحان: اختيار azithromycin مع amoxicillin (الـ amoxicillin مش بيطوّل QT).",
       "source": "CredibleMeds",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clarithromycin plus citalopram poses the highest QT-prolongation risk because BOTH drugs carry known TdP/QT-prolongation risk AND clarithromycin inhibits CYP3A4 (partially raising citalopram levels). This produces both pharmacodynamic and pharmacokinetic synergy.",
+      "rule_en": "(1) High-risk QT drug pairs: clarithromycin/erythromycin plus citalopram/escitalopram, methadone, domperidone, haloperidol, or amiodarone. (2) Azithromycin has NO CYP3A4 inhibition and lower QT risk than clarithromycin.",
+      "rule_ar": "(1) أخطر تجمعات QT: clarithromycin أو erythromycin مع citalopram أو escitalopram أو methadone أو domperidone أو haloperidol. (2) دواء azithromycin مالوش تثبيط CYP3A4 وخطره أقل.",
+      "trap_en": "Exam trap: picking azithromycin plus amoxicillin (C, amoxicillin does not prolong QT) or thinking doxycycline prolongs QT."
     },
     {
       "id": "RQ-ID-036",
@@ -1447,17 +1499,21 @@
         "E": "Doxycycline"
       },
       "ans": "E",
-      "why_ar": "simple AECOPD: doxy أو TMP-SMX أو amoxicillin أو macrolide؛ مع حساسية penicillin → doxy.",
+      "why_ar": "في تفاقم COPD البسيط مع ضيق نفس وبلغم صديدي (يعني محتاج مضاد حيوي) ومع وجود حساسية للبنسلين، doxycycline خيار خط أول ممتاز (وبدائله ماكرولايد أو TMP-SMX). تجنب استخدام الفلوروكينولون في الحالات البسيطة.",
       "wrong": {
-        "A": "مالوش مكان.",
-        "B": "purulence = antibiotic.",
-        "C": "FQ للـ complicated.",
-        "D": "عنده حساسية."
+        "A": "Vancomycin has no role in outpatient simple AECOPD.\nدواء vancomycin مالوش أي دور في تفاقم COPD البسيط.",
+        "B": "Purulent sputum plus increased dyspnea supports antibiotic therapy under Canadian COPD criteria.\nالبلغم الصديدي مع زيادة ضيق التنفس يستدعي مضاد حيوي.",
+        "C": "Moxifloxacin is reserved for complicated AECOPD or recent antibiotic failure/exposure, not simple first-line therapy.\nدواء moxifloxacin محجوز للتفاقم المعقد مش البسيط.",
+        "D": "Amoxicillin is avoided because of the patient's penicillin allergy.\nدواء amoxicillin يُتجنب بسبب حساسية البنسلين."
       },
-      "trap_ar": "يختار FQ للبساطة.",
+      "trap_ar": "فخ الامتحان: استخدام moxifloxacin مباشرة لحالة بسيطة، أو منع المضاد الحيوي رغم وجود بلغم صديدي.",
       "source": "CTS AECOPD",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In simple (uncomplicated) AECOPD with increased dyspnea plus purulent sputum (indicating antibiotic benefit per Anthonisen criteria) and a penicillin allergy, doxycycline is an appropriate first-line oral option (macrolide or TMP-SMX are alternatives). Avoid unnecessary respiratory fluoroquinolones for simple AECOPD.",
+      "rule_en": "(1) Simple AECOPD (<4/yr, FEV1 50 percent or higher, no cardiac/recent-antibiotic risk): amoxicillin, doxycycline, macrolide, or TMP-SMX (~5 days). (2) Reserve amoxicillin-clavulanate and respiratory FQs for complicated AECOPD.",
+      "rule_ar": "(1) تفاقم COPD البسيط: amoxicillin أو doxycycline أو ماكرولايد أو TMP-SMX (حوالي 5 أيام). (2) احجز amoxicillin-clavulanate والفلوروكينولون للحالات المعقدة.",
+      "trap_en": "Exam trap: escalating straight to moxifloxacin (C) for simple AECOPD or withholding antibiotics despite purulent sputum (B)."
     },
     {
       "id": "RQ-ID-041",
@@ -1471,17 +1527,21 @@
         "E": "6 hours later"
       },
       "ans": "C",
-      "why_ar": "peak بعد ما الـ distribution يخلص (~30 د بعد نهاية الـ infusion). trough قبل الجرعة.",
+      "why_ar": "في مراقبة الجرعات التقليدية للأمينوجليكوزيد (زي gentamicin)، عينة القمة (peak) بتتسحب بعد 30 دقيقة من انتهاء المحلول الوريدي عشان التوزيع في الأنسجة يكون اكتمل. أما عينة القاع (trough) فبتتسحب مباشرة قبل الجرعة اللي بعدها.",
       "wrong": {
-        "A": "لسه ماوصلش للـ peak؛ بيتسحب 30 دقيقة بعد النهاية.",
-        "B": "ده trough.",
-        "D": "الـpeak بعد نهاية التسريب بـ30 دقيقة.",
-        "E": "متأخر."
+        "A": "Drawing immediately when the infusion starts measures baseline/pre-dose levels before drug administration completes.\nالسحب مع بداية المحلول مش بيقيس القمة إطلاقاً.",
+        "B": "Just before the next dose is the correct timing for a trough level, not a peak level.\nقبل الجرعة الجاية ده ميعاد القاع (trough) مش القمة (peak).",
+        "D": "Peak timing is strict because distribution phase fluctuations skew randomly timed levels.\nميعاد سحب القمة دقيق ومش عشوائي.",
+        "E": "Six hours post-infusion reflects elimination phase rather than peak concentration (unless using extended-interval nomogram).\nبعد 6 ساعات ده لقياس الإخراج مش القمة."
       },
-      "trap_ar": "يخلط peak مع trough.",
+      "trap_ar": "فخ الامتحان: سحب القمة مع بداية المحلول أو اللخبطة بين ميعاد peak وtrough.",
       "source": "CSHP; PK",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For traditional aminoglycoside dosing (e.g., gentamicin), draw the peak serum concentration 30 minutes AFTER the END of a 30-minute IV infusion so tissue distribution is complete. Draw the trough level immediately (within 30 min) BEFORE the next scheduled dose.",
+      "rule_en": "(1) Gentamicin TDM timing: peak = 30 min after END of infusion (distribution complete); trough = immediately before next dose (clears toxicity). (2) Note once-daily extended-interval dosing uses a random level (6 to 14 h post-dose on Hartford nomogram) instead of classic peak/trough.",
+      "rule_ar": "(1) مواعيد سحب عينات gentamicin: القمة (peak) بعد 30 دقيقة من نهاية المحلول؛ القاع (trough) مباشرة قبل الجرعة الجاية. (2) في نظام الجرعة الواحدة اليومية بنستخدم مستوى عشوائي على منحنى Hartford.",
+      "trap_en": "Exam trap: drawing peak immediately when the infusion starts (A) or confusing peak timing with trough timing (B)."
     },
     {
       "id": "RQ-ID-070",
@@ -1495,17 +1555,21 @@
         "E": "Pantoprazole"
       },
       "ans": "B",
-      "why_ar": "clarithro strong 3A4 inhibitor.",
+      "why_ar": "دواء clarithromycin مثبط قوي لإنزيم CYP3A4، فبيرفع مستوى tadalafil (وsildenafil) بشكل كبير، ويزود خطر هبوط الضغط الشديد والإغماء والصداع والانتصاب المستمر.",
       "wrong": {
-        "A": "مش CYP3A4.",
-        "C": "مفيش تداخل.",
-        "D": "مفيش تداخل مهم.",
-        "E": "تداخل بسيط."
+        "A": "Lisinopril is not metabolized via CYP3A4 and does not have a major CYP interaction with clarithromycin.\nدواء lisinopril مش بيتكسر بـ CYP3A4.",
+        "C": "Amoxicillin does not interact metabolically with clarithromycin (commonly combined in H. pylori therapy).\nدواء amoxicillin مالوش تفاعل مع clarithromycin.",
+        "D": "Metformin is renally cleared unchanged and does not interact with clarithromycin via CYP3A4.\nدواء metformin بيخرج من الكلى كما هو.",
+        "E": "Pantoprazole is routinely paired safely with clarithromycin for H. pylori eradication.\nدواء pantoprazole بيتاخد بأمان مع clarithromycin في علاج جرثومة المعدة."
       },
-      "trap_ar": "PPI.",
+      "trap_ar": "فخ الامتحان: اختيار pantoprazole (مع إنه بيتوصف عمداً مع clarithromycin في علاج جرثومة المعدة!).",
       "source": "Lexicomp",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clarithromycin is a strong CYP3A4 inhibitor that significantly elevates tadalafil (and sildenafil) concentrations, increasing risks of severe hypotension, syncope, headache, and priapism. Avoid co-administration or adjust PDE5-inhibitor dosing carefully.",
+      "rule_en": "(1) Classic clarithromycin CYP3A4 alerts: tadalafil/sildenafil, simvastatin/lovastatin/atorvastatin, colchicine, amlodipine/nifedipine/diltiazem, warfarin/DOACs (P-gp/3A4). (2) Prefer azithromycin when CYP3A4 interactions matter.",
+      "rule_ar": "(1) أشهر تفاعلات clarithromycin عبر CYP3A4: tadalafil/sildenafil والستاتين وcolchicine وحاصرات الكالسيوم. (2) فضّل azithromycin لما التفاعل يكون مشكلة.",
+      "trap_en": "Exam trap: picking pantoprazole (E) thinking clarithromycin interacts with PPIs as a major toxicity (actually PPIs are intentionally combined with clarithromycin in H. pylori regimens!)."
     },
     {
       "id": "RQ-ID-083",
@@ -1519,17 +1583,21 @@
         "E": "Freeze them"
       },
       "ans": "D",
-      "why_ar": "cold chain break: quarantine مع اسأل public health. ماتدمرش وماتستخدمش.",
+      "why_ar": "لما يحصل خلل في سلسلة التبريد (تلاجة اللقاحات) ويتلاقي لقاح برة التلاجة لفترة مجهولة، ارجعه فوراً لتلاجة مراقبة (2 إلى 8 مئوية)، حط عليه ملصق 'ممنوع الاستخدام / DO NOT USE'، وكلم الصحة العامة أو الشركة المصنعة قبل ما تستخدمه أو ترميه.",
       "wrong": {
-        "A": "ممكن تكون فقدت فعاليتها؛ لازم \"do not use\" واستشارة.",
-        "B": "ممكن تكون صالحة.",
-        "C": "لازم إبلاغ الصحة العامة الأول.",
-        "E": "freezing يبوّظ."
+        "A": "Using vaccines after an unverified cold-chain break risks administering ineffective vaccines and leaving patients unprotected.\nاستخدام لقاحات اتعرضت لخلل تبريد بدون فحص بيعرض المرضى لعدم الحماية.",
+        "B": "Never discard vaccines immediately before consulting public health or the manufacturer because they may still be usable.\nممنوع ترمي اللقاحات فوراً قبل ما تستشير الصحة العامة أو الشركة المصنعة.",
+        "C": "Concealing a cold-chain excursion and returning compromised stock is unethical and endangers patients.\nإرجاع لقاحات تالفة للموزع بدون إبلاغ خطأ مهني وأخلاقي خطير.",
+        "E": "Freezing destroys inactivated/adjuvanted vaccines permanently (e.g., hepatitis, DTaP, HPV, influenza).\nالتجميد بيتلف معظم اللقاحات بشكل نهائي."
       },
-      "trap_ar": "discard.",
+      "trap_ar": "فخ الامتحان: رمي اللقاحات فوراً من باب الحذر؛ الصحة العامة ممكن تأكد صلاحيتها وتمنع إهدار مخزون غالي.",
       "source": "National Vaccine Storage & Handling Guidelines",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When a vaccine cold-chain excursion occurs (found at room temperature for an unknown duration), immediately quarantine the vaccines back in a monitored fridge (2 to 8°C), label them clearly 'DO NOT USE', and contact local public health or the manufacturer to assess viability before using OR discarding them.",
+      "rule_en": "(1) Cold-chain excursion protocol: Quarantine inside 2 to 8°C fridge, Label 'DO NOT USE', Report/Contact Public Health or manufacturer with min/max temps and duration. (2) Never administer unverified vaccines or discard prematurely (expensive public supply may still be viable!).",
+      "rule_ar": "(1) بروتوكول خلل التبريد: اعزل اللقاحات داخل تلاجة (2 إلى 8 درجات)، اكتب 'لا يُستخدم'، وتواصل مع الصحة العامة أو الشركة المصنعة. (2) ممنوع تستخدمها أو ترميها فوراً قبل التقييم.",
+      "trap_en": "Exam trap: discarding immediately (B) out of caution. Public health often confirms stability and prevents wasting costly stock."
     },
     {
       "id": "RQ-ID-095",
@@ -1543,17 +1611,21 @@
         "E": "Water bottles not allowed"
       },
       "ans": "A",
-      "why_ar": "water = thermal mass.",
+      "why_ar": "حسب الدليل الكندي للتطعيمات، بنحط زجاجات مياه مكتوب عليها 'غير صالحة للشرب' في باب التلاجة والرفوف السفلية الفارغة عشان تعمل ككتلة حرارية (thermal mass) تثبت درجة حرارة التلاجة وقت فتح الباب أو انقطاع الكهرباء القصير.",
       "wrong": {
-        "B": "خطر تجميد.",
-        "C": "مش مكانها في الثلاجة.",
-        "D": "ده مكان اللقاحات.",
-        "E": "مسموح ومفيد لثبات الحرارة."
+        "B": "Placing items directly against the cooling plate disrupts airflow and risks freezing.\nالوضع بجوار لوح التبريد بيمنع توزيع الهواء وممكن يجمد اللقاحات.",
+        "C": "Water bottles belong in the fridge compartment (2 to 8°C), not frozen in the main vaccine fridge section unless specified as ice packs in the freezer.\nزجاجات الميه للثبات الحراري بتكون في باب ورفوف التلاجة مش الفريزر.",
+        "D": "Top shelves near cooling vents risk freezing; vaccines occupy center shelves with airflow around them.\nالرف العلوي مع اللقاحات مش المكان الصح؛ زجاجات الميه في الباب وأسفل التلاجة.",
+        "E": "Canadian Immunization Guide specifically recommends labelled water bottles to maintain thermal stability.\nالدليل الكندي بيوصي فعلاً بزجاجات الميه المثبتة للحرارة."
       },
-      "trap_ar": "'ممنوع'.",
+      "trap_ar": "فخ الامتحان: افتكار إن زجاجات الميه ممنوعة في تلاجة اللقاحات.",
       "source": "National Vaccine Storage Guidelines",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Canadian Immunization Guide vaccine storage guidance, fill empty bottom shelves and door bins with water bottles clearly labelled 'DO NOT DRINK' to provide thermal mass that stabilizes fridge temperature during door openings and brief power outages.",
+      "rule_en": "(1) Proper vaccine fridge layout: keep vaccines in middle shelves away from walls/cooling plate and NEVER store vaccines in the door; put labelled water bottles in door and bottom spaces as thermal mass. (2) Check and log min/max/current temperatures twice daily (keep 2 to 8°C).",
+      "rule_ar": "(1) ترتيب تلاجة اللقاحات: اللقاحات في الرفوف الوسطى بعيد عن الجدران ولوح التبريد وممنوع في الباب؛ وزجاجات الميه المكتوب عليها 'لا يُشرب' في الباب والرف السفلي. (2) سجل الحرارة مرتين يومياً (2 إلى 8 مئوية).",
+      "trap_en": "Exam trap: thinking water bottles are forbidden (E) or storing them right next to the cooling plate or on the vaccine shelf."
     },
     {
       "id": "RQ-ID-105",
@@ -1567,17 +1639,21 @@
         "E": "Ciprofloxacin"
       },
       "ans": "A",
-      "why_ar": "CPS: doxy قصير OK.",
+      "why_ar": "توجيهات الجمعية الكندية لطب الأطفال (CPS) المحدّثة بتأكد إن الكورسات القصيرة من doxycycline (حتى 21 يوم) مش بتسبب تصبغ الأسنان وآمنة وخط أول لعلاج مرض Lyme المبكر في أي سن (بما في ذلك طفل 8 سنين).",
       "wrong": {
-        "B": "مش للايم.",
-        "C": "غلط: metronidazole للـ anaerobes والطفيليات، ومالوش نشاط ضد Borrelia burgdorferi.",
-        "D": "لازم علاج.",
-        "E": "غلط: الـ fluoroquinolones مش فعالة ضد Borrelia ومش موصى بيها في Lyme، وكمان مش مفضلة للأطفال."
+        "B": "Vancomycin has no activity against Borrelia burgdorferi (Lyme disease).\nدواء vancomycin مش بيعالج مرض Lyme.",
+        "C": "Metronidazole is ineffective for early Lyme disease.\nدواء metronidazole غير فعال لمرض Lyme.",
+        "D": "Untreated early Lyme disease risks disseminated cardiac, neurologic, or joint complications.\nترك مرض Lyme بدون علاج بيعرض الطفل لمضاعفات القلب والأعصاب والمفاصل.",
+        "E": "Ciprofloxacin is ineffective against Borrelia burgdorferi and avoided in children.\nدواء ciprofloxacin مش فعال ضد مرض Lyme ومش مفضل للأطفال."
       },
-      "trap_ar": "amoxicillin (alternative).",
+      "trap_ar": "فخ الامتحان: الاعتماد على المعلومة القديمة اللي بتمنع doxycycline تحت سن 8 سنين خوفاً من تصبغ الأسنان.",
       "source": "CPS Lyme",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Updated Canadian Paediatric Society (CPS) and IDSA guidelines confirm short courses of doxycycline (up to 21 days) do NOT cause dental staining and are safe and first-line for early Lyme disease (erythema migrans) at ANY age, including an 8-year-old child.",
+      "rule_en": "(1) Pediatric Lyme disease update: doxycycline short courses are safe at ANY age (even below 8 years!). (2) Oral alternatives if doxycycline cannot be taken: amoxicillin or cefuroxime axetil.",
+      "rule_ar": "(1) تحديث مرض Lyme في الأطفال: doxycycline قصير المدة آمن في أي سن (حتى تحت 8 سنين!). (2) البدائل لو مينفعش doxycycline: amoxicillin أو cefuroxime.",
+      "trap_en": "Exam trap: relying on outdated warnings that ban doxycycline under age 8 due to permanent tooth staining."
     },
     {
       "id": "RQ-ID-107",
@@ -1591,17 +1667,21 @@
         "E": "Cefazolin"
       },
       "ans": "B",
-      "why_ar": "pip-tazo، cefepime، ceftazidime، meropenem، cipro.",
+      "why_ar": "دواء piperacillin-tazobactam من أشهر المضادات المضادة لبكتيريا Pseudomonas (معاه cefepime وceftazidime وmeropenem وciprofloxacin).",
       "wrong": {
-        "A": "carbapenem الوحيد اللي مش بيغطي.",
-        "C": "مش بيغطي Pseudomonas.",
-        "D": "مش بيغطي Pseudomonas.",
-        "E": "مش بيغطي Pseudomonas."
+        "A": "Ertapenem is the one carbapenem that does NOT cover Pseudomonas aeruginosa (or Acinetobacter).\nدواء ertapenem هو الكاربابينم الوحيد اللي مش بيغطي Pseudomonas.",
+        "C": "Ceftriaxone lacks reliable antipseudomonal activity (ceftazidime and cefepime are the antipseudomonal cephalosporins).\nدواء ceftriaxone مش بيغطي Pseudomonas.",
+        "D": "Amoxicillin-clavulanate does not cover Pseudomonas.\nدواء amoxicillin-clavulanate مش بيغطي Pseudomonas.",
+        "E": "Cefazolin is a narrow first-generation cephalosporin with no antipseudomonal coverage.\nدواء cefazolin جيل أول ومش بيغطي Pseudomonas."
       },
-      "trap_ar": "ertapenem.",
+      "trap_ar": "فخ الامتحان: اختيار ertapenem على افتراض إن كل الكاربابينم بيغطي Pseudomonas.",
       "source": "Bugs & Drugs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Piperacillin-tazobactam is a classic antipseudomonal beta-lactam (alongside cefepime, ceftazidime, meropenem, imipenem, aztreonam, and oral/IV ciprofloxacin).",
+      "rule_en": "(1) Key antipseudomonal beta-lactams: piperacillin-tazobactam, ceftazidime, cefepime, meropenem/imipenem (NOT ertapenem!). (2) Ceftriaxone, cefazolin, and amoxicillin-clavulanate do NOT cover Pseudomonas.",
+      "rule_ar": "(1) البيتا لاكتام المضادة لـ Pseudomonas: pip-tazo وceftazidime وcefepime وmeropenem (وليس ertapenem!). (2) كل من ceftriaxone وcefazolin وamoxicillin-clavulanate مش بيغطوا Pseudomonas.",
+      "trap_en": "Exam trap: picking ertapenem (A) assuming all carbapenems cover Pseudomonas."
     },
     {
       "id": "RQ-ID-113",
@@ -1615,17 +1695,21 @@
         "E": "Acetaminophen and rest"
       },
       "ans": "B",
-      "why_ar": "red flags.",
+      "why_ar": "الصداع الشديد مع الحساسية للضوء وتيبّس الرقبة علامات خطر كلاسيكية لالتهاب السحايا (meningitis) — ودي حالة طوارئ طبية بتستلزم تحويل فوري لقسم الطوارئ أو الطبيب.",
       "wrong": {
-        "A": "صداع شديد+رقبة متيبسة+حساسية ضوء = سحايا؛ مش علاج OTC.",
-        "C": "تأخير خطر.",
-        "D": "بيأخر تحويل طارئ لسحايا محتملة.",
-        "E": "علامات سحايا = طوارئ."
+        "A": "A decongestant ignores life-threatening meningitis red flags.\nمزيل الاحتقان بيتجاهل علامات خطر السحايا المميتة.",
+        "C": "Waiting 48 hours with suspected meningitis can be fatal or cause permanent neurological damage.\nالانتظار 48 ساعة في اشتباه السحايا ممكن يكون قاتل.",
+        "D": "An antihistamine provides no benefit and delays emergency meningitis management.\nمضاد الهيستامين مالوش أي فايدة وبيأخر الطوارئ.",
+        "E": "Home acetaminophen and rest dangerously delays urgent evaluation for meningitis.\nالمسكن والراحة في البيت بيأخروا إنقاذ المريض."
       },
-      "trap_ar": "OTC.",
+      "trap_ar": "فخ الامتحان: إعطاء مسكن أو الانتظار 48 ساعة لمجرد إن الأعراض بدأت زي دور برد عادي.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Severe headache, photophobia, and neck stiffness (nuchal rigidity) are classic red flags for acute bacterial or viral meningitis—a medical emergency requiring immediate urgent physician/ED referral.",
+      "rule_en": "(1) Meningitis red flags: fever, severe headache, photophobia, neck stiffness, altered mental status, petechial/purpuric rash — NEVER recommend OTC self-care or delay referral. (2) Any suspected bacterial meningitis requires rapid empiric IV antibiotics after prompt medical evaluation.",
+      "rule_ar": "(1) علامات خطر السحايا: حرارة، صداع شديد، خوف من الضوء، تيبس رقبة، تشوش، طفح نزفي — ممنوع علاج منزلي أو تأخير. (2) لازم تقييم ومضاد حيوي وريدي سريع.",
+      "trap_en": "Exam trap: offering OTC analgesics or waiting 48 hours (C) because the symptoms started like a simple URTI."
     },
     {
       "id": "RQ-ID-114",
@@ -1639,17 +1723,21 @@
         "E": "Innate only"
       },
       "ans": "C",
-      "why_ar": "immunoglobulin = passive.",
+      "why_ar": "التطعيم بيحفّز جهاز المناعة عند المريض إنه يصنع أجسام مضادة وخلايا ذاكرة بنفسه من خلال تدخل طبي — وده اسمه مناعة نشطة مكتسبة صناعياً (active, artificially acquired).",
       "wrong": {
-        "A": "ده بعد العدوى.",
-        "B": "ده الـ immunoglobulin.",
-        "D": "ده لبن الأم/المشيمة.",
-        "E": "اللقاح بيعمل مناعة مكتسبة."
+        "A": "Active, naturally acquired immunity results from catching an actual infection, not vaccination.\nالمناعة النشطة الطبيعية بتحصل بعد العدوى الفعلية مش التطعيم.",
+        "B": "Passive, artificially acquired immunity results from receiving pre-formed antibodies (such as IG or antivenom).\nالمناعة السلبية الصناعية بتكون بحقن الأجسام المضادة الجاهزة.",
+        "D": "Passive, naturally acquired immunity comes from maternal antibodies passed via placenta or breast milk.\nالمناعة السلبية الطبيعية بتنتقل من الأم للجنين أو بالرضاعة.",
+        "E": "Vaccines specifically generate adaptive (memory) immunity rather than innate immunity alone.\nاللقاحات بتعمل مناعة مكتسبة تكيّفية مش فطرية فقط."
       },
-      "trap_ar": "passive.",
+      "trap_ar": "فخ الامتحان: الخلط بين التطعيم (نشطة صناعية) وحقن الأجسام المضادة الجاهزة (سلبية صناعية).",
       "source": "Immunology",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Vaccination stimulates the patient's own immune system to create memory cells and antibodies via a medical intervention—known as ACTIVE, artificially acquired immunity.",
+      "rule_en": "(1) Four immunity types: Active natural = infection; Active artificial = vaccination; Passive natural = maternal antibodies (placenta/breast milk); Passive artificial = immunoglobulin injection (e.g., rabies IG, tetanus IG, IVIG).",
+      "rule_ar": "(1) أنواع المناعة الأربعة: نشطة طبيعية = عدوى؛ نشطة صناعية = تطعيم؛ سلبية طبيعية = أجسام مضادة من الأم؛ سلبية صناعية = حقن الأجسام المضادة الجاهزة (immunoglobulin).",
+      "trap_en": "Exam trap: confusing vaccination (active artificial) with immunoglobulin injection (passive artificial)."
     },
     {
       "id": "RQ-ID-124",
@@ -1663,17 +1751,21 @@
         "E": "No – need ≥6/year"
       },
       "ans": "B",
-      "why_ar": "تعريف recurrent UTI.",
+      "why_ar": "تعريف التهاب البول المتكرر هو حدوث نوبتين أو أكثر خلال 6 شهور، أو 3 نوبات أو أكثر خلال 12 شهر. ولما تفشل الوقاية السلوكية، المريضة بتستحق الوقاية الدوائية بجرعة قليلة يومياً أو بعد الجماع (وممكن الإستروجين الموضعي بعد سن اليأس).",
       "wrong": {
-        "A": "الستات أكتر عرضة والوقاية ليهم أساساً.",
-        "C": "الوقاية ممكنة لأي ست عندها ≥3 مرات/سنة.",
-        "D": "البالغين برضه مرشحين.",
-        "E": "المعيار ≥3/سنة."
+        "A": "Prophylaxis is most commonly used in women with recurrent uncomplicated cystitis, not exclusively men.\nالوقاية أكثر شيوعاً في النساء المصابات بالتهاب مثانة متكرر.",
+        "C": "Non-pregnant women meeting the threshold (3 or more/year) clearly qualify for prophylaxis consideration.\nالنساء غير الحوامل مستحقات للوقاية عند استيفاء العدد.",
+        "D": "Adults, especially women, routinely qualify when meeting recurrence criteria.\nالبالغات بيستحقوا الوقاية عند استيفاء المعايير.",
+        "E": "The established cutoff is 3 or more UTIs in 12 months (or 2 or more in 6 months), not 6 per year.\nالمعيار المعتمد 3 في السنة (أو 2 في 6 شهور) مش 6."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: افتكار إن الوقاية محتاجة 6 التهابات في السنة أو للرجال والأطفال فقط.",
       "source": "AMMI; SOGC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Recurrent UTI is defined as 2 or more culture-proven episodes within 6 months OR 3 or more episodes within 12 months. When behavioural prevention fails, women meeting this threshold qualify for continuous low-dose nightly or post-coital prophylaxis (plus vaginal estrogen in postmenopausal women).",
+      "rule_en": "(1) Recurrent UTI threshold: 2 or more in 6 months OR 3 or more in 12 months. (2) Prophylaxis options: low-dose nitrofurantoin, TMP-SMX, trimethoprim, or cephalexin (nightly or post-coital).",
+      "rule_ar": "(1) تعريف التهاب البول المتكرر: 2 أو أكثر في 6 شهور أو 3 أو أكثر في 12 شهر. (2) خيارات الوقاية: جرعة قليلة من nitrofurantoin أو TMP-SMX أو trimethoprim أو cephalexin.",
+      "trap_en": "Exam trap: thinking prophylaxis applies only to men/children or requires 6 UTIs per year."
     },
     {
       "id": "RQ-ID-125",
@@ -1687,17 +1779,21 @@
         "E": "Recent hospitalization"
       },
       "ans": "B",
-      "why_ar": "diabetes مش risk.",
+      "why_ar": "عوامل الخطر الكلاسيكية لعدوى C. difficile بتشمل: استخدام مضادات حيوية قريب (خصوصاً clindamycin والفلوروكينولون والسيفالوسبورين)، كبر السن (65 سنة أو أكثر)، دخول مستشفى أو دار رعاية قريب، واستخدام مثبطات الحموضة (PPIs). السكر لوحده مش عامل خطر كلاسيكي أساسي.",
       "wrong": {
-        "A": "عامل خطر معروف لـ C. difficile.",
-        "C": "عامل خطر معروف لـ C. difficile.",
-        "D": "عامل خطر معروف لـ C. difficile.",
-        "E": "عامل خطر معروف لـ C. difficile."
+        "A": "Age 65 years or older is a major established risk factor for CDI and severe outcomes.\nسن 65 سنة أو أكثر عامل خطر رئيسي مثبت لـ C. difficile.",
+        "C": "Proton pump inhibitor (PPI) use lowers gastric acid defense and increases CDI risk.\nاستخدام PPIs بيزود خطر الإصابة بـ C. difficile.",
+        "D": "Recent antibiotic use is the single strongest risk factor for CDI.\nالمضادات الحيوية الحديثة أقوى عامل خطر لـ C. difficile.",
+        "E": "Recent hospitalization increases spore exposure and CDI risk markedly.\nدخول المستشفى مؤخراً بيزود خطر التعرض لجراثيم C. difficile."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: اختيار PPIs أو كبر السن ونسيان إنهم من عوامل خطر C. difficile المثبتة.",
       "source": "AMMI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Classic risk factors for Clostridioides difficile infection (CDI) include recent antibiotic exposure (highest risk: clindamycin, fluoroquinolones, cephalosporins, broad penicillins), advanced age (65 or older), recent hospitalization/LTC stay, and PPI therapy. Diabetes itself is NOT a classic primary CDI risk factor.",
+      "rule_en": "(1) Big CDI risk factors: antibiotics (clindamycin, FQs, cephalosporins), age 65 or older, hospitalization/LTC, PPIs, immunosuppression. (2) Treatment of initial CDI in Canada (IDSA/SHEA): oral vancomycin or fidaxomicin (metronidazole is no longer preferred first-line).",
+      "rule_ar": "(1) عوامل خطر C. difficile الكبيرة: المضادات الحيوية، سن 65 أو أكثر، المستشفيات، PPIs، وضعف المناعة. (2) العلاج الأول في كندا: vancomycin فموي أو fidaxomicin (دواء metronidazole مبقاش خط أول).",
+      "trap_en": "Exam trap: picking PPI use (C) or age 65+ (A) and forgetting both are established CDI risk factors."
     },
     {
       "id": "RQ-ID-129",
@@ -1711,17 +1807,21 @@
         "E": "Use a different class (e.g. azithromycin 500 mg or doxycycline 100 mg) 30–60 min before"
       },
       "ans": "E",
-      "why_ar": "AHA 2021: clindamycin اتشال.",
+      "why_ar": "لو مريض قلب عالي الخطورة محتاج وقاية للأسنان من التهاب شغاف القلب وبياخد أصلاً amoxicillin (يعني ممكن تكون بكتيريا الفم مقاومة)، اختار عائلة تانية قبل الإجراء بـ 30 إلى 60 دقيقة: azithromycin 500 مجم أو clarithromycin 500 مجم أو doxycycline 100 مجم. وتحت تحديث AHA 2021، دواء clindamycin اتشال من التوصيات بسبب خطر C. difficile.",
       "wrong": {
-        "A": "البكتيريا ممكن تكون مقاومة؛ نغيّر الفئة.",
-        "B": "مش بيغطي viridans strep كويس.",
-        "C": "لسه محتاج وقاية لأنه في فئة الخطر العالي.",
-        "D": "اتشال من التوصيات بسبب C. diff."
+        "A": "Doubling amoxicillin does not overcome resistant streptococci already exposed to amoxicillin.\nمضاعفة جرعة amoxicillin مش بتحل مشكلة البكتيريا المقاومة.",
+        "B": "Ciprofloxacin lacks reliable activity against oral viridans streptococci.\nدواء ciprofloxacin مش بيغطي بكتيريا الفم viridans.",
+        "C": "A patient qualifying for IE prophylaxis still requires an appropriate alternative antibiotic class.\nالمريض العالي الخطورة لسه محتاج مضاد وقاية من عائلة مختلفة.",
+        "D": "AHA 2021 removed clindamycin from dental IE prophylaxis due to frequent and severe C. difficile reactions.\nتحديث AHA 2021 شال clindamycin من وقاية الأسنان بسبب خطر C. difficile الشديد."
       },
-      "trap_ar": "clindamycin.",
+      "trap_ar": "فخ الامتحان: اختيار clindamycin من الكتب القديمة قبل تحديث 2021.",
       "source": "AHA 2021 (used in Canada)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "If a high-risk cardiac patient needing dental infective endocarditis (IE) prophylaxis is ALREADY taking amoxicillin (so oral streptococci may be relatively resistant), choose an alternative class 30 to 60 minutes pre-procedure: azithromycin 500 mg, clarithromycin 500 mg, or doxycycline 100 mg. Under AHA 2021 guidelines, clindamycin is NO LONGER recommended due to severe C. difficile risk.",
+      "rule_en": "(1) AHA 2021 IE dental prophylaxis update: clindamycin REMOVED! Use amoxicillin 2 g first-line; alternatives (allergy or already on amoxicillin): azithromycin 500 mg, clarithromycin 500 mg, doxycycline 100 mg (or cephalexin 2 g if non-anaphylactic PCN allergy).",
+      "rule_ar": "(1) تحديث AHA 2021 لوقاية شغاف القلب: اتشال clindamycin! الأولوية amoxicillin 2 جم؛ البدائل: azithromycin 500 مجم أو clarithromycin 500 مجم أو doxycycline 100 مجم.",
+      "trap_en": "Exam trap: choosing clindamycin (D) from older pre-2021 textbooks."
     },
     {
       "id": "RQ-ID-130",
@@ -1735,17 +1835,21 @@
         "E": "Ampicillin"
       },
       "ans": "B",
-      "why_ar": "aminoglycosides.",
+      "why_ar": "الأمينوجليكوزيدات زي gentamicin جزيئات كبيرة ومحبة للماء فاختراقها للسائل النخاعي (CSF) ضعيف جداً حتى مع التهاب السحايا (عشان كده ممنوع الاعتماد عليها لوحدها في السحايا).",
       "wrong": {
-        "A": "مع التهاب السحايا بيدخل بشكل كافي ويُستخدم.",
-        "C": "بيدخل CSF كويس مع الالتهاب.",
-        "D": "بيدخل CSF كويس.",
-        "E": "بيدخل CSF كويس."
+        "A": "With inflamed meninges, high-dose IV vancomycin penetrates CSF sufficiently to remain standard empiric bacterial meningitis therapy.\nمع التهاب السحايا، vancomycin الوريدي بجرعة عالية بيعبر كويس ومكون أساسي للعلاج.",
+        "C": "Ceftriaxone achieves excellent CSF concentrations for bacterial meningitis.\nدواء ceftriaxone اختراقه للـ CSF ممتاز.",
+        "D": "Meropenem penetrates CSF reliably for severe/resistant meningitis.\nدواء meropenem اختراقه للـ CSF ممتاز.",
+        "E": "Ampicillin achieves adequate CSF concentrations to treat Listeria meningitis.\nدواء ampicillin اختراقه للـ CSF كافي لعلاج Listeria."
       },
-      "trap_ar": "vanco.",
+      "trap_ar": "فخ الامتحان: اختيار vancomycin بحجة إنه جزيء كبير؛ مع التهاب السحايا، vancomycin الوريدي بجرعة عالية بيوصل فعلاً وبيُستخدم كخط أول.",
       "source": "Bugs & Drugs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Aminoglycosides such as gentamicin are large, polar, water-soluble molecules that penetrate the blood-brain barrier and CSF very poorly even during meningeal inflammation (never rely on IV gentamicin alone for meningitis).",
+      "rule_en": "(1) Good CSF penetration for meningitis: ceftriaxone, cefotaxime, ceftazidime, cefepime, meropenem, ampicillin, and high-dose IV vancomycin (when meninges are inflamed). (2) Poor CSF penetration: gentamicin/aminoglycosides, clindamycin, first-gen cephalosporins (cefazolin), macrolides.",
+      "rule_ar": "(1) عبور ممتاز لـ CSF: ceftriaxone وcefotaxime وmeropenem وampicillin وvancomycin بجرعة عالية (مع الالتهاب). (2) عبور ضعيف: gentamicin والأمينوجليكوزيد وclindamycin وcefazolin والماكرولايد.",
+      "trap_en": "Exam trap: picking vancomycin (A) thinking it is too big. When meninges are inflamed, high-dose IV vancomycin achieves therapeutic CSF levels and is standard empiric meningitis therapy."
     },
     {
       "id": "RQ-ID-131",
@@ -1759,17 +1863,21 @@
         "E": "Only in children"
       },
       "ans": "A",
-      "why_ar": "stability criteria.",
+      "why_ar": "التحويل من وريدي إلى فموي في الالتهاب الرئوي بمجرد ما المريض يستقر وحرارته تنزل ويتحسن ويقدر ياخد بالفم بيدي نفس الفاعلية مع تقصير مدة المستشفى وتقليل التهابات الكانيولا وخفض التكلفة.",
       "wrong": {
-        "B": "أطول من اللازم.",
-        "C": "الـ step-down مفيد: إقامة أقصر وأقل مضاعفات IV.",
-        "D": "مش شرط؛ المعيار الاستقرار الإكلينيكي.",
-        "E": "التحويل للفم للبالغين والأطفال لما يستقروا."
+        "B": "Waiting 14 days IV is excessive and exposes patients unnecessarily to line complications and long hospital stays.\nانتظار 14 يوم وريدي مبالغ فيه ومضر.",
+        "C": "Early IV-to-PO switch is a cornerstone of antimicrobial stewardship.\nالتحويل المبكر أساس من أسس الاستخدام الرشيد للمضادات.",
+        "D": "Negative cultures are not required when clinical stability and an appropriate oral option exist.\nمش شرط المزرعة تكون سلبية عشان نحول لفموي.",
+        "E": "IV-to-PO step-down applies to both adults and children.\nالتحويل بينفع للكبار والأطفال."
       },
-      "trap_ar": "14 days.",
+      "trap_ar": "فخ الامتحان: افتكار إن الوريدي لازم يستمر 14 يوم أو حتى تختفي الأعراض بالأشعة.",
       "source": "AMMI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Switching from IV to oral antibiotics in pneumonia once the patient is clinically stable, afebrile, improving, and able to tolerate oral intake achieves equivalent efficacy while shortening hospital stay, reducing IV catheter infections, and lowering healthcare costs.",
+      "rule_en": "(1) Benefits of timely IV-to-PO step-down: shorter length of stay, fewer line-related infections/thrombosis, earlier mobilization, lower cost, equal cure rates. (2) Do not wait for 14 days IV or CXR clearing.",
+      "rule_ar": "(1) فوائد التحويل المبكر من وريدي لفموي: مدة إقامة أقصر، عدوى كانيولا أقل، حركة أسرع، تكلفة أقل، ونفس نسبة الشفاء. (2) ماتستناش 14 يوم أو نضافة الأشعة.",
+      "trap_en": "Exam trap: thinking IV therapy must run 14 days or wait until cultures turn negative."
     },
     {
       "id": "RQ-ID-132",
@@ -1783,17 +1891,21 @@
         "E": "Coffee intake"
       },
       "ans": "D",
-      "why_ar": "الجرعة بالوزن.",
+      "why_ar": "دواء pyrantel pamoate للدودة الدبوسية (pinworm) جرعته بالوزن: 11 مجم/كجم جرعة واحدة (بحد أقصى 1 جرام). لازم تسأل عن الوزن والعمر، تنصح بعلاج كل أفراد البيت في نفس الوقت (حتى بدون أعراض)، تكرار الجرعة بعد أسبوعين، والاهتمام بالنظافة.",
       "wrong": {
-        "A": "pyrantel مش بيأثر على الضغط؛ السؤال المهم الوزن لحساب الجرعة.",
-        "B": "التدخين مش بيأثر على جرعة أو أمان pyrantel؛ الجرعة بالوزن (11 mg/kg).",
-        "C": "مالوش علاقة بالدواء.",
-        "E": "القهوة مالهاش تداخل مع pyrantel؛ المطلوب الوزن والسن (و الحمل)."
+        "A": "Blood pressure is not needed to dose or screen pyrantel pamoate.\nالضغط مش مطلوب لحساب جرعة pyrantel.",
+        "B": "Smoking status does not determine pyrantel pamoate dosing.\nالتدخين مالوش علاقة بجرعة pyrantel.",
+        "C": "Egg allergy is relevant to certain vaccines/propofol, not pyrantel pamoate.\nحساسية البيض مش مرتبطة بـ pyrantel.",
+        "E": "Coffee intake does not affect pyrantel pamoate dosing or safety.\nالقهوة مش بتأثر على pyrantel."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: اختيار أسئلة غير مرتبطة بدل الوزن والعمر المطلوبين لحساب الجرعة.",
       "source": "Patient Self-Care",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Pyrantel pamoate for pinworm (Enterobius vermicularis) is weight-based: 11 mg/kg as a single oral dose (maximum 1 g). Ask for weight and age, advise treating ALL household members simultaneously (even if asymptomatic), repeat the dose in 2 weeks, and reinforce strict hygiene.",
+      "rule_en": "(1) Pinworm treatment protocol: weight-based pyrantel pamoate (11 mg/kg, max 1 g) OR mebendazole (100 mg single dose), repeat in 2 weeks to kill newly hatched worms, treat entire household together. (2) Hygiene: morning bath/shower, wash sheets/underwear in hot water, trim fingernails.",
+      "rule_ar": "(1) بروتوكول الدودة الدبوسية: pyrantel بالوزن (11 مجم/كجم بحد أقصى 1 جم) أو mebendazole، تكرار بعد أسبوعين، وعلاج البيت كله سوا. (2) النظافة: استحمام صباحي، غسيل المفارش بماء ساخن، وقص الأظافر.",
+      "trap_en": "Exam trap: picking irrelevant intake questions (egg allergy, coffee, smoking, BP) instead of weight and age for dosing."
     },
     {
       "id": "RQ-ID-138",
@@ -1807,17 +1919,21 @@
         "E": "Take at bedtime only"
       },
       "ans": "A",
-      "why_ar": "SMX.",
+      "why_ar": "أهم نصائح عند صرف co-trimoxazole (TMP-SMX): استخدام واقي شمس (حساسية للشمس)، شرب سوائل كفاية (لتفادي ترسب الكريستالات)، إكمال الكورس، وإبلاغ الطبيب فوراً عن أي طفح جلدي جديد (تحذير SJS/TEN النادر).",
       "wrong": {
-        "B": "ده rifampin.",
-        "C": "مش مهم.",
-        "D": "بيرفع INR جامد.",
-        "E": "مش التعليمة المهمة."
+        "B": "Orange urine discoloration is classic for rifampin or phenazopyridine, not TMP-SMX.\nلون البول البرتقالي خاص بـ rifampin أو phenazopyridine مش TMP-SMX.",
+        "C": "TMP-SMX does not specifically require taking with milk.\nدواء TMP-SMX مش بيشترط أخذه مع اللبن.",
+        "D": "False: TMP-SMX strongly raises warfarin INR via CYP2C9 inhibition.\nغلط: TMP-SMX بيرفع INR بشدة مع warfarin.",
+        "E": "TMP-SMX is dosed once or twice daily depending on indication, not bedtime only.\nدواء TMP-SMX جرعته مش قبل النوم فقط."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: الخلط مع البول البرتقالي (rifampin أو phenazopyridine) أو افتكار إن مالوش تفاعل مع warfarin.",
       "source": "CPS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Co-trimoxazole (TMP-SMX) counselling includes sun protection/sunscreen (photosensitivity), maintaining good hydration (prevents rare crystalluria), finishing the course, and immediately reporting any new skin rash (rare SJS/TEN warning).",
+      "rule_en": "(1) Key TMP-SMX counselling: sunscreen/avoid excess sun, drink plenty of fluids, stop and seek care immediately for severe rash/mucosal sores/fever (SJS/TEN). (2) Major drug alerts: raises warfarin INR and elevates serum potassium.",
+      "rule_ar": "(1) نصائح TMP-SMX الأساسية: واقي شمس، سوائل كتير، وتوقف واستشارة فورية لو حصل طفح شديد أو تقرحات بالفم أو حرارة. (2) تفاعلات مهمة: بيرفع INR و البوتاسيوم.",
+      "trap_en": "Exam trap: confusing TMP-SMX with rifampin/phenazopyridine (orange urine) or thinking it has no warfarin effect (D)."
     },
     {
       "id": "RQ-ID-139",
@@ -1831,17 +1947,21 @@
         "E": "Only doxycycline"
       },
       "ans": "B",
-      "why_ar": "minocycline أقل.",
+      "why_ar": "بين TMP-SMX وminocycline، دواء TMP-SMX بيسبب حساسية للشمس أكثر. ومن ضمن عائلة التتراسيكلين، doxycycline بيسبب حساسية شمس عالية، بينما minocycline هو الأقل سبباً لحساسية الشمس في العائلة.",
       "wrong": {
-        "A": "TMP-SMX بيعمل حساسية شمس.",
-        "C": "TMP-SMX أكتر.",
-        "D": "العكس؛ minocycline أقل tetracycline حساسية للشمس.",
-        "E": "doxy أكتر من mino."
+        "A": "TMP-SMX causes notable photosensitivity; 'neither' is incorrect.\nدواء TMP-SMX بيسبب حساسية واضحة للشمس.",
+        "C": "Minocycline causes markedly less photosensitivity than TMP-SMX.\nالحساسية مش متساوية؛ minocycline أقل.",
+        "D": "Minocycline is uniquely the least photosensitizing tetracycline, less than TMP-SMX.\nدواء minocycline هو الأقل حساسية للشمس في عائلته.",
+        "E": "TMP-SMX also causes photosensitivity (not solely doxycycline).\nدواء TMP-SMX برضه بيعمل حساسية للشمس."
       },
-      "trap_ar": "tetracycline = sun.",
+      "trap_ar": "فخ الامتحان: التعميم إن كل تتراسيكلين عالي الحساسية للشمس واختيار minocycline.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Between TMP-SMX and minocycline, TMP-SMX is more photosensitizing. Among the tetracyclines, doxycycline and demeclocycline cause significant photosensitivity, whereas MINOCYCLINE is the least photosensitizing tetracycline.",
+      "rule_en": "(1) Tetracycline photosensitivity pearl: doxycycline equals HIGH photosensitivity; minocycline equals LOWEST photosensitivity in the class (note minocycline carries more vestibular dizziness and rare blue-gray hyperpigmentation/autoimmune lupus-like risk).",
+      "rule_ar": "(1) حساسية الشمس في التتراسيكلين: doxycycline عالية؛ minocycline الأقل في العائلة (لكنه أكثر في الدوخة والتصبغ الأزرق النادر).",
+      "trap_en": "Exam trap: automatically saying 'tetracycline equals severe sunburn' and picking minocycline (D)."
     },
     {
       "id": "RQ-ID-143",
@@ -1855,17 +1975,21 @@
         "E": "Amoxicillin"
       },
       "ans": "C",
-      "why_ar": "pinworm ينتقل بسهولة → عالج البيت كله وكرر بعد أسبوعين.",
+      "why_ar": "دواء mebendazole (جرعة 100 مجم مرة واحدة وتُكرر بعد أسبوعين) بديل ممتاز لـ pyrantel للدودة الدبوسية. لأن البيض بينتشر بسهولة، لازم نعالج كل أفراد البيت مع بعض، ونكرر بعد أسبوعين مع النظافة الدقيقة.",
       "wrong": {
-        "A": "لازم تكرار بعد أسبوعين.",
-        "B": "لازم كل البيت.",
-        "D": "مش للديدان الدبوسية.",
-        "E": "مضاد بكتيري مش للديدان."
+        "A": "Repeating the dose in 2 weeks is essential because anthelmintics kill adult worms, not eggs.\nالتكرار بعد أسبوعين ضروري لأن الدواء مش بيقتل البيض.",
+        "B": "Treating only the child leads to rapid household re-infestation.\nعلاج الطفل لوحده بيؤدي لعودة العدوى بسرعة من البيت.",
+        "D": "Metronidazole treats anaerobes and protozoa (like Giardia), not pinworm.\nدواء metronidazole للطفيليات الأولية واللاهوائيات مش الدودة الدبوسية.",
+        "E": "Amoxicillin is an antibacterial with zero activity against pinworm.\nدواء amoxicillin مضاد بكتيري مالوش أي تأثير على الديدان."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: علاج الطفل اللي عنده أعراض بس أو نسيان جرعة التكرار بعد أسبوعين.",
       "source": "PSC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Mebendazole (100 mg PO single dose, repeated in 2 weeks) is an effective alternative to pyrantel pamoate for pinworm (Enterobius vermicularis). Because pinworm eggs spread rapidly indoors, treat ALL household members simultaneously, repeat in 2 weeks, and reinforce strict hygiene.",
+      "rule_en": "(1) Pinworm medications in Canada: pyrantel pamoate (OTC, 11 mg/kg max 1 g) or mebendazole (100 mg). (2) Always treat entire household together AND repeat at 2 weeks (kills newly hatched larvae because drugs do not kill eggs).",
+      "rule_ar": "(1) أدوية الدودة الدبوسية في كندا: pyrantel pamoate (بدون روشتة، بالوزن) أو mebendazole. (2) عالج البيت كله سوا وكرر الجرعة بعد أسبوعين (عشان الدواء مش بيقتل البيض).",
+      "trap_en": "Exam trap: treating only the symptomatic child (B) or skipping the 2-week repeat dose (A)."
     },
     {
       "id": "RQ-ID-144",
@@ -1879,17 +2003,21 @@
         "E": "Pseudomonas aeruginosa (usually self-limited)"
       },
       "ans": "E",
-      "why_ar": "hot tub folliculitis = Pseudomonas وبيخف لوحده.",
+      "why_ar": "التهاب بصيلات الشعر بعد الجاكوزي (hot-tub folliculitis) سببه الكلاسيكي بكتيريا Pseudomonas aeruginosa في المياه الدافئة قليلة الكلور. في الشخص السليم غالباً بيخف لوحده خلال 7 إلى 10 أيام مع النظافة وتجنب الجاكوزي.",
       "wrong": {
-        "A": "فولليكوليت الجاكوزي سببه Pseudomonas مش فطريات.",
-        "B": "أشهر سبب folliculitis عموماً، بس الـ hot tub = Pseudomonas.",
-        "C": "مش مسبب التهاب البصيلات.",
-        "D": "مش المسبب المرتبط بالمية السخنة المكلورة."
+        "A": "Candida causes intertrigo or thrush, not classic hot-tub folliculitis.\nالفطريات مش سبب التهاب الجاكوزي.",
+        "B": "S. aureus causes ordinary folliculitis, whereas hot-tub exposure specifically points to Pseudomonas aeruginosa.\nبكتيريا S. aureus للالتهاب العادي، لكن الجاكوزي يعني Pseudomonas.",
+        "C": "E. coli does not classically cause hot-tub folliculitis.\nبكتيريا E. coli مش سبب الجاكوزي.",
+        "D": "Streptococci cause erysipelas/impetigo rather than hot-tub folliculitis.\nبكتيريا Streptococcus مش سبب التهاب الجاكوزي."
       },
-      "trap_ar": "Staph.",
+      "trap_ar": "فخ الامتحان: اختيار S. aureus ونسيان مفتاح الحل وهو 'hot tub'.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Hot-tub folliculitis is classically caused by Pseudomonas aeruginosa proliferating in inadequately chlorinated warm tubs or pools. In immunocompetent hosts it is usually self-limited and resolves within 7 to 10 days with skin hygiene and avoiding the tub until disinfected.",
+      "rule_en": "(1) Classic Pseudomonas skin/ear associations: hot-tub folliculitis (self-limited), swimmer's ear/otitis externa (topical cipro drops), diabetic puncture wound through sneaker. (2) Ordinary bacterial folliculitis/furuncles are usually S. aureus.",
+      "rule_ar": "(1) أشهر ارتباطات Pseudomonas في الجلد والأذن: جاكوزي، التهاب الأذن الخارجية (قطرة cipro)، وثقب الحذاء الرياضي. (2) التهاب بصيلات الشعر العادي غالباً S. aureus.",
+      "trap_en": "Exam trap: picking S. aureus (B) because staph causes routine folliculitis, ignoring the hot-tub clue."
     },
     {
       "id": "RQ-ID-146",
@@ -1903,17 +2031,21 @@
         "E": "Enterococcus"
       },
       "ans": "C",
-      "why_ar": "IVDU endocarditis = Staph aureus (tricuspid).",
+      "why_ar": "بكتيريا Staphylococcus aureus هي السبب الأول لالتهاب شغاف القلب في مستخدمي المخدرات بالحقن (IVDU)، وغالباً بتصيب الصمام الثلاثي الأيمن (tricuspid valve).",
       "wrong": {
-        "A": "سبب نادر للـendocarditis.",
-        "B": "ممكن بس أقل بكتير من Staph aureus.",
-        "D": "مرتبط بالأسنان.",
-        "E": "أشيع في كبار السن/بعد إجراءات المسالك، مش مدمني الحقن."
+        "A": "E. coli is an uncommon endocarditis pathogen.\nبكتيريا E. coli نادرة في التهاب شغاف القلب.",
+        "B": "Candida can occur rarely in IVDU but is far less common than S. aureus.\nالفطريات أقل شيوعاً بكتير من S. aureus.",
+        "D": "Viridans streptococci are linked to oral/dental seeding rather than IV drug use.\nبكتيريا viridans مرتبطة بالأسنان مش الحقن الوريدي.",
+        "E": "Enterococcus causes subacute endocarditis mainly from GI/GU sources in older men.\nبكتيريا Enterococcus مرتبطة بالجهاز البولي والهضمي في كبار السن."
       },
-      "trap_ar": "viridans.",
+      "trap_ar": "فخ الامتحان: اختيار viridans بدل S. aureus في الحقن الوريدي.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Staphylococcus aureus is the leading cause of infective endocarditis among people who inject drugs (IVDU), classically affecting the right-sided tricuspid valve.",
+      "rule_en": "(1) IVDU endocarditis equals S. aureus (tricuspid valve) — cover MSSA (cloxacillin/cefazolin) and add vancomycin if MRSA risk. (2) Native-valve subacute endocarditis post-dental equals viridans streptococci.",
+      "rule_ar": "(1) شغاف القلب في الحقن الوريدي = S. aureus (الصمام الأيمن). (2) بعد إجراءات الأسنان = viridans streptococci.",
+      "trap_en": "Exam trap: selecting Streptococcus viridans (D) instead of S. aureus in IVDU."
     },
     {
       "id": "RQ-ID-147",
@@ -1927,17 +2059,21 @@
         "E": "Proteus"
       },
       "ans": "A",
-      "why_ar": "lactose fermenters: E. coli, Klebsiella, Enterobacter.",
+      "why_ar": "بكتيريا E. coli وKlebsiella (ومعاهم Enterobacter) عصيات سالبة الجرام مخمرة للاكتوز وبتظهر كتير في مزارع البول.",
       "wrong": {
-        "B": "gram-positive.",
-        "C": "gram-positive.",
-        "D": "non-lactose fermenter.",
-        "E": "non-lactose fermenter."
+        "B": "Enterococcus is a Gram-positive coccus, not a Gram-negative rod.\nبكتيريا Enterococcus موجبة الجرام وكروية.",
+        "C": "S. saprophyticus is a Gram-positive coccus, not a Gram-negative rod.\nبكتيريا S. saprophyticus موجبة الجرام وكروية.",
+        "D": "Pseudomonas is a NON-lactose-fermenting Gram-negative rod.\nبكتيريا Pseudomonas غير مخمرة للاكتوز.",
+        "E": "Proteus is a NON-lactose-fermenting Gram-negative rod.\nبكتيريا Proteus غير مخمرة للاكتوز."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: اختيار Pseudomonas أو Proteus رغم إنهم غير مخمرين للاكتوز.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Escherichia coli and Klebsiella (along with Enterobacter) are lactose-fermenting Gram-negative rods frequently isolated in urinary tract infections.",
+      "rule_en": "(1) Lactose-fermenters (pink on MacConkey agar): E. coli, Klebsiella, Enterobacter. (2) Non-lactose-fermenters: Proteus, Pseudomonas, Salmonella, Shigella.",
+      "rule_ar": "(1) مخمرة للاكتوز: E. coli وKlebsiella وEnterobacter. (2) غير مخمرة: Proteus وPseudomonas وSalmonella وShigella.",
+      "trap_en": "Exam trap: picking Pseudomonas (D) or Proteus (E), both of which are NON-lactose fermenters."
     },
     {
       "id": "RQ-ID-148",
@@ -1951,17 +2087,21 @@
         "E": "Cefepime"
       },
       "ans": "C",
-      "why_ar": "ertapenem الكاربابينم الوحيد اللي مش بيغطي Pseudomonas.",
+      "why_ar": "دواء ertapenem هو الكاربابينم الوحيد المستخدم روتينياً في كندا اللي مش بيغطي Pseudomonas aeruginosa (ولا Acinetobacter). بينما ceftazidime وcefepime وmeropenem وpiperacillin-tazobactam كلهم بيغطوا Pseudomonas.",
       "wrong": {
-        "A": "بيغطي Pseudomonas، فمش هو الاستثناء.",
-        "B": "بيغطي Pseudomonas، فمش هو الاستثناء.",
-        "D": "بيغطي Pseudomonas، فمش هو الاستثناء.",
-        "E": "بيغطي Pseudomonas، فمش هو الاستثناء."
+        "A": "Ceftazidime is an antipseudomonal third-generation cephalosporin.\nدواء ceftazidime بيغطي Pseudomonas.",
+        "B": "Meropenem is an antipseudomonal carbapenem.\nدواء meropenem بيغطي Pseudomonas.",
+        "D": "Piperacillin-tazobactam is a classic antipseudomonal penicillin/beta-lactamase inhibitor.\nدواء piperacillin-tazobactam بيغطي Pseudomonas.",
+        "E": "Cefepime is an antipseudomonal fourth-generation cephalosporin.\nدواء cefepime بيغطي Pseudomonas."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: افتكار إن كل الكاربابينم بتغطي Pseudomonas زي بعض.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ertapenem is the ONE carbapenem in routine Canadian use that does NOT cover Pseudomonas aeruginosa (or Acinetobacter). Ceftazidime, cefepime, meropenem, and piperacillin-tazobactam all possess antipseudomonal activity.",
+      "rule_en": "(1) Classic PEBC carbapenem rule: ertapenem (once daily, great for ESBL/intra-abdominal/diabetic foot WITHOUT Pseudomonas risk) misses Pseudomonas and Acinetobacter. (2) Meropenem/imipenem cover Pseudomonas.",
+      "rule_ar": "(1) قاعدة الكاربابينم الكلاسيكية: ertapenem ممتاز ضد ESBL ومرة يومياً بس مش بيغطي Pseudomonas. (2) دواء meropenem وimipenem بيغطوا Pseudomonas.",
+      "trap_en": "Exam trap: thinking all carbapenems have identical antipseudomonal coverage."
     },
     {
       "id": "RQ-ID-150",
@@ -1975,17 +2115,21 @@
         "E": "Azithromycin"
       },
       "ans": "B",
-      "why_ar": "TMP-SMX أول اختيار لوقاية PJP.",
+      "why_ar": "دواء TMP-SMX هو الخط الأول للوقاية من التهاب الرئة بـ PJP/PCP عند مرضى الإيدز لما CD4 ينزل تحت 200 خلية/ميكرولتر (أو ضعف المناعة الشديد).",
       "wrong": {
-        "A": "للفطريات.",
-        "C": "للفيروسات.",
-        "D": "مش فعّال ضد PJP.",
-        "E": "لوقاية MAC."
+        "A": "Fluconazole has NO activity against Pneumocystis jirovecii.\nدواء fluconazole غير فعال ضد PJP.",
+        "C": "Acyclovir is an antiviral for herpes/varicella, not PJP.\nدواء acyclovir للفيروسات مش PJP.",
+        "D": "Amoxicillin lacks activity against Pneumocystis jirovecii.\nدواء amoxicillin غير فعال ضد PJP.",
+        "E": "Azithromycin does not prevent PJP (used historically for MAC prophylaxis when CD4 < 50).\nدواء azithromycin مش بيقي من PJP."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: اختيار fluconazole رغم إنه مش فعال ضد PJP.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Trimethoprim-sulfamethoxazole (TMP-SMX) is the first-line drug of choice for Pneumocystis jirovecii pneumonia (PJP/PCP) prophylaxis in patients with HIV when CD4 drops below 200 cells/uL (or other high-risk immunosuppression).",
+      "rule_en": "(1) HIV prophylaxis thresholds: PJP (CD4 < 200) equals TMP-SMX first-line (alternatives: dapsone after G6PD screen, atovaquone, pentamidine); Toxoplasma (CD4 < 100 and IgG+) equals TMP-SMX. (2) Fluconazole is for fungal infections, azithromycin historically for MAC (<50), acyclovir for HSV/VZV.",
+      "rule_ar": "(1) عتبات الوقاية في HIV: لـ PJP (أقل من 200) = TMP-SMX (بدائله dapsone بعد فحص G6PD أو atovaquone)؛ لـ Toxoplasma (أقل من 100) = TMP-SMX.",
+      "trap_en": "Exam trap: picking fluconazole (A) because Pneumocystis resembles a fungus, even though standard azoles do NOT treat or prevent PJP."
     },
     {
       "id": "RQ-ID-151",
@@ -1999,17 +2143,21 @@
         "E": "Chewed"
       },
       "ans": "B",
-      "why_ar": "cloxacillin امتصاصه أقل مع الأكل.",
+      "why_ar": "الأكل بيقلل امتصاص cloxacillin الفموي (ومعه penicillin V وampicillin) بشكل واضح. عشان كده لازم ينصح المريض ياخده على معدة فاضية — قبل الأكل بساعة أو بعد الأكل بساعتين.",
       "wrong": {
-        "A": "بيقلل الامتصاص.",
-        "C": "الأكل بيقلل امتصاصه.",
-        "D": "مش التعليمة؛ على معدة فاضية.",
-        "E": "مش التعليمة."
+        "A": "Milk and food substantially reduce cloxacillin absorption.\nاللبن والأكل بيقللوا امتصاص cloxacillin.",
+        "C": "Taking cloxacillin with meals lowers serum concentrations and risks treatment failure.\nالأكل بيقلل امتصاص cloxacillin وممكن يضعف فاعليته.",
+        "D": "Cloxacillin is usually dosed four times daily on an empty stomach, not bedtime only.\nدواء cloxacillin جرعته 4 مرات يومياً مش قبل النوم فقط.",
+        "E": "Cloxacillin capsules are swallowed whole with water, not chewed.\nكبسولات cloxacillin بتتبلع كاملة مش للمضغ."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: الخلط بين cloxacillin (معدة فاضية) وnitrofurantoin (مع الأكل).",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Food significantly impairs the oral absorption of cloxacillin (and penicillin V/ampicillin). Therefore, counsel patients to take cloxacillin on an EMPTY stomach—1 hour before or 2 hours after meals.",
+      "rule_en": "(1) Empty stomach oral antibiotics (1 h before or 2 h after food): cloxacillin, ampicillin, penicillin V (classic rule), tetracycline. (2) Take WITH food to boost absorption: nitrofurantoin, cefuroxime axetil.",
+      "rule_ar": "(1) مضادات على معدة فاضية: cloxacillin وampicillin وpenicillin V وtetracycline. (2) مضادات مع الأكل لزيادة الامتصاص: nitrofurantoin وcefuroxime axetil.",
+      "trap_en": "Exam trap: confusing cloxacillin (empty stomach) with nitrofurantoin or cefuroxime axetil (with food)."
     },
     {
       "id": "RQ-ID-152",
@@ -2023,17 +2171,21 @@
         "E": "No interactions"
       },
       "ans": "B",
-      "why_ar": "terbinafine strong CYP2D6 inhibitor → يرفع TCAs, metoprolol.",
+      "why_ar": "دواء terbinafine مثبط قوي لإنزيم CYP2D6 (على عكس مضادات الفطريات الأزول اللي بتثبط CYP3A4 أو CYP2C9). عشان كده بيرفع مستوى أدوية CYP2D6 زي nortriptyline وmetoprolol وvenlafaxine، وبيقلل تحويل أدوية زي codeine وtamoxifen لصورتها النشطة.",
       "wrong": {
-        "A": "مش آليته؛ المشكلة تثبيط 2D6.",
-        "C": "هو مثبط 2D6 مش محفّز 3A4.",
-        "D": "تيربينافين مثبط CYP2D6 مش inducer.",
-        "E": "فيه."
+        "A": "Terbinafine is not primarily known as a P-gp inducer.\nدواء terbinafine مش محفز لـ P-gp.",
+        "C": "Terbinafine is a CYP2D6 inhibitor, not a CYP3A4 inducer.\nدواء terbinafine مثبط لـ CYP2D6 مش محفز لـ CYP3A4.",
+        "D": "Terbinafine is not a CYP1A2 inducer.\nدواء terbinafine مش محفز لـ CYP1A2.",
+        "E": "Oral terbinafine has clinically significant CYP2D6 interactions with TCAs, beta-blockers, and tamoxifen.\nفيه تفاعلات مهمة جداً مع أدوية CYP2D6."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: تجميع terbinafine مع الأزولات كمثبط لـ CYP3A4 بدل CYP2D6.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Terbinafine is a strong CYP2D6 inhibitor (unlike azole antifungals, which primarily inhibit CYP3A4 or CYP2C9). Therefore, terbinafine raises plasma levels of CYP2D6 substrates such as nortriptyline/TCAs, metoprolol, and venlafaxine, while lowering active conversion of codeine/tramadol and tamoxifen.",
+      "rule_en": "(1) Antifungal CYP signature cheat sheet: terbinafine = CYP2D6 inhibitor; fluconazole = CYP2C9/2C19/3A4 inhibitor; itraconazole/ketoconazole/voriconazole = strong CYP3A4 inhibitors. (2) Also check baseline and periodic LFTs for oral terbinafine.",
+      "rule_ar": "(1) خريطة تفاعلات مضادات الفطريات: terbinafine يثبط CYP2D6؛ fluconazole يثبط CYP2C9 و2C19 و3A4؛ itraconazole وketoconazole يثبطوا CYP3A4 بقوة. (2) راقب إنزيمات الكبد لـ terbinafine الفموي.",
+      "trap_en": "Exam trap: grouping terbinafine with azoles as a CYP3A4 inhibitor instead of remembering CYP2D6."
     },
     {
       "id": "RQ-ID-154",
@@ -2047,17 +2199,21 @@
         "E": "IV therapy"
       },
       "ans": "D",
-      "why_ar": "CURB-65 0–1 = outpatient؛ التحسن الإكلينيكي خلال 48–72 ساعة.",
+      "why_ar": "درجة CURB-65 صفر أو 1 تعني التهاب رئوي بسيط مناسب للعلاج في البيت. المتابعة بتكون سريرية: الحرارة والأعراض الحادة بتتحسن خلال 48 إلى 72 ساعة، بينما تحسن صورة الأشعة بيتأخر من 4 إلى 8 أسابيع.",
       "wrong": {
-        "A": "الأشعة بتتأخر في التحسن أسابيع.",
-        "B": "محتاج مضاد.",
-        "C": "خطر منخفض فعلاج خارجي.",
-        "E": "CURB-65 = 1 → outpatient oral."
+        "A": "Chest X-ray abnormalities take weeks to resolve; repeating at 3 days does not confirm early cure.\nالأشعة بتاخد أسابيع عشان تنضف ومش مناسبة في اليوم التالت.",
+        "B": "Bacterial CAP requires appropriate empiric antibiotic therapy.\nالالتهاب الرئوي محتاج مضاد حيوي مناسب.",
+        "C": "CURB-65 of 1 is low risk and suitable for outpatient care, not ICU admission.\nدرجة 1 بسيطة ومناسبة للبيت مش العناية المركزة.",
+        "E": "Oral outpatient therapy is appropriate for CURB-65 of 0 to 1 when the patient can tolerate oral meds.\nالعلاج الفموي مناسب لدرجة 0 إلى 1."
       },
-      "trap_ar": "X-ray.",
+      "trap_ar": "فخ الامتحان: تكرار الأشعة في اليوم التالت أو إدخال مريض CURB-65 = 1 العناية المركزة.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A CURB-65 score of 0 or 1 indicates mild CAP suitable for outpatient treatment. Monitor clinical response: fever and acute symptoms typically improve within 48 to 72 hours, whereas radiographic chest X-ray clearing lags behind by 4 to 8 weeks.",
+      "rule_en": "(1) CAP expected clinical recovery: fever drops and patient feels better within 48 to 72 hours. (2) Chest X-ray lags weeks behind clinical cure — do NOT repeat CXR at day 3 to judge early treatment success.",
+      "rule_ar": "(1) التحسن السريري المتوقع في CAP: الحرارة بتتحسن خلال 48 إلى 72 ساعة. (2) أشعة الصدر بتتأخر أسابيع؛ ماتكررهاش في اليوم التالت.",
+      "trap_en": "Exam trap: picking repeat chest X-ray at day 3 (A) or admitting a CURB-65 = 1 patient to ICU (C)."
     },
     {
       "id": "RQ-ID-155",
@@ -2098,17 +2254,21 @@
         "E": "Kills insects"
       },
       "ans": "B",
-      "why_ar": "DEET طارد للحشرات اللي بتعض مش اللي بتلسع.",
+      "why_ar": "مادة DEET بتطرد الحشرات اللي بتعض (البعوض والقراد والذباب الأسود) فبتقلل أمراض زي Lyme وWest Nile. لكنها مش بتحمي من الحشرات اللي بتلسع (النحل والدبابير) ومش بتقتل الحشرات.",
       "wrong": {
-        "A": "لا يحمي من اللدغ.",
-        "C": "الواقي الأول وبعدين DEET.",
-        "D": "على الجلد المكشوف.",
-        "E": "طارد مش قاتل."
+        "A": "DEET repels biting insects (mosquitoes, ticks), NOT stinging insects like bees or wasps.\nدواء DEET مش بيطرد النحل أو الدبابير.",
+        "C": "Apply sunscreen FIRST and DEET on top (wait ~20 min) so sunscreen efficacy is maintained.\nواقي الشمس بيتحط الأول ثم DEET فوقه.",
+        "D": "Never apply DEET under clothing, as it increases systemic absorption and irritation.\nممنوع تحط DEET تحت الملابس لأنه بيزود الامتصاص.",
+        "E": "DEET is a repellent that masks human scent; it does not kill insects.\nدواء DEET طارد للحشرات مش مبيد بيقتلها."
       },
-      "trap_ar": "bees.",
+      "trap_ar": "فخ الامتحان: افتكار إن DEET بيطرد النحل والدبابير، أو بيتحط قبل واقي الشمس.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "DEET repels BITING insects and arthropods (mosquitoes, ticks, blackflies), reducing vector-borne diseases like West Nile and Lyme disease. It does NOT repel or protect against stinging insects (bees, wasps, hornets) and does NOT kill insects.",
+      "rule_en": "(1) DEET counseling (Canada): apply SUNSCREEN first, wait ~20 min, then apply DEET on top (do not use combo sunscreen+DEET products); avoid applying under clothing or on irritated skin. (2) Age limits (Health Canada): avoid under 6 months; 6 mo to 2 yr max 10 percent once daily; 2 to 12 yr max 10 percent up to 3 times daily; 12+ yr max 30 percent.",
+      "rule_ar": "(1) نصائح DEET في كندا: ضع واقي الشمس الأول ثم DEET فوقه بعد 20 دقيقة (تجنب المنتجات المختلطة)؛ وماتحطوش تحت الملابس. (2) حدود العمر: ممنوع تحت 6 شهور؛ من 6 شهور لسنتين حتى 10% مرة يومياً؛ من 2 إلى 12 سنة حتى 10% حتى 3 مرات؛ فوق 12 سنة حتى 30%.",
+      "trap_en": "Exam trap: thinking DEET repels bees/wasps (A) or goes UNDER sunscreen (C)."
     },
     {
       "id": "RQ-ID-162",
@@ -2122,17 +2282,21 @@
         "E": "Exercise"
       },
       "ans": "D",
-      "why_ar": "TSS مرتبط بالتامبون فائق الامتصاص لمدة طويلة.",
+      "why_ar": "متلازمة الصدمة التسممية (TSS) مرض نادر وقاتل بتسببه سموم S. aureus ومرتبط بقوة بالاستخدام المطول للفوط الداخلية (تامبون) فائقة الامتصاص. لازم تغيير التامبون كل 4 إلى 8 ساعات واستخدام أقل درجة امتصاص مناسبة.",
       "wrong": {
-        "A": "الأكل مالوش علاقة بالـTSS؛ السبب سموم staph مع تامبون طويل.",
-        "B": "حبوب منع الحمل مش بتزوّد TSS؛ الخطر من التامبون فائق الامتصاص أو الإسفنج/الكاب لمدة طويلة.",
-        "C": "المضادات الحيوية مش عامل خطر لـTSS؛ بالعكس بتستخدم في علاجه.",
-        "E": "الرياضة مش عامل خطر؛ الخطر من ترك التامبون فترة طويلة."
+        "A": "Diet is not a risk factor for toxic shock syndrome.\nالنظام الغذائي مش عامل خطر لـ TSS.",
+        "B": "Oral contraceptives are not a risk factor for TSS.\nحبوب منع الحمل مش عامل خطر لـ TSS.",
+        "C": "Antibiotics treat rather than cause TSS.\nالمضادات الحيوية بتعالج TSS مش بتسببه.",
+        "E": "Exercise does not cause TSS.\nالرياضة مش سبب لـ TSS."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: اختيار حبوب منع الحمل بدل التامبون فائق الامتصاص.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Menstrual toxic shock syndrome (TSS) is a rare, life-threatening toxin-mediated illness (S. aureus TSST-1) strongly associated with prolonged use of superabsorbent tampons. Counsel users to select the lowest absorbency needed and change every 4 to 8 hours.",
+      "rule_en": "(1) TSS prevention pearl: lowest effective tampon absorbency, change every 4 to 8 hours, consider alternating with external pads overnight. (2) Warning signs: sudden high fever, sunburn-like rash, hypotension, vomiting/diarrhea — remove tampon and go to ER immediately.",
+      "rule_ar": "(1) الوقاية من TSS: أقل درجة امتصاص، التغيير كل 4 إلى 8 ساعات، والبديل بفوط خارجية ليلاً. (2) علامات الطوارئ: حرارة عالية مفاجئة، طفح زي حرق الشمس، هبوط ضغط، قيء — شيل التامبون وتوجه للطوارئ فوراً.",
+      "trap_en": "Exam trap: picking oral contraceptives (B) instead of prolonged superabsorbent tampon use."
     },
     {
       "id": "RQ-ID-166",
@@ -2146,17 +2310,21 @@
         "E": "Amoxicillin-clavulanate"
       },
       "ans": "A",
-      "why_ar": "clindamycin suspension: room temperature (التلاجة تخليه تقيل). معظم الـ beta-lactam suspensions في التلاجة (amox-clav لازم، 10 أيام).",
+      "why_ar": "شراب clindamycin بعد التحضير لازم يتحفظ في درجة حرارة الغرفة مش التلاجة، لأن التبريد بيخليه تقيل جداً وصعب في السكب وقياس الجرعة. (أدوية تانية بتتحفظ في حرارة الغرفة: azithromycin وclarithromycin وcefixime وTMP-SMX).",
       "wrong": {
-        "B": "الثلاجة مفضلة أو لازمة للطعم والثبات؛ اللي ماينفعش في التلاجة clindamycin (بيتقل).",
-        "C": "الثلاجة مفضلة أو لازمة للطعم والثبات؛ اللي ماينفعش في التلاجة clindamycin (بيتقل).",
-        "D": "الثلاجة مفضلة أو لازمة للطعم والثبات؛ اللي ماينفعش في التلاجة clindamycin (بيتقل).",
-        "E": "الثلاجة مفضلة أو لازمة للطعم والثبات؛ اللي ماينفعش في التلاجة clindamycin (بيتقل)."
+        "B": "Reconstituted cephalexin suspension is refrigerated and stable for 14 days.\nشراب cephalexin بيتحفظ في التلاجة لمدة 14 يوم.",
+        "C": "Reconstituted amoxicillin suspension can be refrigerated (improves taste; 14 days).\nشراب amoxicillin مسموح يتحفظ في التلاجة.",
+        "D": "Reconstituted cefprozil suspension is refrigerated (14 days).\nشراب cefprozil بيتحفظ في التلاجة.",
+        "E": "Reconstituted amoxicillin-clavulanate MUST be refrigerated (10 days) to prevent rapid clavulanate degradation.\nشراب amoxicillin-clavulanate لازم يتحفظ في التلاجة (10 أيام) عشان clavulanate بيتكسر بسرعة."
       },
-      "trap_ar": "افتكر الأدوية اللي ممنوع تلاجة: clindamycin، clarithromycin، azithromycin، cefixime، co-trimoxazole.",
+      "trap_ar": "فخ الامتحان: افتكار إن كل شرابات المضادات الحيوية بعد التحضير بتتحط في التلاجة.",
       "source": "CPS monographs · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Reconstituted oral CLINDAMYCIN suspension must be stored at ROOM temperature because refrigeration causes it to thicken and become difficult to pour and accurately measure. (Other room-temp antibiotic liquids: azithromycin, clarithromycin, cefixime, TMP-SMX.)",
+      "rule_en": "(1) DO NOT refrigerate (room temp): clindamycin, clarithromycin, azithromycin, cefixime, TMP-SMX. (2) MUST/routinely refrigerate: amoxicillin-clavulanate (mandatory, 10 days!), cephalexin (14 days), cefprozil (14 days), amoxicillin (often fridge for palatability, 14 days).",
+      "rule_ar": "(1) ممنوع التلاجة (حرارة الغرفة): clindamycin وclarithromycin وazithromycin وcefixime وTMP-SMX. (2) تتحفظ في التلاجة: amoxicillin-clavulanate (إلزامي 10 أيام!) وcephalexin وcefprozil.",
+      "trap_en": "Exam trap: thinking ALL reconstituted antibiotic suspensions go in the fridge (especially amoxicillin-clavulanate vs clindamycin)."
     },
     {
       "id": "RQ-ID-169",
@@ -2170,17 +2338,21 @@
         "E": "Ophthalmologic (retinal) exam for long-term use"
       },
       "ans": "E",
-      "why_ar": "retinopathy مع الاستخدام الطويل (خصوصًا hydroxychloroquine في SLE/RA).",
+      "why_ar": "الاستخدام طويل المدى لـ chloroquine أو hydroxychloroquine (في الذئبة الحمراء أو الروماتويد) بيحمل خطر تلف دائم في شبكية العين. لازم فحص قاع عين وشبكية أساسي ومتابعة دورية (مع إبقاء جرعة hydroxychloroquine عند 5 مجم/كجم أو أقل).",
       "wrong": {
-        "A": "مالوش علاقة؛ الخطر على الشبكية.",
-        "B": "السمع مش المتابعة الأساسية.",
-        "C": "مش الأولوية؛ الشبكية هي الأهم.",
-        "D": "QT في حالات خاصة بس."
+        "A": "Pulmonary function tests are required for drugs like amiodarone or bleomycin, not hydroxychloroquine.\nوظائف الرئة لـ amiodarone مش hydroxychloroquine.",
+        "B": "Routine audiometry is for aminoglycosides/cisplatin, not long-term hydroxychloroquine.\nقياس السمع للأمينوجليكوزيد مش hydroxychloroquine.",
+        "C": "Liver tests alone miss the defining irreversible retinal toxicity of long-term hydroxychloroquine.\nتحاليل الكبد لوحدها بتفوت خطر تلف الشبكية الدائم.",
+        "D": "Universal baseline ECG is not the hallmark mandatory screen compared with retinal examination.\nرسم القلب مش الفحص الأساسي المميز زي فحص الشبكية."
       },
-      "trap_ar": "LFT علشان \"كل دواء يتعمله LFT\".",
+      "trap_ar": "فخ الامتحان: اختيار تحاليل الكبد فقط ونسيان خطر شبكية العين المميز.",
       "source": "CPS · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Long-term chloroquine or hydroxychloroquine (used in SLE/RA) carries a risk of irreversible bull's-eye retinal maculopathy. Obtain a baseline ophthalmologic (retinal) exam and schedule periodic screening (keep hydroxychloroquine daily dose at 5 mg/kg real body weight or less).",
+      "rule_en": "(1) Hydroxychloroquine monitoring: baseline retinal exam (then annual screening after 5 years, earlier if high-risk/renal/tamoxifen). (2) Keep dose 5 mg/kg actual body weight or less per day.",
+      "rule_ar": "(1) متابعة hydroxychloroquine: فحص شبكية أساسي (ثم سنوي بعد 5 سنين أو أبكر مع عوامل خطر). (2) حافظ على الجرعة 5 مجم/كجم أو أقل من الوزن الفعلي يومياً.",
+      "trap_en": "Exam trap: picking LFTs only (C) assuming every chronic drug just needs liver checks."
     },
     {
       "id": "RQ-ID-172",
@@ -2194,17 +2366,21 @@
         "E": "Dysglycemia (hypo/hyperglycemia), tendinopathy, aortic aneurysm, QT, neuropathy"
       },
       "ans": "E",
-      "why_ar": "FQs: tendon rupture، dysglycemia، QT، peripheral neuropathy، CNS، aortic aneurysm، C. difficile.",
+      "why_ar": "تحذيرات Health Canada لعائلة الفلوروكينولون بتشمل: اضطراب السكر (هبوط وارتفاع خصوصاً لكبار السن ومرضى السكر)، التهاب وتمزق الأوتار، تمدد الشريان الأورطي، إطالة QT، اعتلال الأعصاب، وآثار عصبية نفسية.",
       "wrong": {
-        "A": "أثر phenytoin.",
-        "B": "أثر statins.",
-        "C": "مش من آثار FQ.",
-        "D": "مش التحذير الرئيسي لـ FQ."
+        "A": "Gingival hyperplasia is classically caused by phenytoin, cyclosporine, or calcium channel blockers.\nتضخم اللثة من phenytoin وcyclosporine وحاصرات الكالسيوم.",
+        "B": "Rhabdomyolysis is classically linked to statins or daptomycin, not the main Health Canada FQ warning.\nانحلال العضلات مرتبط بالستاتين وdaptomycin.",
+        "C": "Gout is linked to thiazides/pyrazinamide, not fluoroquinolones.\nالنقرس مرتبط بالثيازيد مش الفلوروكينولون.",
+        "D": "Nephrotoxicity is the hallmark of aminoglycosides/vancomycin, not the primary FQ class warning.\nسمية الكلى هي العلامة المميزة للأمينوجليكوزيد."
       },
-      "trap_ar": "rhabdomyolysis.",
+      "trap_ar": "فخ الامتحان: اختيار انحلال العضلات (ستاتين/daptomycin) أو تضخم اللثة (phenytoin).",
       "source": "Health Canada FQ 2017 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Health Canada class warnings for systemic fluoroquinolones highlight dysglycemia (severe hypoglycemia and hyperglycemia, especially in older diabetic patients), tendinopathy/tendon rupture, aortic aneurysm/dissection, QT prolongation, peripheral neuropathy, CNS effects, and C. difficile.",
+      "rule_en": "(1) Fluoroquinolone warning cluster: tendon rupture, dysglycemia, aortic aneurysm, QT prolongation, peripheral neuropathy, CNS/psych effects. (2) Avoid routine use when safer options exist (simple cystitis, sinusitis, mild AECOPD).",
+      "rule_ar": "(1) مجموعة تحذيرات الفلوروكينولون: تمزق الأوتار، اضطراب السكر، تمدد الأورطي، إطالة QT، اعتلال الأعصاب، وآثار نفسية/عصبية. (2) تجنبها في العدوى البسيطة.",
+      "trap_en": "Exam trap: choosing rhabdomyolysis (statins/daptomycin) or gingival hyperplasia (phenytoin/nifedipine/cyclosporine)."
     },
     {
       "id": "RQ-ID-174",
@@ -2218,17 +2394,21 @@
         "E": "No change"
       },
       "ans": "A",
-      "why_ar": "bacterial: neutrophils، glucose واطي، protein عالي، lactate عالي.",
+      "why_ar": "التهاب السحايا الفيروسي بيتميز بزيادة كرات الدم البيضاء (غالباً lymphocytes)، جلوكوز طبيعي، وبروتين طبيعي أو مرتفع قليلاً (لاكتات طبيعي). أما البكتيري فبيعمل neutrophils عالية، جلوكوز واطي جداً، بروتين عالي جداً، ولاكتات عالي.",
       "wrong": {
-        "B": "ده البكتيري.",
-        "C": "ده البكتيري.",
-        "D": "ده البكتيري.",
-        "E": "فيه WBC عالي (lymphocytes)، مش طبيعي."
+        "B": "Very low CSF glucose is characteristic of bacterial (or fungal/TB) meningitis, not viral.\nالجلوكوز الواطي جداً خاص بالسحايا البكتيرية أو الفطرية/السل.",
+        "C": "Neutrophil predominance and very high protein describe bacterial meningitis.\nزيادة neutrophils والبروتين العالي جداً للبكتيري.",
+        "D": "High CSF lactate strongly favours bacterial meningitis.\nارتفاع اللاكتات بيشير للبكتيري.",
+        "E": "Viral meningitis still causes characteristic WBC pleocytosis and mild protein changes.\nالتهاب السحايا الفيروسي بيعمل زيادة واضحة في lymphocytes."
       },
-      "trap_ar": "protein — بيزيد في الاتنين.",
+      "trap_ar": "فخ الامتحان: الاعتماد على البروتين لوحده (لأنه بيعلى في الاتنين!) بدل فحص الجلوكوز ونوع الخلايا.",
       "source": "TC · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Viral (aseptic) meningitis classically displays elevated WBCs with lymphocyte predominance, NORMAL glucose, and normal to mildly elevated protein (normal lactate). By contrast, bacterial meningitis shows neutrophil predominance, very LOW glucose, markedly elevated protein, and elevated lactate.",
+      "rule_en": "(1) Quick CSF contrast: Bacterial equals neutrophils, LOW glucose, HIGH protein, HIGH lactate; Viral equals lymphocytes, NORMAL glucose, mildly elevated protein.",
+      "rule_ar": "(1) مقارنة سريعة للسائل النخاعي: البكتيري = neutrophils، جلوكوز واطي، بروتين عالي، لاكتات عالي؛ الفيروسي = lymphocytes، جلوكوز طبيعي، بروتين مرتفع قليلاً.",
+      "trap_en": "Exam trap: relying solely on elevated protein (which rises in both!) instead of checking glucose and cell differential."
     },
     {
       "id": "RQ-ID-186",
@@ -2242,17 +2422,21 @@
         "E": "Avoid sun exposure"
       },
       "ans": "A",
-      "why_ar": "tablets مع أو من غير أكل.",
+      "why_ar": "أقراص azithromycin ممكن تتاخد مع الأكل أو من غير أكل (ومع الأكل بتقلل اضطراب المعدة والغثيان الشائع). وكمان مالهاش تفاعلات CYP3A4 مهمة (عكس clarithromycin).",
       "wrong": {
-        "B": "tetracyclines/FQ.",
-        "C": "الأقراص ممكن مع أو بدون أكل.",
-        "D": "مش interaction.",
-        "E": "ده للـ tetracyclines."
+        "B": "Dairy/calcium separation applies to tetracyclines and fluoroquinolones, not azithromycin.\nالفصل عن الألبان خاص بالتتراسيكلين والفلوروكينولون.",
+        "C": "Azithromycin tablets do not require an empty stomach (unlike older erythromycin formulations/cloxacillin).\nأقراص azithromycin مش محتاجة معدة فاضية.",
+        "D": "Azithromycin does not cause a disulfiram-like alcohol reaction (unlike metronidazole).\nدواء azithromycin مش بيعمل تفاعل disulfiram مع الكحول.",
+        "E": "Severe photosensitivity is associated with doxycycline/TMP-SMX/FQs, not azithromycin.\nحساسية الشمس الشديدة خاصة بـ doxycycline وTMP-SMX مش azithromycin."
       },
-      "trap_ar": "dairy.",
+      "trap_ar": "فخ الامتحان: الخلط مع شرط الفصل عن الألبان (ده خاص بالتتراسيكلين والفلوروكينولون).",
       "source": "CPS · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Azithromycin tablets can be taken with or without food (taking with food helps minimize common GI upset like nausea/diarrhea). It also does not have major CYP3A4 drug interactions (unlike clarithromycin).",
+      "rule_en": "(1) Azithromycin counseling: with or without food (Z-pak convenience), GI upset is common, separate liquid/capsules? (tablets fine with food; watch antacids containing Al/Mg which lower peak concentration), slight QT caution in high-risk patients.",
+      "rule_ar": "(1) نصائح azithromycin: الأقراص مع أو بدون أكل، اضطراب المعدة شائع، وحذر بسيط من QT في مرضى القلب العالي الخطر.",
+      "trap_en": "Exam trap: confusing azithromycin with tetracycline/fluoroquinolone dairy separation (B) or strict empty-stomach dosing (C)."
     },
     {
       "id": "RQ-ID-187",
@@ -2266,17 +2450,21 @@
         "E": "Prophylactic vancomycin for all"
       },
       "ans": "B",
-      "why_ar": "الجراثيم spores؛ الكحول مش بيقتلها.",
+      "why_ar": "بكتيريا C. difficile بتكوّن جراثيم (spores) مقاومة لمطهرات الكحول. عشان كده السيطرة عليها بتتطلب احتياطات تلامس (قفازات ورداء)، غسيل اليدين بالماء والصابون (الكحول مش بيقتل الجراثيم)، وتنظيف الأسطح بمواد قاتلة للجراثيم.",
       "wrong": {
-        "A": "مش airborne؛ contact precautions.",
-        "C": "لحد 48 ساعة بعد الإسهال.",
-        "D": "مش بيقتل spores.",
-        "E": "مش موصى به."
+        "A": "Masks for visitors alone fail to stop spore transmission via hands and surfaces.\nالكمامات للزوار لوحدها مش بتمنع انتقال الجراثيم.",
+        "C": "Contact isolation continues during diarrhea and typically 48 hours after resolution, not just until the first dose.\nالعزل بيستمر لحد توقف الإسهال عادة بـ 48 ساعة.",
+        "D": "Alcohol-based hand rub does NOT reliably kill C. difficile spores; soap and water are mandatory.\nالكحول مش بيقتل جراثيم C. difficile؛ الماء والصابون إلزامي.",
+        "E": "Prophylactic vancomycin for unaffected patients is not indicated and harms gut flora.\nصرف vancomycin وقائي للجميع غير مناسب وضار."
       },
-      "trap_ar": "alcohol rub.",
+      "trap_ar": "فخ الامتحان: اختيار الكحول المطهر (D) ونسيان إنه مش بيقتل جراثيم C. difficile.",
       "source": "PHAC / AMMI · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clostridioides difficile produces hardy spores resistant to alcohol-based hand rubs. Outbreak control requires contact precautions (gloves and gowns), handwashing strictly with SOAP AND WATER, and sporicidal environmental cleaning (e.g., diluted bleach).",
+      "rule_en": "(1) C. difficile infection-control triad: Contact precautions (gloves + gown), Soap-and-water handwashing (NOT alcohol rub alone!), Sporicidal room cleaning.",
+      "rule_ar": "(1) ثلاثي مكافحة C. difficile: عزل تلامس (قفازات ورداء)، غسيل إيدين بالماء والصابون، وتنظيف بمطهر قاتل للجراثيم.",
+      "trap_en": "Exam trap: choosing alcohol hand rub (D) thinking it kills all germs reliably."
     },
     {
       "id": "RQ-ID-188",
@@ -2290,17 +2478,21 @@
         "E": "Age > 65"
       },
       "ans": "D",
-      "why_ar": "معايير التحويل: stable، بيبلع، GI شغال، تحسن.",
+      "why_ar": "عدم قدرة المريض على امتصاص الدواء الفموي (قيء مستمر، إسهال شديد، أو سوء امتصاص) أو عدم استقرار العلامات الحيوية بيمنع التحويل من وريدي لفموي. أما السن لوحده أو الكحة البسيطة أو الستاتين فمش موانع.",
       "wrong": {
-        "A": "الكحة بتطول وده متوقع.",
-        "B": "مالوش علاقة بالامتصاص.",
-        "C": "cipro oral متاح.",
-        "E": "مش مانع."
+        "A": "Mild persistent cough is expected during recovery and does not block oral step-down.\nالكحة البسيطة المتبقية متوقعة ومش مانع للتحويل.",
+        "B": "Being on a statin does not prevent oral antibiotic step-down (just check interactions).\nأخذ ستاتين مش مانع للتحويل الفموي.",
+        "C": "Pseudomonas can be stepped down orally if susceptible to ciprofloxacin or levofloxacin.\nلو البكتيريا حساسة، ممكن التحويل الفموي لـ ciprofloxacin.",
+        "E": "Age over 65 alone is never a barrier to oral step-down.\nالسن لوحده مش مانع للتحويل الفموي."
       },
-      "trap_ar": "pseudomonas.",
+      "trap_ar": "فخ الامتحان: افتكار إن سن فوق 65 أو وجود Pseudomonas بيمنع التحويل الفموي (رغم وجود ciprofloxacin فموي).",
       "source": "AMMI IV-PO · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "An inability to absorb oral medications (persistent vomiting, severe diarrhea, ileus, or malabsorption) or unstable vital signs prevents IV-to-oral antibiotic step-down. Age alone, mild residual cough, or statin therapy are NOT barriers.",
+      "rule_en": "(1) Four IV-to-PO step-down prerequisites: improving symptoms, afebrile/stable vitals, intact GI absorption/oral intake, and an available susceptible oral equivalent.",
+      "rule_ar": "(1) شروط التحويل الأربعة: تحسن إكلينيكي، استقرار حيوي واختفاء الحرارة، قدرة الأمعاء على الامتصاص، وتوفر بديل فموي مناسب.",
+      "trap_en": "Exam trap: thinking age > 65 (E) or Pseudomonas alone (C, oral ciprofloxacin exists!) blocks oral step-down."
     },
     {
       "id": "RQ-ID-195",
@@ -2314,17 +2506,21 @@
         "E": "CBC (anemia, neutropenia)"
       },
       "ans": "E",
-      "why_ar": "AZT bone marrow suppression.",
+      "why_ar": "دواء zidovudine (AZT) من أدوية HIV بيسبب تثبيط نخاع العظم (أنيميا ونقص neutrophils). عشان كده لازم نتابع صورة الدم الكاملة (CBC) بانتظام.",
       "wrong": {
-        "A": "مش متأثرة؛ الخطر bone marrow.",
-        "B": "مش متأثر.",
-        "C": "للـ PIs.",
-        "D": "للـ didanosine."
+        "A": "Thyroid monitoring is not the hallmark lab for zidovudine.\nالغدة الدرقية مش المتابعة المميزة لـ zidovudine.",
+        "B": "Uric acid monitoring is not the classic zidovudine lab.\nحمض اليوريك مش المتابعة المميزة لـ zidovudine.",
+        "C": "Dyslipidemia is classically monitored with protease inhibitors/boosters rather than zidovudine.\nالدهون خاصة أكثر بمثبطات البروتياز مش zidovudine.",
+        "D": "Lipase (pancreatitis) is classically linked to older didanosine/stavudine, not zidovudine.\nالليبيز مرتبط أكثر بـ didanosine القديم مش zidovudine."
       },
-      "trap_ar": "lipids.",
+      "trap_ar": "فخ الامتحان: الخلط بين متابعة صورة الدم مع zidovudine ومتابعة الدهون مع مثبطات البروتياز.",
       "source": "CPS · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Zidovudine (AZT), an HIV nucleoside reverse transcriptase inhibitor, causes significant bone marrow suppression (anemia, neutropenia, macrocytosis). Monitor CBC periodically during therapy.",
+      "rule_en": "(1) Classic HIV NRTI lab/toxicity pearls: zidovudine equals anemia/neutropenia (CBC); tenofovir DF (TDF) equals renal toxicity/bone loss (eGFR, urine protein); abacavir equals HLA-B*5701 hypersensitivity screen before starting!",
+      "rule_ar": "(1) أهم متابعات أدوية HIV: دواء zidovudine = صورة دم CBC (أنيميا)؛ TDF = الكلى والعظام؛ abacavir = فحص جين HLA-B*5701 قبل البدء.",
+      "trap_en": "Exam trap: confusing zidovudine hematologic monitoring (CBC) with protease-inhibitor lipid monitoring (C)."
     },
     {
       "id": "RQ-ID-199",
@@ -2338,17 +2534,21 @@
         "E": "Urgent referral (ophthalmology) and start oral antiviral (valacyclovir/famciclovir/acyclovir) ASAP"
       },
       "ans": "E",
-      "why_ar": "خطر على العين؛ طوارئ.",
+      "why_ar": "الحزام الناري اللي بيصيب الجبهة أو طرف الأنف أو الجفن (herpes zoster ophthalmicus) حالة طوارئ بتهدد البصر! لازم تحويل عاجل لطبيب عيون وبدء مضاد فيروسات فموي (valacyclovir أو famciclovir أو acyclovir) في أسرع وقت.",
       "wrong": {
-        "A": "مش كفاية؛ محتاج systemic antiviral مع عيون.",
-        "B": "من غير antiviral خطر.",
-        "C": "خطر على البصر؛ لازم فوراً.",
-        "D": "مش علاج للعدوى."
+        "A": "Topical trifluridine alone is inadequate for herpes zoster ophthalmicus; systemic oral antivirals plus ophthalmology assessment are mandatory.\nالقطرة لوحدها مش كافية؛ لازم مضاد فيروسات فموي وتحويل عاجل للعيون.",
+        "B": "Corticosteroids alone without antivirals worsen viral replication and risk corneal loss.\nالكورتيزون لوحده بيزود نشاط الفيروس ويهدد العين.",
+        "C": "Delaying 72 hours threatens irreversible vision loss.\nالتأخير 72 ساعة بيهدد بفقدان البصر.",
+        "D": "Calamine lotion only soothes minor itching and provides no antiviral or eye protection.\nدهان calamine للتهدئة فقط ومش بيحمي العين."
       },
-      "trap_ar": "trifluridine.",
+      "trap_ar": "فخ الامتحان: الاكتفاء بقطرة trifluridine لوحدها أو الانتظار 72 ساعة مما يهدد البصر.",
       "source": "TC · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Herpes zoster (shingles) involving the forehead, nose tip (Hutchinson sign), or eyelid is herpes zoster ophthalmicus—a sight-threatening emergency. Immediately refer to ophthalmology/urgent care and start systemic oral antiviral therapy (valacyclovir, famciclovir, or acyclovir) ASAP.",
+      "rule_en": "(1) Shingles red flags requiring urgent referral even beyond 72 h: ophthalmic/facial/tip-of-nose involvement, ear involvement (Ramsay Hunt), immunocompromised host, disseminated rash, severe pain. (2) Standard oral shingles antiviral: valacyclovir 1 g TID, famciclovir 500 mg TID, or acyclovir 800 mg 5×/day × 7 days.",
+      "rule_ar": "(1) علامات خطر الحزام الناري اللي بتحتاج تحويل فوري (حتى بعد 72 ساعة): العين/الجبهة/طرف الأنف، الأذن، ضعف المناعة، أو طفح منتشر. (2) العلاج الفموي: valacyclovir أو famciclovir أو acyclovir لمدة 7 أيام.",
+      "trap_en": "Exam trap: picking topical trifluridine alone (A) or waiting 72 hours (C) while risking corneal ulceration and blindness."
     },
     {
       "id": "RQ-ID-202",
@@ -2362,17 +2562,21 @@
         "E": "Weekly chest X-ray"
       },
       "ans": "D",
-      "why_ar": "الـ CXR بيتأخر في التحسن؛ المتابعة إكلينيكية.",
+      "why_ar": "بعد التحويل من وريدي لفموي في الالتهاب الرئوي (CAP)، المتابعة بتكون يومياً للأعراض والعلامات الحيوية (الحرارة، الكحة، ضيق التنفس، معدل التنفس، الأكسجين). ممنوع عمل أشعة صدر أسبوعياً لأن الأشعة بتتأخر أسابيع في التحسن.",
       "wrong": {
-        "A": "المتابعة الأساسية إكلينيكية.",
-        "B": "مش روتيني.",
-        "C": "وظائف الرئة مش متابعة للالتهاب الرئوي الحاد؛ نتابع الحرارة والكحة والتنفس والأكسجين يوميًا.",
-        "E": "الأشعة بتتأخر في التحسن ومش للمتابعة الروتينية."
+        "A": "Daily WBC alone is inadequate without assessing fever, breathing, oxygenation, and clinical symptoms.\nكرات الدم البيضاء لوحدها مش كفاية بدون تقييم الأعراض والعلامات الحيوية.",
+        "B": "Weekly sputum cultures are unnecessary in clinically improving CAP.\nمزارع البلغم الأسبوعية غير مطلوبة لحالة بتتحسن.",
+        "C": "Weekly pulmonary function tests are not used to monitor acute CAP recovery.\nاختبارات وظائف الرئة مش لمتابعة تحسن CAP الحاد.",
+        "E": "Chest X-ray lags weeks behind clinical improvement; weekly CXR is unnecessary.\nأشعة الصدر بتتأخر أسابيع ومش مطلوبة أسبوعياً."
       },
-      "trap_ar": "CXR.",
+      "trap_ar": "فخ الامتحان: اختيار أشعة صدر أسبوعية أو مزرعة بلغم أسبوعية.",
       "source": "AMMI · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "After IV-to-oral switch in CAP, monitor clinical symptoms and vital signs daily (temperature, cough, dyspnea, respiratory rate, oxygen saturation). Do NOT perform weekly chest X-rays because radiographic resolution lags weeks behind clinical cure.",
+      "rule_en": "(1) Post-step-down monitoring: clinical symptoms and vital signs (fever curve, RR, O2 sat, oral intake). (2) Chest X-ray clears over 4 to 8 weeks — do not order routine early repeat CXRs unless failing therapy or ruling out malignancy in smokers.",
+      "rule_ar": "(1) المتابعة بعد التحويل: الأعراض والعلامات الحيوية يومياً. (2) الأشعة بتاخد 4 إلى 8 أسابيع عشان تنضف، فمش بنكررها أسبوعياً.",
+      "trap_en": "Exam trap: picking weekly chest X-rays (E) or weekly sputum cultures (B)."
     },
     {
       "id": "RQ-ID-203",
@@ -2386,17 +2590,21 @@
         "E": "High-dose amoxicillin-clavulanate plus a macrolide or doxycycline, or a respiratory fluoroquinolone alone"
       },
       "ans": "E",
-      "why_ar": "comorbidities → beta-lactam + atypical أو respiratory FQ.",
+      "why_ar": "مريض خارجي مصاب بـ CAP وعنده مرض مزمن (السكر) محتاج إما علاج مزدوج (amoxicillin-clavulanate مع ماكرولايد أو doxycycline) أو فلوروكينولون تنفسي لوحده (levofloxacin أو moxifloxacin).",
       "wrong": {
-        "A": "مش للـ CAP.",
-        "B": "IV مش outpatient.",
-        "C": "تغطية ناقصة ومقاومة وآثار GI.",
-        "D": "ضعيف على pneumococcus."
+        "A": "Cephalexin lacks reliable activity against key CAP pathogens (penicillin-resistant S. pneumoniae, atypicals).\nدواء cephalexin ضعيف ضد أهم مسببات CAP.",
+        "B": "IV azithromycin monotherapy is inappropriate for outpatient CAP with diabetes.\nدواء azithromycin الوريدي لوحده غير مناسب هنا.",
+        "C": "Erythromycin alone is poorly tolerated and inadequate for CAP with comorbidities.\nدواء erythromycin لوحده مش كافي مع وجود السكر.",
+        "D": "Ciprofloxacin is NOT a respiratory fluoroquinolone and misses S. pneumoniae.\nدواء ciprofloxacin ضعيف ضد S. pneumoniae ومش مناسب للالتهاب الرئوي."
       },
-      "trap_ar": "macrolide لوحده.",
+      "trap_ar": "فخ الامتحان: اختيار ciprofloxacin أو erythromycin لوحده.",
       "source": "AMMI CAP 2021 · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "An outpatient with CAP AND diabetes (comorbidity) requires either combination therapy (amoxicillin-clavulanate plus a macrolide or doxycycline) OR a respiratory fluoroquinolone monotherapy (levofloxacin or moxifloxacin).",
+      "rule_en": "(1) Outpatient CAP with comorbidities: beta-lactam (amoxicillin-clavulanate or cefuroxime/cefpodoxime) plus macrolide/doxycycline, OR respiratory FQ (levofloxacin or moxifloxacin). (2) NEVER pick ciprofloxacin for CAP.",
+      "rule_ar": "(1) CAP خارج المستشفى مع أمراض مزمنة: بيتا لاكتام (amoxicillin-clavulanate) مع ماكرولايد/doxycycline، أو فلوروكينولون تنفسي. (2) ممنوع ciprofloxacin للالتهاب الرئوي.",
+      "trap_en": "Exam trap: picking ciprofloxacin (D) or erythromycin monotherapy (C)."
     },
     {
       "id": "RQ-ID-210",
@@ -2410,17 +2618,21 @@
         "E": "CBC normal on day 1"
       },
       "ans": "B",
-      "why_ar": "ممنوع test of cure (الـ toxin ممكن يفضل positive).",
+      "why_ar": "متابعة التحسن في عدوى C. difficile بتكون سريرياً فقط: عدد مرات إسهال أقل، قوام براز أفضل، وزوال الحرارة وألم البطن. ممنوع عمل اختبار شفاء (test of cure) في البراز لأن التحليل ممكن يفضل إيجابي أسابيع بعد الشفاء.",
       "wrong": {
-        "A": "مش عرض أساسي.",
-        "C": "مش موصى؛ ممكن يفضل موجب.",
-        "D": "مش مطلوب.",
-        "E": "مش منطقي يتحسن في يوم."
+        "A": "Diarrhea, not vomiting, is the primary hallmark symptom used to track CDI recovery.\nالإسهال مش القيء هو العرض الأساسي لمتابعة تحسن C. difficile.",
+        "C": "Test of cure is NOT recommended because PCR/toxin tests can remain positive despite complete clinical recovery.\nممنوع عمل اختبار شفاء لأن التحليل ممكن يفضل إيجابي بعد التعافي.",
+        "D": "Weekly colonoscopy is invasive, unnecessary, and risky.\nالمنظار الأسبوعي غير مطلوب وخطر.",
+        "E": "WBC does not normalize immediately on day 1 and is not the sole marker of cure.\nكرات الدم البيضاء مش بترجع طبيعي من أول يوم."
       },
-      "trap_ar": "negative stool.",
+      "trap_ar": "فخ الامتحان: اختيار سلبية تحليل البراز كدليل للشفاء.",
       "source": "AMMI / IDSA · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Monitor treatment response in C. difficile infection CLINICALLY: fewer bowel movements, firmer stool consistency, and resolving fever/abdominal pain. Do NOT perform a stool test of cure because C. difficile toxin/PCR can stay positive for weeks after successful recovery.",
+      "rule_en": "(1) CDI response assessment: clinical improvement only (no test of cure!). (2) First-line CDI therapy: oral vancomycin or fidaxomicin for 10 days.",
+      "rule_ar": "(1) تقييم شفاء C. difficile: إكلينيكي فقط وممنوع إعادة تحليل البراز للتأكد. (2) العلاج الأول: vancomycin فموي أو fidaxomicin لمدة 10 أيام.",
+      "trap_en": "Exam trap: choosing a negative stool toxin test (C) to prove cure."
     },
     {
       "id": "RQ-ID-211",
@@ -2434,17 +2646,21 @@
         "E": "Take with milk to increase absorption"
       },
       "ans": "C",
-      "why_ar": "cefprozil امتصاصه مش بيتأثر بالأكل. بعد التحضير يتحفظ في التلاجة ويترمي بعد 14 يوم.",
+      "why_ar": "شراب cefprozil ممكن يتاخد مع الأكل أو بدون أكل، يترج كويس قبل كل جرعة، ويكمل الكورس كامل. وبعد التحضير لازم يتحفظ في التلاجة ويترمي بعد 14 يوم.",
       "wrong": {
-        "A": "غلط؛ ده لـ doxycycline/FQ مش cephalosporins.",
-        "B": "غلط؛ مش لازم معدة فاضية.",
-        "D": "غلط؛ يتحفظ في التلاجة.",
-        "E": "غلط؛ مفيش فايدة."
+        "A": "Severe photosensitivity is not a classic adverse effect of cefprozil.\nحساسية الشمس الشديدة مش من آثار cefprozil.",
+        "B": "Cefprozil absorption is not impaired by food and does not require an empty stomach.\nامتصاص cefprozil مش بيتأثر بالأكل.",
+        "D": "Reconstituted cefprozil suspension should be refrigerated (discard after 14 days), not stored at room temperature.\nشراب cefprozil لازم يتحفظ في التلاجة ويترمي بعد 14 يوم.",
+        "E": "Milk is not specifically required to boost cefprozil absorption.\nاللبن مش مطلوب لزيادة امتصاصه."
       },
-      "trap_ar": "room temperature — عكس الصح (refrigerate).",
+      "trap_ar": "فخ الامتحان: الخلط بين cefprozil (في التلاجة 14 يوم) وcefixime أو clindamycin (حرارة الغرفة).",
       "source": "Product monograph cefprozil · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Cefprozil oral suspension may be taken with or without food, shaken well before each dose, and completed in full. After reconstitution, cefprozil suspension MUST be stored in the refrigerator and discarded after 14 days.",
+      "rule_en": "(1) Reconstituted oral suspension refrigeration check: cephalosporins like cephalexin/cefprozil AND amoxicillin-clavulanate are refrigerated; clindamycin/azithromycin/clarithromycin/cefixime/TMP-SMX are room temp.",
+      "rule_ar": "(1) حفظ الشراب بعد التحضير: كل من cefprozil وcephalexin وamoxicillin-clavulanate في التلاجة؛ بينما clindamycin وazithromycin وclarithromycin وcefixime وTMP-SMX في حرارة الغرفة.",
+      "trap_en": "Exam trap: confusing cefprozil (refrigerate after mixing, 14 days) with cefixime or clindamycin (room temperature)."
     },
     {
       "id": "RQ-ID-212",
@@ -12028,5 +12244,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 226
+  "goldEnrichedCount": 280
 }
