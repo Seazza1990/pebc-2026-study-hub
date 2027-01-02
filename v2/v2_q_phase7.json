@@ -1697,20 +1697,21 @@
         "E": "Scopolamine patch"
       },
       "ans": "A",
-      "why_ar": "⚑ scopolamine patch مش متاح كتير في كندا ومش للأطفال.",
+      "why_ar": "دواء dimenhydrinate (Gravol) بالفم قبل السفر بـ 30 إلى 60 دقيقة هو الخيار القياسي بدون وصفة في كندا لدوار الحركة في طفل عمره 12 سنة.\nأما لصقات scopolamine (Transderm-V) فاتوقفت من كندا ومش مناسبة للأطفال الصغيرين.",
       "wrong": {
-        "B": "مش لدوار الحركة.",
-        "C": "مش فعال للحركة.",
-        "D": "خطر EPS.",
-        "E": "مش أول خيار للأطفال."
+        "B": "IV promethazine is not used for routine motion sickness and carries severe tissue necrosis and pediatric apnea risks.\nدواء promethazine الوريدي مش لدوار الحركة وفيه خطر توقف تنفس ونخر أنسجة.",
+        "C": "Ondansetron is ineffective for vestibular motion sickness.\nدواء ondansetron مش فعال لدوار الحركة.",
+        "D": "Metoclopramide is ineffective for motion sickness and carries unnecessary EPS risk.\nدواء metoclopramide مش لدوار الحركة وفيه خطر أعراض EPS.",
+        "E": "Scopolamine patch (Transderm-V) is discontinued in Canada and not first-line for children.\nلصقة scopolamine متوقفة في كندا ومش أول خيار للأطفال."
       },
-      "trap_ar": "scopolamine.",
+      "trap_ar": "فخ الممتحن: الأسئلة الأمريكية القديمة بتحط لصقات scopolamine كخط أول، لكنها متوقفة في كندا.",
       "source": "Patient Self-Care",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
-      "why_en": "Oral dimenhydrinate given 30–60 minutes before travel is the standard Canadian OTC option for motion sickness in a 12-year-old child (scopolamine patches are poorly stocked in Canada and NOT approved for children < 12 y).",
-      "rule_en": "Pediatric motion sickness (Canada): oral dimenhydrinate 30–60 min pre-travel (mind sedation); avoid scopolamine patches in young children.",
-      "trap_en": "Watch US-centric answers pushing scopolamine patches as first-line for children."
+      "why_en": "Oral dimenhydrinate (Gravol) given 30 to 60 minutes before travel is the standard Canadian OTC option for motion sickness in a 12-year-old child.\nScopolamine transdermal patches (Transderm-V) were discontinued in Canada (2022) and are not recommended for young children.",
+      "rule_en": "Pediatric motion sickness (Canada): use oral dimenhydrinate 30 to 60 minutes before travel (counsel sedation).\nAvoid scopolamine patches in Canada (Transderm-V discontinued).",
+      "trap_en": "Examiner's bait: US-centric banks still promote scopolamine patches first-line.",
+      "rule_ar": "دوار الحركة للأطفال في كندا: أعطِ dimenhydrinate بالفم قبل السفر بـ 30 إلى 60 دقيقة ونبّه على النعاس.\nتجنّب لصقات scopolamine لأن Transderm-V اتوقفت في كندا."
     },
     {
       "id": "RQ-GI-023",
@@ -3096,7 +3097,7 @@
       "why_en": "5-HT3 receptor antagonists (ondansetron, granisetron, palonosetron) classically slow colonic transit — making CONSTIPATION and HEADACHE their two most common adverse effects (plus QTc prolongation at higher IV doses).",
       "rule_en": "Ondansetron (5-HT3 Antagonist) Signature Profile: Most common ADRs = HEADACHE + CONSTIPATION (also transient mild LFT bump). Serious = dose-dependent QTc prolongation (max single IV dose 16 mg if <75 y, 8 mg if >=75 y!) & serotonin syndrome when combined w/ SSRIs/SNRIs/tramadol. NO EPS, NO sedation!",
       "rule_ar": "بصمة الأوندانسيترون (5-HT3): أشهر أعراض جانبية = صداع وإمساك! الأخطر = إطالة QT المعتمدة على الجرعة (أقصى جرعة وريدية مفردة: 16 مجم تحت 75 سنة، و8 مجم فوق 75 سنة!) ومتلازمة السيروتونين مع SSRI/ترامادول — ومفيش نعاس ولا EPS!",
-      "trap_en": "Class-matching trap: match headache/constipation/QT -> 5-HT3 (ondansetron); EPS/tardive dyskinesia -> metoclopramide; prolactin/galactorrhea/QT -> domperidone!",
+      "trap_en": "Class-matching trap: headache, constipation, and QT point to 5-HT3 blockers (ondansetron); EPS and tardive dyskinesia point to metoclopramide; prolactin/galactorrhea and QT point to domperidone.",
       "gold": true
     },
     {
@@ -3181,8 +3182,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – GI-04 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Aprepitant (NK1 receptor antagonist) moderately inhibits CYP3A4, which roughly doubles systemic dexamethasone exposure. Therefore, ALWAYS reduce the oral dexamethasone dose by ~50% (e.g., 12 mg instead of 20 mg on Day 1, and 8 mg OD instead of BID on Days 2–4) when co-administered with aprepitant!",
-      "rule_en": "Aprepitant (NK1 Antagonist) Key DDIs: (1) Moderate CYP3A4 INHIBITOR -> REDUCE oral dexamethasone by ~50% (20 mg -> 12 mg Day 1; 8 mg BID -> 8 mg QD Days 2–4) & watch chemo substrates! (2) CYP2C9 INDUCER -> DECREASES WARFARIN INR (check INR 7–10 d post-cycle!). (3) LOWERS oral contraceptive efficacy -> backup barrier method during + 1 month after!",
-      "rule_ar": "تفاعلات أبريبيتانت الذهبية: (1) يثبط CYP3A4 ← قلل ديكساميثازون الفموي للنص (20 ← 12 مجم)! (2) يحفز CYP2C9 ← بينزل INR مع الوارفارين (راجع INR خلال 7–10 أيام)! (3) يضعف حبوب منع الحمل ← وسيلة إضافية أثناء وبعد شهر من الكورس!",
+      "rule_en": "Aprepitant (NK1 antagonist) key DDIs:\n(1) Moderate CYP3A4 inhibitor: reduce oral dexamethasone by about 50% (20 mg to 12 mg on day 1; 8 mg BID to 8 mg QD days 2 to 4).\n(2) CYP2C9 inducer: lowers warfarin INR (check INR 7 to 10 days post-cycle).\n(3) Lowers oral contraceptive efficacy: use backup barrier during and 1 month after.",
+      "rule_ar": "تفاعلات aprepitant الذهبية:\n(1) يثبط CYP3A4: قلّل dexamethasone الفموي للنص (من 20 إلى 12 مجم).\n(2) يحفز CYP2C9: بينزل INR مع warfarin (راجع INR خلال 7 إلى 10 أيام).\n(3) يضعف حبوب منع الحمل: وسيلة احتياطية أثناء الكورس وشهر بعده.",
       "trap_en": "Note the dual-action aprepitant pearl: INHIBITS CYP3A4 (cuts dex dose ~50%!) yet INDUCES CYP2C9 (drops INR & COC levels!).",
       "gold": true
     },
@@ -3299,7 +3300,7 @@
       "why_en": "In prolonged vomiting/starvation such as hyperemesis gravidarum, body thiamine (vitamin B1) stores deplete rapidly. Giving IV dextrose BEFORE thiamine triggers acute Wernicke encephalopathy (ataxia, ophthalmoplegia, confusion) — ALWAYS administer IV thiamine FIRST!",
       "rule_en": "Thiamine-Before-Dextrose Rule: Always give IV THIAMINE (vitamin B1) BEFORE dextrose-containing IV fluids in: (1) hyperemesis gravidarum, (2) alcohol use disorder / withdrawal, (3) severe malnutrition / prolonged vomiting / anorexia! Prevents irreversible Wernicke encephalopathy (triad: confusion, ataxia, ophthalmoplegia).",
       "rule_ar": "قاعدة الثيامين قبل الديكستروز: ادي فيتامين B1 الأول قبل أي محلول جلوكوز في: قيء الحمل المستعصي، إدمان الكحول، وسوء التغذية الشديد — لمنع اعتلال فيرنيكي (تشوش، عدم اتزان، شلل حركة العين)!",
-      "trap_en": "Classic emergency triad: hyperemesis gravidarum + IV dextrose -> ALWAYS give THIAMINE (B1) FIRST!",
+      "trap_en": "Classic emergency triad: hyperemesis gravidarum plus IV dextrose requires giving IV thiamine (vitamin B1) FIRST to prevent Wernicke's encephalopathy.",
       "gold": true
     },
     {
@@ -3413,8 +3414,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – GI-04 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "For breakthrough postoperative nausea/vomiting (PONV) after receiving ondansetron prophylaxis, guidelines mandate rescuing with a drug from a DIFFERENT pharmacologic class (e.g., dimenhydrinate, promethazine, dexamethasone, haloperidol) — repeating another 5-HT3 antagonist adds minimal benefit.",
-      "rule_en": "Breakthrough PONV Rescue Rule: NEVER repeat the same drug class given for prophylaxis within ~6 hours! Failed 5-HT3 (ondansetron) -> switch to antihistamine (dimenhydrinate), dopamine blocker (haloperidol/droperidol/metoclopramide), or NK1/steroid.",
-      "rule_ar": "قاعدة إنقاذ قيء ما بعد الجراحة (PONV): أبدا ما تكررش نفس العيلة اللي اتأخدت للوقاية! لو أوندانسيترون فشل ← حول لمضاد هيستامين (Gravol) أو حاصر دوبامين!",
+      "rule_en": "Breakthrough PONV rescue rule: never repeat the same drug class given for prophylaxis within roughly 6 hours.\nAfter failed 5-HT3 (ondansetron), switch to an antihistamine (dimenhydrinate), dopamine blocker (haloperidol/droperidol/metoclopramide), or NK1/steroid.",
+      "rule_ar": "قاعدة إنقاذ قيء ما بعد الجراحة (PONV): ممنوع تكرر نفس العيلة اللي اتأخدت للوقاية.\nلو ondansetron فشل، حوّل لمضاد هيستامين (Gravol) أو حاصر دوبامين.",
       "trap_en": "Same-class disguise trap: granisetron and palonosetron have different names but are ALL 5-HT3 blockers just like ondansetron!",
       "gold": true
     },
@@ -3490,7 +3491,7 @@
       "ans": "E",
       "why_ar": "سيتالوبرام مع كلاريثرومايسين أصلا عاملين خطورة عالية لإطالة QT. لو ضفنا دومبيريدون (ممنوع أصلا مع كلاريثرومايسين!) أو هالوبيريدول أو دروبيريدول أو أوندانسيترون 16 مجم وريد هنعمل torsades de pointes! الديمينهيدرينات (Gravol) مش بيطيل QT وآمن للشاب ده.",
       "wrong": {
-        "A": "Domperidone is strictly CONTRAINDICATED with clarithromycin (CYP3A4 + additive QT prolongation -> sudden death!).\nالدومبيريدون ممنوع قطعا مع كلاريثرومايسين!",
+        "A": "Domperidone is strictly contraindicated with clarithromycin due to CYP3A4 inhibition and additive QT prolongation causing sudden death risk.\nدواء domperidone ممنوع تماماً مع clarithromycin لخطر إطالة QT والوفاة المفاجئة.",
         "B": "High-dose 16 mg IV ondansetron causes dose-dependent QTc prolongation (plus additive serotonin syndrome risk w/ citalopram!).\nأوندانسيترون 16 مجم وريد بيطيل QT وكمان يزود خطر السيروتونين مع سيتالوبرام!",
         "C": "Haloperidol significantly prolongs QTc and risks torsades de pointes in this combination.\nالهالوبيريدول بيطيل QT وخطر جدا هنا.",
         "D": "Droperidol carries a strong QTc/torsades warning and is unsafe with citalopram + clarithromycin.\nالدروبيدول خطر جدا على QT."
@@ -3500,7 +3501,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – GI-04 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Citalopram + clarithromycin already stack major QTc-prolongation risk. Adding domperidone (contraindicated w/ clarithromycin!), haloperidol, droperidol, or high-dose IV ondansetron invites torsades de pointes. Dimenhydrinate (Gravol) is non-QT-prolonging and safe for a young healthy adult.",
-      "rule_en": "QT-Stacking Antiemetic Rule: Patients on QTc-prolonging drugs (citalopram/escitalopram, macrolides, FQs, antipsychotics, methadone, amiodarone) -> AVOID domperidone (CI w/ clarithro!), droperidol, haloperidol, & high-dose IV ondansetron! Safer choice in young adults = DIMENHYDRINATE (Gravol — avoid in seniors/Beers!).",
+      "rule_en": "QT-stacking antiemetic rule: in patients on QTc-prolonging drugs (citalopram/escitalopram, macrolides, FQs, antipsychotics, methadone, amiodarone), avoid domperidone (CI with clarithromycin), droperidol, haloperidol, and high-dose IV ondansetron.\nSafer choice in young adults is dimenhydrinate (Gravol — avoid in seniors/Beers).",
       "rule_ar": "تراكم إطالة QT مع مضادات القيء: مع سيتالوبرام أو كلاريثرومايسين تجنب دومبيريدون، هالوبيريدول، دروبيريدول، وأوندانسيترون 16 مجم وريد! البديل الآمن لشاب 35 سنة = ديمينهيدرينات (Gravol)!",
       "trap_en": "Triple-threat check: citalopram (QT + SSRI) + clarithromycin (QT + CYP3A4 inhibitor) knocks out domperidone, haloperidol, droperidol, AND 16 mg IV ondansetron all at once!",
       "gold": true
@@ -3529,9 +3530,9 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – GI-04 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "SOGC guidelines restrict systemic corticosteroids (methylprednisolone) to refractory, severe hyperemesis gravidarum AND recommend avoiding them before 10 weeks' gestation because palate closure occurs around weeks 8–10, slightly increasing the risk of fetal oral cleft (cleft lip/palate).",
-      "rule_en": "SOGC NVP / Hyperemesis Gravidarum Step-Up: (1) Ginger/acupressure + dietary changes. (2) Pyridoxine (B6) +/- doxylamine (Diclectin — 1st-line!). (3) Dimenhydrinate / metoclopramide / prochlorperazine (short-term). (4) Ondansetron (specialist/informed discussion in 1st trimester). (5) Methylprednisolone ONLY for refractory HG AFTER 10 weeks' gestation (avoid <10 wk -> oral clefts!).",
+      "rule_en": "SOGC NVP/hyperemesis gravidarum step-up: (1) ginger, acupressure, dietary changes; (2) pyridoxine (B6) with or without doxylamine (Diclectin, first-line); (3) dimenhydrinate, metoclopramide, or prochlorperazine short-term; (4) ondansetron (specialist/informed discussion in 1st trimester); (5) methylprednisolone only for refractory HG AFTER 10 weeks gestation (avoid under 10 wk due to oral clefts).",
       "rule_ar": "تدرج علاج غثيان وقيء الحمل (SOGC كندا): (1) زنجبيل وتعديل الأكل. (2) Diclectin (دوكسيلامين/B6 — خط أول!). (3) Gravol أو ميتوكلوبراميد. (4) أوندانسيترون (بحذر ومناقشة في التلت الأول). (5) ميثيل بريدنيزولون للحالات المقاومة بعد 10 أسابيع فقط (قبل 10 أسابيع خطر شفة أرنبية/شق حلق!).",
-      "trap_en": "Timing + direction traps: memorize '<10 weeks -> oral cleft' for methylprednisolone in HG, and steroids cause HYPERglycemia (not hypo)!",
+      "trap_en": "Timing and direction traps: memorize under 10 weeks risks oral clefts for methylprednisolone in HG, and steroids cause HYPERglycemia (not hypoglycemia).",
       "gold": true
     },
     {
