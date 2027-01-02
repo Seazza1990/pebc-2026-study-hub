@@ -6529,17 +6529,21 @@
         "E": "Treat herpes"
       },
       "ans": "C",
-      "why_ar": "PJP.",
+      "why_ar": "في مرضى HIV لما CD4 ينزل تحت 200 خلية/ميكرولتر، بنبدأ co-trimoxazole (TMP-SMX) كخط أول للوقاية من التهاب الرئة بـ Pneumocystis jirovecii (PJP). (وبيحمي كمان من Toxoplasma لما CD4 أقل من 100 وIgG إيجابي.)",
       "wrong": {
-        "A": "الهدف وقاية من PJP.",
-        "B": "valganciclovir.",
-        "D": "الـ TB بيتمنع بـ isoniazid/rifampin.",
-        "E": "الهربس بيتعالج بـ acyclovir."
+        "A": "TMP-SMX can treat UTIs, but chronic daily therapy at CD4 < 200 is specifically for PJP prophylaxis.\nالغرض الأساسي عند CD4 أقل من 200 هو الوقاية من PJP مش التهاب بول.",
+        "B": "CMV prophylaxis is not the indication for TMP-SMX (CMV uses valganciclovir when indicated).\nالوقاية من CMV مش بـ TMP-SMX.",
+        "D": "TB prevention uses rifampin (4R) or 3HP/INH, not TMP-SMX.\nالوقاية من السل بـ rifampin أو 3HP مش TMP-SMX.",
+        "E": "Herpes requires acyclovir/valacyclovir, not TMP-SMX.\nالهربس بيتعالج بـ acyclovir أو valacyclovir."
       },
-      "trap_ar": "toxoplasma (كمان بيحمي بس السبب الأساسي PJP).",
+      "trap_ar": "فخ الامتحان: اختيار CMV أو TB بدل PJP عند عتبة CD4 أقل من 200.",
       "source": "HIV OI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In patients with HIV whose CD4 count falls below 200 cells/uL, co-trimoxazole (TMP-SMX) is started as first-line primary prophylaxis against Pneumocystis jirovecii pneumonia (PJP/PCP). (It also covers Toxoplasma when CD4 < 100 and IgG is positive.)",
+      "rule_en": "(1) HIV OI prophylaxis thresholds: CD4 < 200 = PJP (TMP-SMX first-line); CD4 < 100 with IgG+ = Toxoplasma (TMP-SMX); CD4 < 50 = MAC (not routinely required if initiating effective ART promptly).",
+      "rule_ar": "(1) عتبات الوقاية في HIV: أقل من 200 = PJP (دواء TMP-SMX)؛ أقل من 100 مع IgG إيجابي = Toxoplasma (نفس الدواء)؛ أقل من 50 = MAC (مش روتيني لو بدأ ART).",
+      "trap_en": "Exam trap: picking CMV (B) or TB (D) instead of PJP at the classic CD4 < 200 threshold."
     },
     {
       "id": "RQ-ID-086",
@@ -6553,17 +6557,21 @@
         "E": "Tenofovir or entecavir"
       },
       "ans": "E",
-      "why_ar": "CASL: tenofovir/entecavir (high barrier). sofosbuvir لـ HCV.",
+      "why_ar": "حسب توصيات الجمعية الكندية لدراسة الكبد (CASL)، الخط الأول لعلاج التهاب الكبد المزمن B هو tenofovir (TDF أو TAF) أو entecavir لأنهم بيقمعوا الفيروس بقوة وليهم حاجز مقاومة جيني عالي.",
       "wrong": {
-        "A": "قديم.",
-        "B": "لـ HCV.",
-        "C": "مقاومة عالية.",
-        "D": "لـ HCV."
+        "A": "Pegylated interferon is reserved for selected patients only due to severe side effects and injection burden.\nالإنترفيرون مش للكل بسبب آثاره الجانبية الشديدة.",
+        "B": "Sofosbuvir is a direct-acting antiviral for hepatitis C (HCV), NOT hepatitis B.\nدواء sofosbuvir لفيروس C مش B.",
+        "C": "Lamivudine has a low genetic barrier and high resistance rate, so it is no longer first-line for HBV.\nدواء lamivudine مقاومته عالية ومبقاش خط أول.",
+        "D": "Ribavirin is an adjunct historically used in HCV, not first-line HBV monotherapy.\nدواء ribavirin مش علاج أول لـ HBV."
       },
-      "trap_ar": "interferon.",
+      "trap_ar": "فخ الامتحان: اختيار sofosbuvir (فيروس C) أو lamivudine القديم أو الإنترفيرون للجميع.",
       "source": "CASL",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Canadian Association for the Study of the Liver (CASL) guidelines, first-line oral therapies for chronic hepatitis B are tenofovir (TDF or TAF) or entecavir because they offer potent viral suppression and a high genetic barrier to resistance.",
+      "rule_en": "(1) Chronic HBV first-line: tenofovir (TAF/TDF) or entecavir (high resistance barrier). (2) Do NOT pick older lamivudine (high resistance), sofosbuvir (treats HCV, NOT HBV!), or ribavirin.",
+      "rule_ar": "(1) الخط الأول لـ HBV المزمن: tenofovir أو entecavir. (2) تجنب lamivudine (مقاومة عالية) وsofosbuvir (ده لفيروس C مش B!).",
+      "trap_en": "Exam trap: picking sofosbuvir (B, Hepatitis C) or older lamivudine (C, high resistance) or interferon for all (A)."
     },
     {
       "id": "RQ-ID-097",
@@ -6577,17 +6585,21 @@
         "E": "Daily tenofovir DF/emtricitabine as long as risk continues (event-driven 2-1-1 option for MSM)"
       },
       "ans": "E",
-      "why_ar": "PrEP = TDF/FTC يومي.",
+      "why_ar": "الوقاية قبل التعرض للإيدز (PrEP) في كندا هي tenofovir DF مع emtricitabine (TDF/FTC) يومياً طالما خطر الإصابة مستمر (وفيه خيار 2-1-1 حسب الحاجة لفئات محددة). لازم تحليل HIV سلبي ووظائف كلى قبل البدء، وإعادة تحليل HIV كل 3 شهور.",
       "wrong": {
-        "A": "متاح.",
-        "B": "ده PEP.",
-        "C": "PrEP يومي (أو event-driven 2-1-1 للرجال)، مش جرعة واحدة بعد العلاقة.",
-        "D": "مش PrEP."
+        "A": "PrEP is approved and widely prescribed across Canada.\nدواء PrEP متاح ومعتمد في كندا.",
+        "B": "Twenty-eight days is the duration of PEP (post-exposure prophylaxis), not ongoing PrEP.\nمدة 28 يوم خاصة بـ PEP مش PrEP.",
+        "C": "PrEP is taken daily before/during ongoing risk, not as a single post-coital dose.\nمش جرعة واحدة بعد الجماع.",
+        "D": "Dolutegravir monotherapy is never used as HIV PrEP.\nدواء dolutegravir لوحده مش PrEP."
       },
-      "trap_ar": "يخلط مع PEP (28 يوم).",
+      "trap_ar": "فخ الامتحان: الخلط بين PrEP (يومي مستمر مع الخطر) وPEP (28 يوم بعد التعرض).",
       "source": "Canadian PrEP/nPEP guideline",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "HIV pre-exposure prophylaxis (PrEP) in Canada uses daily oral tenofovir DF/emtricitabine (TDF/FTC) for as long as substantial HIV risk continues (with event-driven 2-1-1 dosing also an option for MSM). Confirm HIV-negative status and baseline renal function before starting, and retest HIV every 3 months.",
+      "rule_en": "(1) PrEP (BEFORE exposure) = daily TDF/FTC (or TAF/FTC in selected populations) as long as risk continues + HIV test q3mo. (2) PEP (AFTER exposure) = start within 72 hours, 3-drug ART regimen for 28 days.",
+      "rule_ar": "(1) الوقاية قبل التعرض PrEP = TDF/FTC يومياً طالما الخطر مستمر مع فحص كل 3 شهور. (2) بعد التعرض PEP = خلال 72 ساعة، 3 أدوية لمدة 28 يوم.",
+      "trap_en": "Exam trap: confusing PrEP (ongoing daily while at risk) with PEP (28 days only, B)."
     },
     {
       "id": "RQ-ID-103",
@@ -6601,17 +6613,21 @@
         "E": "HbA1c"
       },
       "ans": "C",
-      "why_ar": "viral load undetectable.",
+      "why_ar": "تحليل الحمل الفيروسي (HIV viral load — والهدف إنه يبقى غير قابل للرصد undetectable) هو المؤشر الأهم لمتابعة فاعلية علاج HIV والالتزام به، ومعاه عدد CD4 لمتابعة تعافي المناعة.",
       "wrong": {
-        "A": "للأمان.",
-        "B": "مش مقياس.",
-        "D": "للأمان مش الفعالية.",
-        "E": "للسكر."
+        "A": "Liver enzymes monitor drug safety/hepatitis coinfection, not virologic suppression.\nإنزيمات الكبد للأمان مش الفاعلية.",
+        "B": "Total WBC alone does not measure HIV suppression.\nكرات الدم البيضاء لوحدها مش بتقيس استجابة HIV.",
+        "D": "Serum creatinine monitors renal safety (especially TDF), not antiretroviral efficacy.\nالكرياتينين لأمان الكلى مش فاعلية العلاج.",
+        "E": "HbA1c monitors glycemic control, not HIV treatment success.\nالسكر التراكمي ملوش علاقة بفاعلية علاج HIV."
       },
-      "trap_ar": "CD4 لوحده.",
+      "trap_ar": "فخ الامتحان: الاعتماد على CD4 فقط بدون الحمل الفيروسي.",
       "source": "HIV guidelines",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "HIV RNA viral load (target: undetectable, supporting U=U — undetectable equals untransmittable) is the PRIMARY laboratory marker used to monitor antiretroviral treatment effectiveness and adherence, interpreted alongside CD4 count (immune recovery).",
+      "rule_en": "(1) HIV monitoring priority: viral load = effectiveness/adherence (goal: suppressed/undetectable); CD4 count = immune status and opportunistic-infection prophylaxis thresholds.",
+      "rule_ar": "(1) أولوية متابعة HIV: الحمل الفيروسي لقياس الفاعلية والالتزام (الهدف غير قابل للرصد)؛ وCD4 لقياس المناعة وتحديد الوقاية من العدوى الانتهازية.",
+      "trap_en": "Exam trap: relying on CD4 alone without viral load."
     },
     {
       "id": "RQ-ID-133",
@@ -6625,17 +6641,21 @@
         "E": "Abacavir"
       },
       "ans": "E",
-      "why_ar": "hypersensitivity.",
+      "why_ar": "إيجابية جين HLA-B*5701 بتتنبأ بقوة بتفاعل فرط حساسية شديد وقاتل لدواء abacavir (حرارة وطفح وأعراض هضمية وتنفسية). ممنوع تماماً صرف abacavir أو إعادة تجربته لأي مريض موجب لهذا الجين.",
       "wrong": {
-        "A": "آثاره كلى وعظام مش مرتبط بـ HLA-B*5701.",
-        "B": "مالوش علاقة بالـHLA.",
-        "C": "مالوش علاقة بـ HLA-B*5701.",
-        "D": "آثاره عصبية."
+        "A": "Tenofovir requires renal/bone monitoring, not HLA-B*5701 screening.\nدواء tenofovir محتاج متابعة الكلى مش HLA-B*5701.",
+        "B": "Dolutegravir does not require HLA-B*5701 testing.\nدواء dolutegravir مش محتاج التحليل ده.",
+        "C": "Lamivudine does not trigger HLA-B*5701 hypersensitivity.\nدواء lamivudine مش مرتبط بـ HLA-B*5701.",
+        "D": "Efavirenz is linked to CNS dreams/dizziness, not HLA-B*5701 hypersensitivity.\nدواء efavirenz مش مرتبط بالجين ده."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: الخلط بين abacavir وباقي أدوية HIV.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Testing positive for the HLA-B*5701 allele strongly predicts a potentially fatal, multisystem abacavir hypersensitivity reaction (fever, rash, GI/respiratory symptoms). NEVER prescribe or rechallenge abacavir in HLA-B*5701-positive patients.",
+      "rule_en": "(1) Mandatory pharmacogenomic screen before starting abacavir: HLA-B*5701 (must be negative!). (2) Contrast: HLA-B*1502 screening applies to carbamazepine/phenytoin in East/South Asian ancestry (SJS/TEN risk).",
+      "rule_ar": "(1) فحص الجين الإلزامي قبل abacavir: تحليل HLA-B*5701 (لازم يكون سلبي!). (2) قارن مع HLA-B*1502 لدواء carbamazepine في الأصول الآسيوية.",
+      "trap_en": "Exam trap: picking tenofovir (A) or dolutegravir (B) instead of abacavir."
     },
     {
       "id": "RQ-ID-196",
@@ -6649,17 +6669,21 @@
         "E": "Only zidovudine at delivery"
       },
       "ans": "C",
-      "why_ar": "العلاج لكل مرضى HIV؛ والحمل أولوية لمنع النقل.",
+      "why_ar": "التوجيهات الحديثة بتوصي ببدء علاج HIV (ART) لكل المصابين بغض النظر عن رقم CD4 — والحمل أولوية قصوى للوصول لحمل فيروسي غير قابل للرصد، وده بيمنع انتقال الفيروس للجنين تقريباً تماماً وبيحمي صحة الأم.",
       "wrong": {
-        "A": "التأخير بيزود انتقال العدوى للجنين.",
-        "B": "بغض النظر عن الحمل الفيروسي.",
-        "D": "كل حامل HIV تاخد ART بغض النظر عن CD4.",
-        "E": "combination ART طول الحمل أفضل بكتير."
+        "A": "Delaying ART until delivery exposes the infant to high vertical transmission risk.\nتأجيل العلاج للولادة بيعرض الجنين لخطر عدوى عالي.",
+        "B": "Any detectable viral load in pregnancy warrants full ART.\nأي حمل فيروسي قابل للرصد في الحمل يستوجب علاج كامل.",
+        "D": "Modern guidelines treat ALL HIV patients regardless of CD4 threshold.\nالعلاج دلوقتي للكل بغض النظر عن رقم CD4.",
+        "E": "Intrapartum zidovudine alone is obsolete as a replacement for full maternal combination ART throughout pregnancy.\nدواء zidovudine لوحده غير كافي بدل العلاج الثلاثي الكامل."
       },
-      "trap_ar": "CD4.",
+      "trap_ar": "فخ الامتحان: انتظار الولادة أو الاعتماد على zidovudine لوحده من البروتوكولات القديمة جداً.",
       "source": "Canadian HIV pregnancy guideline · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Modern Canadian and international guidelines recommend antiretroviral therapy (ART) for ALL people living with HIV regardless of CD4 count—and pregnancy is an urgent top priority to achieve an undetectable viral load, dramatically preventing vertical (mother-to-child) transmission while protecting maternal health.",
+      "rule_en": "(1) Treat ALL HIV patients regardless of CD4 (no longer wait until CD4 < 500 or < 350!). (2) In pregnancy, continue/start full 3-drug ART immediately to minimize perinatal transmission risk to less than 1 percent.",
+      "rule_ar": "(1) عالج كل مرضى HIV بغض النظر عن CD4! (2) في الحمل ابدأ أو كمّل نظام ART كامل فوراً لمنع انتقال العدوى للجنين.",
+      "trap_en": "Exam trap: waiting until delivery (A) or using zidovudine monotherapy alone (E) from decades-old protocols."
     },
     {
       "id": "RQ-ID-197",
@@ -6673,17 +6697,21 @@
         "E": "Pneumocystis jirovecii (TMP-SMX)"
       },
       "ans": "E",
-      "why_ar": "CD4 < 200 → PJP. < 100 + IgG+ → toxoplasma. < 50 → MAC (مش روتيني لو بدأ ART).",
+      "why_ar": "لما CD4 ينزل تحت 200 في مريض HIV، بنبدأ وقاية أولية من التهاب الرئة بـ Pneumocystis jirovecii (PJP) بدواء TMP-SMX.",
       "wrong": {
-        "A": "مش prophylaxis روتيني في HIV.",
-        "B": "مش مرتبط بـ CD4.",
-        "C": "مش prophylaxis مرتبط بـ CD4.",
-        "D": "MAC عند CD4 <50 (ودلوقتي مش روتيني مع ART)."
+        "A": "Pseudomonas prophylaxis is not triggered by CD4 < 200.\nالوقاية من Pseudomonas مش عند CD4 أقل من 200.",
+        "B": "S. viridans is associated with endocarditis, not CD4 < 200 prophylaxis.\nبكتيريا viridans مش مرتبطة بـ CD4 أقل من 200.",
+        "C": "Influenza prevention is by annual inactivated vaccination, not chronic antivirals at CD4 < 200.\nالوقاية من الإنفلونزا باللقاح السنوي.",
+        "D": "MAC prophylaxis cutoff is CD4 < 50 (not 500), and is not routinely needed when ART starts promptly.\nعتبة MAC أقل من 50 مش 500."
       },
-      "trap_ar": "MAC.",
+      "trap_ar": "فخ الامتحان: الخلط بين عتبة PJP (أقل من 200) وMAC (أقل من 50).",
       "source": "DHHS OI · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When CD4 falls below 200 cells/uL in HIV, start primary prophylaxis against Pneumocystis jirovecii pneumonia (PJP) with oral TMP-SMX.",
+      "rule_en": "(1) Key HIV CD4 thresholds: < 200 = PJP (TMP-SMX); < 100 and IgG+ = Toxoplasma (TMP-SMX); < 50 = MAC (no longer routinely required if starting effective ART immediately).",
+      "rule_ar": "(1) عتبات CD4: أقل من 200 = PJP؛ أقل من 100 مع IgG موجب = Toxoplasma؛ أقل من 50 = MAC (مش روتيني مع بدء ART).",
+      "trap_en": "Exam trap: confusing CD4 < 200 (PJP) with MAC (CD4 < 50)."
     },
     {
       "id": "RQ-ID-207",
@@ -6697,17 +6725,21 @@
         "E": "Clotrimazole troches"
       },
       "ans": "D",
-      "why_ar": "esophageal = systemic azole 14–21 يوم.",
+      "why_ar": "وجود فطريات الفم مع صعوبة أو ألم في البلع يعني فطريات المريء (esophageal candidiasis)، ودي مش بتتعالج بمضمضة أو مص موضعي (nystatin أو clotrimazole). لازم علاج جهازي: fluconazole فموي (أو وريدي) لمدة 14 إلى 21 يوم.",
       "wrong": {
-        "A": "بديل.",
-        "B": "للحالات المقاومة.",
-        "C": "موضعي ومش بيوصل للمريء.",
-        "E": "موضعي."
+        "A": "Caspofungin is reserved for refractory or IV-only severe esophageal candidiasis, not first-line.\nدواء caspofungin للحالات المقاومة فقط مش خط أول.",
+        "B": "Amphotericin B is reserved for severe refractory cases due to substantial toxicity.\nدواء amphotericin B للخط التاني والمقاوم فقط.",
+        "C": "Topical nystatin treats mild oral thrush only and fails for esophageal candidiasis.\nدواء nystatin موضعي ومش بيعالج فطريات المريء.",
+        "E": "Clotrimazole troches treat superficial oral candidiasis, not esophageal involvement.\nأقراص المص الموضعية مش بتعالج المريء."
       },
-      "trap_ar": "nystatin.",
+      "trap_ar": "فخ الامتحان: اختيار nystatin الموضعي أو القفز مباشرة إلى amphotericin/caspofungin.",
       "source": "IDSA candidiasis · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Oral thrush with dysphagia or odynophagia indicates ESOPHAGEAL candidiasis, which CANNOT be cured with topical agents (nystatin suspension or clotrimazole troches). Systemic azole therapy—oral (or IV) FLUCONAZOLE for 14 to 21 days—is first-line.",
+      "rule_en": "(1) Mild oral thrush (no dysphagia): topical nystatin or clotrimazole troches (or short oral fluconazole). (2) Esophageal candidiasis (dysphagia/odynophagia): ALWAYS systemic oral/IV fluconazole × 14 to 21 days (reserve echinocandins like caspofungin/amphotericin for fluconazole-refractory disease).",
+      "rule_ar": "(1) فطريات الفم البسيطة: nystatin أو clotrimazole موضعي. (2) فطريات المريء (صعوبة بلع): لازم fluconazole جهازي فموي أو وريدي لمدة 14 إلى 21 يوم.",
+      "trap_en": "Exam trap: choosing topical nystatin suspension (C) or escalating straight to IV amphotericin/caspofungin (A or B)."
     },
     {
       "id": "RQ-ID-230",
@@ -6802,17 +6834,21 @@
         "E": "Serum potassium"
       },
       "ans": "A",
-      "why_ar": "zidovudine (AZT) أشهر سميته على نخاع العظم: anemia (macrocytic) وneutropenia، فبنراقب CBC. الـ pancreatitis كانت مع didanosine.",
+      "why_ar": "دواء zidovudine (AZT) أشهر سميته تثبيط نخاع العظم (أنيميا كبيرة الخلايا ونقص كرات بيضاء neutropenia). عشان كده صورة الدم الكاملة (CBC) هي أهم متابعة.",
       "wrong": {
-        "B": "غلط: الـ amylase نفس موضوع الـ pancreatitis، مش AZT.",
-        "C": "غلط: بروتين البول مهم مع tenofovir (الكلى)، مش AZT.",
-        "D": "غلط: الـ lipase والـ pancreatitis مرتبطين بـ didanosine/stavudine، مش AZT.",
-        "E": "غلط: البوتاسيوم مش متأثر بـ zidovudine."
+        "B": "Pancreatitis/amylase monitoring is classically associated with older didanosine, not zidovudine.\nالبنكرياس والأميليز مع didanosine القديم.",
+        "C": "Urine protein/renal monitoring is the hallmark of tenofovir DF (TDF), not zidovudine.\nبروتين البول خاص بـ tenofovir DF.",
+        "D": "Serum lipase tracks pancreatitis (didanosine), not zidovudine.\nالليبيز خاص بالتهاب البنكرياس مش zidovudine.",
+        "E": "Hyperkalemia is not the signature toxicity of zidovudine.\nارتفاع البوتاسيوم مش السمة المميزة لـ zidovudine."
       },
-      "trap_ar": "الخلط بين سمية الـ NRTIs المختلفة.",
+      "trap_ar": "فخ الامتحان: اختيار أميليز/ليبيز (didanosine) أو بروتين البول (tenofovir).",
       "source": "Zidovudine product monograph · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Zidovudine (AZT) characteristically causes bone-marrow suppression leading to macrocytic anemia and neutropenia. Monitoring CBC is the most important laboratory check.",
+      "rule_en": "(1) NRTI toxicity matches: zidovudine = anemia/neutropenia (CBC); TDF = renal/bone (SCr/eGFR); abacavir = HLA-B*5701 hypersensitivity; older didanosine/stavudine = pancreatitis (amylase/lipase).",
+      "rule_ar": "(1) سميات NRTIs: دواء zidovudine = أنيميا (CBC)؛ TDF = كلى وعظام؛ abacavir = حساسية HLA-B*5701؛ didanosine القديم = التهاب بنكرياس.",
+      "trap_en": "Exam trap: picking amylase/lipase (B or D, older didanosine) or urine protein (C, tenofovir DF)."
     },
     {
       "id": "RQ-ID-257",
@@ -6826,17 +6862,21 @@
         "E": "Ribavirin"
       },
       "ans": "C",
-      "why_ar": "الوقاية من hepatitis A = اللقاح قبل السفر أو بعد التعرض خلال 14 يوم (IG كمان لأقل من 6 شهور، ضعيفي المناعة، أو أمراض كبد مزمنة حسب CIG).",
+      "why_ar": "الوقاية من فيروس التهاب الكبد A بتكون أساساً عن طريق لقاح Hepatitis A (قبل السفر أو بعد التعرض خلال 14 يوم؛ وبنضيف الأجسام المضادة IG للرضع أقل من 6 شهور وضعاف المناعة ومرضى الكبد المزمن حسب CIG).",
       "wrong": {
-        "A": "غلط: oseltamivir مضاد فيروس للإنفلونزا ومالوش علاقة بالكبد.",
-        "B": "غلط: tenofovir علاج HBV/HIV ومش وقاية من HAV.",
-        "D": "غلط: lamivudine مضاد فيروس لـ HBV/HIV، مش وقاية من HAV.",
-        "E": "غلط: ribavirin كان بيستخدم لـ HCV، مش HAV."
+        "A": "Oseltamivir treats/prevents influenza, not hepatitis A.\nدواء oseltamivir للإنفلونزا مش فيروس A.",
+        "B": "Tenofovir treats chronic hepatitis B and HIV, not hepatitis A.\nدواء tenofovir لفيروس B وHIV مش A.",
+        "D": "Lamivudine treats HBV/HIV, not hepatitis A.\nدواء lamivudine لفيروس B وHIV.",
+        "E": "Ribavirin is used historically for hepatitis C, not hepatitis A prevention.\nدواء ribavirin مش لوقاية فيروس A."
       },
-      "trap_ar": "اختيار مضاد فيروس كبدي لأن الكلمة \"hepatitis\".",
+      "trap_ar": "فخ الامتحان: اختيار أدوية فيروس B أو C لمجرد وجود كلمة 'hepatitis'.",
       "source": "Canadian Immunization Guide – hepatitis A · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Hepatitis A is prevented primarily through the Hepatitis A vaccine (pre-exposure for travel/risk groups, and post-exposure within 14 days of exposure; immune globulin is added for selected infants under 6 months, immunocompromised, or chronic liver disease per CIG).",
+      "rule_en": "(1) HAV prevention: Hepatitis A vaccine (± IG for selected high-risk post-exposure contacts within 14 days). (2) There is NO chronic antiviral drug therapy needed for HAV (usually acute self-limited).",
+      "rule_ar": "(1) وقاية فيروس A: اللقاح (مع IG لحالات مختارة خلال 14 يوم بعد التعرض). (2) مفيش مضاد فيروس مزمن لفيروس A.",
+      "trap_en": "Exam trap: picking HBV drugs (tenofovir/lamivudine) or HCV drugs (ribavirin) just because the name says 'hepatitis'."
     },
     {
       "id": "RQ-ID-283",
@@ -6850,17 +6890,21 @@
         "E": "Hepatitis C"
       },
       "ans": "C",
-      "why_ar": "Hep A (وكمان E) = فموي-برازي (أكل/مية ملوثة)، ليها لقاح. B وC وD = دم وجنس.",
+      "why_ar": "فيروس الكبد A (وكمان E) بينتقل أساساً عبر الطعام والشراب الملوث (fecal-oral). أما فيروسات B وC وD وHIV فبتنتقل بالدم والجنس.",
       "wrong": {
-        "A": "غلط: Hep D بيحتاج وجود Hep B وبينتقل بالدم زيه.",
-        "B": "غلط: HIV بينتقل بالدم والجنس والرضاعة، مش بالأكل الملوث.",
-        "D": "غلط: Hep B بينتقل بالدم والجنس ومن الأم للجنين، مش فموي-برازي.",
-        "E": "غلط: Hep C بينتقل أساساً بالدم (حقن، أدوات)، مش بالأكل."
+        "A": "Hepatitis D is bloodborne/parenteral and requires coinfection with hepatitis B.\nفيروس D بينتقل بالدم.",
+        "B": "HIV is transmitted via blood, sex, and vertical routes.\nفيروس HIV بالدم والجنس.",
+        "D": "Hepatitis B is transmitted via blood, sex, and perinatally.\nفيروس B بالدم والجنس.",
+        "E": "Hepatitis C is transmitted primarily via blood exposure.\nفيروس C بينتقل أساساً بالدم."
       },
-      "trap_ar": "الخلط بين طرق انتقال A وB؛ افتكر A = Alimentary.",
+      "trap_ar": "فخ الامتحان: الخلط بين طريقة انتقال فيروس A وفيروس B.",
       "source": "Canadian Immunization Guide: Hepatitis A vaccine · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Hepatitis A (and Hepatitis E) are transmitted mainly via the FECAL-ORAL route (contaminated food or water). Hepatitis B, C, and D (plus HIV) are bloodborne and sexually transmitted.",
+      "rule_en": "(1) Memory hook: vowels A and E ('Alimentary/Anus') = fecal-oral (acute, no chronic carrier); consonants B, C, D = blood/body fluids (can become chronic).",
+      "rule_ar": "(1) طريقة حفظ سهلة: فيروسا A وE = طعام ومياه (حادة مش مزمنة)؛ فيروسات B وC وD = دم وسوائل جسم (ممكن تصبح مزمنة).",
+      "trap_en": "Exam trap: mixing transmission routes of HAV (fecal-oral) and HBV (blood/sexual)."
     },
     {
       "id": "RQ-ID-304",
@@ -6874,17 +6918,21 @@
         "E": "Stop if dreams occur in the first week"
       },
       "ans": "D",
-      "why_ar": "efavirenz بالأكل الدسم بيزيد امتصاصه وسميته العصبية. ياخده على معدة فاضية وقت النوم. الأحلام والدوخة بتقل بعد 2–4 أسابيع.",
+      "why_ar": "دواء efavirenz لازم يتاخد على معدة فاضية ويفضل قبل النوم، لأن الأكل الدسم بيزود امتصاصه بشكل كبير ويزود أعراضه العصبية (أحلام غريبة ودوخة ودوار). وطمّن المريض إن الأعراض دي غالباً بتقل خلال 2 إلى 4 أسابيع.",
       "wrong": {
-        "A": "غلط: الأكل الدسم بيزود المستوى والأعراض العصبية.",
-        "B": "غلط: الصبح هيخلي الدوخة أثناء اليوم.",
-        "C": "غلط: cotrimoxazole للوقاية من PJP وبيتاخد مع ART عادي.",
-        "E": "غلط: الأحلام عرض مؤقت شائع؛ مانوقفش ART من نفسنا."
+        "A": "A high-fat meal spikes efavirenz absorption and worsens CNS toxicity.\nالأكل الدسم بيزود امتصاص efavirenz ويزود سميته العصبية.",
+        "B": "Morning dosing worsens daytime dizziness and impaired concentration.\nالجرعة الصباحية بتزود الدوخة بالنهار.",
+        "C": "Co-trimoxazole (TMP-SMX) is not contraindicated with efavirenz.\nمفيش منع مع TMP-SMX.",
+        "E": "Mild vivid dreams typically resolve within 2 to 4 weeks and do not require stopping therapy abruptly in week 1.\nالأحلام بتتحسن خلال 2 إلى 4 أسابيع ومش سبب لوقف الدواء فوراً."
       },
-      "trap_ar": "معظم ART مع أو بدون أكل، لكن efavirenz استثناء (معدة فاضية مع نوم).",
+      "trap_ar": "فخ الامتحان: نصيحة الأكل الدسم (بيرفع السمية جداً!) أو وقف الدواء فوراً أول أسبوع بسبب الأحلام.",
       "source": "CPS efavirenz · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Efavirenz must be taken on an EMPTY stomach, preferably at BEDTIME, because high-fat meals sharply boost efavirenz absorption and intensify CNS adverse effects (vivid dreams, dizziness, insomnia, dysphoria). Reassure patients that CNS dreams/dizziness usually fade after 2 to 4 weeks.",
+      "rule_en": "(1) Efavirenz pearl: EMPTY stomach + BEDTIME to minimize peak CNS toxicity (do NOT stop abruptly in week 1 for vivid dreams). (2) Contrast with rilpivirine/darunavir/elvitegravir, which require FOOD for absorption.",
+      "rule_ar": "(1) قاعدة efavirenz: معدة فاضية قبل النوم لتقليل الأعراض العصبية (الأحلام بتقل بعد 2 إلى 4 أسابيع). (2) عكس rilpivirine وdarunavir اللي محتاجين أكل.",
+      "trap_en": "Exam trap: advising a high-fat meal (A, spikes toxicity!) or stopping immediately for week-1 vivid dreams (E)."
     },
     {
       "id": "RQ-ID-330",
@@ -6925,17 +6973,21 @@
         "E": "Take the missed dose as soon as remembered, unless it is almost time for the next dose; never stop one drug alone"
       },
       "ans": "E",
-      "why_ar": "الالتزام أهم عامل في نجاح الـ ART ومنع المقاومة. الجرعة الفايتة تتاخد أول ما يفتكر (إلا لو قريب من الجرعة اللي بعدها). عمره ما يوقف دواء واحد من التركيبة لوحده.",
+      "why_ar": "الالتزام هو أهم عامل لنجاح علاج HIV ومنع مقاومة الفيروس. لو المريض نسي جرعة الصبح وافتكرها الضهر، ياخدها أول ما يفتكر (إلا لو قريب جداً من ميعاد الجرعة الجاية). ممنوع يضاعف الجرعة وممنوع يوقف دواء واحد فقط من التركيبة.",
       "wrong": {
-        "A": "مضاعفة الجرعة بتزود السمية ومش موصى بيها.",
-        "B": "أخذ دواء واحد بس بيعمل monotherapy ومقاومة.",
-        "C": "الإيقاف بيسمح للفيروس يتكاثر ويعمل مقاومة.",
-        "D": "تفويت اليوم كله بيزود خطر المقاومة."
+        "A": "Never double an ART dose the next day.\nممنوع مضاعفة الجرعة.",
+        "B": "Never take only one component or stop individual agents from a complete ART regimen.\nممنوع أخذ جزء وترك الباقي لأنه بيعمل مقاومة.",
+        "C": "Stopping ART completely until a doctor visit allows viral rebound and resistance.\nإيقاف العلاج كله بيسمح بتكاثر الفيروس والمقاومة.",
+        "D": "Skipping all remaining doses unnecessarily disrupts viral suppression.\nتفويت باقي اليوم مش صح طالما مش قريب من الجرعة الجاية."
       },
-      "trap_ar": "افتكار إن الأمان في التفويت.",
+      "trap_ar": "فخ الامتحان: نصيحة إيقاف كل الأدوية لحين زيارة الطبيب أو أخذ دواء واحد فقط.",
       "source": "HIV adherence counselling · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Strict adherence is the cornerstone of HIV viral suppression and preventing drug resistance. If a morning ART dose is remembered later at noon, take it as soon as remembered (unless it is nearly time for the next scheduled dose). Never double up and NEVER stop just one drug of a multi-drug regimen.",
+      "rule_en": "(1) Missed ART dose rule: take ASAP unless close to next dose; never double; never drop one agent alone (functional monotherapy rapidly selects HIV resistance!).",
+      "rule_ar": "(1) قاعدة تفويت جرعة HIV: خدها فور ما تفتكر إلا لو قرب ميعاد التالية؛ ممنوع مضاعفة الجرعة أو إيقاف دواء واحد لوحده.",
+      "trap_en": "Exam trap: telling the patient to take only the missed pill (B) or hold everything until seeing a doctor (C)."
     },
     {
       "id": "RQ-ID-339",
@@ -6949,17 +7001,21 @@
         "E": "Abacavir + lamivudine (HLA-B*5701 negative)"
       },
       "ans": "C",
-      "why_ar": "Emtricitabine واللاميفيودين الاتنين cytidine analogues → نفس المقاومة (M184V) ومفيش فايدة من الجمع. الـ backbone: 2 NRTIs (TAF/FTC، TDF/3TC، ABC/3TC بعد HLA-B*5701 سلبي) مع integrase inhibitor (bictegravir، dolutegravir).",
+      "why_ar": "كل من emtricitabine (FTC) وlamivudine (3TC) من نفس النوع (cytidine analogues) وليهم نفس الطفرة المقاومة (M184V) ومفيش أي فايدة من جمعهم مع بعض — ممنوع دمجهم في نفس نظام HIV.",
       "wrong": {
-        "A": "TDF/3TC backbone مقبول ومستخدم.",
-        "B": "Biktarvy نظام كامل مفضل في الإرشادات.",
-        "D": "TAF + FTC backbone مفضل ومعتمد.",
-        "E": "ABC/3TC مقبول بعد التأكد إن HLA-B*5701 سلبي."
+        "A": "Tenofovir plus lamivudine is a valid, effective 2-NRTI backbone.\nتركيب tenofovir مع lamivudine صحيح تماماً.",
+        "B": "Bictegravir plus FTC plus TAF (Biktarvy) is a preferred first-line single-tablet regimen.\nنظام Biktarvy خط أول معتمد.",
+        "D": "TAF plus emtricitabine is a standard preferred 2-NRTI backbone.\nتركيب TAF مع emtricitabine صحيح.",
+        "E": "Abacavir plus lamivudine is appropriate once HLA-B*5701 is confirmed negative.\nتركيب abacavir مع lamivudine صحيح طالما الجين سلبي."
       },
-      "trap_ar": "افتكار إن أي 2 NRTIs ينفعوا مع بعض.",
+      "trap_ar": "فخ الامتحان: افتكار إن أي دواءين من عائلة NRTI ينفعوا سوا.",
       "source": "DHHS/BC-CfE HIV guidelines · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Emtricitabine (FTC) and lamivudine (3TC) are BOTH cytidine analogues with identical resistance mutations (M184V) and redundant activity. They must NEVER be combined in the same HIV regimen.",
+      "rule_en": "(1) Classic redundant NRTI pair to AVOID: emtricitabine plus lamivudine (FTC + 3TC). (2) Standard 2-NRTI backbones: TAF/FTC, TDF/FTC, TDF/3TC, or ABC/3TC (only if HLA-B*5701 negative).",
+      "rule_ar": "(1) الثنائي الممنوع في HIV: emtricitabine مع lamivudine (نفس الآلية والمقاومة). (2) القواعد المعتادة: TAF/FTC أو TDF/FTC أو TDF/3TC أو ABC/3TC (لو HLA-B*5701 سلبي).",
+      "trap_en": "Exam trap: thinking any two NRTIs can be combined together."
     },
     {
       "id": "RQ-ID-347",
@@ -6973,17 +7029,21 @@
         "E": "Hypothyroidism caused by the PI"
       },
       "ans": "B",
-      "why_ar": "الـ protease inhibitors خصوصًا lopinavir/ritonavir بتعمل dyslipidemia (TG عالي جدًا) وinsulin resistance. Ritonavir كمان inhibitor قوي لـ CYP3A4 → تفاعلات كتير (مثلًا simvastatin ممنوع).",
+      "why_ar": "مثبطات البروتياز المعززة بـ ritonavir (خاصة lopinavir/ritonavir) بتسبب ارتفاع واضح في الدهون الثلاثية (triglycerides) ومقاومة إنسولين. وانتبه لتفاعل مهم: ritonavir مثبط قوي لـ CYP3A4، فـ simvastatin وlovastatin ممنوعين تماماً (نستخدم pravastatin أو rosuvastatin بجرعة قليلة).",
       "wrong": {
-        "A": "مفيش ما يشير لفشل كلوي في الحالة.",
-        "C": "الأكل ممكن يساهم، بس السبب الأوضح هو الدواء.",
-        "D": "التقدم في السن مش تفسير لارتفاع مفاجئ مع بدء الـ PI.",
-        "E": "الـ PIs مش معروفة إنها بتعمل hypothyroidism."
+        "A": "Kidney failure is not the typical culprit driving marked hypertriglyceridemia on lopinavir/ritonavir.\nالفشل الكلوي مش السبب الأوضح هنا.",
+        "C": "Protease inhibitors directly drive hypertriglyceridemia independent of diet alone.\nمثبط البروتياز سبب مباشر مش الأكل بس.",
+        "D": "Normal aging does not explain marked drug-induced triglyceride elevation.\nالسن مش السبب الرئيسي.",
+        "E": "Hypothyroidism is not a classic direct cause of lopinavir/ritonavir dyslipidemia.\nخمول الغدة الدرقية مش السبب المميز لـ lopinavir/ritonavir."
       },
-      "trap_ar": "نسيان تفاعل ritonavir مع simvastatin عند علاج الدهون.",
+      "trap_ar": "فخ الامتحان: إلقاء اللوم على الأكل فقط ونسيان تأثير ritonavir القوي.",
       "source": "HIV ARV monographs · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ritonavir-boosted protease inhibitors—especially lopinavir/ritonavir—characteristically cause significant dyslipidemia (markedly elevated triglycerides), insulin resistance, and lipodystrophy. Crucial interaction pearl: ritonavir strongly inhibits CYP3A4, making SIMVASTATIN and lovastatin strictly contraindicated (use pravastatin or low-dose rosuvastatin instead).",
+      "rule_en": "(1) Boosted PI hallmark toxicities: severe hypertriglyceridemia, insulin resistance, GI upset, massive CYP3A4 inhibition (NEVER give simvastatin/lovastatin!).",
+      "rule_ar": "(1) آثار مثبطات البروتياز المميزة: ارتفاع دهون ثلاثية، مقاومة إنسولين، وتثبيط قوي لـ CYP3A4 (ممنوع simvastatin أو lovastatin!).",
+      "trap_en": "Exam trap: blaming dietary fat only (C) or forgetting the statin CYP3A4 contraindication when treating PI-induced dyslipidemia."
     },
     {
       "id": "RQ-ID-350",
@@ -6997,17 +7057,21 @@
         "E": "Isoniazid raises PI levels to toxic range"
       },
       "ans": "C",
-      "why_ar": "Rifampin inducer قوي لـ CYP3A4 → يقلل مستوى الـ PIs جدًا (فشل علاج HIV ومقاومة). الحل غالبًا rifabutin بجرعة معدلة (أو تغيير الـ ARV لنظام متوافق).",
+      "why_ar": "دواء rifampin محفز قوي جداً لـ CYP3A4 فبيقلل مستوى مثبطات البروتياز المعززة بـ ritonavir بشدة (فشل علاج HIV وتكوّن مقاومة). الحل غالباً هو استبدال rifampin بـ rifabutin (أضعف بكتير في التحفيز مع تعديل الجرعة)، أو تغيير نظام HIV.",
       "wrong": {
-        "A": "Pyrazinamide مش بيعمل مقاومة للـ PIs.",
-        "B": "فيه تفاعل خطير بين rifampin والـ PIs.",
-        "D": "Ethambutol مالوش تفاعل مهم مع الـ PIs.",
-        "E": "Isoniazid مش بيرفع الـ PIs بشكل مهم."
+        "A": "Pyrazinamide does not cause HIV protease inhibitor resistance.\nدواء pyrazinamide مش بيعمل مقاومة للـ PI.",
+        "B": "A severe, clinically critical CYP3A4 interaction exists between rifampin and boosted PIs.\nالتفاعل خطير جداً وموجود فعلاً.",
+        "D": "Ethambutol does not inactivate HIV protease inhibitors.\nدواء ethambutol مش بيفسد الـ PI.",
+        "E": "Isoniazid does not elevate PI levels into toxicity as the primary concern; rifampin lowering PI levels is the crisis.\nالمشكلة الأساسية هي إن rifampin بيقلل مستوى الـ PI جداً."
       },
-      "trap_ar": "نسيان rifabutin كبديل.",
+      "trap_ar": "فخ الامتحان: نسيان استبدال rifampin بـ rifabutin مع مثبطات البروتياز.",
       "source": "Canadian TB Standards (HIV chapter) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Rifampin is an extraordinarily potent CYP3A4 inducer that slashes plasma levels of ritonavir-boosted HIV protease inhibitors (risking virologic failure and HIV resistance). Substitute dose-adjusted RIFABUTIN (a much weaker inducer) instead of rifampin, or switch the ART regimen if appropriate.",
+      "rule_en": "(1) Classic TB plus HIV PI interaction: rifampin is CONTRAINDICATED with boosted PIs; replace with dose-adjusted RIFABUTIN (typically 150 mg daily or every other day with boosted PI!).",
+      "rule_ar": "(1) تفاعل السل مع مثبطات البروتياز: rifampin ممنوع مع boosted PIs؛ نستبدله بـ rifabutin بجرعة معدلة.",
+      "trap_en": "Exam trap: assuming rifampin can be continued routinely alongside HIV protease inhibitors."
     },
     {
       "id": "RQ-ID-354",
@@ -7021,17 +7085,21 @@
         "E": "PrEP is only given after exposure"
       },
       "ans": "C",
-      "why_ar": "الإرشاد الكندي (2017): TDF/FTC يوميًا لمن هم في خطر عالي. لازم نتأكد إنه HIV-negative الأول (عشان ما يحصلش resistance)، ونقيس الكلى، ونعيد اختبار HIV كل 3 شهور.",
+      "why_ar": "دواء TDF/FTC يومياً هو نظام PrEP الموصى به في كندا للوقاية قبل التعرض للبالغين ذوي الخطر العالي المستمر. لازم تتأكد من سلبية تحليل HIV ووظائف الكلى قبل البدء (عشان لو فيه إصابة خفية ميحصلش مقاومة!) وتعيد تحليل HIV كل 3 شهور.",
       "wrong": {
-        "A": "Efavirenz مش دوا PrEP وmonotherapy لعلاج HIV غلط.",
-        "B": "28 يوم ده مدة PEP (بعد التعرض)، مش PrEP.",
-        "D": "من غير اختبار ممكن يكون عنده HIV ونعمل resistance بعلاج ناقص.",
-        "E": "اللي بعد التعرض اسمه PEP؛ PrEP قبل التعرض."
+        "A": "Efavirenz monotherapy is NOT used for PrEP.\nدواء efavirenz مش للـ PrEP.",
+        "B": "Twenty-eight days applies to post-exposure prophylaxis (PEP), not ongoing PrEP.\nالـ 28 يوم لـ PEP مش PrEP.",
+        "D": "Starting 2-drug PrEP in undiagnosed HIV causes rapid antiretroviral drug resistance.\nبدء PrEP بدون فحص HIV بيعمل مقاومة خطيرة.",
+        "E": "Post-exposure treatment describes PEP; PrEP is taken BEFORE exposure.\nبعد التعرض ده اسمه PEP مش PrEP."
       },
-      "trap_ar": "الخلط بين PrEP (قبل) وPEP (بعد 72 ساعة، 28 يوم).",
+      "trap_ar": "فخ الامتحان: بدء PrEP بدون تحليل HIV أولاً، أو الخلط بين PrEP وPEP.",
       "source": "Canadian guideline on HIV PrEP and nPEP (CMAJ 2017) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Daily oral tenofovir DF/emtricitabine (TDF/FTC) is the Canadian guideline-recommended HIV PrEP regimen for adults at ongoing high risk. Always confirm an HIV-NEGATIVE test and baseline renal function (SCr/eGFR) BEFORE starting (starting PrEP in undiagnosed HIV causes drug resistance!), and repeat HIV testing every 3 months.",
+      "rule_en": "(1) PrEP mandatory safety checklist: baseline negative HIV test, baseline SCr/eGFR (avoid TDF if CrCl < 60), HBV/STI screen, then repeat HIV + STI testing every 3 months.",
+      "rule_ar": "(1) قائمة أمان PrEP الإلزامية: تحليل HIV سلبي قبل البدء، فحص الكلى، وفحص كل 3 شهور.",
+      "trap_en": "Exam trap: starting PrEP without testing HIV first (D) or confusing PrEP with 28-day PEP (B and E)."
     },
     {
       "id": "RQ-ID-356",
@@ -7045,17 +7113,21 @@
         "E": "Trimethoprim-sulfamethoxazole DS once daily"
       },
       "ans": "E",
-      "why_ar": "الوقاية الأولية من Toxoplasma في HIV بتبدأ لما CD4 أقل من 100 والـ IgG إيجابي. الاختيار الأول TMP-SMX DS مرة يوميًا، وهو نفسه بيغطي PJP.",
+      "why_ar": "الوقاية الأولية من داء المقوسات (Toxoplasma) في HIV بتبدأ لما CD4 يكون أقل من 100 مع إيجابية تحليل Toxoplasma IgG. الخيار الأول هو TMP-SMX DS مرة يومياً (وبيغطي PJP في نفس الوقت).",
       "wrong": {
-        "A": "الحد الصح للبدء هو CD4 أقل من 100 مع IgG إيجابي، مش أقل من 50.",
-        "B": "Fluconazole للفطريات (cryptococcus/candida)، ومالوش دور في Toxoplasma.",
-        "C": "Valganciclovir لـ CMV، مش Toxoplasma.",
-        "D": "Azithromycin أسبوعيًا كانت للوقاية من MAC (CD4 <50)، ومش بتغطي Toxoplasma."
+        "A": "Toxoplasma prophylaxis starts below CD4 100 (when IgG+), not below 50.\nالوقاية بتبدأ تحت 100 مش 50.",
+        "B": "Fluconazole treats/prevents fungi like Candida/Cryptococcus, not Toxoplasma.\nدواء fluconazole مش لـ Toxoplasma.",
+        "C": "Valganciclovir targets CMV, not Toxoplasma.\nدواء valganciclovir لـ CMV مش Toxoplasma.",
+        "D": "Weekly azithromycin 1,200 mg is for MAC prophylaxis (<50), not Toxoplasma.\nدواء azithromycin الأسبوعي لـ MAC مش Toxoplasma."
       },
-      "trap_ar": "الخلط بين حدود CD4: PJP <200، Toxo <100، MAC <50.",
+      "trap_ar": "فخ الامتحان: اختيار azithromycin (ده لـ MAC أقل من 50) أو الانتظار لحد أقل من 50.",
       "source": "HHS/IDSA OI guidelines (used in Canada) · Q&A Focus 2019 handwritten recall (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Primary prophylaxis against Toxoplasma gondii encephalitis in HIV starts when CD4 drops BELOW 100 cells/mm3 AND Toxoplasma IgG is positive. First-line drug is TMP-SMX DS once daily (which simultaneously covers PJP).",
+      "rule_en": "(1) HIV OI CD4 cutoffs: PJP < 200 (TMP-SMX); Toxoplasma < 100 and IgG+ (TMP-SMX DS daily); MAC < 50 (azithromycin weekly only if ART delayed).",
+      "rule_ar": "(1) عتبات CD4 في HIV: أقل من 200 = PJP؛ أقل من 100 وIgG موجب = Toxoplasma (نفس TMP-SMX DS يومياً)؛ أقل من 50 = MAC.",
+      "trap_en": "Exam trap: picking azithromycin weekly (D, MAC at CD4 < 50) or waiting until CD4 < 50 (A)."
     },
     {
       "id": "RQ-ID-357",
@@ -7069,17 +7141,21 @@
         "E": "Ciprofloxacin"
       },
       "ans": "D",
-      "why_ar": "مع حساسية sulfa شديدة نتجنب TMP-SMX. البديل: dapsone + pyrimethamine + leucovorin، أو atovaquone. الـ leucovorin (folinic acid) بيحمي النخاع من سمّية pyrimethamine.",
+      "why_ar": "لو المريض محتاج وقاية من Toxoplasma وعنده حساسية سلفا شديدة، نبتعد عن TMP-SMX تماماً. البديل المعتمد هو dapsone مع pyrimethamine مع leucovorin (لحماية نخاع العظم من سمية pyrimethamine)، أو atovaquone.",
       "wrong": {
-        "A": "تقليل الجرعة مش بيمنع رد فعل حساسية شديد. ممنوع إعادة التعرّض بدون desensitization.",
-        "B": "Clindamycin بيُستخدم في علاج التوكسو مع pyrimethamine، مش لوحده كوقاية.",
-        "C": "Doxycycline مش من بدائل الوقاية من Toxoplasma.",
-        "E": "Ciprofloxacin مالوش نشاط مفيد ضد Toxoplasma."
+        "A": "Severe allergic reactions are NOT prevented by halving the dose; avoid TMP-SMX completely.\nالحساسية الشديدة مش بتروح بتقليل الجرعة للنص.",
+        "B": "Clindamycin alone is inadequate primary prophylaxis for Toxoplasma.\nدواء clindamycin لوحده غير كافي.",
+        "C": "Doxycycline is not standard Toxoplasma prophylaxis.\nدواء doxycycline مش للوقاية من Toxoplasma.",
+        "E": "Ciprofloxacin has no activity against Toxoplasma gondii.\nدواء ciprofloxacin غير فعال ضد Toxoplasma."
       },
-      "trap_ar": "نسيان leucovorin مع pyrimethamine، أو اختيار \"جرعة أقل من sulfa\".",
+      "trap_ar": "فخ الامتحان: اختيار نصف جرعة TMP-SMX في حساسية شديدة، أو نسيان leucovorin.",
       "source": "HHS/IDSA OI guidelines · Q&A Focus 2019 handwritten recall (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When a patient needing Toxoplasma prophylaxis has a documented severe sulfonamide allergy, avoid TMP-SMX completely. Recommended alternatives are DAPSONE plus PYRIMETHAMINE plus LEUCOVORIN (folinic acid to protect bone marrow from pyrimethamine toxicity), OR atovaquone.",
+      "rule_en": "(1) Severe sulfa-allergy Toxoplasma prophylaxis: dapsone (screen G6PD first!) plus pyrimethamine plus leucovorin, OR atovaquone. (2) Never give TMP-SMX half-dose in severe sulfa allergy (allergy is NOT dose-dependent!).",
+      "rule_ar": "(1) بدائل Toxoplasma مع حساسية السلفا الشديدة: dapsone (افحص G6PD!) مع pyrimethamine مع leucovorin، أو atovaquone. (2) ممنوع نصف جرعة TMP-SMX لأن الحساسية مش بتعتمد على الجرعة.",
+      "trap_en": "Exam trap: picking half-dose TMP-SMX (A) or forgetting leucovorin protection with pyrimethamine."
     },
     {
       "id": "RQ-OTHER-152",
@@ -7093,17 +7169,21 @@
         "E": "Primary end point"
       },
       "ans": "A",
-      "why_ar": "الـ surrogate end point مؤشر معملي/فسيولوجي بيتغير بسرعة ومرتبط بالنتيجة الإكلينيكية الحقيقية (وفاة، جلطة)، لكنه مش هو النتيجة نفسها.",
+      "why_ar": "مستوى LDL (كمؤشر لمشاكل القلب) أو عدد CD4 (كمؤشر لتقدم HIV والوفيات) اسمهم نقاط نهاية بديلة (surrogate end points) — مؤشرات معملية بتمثل النتيجة الإكلينيكية الحقيقية لكنها مش النتيجة نفسها.",
       "wrong": {
-        "B": "الـ secondary end point نتائج إضافية بتتقاس بعد الأساسية، مش تعريف المؤشر البديل.",
-        "C": "الـ hard end point زي الوفاة نفسها، وده عكس المؤشر البديل.",
-        "D": "الـ composite بيجمع أكتر من حدث في end point واحد زي وفاة أو جلطة أو stroke.",
-        "E": "الـ primary end point هو النتيجة الأساسية اللي الدراسة اتصممت عشانها، وممكن تكون hard."
+        "B": "Secondary end point refers to study hierarchy, not a biomarker substituting for mortality.\nنقطة ثانوية تصف ترتيب الدراسة مش كونها مؤشر معملي.",
+        "C": "Hard end points are real clinical events like death, MI, or stroke—not lab biomarkers.\nالنتيجة الحقيقية هي الوفاة أو الجلطة مش التحليل المعملي.",
+        "D": "Composite end point combines multiple distinct outcomes into one endpoint.\nالنقطة المركّبة تجمع عدة أحداث سوا.",
+        "E": "Primary end point describes the trial's main objective, whereas surrogate describes a lab marker substituting for clinical outcomes.\nالمصطلح الأدق للمؤشر المعملي هو surrogate end point."
       },
-      "trap_ar": "اختيار primary لأن السؤال بيتكلم عن هدف الدراسة.",
+      "trap_ar": "فخ الامتحان: تسمية تحليل معملي 'hard end point' أو اختيار 'primary end point' تلقائياً.",
       "source": "EBM · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "LDL cholesterol (predicting cardiovascular events) and CD4 count (predicting HIV progression/mortality) are laboratory/physiologic markers substituting for true clinical outcomes—called SURROGATE end points.",
+      "rule_en": "(1) Endpoint types: Surrogate = lab/biomarker (LDL, A1c, BP, CD4, viral load); Hard/clinical = real patient outcome (death, MI, stroke, hospitalization); Composite = combination of several outcomes.",
+      "rule_ar": "(1) أنواع نقاط النهاية: بديلة (surrogate) = تحليل معملي (LDL وA1c والضغط وCD4)؛ حقيقية (hard) = حدث فعلي للمريض (وفاة، جلطة قلب، سكتة دماغية)؛ مركّبة (composite) = جمع أكثر من حدث.",
+      "trap_en": "Exam trap: calling a lab marker a 'hard end point' (C) or defaulting to 'primary end point' (E)."
     },
     {
       "id": "RQ-CVS-325",
@@ -12760,5 +12840,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 409
+  "goldEnrichedCount": 429
 }
