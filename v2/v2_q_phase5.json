@@ -968,17 +968,21 @@
         "E": "Stop and switch to antacid"
       },
       "ans": "B",
-      "why_ar": "PPI محتاج وقت مع timing.",
+      "why_ar": "مثبطات مضخة البروتون (PPIs) بتحتاج توقيت مظبوط (30 إلى 60 دقيقة قبل الفطار لأن المضخات بتنشط مع الأكل) ومدة 4 إلى 8 أسابيع للشفاء الكامل. قبل ما تغير أو تزود بعد أسبوعين بس، تأكد من الالتزام والتوقيت وكمّل 4 إلى 8 أسابيع (ثم مرتين يومياً لو التحسن جزئي).",
       "wrong": {
-        "A": "مش أول خطوة ومش مثبت في GERD.",
-        "C": "الـantacid تخفيف مؤقت؛ أول خطوة نتأكد إن الـPPI بياخده صح (قبل الأكل بـ30–60 دقيقة).",
-        "D": "بدري جدًا؛ الأول التوقيت والالتزام وإكمال 4–8 أسابيع.",
-        "E": "تنزيل للعلاج الأضعف قبل ما نتأكد من الالتزام والتوقيت = غلط."
+        "A": "Prokinetics (like domperidone/metoclopramide) add cardiac/EPS risks and are not first-line before optimizing PPI timing and duration.\nالمنشطات الحركية مش الخطوة الأولى قبل تصحيح توقيت الـ PPI.",
+        "C": "Doubling antacids does not replace properly timed PPI therapy.\nمضاعفة مضاد الحموضة مش بتحل المشكلة الأساسية.",
+        "D": "Surgical referral is far premature after only 2 weeks of once-daily PPI.\nالجراحة بدري جداً بعد أسبوعين فقط.",
+        "E": "Switching off a PPI to antacids abandons the most effective acid-suppression therapy.\nترك الـ PPI والرجوع لمضاد حموضة خطوة لورا."
       },
-      "trap_ar": "يغير بدري.",
+      "trap_ar": "فخ الامتحان: إيقاف omeprazole بعد أسبوعين فقط أو التحويل للجراحة قبل التأكد من التوقيت.",
       "source": "CAG GERD",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "PPIs require proper timing (30 to 60 minutes BEFORE breakfast, when proton pumps are activated by eating) and 4 to 8 weeks of consistent daily therapy for full healing. Before escalating or switching after only 2 weeks, confirm adherence/timing and complete the 4 to 8 week trial (then step up to BID if partial response).",
+      "rule_en": "(1) PPI troubleshooting step 1: verify adherence AND timing (30 to 60 min before first meal; pantoprazole/dexlansoprazole have more flexibility, though pre-meal remains classic). (2) Step 2: complete 4 to 8 weeks; then try BID dosing or physician evaluation.",
+      "rule_ar": "(1) أول خطوة لو الـ PPI مش شغال كويس: راجع الالتزام والتوقيت (30 إلى 60 دقيقة قبل الفطار). (2) الخطوة التانية: كمّل 4 إلى 8 أسابيع قبل التحويل لمرتين يومياً أو الطبيب.",
+      "trap_en": "Exam trap: abandoning omeprazole at week 2 (E) or jumping to surgery (D) before checking adherence and timing."
     },
     {
       "id": "RQ-GI-028",
@@ -992,17 +996,21 @@
         "E": "Oxybutynin"
       },
       "ans": "D",
-      "why_ar": "Mg = laxative.",
+      "why_ar": "دواء magnesium hydroxide (حليب المغنيسيا) ملين أسموزي بيعمل ليونة في البراز وإسهال مش إمساك! بينما كربونات الكالسيوم وcodeine وverapamil وoxybutynin كلهم بيعملوا إمساك.",
       "wrong": {
-        "A": "الكالسيوم بيعمل إمساك فعلًا.",
-        "B": "الأفيونات بتعمل إمساك فعلًا.",
-        "C": "verapamil بيعمل إمساك فعلًا، فمش هو الاستثناء.",
-        "E": "anticholinergic بيعمل إمساك فعلًا."
+        "A": "Calcium carbonate antacids commonly cause constipation.\nكربونات الكالسيوم بتعمل إمساك فعلاً.",
+        "B": "Codeine is an opioid that slows GI motility and causes constipation.\nدواء codeine بيعمل إمساك.",
+        "C": "Verapamil (non-DHP CCB) notably causes constipation.\nدواء verapamil مشهور بالإمساك.",
+        "E": "Oxybutynin is anticholinergic and commonly causes constipation.\nدواء oxybutynin بيعمل إمساك."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: تجميع كل مضادات الحموضة كأنها مسببة للإمساك.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Magnesium hydroxide (milk of magnesia) is an osmotic LAXATIVE that softens stools and causes loose stools/diarrhea, NOT constipation. Calcium carbonate, opioids (codeine), non-DHP CCBs (verapamil), and anticholinergics (oxybutynin) all commonly cause constipation.",
+      "rule_en": "(1) Antacid stool effect: Aluminum/Calcium = Constipation; Magnesium = Diarrhea ('Mg Must go!'). (2) Classic constipating drugs: opioids, verapamil, iron, anticholinergics (oxybutynin, TCAs, 1st-gen antihistamines).",
+      "rule_ar": "(1) تأثير مضادات الحموضة على البراز: الألومنيوم والكالسيوم = إمساك؛ المغنيسيوم = إسهال. (2) أشهر الأدوية المسببة للإمساك: الأفيونات، verapamil، الحديد، ومضادات الكولين.",
+      "trap_en": "Exam trap: grouping all antacids together as constipating."
     },
     {
       "id": "RQ-GI-038",
@@ -1043,17 +1051,21 @@
         "E": "Add an H2RA at bedtime"
       },
       "ans": "A",
-      "why_ar": "alarm features (dysphagia، weight loss، GI bleed، anemia، vomiting، > 60 سنة مع أعراض جديدة) → endoscopy.",
+      "why_ar": "صعوبة البلع (dysphagia) وفقدان الوزن غير المقصود علامات خطر (alarm features) كبيرة في الارتجاع المزمن (احتمال ضيق مريء أو ورم أو التهاب شديد). لازم تحويل فوري للمنظار العلوي (endoscopy) بدل زيادة الـ PPI أو اختبار جرثومة المعدة فقط.",
       "wrong": {
-        "B": "مش كفاية مع alarm features.",
-        "C": "مع alarm features ما نستناش.",
-        "D": "ممكن يخبي سرطان؛ لازم endoscopy.",
-        "E": "alarm features (dysphagia + weight loss) = endoscopy مش دواء."
+        "B": "Test-and-treat for H. pylori is for dyspepsia WITHOUT alarm features; dysphagia and weight loss require endoscopy.\nفحص جرثومة المعدة لما مفيش علامات خطر فقط.",
+        "C": "Waiting 8 weeks on higher PPI delays diagnosing esophageal malignancy or stricture.\nالانتظار 8 أسابيع بيأخر تشخيص خطير.",
+        "D": "Antacids provide brief symptom relief and ignore serious alarm features.\nمضاد الحموضة بيتجاهل علامات الخطر.",
+        "E": "Adding bedtime H2RA fails to investigate dysphagia and weight loss.\nإضافة H2RA مش بتشخص سبب صعوبة البلع ونزول الوزن."
       },
-      "trap_ar": "H. pylori testing؛ بيتعمل في dyspepsia من غير alarm.",
+      "trap_ar": "فخ الامتحان: اختيار فحص جرثومة المعدة (ده لما مفيش علامات خطر) أو زيادة الـ PPI والانتظار 8 أسابيع.",
       "source": "CAG/ACG dyspepsia · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dysphagia (difficulty swallowing) and unintentional weight loss are major GI ALARM features in chronic GERD (raising concern for esophageal cancer, stricture, or severe esophagitis). Refer promptly for upper endoscopy (EGD) rather than empirically increasing PPIs or just testing H. pylori.",
+      "rule_en": "(1) GI alarm features mandating prompt endoscopy: dysphagia, odynophagia, unintentional weight loss, GI bleeding/melena/hematemesis, iron-deficiency anemia, persistent vomiting, new-onset symptoms age 60 or older (or 50 to 60 per guideline).",
+      "rule_ar": "(1) علامات خطر الجهاز الهضمي اللي بتستوجب منظار فوري: صعوبة/ألم البلع، فقدان وزن، نزيف هضمي أو براز أسود، أنيميا نقص حديد، قيء مستمر، أو أعراض جديدة بعد سن 60.",
+      "trap_en": "Exam trap: picking H. pylori testing (B, for uninvestigated dyspepsia WITHOUT alarm features!) or increasing PPI and waiting 8 weeks (C)."
     },
     {
       "id": "RQ-GI-047",
@@ -1121,17 +1133,21 @@
         "E": "Refer to physician for assessment"
       },
       "ans": "E",
-      "why_ar": "Self-care: لو مش اتحسن بعد أسبوعين علاج OTC → referral. الـ OTC PPI كورس 14 يوم.",
+      "why_ar": "حسب قواعد العلاج الذاتي في كندا للحموضة، لو الأعراض استمرت بعد أسبوعين من العلاج بدون روشتة (H2RA أو كورس PPI لمدة 14 يوم)، لازم تحويل للطبيب للتقييم مش الاستمرار في الأدوية المنزلية بدون إشراف.",
       "wrong": {
-        "A": "فشل الـ OTC بعد أسبوعين = referral.",
-        "B": "بيأخر التشخيص.",
-        "C": "بيأخر التقييم؛ فشل العلاج الذاتي = تحويل.",
-        "D": "تخطي حدود العلاج الذاتي؛ لازم تحويل."
+        "A": "Three months of unassessed self-treatment violates OTC heartburn referral limits.\n3 شهور بدون تقييم طبي غلط.",
+        "B": "Indefinite antacid use masks underlying GERD, PUD, or malignancy.\nمضادات الحموضة للأبد بتغطي على أمراض خطيرة.",
+        "C": "Switching to another H2RA after 2 weeks of failed therapy delays medical evaluation.\nالتبديل لـ H2RA تاني بيأخر التقييم الطبي.",
+        "D": "Doubling the OTC dose beyond instructions without assessment is inappropriate.\nمضاعفة الجرعة بدون تقييم خطأ."
       },
-      "trap_ar": "omeprazole OTC بعد فشل H2RA — ممكن، بس بعد 4 أسابيع مستمرة لازم referral.",
+      "trap_ar": "فخ الامتحان: الاستمرار في العلاج المنزلي شهور أو مضادات حموضة للأبد.",
       "source": "Patient Self-Care · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under Canadian self-care guidance for heartburn, if symptoms persist after a 2-week OTC treatment trial (H2RA or OTC 14-day PPI course), refer the patient to a physician for formal assessment rather than continuing indefinite self-medication.",
+      "rule_en": "(1) OTC heartburn self-care limit: maximum 14 days (2 weeks); refer if persistent, frequent (2 to 3+ days/wk chronically), or recurrent, or if any alarm feature appears.",
+      "rule_ar": "(1) حد العلاج الذاتي للحموضة بدون روشتة: 14 يوم (أسبوعين) كحد أقصى؛ لو استمرت أو اتكررت حوّل للطبيب.",
+      "trap_en": "Exam trap: recommending 3 more months of self-care (A) or indefinite antacids (B)."
     },
     {
       "id": "RQ-GI-068",
@@ -1145,17 +1161,21 @@
         "E": "Add a probiotic as treatment"
       },
       "ans": "C",
-      "why_ar": "PPI بيزود خطر CDI والانتكاس. استخدام عرضي = مفيش indication قوي → وقف.",
+      "why_ar": "مثبطات مضخة البروتون (PPIs) بترفع خطر الإصابة بـ C. difficile وانتكاسها. ولأن المريض بياخد pantoprazole لحموضة بسيطة ومتقطعة بعد الأكل (بدون سبب قوي مستمر)، أهم خطوة قابلة للتعديل هي إيقاف الـ PPI واستخدام مضاد حموضة أو H2RA عند اللزوم.",
       "wrong": {
-        "A": "غلط؛ مالوش علاقة.",
-        "B": "غلط؛ مش realistic.",
-        "D": "غلط؛ مالوش علاقة.",
-        "E": "البروبيوتيك مش علاج لـC. diff؛ الأهم نوقف الـPPI."
+        "A": "A high-fiber diet does not address the modifiable medication driver of CDI recurrence.\nالأكل الغني بالألياف مش بيحل مشكلة الـ PPI.",
+        "B": "Permanently stopping all future antibiotics is neither realistic nor safe.\nمنع كل المضادات للأبد غير عملي.",
+        "D": "Aerobic exercise does not modify PPI-associated CDI risk.\nالرياضة مش بتقلل خطر الـ PPI.",
+        "E": "Probiotics are NOT an effective standalone treatment or substitute for stopping unnecessary PPIs.\nالبروبيوتيك مش علاج لـ CDI ومش بديل لإيقاف الـ PPI."
       },
-      "trap_ar": "probiotic.",
+      "trap_ar": "فخ الامتحان: اختيار البروبيوتيك وتفويت إيقاف الـ PPI غير الضروري.",
       "source": "AMMI CDI 2018/ IDSA 2021 · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "PPIs increase both initial risk AND recurrence of C. difficile infection. Because this patient uses pantoprazole only for occasional post-meal heartburn (no strong ongoing indication), the best modifiable step is to DEPRESCRIBE the PPI and use on-demand antacid or H2RA if needed.",
+      "rule_en": "(1) deprescribing.org Canadian PPI rule: stop/taper PPIs lacking strong ongoing indication (e.g., occasional heartburn, completed ulcer/GERD course). (2) Strong indications to CONTINUE PPI: Barrett's esophagus, severe esophagitis (LA C/D), high-risk chronic NSAID gastroprotection, documented GI bleed risk.",
+      "rule_ar": "(1) قاعدة deprescribing.org الكندية: أوقف أو قلّل PPI لو مفيش سبب قوي مستمر (زي حموضة متقطعة). (2) أسباب قوية للاستمرار: Barrett، التهاب مريء شديد، حماية المعدة مع NSAID عالي الخطر، أو تاريخ نزيف هضمي.",
+      "trap_en": "Exam trap: picking a probiotic as treatment (E) instead of deprescribing the unnecessary PPI."
     },
     {
       "id": "RQ-GI-072",
@@ -1169,17 +1189,21 @@
         "E": "Add an antacid to the PPI"
       },
       "ans": "D",
-      "why_ar": "PPIs مرتبطة بزيادة خطر CDI وتكرارها؛ لو مافيش سبب قوي (Barrett، نزيف، NSAID مستمر) → deprescribe (تقليل أو إيقاف) حسب deprescribing.org.",
+      "why_ar": "حسب توصيات deprescribing.org الكندية، في مريض C. difficile بياخد pantoprazole 40 مجم، أعد تقييم السبب وأوقف أو خفّف الـ PPI لو مفيش سبب قوي مستمر (زي Barrett أو نزيف سابق أو حماية NSAID).",
       "wrong": {
-        "A": "غلط: H2RA بديل ممكن لو الأعراض محتاجة، بس مش إجباري لكل الناس؛ الأساس هو المراجعة.",
-        "B": "غلط: زيادة الجرعة بتزود الخطر وما فيش سبب ليها.",
-        "C": "غلط: الاستمرار من غير مراجعة بيزود خطر الرجوع؛ لازم تقييم.",
-        "E": "غلط: إضافة antacid ما بتحلش مشكلة الـ PPI وبتزود عدد الأدوية."
+        "A": "Some patients (e.g., Barrett's, high-risk GI bleed, severe esophagitis) still require a PPI; assess indication first rather than switching blindly in every case.\nلازم تراجع الداعي الطبي الأول قبل التبديل التلقائي.",
+        "B": "Doubling pantoprazole further increases gastric acid suppression and CDI risk.\nمضاعفة الجرعة بتزود خطر CDI.",
+        "C": "Continuing pantoprazole unchanged ignores a major modifiable CDI risk factor.\nالاستمرار بدون مراجعة بيفوّت عامل خطر مهم.",
+        "E": "Adding an antacid does not lower PPI-driven CDI risk.\nإضافة مضاد حموضة مش بتحل مشكلة الـ PPI."
       },
-      "trap_ar": "\"استمر عشان الارتجاع\"؛ الـ PPI عامل خطر لـ CDI.",
+      "trap_ar": "فخ الامتحان: اختيار التحويل لـ H2RA في كل الحالات من غير مراجعة الداعي الطبي أولاً.",
       "source": "AMMI Canada CDI; deprescribing.org PPI algorithm · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Canadian deprescribing.org guidelines, in a patient with CDI taking pantoprazole 40 mg, reassess the indication and STOP or step down the PPI if there is no clear ongoing high-risk indication (such as Barrett's esophagus, prior GI bleed, severe esophagitis, or chronic NSAID gastroprotection).",
+      "rule_en": "(1) Never blindly stop ALL PPIs (check for Barrett's/GI bleed/NSAID protection first!) AND never blindly continue unnecessary PPIs during CDI.",
+      "rule_ar": "(1) ممنوع إيقاف الـ PPI بشكل عشوائي لكل المرضى (تأكد مفيش Barrett أو نزيف)، وممنوع الاستمرار فيه بدون داعي مع CDI.",
+      "trap_en": "Exam trap: choosing 'switch to H2RA in every case' (A) without first assessing whether a strong PPI indication exists."
     },
     {
       "id": "RQ-GI-077",
@@ -1193,17 +1217,21 @@
         "E": "Daily magnesium supplement"
       },
       "ans": "B",
-      "why_ar": "أعراض خفيفة ومتقطعة → H2RA OTC أو antacid عند اللزوم مع تغيير العادات. مع الضغط يتجنب المنتجات اللي فيها صوديوم عالي.",
+      "why_ar": "الحموضة الخفيفة المتقطعة بعد الأكل بتتعالج بـ H2RA بدون روشتة (famotidine) عند اللزوم مع تعديل نمط الحياة. وبما إن المريض عنده ضغط مرتفع، لازم نتجنب المنتجات الغنية بالصوديوم زي sodium bicarbonate أو alginate العالي الصوديوم بانتظام.",
       "wrong": {
-        "A": "غلط: بعض منتجات الـ alginate فيها صوديوم عالي، غير مناسب للاستخدام المنتظم مع الضغط.",
-        "C": "غلط: أعراض خفيفة متقطعة مش محتاجة PPI روشتة فوراً.",
-        "D": "غلط: صوديوم عالي يرفع الضغط وممكن alkalosis.",
-        "E": "غلط: المغنيسيوم مش علاج للارتجاع."
+        "A": "Regular sodium-containing alginate preparations add substantial sodium load in hypertension.\nالمنتجات الغنية بالصوديوم غير مفضلة بانتظام في الضغط.",
+        "C": "Mild occasional heartburn does not require immediate referral for a prescription PPI.\nالأعراض البسيطة المتقطعة مش محتاجة PPI بروشتة فوراً.",
+        "D": "Daily sodium bicarbonate causes excess sodium load (worsens HTN) and systemic metabolic alkalosis.\nبيكربونات الصوديوم يومياً خطيرة في الضغط وممكن تعمل قلوية دم.",
+        "E": "Daily magnesium supplementation does not manage heartburn safely or appropriately.\nالمغنيسيوم اليومي مش علاج قياسي للحموضة."
       },
-      "trap_ar": "تجاهل محتوى الصوديوم في مضادات الحموضة.",
+      "trap_ar": "فخ الامتحان: اختيار بيكربونات الصوديوم أو alginate ونسيان الضغط المرتفع.",
       "source": "Patient Self-Care – heartburn/GERD · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Mild, occasional meal-related heartburn is best managed with an OTC H2RA (famotidine) as needed plus lifestyle modifications. Because the patient has HYPERTENSION, avoid regular sodium-heavy antacids such as sodium bicarbonate or high-sodium alginate products.",
+      "rule_en": "(1) Mild intermittent heartburn: lifestyle + antacid/H2RA PRN. (2) Hypertension/HF sodium alert: check OTC antacid/alginate sodium content and avoid sodium bicarbonate!",
+      "rule_ar": "(1) الحموضة الخفيفة المتقطعة: نمط حياة مع مضاد حموضة أو H2RA عند اللزوم. (2) مع الضغط وهبوط القلب: انتبه لمحتوى الصوديوم وتجنب بيكربونات الصوديوم.",
+      "trap_en": "Exam trap: picking sodium bicarbonate (D) or regular sodium alginate (A) while ignoring hypertension."
     },
     {
       "id": "RQ-GI-081",
@@ -1217,17 +1245,21 @@
         "E": "Oral antibiotic"
       },
       "ans": "C",
-      "why_ar": "ده minor aphthous ulcer (أقل من 1 cm وبيخف في 7–14 يوم). العلاج بالراحة: مخدر موضعي أو معجون حماية. التحويل: أكتر من 1 cm، أكتر من أسبوعين، متكرر كتير، أو حرارة/أعراض عامة.",
+      "why_ar": "قرحة فم واحدة مؤلمة لونها أبيض-أصفر حجمها أقل من 1 سم (7 ملم) بقى لها 3 أيام بدون أعراض عامة هي قرحة فموية بسيطة (minor aphthous ulcer) بتخف لوحدها في 7 إلى 14 يوم. العلاج الذاتي: مخدر موضعي أو معجون حماية مع تجنب الأكل الحار والحامض، والتحويل لو أكبر من 1 سم أو استمرت أكثر من أسبوعين أو اتكررت كتير أو معاها حرارة.",
       "wrong": {
-        "A": "غلط: حتى لو بيخف لوحده، تخفيف الألم والنصيحة مهمين.",
-        "B": "غلط: مفيش علامة خطر تستدعي تحويل فوري.",
-        "D": "غلط: القرحة مش herpes (الـ herpes حويصلات صغيرة متجمعة على الشفايف).",
-        "E": "غلط: الـ aphthous مش عدوى بكتيرية."
+        "A": "Omitting symptomatic comfort and referral red-flag counselling provides incomplete patient care.\nعدم تقديم نصائح الراحة وعلامات التحويل تقصير.",
+        "B": "A 7 mm ulcer present for 3 days with no alarm signs does not need immediate referral.\nالحالة بسيطة ومش محتاجة تحويل فوري.",
+        "D": "Oral acyclovir treats herpes simplex, not minor aphthous ulcers.\nدواء acyclovir للهربس مش قرح الفم.",
+        "E": "Oral antibiotics are ineffective for benign non-bacterial aphthous ulcers.\nالمضاد الحيوي مالوش دور هنا."
       },
-      "trap_ar": "الخلط بين الـ aphthous والـ herpes فتختار antiviral.",
+      "trap_ar": "فخ الامتحان: الخلط بين قرح الفم البسيطة والهربس واختيار acyclovir.",
       "source": "Compendium of Therapeutics for Minor Ailments – aphthous ulcers · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A single painful white-yellow mouth ulcer under 1 cm (7 mm) present for 3 days without systemic symptoms is a MINOR aphthous ulcer (canker sore), which heals spontaneously in 7 to 14 days. Recommend self-care (topical anesthetic/protective paste, avoiding spicy/acidic foods) and counsel referral red flags (>1 cm, >2 weeks, frequent recurrence, or fever/systemic signs).",
+      "rule_en": "(1) Minor aphthous ulcer vs referral: <1 cm, heals in 7 to 14 days = self-care; >1 cm, >2 weeks, widespread, or fever/weight loss = refer (rule out HSV, autoimmune, oral cancer).",
+      "rule_ar": "(1) قرح الفم: أقل من 1 سم وبتخف في أسبوعين = علاج ذاتي؛ أكبر من 1 سم أو أكثر من أسبوعين أو حرارة = تحويل للطبيب.",
+      "trap_en": "Exam trap: confusing intraoral aphthous ulcers (canker sores) with HSV cold sores and picking oral acyclovir (D)."
     },
     {
       "id": "RQ-GI-085",
@@ -1268,17 +1300,21 @@
         "E": "Weight loss"
       },
       "ans": "E",
-      "why_ar": "إنقاص الوزن ورفع راس السرير (لأعراض الليل) أقوى دليل. تجنّب المهيّجات بيتعمل بشكل فردي (لو مسببة أعراض).",
+      "why_ar": "من بين تعديلات نمط الحياة لارتجاع المريء في مرضى السمنة، إنقاص الوزن (ومعه رفع رأس السرير لأعراض الليل) ليه أقوى دليل علمي لتقليل الارتجاع.",
       "wrong": {
-        "A": "غلط: اللبن بالليل بيحفّز الحمض.",
-        "B": "غلط: نتجنب الأكل اللي بيهيّج بس لو مسبب أعراض، مش الكل.",
-        "C": "غلط: مفيد لو بيعمل أعراض بس دليله أضعف من إنقاص الوزن.",
-        "D": "غلط: رفع راس السرير هو المفيد، مش النوم مسطح."
+        "A": "Milk at night stimulates late acid secretion and can worsen nocturnal reflux.\nاللبن بالليل ممكن يزود إفراز الحمض والارتجاع.",
+        "B": "Blanket avoidance of all spicy food is unnecessary unless it specifically triggers symptoms.\nالمنع المطلق للأكل الحار مش مطلوب إلا لو بيحفّز الأعراض.",
+        "C": "Reducing alcohol may help individually, but weight loss carries stronger overall evidence in obese GERD.\nإنقاص الوزن أقوى دليل علمي في مرضى السمنة.",
+        "D": "Sleeping flat worsens nocturnal acid reflux; elevate the head of the bed instead.\nالنوم مفرود بيزود الارتجاع الليلي."
       },
-      "trap_ar": "افتكار إن الكحول أهم حاجة.",
+      "trap_ar": "فخ الامتحان: اختيار وقف الكحول أو منع كل الأكل الحار كأقوى دليل بدل إنقاص الوزن.",
       "source": "CAG GERD; Patient Self-Care · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among lifestyle interventions for GERD in patients with obesity, WEIGHT LOSS (alongside head-of-bed elevation for nocturnal symptoms) has the strongest clinical evidence for reducing acid reflux symptoms and esophageal acid exposure.",
+      "rule_en": "(1) Highest-evidence GERD lifestyle measures: weight loss (if overweight/obese) and elevating head of bed (nocturnal GERD). (2) Trigger-food avoidance (spicy, coffee, alcohol, chocolate) should be individualized ONLY if they actually provoke symptoms.",
+      "rule_ar": "(1) أقوى إجراءات نمط الحياة للارتجاع: إنقاص الوزن ورفع رأس السرير ليلاً. (2) تجنب الأكل المهيّج بيكون حسب كل شخص لو بيحفّز الأعراض فعلاً.",
+      "trap_en": "Exam trap: picking alcohol cessation (C) or blanket avoidance of all spicy food (B) over weight loss."
     },
     {
       "id": "RQ-GI-100",
@@ -1292,17 +1328,21 @@
         "E": "Metronidazole"
       },
       "ans": "A",
-      "why_ar": "pinworm (Enterobius): mebendazole 100 mg جرعة واحدة تتكرر بعد أسبوعين، أو pyrantel. نعالج كل البيت ونهتم بالنظافة (غسيل الإيد، الملايات).",
+      "why_ar": "لو الدودة الدبوسية (pinworm) متحسنتش مع pyrantel pamoate، البديل هو mebendazole (100 مجم جرعة واحدة)، وتُكرر بعد أسبوعين (لقتل اليرقات الجديدة)، مع علاج كل أفراد البيت سوا والنظافة الدقيقة.",
       "wrong": {
-        "B": "غلط: fluconazole مضاد فطريات ومالوش تأثير على الديدان.",
-        "C": "غلط: nitrofurantoin مضاد حيوي لعدوى البول.",
-        "D": "غلط: permethrin للقمل والجرب مش للديدان.",
-        "E": "غلط: metronidazole للـ Giardia والـ amoeba والـ trichomonas، مش الديدان."
+        "B": "Fluconazole treats fungi, not helminthic pinworm.\nدواء fluconazole للفطريات مش الديدان.",
+        "C": "Nitrofurantoin treats uncomplicated urinary tract infections.\nدواء nitrofurantoin للبول.",
+        "D": "Permethrin treats lice and scabies, not intestinal pinworms.\nدواء permethrin للقمل والجرب.",
+        "E": "Metronidazole treats protozoa/anaerobes, not pinworm.\nدواء metronidazole مش للدودة الدبوسية."
       },
-      "trap_ar": "نسيان تكرار الجرعة بعد أسبوعين وعلاج العيلة كلها.",
+      "trap_ar": "فخ الامتحان: اختيار permethrin (القمل والجرب) أو metronidazole (الطفيليات الأولية).",
       "source": "Patient Self-Care (pinworm); CPS mebendazole · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When pinworm (Enterobius vermicularis) persists after pyrantel pamoate, use MEBENDAZOLE (100 mg single dose), repeat the dose in 2 weeks (kills newly hatched larvae), treat ALL household contacts simultaneously, and reinforce hygiene measures.",
+      "rule_en": "(1) Pinworm two drugs in Canada: pyrantel pamoate (OTC, 11 mg/kg max 1 g) and mebendazole (100 mg). (2) Always treat entire household AND repeat at 2 weeks.",
+      "rule_ar": "(1) دواءين للدودة الدبوسية في كندا: pyrantel وmebendazole. (2) عالج البيت كله وكرر بعد أسبوعين.",
+      "trap_en": "Exam trap: picking permethrin (D, lice/scabies) or metronidazole (E, Giardia/protozoa)."
     },
     {
       "id": "RQ-GI-113",
@@ -1316,17 +1356,21 @@
         "E": "Refer to a physician because symptoms are frequent (3 or more times a week) and persistent"
       },
       "ans": "E",
-      "why_ar": "الـ heartburn الخفيف (<3 مرات/أسبوع، غير ليلي، من غير alarm features) يتعالج OTC. لكن ≥3 مرات/أسبوع لمدة أسابيع، أو أعراض مستمرة، أو alarm (صعوبة بلع، فقدان وزن، نزيف، أنيميا، قيء، سن >50–60 جديد) = إحالة.",
+      "why_ar": "الحموضة المتكررة (3 إلى 4 مرات في الأسبوع) والمستمرة لمدة شهر مع ألم معدة بتتخطى حدود العلاج الذاتي بدون روشتة (خاصة في سن 55 مع عوامل خطر) وتستوجب تحويل للطبيب للتقييم.",
       "wrong": {
-        "A": "المغنيسيوم أنتاسيد مؤقت ومش بيعالج أعراض متكررة.",
-        "B": "الأنتاسيد لوحده مش كفاية لأعراض بالتكرار ده.",
-        "C": "الطمأنة من غير تقييم ممكن تفوت مرض أخطر.",
-        "D": "الأعراض متكررة ومستمرة فالعلاج الذاتي الطويل مش مناسب."
+        "A": "Magnesium antacid alone fails to address frequent month-long symptoms needing physician evaluation.\nمضاد الحموضة لوحده مش كافي ومبيشخصش السبب.",
+        "B": "Aluminum antacid alone does not evaluate persistent month-long GERD/dyspepsia.\nنفس السبب؛ لازم تقييم طبيب.",
+        "C": "Reassuring without referral ignores persistent frequent symptoms needing assessment.\nالتطمين بدون فحص خطأ.",
+        "D": "Reviewing in 6 months dangerously delays assessment of frequent persistent symptoms.\nالمراجعة بعد 6 شهور تأخير كبير."
       },
-      "trap_ar": "تطبيق علاج OTC على أعراض تخطت حدود الـ self-care.",
+      "trap_ar": "فخ الامتحان: صرف famotidine وتأجيل المراجعة 6 شهور رغم تكرار واستمرار الأعراض.",
       "source": "Patient Self-Care GERD / CAG · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Frequent heartburn (3 or more times weekly) persisting for a month alongside ongoing stomach upset exceeds OTC self-care criteria (especially at age 55 with risk factors) and warrants physician referral for evaluation.",
+      "rule_en": "(1) OTC heartburn fits: mild, infrequent (<2 to 3 times/week), brief duration, NO alarm signs. (2) Refer when: >= 3 times/week for weeks, persistent despite 2-week OTC trial, new onset > 50 to 60 yr, or any alarm symptom.",
+      "rule_ar": "(1) العلاج الذاتي للحموضة يناسب: خفيفة، متقطعة، بدون علامات خطر. (2) حوّل للطبيب لو: 3 مرات أو أكثر في الأسبوع، مستمرة، أو عمر جديد فوق 50 إلى 60 سنة أو مع علامات خطر.",
+      "trap_en": "Exam trap: offering OTC famotidine with a 6-month delay (D) despite frequent persistent symptoms."
     },
     {
       "id": "RQ-GI-114",
@@ -1367,17 +1411,21 @@
         "E": "Whether it is taken with an antacid at the same time"
       },
       "ans": "D",
-      "why_ar": "قبل ما نقول PPI failure: نتأكد من الالتزام والتوقيت (30–60 دقيقة قبل أول وجبة، لأن الـ PPI بيثبط المضخات النشطة بعد الأكل). لو مضبوط: BID أو تحويل للطبيب (8 أسابيع للـ erosive esophagitis).",
+      "why_ar": "قبل ما نحكم بفشل دواء lansoprazole 30 مجم بعد 4 أسابيع، أول خطوة التأكد من الالتزام والتوقيت الصح: يتاخد قبل الفطار بـ 30 إلى 60 دقيقة (لأن الأكل بينشّط المضخات اللي الـ PPI بيقفلها). لو التوقيت صح، ممكن التحويل لمرتين يومياً أو تقييم الطبيب.",
       "wrong": {
-        "A": "الأخد بالليل من غير أكل بعده أقل فعالية من قبل الفطار.",
-        "B": "زيادة الجرعة خطوة بعد التأكد من الالتزام مش قبله.",
-        "C": "المضغ مشكلة ممكنة بس الأهم الأول الالتزام والتوقيت.",
-        "E": "الأنتاسيد مش سبب لفشل الـ PPI، وممكن يتاخد عند الحاجة."
+        "A": "Taking a PPI at bedtime after a snack reduces acid suppression compared with pre-breakfast dosing.\nأخذه قبل النوم بعد وجبة خفيفة بيضعف فاعليته.",
+        "B": "Always confirm adherence and pre-meal timing before escalating to double dosing.\nلازم تتأكد من التوقيت الأول قبل زيادة الجرعة.",
+        "C": "Chewing enteric-coated PPI capsules destroys the coating and causes stomach acid degradation (not standard optimization).\nمضغ الكبسولة بيدمر الغلاف ويبوّظ الدواء.",
+        "E": "Antacids are not routinely required to be taken concurrently with lansoprazole.\nمش مطلوب أخده مع مضاد حموضة في نفس الوقت."
       },
-      "trap_ar": "زيادة الجرعة قبل تصحيح التوقيت.",
+      "trap_ar": "فخ الامتحان: افتكار إن الـ PPI بيتاخد قبل النوم بعد الأكل أو مضاعفة الجرعة فوراً.",
       "source": "CAG GERD / CPS PPIs · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Before declaring PPI failure on lansoprazole 30 mg daily after 4 weeks, FIRST verify adherence AND correct administration timing: take 30 to 60 minutes BEFORE breakfast (the first meal activates proton pumps so PPIs can irreversibly block them).",
+      "rule_en": "(1) Classic PPI counseling check: 30 to 60 min BEFORE breakfast (swallow delayed-release capsules whole — do NOT chew!). (2) Always verify timing/adherence before doubling PPI dose.",
+      "rule_ar": "(1) قاعدة توقيت الـ PPI: 30 إلى 60 دقيقة قبل الفطار وتُبلع كاملة بدون مضغ. (2) راجع الالتزام والتوقيت الأول قبل مضاعفة الجرعة.",
+      "trap_en": "Exam trap: assuming bedtime after a snack (A) or doubling the dose first (B)."
     },
     {
       "id": "RQ-GI-124",
@@ -1391,17 +1439,21 @@
         "E": "Sublingual tablets"
       },
       "ans": "D",
-      "why_ar": "في الـ ileostomy (خصوصًا) وقت المرور قصير → الأقراص الـ ER/EC ممكن تطلع زي ما هي من غير ما تتمتص. الأفضل أشكال سائلة أو IR غير مغلفة.",
+      "why_ar": "مرضى الـ ileostomy وقت مرور الدواء في الأمعاء عندهم قصير جداً ومفيش قولون. عشان كده الأقراص ممتدة المفعول (ER) أو المغلفة معوياً (EC) غالباً بتنزل سليمة في الكيس من غير امتصاص. الأفضل استخدام محاليل فموية أو أقراص للمضغ أو تحت اللسان أو أقراص فورية غير مغلفة (IR).",
       "wrong": {
-        "A": "المحاليل بتتمتص بسرعة ومش بتطلع كأقراص.",
-        "B": "الأقراص القابلة للمضغ بتتفتت قبل البلع.",
-        "C": "الأقراص IR غير المغلفة بتتفكك بسرعة.",
-        "E": "السبلنجوال بيتمتص تحت اللسان، وده مش الجواب الصحيح."
+        "A": "Oral solutions absorb rapidly and rarely leave intact residue.\nالمحاليل السائلة أسرع وأفضل امتصاصاً.",
+        "B": "Chewable tablets are already broken down for faster absorption.\nأقراص المضغ بتمتص كويس.",
+        "C": "Immediate-release uncoated tablets are preferred in ileostomy because they dissolve rapidly.\nالأقراص الفورية غير المغلفة هي المفضلة.",
+        "E": "Sublingual tablets bypass GI transit altogether.\nأقراص تحت اللسان بتتجاوز الجهاز الهضمي تماماً."
       },
-      "trap_ar": "نسيان إن مرضى الـ ileostomy محتاجين IR أو سائل.",
+      "trap_ar": "فخ الامتحان: عدم ربط سرعة المرور في الـ ileostomy بنزول أقراص ER/EC سليمة.",
       "source": "Patient Self-Care (ostomy) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Patients with an ileostomy have markedly shortened small-intestinal transit time and no colon. Extended-release (ER) and enteric-coated (EC) tablets frequently pass intact into the pouch unabsorbed. Prefer oral solutions, chewable tablets, sublingual forms, or immediate-release uncoated tablets.",
+      "rule_en": "(1) Ostomy/ileostomy formulation pearl: AVOID ER, SR, XL, and EC tablets/capsules (incomplete absorption!) — switch to liquid, chewable, ODT, or uncoated IR equivalents.",
+      "rule_ar": "(1) قاعدة أدوية الـ ileostomy: تجنب الأقراص الممتدة والمغلفة (ER وEC) لأنها مش بتلحق تمتص — حوّل لسوائل أو مضغ أو IR غير مغلف.",
+      "trap_en": "Exam trap: failing to connect rapid ileostomy transit with intact ghost ER/EC tablets in the pouch."
     },
     {
       "id": "RQ-GI-001",
@@ -13478,5 +13530,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 339
+  "goldEnrichedCount": 352
 }
