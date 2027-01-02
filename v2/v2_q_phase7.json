@@ -17,17 +17,21 @@
         "E": "Heparin (SC)"
       },
       "ans": "B",
-      "why_ar": "امتصاص rivaroxaban بيقل لو اتدى بعد المعدة (النشرة الكندية).",
+      "why_ar": "حسب النشرة الكندية لدواء rivaroxaban، ممنوع يتاخد عن طريق أنبوبة بعد المعدة زي الـ J-tube (jejunostomy) لأن امتصاصه بيقل جدًا لما يتجاوز المعدة، وده بيعرض المريض لخطر الجلطات. (1) ممكن يتطحن ويتاخد عبر أنبوبة جوه المعدة (NG أو G-tube) مع وجبة تغذية لجرعات 15 و20 مجم. (2) لكن apixaban وwarfarin وحقن تحت الجلد (enoxaparin وheparin) ملهاش القيد ده.",
       "wrong": {
-        "A": "apixaban ممكن يتسحق ويتدى عبر NG.",
-        "C": "ده حقن تحت الجلد، مش بيعدّي من الأنبوب أصلًا.",
-        "D": "warfarin ممكن عبر الأنبوب.",
-        "E": "حقن تحت الجلد، مالوش علاقة بالأنبوب."
+        "A": "Apixaban does not share rivaroxaban's sharp post-gastric absorption drop and is often preferred when enteral tube delivery is needed.\nدواء apixaban معندوش نفس هبوط الامتصاص الشديد بعد المعدة زي rivaroxaban.",
+        "C": "Subcutaneous enoxaparin bypasses the GI tract completely.\nحقن enoxaparin تحت الجلد مش بتعدي على الجهاز الهضمي أصلًا.",
+        "D": "Warfarin can be given via enteral tubes with consistent hold times from tube feeds and INR monitoring.\nدواء warfarin ينفع عبر أنابيب التغذية مع فصل وقت التغذية ومتابعة INR.",
+        "E": "Subcutaneous heparin bypasses the GI tract completely.\nحقن heparin تحت الجلد مش بتعدي على الجهاز الهضمي أصلًا."
       },
-      "trap_ar": "apixaban لأن 'كل DOAC زي بعض'.",
+      "trap_ar": "متعاملش كل الـ DOACs كإنهم زي بعض! دواء rivaroxaban بالذات هو اللي امتصاصه بيقع جدًا لو اتعدى المعدة عبر J-tube.",
       "source": "Xarelto Canadian PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per the Canadian rivaroxaban product monograph, rivaroxaban should NOT be administered distal to the stomach (for example, through a jejunostomy / J-tube) because gastric transit is required for proper absorption; post-gastric delivery markedly reduces peak concentration (Cmax) and total exposure (AUC), risking thromboembolic failure. (1) Crushed rivaroxaban MAY be given through a nasogastric (NG) or gastric (G) tube positioned in the stomach (followed by enteral feeding for 15 mg or 20 mg doses). (2) Apixaban, warfarin, and subcutaneous anticoagulants (enoxaparin, heparin) do not carry this gastric-site restriction.",
+      "rule_en": "Rivaroxaban Feeding-Tube Rule (Canada): (1) OK via NG/G-tube ending IN the stomach (confirm placement; give feeding after 15 mg/20 mg). (2) AVOID via J-tube or any post-gastric tube (major drop in absorption).",
+      "rule_ar": "قاعدة rivaroxaban مع أنابيب التغذية: (1) مسموح عبر أنبوبة جوه المعدة (NG أو G-tube) مع تغذية لجرعات 15 و20 مجم. (2) ممنوع عبر أنبوبة بعد المعدة (J-tube) لأن امتصاصه بيقع جدًا.",
+      "trap_en": "Do not lump all DOACs together as identical! Apixaban can be crushed and delivered via NG/G-tube (and lacks the same dramatic J-tube monograph restriction as rivaroxaban), whereas rivaroxaban specifically fails when delivered beyond the stomach."
     },
     {
       "id": "RQ-GI-008",
@@ -41,17 +45,21 @@
         "E": "Stop iron"
       },
       "ans": "A",
-      "why_ar": "PPI والكالسيوم بيقللوا امتصاص الحديد.",
+      "why_ar": "الحديد بالفم بيحتاج وسط حمضي في المعدة عشان يفضل دايب ويمتص كويس في الاثني عشر. (1) أخذ الحديد في نفس الوقت مع PPI (اللي بيقلل الحمض) أو الكالسيوم أو مضادات الحموضة أو levothyroxine بيضعف الامتصاص جدًا. (2) في عبوة الـ blister pack، الأحسن نفصل الحديد عن الـ PPI والكالسيوم وlevothyroxine (مثلًا نخلي الحديد مع الغداء).",
       "wrong": {
-        "B": "الـPPI بيقلل الحموضة فيقلل امتصاص الحديد؛ لازم نفصل المواعيد.",
-        "C": "الكالسيوم في اللبن بيقلل امتصاص الحديد أكتر.",
-        "D": "PPI قبل الفطار.",
-        "E": "المريض محتاج الحديد؛ الحل نفصل الميعاد مش نوقف الدوا."
+        "B": "Leaving iron beside PPI at breakfast impairs iron solubility and absorption unnecessarily.\nترك الحديد مع الـ PPI في الفطار بيقلل امتصاص الحديد بدون داعي.",
+        "C": "Milk contains calcium, which further binds and inhibits oral iron absorption.\nاللبن فيه كالسيوم وده بيمسك في الحديد وبيقلل امتصاصه أكتر.",
+        "D": "Moving a PPI to bedtime reduces its optimal meal-stimulated efficacy (PPIs work best 30 to 60 minutes before breakfast).\nنقل الـ PPI لوقت النوم بيضعف فعاليته لأنه أفضل قبل الفطار بـ 30 إلى 60 دقيقة.",
+        "E": "Stopping needed iron therapy is wrong when simply changing dosing time solves the issue.\nوقف الحديد بدون داعي غلط طالما تغيير الميعاد بيحل المشكلة."
       },
-      "trap_ar": "no change.",
+      "trap_ar": "الاختيار C (أخذهم مع لبن) بيسوء الامتصاص أكتر لأن الكالسيوم بيمسك في الحديد! نقل الحديد للغداء حل عملي وممتاز.",
       "source": "Iron absorption",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Oral non-heme iron requires an acidic gastric environment to remain soluble (reduced ferrous state) for optimal duodenal absorption. (1) Taking iron at the same time as a PPI (which suppresses acid), calcium, antacids, or levothyroxine impairs absorption significantly. (2) In a blister pack, separate iron from the PPI, calcium, and levothyroxine (e.g., move iron to lunch or dinner if tolerated).",
+      "rule_en": "Oral Iron Blister-Pack Separation Rule: (1) Separate iron from PPIs, antacids, calcium, dairy/milk, tea/coffee, levothyroxine, fluoroquinolones, and tetracyclines (by at least 2 hours, or 4 hours for levothyroxine).",
+      "rule_ar": "قاعدة فصل الحديد في عبوات الـ blister pack: (1) افصل الحديد عن PPI ومضادات الحموضة والكالسيوم واللبن والشاي والقهوة وlevothyroxine والفلوروكينولونات والتتراسيكلين بساعتين على الأقل (و4 ساعات مع levothyroxine).",
+      "trap_en": "Option C (take with milk) makes absorption even worse because calcium binds iron! Moving iron to lunch is a simple, practical blister-pack intervention."
     },
     {
       "id": "RQ-GI-010",
@@ -65,17 +73,21 @@
         "E": "Stop iron (not iron deficiency – e.g., anemia of chronic disease/CKD)"
       },
       "ans": "E",
-      "why_ar": "ferritin عالي = مفيش نقص حديد.",
+      "why_ar": "تحليل ferritin بيقيس مخزون الحديد في الجسم: لو منخفض يثبت نقص حديد، لكن لو عالي (خصوصًا مع MCV طبيعي عند مريض سكري أو كلى) ده بينفي نقص الحديد وبيشاور على أنيميا الأمراض المزمنة أو الكلى. (1) الاستمرار على الحديد أو تزويد جرعته مع ferritin عالي ملوش فايدة وممكن يعمل تراكم حديد وأضرار معدة. (2) الصح نوقف الحديد ونبحث عن السبب الحقيقي للأنيميا.",
       "wrong": {
-        "A": "فيتامين C بيزود امتصاص الحديد، والفيريتين أصلاً عالي فمفيش نقص حديد.",
-        "B": "الحديد مش ناقص (فيريتين عالي)؛ IV iron هيزود الحمل الزائد.",
-        "C": "الفيريتين عالي = مفيش نقص حديد؛ الزيادة تعمل تراكم.",
-        "D": "MCV طبيعي فمفيش دليل على نقص B12."
+        "A": "Vitamin C only boosts iron absorption when iron deficiency actually exists.\nفيتامين C بيزود امتصاص الحديد فقط لو فيه نقص حديد حقيقي.",
+        "B": "IV iron is dangerous and inappropriate when ferritin is already high (risk of iron overload).\nالحديد الوريدي خطير وغير مناسب طالما الـ ferritin عالي أصلًا.",
+        "C": "Doubling oral iron worsens GI side effects and overload risk without treating non-iron-deficiency anemia.\nمضاعفة الحديد بتزود الآثار الجانبية من غير ما تعالج السبب الحقيقي.",
+        "D": "Normal MCV does not suggest B12 deficiency (which classically causes macrocytosis, elevated MCV).\nالـ MCV الطبيعي مش بيشاور على نقص B12 (اللي بيزود الـ MCV)."
       },
-      "trap_ar": "IV iron.",
+      "trap_ar": "أول ما الطلاب يشوفوا \"Hb واطي\" بيجروا يزودوا الحديد أو يحولوه لوريدي! دايمًا بص على الـ MCV والـ ferritin الأول!",
       "source": "Anemia",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ferritin reflects total body iron stores—a LOW ferritin confirms iron deficiency anemia, whereas a HIGH ferritin (especially with normal MCV / normocytic anemia in a patient with diabetes or CKD) rules OUT iron deficiency and points instead to anemia of chronic disease / inflammation or CKD! (1) Continuing or escalating iron when ferritin is high provides zero benefit and risks iron overload and GI toxicity. (2) Stop oral iron and investigate/manage the true cause (e.g., renal function/EPO, chronic inflammation).",
+      "rule_en": "Anemia Lab Triage Rule: (1) Low Hb plus low MCV plus low ferritin = iron deficiency anemia (give iron). (2) Low Hb plus normal MCV plus high ferritin = anemia of chronic disease/inflammation or CKD (STOP unnecessary iron and investigate).",
+      "rule_ar": "قاعدة فرز تحاليل الأنيميا: (1) Hb واطي مع MCV واطي مع ferritin واطي = نقص حديد (ندي حديد). (2) Hb واطي مع MCV طبيعي مع ferritin عالي = أنيميا أمراض مزمنة أو كلى (وقف الحديد وابحث عن السبب).",
+      "trap_en": "Seeing \"low Hb\" triggers reflexive iron escalation (vitamin C, double dose, IV iron). Always check MCV and FERRITIN first!"
     },
     {
       "id": "RQ-GI-011",
@@ -89,17 +101,21 @@
         "E": "Weight loss"
       },
       "ans": "B",
-      "why_ar": "Mg/B12/fractures.",
+      "why_ar": "الاستخدام طويل المدى لمثبطات مضخة البروتون (PPIs) مرتبط بعدة آثار جانبية مهمة بتبرر مراجعة الدواء ومحاولة تقليله لو مفيش داعي مستمر: (1) نقص المغنيسيوم (hypomagnesemia — وممكن يعمل نقص كالسيوم وبوتاسيوم ثانوي)، نقص فيتامين B12، كسور العظام (الحوض والفقرات)، وعدوى C. difficile.",
       "wrong": {
-        "A": "الـPPI مرتبط بنقص امتصاص الكالسيوم وكسور، مش زيادة كالسيوم.",
-        "C": "مش من آثار الـPPI المعروفة.",
-        "D": "مش من آثار الـPPI؛ ده مع ACEi/spironolactone.",
-        "E": "مش أثر معروف للـPPI على المدى الطويل."
+        "A": "PPIs impair calcium carbonate absorption and via hypomagnesemia can cause hypocalcemia—never hypercalcemia.\nالـ PPI مش بيرفع الكالسيوم؛ بالعكس ممكن يقلل امتصاصه ويسبب نقصه.",
+        "C": "Hypoglycemia is not a recognized long-term adverse effect of PPIs.\nهبوط السكر مش من آثار الـ PPI طويلة المدى.",
+        "D": "Hyperkalemia is not a classic PPI adverse effect (hypomagnesemia can actually promote hypokalemia).\nارتفاع البوتاسيوم مش من آثار الـ PPI.",
+        "E": "Weight loss is an alarm symptom requiring GI evaluation, not a typical PPI adverse effect.\nفقدان الوزن علامة خطر بتحتاج فحص، مش أثر جانبي للـ PPI."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "افتكر إن الـ PPI بيعمل نقص مغنيسيوم (ونقص كالسيوم ثانوي—مش ارتفاع كالسيوم!).",
       "source": "PPI monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Long-term proton pump inhibitor (PPI) therapy is associated with several well-established adverse effects that justify periodic deprescribing review: (1) Hypomagnesemia (impaired intestinal TRPM6/7 magnesium absorption; can lead to secondary hypocalcemia/hypokalemia and arrhythmias), vitamin B12 deficiency, osteoporotic fractures (hip/spine), and C. difficile infection (plus community-acquired pneumonia/CKD signals).",
+      "rule_en": "Long-Term PPI Risk Checklist: (1) Electrolytes: LOW magnesium (plus low B12 and low iron/calcium carbonate absorption). (2) Bone: hip/vertebral fracture risk. (3) Infection: C. difficile diarrhea.",
+      "rule_ar": "قائمة مخاطر الـ PPI طويل المدى: (1) نقص المغنيسيوم (وB12 وامتصاص الحديد والكالسيوم). (2) زيادة خطر كسور الحوض والفقرات. (3) زيادة خطر عدوى C. difficile.",
+      "trap_en": "Remember PPIs cause LOW magnesium (and secondary LOW calcium—never hypercalcemia!)."
     },
     {
       "id": "RQ-GI-016",
@@ -113,17 +129,21 @@
         "E": "Clarithromycin must be removed"
       },
       "ans": "D",
-      "why_ar": "PPI BID + metronidazole 500 BID.",
+      "why_ar": "روشتة علاج جرثومة المعدة PAMC دي (PPI مع amoxicillin مع metronidazole مع clarithromycin) فيها غلطتين كلاسيكيتين في الجرعات! (1) حسب إرشادات CAG Toronto Consensus الكندية، الـ PPI لازم يتاخد مرتين يوميًا (BID) مش مرة واحدة لتحقيق أعلى نسبة قضاء على الجرثومة. (2) دواء metronidazole لازم يكون 500 مجم مرتين يوميًا (مش 250 مجم)، ومدة الكورس كله 14 يوم!",
       "wrong": {
-        "A": "فيه مشكلة: الـPPI لازم مرتين يوميًا.",
-        "B": "المدة 14 يوم.",
-        "C": "1 g مرتين جرعة صحيحة.",
-        "E": "clarithromycin جزء أساسي من PAMC."
+        "A": "Both the once-daily PPI and low 250 mg metronidazole dose are sub-therapeutic for H. pylori eradication.\nالجرعتين (PPI مرة واحدة وmetronidazole 250 مجم) أقل من المطلوب وبيؤدوا لفشل العلاج.",
+        "B": "Canadian guidelines mandate a full 14-day eradication course, never 3 days.\nالإرشادات الكندية بتشترط كورس 14 يوم كامل مش 3 أيام.",
+        "C": "Standard amoxicillin dosing in PAMC is 1,000 mg BID (high-dose is required for eradication).\nجرعة amoxicillin القياسية في PAMC هي 1000 مجم مرتين يوميًا.",
+        "E": "Removing clarithromycin weakens the regimen unless switching specifically to bismuth quadruple therapy (PBMT) due to macrolide resistance.\nحذف clarithromycin بيبوظ خطة PAMC إلا لو هتبدلها كاملة بعلاج البزموت الرباعي (PBMT)."
       },
-      "trap_ar": "يلاحظ واحدة بس.",
+      "trap_ar": "لازم تلقط الغلطتين مع بعض! جرعة PPI مرة واحدة وجرعة metronidazole 250 مجم بيؤدوا لفشل العلاج ومقاومة الجرثومة.",
       "source": "CAG Toronto",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "This H. pylori PAMC quadruple therapy prescription (PPI plus amoxicillin plus metronidazole plus clarithromycin) contains TWO classic dosing errors! (1) Under CAG Toronto Consensus guidelines, the PPI MUST be dosed TWICE daily (BID)—not once daily—for optimal gastric acid suppression and eradication rate. (2) Metronidazole MUST be dosed at 500 mg BID (not 250 mg BID), and ALL regimens run for 14 DAYS.",
+      "rule_en": "CAG Toronto Consensus H. pylori Dosing Checks: (1) Always 14-day quadruple therapy (PBMT or PAMC). (2) PPI is ALWAYS TWICE daily (BID) in H. pylori eradication. (3) Metronidazole is 500 mg BID in PAMC (or 500 mg QID in bismuth quadruple PBMT).",
+      "rule_ar": "مراجعة جرعات جرثومة المعدة (CAG Toronto Consensus): (1) العلاج دايمًا رباعي لمدة 14 يوم (PBMT أو PAMC). (2) الـ PPI دايمًا مرتين يوميًا (BID) في علاج الجرثومة. (3) metronidazole بجرعة 500 مجم مرتين يوميًا في PAMC (أو 4 مرات في PBMT).",
+      "trap_en": "Catch BOTH errors! Examiners often hide two sub-therapeutic doses in one H. pylori prescription (PPI QD and metronidazole 250 mg BID)—suboptimal dosing drives eradication failure and resistance."
     },
     {
       "id": "RQ-GI-017",
@@ -164,17 +184,21 @@
         "E": "Switch to misoprostol"
       },
       "ans": "A",
-      "why_ar": "relapse = maintenance بأقل جرعة.",
+      "why_ar": "لما أعراض الـ GERD البسيط (منظار طبيعي وبدون جرثومة معدة) تتحسن بعد 8 أسابيع PPI لكن ترجع بسرعة بعد ما يوقفه، المريض بيحتاج علاج صيانة بأقل جرعة يومية فعالة أو عند اللزوم (on-demand) عشان نوازن بين راحة المريض وتقليل مخاطر الاستخدام الطويل.",
       "wrong": {
-        "B": "الجراحة للحالات اللي فشل فيها العلاج أو مضاعفات، مش لمريض مستجيب.",
-        "C": "لو الأعراض رجعت، نرجّع الـPPI بأقل جرعة فعّالة/on-demand.",
-        "D": "الهدف أقل جرعة فعّالة؛ الجرعة العالية للأبد بتزود الآثار الجانبية.",
-        "E": "misoprostol لحماية المعدة من NSAIDs، مش لعلاج الارتجاع."
+        "B": "Anti-reflux surgery is reserved for refractory cases or patients unable/unwilling to take medical therapy.\nالجراحة محجوزة للحالات المستعصية فقط.",
+        "C": "PPIs remain effective and safe when stepped down appropriately for symptomatic relapse.\nالـ PPI لسه فعال وآمن بأقل جرعة فعالة.",
+        "D": "High-dose PPI indefinitely exposes the patient to unnecessary long-term adverse effects.\nالجرعة العالية مدى الحياة بتزود الآثار الجانبية بدون مبرر.",
+        "E": "Misoprostol is used mainly for NSAID ulcer prophylaxis (causes diarrhea and is abortifacient), not GERD maintenance.\nدواء misoprostol مش مخصص لعلاج صيانة الـ GERD."
       },
-      "trap_ar": "high dose.",
+      "trap_ar": "متنطش لجرعة عالية مدى الحياة ولا لجراحة فورًا طالما أقل جرعة فعالة أو عند اللزوم بتسيطر على الأعراض بأمان.",
       "source": "CAG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When uncomplicated GERD (normal endoscopy, H. pylori negative) is controlled after 8 weeks of PPI therapy and symptoms relapse rapidly after stopping, the patient needs maintenance therapy—stepped down to the LOWEST effective daily dose OR on-demand therapy to balance symptom relief against long-term PPI risks.",
+      "rule_en": "GERD Post-8-Week Relapse Rule (CAG / deprescribing.ca): (1) Quick relapse after normal endoscopy: step down to lowest effective PPI dose or on-demand therapy. (2) Reserve lifelong full/high-dose PPI for Barrett esophagus, severe erosive esophagitis, or ongoing high-risk NSAID gastroprotection.",
+      "rule_ar": "قاعدة رجوع أعراض GERD بعد 8 أسابيع: (1) مع منظار طبيعي: انزل لأقل جرعة فعالة أو استخدمه عند اللزوم. (2) الجرعة الكاملة المستمرة مدى الحياة فقط لـ Barrett أو التهاب مريء تقرحي شديد أو وقاية من NSAID عالي الخطورة.",
+      "trap_en": "Do not jump to indefinite high-dose PPI (over-treatment) or surgery immediately when lowest-effective-dose or on-demand PPI manages relapse safely."
     },
     {
       "id": "RQ-GI-020",
@@ -215,17 +239,21 @@
         "E": "Taper (lower dose or alternate days) or stop and use on-demand"
       },
       "ans": "E",
-      "why_ar": "deprescribing.ca.",
+      "why_ar": "حسب إرشادات deprescribing.org الكندية، المريض اللي بياخد PPI من غير داعي مستمر وعايز يوقفه يُنصح إنه: (1) يخفض الجرعة بالتدريج (أو ياخده يوم ويوم)، أو يوقفه ويستخدمه عند اللزوم فقط (عشان ارتداد الحمض المؤقت / rebound acid ممكن يظهر لأسبوع أو اتنين لو اتوقف فجأة!). (2) وممكن يستعين بمضاد حموضة بسيط أو H2RA لو ظهر حرقان خفيف أثناء التخفيض.",
       "wrong": {
-        "A": "مفيش داعي لعلاج دائم لما مفيش indication؛ الهدف deprescribing.",
-        "B": "عكس المطلوب؛ المريض مش محتاج PPI أصلاً.",
-        "C": "دليل deprescribing الكندي: لو مفيش indication نقلل/نوقف تدريجياً.",
-        "D": "الوقف المفاجئ بيعمل rebound؛ الأحسن تدريج."
+        "A": "Replacing an unnecessary PPI with a permanent H2RA simply substitutes one chronic acid suppressant for another.\nاستبدال PPI غير ضروري بـ H2RA دائم مش تقليل أدوية حقيقي.",
+        "B": "Doubling the dose is the exact opposite of deprescribing.\nمضاعفة الجرعة عكس خطة الإيقاف تمامًا.",
+        "C": "Long-term PPI without an ongoing indication exposes patients to avoidable risks (hypomagnesemia, B12, C. difficile, fractures).\nالاستمرار على PPI بدون سبب مستمر بيعرض المريض لمخاطر غير لازمة.",
+        "D": "Always stopping abruptly can trigger rebound acid hypersecretion and unnecessary relapse; tapering or on-demand use improves success.\nالوقف الفجائي دايمًا بيعمل ارتداد حمض ممكن يرجع الأعراض."
       },
-      "trap_ar": "never stop.",
+      "trap_ar": "ابعد عن \"متوقفوش أبدًا\" (وصف زائد) أو \"وقفه فجأة دايمًا\" (حرقان الارتداد هيخلي المريض يرجع له!).",
       "source": "deprescribing.org PPI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under Canadian deprescribing guidelines (deprescribing.org), patients who completed their indication for a PPI (no ongoing Barrett esophagus, severe erosive esophagitis, or high-risk NSAID/bleeding risk) and wish to stop should either: (1) TAPER to a lower dose or alternate-day dosing, OR stop and switch to ON-DEMAND use (rebound acid hypersecretion can transiently mimic GERD for 1 to 2 weeks after abrupt cessation!). (2) Occasional antacids, H2RAs, or alginate can help manage mild rebound heartburn during tapering.",
+      "rule_en": "PPI Deprescribing Rule (deprescribing.org, Canada): (1) Candidates: finished 4 to 8 wk GERD/ulcer course with no ongoing high-risk indication. (2) Method: step down dose, alternate days, OR stop and use on-demand. Counsel on temporary rebound acid hypersecretion.",
+      "rule_ar": "قاعدة إيقاف الـ PPI التدريجي (deprescribing.org): (1) للمرضى اللي مفيش عندهم داعي مستمر. (2) قلل الجرعة بالتدريج أو يوم ويوم أو عند اللزوم، ونبه المريض من حرقان الارتداد المؤقت.",
+      "trap_en": "Avoid saying \"never stop\" (over-prescribing!) or \"stop abruptly always\" (unprepared patients relapse from temporary rebound acid hypersecretion!)."
     },
     {
       "id": "RQ-GI-022",
@@ -239,17 +267,21 @@
         "E": "Pantoprazole"
       },
       "ans": "E",
-      "why_ar": "omeprazole/esomeprazole يثبطوا CYP2C19.",
+      "why_ar": "دواء clopidogrel دواء خامل (prodrug) لازم يتنشط في الكبد عن طريق إنزيم CYP2C19. (1) دواء omeprazole وesomeprazole بيثبطوا CYP2C19 بقوة وبيقللوا تنشيط clopidogrel، وده ممكن يزود خطر الجلطات. (2) دواء pantoprazole هو الأقل تثبيطًا لـ CYP2C19، وعشان كده هو الـ PPI المفضّل مع clopidogrel حسب توصيات Health Canada.",
       "wrong": {
-        "A": "PPI مفيد لو risk.",
-        "B": "بيثبط CYP2C19، نفس مشكلة omeprazole.",
-        "C": "بيثبط CYP2C19 فبيقلل تفعيل clopidogrel.",
-        "D": "فيه فرق: omeprazole/esomeprazole بيأثروا، pantoprazole الأقل."
+        "A": "Withholding gastroprotection leaves high-risk patients exposed to serious GI bleeding; use pantoprazole instead.\nمنع كل الـ PPIs بيعرض المريض لنزيف معدة خطير؛ استخدم pantoprazole بدلًا من ذلك.",
+        "B": "Esomeprazole significantly inhibits CYP2C19 and should be avoided with clopidogrel.\nدواء esomeprazole بيثبط CYP2C19 ويُتجنب مع clopidogrel.",
+        "C": "Omeprazole strongly inhibits CYP2C19 and reduces clopidogrel activation.\nدواء omeprazole بيثبط CYP2C19 بقوة ويقلل فعالية clopidogrel.",
+        "D": "PPIs differ clinically in CYP2C19 inhibition; pantoprazole is preferred over omeprazole/esomeprazole.\nالـ PPIs بتختلف في تثبيط CYP2C19 وpantoprazole هو المفضّل."
       },
-      "trap_ar": "avoid all.",
+      "trap_ar": "إياك تختار \"تجنب كل الـ PPIs\" — المريض محتاج حماية من نزيف المعدة، وpantoprazole بيديها بأمان!",
       "source": "CCS antiplatelet",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clopidogrel is a prodrug requiring activation primarily by CYP2C19. (1) Omeprazole and esomeprazole strongly inhibit CYP2C19, lowering active clopidogrel metabolite levels and potentially increasing cardiovascular risk. (2) Pantoprazole has minimal CYP2C19 inhibition and is therefore the preferred PPI when gastroprotection is indicated alongside clopidogrel (Health Canada / CPS).",
+      "rule_en": "Clopidogrel plus PPI Interaction Rule (Health Canada): (1) AVOID omeprazole and esomeprazole (strong CYP2C19 inhibitors). (2) PREFER pantoprazole (minimal CYP2C19 inhibition).",
+      "rule_ar": "قاعدة تفاعل clopidogrel مع الـ PPI: (1) تجنب omeprazole وesomeprazole (يثبطوا CYP2C19). (2) فضّل pantoprazole (أقل تفاعلًا مع CYP2C19).",
+      "trap_en": "Do NOT choose \"avoid all PPIs\" (option A)—high-risk antiplatelet patients still need GI bleed protection, and pantoprazole provides it safely!"
     },
     {
       "id": "RQ-GI-027",
@@ -263,17 +295,21 @@
         "E": "Vitamin B12"
       },
       "ans": "E",
-      "why_ar": "B12 بيتمتص في terminal ileum.",
+      "why_ar": "فيتامين B12 (مرتبط بالـ intrinsic factor) بيمتص تحديدًا في الجزء الأخير من الأمعاء الدقيقة (terminal ileum). (1) استئصال الـ terminal ileum (أو وجود مرض كرون شديد فيه) بيؤدي لنقص فيتامين B12 وأنيميا ضخمة الأرومات وتلف أعصاب لو متعالجش. (2) لازم نتابع مستوى B12 ونعوضه بالحقن (أو جرعة فموية عالية لو لسه فيه جزء كافي).",
       "wrong": {
-        "A": "الفولات بتتمتص في الصائم.",
-        "B": "الحديد بيتمتص في الاثني عشر، مش اللفائفي.",
-        "C": "ممكن يقل مع الإسهال بس الـterminal ileum هو مكان امتصاص B12 مع أملاح الصفراء.",
-        "D": "بيتمتص في الأمعاء الدقيقة القريبة؛ مش مرتبط بالـileum."
+        "A": "Folate is absorbed primarily in the proximal small intestine (duodenum/jejunum), not the terminal ileum.\nالفوليك بيمتص في الجزء العلوي من الأمعاء الدقيقة مش الـ terminal ileum.",
+        "B": "Iron is absorbed mainly in the duodenum and proximal jejunum.\nالحديد بيمتص في الاثني عشر وبداية الأمعاء الدقيقة.",
+        "C": "Zinc is absorbed mainly in the duodenum and jejunum.\nالزنك بيمتص أساسًا في الاثني عشر والصائم.",
+        "D": "Vitamin C is absorbed broadly in the proximal small intestine.\nفيتامين C بيمتص في الجزء العلوي من الأمعاء."
       },
-      "trap_ar": "iron.",
+      "trap_ar": "متخلطش بين الحديد والفوليك (أعلى الأمعاء) وفيتامين B12 (الـ terminal ileum)!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Vitamin B12 (bound to intrinsic factor) is absorbed specifically in the TERMINAL ILEUM. (1) Resection of the terminal ileum (or severe ileal Crohn disease) causes vitamin B12 deficiency, leading to megaloblastic anemia and irreversible neurologic damage if untreated. (2) Monitor B12 regularly and replace parenterally (or high-dose oral if adequate residual ileum remains).",
+      "rule_en": "GI Absorption Sites (Classic PEBC Map): (1) Duodenum / proximal jejunum: Iron, Folate, Calcium. (2) Terminal ileum: Vitamin B12 and bile salts!",
+      "rule_ar": "أماكن امتصاص الفيتامينات في الأمعاء: (1) الاثني عشر وأعلى الأمعاء: الحديد وحمض الفوليك والكالسيوم. (2) الجزء الأخير من الأمعاء (terminal ileum): فيتامين B12 والأملاح الصفراوية!",
+      "trap_en": "Do not confuse folate/iron (proximal GI: duodenum/jejunum) with vitamin B12 (terminal ileum)!"
     },
     {
       "id": "RQ-GI-034",
@@ -287,17 +323,21 @@
         "E": "Take with food"
       },
       "ans": "D",
-      "why_ar": "OROS ghost tablet.",
+      "why_ar": "أقراص Concerta ممتدة المفعول بتستخدم تقنية OROS (غلاف خارجي صلب غير قابل للذوبان بيخرج الدواء من فتحة صغيرة بالضغط الأسموزي). (1) ظهور الغلاف الفاضي (ghost tablet) في كيس الـ colostomy طبيعي تمامًا ومش معناه إن الدواء ممشيش أو مامتصش. (2) قيّم استجابة المريض وأعراضه؛ لو الأعراض رجعت فعلًا بسبب سرعة حركة الأمعاء ممكن نفكر في شكل دوائي بديل.",
       "wrong": {
-        "A": "الغلاف الفاضي (OROS) طبيعي؛ مفيش سبب لوقف الدوا.",
-        "B": "الدوا اتمتص فعلاً؛ مضاعفة الجرعة خطر.",
-        "C": "ممنوع؛ النظام الممتد (OROS) هيطلّع الجرعة مرة واحدة.",
-        "E": "الأكل مالوش علاقة بالقشرة الفاضية؛ ده طبيعي."
+        "A": "Stopping an effective medication unnecessarily causes symptom relapse when the empty shell is normal.\nوقف دواء فعال بدون داعي بسبب غلاف فاضي غلط.",
+        "B": "Doubling the dose risks severe stimulant toxicity (tachycardia, hypertension, agitation, insomnia).\nمضاعفة الجرعة بتعرض المريض لتسمم خطير.",
+        "C": "Crushing an OROS extended-release tablet causes rapid dose-dumping toxicity and ruins the delivery system.\nطحن قرص Concerta ممتد المفعول بيطلق الجرعة كلها مرة واحدة ويعمل سمية خطيرة.",
+        "E": "Concerta can be taken with or without food; food does not dissolve the insoluble OROS shell.\nالأكل مش بيدوّب الغلاف الخارجي للقرص."
       },
-      "trap_ar": "double.",
+      "trap_ar": "مضاعفة الجرعة (تسمم منبهات) أو تكسير قرص Concerta (تفريغ الجرعة كلها فجأة!) أخطاء أمان خطيرة.",
       "source": "Concerta PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Concerta (methylphenidate OROS osmotic extended-release tablet) uses an insoluble rigid outer membrane with a laser-drilled hole to push medication out steadily via osmosis. (1) The empty tablet shell (\"ghost tablet\") passes intact into the stool or colostomy bag—this is completely NORMAL and does NOT mean the drug failed. (2) Assess symptom control; if rapid GI transit/colostomy reduces actual drug release and symptoms recur, switch to an alternative formulation (e.g., beaded ER capsules or IR).",
+      "rule_en": "Ghost Tablet (OROS / ER Matrix) Rule: (1) Examples: Concerta, nifedipine XL, potassium chloride ER, venlafaxine ER matrix. (2) Empty shell in stool/ostomy bag is normal—reassure, assess clinical response, NEVER double or crush!",
+      "rule_ar": "قاعدة القرص الشبح (ghost tablet): (1) أمثلة: Concerta وnifedipine XL وKCl ER. (2) الغلاف الفاضي في البراز أو كيس الفغرة طبيعي—طمن المريض وقيّم الاستجابة، وممنوع تضاعف أو تكسر القرص!",
+      "trap_en": "Doubling the dose (risks stimulant toxicity) or crushing Concerta (destroys OROS ER mechanism causing dangerous dose-dumping!) are classic safety hazards."
     },
     {
       "id": "RQ-GI-035",
@@ -311,17 +351,21 @@
         "E": "Misoprostol"
       },
       "ans": "C",
-      "why_ar": "gastrinoma.",
+      "why_ar": "متلازمة Zollinger-Ellison سببها ورم بيفرز هرمون الجاسترين بكميات ضخمة (gastrinoma)، فبيحصل إفراز حمض معدة شديد جدًا وقرح متكررة. (1) العلاج الدوائي الأول هو جرعات عالية من PPI (غالبًا مرتين يوميًا أو أعلى حسب التحكم في الحمض).",
       "wrong": {
-        "A": "السبب gastrinoma مش H. pylori.",
-        "B": "مش كفاية لإفراز الحمض الشديد.",
-        "D": "ضعيفة جداً للحمض العالي جداً في ZES.",
-        "E": "للحماية من NSAIDs، مش لـZES."
+        "A": "Zollinger-Ellison is caused by a gastrinoma, not H. pylori infection.\nالمتلازمة سببها ورم جاسترين مش جرثومة معدة.",
+        "B": "Sucralfate coats ulcers locally but cannot suppress massive gastrin-induced acid hypersecretion.\nدواء sucralfate مش بيمنع إفراز الحمض الضخم ده.",
+        "D": "Antacids offer only fleeting neutralization and fail against severe continuous hypersecretion.\nمضادات الحموضة مفعولها مؤقت وضعيف جدًا هنا.",
+        "E": "Misoprostol is inadequate for severe gastrinoma-driven acid hypersecretion.\nدواء misoprostol غير كافي للسيطرة على حمض الـ gastrinoma."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الـ H2RA ومضادات الحموضة وsucralfate وmisoprostol أضعف بكتير من إنهم يسيطروا على الحمض العالي ده—الحل هو PPI بجرعة عالية فقط.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Zollinger-Ellison syndrome is caused by a gastrin-secreting tumour (gastrinoma), driving massive gastric acid hypersecretion and severe, recurrent peptic ulcers. (1) First-line medical treatment is HIGH-DOSE PPI therapy (often divided BID or higher, titrated to control acid hypersecretion and heal ulcers).",
+      "rule_en": "Zollinger-Ellison Syndrome Drug of Choice: (1) High-dose proton pump inhibitor (PPI) titrated to acid control/symptom relief.",
+      "rule_ar": "العلاج الأول لمتلازمة Zollinger-Ellison: (1) مثبط مضخة البروتون (PPI) بجرعة عالية.",
+      "trap_en": "H2RAs, antacids, sucralfate, and misoprostol are far too weak to control extreme gastrin-driven hypersecretion—only high-dose PPI works reliably."
     },
     {
       "id": "RQ-GI-039",
@@ -389,17 +433,21 @@
         "E": "Hypernatremia"
       },
       "ans": "A",
-      "why_ar": "PPI طويل: hypomagnesemia (ممكن hypocalcemia/hypokalemia ثانوي)، B12 deficiency، C. difficile، fractures.",
+      "why_ar": "أهم اضطراب أملاح مرتبط بالاستخدام الطويل للـ PPI (تحذير Health Canada) هو نقص المغنيسيوم (hypomagnesemia). (1) ونقص المغنيسيوم الشديد ممكن يعمل نقص كالسيوم وبوتاسيوم ثانوي، وأعراض زي شد عضلي ورعشة وتشنجات واضطراب ضربات القلب.",
       "wrong": {
-        "B": "PPI مش بيرفع الفوسفات؛ الخلل المعروف hypomagnesemia.",
-        "C": "PPI مالوش علاقة بالبوتاسيوم.",
-        "D": "العكس؛ امتصاص الكالسيوم ممكن يقل.",
-        "E": "PPI مش بيرفع الصوديوم؛ المعروف نقص الماغنسيوم (وB12 والحديد والكالسيوم)."
+        "B": "Hyperphosphatemia is associated with advanced CKD, not PPI therapy.\nارتفاع الفوسفات مرتبط بالقصور الكلوي مش الـ PPI.",
+        "C": "Hyperkalemia is not caused by PPIs (secondary hypokalemia can occur with low Mg).\nارتفاع البوتاسيوم مش من آثار الـ PPI.",
+        "D": "PPIs may cause secondary hypocalcemia (via low Mg), NOT hypercalcemia.\nالـ PPI ممكن يعمل نقص كالسيوم ثانوي مش ارتفاع كالسيوم.",
+        "E": "Hypernatremia reflects free-water deficit, not long-term PPI use.\nارتفاع الصوديوم مش من آثار الـ PPI."
       },
-      "trap_ar": "hypocalcemia — ثانوي، الأصل Mg.",
+      "trap_ar": "كل الاختيارات الغلط بتبدأ بـ Hyper—افتكر إن الـ PPI بيعمل نقص (HYPO) مغنيسيوم!",
       "source": "Health Canada PPI · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The PRIMARY electrolyte disturbance linked to long-term PPI therapy (Health Canada safety alert) is HYPOMAGNESEMIA (often after months to years of use). (1) Severe hypomagnesemia can subsequently trigger SECONDARY hypocalcemia and hypokalemia (via impaired PTH release and renal potassium wasting), presenting with cramps, tetany, tremor, seizures, or arrhythmias.",
+      "rule_en": "PPI Electrolyte Alert (Health Canada): (1) Primary disturbance: HYPOMAGNESEMIA (treat with Mg replacement; refractory cases may require stopping the PPI and switching to H2RA).",
+      "rule_ar": "تحذير أملاح الـ PPI (Health Canada): (1) الاضطراب الأساسي: نقص المغنيسيوم (لو متكرر أو شديد ممكن نوقف الـ PPI ونحول لـ H2RA).",
+      "trap_en": "All four distractors start with \"Hyper-\" (hyperphosphatemia, hyperkalemia, hypercalcemia, hypernatremia)—remember PPIs cause HYPO-magnesemia (and secondary hypocalcemia/hypokalemia)!"
     },
     {
       "id": "RQ-GI-054",
@@ -413,17 +461,21 @@
         "E": "Folate"
       },
       "ans": "C",
-      "why_ar": "B12 بيتمص في الـ terminal ileum.",
+      "why_ar": "لأن فيتامين B12 بيمتص حصريًا في الجزء الأخير من الأمعاء (terminal ileum)، استئصاله بيستدعي تعويض فيتامين B12 مدى الحياة (كلاسيكيًا بالحقن العضلي).",
       "wrong": {
-        "A": "بيتمتص في الـ jejunum.",
-        "B": "ممكن يتأثر بس B12 هو الأساسي (terminal ileum).",
-        "D": "بيتمتص من الأمعاء العليا.",
-        "E": "الفولات بتتمتص في الصائم مش اللفائفي."
+        "A": "Thiamine (B1) is absorbed mainly in the proximal small intestine.\nفيتامين B1 بيمتص في أعلى الأمعاء الدقيقة.",
+        "B": "Vitamin K is absorbed throughout the small intestine (though bile-salt loss in extensive ileal disease can impair fat-soluble vitamins generally, B12 is the classic mandatory parenteral replacement).\nالتعويض الإلزامي الكلاسيكي بعد استئصال الـ terminal ileum هو فيتامين B12.",
+        "D": "Vitamin C is absorbed proximally, not solely in the terminal ileum.\nفيتامين C بيمتص في أعلى الأمعاء.",
+        "E": "Folate is absorbed in the duodenum and proximal jejunum.\nحمض الفوليك بيمتص في الاثني عشر وبداية الصائم."
       },
-      "trap_ar": "folate.",
+      "trap_ar": "الفوليك وB1 بيمتصوا في أعلى الأمعاء—فيتامين B12 هو الوحيد اللي معتمد على الـ terminal ileum!",
       "source": "TC · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because intrinsic factor-bound vitamin B12 is absorbed exclusively in the TERMINAL ILEUM, surgical resection of the terminal ileum mandates lifelong vitamin B12 replacement (classically parenteral IM cyanocobalamin, e.g., 1,000 mcg monthly after loading).",
+      "rule_en": "Terminal Ileum Resection = Lifelong Vitamin B12 Monitoring/Replacement (usually IM).",
+      "rule_ar": "استئصال الـ terminal ileum يساوي متابعة وتعويض فيتامين B12 مدى الحياة (عادةً حقن).",
+      "trap_en": "Folate (B9) is absorbed proximally (duodenum/jejunum) and vitamin B1 (thiamine) proximally—ONLY B12 depends on the terminal ileum!"
     },
     {
       "id": "RQ-GI-056",
@@ -437,17 +489,21 @@
         "E": "Oral iron (black stool/residue impairs visualization)"
       },
       "ans": "E",
-      "why_ar": "iron وfiber supplements قبل الـ colonoscopy. PPI/bismuth/antibiotics قبل urea breath test.",
+      "why_ar": "مكملات الحديد بالفم غالبًا بتتوقف قبل منظار القولون بحوالي 5 إلى 7 أيام لأن الحديد بيخلي البراز أسود ولزج وبيغطي جدار القولون، فبيصعّب الرؤية بالمنظار وممكن يخفي زوائد أو قرح.",
       "wrong": {
-        "A": "contrast مش colonoscopy.",
-        "B": "أدوية الضغط بتكمّل عادي.",
-        "C": "urea breath test.",
-        "D": "الغدة بتكمّل عادي."
+        "A": "Metformin hold considerations relate to IV iodinated contrast media and AKI risk, not routine colonoscopy visualization.\nموضوع metformin يخص صبغة الأشعة الوريدية مش تحضير منظار القولون.",
+        "B": "Antihypertensives are generally continued (confirm per anesthetist/endoscopy unit for specific agents).\nأدوية الضغط بتكمل غالبًا قبل المنظار.",
+        "C": "PPIs are held 2 weeks before H. pylori urea breath testing—NOT routinely before colonoscopy.\nالـ PPI بيتوقف قبل اختبار جرثومة المعدة، مش قبل منظار القولون.",
+        "D": "Levothyroxine is continued normally before colonoscopy.\nدواء levothyroxine بيكمل عادي قبل المنظار."
       },
-      "trap_ar": "PPI.",
+      "trap_ar": "طلاب كتير بيخلطوا بين منظار القولون (وقف الحديد) واختبار جرثومة المعدة (وقف PPI) وأشعة الصبغة (metformin)!",
       "source": "CAG · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Oral iron supplements are typically held 5 to 7 days before a colonoscopy because unabsorbed iron turns stool dark black and leaves sticky residue that coats the colon mucosa, impairing endoscopic visualization and risking missed polyps/lesions.",
+      "rule_en": "Pre-Procedure Medication Hold Distinctions: (1) Colonoscopy: hold oral IRON (5 to 7 days) and fibre supplements (poor prep). (2) H. pylori urea breath test: hold PPI (2 weeks) and bismuth/antibiotics (4 weeks). (3) IV iodinated contrast: metformin precaution (renal function check).",
+      "rule_ar": "فروقات إيقاف الأدوية قبل الفحوصات: (1) منظار القولون: وقف الحديد بالفم (5 إلى 7 أيام) والألياف. (2) اختبار نفس جرثومة المعدة: وقف PPI (أسبوعين) والبزموت والمضاد الحيوي (4 أسابيع). (3) صبغة الأشعة الوريدية: متابعة metformin ووظائف الكلى.",
+      "trap_en": "Many candidates confuse colonoscopy (hold oral iron) with H. pylori breath testing (hold PPI) or IV contrast (metformin)!"
     },
     {
       "id": "RQ-GI-057",
@@ -461,17 +517,21 @@
         "E": "Elevate the head of the bed 15–20 cm (blocks, not extra pillows) and avoid eating 2–3 h before bed"
       },
       "ans": "E",
-      "why_ar": "pillows بتثني البطن وتزود الضغط.",
+      "why_ar": "أهم النصائح غير الدوائية للـ GERD (خصوصًا الارتجاع الليلي) هي: (1) رفع رأس السرير كله 15 إلى 20 سم ببلوكات أو مخدة إسفنجية مائلة للجذع كله—ومش مجرد مخدتين زيادة تحت الرأس! (2) تجنب الأكل قبل النوم بـ 2 إلى 3 ساعات، وإنقاص الوزن الزائد، وتجنب الملابس الضيقة.",
       "wrong": {
-        "A": "الحزام الضيق بيضغط على البطن ويسوّء الارتجاع.",
-        "B": "الأكل قبل النوم يسوّء الارتجاع؛ آخر وجبة قبلها بـ2–3 ساعات.",
-        "C": "النوم بعد الأكل يسوّء الارتجاع.",
-        "D": "مش زي رفع السرير."
+        "A": "Tight belts increase intra-abdominal pressure and worsen acid reflux.\nالأحزمة الضيقة بتزود الضغط على المعدة وتسوء الارتجاع.",
+        "B": "Eating right before bed maximizes nocturnal acid reflux.\nالأكل قبل النوم مباشرة بيزود الارتجاع الليلي جدًا.",
+        "C": "Lying flat right after meals removes gravity protection against reflux.\nالاستلقاء بعد الأكل فورًا بيسهل صعود الحمض للمريء.",
+        "D": "Stacking extra pillows bends the waist, increasing abdominal pressure and worsening reflux—use bed blocks or a torso wedge instead.\nزيادة المخدات العادية بتثني البطن وتزود الارتجاع؛ الصح رفع السرير نفسه."
       },
-      "trap_ar": "pillows.",
+      "trap_ar": "الاختيار D (مخدتين زيادة) فخ مشهور جدًا—بيثني الجسم وبيضغط على البطن فيزود الارتجاع!",
       "source": "CAG GERD · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Key evidence-based non-pharmacologic measures for GERD (especially nocturnal reflux) are: (1) Elevate the HEAD OF THE BED by 15 to 20 cm using bed blocks or a firm full-torso wedge—NOT extra head pillows! (2) Avoid eating within 2 to 3 hours before bedtime, lose excess weight, and avoid tight abdominal clothing.",
+      "rule_en": "GERD Bed Elevation Trap: (1) Elevate head of bed 15 to 20 cm (blocks under bed legs or wedge pillow). (2) Extra regular pillows ONLY bend the neck/abdomen, increasing intra-abdominal pressure and worsening reflux!",
+      "rule_ar": "فخ رفع السرير في الـ GERD: (1) ارفع رأس السرير نفسه 15 إلى 20 سم (ببلوكات تحت الرجلين أو wedge). (2) المخدات العادية الإضافية بتثني البطن وتزود الضغط وتزود الارتجاع!",
+      "trap_en": "Option D (\"use 2 extra pillows\") is one of the most repeated GERD traps—it folds the torso and pushes acid UP."
     },
     {
       "id": "RQ-GI-058",
@@ -485,17 +545,21 @@
         "E": "Single NSAID ulcer healed after NSAID stopped"
       },
       "ans": "D",
-      "why_ar": "Barrett، severe erosive esophagitis، استمرار NSAID عالي الخطورة.",
+      "why_ar": "بينما معظم حالات الـ GERD البسيط وعسر الهضم الوظيفي والقرحة الواحدة بعد وقف NSAID بنوقف فيها الـ PPI بعد 4 إلى 8 أسابيع، مرض Barrett esophagus (تغير خلايا المريء وخطر السرطان) بيحتاج PPI يومي مستمر مدى الحياة للحماية مع المتابعة بالمنظار.",
       "wrong": {
-        "A": "step-down/on-demand.",
-        "B": "علاج 14 يوم ثم وقف.",
-        "C": "نقلل/نوقف (step-down).",
-        "E": "بعد الشفاء ووقف الـNSAID ينفع نوقف."
+        "A": "Uncomplicated GERD responding well after 4 to 8 weeks is a prime candidate for step-down or deprescribing.\nالـ GERD البسيط بعد التحسن مناسب لتخفيض الجرعة أو الوقف التدريجي.",
+        "B": "After successful H. pylori eradication without ongoing ulcer risk, PPI can usually be stopped.\nبعد القضاء على جرثومة المعدة بنجاح غالبًا بنوقف الـ PPI.",
+        "C": "Functional dyspepsia is not an automatic indication for lifelong PPI.\nعسر الهضم الوظيفي مش داعي تلقائي لـ PPI مدى الحياة.",
+        "E": "Once the offending NSAID is stopped and the single ulcer heals, ongoing indefinite PPI is usually unnecessary.\nبعد وقف الـ NSAID والتئام القرحة غالبًا مفيش داعي للاستمرار على PPI مدى الحياة."
       },
-      "trap_ar": "refractory GERD.",
+      "trap_ar": "فرق دايمًا بين الحالات اللي ينفع نوقف فيها الـ PPI والحالات اللي لازم تكمل مدى الحياة زي Barrett esophagus!",
       "source": "CAG · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "While most uncomplicated GERD, functional dyspepsia, and healed single NSAID ulcers allow PPI discontinuation after 4 to 8 weeks, BARRETT ESOPHAGUS (intestinal metaplasia carrying esophageal adenocarcinoma risk) requires INDEFINITE daily PPI therapy for ongoing mucosal protection/chemoprevention (alongside endoscopic surveillance).",
+      "rule_en": "Indefinite PPI Indications (Do NOT Deprescribe!): (1) Barrett esophagus. (2) Severe erosive esophagitis (LA grade C/D). (3) Chronic high-risk NSAID/antiplatelet users or prior GI bleed. (4) Zollinger-Ellison syndrome.",
+      "rule_ar": "دواعي الـ PPI المستمر مدى الحياة (لا توقفه!): (1) مريء باريت (Barrett esophagus). (2) التهاب المريء التقرحي الشديد (grade C/D). (3) استخدام NSAID أو مضادات صفائح مع خطر نزيف عالي. (4) متلازمة Zollinger-Ellison.",
+      "trap_en": "Always separate deprescribing candidates (healed ulcer with NSAID stopped, H. pylori eradicated, mild GERD) from mandatory indefinite PPI indications (Barrett esophagus!)."
     },
     {
       "id": "RQ-GI-059",
@@ -509,17 +573,21 @@
         "E": "Stop the PPI (if no other indication) and confirm eradication with a urea breath test ≥ 4 weeks after antibiotics and ≥ 2 weeks off PPI"
       },
       "ans": "E",
-      "why_ar": "CAG: test of cure لكل المرضى.",
+      "why_ar": "حسب إرشادات الجمعية الكندية لأمراض الجهاز الهضمي (CAG Toronto Consensus)، لازم نعمل اختبار تأكيد الشفاء (test of cure) لكل المرضى بعد إكمال علاج جرثومة المعدة. (1) نعمل اختبار النفس باليوريا (UBT) أو مستضد البراز بعد 4 أسابيع على الأقل من انتهاء المضادات الحيوية والبزموت، وبعد أسبوعين على الأقل من إيقاف الـ PPI (عشان نتجنب نتيجة سلبية كاذبة!).",
       "wrong": {
-        "A": "لازم اختبار للتأكد من القضاء.",
-        "B": "من غير تأكيد فشل مالوش لزوم.",
-        "C": "مفيش indication بعد الـ eradication.",
-        "D": "مفيش داعي لعلاج مستمر بعد القضاء على البكتيريا."
+        "A": "CAG Toronto Consensus recommends confirming eradication in ALL treated patients, even if symptoms resolved.\nإرشادات CAG بتوصي بتأكيد الشفاء لكل المرضى حتى لو الأعراض اختفت.",
+        "B": "Repeating eradication blindly without documented treatment failure drives unnecessary resistance and side effects.\nتكرار العلاج من غير إثبات فشل بيزود المقاومة والآثار الجانبية.",
+        "C": "Indefinite PPI is unnecessary for uncomplicated dyspepsia after H. pylori treatment and obscures future test accuracy.\nالاستمرار على PPI مدى الحياة بدون سبب غلط وبيفسد دقة الاختبار.",
+        "D": "Switching to lifelong H2RA is not indicated for uncomplicated dyspepsia after eradication therapy.\nالتحويل لـ H2RA مدى الحياة مش مطلوب هنا."
       },
-      "trap_ar": "يعمل الـ test وهو على PPI (false negative).",
+      "trap_ar": "فخين مشهورين: إلغاء اختبار الشفاء لأن المريض \"ارتاح\" (A)، أو عمل اختبار النفس والمريض لسه بياخد PPI (بيطلع سلبي كاذب!).",
       "source": "CAG Toronto 2016 · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under Canadian Association of Gastroenterology (CAG) Toronto Consensus guidelines, test-of-cure confirmation is recommended for ALL patients who complete H. pylori eradication therapy. (1) Perform a non-invasive urea breath test (UBT) (or stool antigen test) at least 4 WEEKS after finishing antibiotics AND bismuth, AND at least 2 WEEKS after stopping PPIs (false negatives happen if tested too early or while on PPI!).",
+      "rule_en": "H. pylori Test-of-Cure Timing (CAG): (1) Wait 4 or more weeks after antibiotics/bismuth. (2) Hold PPI for 2 or more weeks before UBT or stool antigen (serology stays positive for years—never use serology for test of cure!).",
+      "rule_ar": "توقيت اختبار الشفاء لجرثومة المعدة (CAG): (1) استنى 4 أسابيع أو أكثر بعد المضاد الحيوي والبزموت. (2) وقف الـ PPI أسبوعين أو أكثر قبل اختبار النفس أو البراز (ومتستخدمش تحليل الدم serology لتأكيد الشفاء أبدًا!).",
+      "trap_en": "Two classic traps: skipping test-of-cure because the patient \"feels well\" (option A), or running UBT while still taking a PPI (causes FALSE NEGATIVE result!)."
     },
     {
       "id": "RQ-GI-062",
@@ -533,17 +601,21 @@
         "E": "4–8 weeks (8 weeks for erosive esophagitis), then step down to lowest effective dose/on demand"
       },
       "ans": "E",
-      "why_ar": "CAG: 4–8 أسابيع.",
+      "why_ar": "مدة العلاج الأولي بالـ PPI لحالات الـ GERD هي 4 إلى 8 أسابيع (و8 أسابيع كاملة لالتهاب المريء التقرحي). (1) بعد ما يخلص المريض الـ 4 إلى 8 أسابيع بنعيد تقييم الأعراض وننزل لأقل جرعة فعالة أو عند اللزوم لو الحالة اتحسنت.",
       "wrong": {
-        "A": "قصير جداً؛ الـ PPI محتاج أيام عشان يوصل لتأثيره الكامل.",
-        "B": "مش لكل الناس؛ بنقلل لأقل جرعة فعالة.",
-        "C": "قصير (OTC course).",
-        "D": "أطول من اللازم كبداية."
+        "A": "Three days is far too short for mucosal healing or GERD response assessment.\nثلاث أيام قصيرة جدًا لالتئام الغشاء أو تقييم الاستجابة.",
+        "B": "Lifelong PPI is reserved only for specific high-risk indications (e.g., Barrett esophagus), not all GERD patients.\nالـ PPI مدى الحياة لحالات معينة زي Barrett مش لكل مرضى GERD.",
+        "C": "Two weeks is too short to evaluate full healing/response (full reassessment is at 4 to 8 weeks).\nأسبوعين مدة غير كافية للتقييم الكامل.",
+        "D": "Six months is longer than needed before first formal reassessment.\nست شهور فترة طويلة قبل أول تقييم لتقليل الجرعة."
       },
-      "trap_ar": "4 weeks بس.",
+      "trap_ar": "متديش مدة قصيرة جدًا (3 أيام أو أسبوعين) ومتحكمش على كل مريض بـ PPI مدى الحياة!",
       "source": "CAG GERD · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Initial empiric PPI therapy for uncomplicated GERD is 4 to 8 WEEKS (8 weeks specifically for documented erosive esophagitis). (1) After completing the initial 4 to 8 weeks, reassess symptoms and step down to the lowest effective dose or on-demand therapy if controlled (or evaluate for non-response/alarm features).",
+      "rule_en": "GERD Initial PPI Duration (CAG): (1) 4 to 8 weeks (8 weeks for erosive esophagitis), then reassess to step down or discontinue.",
+      "rule_ar": "مدة بداية الـ PPI في الـ GERD (CAG): (1) من 4 إلى 8 أسابيع (8 أسابيع لالتهاب المريء التقرحي)، وبعدها نراجع وننزل لأقل جرعة فعالة.",
+      "trap_en": "Don't under-treat (3 days or 2 weeks is too short) or over-commit everyone to lifelong PPI!"
     },
     {
       "id": "RQ-GI-063",
@@ -557,17 +629,21 @@
         "E": "Sucralfate"
       },
       "ans": "C",
-      "why_ar": "gastrinoma → حمض كتير → PPI بجرعة عالية.",
+      "why_ar": "الجرعة العالية من مثبط مضخة البروتون (PPI) هي العلاج الأول والمعتمد لمتلازمة Zollinger-Ellison الناتجة عن زيادة شديدة في إفراز الحمض بسبب ورم gastrinoma.",
       "wrong": {
-        "A": "أضعف من PPI جرعة عالية مع الإفراز الشديد.",
-        "B": "لوقاية NSAID ulcers مش ZES.",
-        "D": "ضعيفة جداً قدام كمية الحمض.",
-        "E": "بيغطي القرحة بس مايقللش الحمض الكتير."
+        "A": "H2RAs are insufficiently potent and lose efficacy via tachyphylaxis in Zollinger-Ellison syndrome.\nأدوية H2RA ضعيفة ومش كافية للسيطرة على حمض Zollinger-Ellison.",
+        "B": "Misoprostol does not control extreme gastrin-mediated acid hypersecretion.\nدواء misoprostol غير فعال أمام الإفراز الضخم ده.",
+        "D": "Antacids offer only brief, inadequate neutralization.\nمضادات الحموضة مفعولها لحظي وغير كافي.",
+        "E": "Sucralfate protects mucosa locally without inhibiting acid hypersecretion.\nدواء sucralfate مش بيقلل إفراز الحمض."
       },
-      "trap_ar": "H2RA.",
+      "trap_ar": "أدوية H2RA بتفشل في السيطرة على الحمض الضخم وبتعمل تعوّد (tachyphylaxis)؛ الصح PPI بجرعة عالية.",
       "source": "TC · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "High-dose proton pump inhibitor (PPI) therapy is the undisputed drug of choice for Zollinger-Ellison syndrome (gastrinoma-driven severe acid hypersecretion).",
+      "rule_en": "Zollinger-Ellison = High-Dose PPI (preferred over H2RA because PPIs block the final common pump step potently).",
+      "rule_ar": "متلازمة Zollinger-Ellison علاجها PPI بجرعة عالية (أقوى بكتير من H2RA).",
+      "trap_en": "H2RAs fail to suppress massive gastrin-stimulated acid secretion and develop tachyphylaxis; choose high-dose PPI."
     },
     {
       "id": "RQ-GI-066",
@@ -581,17 +657,21 @@
         "E": "Amoxicillin"
       },
       "ans": "A",
-      "why_ar": "pill esophagitis: doxycycline/tetracyclines، bisphosphonates، KCl، NSAIDs، iron. الوقاية: كوباية مية كاملة مع تفضل واقف 30 دقيقة.",
+      "why_ar": "دواء doxycycline (والتتراسيكلين عمومًا) من أشهر أسباب التهاب المريء الناتج عن الحبوب (pill-induced esophagitis) لما الحباية تقف في المريء وتسبب حرق موضعي. (1) الوقاية: يتبلع مع كوباية مية كاملة ويفضل المريض قاعد أو واقف 30 دقيقة بعده (ممنوع قبل النوم مباشرة!). (2) أدوية مشهورة تانية بنفس الأثر: bisphosphonates، بوتاسيوم KCl، NSAIDs، والحديد.",
       "wrong": {
-        "B": "مش مشهور بقرح المريء.",
-        "C": "مش مشهور بقرح المريء.",
-        "D": "غلط؛ مش من الأشهر.",
-        "E": "مش من المشهورين بـ esophagitis."
+        "B": "Azithromycin is not a classic cause of pill-induced esophagitis.\nدواء azithromycin مش سبب كلاسيكي لالتهاب المريء.",
+        "C": "Cephalexin is not classically linked to caustic pill esophagitis.\nدواء cephalexin مش معروف بالتهاب المريء الناتج عن الحبوب.",
+        "D": "TMP-SMX is known for rash, hyperkalemia, and drug interactions rather than pill esophagitis.\nدواء TMP-SMX مشهور بالحساسية ورفع البوتاسيوم مش بالتهاب المريء.",
+        "E": "Amoxicillin is not a classic pill-esophagitis offender.\nدواء amoxicillin مش سبب كلاسيكي لالتهاب المريء."
       },
-      "trap_ar": "TMP-SMX لأنه معروف بآثار جانبية كتير (rash، hyperK) بس مش esophagitis.",
+      "trap_ar": "دواء TMP-SMX مشهور بالطفح الجلدي ورفع البوتاسيوم، لكنه مش المسبب الكلاسيكي لالتهاب المريء زي doxycycline!",
       "source": "CPS · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Doxycycline (and other tetracyclines) is a textbook cause of pill-induced esophagitis when tablets lodge in the esophagus and cause local caustic injury. (1) Prevention: swallow with a FULL glass of water (at least 200 to 250 mL) and stay UPRIGHT for at least 30 minutes afterward (never right before lying down for bed!). (2) Other classic offenders: bisphosphonates (alendronate, risedronate), oral potassium chloride, NSAIDs, and iron.",
+      "rule_en": "Pill-Induced Esophagitis Classic List: (1) Doxycycline/tetracyclines, bisphosphonates, KCl, NSAIDs, iron. (2) Counsel: full glass of water and stay upright for 30 minutes!",
+      "rule_ar": "أشهر أدوية التهاب المريء بسبب الحبوب: (1) doxycycline، bisphosphonates، KCl، NSAIDs، والحديد. (2) النصيحة: كوباية مية كاملة وخليك واقف أو قاعد 30 دقيقة!",
+      "trap_en": "TMP-SMX is famous for rash, hyperkalemia, and sulfa hypersensitivity—not classic pill esophagitis like doxycycline!"
     },
     {
       "id": "RQ-GI-069",
@@ -605,17 +685,21 @@
         "E": "Metronidazole 500 mg TID"
       },
       "ans": "B",
-      "why_ar": "first recurrence: fidaxomicin أو vanco taper/pulse (± bezlotoxumab لو متاح). metronidazole ماعادش مفضّل.",
+      "why_ar": "في أول انتكاسة لعدوى C. difficile غير الشديدة بعد علاج أولي بـ vancomycin بالفم، إرشادات AMMI Canada وIDSA بتوصي بـ: (1) دواء fidaxomicin 200 مجم مرتين يوميًا لمدة 10 أيام (مفضّل لأنه بيقلل الانتكاسة تاني!)، أو (2) نظام vancomycin بالفم بتخفيض تدريجي ومتقطع (tapered/pulsed) بدل ما نعيد نفس الكورس الـ 10 أيام العادي. (3) دواء metronidazole مبقاش خط أول، وvancomycin الوريدي مش بيوصل للأمعاء أصلًا!",
       "wrong": {
-        "A": "غلط؛ مقبول لو المرة الأولى كانت metronidazole بس هنا كانت vanco.",
-        "C": "غلط؛ IV مش بيوصل للقولون.",
-        "D": "rifampin مش علاج لـC. diff.",
-        "E": "غلط؛ أضعف، مش للـ recurrence."
+        "A": "Simply repeating standard 10-day vancomycin after vancomycin failure/recurrence has higher re-recurrence than fidaxomicin or a vancomycin taper/pulse.\nإعادة نفس كورس 10 أيام العادي مش الأفضل بعد أول انتكاسة.",
+        "C": "IV vancomycin does NOT penetrate into the colonic lumen and is completely ineffective for CDI colitis.\nحقن vancomycin الوريدية مش بتوصل للقولون وغير فعالة لعلاج C. difficile.",
+        "D": "Rifampin is not a recommended standard treatment for first CDI recurrence.\nدواء rifampin مش علاج قياسي لانتكاسة C. difficile.",
+        "E": "Metronidazole is no longer preferred or recommended for recurrent CDI due to higher failure rates.\nدواء metronidazole قديم ومبقاش مفضّل للـ CDI."
       },
-      "trap_ar": "metronidazole (القديم).",
+      "trap_ar": "انتبه لفخين: إعادة نفس كورس vancomycin الـ 10 أيام زي ما هو، أو اختيار metronidazole القديم!",
       "source": "IDSA/SHEA 2021 · AMMI · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a FIRST RECURRENCE of non-severe Clostridioides difficile infection (CDI) after initial oral vancomycin, AMMI Canada and IDSA/SHEA guidelines recommend: (1) Oral fidaxomicin 200 mg BID for 10 days (preferred, lower recurrence rate!), OR (2) An oral vancomycin tapered and pulsed regimen (rather than simply repeating the identical standard 10-day course). (3) Metronidazole is NO LONGER preferred/first-line, and IV vancomycin does NOT reach the colonic lumen!",
+      "rule_en": "First Recurrence CDI (AMMI / IDSA): (1) After initial vancomycin: switch to fidaxomicin 200 mg BID for 10 days OR vancomycin taper/pulse. (2) NEVER use IV vancomycin for luminal CDI; avoid metronidazole as first-line; wash hands with SOAP AND WATER (not alcohol rub!).",
+      "rule_ar": "أول انتكاسة لعدوى C. difficile (AMMI / IDSA): (1) بعد vancomycin الأولي: حوّل لـ fidaxomicin أو نظام vancomycin المتدرج/المتقطع. (2) ممنوع vancomycin الوريدي (مش بيوصل للأمعاء)، وتجنب metronidazole، واغسل إيدك بالصابون والمية مش الكحول!",
+      "trap_en": "Remember two classic traps: repeating the exact same standard 10-day vancomycin course (suboptimal) or picking outdated metronidazole!"
     },
     {
       "id": "RQ-GI-073",
@@ -629,17 +713,21 @@
         "E": "It may stain teeth and alter taste with prolonged use; use it about 30 minutes after brushing with toothpaste"
       },
       "ans": "E",
-      "why_ar": "chlorhexidine بيلوّن الأسنان واللسان وبيغيّر الطعم. مكونات معجون الأسنان (SLS) بتعطّله، فيتفصل ~30 دقيقة. مضمضة 30 ثانية وتف، ومن غير أكل/مية بعدها.",
+      "why_ar": "أهم نصايح مضمضة الفم chlorhexidine 0.12 في المية: (1) الاستخدام الطويل ممكن يصبغ الأسنان واللسان ويغير طعم الأكل مؤقتًا. (2) مواد معجون الأسنان (خصوصًا SLS) بتبطل مفعول chlorhexidine، عشان كده لازم نفصل بينهم بحوالي 30 دقيقة! (3) اتمضمض بـ 15 مل لمدة 30 ثانية وتفها (متبلعهاش، ومتشطفش بقك بمية ولا تاكل بعدها مباشرة).",
       "wrong": {
-        "A": "غلط: مش للبلع؛ مضمضة وتف.",
-        "B": "غلط: المعجون بيعطّل الـ chlorhexidine.",
-        "C": "غلط: الشطف بالمية يشيل الدواء ويقلل مفعوله.",
-        "D": "غلط: الاستخدام الطويل محتاج متابعة أسنان بسبب التلوين والجير."
+        "A": "Chlorhexidine rinse is NOT meant to be swallowed; always spit it out after swishing.\nالمضمضة مش للبلع؛ لازم تتفها بعد 30 ثانية.",
+        "B": "Sodium lauryl sulfate (SLS) in toothpaste inactivates chlorhexidine; separate by about 30 minutes.\nمعجون الأسنان بيبوظ مفعول chlorhexidine فلازم تفصلهم 30 دقيقة.",
+        "C": "Rinsing immediately with water washes away active chlorhexidine before it can act.\nالمضمضة بالمية بعدها فورًا بتغسل الدواء وتقلل مفعوله.",
+        "D": "Prolonged unsupervised use worsens staining, calculus formation, and taste changes; dental follow-up is advised.\nالاستخدام الطويل من غير متابعة طبيب الأسنان بيزود التصبغ وتغير الطعم."
       },
-      "trap_ar": "افتكار إن المعجون يقوّيه.",
+      "trap_ar": "الناس تلقائيًا بتمضمض بيها بعد الفرشة فورًا—لكن المعجون (SLS) بيبوظ مفعولها فلازم فصل 30 دقيقة!",
       "source": "Chlorhexidine gluconate product monograph · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Chlorhexidine 0.12 percent oral rinse counselling covers three high-yield points: (1) Prolonged use commonly causes reversible brown staining of teeth/tongue/restorations and transient taste alteration. (2) Toothpaste ingredients—especially sodium lauryl sulfate (SLS)—inactivate cationic chlorhexidine, so SEPARATE rinsing from brushing by about 30 minutes! (3) Swish 15 mL for 30 seconds and SPIT out (do not swallow, and avoid rinsing with water or eating immediately afterward).",
+      "rule_en": "Chlorhexidine 0.12 Percent Rinse Rules: (1) Swish 15 mL for 30 s and SPIT. (2) Separate from toothpaste by ~30 minutes (SLS inactivates it). (3) Warn about staining and altered taste; short-term use unless dentist monitors.",
+      "rule_ar": "قواعد مضمضة chlorhexidine: (1) مضمضة 15 مل لمدة 30 ثانية وتف. (2) افصل عن معجون الأسنان بحوالي 30 دقيقة. (3) نبه من تصبغ الأسنان وتغير الطعم.",
+      "trap_en": "Patients naturally rinse with chlorhexidine immediately after brushing—option B tries to catch you assuming toothpaste boosts its effect, when SLS actually INACTIVATES it!"
     },
     {
       "id": "RQ-GI-076",
@@ -653,17 +741,21 @@
         "E": "Gastric bleeding"
       },
       "ans": "A",
-      "why_ar": "الـ PPI طويل المدى: كسور (حوض/عمود فقري)، نقص B12 وMg، C. difficile، pneumonia؛ عشان كده deprescribing لو مفيش سبب.",
+      "why_ar": "الاستخدام اليومي طويل المدى للـ PPI مرتبط بزيادة خطر كسور العظام (خصوصًا الحوض والفقرات)، بجانب نقص المغنيسيوم وB12 وعدوى C. difficile. (1) فرق كويس بينه وبين أدوية هشاشة العظام (bisphosphonates وdenosumab) اللي بتعمل نخر عظم الفك (ONJ).",
       "wrong": {
-        "B": "غلط: ارتفاع البوتاسيوم مش من الـ PPI؛ الـ PPI ممكن يقلل المغنيسيوم.",
-        "C": "غلط: الـ PPI بيقلل امتصاص الكالسيوم، مش بيرفعه.",
-        "D": "غلط: ONJ مرتبط بالـ bisphosphonates والـ denosumab، مش الـ PPI.",
-        "E": "غلط: الـ PPI بيحمي من نزيف المعدة مش بيسببه."
+        "B": "Hyperkalemia is not a recognized long-term risk of PPIs.\nارتفاع البوتاسيوم مش من مخاطر الـ PPI.",
+        "C": "PPIs impair calcium absorption and may cause secondary hypocalcemia—never hypercalcemia.\nالـ PPI مش بيرفع الكالسيوم.",
+        "D": "Osteonecrosis of the jaw (ONJ) is linked to bisphosphonates and denosumab, not PPIs.\nنخر عظم الفك مرتبط بـ bisphosphonates وdenosumab مش بالـ PPI.",
+        "E": "PPIs PREVENT—rather than cause—gastric ulcer bleeding.\nالـ PPI بيمنع نزيف المعدة مش بيسببه."
       },
-      "trap_ar": "الخلط بين مخاطر العظم من PPI (كسور) ومن bisphosphonate (ONJ).",
+      "trap_ar": "الاختيار D (نخر عظم الفك) فخ يخص bisphosphonates وdenosumab مش الـ PPI!",
       "source": "Deprescribing.org PPI guideline · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Chronic daily PPI use is associated with increased risk of osteoporotic fractures (especially hip, wrist, and spine), likely related to reduced calcium solubility/absorption and bone turnover effects—alongside hypomagnesemia, B12 deficiency, and C. difficile infection. (1) Contrast carefully with bisphosphonates/denosumab, which carry osteonecrosis of the jaw (ONJ) and atypical femoral fractures.",
+      "rule_en": "Bone Safety Drug Contrast: (1) Long-term PPI: hip/vertebral/wrist fractures (low Mg, low B12, C. diff). (2) Bisphosphonates / denosumab: osteonecrosis of the jaw (ONJ) and atypical femoral fracture.",
+      "rule_ar": "فرق مخاطر العظام بين الأدوية: (1) الـ PPI طويل المدى: كسور الحوض والفقرات. (2) أدوية bisphosphonates وdenosumab: نخر عظم الفك (ONJ) وكسر الفخذ غير النمطي.",
+      "trap_en": "Option D (osteonecrosis of the jaw) is a clever bone-related distractor belonging to bisphosphonates/denosumab, NOT PPIs!"
     },
     {
       "id": "RQ-GI-079",
@@ -677,17 +769,21 @@
         "E": "Enteric-coated or extended-release tablets"
       },
       "ans": "E",
-      "why_ar": "الـ EC بيتكسر علشان يحمي الدوا من الحمض أو يحمي المعدة، والـ ER بيتكسر يطلع الجرعة كلها مرة واحدة (سمية). البدائل: سائل، أو دوا IR، أو غيره.",
+      "why_ar": "ممنوع تمامًا طحن الأقراص المغلفة معويًا (enteric-coated / EC) أو ممتدة المفعول (extended-release / ER) لإعطائها بالفم أو عبر أنبوبة التغذية (NG). (1) طحن الـ EC بيدمر الحماية من حمض المعدة (فالدواء يتكسر أو يحرق المعدة) وممكن يسد الأنبوبة. (2) طحن الـ ER بيطلق الجرعة كلها مرة واحدة في الدم (dose-dumping) وبيعمل سمية خطيرة!",
       "wrong": {
-        "A": "غلط: السوائل أحسن شكل للـ NG tube.",
-        "B": "غلط: الـ film coat للطعم والشكل؛ ينفع يتكسر غالباً.",
-        "C": "غلط: الأقراص العادية ينفع تتكسر.",
-        "D": "غلط: محتوى كبسولة IR ممكن يتفتح ويتخلط بالمية."
+        "A": "Oral suspensions are specifically preferred formulations for NG tube administration (with flushing).\nالشراب المعلق هو الشكل المفضّل أصلًا لأنابيب التغذية.",
+        "B": "Plain film-coated immediate-release tablets (non-EC, non-ER) can generally be crushed unless otherwise specified (e.g., hazardous drugs).\nأقراص IR المغلفة تغليف رقيق لتحسين الطعم ينفع تتطحن عمومًا (ما لم تكن سامة).",
+        "C": "Uncoated immediate-release tablets are typically suitable for crushing and dispersing in water for NG tubes.\nأقراص IR غير المغلفة مناسبة للطحن غالبًا.",
+        "D": "Contents of standard IR hard gelatin capsules can generally be opened and mixed with water for NG delivery (check drug stability/tube clogging).\nمحتوى كبسولات الجيلاتين IR ينفع يتفتح ويتخلط بالمية بعد مراجعة المرجع."
       },
-      "trap_ar": "افتكار إن أي \"coating\" يمنع الكسر.",
+      "trap_ar": "متخلطش بين القرص الـ film-coated العادي (لتسهيل البلع والطعم وممكن يتطحن غالبًا) وبين الـ EC أو الـ ER (ممنوع طحنهم نهائيًا)!",
       "source": "ISMP Canada Do Not Crush list · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "NEVER crush enteric-coated (EC) or extended-release (ER/SR/XL/CR) tablets for oral or nasogastric (NG) tube administration. (1) Crushing EC destroys acid protection (degrading acid-labile drugs like PPIs or exposing the stomach to irritating drugs like ASA/NSAIDs) and can clog tubes. (2) Crushing ER destroys controlled release and causes catastrophic DOSE-DUMPING toxicity followed by premature loss of effect.",
+      "rule_en": "Do-NOT-Crush Rule (Enteral Tubes): (1) Do NOT crush EC, ER/SR/XL/CR, sublingual, or hazardous cytotoxic drugs. (2) Safe options: oral liquids/suspensions, uncoated or plain film-coated IR tablets, contents of IR hard capsules (check monograph/NG stability).",
+      "rule_ar": "قاعدة ممنوع الطحن (أنابيب التغذية): (1) ممنوع طحن EC، ER/XL/CR، أقراص تحت اللسان، أو أدوية الكيماوي الخطرة. (2) البدائل الآمنة: السوائل، الأقراص العادية IR، أو محتوى كبسولات IR بعد التأكد من المرجع.",
+      "trap_en": "Do not confuse plain \"film-coated\" IR tablets (usually coated only for taste/swallowing and safe to crush!) with enteric-coated (EC) or extended-release (ER) tablets."
     },
     {
       "id": "RQ-GI-080",
@@ -701,17 +797,21 @@
         "E": "Avoid all PPIs"
       },
       "ans": "B",
-      "why_ar": "omeprazole وesomeprazole بيثبطوا CYP2C19 وبيقللوا تحويل clopidogrel لشكله الفعال. pantoprazole الأقل تفاعلاً والمفضل.",
+      "why_ar": "لما مريض بياخد clopidogrel يحتاج PPI لحماية المعدة، نختار pantoprazole لأنه أقل واحد بيعمل تثبيط لإنزيم CYP2C19 وبيحافظ على تحول clopidogrel لشكله الفعال (وابعد عن omeprazole وesomeprazole).",
       "wrong": {
-        "A": "غلط: في تفاعل مع بعض الـ PPIs، فالاختيار مهم.",
-        "C": "غلط: esomeprazole نفس مشكلة omeprazole.",
-        "D": "غلط: omeprazole أكتر واحد مدروس في التفاعل ده.",
-        "E": "غلط: الـ PPI مهم لحماية المعدة في المعرضين للنزيف."
+        "A": "Omeprazole and esomeprazole strongly inhibit CYP2C19 and impair clopidogrel activation—PPIs are NOT interchangeable here.\nالـ PPIs مش زي بعض مع clopidogrel؛ omeprazole وesomeprazole بيثبطوا CYP2C19.",
+        "C": "Esomeprazole inhibits CYP2C19 and should be avoided alongside clopidogrel.\nدواء esomeprazole بيثبط CYP2C19 ويُتجنب مع clopidogrel.",
+        "D": "Omeprazole strongly inhibits CYP2C19 and reduces active clopidogrel exposure.\nدواء omeprazole بيثبط CYP2C19 ويقلل فعالية clopidogrel.",
+        "E": "Withholding gastroprotection in high-risk patients raises serious GI bleeding risk; choose pantoprazole.\nمنع حماية المعدة بيعرض المريض للنزيف؛ الحل pantoprazole."
       },
-      "trap_ar": "افتكار إن كل الـ PPIs زي بعض في التفاعلات.",
+      "trap_ar": "متختارش \"تجنب كل الـ PPIs\"—استخدم pantoprazole بأمان.",
       "source": "Clopidogrel product monograph; CCS antiplatelet 2023 · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When gastroprotection is needed in a patient taking clopidogrel, choose PANTOPRAZOLE because it causes the least CYP2C19 inhibition and preserves clopidogrel's conversion to its active antiplatelet metabolite (avoid omeprazole and esomeprazole).",
+      "rule_en": "Clopidogrel plus PPI (Health Canada): (1) Prefer pantoprazole; avoid omeprazole and esomeprazole.",
+      "rule_ar": "الجمع بين clopidogrel والـ PPI: (1) فضّل pantoprazole وتجنب omeprazole وesomeprazole.",
+      "trap_en": "Do not pick \"avoid all PPIs\"—high-risk patients need GI protection, and pantoprazole avoids the strong CYP2C19 clash."
     },
     {
       "id": "RQ-GI-082",
@@ -725,17 +825,21 @@
         "E": "Use undiluted only, never with water"
       },
       "ans": "A",
-      "why_ar": "benzydamine (Tantum) مضمضة أو غرغرة 15 mL حوالي 30 ثانية وبعدين يتف، ويتكرر كل ساعة ونص لـ 3 ساعات حسب الحاجة. لو بيلسع يتخفف بمية بنفس الكمية.",
+      "why_ar": "مضمضة benzydamine 0.15 في المية (Tantum) مسكن ومضاد التهاب موضعي لتقرحات الفم والتهاب الحلق واللثة. (1) اتمضمض أو اتغرغر بـ 15 مل لمدة حوالي 30 ثانية وبعدين تفها (ممنوع البلع!). (2) ممكن تتكرر كل ساعة ونص لـ 3 ساعات عند اللزوم، ولو بتلسع ممكن تتخفف بكمية مية مساوية.",
       "wrong": {
-        "B": "غلط: مش بيتبلع؛ بيتف بعد المضمضة.",
-        "C": "غلط: بيتستخدم كذا مرة في اليوم حسب الحاجة.",
-        "D": "غلط: بيتستخدم والبق فاضي علشان يوصل للقرح.",
-        "E": "غلط: ممكن يتخفف بالمية لو بيلسع."
+        "B": "Benzydamine rinse should be spat out, not swallowed, to limit systemic NSAID/CNS adverse effects.\nالمضمضة لازم تتف ومش تتبلع لتجنب الآثار الجانبية الجهازية.",
+        "C": "Benzydamine can be used PRN every 1.5 to 3 hours for relief, not solely once at bedtime.\nممكن تتاخد كل ساعة ونص لـ 3 ساعات عند اللزوم مش مرة واحدة قبل النوم فقط.",
+        "D": "Use on a clear mouth without food; local numbness from benzydamine also warrants caution with hot food/drinks.\nبتتستخدم والفم فاضي مع الحذر من الأكل أو المشروبات السخنة بسبب التنميل.",
+        "E": "Canadian labelling permits diluting benzydamine 1:1 with water if stinging or numbness is bothersome.\nمسموح تخفيفها بكمية مية مساوية لو عملت لسعة."
       },
-      "trap_ar": "افتكار إن المضمضة بتتبلع زي الشراب.",
+      "trap_ar": "المونوجراف الكندي بيسمح بتخفيفها بكمية مية مساوية لو بتلسع، وممنوع تتبلع!",
       "source": "Benzydamine (Tantum) product monograph · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Benzydamine 0.15 percent oral rinse (Tantum) is a topical NSAID/local anesthetic mouthwash for painful mouth ulcers, pharyngitis, or mucositis. (1) Rinse or gargle 15 mL for about 30 seconds and SPIT it out (do NOT swallow). (2) May repeat every 1.5 to 3 hours PRN; if stinging occurs, dilute with an equal volume of water.",
+      "rule_en": "Benzydamine (Tantum) Oral Rinse Counselling: (1) Rinse/gargle 15 mL for 30 s, SPIT out (never swallow). (2) May dilute 1:1 with water if stinging/burning occurs.",
+      "rule_ar": "تعليمات مضمضة benzydamine: (1) 15 مل مضمضة أو غرغرة 30 ثانية وتف (مش بلع). (2) ممكن تتخفف بالمية 1 إلى 1 لو فيه لسعة.",
+      "trap_en": "Do not tell patients never to dilute if it stings (Canadian monograph explicitly allows dilution with equal water if stinging) and NEVER instruct swallowing!"
     },
     {
       "id": "RQ-GI-086",
@@ -749,17 +853,21 @@
         "E": "Swallow the tablet whole; do not chew or crush it"
       },
       "ans": "B",
-      "why_ar": "مفيش لزوم نفصل الـ PPI عن الـ antacid؛ ممكن ياخد antacid للحرقان المفاجئ مع الـ PPI عادي. الصح: يتبلع كامل، قبل الفطار بـ 30–60 دقيقة، ونراجع الجرعة بعد 4–8 أسابيع.",
+      "why_ar": "سؤال نفي (NOT correct) بيكشف خرافة مشهورة عن الفصل بين الأدوية: (1) الـ PPI (زي pantoprazole) مش لازم يتفصل عن مضادات الحموضة (antacids) بساعتين! ممكن المريض ياخد antacid وقت اللزوم للحرقان المفاجئ عادي مع الـ PPI. (2) باقي النصائح كلها صحيحة: يتبلع كامل، قبل الفطار بـ 30 إلى 60 دقيقة، يتراجع بعد 4 إلى 8 أسابيع، والإبلاغ عن علامات الخطر.",
       "wrong": {
-        "A": "مش ده: العبارة صح؛ دي علامات إنذار (نزيف، صعوبة بلع، نقص وزن) لازم يحوّل فيها.",
-        "C": "مش ده: العبارة صح؛ الـ PPI بيشتغل أحسن لما يتاخد قبل أول وجبة لأن المضخات بتكون نشطة.",
-        "D": "مش ده: العبارة صح؛ بعد 4–8 أسابيع بنقلّل لأقل جرعة فعالة أو on-demand.",
-        "E": "مش ده: العبارة صح؛ القرص enteric-coated ولو اتمضغ أو اتكسر الحمض بيكسّر الدوا."
+        "A": "CORRECT counselling (wrong for a NOT question): black stools, dysphagia, and weight loss are GI alarm features needing prompt assessment.\nنصيحة صحيحة (فمش إجابة سؤال NOT): علامات خطر تستدعي التقييم الطبي.",
+        "C": "CORRECT counselling (wrong for a NOT question): taking pantoprazole 30 to 60 minutes before breakfast maximizes proton-pump inhibition.\nنصيحة صحيحة (فمش إجابة سؤال NOT): قبل الفطار بـ 30 إلى 60 دقيقة أفضل توقيت.",
+        "D": "CORRECT counselling (wrong for a NOT question): reassess after 4 to 8 weeks to step down or stop if appropriate.\nنصيحة صحيحة (فمش إجابة سؤال NOT): المراجعة بعد 4 إلى 8 أسابيع.",
+        "E": "CORRECT counselling (wrong for a NOT question): delayed-release enteric-coated tablets must be swallowed whole.\nنصيحة صحيحة (فمش إجابة سؤال NOT): القرص يتبلع كامل."
       },
-      "trap_ar": "نقل قاعدة الفصل بتاعة أدوية تانية (زي levothyroxine أو quinolones مع antacids) للـ PPI.",
+      "trap_ar": "الطلاب بينقلوا قاعدة فصل مضادات الحموضة بتاعة levothyroxine وquinolones والحديد على الـ PPI—والـ PPI مش محتاج فصل عن الـ antacids!",
       "source": "Pantoprazole product monograph; CPS · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "This NOT correct question targets a common spacing myth: (1) PPIs (such as pantoprazole delayed-release) do NOT need to be separated from antacids by 2 hours! Antacids can safely be taken PRN for breakthrough heartburn alongside a PPI. (2) All other points are correct: swallow whole (never chew/crush), take 30 to 60 minutes before breakfast, reassess after 4 to 8 weeks, and watch for alarm symptoms (black stools, dysphagia, weight loss).",
+      "rule_en": "Pantoprazole DR Counselling: (1) 30 to 60 min before breakfast; swallow whole (EC tablet). (2) NO mandatory 2-hour separation from antacids. (3) Alarm symptoms: melena, dysphagia, unexplained weight loss, persistent vomiting, anemia.",
+      "rule_ar": "تعليمات pantoprazole: (1) قبل الفطار بـ 30 إلى 60 دقيقة ويتبلع كامل. (2) مفيش شرط فصل ساعتين عن مضادات الحموضة (antacids). (3) علامات الخطر: براز أسود، صعوبة بلع، نقص وزن غير مبرر، قيء مستمر، أو أنيميا.",
+      "trap_en": "Students transfer the antacid-separation rule from levothyroxine, fluoroquinolones, tetracyclines, and iron directly onto PPIs—PPIs do NOT require 2-hour separation from antacids!"
     },
     {
       "id": "RQ-GI-091",
@@ -773,17 +881,21 @@
         "E": "It increases iron absorption"
       },
       "ans": "D",
-      "why_ar": "الحمض بيحوّل الحديد لصورة قابلة للامتصاص. الـ PPI الطويل ممكن يقلّل امتصاص الحديد وB12 والكالسيوم كربونات والمغنيسيوم.",
+      "why_ar": "حمض المعدة ضروري لتحويل الحديد لصورته القابلة للامتصاص. (1) عشان كده الاستخدام الطويل لـ omeprazole وباقي الـ PPIs بيقلل امتصاص الحديد غير الهيمي (non-heme iron) بجانب تقليل B12 والمغنيسيوم وكربونات الكالسيوم.",
       "wrong": {
-        "A": "غلط: مش ممنوع؛ بنتابع ونعدّل لو فيه أنيميا.",
-        "B": "غلط: فيه تأثير موثق على الامتصاص.",
-        "C": "غلط: بيقلّل الامتصاص فمستحيل يعمل زيادة.",
-        "E": "غلط: العكس؛ قلة الحمض بتقلّل الامتصاص."
+        "A": "Omeprazole is NOT contraindicated with iron; simply monitor efficacy and separate doses/reassess PPI need.\nمش ممنوع مع الحديد؛ بس بيقلل امتصاصه.",
+        "B": "Long-term acid suppression measurably lowers non-heme oral iron absorption.\nتقليل الحمض طويل المدى بيقلل امتصاص الحديد فعلًا.",
+        "C": "Omeprazole lowers—rather than increases—iron absorption, so it cannot cause iron overload.\nالـ PPI بيقلل الامتصاص فمش بيعمل تراكم حديد.",
+        "E": "Reduced gastric acid decreases iron solubility and absorption, not the reverse.\nنقص الحمض بيقلل الامتصاص مش بيزوده."
       },
-      "trap_ar": "افتكار إن الـ PPI محايد.",
+      "trap_ar": "الـ PPI مش ممنوع مع الحديد، لكنه بيقلل امتصاصه فبنفصل بينهم ونتابع الاستجابة.",
       "source": "PPI monograph; deprescribing.org · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Gastric acid is needed to reduce ferric iron to the soluble ferrous form for duodenal absorption. (1) Long-term PPI therapy reduces stomach acid and therefore DECREASES non-heme oral iron absorption (along with vitamin B12, calcium carbonate, and magnesium).",
+      "rule_en": "Acid Suppression (PPI) Malabsorption List: (1) Decreased absorption: non-heme iron, vitamin B12, magnesium, calcium carbonate (use calcium CITRATE if acid suppression is required).",
+      "rule_ar": "قائمة المواد اللي بيقل امتصاصها مع الـ PPI الطويل: (1) الحديد غير الهيمي، فيتامين B12، المغنيسيوم، وكربونات الكالسيوم (نستخدم سترات الكالسيوم لو المريض على PPI).",
+      "trap_en": "PPIs are not contraindicated with iron—they simply reduce absorption, so monitor response and separate dosing/consider alternative if ferritin fails to rise."
     },
     {
       "id": "RQ-GI-095",
@@ -797,17 +909,21 @@
         "E": "Esomeprazole"
       },
       "ans": "A",
-      "why_ar": "الـ non-DHP CCBs (verapamil أكتر، diltiazem كمان) بيعملوا إمساك. levothyroxine وزيادته بتعمل إسهال، والـ metformin إسهال.",
+      "why_ar": "حاصرات قنوات الكالسيوم غير الديهيدروبيريدينية (non-DHP CCBs)—أشهرهم verapamil وكمان diltiazem—بتبطئ حركة الأمعاء وبتعمل إمساك. (1) على العكس، metformin وزيادة levothyroxine بيعملوا إسهال، وamlodipine مشهور بتورم الكاحل أكتر بكتير من الإمساك.",
       "wrong": {
-        "B": "غلط: metformin أشهر آثاره الجانبية إسهال وغثيان، يعني عكس الإمساك، فمش هو السبب هنا.",
-        "C": "غلط: levothyroxine لو زيادة بيعمل إسهال مش إمساك.",
-        "D": "غلط: amlodipine أقل بكتير في الإمساك من diltiazem/verapamil.",
-        "E": "غلط: الـ PPIs ممكن تعمل إسهال أكتر."
+        "B": "Metformin classically causes loose stools/diarrhea, not constipation.\nدواء metformin مشهور بالإسهال مش الإمساك.",
+        "C": "Levothyroxine excess causes diarrhea (hypothyroidism itself—underdose—causes constipation).\nزيادة levothyroxine بتعمل إسهال (لكن نقص هرمون الغدة هو اللي بيعمل إمساك).",
+        "D": "Amlodipine (a DHP CCB) causes peripheral edema and flushing; non-DHP CCBs (verapamil, diltiazem) are the classic constipation offenders.\nدواء amlodipine مشهور بتورم الكاحل، مش الإمساك زي diltiazem وverapamil.",
+        "E": "Esomeprazole is more commonly associated with diarrhea (including C. difficile risk) than constipation.\nدواء esomeprazole مرتبط أكتر بالإسهال مش الإمساك."
       },
-      "trap_ar": "افتكار إن كل الـ CCBs زي بعض في الإمساك.",
+      "trap_ar": "متخلطش بين amlodipine (تورم رجلين) وdiltiazem (إمساك زي verapamil)!",
       "source": "CCB monographs · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Non-dihydropyridine calcium channel blockers—most strongly verapamil, and also DILTIAZEM—slow colonic smooth muscle motility and commonly cause CONSTIPATION. (1) By contrast, metformin and excess levothyroxine cause diarrhea, amlodipine (DHP CCB) causes ankle edema/flushing far more than constipation, and esomeprazole is not a classic constipation cause.",
+      "rule_en": "Drug-Induced Constipation vs Diarrhea Classic Contrast: (1) Constipation: opioids, anticholinergics, verapamil > diltiazem, iron, aluminum/calcium antacids. (2) Diarrhea: metformin, magnesium antacids, excess levothyroxine, colchicine, PPIs/antibiotics.",
+      "rule_ar": "أدوية الإمساك مقابل الإسهال: (1) إمساك: أفيونات، مضادات كولين، verapamil ثم diltiazem، حديد، مضادات حموضة ألمنيوم أو كالسيوم. (2) إسهال: metformin، مغنيسيوم، زيادة levothyroxine، كولشيسين.",
+      "trap_en": "Students often confuse amlodipine (DHP—mainly edema) with diltiazem (non-DHP—smooth muscle GI constipation like verapamil)."
     },
     {
       "id": "RQ-GI-102",
@@ -821,17 +937,21 @@
         "E": "Increased GI bleeding risk (SSRI + NSAID), and NSAID can raise BP"
       },
       "ans": "E",
-      "why_ar": "SSRIs بتقلل serotonin في الصفائح → مع NSAID خطر نزيف معدي يزيد كتير. كمان NSAIDs بترفع الضغط. الحل acetaminophen أو PPI لو لازم NSAID.",
+      "why_ar": "الجمع بين دواء اكتئاب SSRI (زي sertraline) ومسكن NSAID بانتظام (زي naproxen) بيعمل تفاعل خطير ومضاعف لخطر نزيف المعدة: الـ SSRIs بتقلل السيروتونين في الصفائح الدموية فبتضعف التجلط، والـ NSAIDs بتدمر بطانة المعدة! (1) وفوق كده الـ NSAIDs بترفع ضغط الدم وبتضعف أدوية الضغط. (2) الحل نستبدل naproxen بـ acetaminophen أو نضيف PPI لحماية المعدة لو مفيش بديل مع متابعة الضغط.",
       "wrong": {
-        "A": "غلط: sertraline مع naproxen مالهمش علاقة بهبوط السكر.",
-        "B": "غلط: naproxen مش serotonergic فمفيش serotonin syndrome.",
-        "C": "غلط: مش هي المشكلة الأساسية للتوليفة دي.",
-        "D": "غلط: التفاعل معروف وخطير وبيحتاج تدخل."
+        "A": "Neither sertraline nor naproxen typically causes clinically significant hypoglycemia.\nلا sertraline ولا naproxen بيسببوا هبوط سكر.",
+        "B": "Naproxen has no serotonergic activity and does not trigger serotonin syndrome with sertraline.\nدواء naproxen مش بيعمل متلازمة سيروتونين.",
+        "C": "Naproxen is not a classic QT-prolonging drug, and GI bleeding/BP elevation are the main immediate problems.\nالخطر الأساسي هنا هو نزيف المعدة ورفع الضغط مش QT.",
+        "D": "SSRI plus regular NSAID in a hypertensive patient is a major drug therapy problem.\nده تفاعل دوائي خطير ومش آمن أبدًا."
       },
-      "trap_ar": "الإجابتين \"GI bleed\" و\"BP\" صح؛ الأقوى هي النزيف.",
+      "trap_ar": "متختارش متلازمة السيروتونين لأن naproxen ملوش علاقة بالسيروتونين. افتكر دايمًا: SSRI مع NSAID يساوي نزيف معدة!",
       "source": "CPS sertraline; Hypertension Canada · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Combining an SSRI (sertraline) with a regular NSAID (naproxen) produces a classic synergistic GI BLEEDING interaction: SSRIs deplete platelet serotonin (impairing platelet aggregation), while NSAIDs inhibit COX-1 gastroprotective prostaglandins! (1) In addition, regular NSAIDs raise blood pressure and blunt antihypertensive therapy. (2) Consider switching naproxen to acetaminophen or adding PPI gastroprotection (plus monitoring BP) if an NSAID is truly necessary.",
+      "rule_en": "SSRI plus NSAID High-Yield Interaction: (1) Major synergistic upper GI bleeding risk (impaired platelet serotonin plus gastric COX-1 inhibition). (2) NSAIDs also raise BP and worsen renal/HF risk (Triple Whammy with ACEi/ARB plus diuretic).",
+      "rule_ar": "تفاعل SSRI مع NSAID المهم جدًا: (1) زيادة كبيرة في خطر نزيف المعدة العلوي. (2) وكمان الـ NSAIDs بترفع الضغط وتضر الكلى.",
+      "trap_en": "Option B (serotonin syndrome) is wrong because naproxen is NOT serotonergic. Always flag SSRI plus NSAID as a high-yield GI bleed interaction!"
     },
     {
       "id": "RQ-GI-107",
@@ -845,17 +965,21 @@
         "E": "Eat a small snack just before sleep"
       },
       "ans": "B",
-      "why_ar": "Lifestyle الأهم للـ GERD: فقد الوزن (أقوى دليل)، تجنب الأكل قبل النوم بـ 2–3 ساعات، رفع راس السرير، وتجنب المهيجات لو بتعمل أعراض.",
+      "why_ar": "من بين كل تعديلات نمط الحياة للـ GERD، إنقاص الوزن هو الأقوى دليلًا علميًا في تقليل أعراض الارتجاع عند أصحاب الوزن الزائد، مع تجنب الأكل قبل النوم بـ 2 إلى 3 ساعات.",
       "wrong": {
-        "A": "المية الكتير قبل النوم بتملى المعدة ومش علاج.",
-        "C": "النوم بعد الأكل مباشرة بيزود الارتجاع.",
-        "D": "السكر مش السبب الأساسي في الـ GERD.",
-        "E": "الأكل قبل النوم بيزود الارتجاع وهو نايم."
+        "A": "Drinking a large glass of water right before lying down increases gastric volume and can promote reflux.\nشرب كوب مية كبير قبل النوم مباشرة بيملا المعدة وممكن يزود الارتجاع.",
+        "C": "Lying flat immediately after meals worsens acid reflux markedly.\nالنوم أو الاستلقاء بعد الأكل فورًا بيسوء الارتجاع جدًا.",
+        "D": "Cutting sugar alone is far less effective than weight loss and meal timing before bedtime.\nتقليل السكر لوحده مش بقوة إنقاص الوزن وتنظيم مواعيد الأكل.",
+        "E": "Even a small bedtime snack stimulates gastric acid secretion and reflux overnight.\nحتى سناك صغير قبل النوم بيحفز إفراز الحمض والارتجاع."
       },
-      "trap_ar": "اختيار نصيحة غذائية عامة بدل فقد الوزن.",
+      "trap_ar": "النصائح العامة زي تقليل السكر فقط مش كافية؛ الأقوى علميًا هو فقد الوزن ومنع الأكل قبل النوم بـ 2 إلى 3 ساعات.",
       "source": "CAG GERD / CTMA · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among lifestyle interventions for GERD, WEIGHT LOSS carries the strongest clinical evidence for reducing acid reflux symptoms in overweight/obese patients—paired with avoiding meals within 2 to 3 hours before bedtime (and head-of-bed elevation if nocturnal symptoms occur).",
+      "rule_en": "Evidence-Based GERD Lifestyle Trio: (1) Weight loss (strongest overall evidence). (2) Avoid eating 2 to 3 hours before bedtime. (3) Elevate head of bed 15 to 20 cm (blocks/wedge) for nocturnal reflux.",
+      "rule_ar": "ثلاثي نمط الحياة الأقوى علميًا للـ GERD: (1) إنقاص الوزن (أقوى دليل). (2) تجنب الأكل قبل النوم بـ 2 إلى 3 ساعات. (3) رفع رأس السرير 15 إلى 20 سم للارتجاع الليلي.",
+      "trap_en": "Generic diet advice (\"cut sugar only\") or eating a bedtime snack misses the two strongest proven lifestyle steps: weight loss and fasting 2 to 3 hours before sleep."
     },
     {
       "id": "RQ-GI-109",
@@ -869,17 +993,21 @@
         "E": "After 1 week"
       },
       "ans": "C",
-      "why_ar": "الـ PPI بيحتاج 4–8 أسابيع لتقييم الاستجابة الكاملة (الأعراض غالبًا بتتحسن في أول أسبوعين). لو مفيش استجابة: تأكد من الالتزام والتوقيت (قبل الأكل بـ 30–60 دقيقة)، وبعدين ممكن تضاعف الجرعة.",
+      "why_ar": "رغم إن تحسن الحرقان ممكن يبدأ خلال أيام لأسبوعين، التقييم الرسمي الكامل لاستجابة الـ PPI والتئام الغشاء بيكون بعد حوالي 4 إلى 8 أسابيع. (1) لو مفيش تحسن، اتأكد الأول من الالتزام والتوقيت الصح (قبل الفطار بـ 30 إلى 60 دقيقة) قبل ما ترفع الجرعة أو تحوّل.",
       "wrong": {
-        "A": "6 شهور متأخر جدًا، والمريض ممكن يفضل بأعراض.",
-        "B": "3 أيام قصيرة جدًا للحكم على الـ PPI.",
-        "D": "المتابعة مهمة عشان تقييم الاستجابة ونزول الجرعة لاحقًا.",
-        "E": "أسبوع مش كفاية لتقييم الاستجابة الكاملة."
+        "A": "Six months delays assessment and appropriate step-down or evaluation far too long.\nست شهور فترة متأخرة جدًا للمراجعة.",
+        "B": "Three days is too early because PPIs take several days to reach peak acid suppression and weeks for healing.\nثلاث أيام بدري جدًا للحكم على نجاح أو فشل الـ PPI.",
+        "D": "Formal reassessment at 4 to 8 weeks is essential to guide step-down or workup.\nلازم متابعة بعد 4 إلى 8 أسابيع.",
+        "E": "One week is too early for full GERD response evaluation (though early improvement may start).\nأسبوع واحد بدري جدًا للتقييم الكامل لاستجابة الـ GERD (رغم إن التحسن المبدئي ممكن يبدأ)."
       },
-      "trap_ar": "الحكم بفشل الـ PPI بعد أيام.",
+      "trap_ar": "متحكمش بفشل الـ PPI بعد 3 أيام (بدري جدًا) ومتسيبهوش 6 شهور من غير مراجعة!",
       "source": "CAG / CTMA · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "While initial heartburn relief from a PPI often begins within days to 2 weeks, full response and mucosal healing should be reassessed after about 4 to 8 WEEKS. (1) If symptoms persist, first verify adherence and proper timing (30 to 60 minutes before breakfast) before stepping up to BID dosing or referring.",
+      "rule_en": "PPI Reassessment Timeline: (1) Full clinical reassessment: 4 to 8 weeks. (2) Always check pre-meal timing (30 to 60 min before breakfast) and adherence before declaring PPI failure.",
+      "rule_ar": "ميعاد تقييم استجابة الـ PPI: (1) التقييم الكامل بعد 4 إلى 8 أسابيع. (2) راجع التوقيت قبل الأكل والالتزام قبل ما تحكم بفشل الدواء.",
+      "trap_en": "Do not declare PPI failure after 3 days (too early—maximal pump inhibition takes several days) or ignore reassessment for 6 months!"
     },
     {
       "id": "RQ-GI-119",
@@ -893,17 +1021,21 @@
         "E": "Rifampin"
       },
       "ans": "C",
-      "why_ar": "حكة الـ cholestasis: cholestyramine أولًا (يربط الأملاح الصفراوية، افصل عن باقي الأدوية)، بعدين rifampin، naltrexone، sertraline. الأسيتامينوفين مالوش دور في الحكة.",
+      "why_ar": "سؤال نفي (NOT) عن أدوية علاج حكة الكبد الصفراوية (cholestatic pruritus): (1) الخط الأول: cholestyramine (بيربط الأملاح الصفراوية في الأمعاء ولازم يتفصل عن باقي الأدوية). (2) البدائل التانية: rifampin، naltrexone، وsertraline. (3) الباراسيتامول (acetaminophen) مسكن وخافض حرارة ومالوش أي دور في علاج الحكة!",
       "wrong": {
-        "A": "مش ده: الكوليستيرامين هو الخيار الأول لحكة الـ cholestasis.",
-        "B": "مش ده: السيرترالين خيار رابع معروف لحكة الـ cholestasis.",
-        "D": "مش ده: النالتريكسون opioid antagonist بيستخدم للحكة الكولستاتيك.",
-        "E": "مش ده: الريفامبين خيار تاني معروف للحكة دي."
+        "A": "Cholestyramine IS first-line for cholestatic pruritus (wrong for a NOT question).\nدواء cholestyramine خط أول لحكة الكبد (فمش إجابة سؤال NOT).",
+        "B": "Sertraline IS an accepted guideline option for refractory cholestatic pruritus (wrong for a NOT question).\nدواء sertraline خيار معتمد لحكة الكبد المستعصية (فمش إجابة سؤال NOT).",
+        "D": "Naltrexone IS an established option for cholestatic pruritus (wrong for a NOT question).\nدواء naltrexone خيار معروف لحكة الكبد (فمش إجابة سؤال NOT).",
+        "E": "Rifampin IS a second-line guideline option for cholestatic pruritus (wrong for a NOT question).\nدواء rifampin خط تاني لحكة الكبد (فمش إجابة سؤال NOT)."
       },
-      "trap_ar": "نسيان ترتيب خيارات علاج حكة الكبد.",
+      "trap_ar": "أدوية sertraline وrifampin وnaltrexone بتستغربها لو بتفكر في استخدامها الأصلي بس—احفظ سلم علاج حكة الكبد الصفراوية الأربعة!",
       "source": "AASLD/EASL cholestatic pruritus · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "This NOT question tests the stepwise guideline pharmacotherapy for cholestatic pruritus (e.g., primary biliary cholangitis / liver disease): (1) First-line: bile acid sequestrant cholestyramine (binds bile salts in GI lumen; separate from ALL other medications by 1 to 4 hours). (2) Second-line/alternatives: rifampin, naltrexone (opioid antagonist), and sertraline (SSRI). (3) Acetaminophen is an analgesic/antipyretic with NO role in treating cholestatic pruritus.",
+      "rule_en": "Cholestatic Pruritus Stepwise Ladder: (1) Cholestyramine (1st-line; separate meds). (2) Rifampin (watch hepatotoxicity/CYP induction). (3) Naltrexone (opioid antagonist). (4) Sertraline (4th-line).",
+      "rule_ar": "سلم علاج حكة الكبد الصفراوية: (1) cholestyramine (خط أول مع فصل الأدوية). (2) rifampin. (3) naltrexone. (4) sertraline.",
+      "trap_en": "Sertraline, rifampin, and naltrexone look surprising if you only think of their primary indications (depression, TB, addiction)—memorize the 4-step cholestatic itch ladder!"
     },
     {
       "id": "RQ-GI-122",
@@ -4688,5 +4820,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 85
+  "goldEnrichedCount": 129
 }
