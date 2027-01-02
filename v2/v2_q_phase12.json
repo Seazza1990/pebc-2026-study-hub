@@ -14620,17 +14620,22 @@
         "E": "Patient Self-Care"
       },
       "ans": "C",
-      "why_ar": "Martindale بيغطي أدوية من دول كتير. e-CPS للمنتجات الكندية بس. RxFiles مقارنات علاجية.",
+      "why_ar": "(1) للتعرف على قرص غريب أو أجنبي مع زائر أمريكي، أفضل مرجع هو Martindale لأنه بيغطي الأدوية الدولية من كل أنحاء العالم. (2) أما e-CPS فمخصص للمنتجات المسوقة في كندا فقط.",
       "wrong": {
-        "A": "غلط: RxFiles جداول مقارنة علاجية مش تعريف أقراص.",
-        "B": "غلط: TC مرجع علاجي مش تعريف منتجات.",
-        "D": "غلط: e-CPS للمنتجات الكندية فقط.",
-        "E": "غلط: Patient Self-Care مرجع للعلاج الذاتي مش تعريف أقراص."
+        "A": "RxFiles offers Canadian class-comparison tables, not foreign tablet ID.\nRxFiles للمقارنات العلاجية الكندية مش تعريف الأقراص.",
+        "B": "Therapeutic Choices guides disease management rather than tablet identification.\nTC مرجع علاجي مش تعريف منتجات.",
+        "D": "e-CPS covers Canadian-marketed drugs only.\ne-CPS للكندي فقط.",
+        "E": "Patient Self-Care covers OTC minor ailments.\nمرجع للعناية الذاتية والـ OTC."
       },
-      "trap_ar": "اختيار e-CPS.",
+      "trap_ar": "أول ما تشوف دواء من بره كندا = Martindale فوراً!",
       "source": "Drug information resources · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Identifying an unknown half-tablet carried by a US visitor (potentially non-Canadian) calls for Martindale: The Complete Drug Reference, which indexes international pharmaceuticals across countries. (2) e-CPS lists Canadian-marketed drugs only.",
+      "rule_en": "Unknown foreign/international tablet identification = Martindale (not Canadian-only e-CPS).",
+      "rule_ar": "التعرف على دواء أجنبي أو غير كندي = مرجع Martindale مش e-CPS.",
+      "trap_en": "Match international drugs strictly to Martindale.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-082",
@@ -14644,17 +14649,22 @@
         "E": "Nausea"
       },
       "ans": "E",
-      "why_ar": "varenicline: الغثيان (حوالي 30%) هو الأشهر → ياخده بعد الأكل مع كوباية مية، وبنبدأ titration. كمان أحلام غريبة وأرق. EAGLES ما أثبتتش زيادة كبيرة في الأعراض النفسية.",
+      "why_ar": "(1) الغثيان (nausea) هو أشهر عرض جانبي لعقار varenicline (Champix) — بيحصل في حوالي 30 بالمئة من المرضى. عشان كده بنبدأ بـ titration تدريجي وبننصح المريض ياخده بعد الأكل مع كوباية مية كاملة. (2) كمان بيعمل أحلام غريبة وأرق؛ وتجربة EAGLES الضخمة أثبتت إنه مش بيزود الأعراض النفسية الخطيرة بشكل دال إحصائياً مقارنة بالبلاسيبو أو لصقة النيكوتين.",
       "wrong": {
-        "A": "غلط: تقلصات العضلات مش من أعراضه الشائعة.",
-        "B": "غلط: قرحة المعدة مش من أعراضه.",
-        "C": "غلط: التشنجات مرتبطة بـ bupropion مش varenicline.",
-        "D": "غلط: ارتفاع الضغط مش من أعراضه المعروفة الشائعة."
+        "A": "Muscle cramps are not a prominent common varenicline side effect.\nتقلصات العضلات مش من أعراضه الشائعة.",
+        "B": "Peptic ulcer is not characteristic of varenicline.\nقرحة المعدة مش من أعراضه.",
+        "C": "Seizure risk is classically linked to bupropion, NOT varenicline.\nالتشنجات مرتبطة بـ bupropion مش varenicline.",
+        "D": "Hypertension is not the hallmark common effect of varenicline.\nارتفاع الضغط مش من أعراضه الشائعة."
       },
-      "trap_ar": "الخلط مع bupropion (تشنجات).",
+      "trap_ar": "متخلطش بين varenicline (غثيان وأحلام غريبة) وbupropion (خطر تشنجات)!",
       "source": "Champix product monograph; CAN-ADAPTT · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Nausea is the single MOST common adverse effect of varenicline (Champix), affecting roughly 30% of patients—counsel patients to titrate up gradually and take each dose AFTER food with a full glass of water. (2) Vivid dreams and insomnia also occur; notably, the landmark EAGLES trial found NO significant increase in serious neuropsychiatric events compared with placebo or nicotine patch.",
+      "rule_en": "Varenicline most common side effect = nausea (~30%): titrate slowly and take after meals with a full glass of water.",
+      "rule_ar": "أشهر عرض جانبي لـ varenicline = الغثيان (حوالي 30%): ابدأ تدريجياً وخده بعد الأكل مع كوب ماء كامل.",
+      "trap_en": "Do not confuse varenicline (nausea, vivid dreams) with bupropion (lowered seizure threshold)!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-090",
@@ -14668,17 +14678,22 @@
         "E": "Therapeutic Choices"
       },
       "ans": "C",
-      "why_ar": "شروط التخزين والثبات لدوا جديد موجودة في product monograph (الشركة المصنعة)، وممكن نتصل بالشركة. المراجع التانية ممكن ماتكونش اتحدثت لسه.",
+      "why_ar": "(1) لمعرفة شروط التخزين والثبات لدواء نزل السوق حديثاً، أدق وأسرع مصدر هو المونوجراف الكندي الرسمي (product monograph) أو التواصل المباشر مع الشركة المصنعة. (2) المراجع العامة والكتب ممكن متكونش اتحدثت لسه.",
       "wrong": {
-        "A": "غلط: Merck Manual مرجع أمراض مش مواصفات منتجات.",
-        "B": "غلط: قواعد بيانات الأعشاب مالهاش علاقة بدوا جديد مسجل.",
-        "D": "غلط: Martindale مرجع دولي عام وممكن مايكونش فيه الدوا الجديد أو تخزينه.",
-        "E": "غلط: Therapeutic Choices مرجع علاجي مش بيذكر تخزين المنتجات."
+        "A": "Merck Manual covers diseases, not specific commercial product storage.\nمرجع أمراض مش مواصفات تخزين.",
+        "B": "Herbal databases do not cover newly approved pharmaceuticals.\nملوش علاقة بدواء جديد مسجل.",
+        "D": "Martindale may lag behind brand-new local product storage updates.\nممكن ميكونش فيه الدواء الجديد.",
+        "E": "Therapeutic Choices guides clinical treatment, not product storage conditions.\nمرجع علاجي مش شروط تخزين."
       },
-      "trap_ar": "اختيار مرجع كبير مشهور؛ الدوا الجديد = المصدر الأول هو الشركة.",
+      "trap_ar": "كلمة \"دواء جديد\" مع تفاصيل تخزين أو مكونات = المونوجراف أو الشركة المصنعة!",
       "source": "Health Canada product monograph · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For storage conditions and stability specifics of a NEWLY marketed drug, consult the official Canadian product monograph (or contact the manufacturer directly). (2) General medical textbooks and international compendia may not yet be updated for brand-new Canadian launches.",
+      "rule_en": "Storage, stability, and packaging details for a newly marketed drug = official Canadian product monograph / manufacturer.",
+      "rule_ar": "شروط التخزين والثبات لدواء جديد = product monograph الكندي أو الشركة المصنعة مباشرة.",
+      "trap_en": "When a question highlights \"newly marketed\" plus product-specific specs (storage/excipients/latex), go straight to the product monograph/manufacturer.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-091",
@@ -14692,17 +14707,22 @@
         "E": "It converts American units to Canadian units"
       },
       "ans": "B",
-      "why_ar": "الـ CPS (دلوقتي جوه RxTx) فيه monographs المنتجات الكندية والاستخدامات المعتمدة من Health Canada. الـ off-label بندوره في Micromedex/Lexicomp/الأدبيات.",
+      "why_ar": "(1) مرجع CPS (الموجود حالياً داخل منصة RxTx/CPS) بيضم المونوجراف الرسمي للأدوية الكندية والاستخدامات المعتمدة من Health Canada. (2) أما الاستخدامات غير المعتمدة (off-label) والأدوية التجريبية فمش هدف الـ CPS.",
       "wrong": {
-        "A": "غلط: الأدوية التجريبية مش في الـ CPS؛ بتتابع في الأبحاث والـ SAP.",
-        "C": "غلط: الـ CPS بيذكر الاستخدامات المعتمدة؛ الـ off-label مش جزء أساسي منه.",
-        "D": "غلط: الـ CPS كندي بس؛ الأدوية الأمريكية نشوفها في مراجع تانية.",
-        "E": "غلط: الـ CPS مش جدول تحويل وحدات."
+        "A": "Investigational drugs are not listed in CPS monographs.\nالأدوية التجريبية مش في CPS.",
+        "C": "CPS focuses on Health Canada-approved uses rather than comprehensive off-label listings.\nالـ CPS للاستخدام المعتمد مش off-label.",
+        "D": "CPS covers Canadian-marketed drugs, not unmarketed US products.\nالـ CPS للكندي فقط.",
+        "E": "CPS is a drug monograph compendium, not a US-Canadian unit converter.\nمش جدول تحويل وحدات."
       },
-      "trap_ar": "\"approved\" مقابل \"off-label\"؛ الـ CPS = monograph = approved.",
+      "trap_ar": "احفظها: CPS = استخدامات معتمدة؛ Micromedex/Lexicomp = off-label!",
       "source": "CPhA CPS/RxTx · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The Compendium of Pharmaceuticals and Specialties (CPS, now housed within RxTx/CPS) contains Canadian product monographs detailing Health Canada-APPROVED indications, dosing, warnings, and pharmacology. (2) Off-label indications and investigational drugs are NOT the core purpose of CPS.",
+      "rule_en": "CPS (RxTx) = Canadian product monographs containing Health Canada-APPROVED indications.",
+      "rule_ar": "مرجع CPS = مونوجراف المنتجات الكندية بالاستخدامات المعتمدة من Health Canada فقط.",
+      "trap_en": "Remember the crisp contrast: CPS = approved Canadian indications; Micromedex/Lexicomp/AHFS = off-label uses.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-093",
@@ -14716,17 +14736,22 @@
         "E": "A drug compendium monograph"
       },
       "ans": "D",
-      "why_ar": "المعلومة الجديدة جداً بتظهر الأول في primary literature (الأبحاث الأصلية). الـ tertiary (كتب، CPS) بتتأخر سنين.",
+      "why_ar": "(1) أي استخدام جديد جداً لسه منزلش في الكتب أو المونوجراف (زي أبحاث فيتامين د في السرطان) بيظهر أول حاجة في الأدبيات الأولية (primary literature: الأبحاث الأصلية المنشورة). (2) المراجع الثالثية (الكتب وCPS) بتتأخر سنين عن الأبحاث الحديثة.",
       "wrong": {
-        "A": "غلط: ورقة المريض مبسطة ومش مصدر لاستخدامات جديدة.",
-        "B": "غلط: الكتب tertiary وبتتأخر في تحديث المعلومات الجديدة.",
-        "C": "غلط: الـ CPS فيه الاستخدامات المعتمدة بس.",
-        "E": "غلط: الـ monograph بيتغير بعد موافقة Health Canada بس."
+        "A": "Patient leaflets contain simplified approved info only.\nورقة المريض مبسطة مش للأبحاث الجديدة.",
+        "B": "Textbooks are tertiary sources that lag years behind emerging research.\nالكتب متأخرة عن الحديث.",
+        "C": "CPS lists Health Canada-approved indications only.\nCPS للمعتمد فقط.",
+        "E": "Monographs update only after formal regulatory approval.\nالمونوجراف بيتحدث بعد موافقة Health Canada بس."
       },
-      "trap_ar": "review articles (secondary) أسرع من الكتب، لكن الأحدث دايماً primary.",
+      "trap_ar": "المراجعات والكتب وCPS أبطأ دايماً من الأبحاث الأصلية المنشورة حديثاً.",
       "source": "Drug information practice (primary/secondary/tertiary) · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Emerging investigational indications not yet inside textbooks or approved monographs (such as vitamin D in cancer) appear FIRST in PRIMARY literature (original peer-reviewed research articles). (2) Tertiary references (textbooks, CPS monographs) lag months to years behind novel findings.",
+      "rule_en": "Fastest source for emerging/novel unapproved indications = PRIMARY literature (original research articles).",
+      "rule_ar": "أسرع مصدر لاستخدام طبي جديد جداً = الأدبيات الأولية (primary literature: أبحاث أصلية).",
+      "trap_en": "Review articles lag behind original trials, and CPS updates only after formal Health Canada approval.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-094",
@@ -14740,17 +14765,22 @@
         "E": "Micromedex or Lexicomp interaction checker"
       },
       "ans": "E",
-      "why_ar": "التفاعلات: Micromedex، Lexicomp، Stockley. Remington للصيدلانيات والتحضير، DPD لتسجيل المنتج في كندا.",
+      "why_ar": "(1) أفضل مراجع لفحص التداخلات الدوائية (drug-drug interactions) هي Micromedex وLexicomp وStockley. (2) بينما Goodman & Gilman لعلم الأدوية الأساسي، وRemington للصيدلانيات والتركيب، وDPD لحالة التسويق فقط.",
       "wrong": {
-        "A": "غلط: Goodman & Gilman مرجع فارماكولوجي أساسي مش أداة تفاعلات.",
-        "B": "غلط: موقع الشركة محدود بمنتجها وممكن يكون منحاز.",
-        "C": "غلط: Remington مرجع صيدلانيات وتحضير مش تفاعلات.",
-        "D": "غلط: DPD بيقولك المنتج مسجل وتركيبته، مش التفاعلات بالتفصيل."
+        "A": "Goodman & Gilman is a basic pharmacology textbook, not a clinical interaction checker.\nمرجع فارماكولوجي مش أداة تداخلات.",
+        "B": "Manufacturer websites cover only their own product and carry bias.\nموقع الشركة محدود ومتحيز.",
+        "C": "Remington specializes in pharmaceutics and compounding.\nRemington للصيدلانيات والتركيب مش التداخلات.",
+        "D": "DPD provides DIN licensing status, not interaction management.\nDPD لتسجيل الدواء فقط."
       },
-      "trap_ar": "اختيار مرجع مشهور مش مخصص للتفاعلات.",
+      "trap_ar": "متتخدعش بأسماء الكتب المشهورة زي Goodman & Gilman أو Remington — مش مخصصة لفحص التداخلات!",
       "source": "Drug information references · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Dedicated clinical interaction checkers—Micromedex, Lexicomp (Lexi-Interact), and Stockley Drug Interactions—are the best references for evaluating drug-drug interactions accurately. (2) Goodman & Gilman covers basic pharmacology mechanisms; Remington covers pharmaceutics/compounding; DPD lists marketed DINs.",
+      "rule_en": "Drug-drug interactions = Micromedex, Lexicomp, or Stockley.",
+      "rule_ar": "التداخلات الدوائية = Micromedex أو Lexicomp أو Stockley.",
+      "trap_en": "Famous textbooks (Goodman & Gilman, Remington) are great for mechanisms/compounding, NOT rapid clinical interaction screening.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-095",
@@ -14764,17 +14794,22 @@
         "E": "The CPS patient information"
       },
       "ans": "A",
-      "why_ar": "الذوبان والخصائص الكيميائية: Merck Index أو Remington أو USP/Martindale. الكتب العلاجية مش بتذكر ده.",
+      "why_ar": "(1) الخصائص الفيزيائية والكيميائية للمواد زي الذوبان (solubility) ودرجة الانصهار والوزن الجزيئي مكانها الأفضل في Remington أو Merck Index (مع USP وMartindale). (2) الكتب العلاجية مش بتغطي الخصائص دي.",
       "wrong": {
-        "B": "غلط: Goodman & Gilman فارماكولوجي وميكانيزم مش ذوبان.",
-        "C": "غلط: Therapeutic Choices مرجع علاج أمراض مش خصائص مواد.",
-        "D": "غلط: Patient Self-Care للعلاج الذاتي والـ OTC.",
-        "E": "غلط: معلومات المريض مافيهاش خصائص كيميائية."
+        "B": "Goodman & Gilman covers pharmacology/mechanisms rather than solubility tables.\nGoodman & Gilman للفارماكولوجي مش الذوبان.",
+        "C": "Therapeutic Choices guides disease therapy rather than physicochemical data.\nTC مرجع علاجي مش خواص مواد.",
+        "D": "Patient Self-Care covers OTC minor ailments.\nمرجع OTC مش كيمياء.",
+        "E": "CPS patient sheets contain no physicochemical property tables.\nورقة المريض مفيهاش خواص كيميائية."
       },
-      "trap_ar": "Goodman & Gilman مرجع \"قوي\" بس مش للخصائص الفيزيائية.",
+      "trap_ar": "متخلطش بين Goodman & Gilman (آلية عمل) وبين Remington/Merck Index (ذوبان وخواص كيميائية)!",
       "source": "Drug information references · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Physical and chemical properties of drugs and excipients (such as solubility, pKa, melting point, and molecular weight) are best found in Remington (The Science and Practice of Pharmacy) or the Merck Index (plus USP/Martindale). (2) Clinical therapeutics texts omit physicochemical reference tables.",
+      "rule_en": "Physical/chemical properties (solubility, pKa, MW) = Remington or Merck Index.",
+      "rule_ar": "الخصائص الفيزيائية والكيميائية (الذوبان، الوزن الجزيئي) = Remington أو Merck Index.",
+      "trap_en": "Do not confuse Goodman & Gilman (pharmacology/mechanisms) with Remington/Merck Index (solubility/physicochemical specs).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-096",
@@ -14788,17 +14823,22 @@
         "E": "It used intention-to-treat analysis"
       },
       "ans": "C",
-      "why_ar": "التمويل من الشركة بدون شفافية = خطر bias. علامات الجودة: randomized, blinded, ITT, عينة كبيرة, peer-reviewed.",
+      "why_ar": "(1) تمويل الدراسة من الشركة المصنعة مع احتمال تضارب مصالح (funding bias) هو أكتر حاجة تقلل الموثوقية وتستدعي الحذر والمراجعة المستقلة. (2) أما العينة الكبيرة والنشر في مجلة محكمة (peer-reviewed) والعشوائية والتعمية وتحليل ITT فكلها نقاط قوة بترفع موثوقية الدراسة!",
       "wrong": {
-        "A": "غلط: العينة الكبيرة بتزود قوة الدراسة.",
-        "B": "غلط: النشر في مجلة محكمة بيزود الثقة مش بيقللها.",
-        "D": "غلط: العشوائية والتعمية بيقللوا الـ bias.",
-        "E": "غلط: الـ ITT تحليل محافظ وصحيح."
+        "A": "Large sample size improves precision and statistical power.\nالعينة الكبيرة بتقوي الدراسة.",
+        "B": "Peer-reviewed publication increases scrutiny and credibility.\nالمجلة المحكمة بتزود الثقة.",
+        "D": "Randomization and blinding strongly reduce bias.\nالعشوائية والتعمية بتقلل التحيز.",
+        "E": "ITT analysis preserves randomization and provides a conservative estimate.\nتحليل ITT ميزة منهجية قوية."
       },
-      "trap_ar": "التمويل مش بيبطل الدراسة تلقائياً، لكنه أهم مصدر للشك في الاختيارات.",
+      "trap_ar": "تمويل الشركة مش بيلغي الدراسة فوراً لكنه المصدر الوحيد للشك وسط الاختيارات الباقية!",
       "source": "Critical appraisal principles · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Undisclosed or commercial sponsorship by a pharmaceutical manufacturer introduces potential conflict of interest (funding bias), which reduces confidence in positive trial claims until independently verified. (2) Large sample size, peer review, randomization, blinding, and intention-to-treat (ITT) analysis all STRENGTHEN reliability.",
+      "rule_en": "Reliability red flag = manufacturer funding / conflict of interest; Quality markers = randomized, blinded, ITT, large sample, peer-reviewed.",
+      "rule_ar": "علامة الخطر: تمويل الشركة/تضارب المصالح؛ علامات القوة: عشوائية، تعمية، ITT، عينة كبيرة، مجلة محكّمة.",
+      "trap_en": "Industry funding does not automatically invalidate a trial, yet among these options it is the ONLY threat to reliability!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-098",
@@ -14812,17 +14852,22 @@
         "E": "Naloxone"
       },
       "ans": "A",
-      "why_ar": "NAC بيعوض glutathione ويمنع سمية الكبد. أفضل خلال 8 ساعات، ونستخدم الـ nomogram حسب مستوى الدوا بعد 4 ساعات. الكندي: SNAP regimen أو 21-ساعة.",
+      "why_ar": "(1) الترياق المحدد لتسمم الباراسيتامول (acetaminophen) هو N-acetylcysteine (NAC) لأنه بيعوّض الـ glutathione في الكبد وبيمنع سمية مادة NAPQI — والأفضل البدء به خلال 8 ساعات من البلع! (2) القرار بيعتمد على Rumack-Matthew nomogram باستخدام مستوى الدواء بعد 4 ساعات على الأقل (وفي كندا بيستخدم بروتوكول SNAP أو الـ 21 ساعة).",
       "wrong": {
-        "B": "غلط: flumazenil للـ benzodiazepines.",
-        "C": "غلط: الغسيل الكلوي للحالات الشديدة جداً بس مش علاج أساسي.",
-        "D": "غلط: chelation للمعادن الثقيلة مش acetaminophen.",
-        "E": "غلط: naloxone ترياق الأفيونات، مش acetaminophen."
+        "B": "Flumazenil reverses benzodiazepine overdose, not acetaminophen.\nflumazenil للبنزوديازيبين.",
+        "C": "Hemodialysis is reserved for extreme massive ingestions, never routine first-line.\nالغسيل للحالات القصوى فقط مش الخط الأول.",
+        "D": "Chelation treats heavy-metal poisoning, not acetaminophen.\nالـ chelation للمعادن الثقيلة.",
+        "E": "Naloxone reverses opioid overdose, not acetaminophen.\nnaloxone للأفيونات."
       },
-      "trap_ar": "الانتظار لحد ما تظهر أعراض؛ العلاج بيبدأ بدري حسب المستوى.",
+      "trap_ar": "احفظ الترياقات التلاتة: NAC للأسيتامينوفين؛ naloxone للأفيون؛ flumazenil للبنزوديازيبين!",
       "source": "Canadian poison centres; CPS acetylcysteine · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The specific antidote for acetaminophen (paracetamol) overdose is N-acetylcysteine (NAC), which replenishes hepatic glutathione stores to neutralize toxic NAPQI—ideally started within 8 hours of ingestion! (2) Dosing is guided by the Rumack-Matthew nomogram using a serum level drawn at least 4 hours post-ingestion (Canadian poison centres use modified 2-bag SNAP or standard 21-hour IV regimens).",
+      "rule_en": "Acetaminophen overdose antidote = NAC (best within 8 h; plot level at >=4 h on Rumack-Matthew nomogram).",
+      "rule_ar": "ترياق تسمم الأسيتامينوفين = NAC (الأفضل خلال 8 ساعات؛ يُقاس المستوى بعد 4 ساعات على الأقل على الـ nomogram).",
+      "trap_en": "Do not confuse antidotes: NAC (acetaminophen), naloxone (opioids), flumazenil (benzodiazepines).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-106",
@@ -14836,17 +14881,22 @@
         "E": "Randomized controlled trial"
       },
       "ans": "C",
-      "why_ar": "الـ cohort بيبدأ بالـ exposure ويتابع للأمام للـ outcome. Case-control بيبدأ بالـ outcome ويرجع للـ exposure.",
+      "why_ar": "(1) تحديد ناس أصحاء الآن وتقسيمهم حسب التعرض (مدخنين مقابل غير مدخنين) ومتابعتهم 10 سنين لقدام لرصد مين يجيله COPD ده تعريف دراسة prospective cohort! (2) بتقيس الحدوث الجديد (incidence) والخطر النسبي (RR).",
       "wrong": {
-        "A": "Case-control بيبدأ من المرضى وغير المرضى ويدوّر على exposure قديم.",
-        "B": "Cross-sectional لقطة في وقت واحد بلا متابعة.",
-        "D": "Crossover كل مريض ياخد العلاجين بالتبادل.",
-        "E": "RCT فيه توزيع عشوائي للتدخل، والتدخين مش بيتوزع عشوائي."
+        "A": "Case-control starts from existing COPD cases and looks backward.\nالـ case-control بتبدأ من المرضى وترجع لورا.",
+        "B": "Cross-sectional measures one time snapshot without 10-year follow-up.\nالمقطعية لقطة لحظية بلا متابعة.",
+        "D": "Crossover assigns every participant both interventions sequentially.\nكل مريض بياخد العلاجين بالتتابع.",
+        "E": "Smoking is not randomly assigned by investigators.\nمفيش توزيع عشوائي للتدخين."
       },
-      "trap_ar": "exposure → outcome للأمام = cohort.",
+      "trap_ar": "الباحث مش بيجبر الناس يدخنوا عشوائياً فمستحيل تكون RCT!",
       "source": "Study design · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Identifying exposure status NOW (smokers versus non-smokers, all currently COPD-free) and following them FORWARD for 10 years to record who develops COPD is a classic PROSPECTIVE COHORT study! (2) It measures true incidence and relative risk (RR).",
+      "rule_en": "Start disease-free, group by exposure, follow forward in time = Prospective Cohort study.",
+      "rule_ar": "البداية أصحاء وتقسيم حسب التعرض ومتابعة لقدام = Prospective Cohort study.",
+      "trap_en": "Because investigators do NOT randomly assign people to smoke, this cannot be an RCT.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-125",
@@ -14860,17 +14910,22 @@
         "E": "Therapeutic Choices"
       },
       "ans": "D",
-      "why_ar": "معلومات اللاتكس (في السدادات والعبوات) موجودة في الـ product monograph أو عند الشركة نفسها. لو مش مذكورة في المونوجراف ما تفترضش إنها مش موجودة؛ اسأل الشركة.",
+      "why_ar": "(1) التأكد هل فيال حقنة معينة أو سدادة العبوة فيها مادة لاتكس (latex) بيتم من المونوجراف الخاص بالمنتج أو بسؤال الشركة المصنعة مباشرة. (2) وممنوع تفترض إن المنتج خالي من اللاتكس لو مش مكتوب — لازم تتأكد من الشركة!",
       "wrong": {
-        "A": "الـ CTMA للأمراض البسيطة والعلاج الذاتي، مش تفاصيل مكونات العبوات.",
-        "B": "الكتب العامة مش بتغطي مكونات منتجات معينة.",
-        "C": "نشرات المريض مش مفصلة بما يكفي لمعلومة اللاتكس.",
-        "E": "الـ Therapeutic Choices مرجع علاجي، مش مكونات المنتج."
+        "A": "CTMA addresses minor ailments and OTC self-care.\nCTMA للأمراض البسيطة.",
+        "B": "General pharmacology textbooks omit commercial packaging latex content.\nالكتب العامة مفيهاش تفاصيل عبوات.",
+        "C": "Patient leaflets summarize basic use, not detailed packaging latex specs.\nنشرة المريض غير مفصلة لهذا الغرض.",
+        "E": "Therapeutic Choices guides treatment selection, not vial-stopper excipients.\nTC مرجع علاجي مش مكونات عبوات."
       },
-      "trap_ar": "CPS عام؛ اللاتكس = product monograph/الشركة.",
+      "trap_ar": "الكتب العلاجية العامة مش بتذكر تفاصيل سدادات المنتجات التجارية!",
       "source": "Drug information sources · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Confirming whether a specific commercial injectable vial stopper or packaging contains natural rubber latex requires checking the manufacturer product monograph OR contacting the manufacturer directly. (2) Never assume a product is latex-free simply because latex is unmentioned—verify directly with the manufacturer!",
+      "rule_en": "Product-specific packaging/latex/excipient content = product monograph or direct manufacturer medical-info inquiry.",
+      "rule_ar": "وجود لاتكس أو مواد مضافة خاصة بعبوة منتج معين = المونوجراف أو الشركة المصنعة مباشرة.",
+      "trap_en": "General therapeutics or pharmacology texts never track brand-specific rubber stopper latex changes.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-126",
@@ -14884,17 +14939,22 @@
         "E": "The trial proves the drug and placebo are identical"
       },
       "ans": "D",
-      "why_ar": "لو الـ 95% CI للفرق بيعدي على الصفر (أو للـ ratio بيعدي على 1)، النتيجة مش significant. ده مش معناه إن الاتنين زي بعض؛ ممكن الدراسة صغيرة (type II error).",
+      "why_ar": "(1) لأن فترة الثقة 95 بالمئة للفرق (من سالب 3% إلى موجب 7%) بتعدي على الصفر، فالنتيجة ملهاش دلالة إحصائية (not statistically significant)! (2) وده مش إثبات إن الدواء والبلاسيبو متطابقين؛ ممكن بس العينة صغيرة.",
       "wrong": {
-        "A": "مفيش دليل على إن الدوا أسوأ؛ الـ CI فيه قيم موجبة وسالبة.",
-        "B": "الطرف الأعلى الموجب لوحده مش كفاية؛ لازم الفترة كلها ما تعديش الصفر.",
-        "C": "الفرق مش significant لأن الـ CI فيه الصفر.",
-        "E": "عدم وجود فرق significant مش إثبات إنهم متساويين."
+        "A": "Because the CI spans positive and negative values, worse efficacy is not established.\nمفيش دليل إن الدواء أسوأ.",
+        "B": "A positive upper limit alone does not establish significance when zero is included.\nلازم الفترة كلها متعديش الصفر.",
+        "C": "Crossing zero means no statistically significant superiority.\nالنتيجة مش دالة إحصائياً.",
+        "E": "Non-significance does not prove true equivalence or identity.\nمش إثبات إنهم متساويين."
       },
-      "trap_ar": "difference يعدي 0، ratio يعدي 1 = not significant.",
+      "trap_ar": "كون الحد الأعلى موجب (+7%) مش كفاية؛ لازم الفترة كلها تكون فوق أو تحت الصفر!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Because the 95% confidence interval for the OUTCOME DIFFERENCE (-3% to +7%) spans both negative and positive values and INCLUDES ZERO (0%), the result is NOT statistically significant! (2) Remember: \"not statistically significant\" does NOT prove drug and placebo are identical (it could reflect an underpowered sample).",
+      "rule_en": "95% CI null rule: Difference crosses 0 = not significant; Ratio (RR/OR/HR) crosses 1 = not significant.",
+      "rule_ar": "قاعدة الـ 95% CI: فرق يشمل الصفر = غير دال؛ نسبة تشمل 1 = غير دالة.",
+      "trap_en": "A positive upper limit (+7%) alone never makes a CI significant—the ENTIRE interval must lie on one side of zero.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-128",
@@ -14908,17 +14968,22 @@
         "E": "Both were equally effective"
       },
       "ans": "A",
-      "why_ar": "الـ NNT الأصغر = الفايدة أكبر. نمط الحياة: NNT 7 (عالج 7 تمنع حالة)، الـ metformin: NNT 14. كمان الـ RRR أعلى (58% مقابل 31%).",
+      "why_ar": "(1) في دراسة DPP الشهيرة، تغيير نمط الحياة المكثف قلّل خطر السكر بنسبة 58% (NNT = 7 خلال 3 سنين) مقابل الميتفورمين 31% (NNT = 14). (2) الـ NNT الأصغر (7 مقابل 14) معناه فعالية أقوى لأنك محتاج تعالج عدد مرضى أقل عشان تمنع حالة سكر!",
       "wrong": {
-        "B": "الاتنين ليهم فايدة واضحة مقارنة بالـ placebo.",
-        "C": "العكس: الـ metformin محتاج عدد أكبر يتعالج (14).",
-        "D": "الـ metformin الـ NNT بتاعه أكبر (14)، يعني فايدته أقل.",
-        "E": "الأرقام مختلفة تماماً (7 مقابل 14)، فمش متساويين."
+        "B": "Both lifestyle and metformin showed meaningful benefit over placebo.\nالاتنين ليهم فايدة واضحة.",
+        "C": "Metformin required treating MORE patients (14 vs 7), not fewer.\nالعكس؛ ميتفورمين محتاج عدد أكبر (14).",
+        "D": "Metformin showed lower RRR (31% vs 58%) and larger NNT (14 vs 7).\nفعالية ميتفورمين أقل.",
+        "E": "Effectiveness differed substantially (NNT 7 vs 14).\nمش متساويين خالص."
       },
-      "trap_ar": "NNT الأكبر ≠ أحسن؛ الأصغر = أقوى.",
+      "trap_ar": "اوعى تفتكر الرقم الأكبر في NNT أحسن؛ الأصغر دايماً أقوى!",
       "source": "DPP trial · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In the landmark Diabetes Prevention Program (DPP), intensive lifestyle intervention achieved a 58% relative risk reduction (NNT = 7 over 3 years) versus metformin 31% (NNT = 14 over 3 years). (2) A SMALLER NNT (7 versus 14) means fewer patients need treatment to prevent one diabetes case—proving lifestyle change was MORE effective!",
+      "rule_en": "Smaller NNT equals STRONGER treatment benefit (NNT 7 beats NNT 14); smaller NNH equals MORE frequent harm.",
+      "rule_ar": "الـ NNT الأصغر = فائدة أقوى (7 أقوى من 14)؛ الـ NNH الأصغر = ضرر أكثر شيوعاً.",
+      "trap_en": "Never assume a bigger NNT number is better—bigger NNT means weaker absolute benefit!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-130",
@@ -14932,17 +14997,22 @@
         "E": "Remington: The Science and Practice of Pharmacy"
       },
       "ans": "E",
-      "why_ar": "الـ Remington مرجع الصيدلة الصيدلانية والتركيب (buffers، isotonicity، sterility). مراجع تانية للتركيب: Trissel (ثبات) وأدلة الـ compounding.",
+      "why_ar": "(1) تحضير قطرات عين منظّمة (buffers) وحساب الـ isotonicity والـ pH والتعقيم ده صميم الصيدلانيات والتركيب، فأفضل مرجع ليه هو Remington. (2) المراجع العلاجية زي Therapeutic Choices وCTMA مفيهاش تفاصيل التركيب دي.",
       "wrong": {
-        "A": "الـ Therapeutic Choices مرجع علاجي، مش صيدلة صيدلانية.",
-        "B": "دليل التطعيم مالوش علاقة بالتركيب.",
-        "C": "الـ CTMA للعلاج الذاتي، مش للتحضير الصيدلاني.",
-        "D": "الـ Merck Manual مرجع طبي للأمراض، مش للتركيب."
+        "A": "Therapeutic Choices guides clinical disease management.\nمرجع علاجي مش تركيب.",
+        "B": "Canadian Immunization Guide covers vaccines only.\nدليل التطعيم ملوش علاقة بالتركيب.",
+        "C": "CTMA addresses OTC minor ailments.\nمرجع علاج ذاتي.",
+        "D": "Merck Manual covers general medicine rather than pharmaceutics.\nمرجع طبي للأمراض مش تركيب."
       },
-      "trap_ar": "تركيب/buffer = Remington.",
+      "trap_ar": "أول ما تشوف كلمات buffer أو compounding أو solubility = Remington!",
       "source": "Drug information sources · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Formulating buffered ophthalmic drops (buffers, pH, tonicity/isotonicity, preservatives, compounding methods) is classic pharmaceutics—best referenced in Remington: The Science and Practice of Pharmacy. (2) Clinical guides (Therapeutic Choices, CTMA, Immunization Guide, Merck Manual) omit compounding buffer formulations.",
+      "rule_en": "Extemporaneous compounding, buffers, isotonicity, and formulation science = Remington.",
+      "rule_ar": "التركيب الصيدلاني والـ buffers والـ isotonicity = مرجع Remington.",
+      "trap_en": "Keywords \"buffer / compounding / solubility\" always point directly to Remington.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-131",
@@ -14956,17 +15026,22 @@
         "E": "Compendium of Self-Care Products"
       },
       "ans": "C",
-      "why_ar": "الـ Martindale بيغطي أدوية العالم وأسماءها التجارية في دول مختلفة، فهو الأنسب لتحديد دوا أجنبي ومكوّنه. بعدها تشوف البديل المتاح في كندا (الـ sulpiride مش مسوّق في كندا).",
+      "why_ar": "(1) دواء sulpiride غير مسوّق في كندا (مشهور في أوروبا وآسيا والوطن العربي). أفضل مرجع لتحديده ومعرفة تركيبه وبديله العالمي هو Martindale. (2) أما CPS ففيه الأدوية المسوقة في كندا فقط.",
       "wrong": {
-        "A": "دليل التطعيم مالوش علاقة بأدوية الـ CNS الأجنبية.",
-        "B": "الـ CPS فيه بس الأدوية المسوقة في كندا، فممكن ما تلاقيش الدوا الأجنبي.",
-        "D": "المجلات مش مرجع سريع لتحديد دوا أجنبي.",
-        "E": "مرجع منتجات العلاج الذاتي مش للأدوية الأجنبية."
+        "A": "Canadian Immunization Guide covers vaccines only.\nدليل التطعيم مش للأدوية الأجنبية.",
+        "B": "CPS lists Canadian-marketed drugs only.\nCPS للمنتجات الكندية فقط.",
+        "D": "General pharmacy journals are slow and unsuited for rapid foreign-drug ID.\nالمجلات مش مرجع سريع لتحديد دواء أجنبي.",
+        "E": "Compendium of Self-Care Products covers Canadian OTC products.\nمرجع OTC كندي."
       },
-      "trap_ar": "دوا أجنبي = Martindale.",
+      "trap_ar": "الأدوية الأجنبية دايماً مرجعها Martindale مش CPS!",
       "source": "Drug information sources · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Sulpiride is an antipsychotic marketed outside Canada (Europe/Asia/Middle East). Martindale: The Complete Drug Reference is the best reference to identify foreign drugs, active ingredients, and classes across countries. (2) CPS contains Canadian-marketed drugs only.",
+      "rule_en": "Identify foreign/non-Canadian drug names (like sulpiride) using Martindale: The Complete Drug Reference.",
+      "rule_ar": "لتحديد دواء أجنبي غير مسوق بكندا (زي sulpiride) = مرجع Martindale.",
+      "trap_en": "Do not pick CPS for drugs brought from abroad—start with Martindale.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-132",
@@ -14980,17 +15055,22 @@
         "E": "A Canadian drug price list"
       },
       "ans": "B",
-      "why_ar": "الـ Cochrane بيعمل systematic reviews وmeta-analyses عالية الجودة؛ قمة هرم الأدلة.",
+      "why_ar": "(1) مكتبة Cochrane Library هي قاعدة البيانات العالمية الأولى للمراجعات المنهجية (systematic reviews) والتحليلات التلوية عالية الجودة في الطب المبني على الدليل. (2) هي مش قاعدة أعشاب ولا فاحص تداخلات ولا قائمة أسعار.",
       "wrong": {
-        "A": "قواعد المنتجات الطبيعية حاجة تانية (زي Natural Medicines).",
-        "C": "مش مجلة صيدلة كندية؛ ده مصدر دولي للمراجعات المنهجية.",
-        "D": "الـ Cochrane مش أداة لفحص التداخلات الدوائية.",
-        "E": "الـ Cochrane مالوش أي علاقة بقوائم أسعار الأدوية."
+        "A": "Natural products are tracked in Natural Medicines / LNHPD.\nالأعشاب في Natural Medicines أو LNHPD.",
+        "C": "Cochrane is an international review database, not a Canadian pharmacy journal.\nمصدر دولي مش مجلة كندية.",
+        "D": "Interaction checking uses Lexicomp/Micromedex/Stockley.\nمش أداة تداخلات دوائية.",
+        "E": "Cochrane does not publish Canadian drug price lists.\nملهاش علاقة بأسعار الأدوية."
       },
-      "trap_ar": "Cochrane = systematic reviews.",
+      "trap_ar": "اربط Cochrane فوراً بالـ systematic reviews!",
       "source": "Evidence-based medicine · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The Cochrane Library is an international evidence-based database publishing rigorous systematic reviews and meta-analyses of healthcare interventions—sitting at the pinnacle of the EBM pyramid. (2) It is not a natural-products list, interaction checker, or drug-price registry.",
+      "rule_en": "Cochrane Library = database of high-quality systematic reviews and meta-analyses.",
+      "rule_ar": "Cochrane Library = قاعدة بيانات المراجعات المنهجية (systematic reviews).",
+      "trap_en": "Recognize Cochrane instantly as systematic reviews.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-134",
@@ -15004,17 +15084,22 @@
         "E": "A drug compendium such as CPS"
       },
       "ans": "A",
-      "why_ar": "الـ primary = الدراسات الأصلية (RCTs، cohort، case reports). الـ secondary = قواعد بيانات وindexes (PubMed). الـ tertiary = ملخصات زي الكتب والـ CPS والمراجعات والـ guidelines.",
+      "why_ar": "(1) الأدبيات الأولية (primary literature) هي الدراسة الأصلية اللي فيها بيانات جديدة مباشرة، زي تجربة سريرية عشوائية (RCT) منشورة. (2) الثانوية (secondary) هي الفهارس وقواعد البحث (زي PubMed)، والثالثية (tertiary) هي الملخصات زي الكتب وCPS والمراجعات والـ guidelines.",
       "wrong": {
-        "B": "الكتب الدراسية مصادر tertiary بتلخص الأدلة.",
-        "C": "مقالة المراجعة tertiary لأنها بتلخص دراسات تانية.",
-        "D": "الـ guidelines tertiary مبنية على مراجعة الأدلة.",
-        "E": "الـ CPS مرجع tertiary بيلخص معلومات من مصادر تانية."
+        "B": "Textbooks synthesize established knowledge (tertiary).\nالكتب ثالثية (tertiary).",
+        "C": "Review articles summarize prior studies (tertiary/secondary).\nالمقالات المراجعة مش أولية.",
+        "D": "Clinical practice guidelines synthesize existing evidence (tertiary).\nالـ guidelines ثالثية مش أولية.",
+        "E": "CPS monographs compile summarized prescribing info (tertiary).\nCPS مرجع ثالثي."
       },
-      "trap_ar": "guideline بتبان أصلية؛ هي tertiary.",
+      "trap_ar": "الفخ إنك تفتكر الـ guideline مصدر أولي؛ لأ، هي بتلخص أدلة فبتتحسب tertiary!",
       "source": "Drug literature · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) PRIMARY literature reports ORIGINAL firsthand research data—such as a published randomized controlled trial (RCT), cohort study, or case report. (2) Secondary sources are indexing databases (MEDLINE/PubMed), and tertiary sources synthesize knowledge (textbooks, CPS, review articles, clinical practice guidelines).",
+      "rule_en": "Literature tiers: Primary = original study (RCT); Secondary = index/abstract (PubMed/MEDLINE); Tertiary = summary (textbook, CPS, guideline).",
+      "rule_ar": "مستويات الأدبيات: Primary = دراسة أصلية (RCT)؛ Secondary = فهرس (PubMed)؛ Tertiary = ملخصات (كتب وCPS وguidelines).",
+      "trap_en": "Many students mistakenly treat clinical practice guidelines as primary—guidelines synthesize multiple studies, so they are TERTIARY!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-135",
@@ -15028,17 +15113,22 @@
         "E": "Allocation by date of birth"
       },
       "ans": "B",
-      "why_ar": "الـ randomization بيوزع المشاركين بالصدفة فيوزّع العوامل المعروفة وغير المعروفة بالتساوي ويقلل الـ selection bias. التوزيع بتاريخ الميلاد أو رقم الملف مش randomization حقيقي.",
+      "why_ar": "(1) التوزيع العشوائي (randomization) بيوزع المرضى بالصدفة البحتة من غير نمط متوقع، عشان يوزّع العوامل المعروفة وغير المعروفة بالتساوي ويقلل تحيز الاختيار (selection bias). (2) التوزيع بتاريخ الميلاد أو رقم الملف مش عشوائي حقيقي لأنه متوقع.",
       "wrong": {
-        "A": "الـ blinding معناه إن المشارك أو الباحث ما يعرفش المجموعة.",
-        "C": "الـ stratification تقسيم حسب عامل معين قبل الـ randomization.",
-        "D": "الـ cross-over تصميم المشارك فيه بياخد العلاجين بالتتابع.",
-        "E": "التوزيع بتاريخ الميلاد نمط متوقع، مش عشوائي حقيقي."
+        "A": "Blinding conceals treatment assignment from participants/investigators.\nالـ blinding هو إخفاء نوع العلاج.",
+        "C": "Stratification divides subgroups before randomization.\nالـ stratification تقسيم قبل التوزيع.",
+        "D": "Crossover sequentially switches each patient between treatments.\nكل مريض يجرب العلاجين بالتتابع.",
+        "E": "Birthdate allocation is predictable and NOT true randomization.\nتاريخ الميلاد نمط متوقع مش عشوائي."
       },
-      "trap_ar": "blinding وrandomization بيتلخبطوا.",
+      "trap_ar": "متخلطش بين randomization (التوزيع العشوائي) وblinding (التعمية)!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Randomization assigns participants to trial arms purely by chance with no predictable pattern, balancing both known AND unknown confounders evenly across groups and minimizing selection bias. (2) Predictable methods (date of birth, day of week, chart number) are quasi-random and introduce selection bias.",
+      "rule_en": "Randomization = unpredictable chance assignment balancing known and unknown confounders (not DOB/chart number).",
+      "rule_ar": "الـ randomization = توزيع بالصدفة يوازن العوامل المعروفة والمجهولة (ومش بتاريخ الميلاد).",
+      "trap_en": "Do not confuse randomization (assignment by chance) with blinding (hiding who gets which treatment).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-136",
@@ -15052,17 +15142,22 @@
         "E": "A type I error means finding a difference that does not truly exist"
       },
       "ans": "C",
-      "why_ar": "الـ p value = احتمال الـ type I error (alpha) = إنك تلاقي فرق مش موجود. الـ type II error (beta) = إنك ما تلاقيش فرق موجود فعلاً، والـ power = 1 − beta.",
+      "why_ar": "(1) ده سؤال INCORRECT: قيمة p مرتبطة بالخطأ من النوع الأول (Type I error / alpha = إيجابية كاذبة)، مش النوع التاني! (2) أما الخطأ من النوع التاني (Type II / beta) فهو تفويت فرق حقيقي، والقوة الإحصائية power = 1 ناقص beta.",
       "wrong": {
-        "A": "مش ده: الـ p value فعلاً مرتبط بالـ type I error.",
-        "B": "مش ده: النتيجة الإحصائية ممكن تكون صغيرة جداً إكلينيكياً.",
-        "D": "مش ده: 0.05 هو الحد المتعارف عليه للـ significance.",
-        "E": "مش ده: الـ type I error = false positive، وده تعريف صحيح."
+        "A": "p-value relates directly to Type I error probability—true.\nمش المطلوب؛ فعلاً مرتبطة بـ Type I.",
+        "B": "Statistical significance never guarantees clinical importance—true.\nمش المطلوب؛ جملة صحيحة.",
+        "D": "p <= 0.05 is the conventional statistical significance cutoff—true.\nمش المطلوب؛ جملة صحيحة.",
+        "E": "Type I error means finding a nonexistent difference—true.\nمش المطلوب؛ تعريف صحيح."
       },
-      "trap_ar": "type I = alpha = p؛ type II = beta = power.",
+      "trap_ar": "ممنوع تبدّل بين Type I (alpha وp) وبين Type II (beta وpower)!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this is an INCORRECT statement question: the p-value relates to TYPE I error (alpha = false positive: claiming a difference when none exists), NOT Type II error! (2) Type II error (beta = false negative) means missing a real difference; statistical power = 1 minus beta.",
+      "rule_en": "Match Greek letters: p-value / alpha = Type I error (false positive); beta = Type II error (false negative); Power = 1 minus beta.",
+      "rule_ar": "احفظ المعادلة: p وalpha = Type I (إيجابية كاذبة)؛ beta = Type II (سلبية كاذبة)؛ Power = 1 ناقص beta.",
+      "trap_en": "Never swap Type I (alpha / p) with Type II (beta / power)!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-137",
@@ -15076,17 +15171,22 @@
         "E": "It increases confidence that the observed effect is close to the true effect"
       },
       "ans": "B",
-      "why_ar": "العينة الأكبر = random error أقل، CI أضيق، power أعلى (type II أقل)، وفروق صغيرة ممكن تبقى significant (بس ممكن مش مهمة إكلينيكياً).",
+      "why_ar": "(1) ده سؤال EXCEPT: زيادة حجم العينة بتقلل الخطأ العشوائي (random error) — مش بتزوّده أبداً! (2) العينة الأكبر فعلاً بتزود القوة الإحصائية (power)، وتضيّق الـ CI، وممكن تخلي فروق صغيرة جداً تبان دالة إحصائياً، وتقرّب النتيجة من الحقيقة.",
       "wrong": {
-        "A": "مش ده: العينة الأكبر بتزوّد الـ power وتقلل الـ type II error.",
-        "C": "مش ده: فروق صغيرة ممكن تبقى significant مع عينة كبيرة.",
-        "D": "مش ده: العينة الكبيرة فعلاً بتضيّق الـ CI.",
-        "E": "مش ده: كل ما العينة تكبر النتيجة أقرب للحقيقة."
+        "A": "Larger samples increase power and reduce Type II error—true.\nمش المطلوب؛ صح.",
+        "C": "Large samples can make clinically trivial differences statistically significant—true.\nمش المطلوب؛ صح.",
+        "D": "Larger samples narrow the 95% CI—true.\nمش المطلوب؛ صح.",
+        "E": "Larger samples estimate the true effect more accurately—true.\nمش المطلوب؛ صح."
       },
-      "trap_ar": "EXCEPT؛ عينة أكبر = خطأ عشوائي أقل مش أكتر.",
+      "trap_ar": "اختار العكس الوحيد هنا: زيادة الخطأ العشوائي!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this is an EXCEPT question: a LARGER sample size REDUCES random error (sampling variability)—it NEVER increases it! (2) Larger samples DO increase power (lowering Type II error), narrow the 95% CI, make tiny differences statistically significant, and bring estimates closer to the true effect.",
+      "rule_en": "Larger sample size leads to LESS random error, narrower CI, higher power, and greater chance tiny differences reach p < 0.05.",
+      "rule_ar": "عينة أكبر = خطأ عشوائي أقل، CI أضيق، power أعلى، وإمكانية إظهار فروق صغيرة كدالة إحصائياً.",
+      "trap_en": "Spot the single reversed direction (\"increases random error\").",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-138",
@@ -15100,17 +15200,22 @@
         "E": "Compare survival curves"
       },
       "ans": "B",
-      "why_ar": "الـ chi-square للبيانات الـ nominal/categorical (نسب). الـ t-test لمتوسطين، ANOVA لـ 3 متوسطات أو أكتر، Pearson للارتباط، log-rank للـ survival.",
+      "why_ar": "(1) اختبار chi-square بيُستخدم لمقارنة النسب المئوية أو الفئات بين المجموعات (categorical/nominal data، زي نسبة الشفاء مقابل عدم الشفاء). (2) احفظ خريطة الاختبارات: متوسطين = t-test؛ 3 متوسطات أو أكتر = ANOVA؛ ارتباط متغيرين مستمرين = Pearson؛ منحنيات البقاء = log-rank.",
       "wrong": {
-        "A": "مقارنة متوسطين لبيانات مستمرة = t-test.",
-        "C": "الارتباط بين متغيرين مستمرين = Pearson correlation.",
-        "D": "مقارنة 3 متوسطات أو أكتر = ANOVA.",
-        "E": "منحنيات البقاء = log-rank test."
+        "A": "Comparing two continuous means uses Student t-test.\nمقارنة متوسطين = t-test.",
+        "C": "Measuring linear correlation between continuous variables uses Pearson r.\nالارتباط المستمر = Pearson.",
+        "D": "Comparing 3 or more means uses ANOVA.\n3 متوسطات أو أكتر = ANOVA.",
+        "E": "Comparing survival curves uses the log-rank test.\nمنحنيات البقاء = log-rank."
       },
-      "trap_ar": "نسب = chi-square؛ متوسطات = t-test/ANOVA.",
+      "trap_ar": "احفظها: حرف C = Categorical = Chi-square!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The chi-square test compares PROPORTIONS or percentages across groups for categorical/nominal data (for example, % cured versus % not cured). (2) Know the statistical-test map: 2 means = t-test; 3+ means = ANOVA; continuous correlation = Pearson r; survival curves = log-rank test.",
+      "rule_en": "Stats test chooser: proportions = chi-square; 2 means = t-test; 3+ means = ANOVA; survival curves = log-rank.",
+      "rule_ar": "اختيار الاختبار الإحصائي: نسب = chi-square؛ متوسطين = t-test؛ 3 متوسطات أو أكتر = ANOVA؛ بقاء = log-rank.",
+      "trap_en": "Think \"C = Categorical = Chi-square\"!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-139",
@@ -15124,17 +15229,22 @@
         "E": "To provide self-care advice for minor ailments"
       },
       "ans": "B",
-      "why_ar": "الـ product monograph مكتوب للمهنيين الصحيين ومعتمد من Health Canada (دواعي، جرعات، تحذيرات، فارماكولوجي). فيه جزء Patient Medication Information للمريض.",
+      "why_ar": "(1) الهدف الأساسي من الـ product monograph المعتمد من Health Canada هو تزويد المهنيين الصحيين بالمعلومات العلمية والوصفية المعتمدة (الدواعي، الجرعات، التحذيرات، الدوائيات). (2) وفيه جزء منفصل مبسط للمريض، لكنه أبداً مش بديل عن استشارة الصيدلي.",
       "wrong": {
-        "A": "الأسعار مش جزء من الـ monograph.",
-        "C": "الـ monograph مش إعلان؛ الإعلانات ليها تنظيم تاني (PAAB).",
-        "D": "مش بديل عن الـ counselling الشخصي.",
-        "E": "نصايح الأمراض البسيطة في مراجع العلاج الذاتي."
+        "A": "Drug prices are not included in product monographs.\nالأسعار مش في المونوجراف.",
+        "C": "Monographs are regulatory documents, not consumer advertisements.\nمش إعلان تجاري.",
+        "D": "Written monographs never replace personalized pharmacist counselling.\nمش بديل عن الاستشارة المباشرة.",
+        "E": "Minor-ailment self-care belongs in CTMA / Patient Self-Care.\nده في مراجع العلاج الذاتي."
       },
-      "trap_ar": "monograph = للمهنيين؛ leaflet = للمريض.",
+      "trap_ar": "المونوجراف مفيهوش أسعار ومش إعلان تجاري ولا بديل للاستشارة.",
       "source": "Drug information · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The official Health Canada product monograph serves primarily to give healthcare professionals comprehensive, approved scientific and prescribing information (indications, dosing, warnings, pharmacology, trials). (2) Part III (Patient Medication Information) provides simplified consumer guidance, never replacing pharmacist counselling.",
+      "rule_en": "Product monograph primary role = approved scientific and prescribing reference for healthcare professionals.",
+      "rule_ar": "الدور الأساسي للـ product monograph = مرجع علمي ووصفي معتمد للمهنيين الصحيين.",
+      "trap_en": "Monographs never list retail prices or serve as consumer advertising.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-141",
@@ -15148,17 +15258,22 @@
         "E": "The date of publication or last update"
       },
       "ans": "C",
-      "why_ar": "تقييم المواقع: الكاتب ومؤهلاته، المصادر والمراجع، تاريخ التحديث، مين بيموّل (تضارب مصالح)، والهدف (تعليم ولا بيع). محرك البحث مالوش علاقة بالمصداقية.",
+      "why_ar": "(1) ده سؤال LEAST useful: محرك البحث اللي طلعلك الموقع ملوش أي علاقة بمصداقية المعلومة الطبية! (2) معايير تقييم مصداقية الموقع: المراجع المحكمة، الجهة المالكة/الممولة (تضارب المصالح)، مؤهلات الكاتب، وتاريخ النشر أو آخر تحديث.",
       "wrong": {
-        "A": "المراجع المحكّمة بتدعم صحة المعلومة.",
-        "B": "مصدر التمويل بيكشف تضارب المصالح المحتمل.",
-        "D": "مؤهلات الكاتب أساس في تقييم المصداقية.",
-        "E": "تاريخ التحديث مهم لأن المعلومات الطبية بتتغير."
+        "A": "Peer-reviewed references directly support accuracy.\nالمراجع المحكمة بتثبت الدقة.",
+        "B": "Funding/ownership reveals potential conflicts of interest.\nالتمويل بيكشف تضارب المصالح.",
+        "D": "Author credentials establish domain expertise.\nمؤهلات الكاتب أساسية.",
+        "E": "Currency/update date matters because guidelines evolve rapidly.\nتاريخ التحديث مهم جداً."
       },
-      "trap_ar": "LEAST؛ search engine مش معيار.",
+      "trap_ar": "أول نتيجة في محرك البحث ممكن تكون إعلان أو قديمة وغير موثوقة!",
       "source": "Drug information · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this asks which factor is LEAST useful for evaluating online health credibility: WHICH search engine found the site tells you nothing about clinical reliability! (2) Key credibility criteria include peer-reviewed references, ownership/funding (conflicts of interest), author credentials, and publication/last-update date.",
+      "rule_en": "Evaluate health websites by Authorship, Attribution/references, Funding/COI, and Currency (date)—NOT search engine rank.",
+      "rule_ar": "قيّم المواقع الطبية بالكاتب، والمراجع، والتمويل/تضارب المصالح، وتاريخ التحديث — مش محرك البحث!",
+      "trap_en": "Even the top-ranked Google result can be commercially biased or outdated.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-142",
@@ -15172,17 +15287,22 @@
         "E": "A type II error due to small sample size (low power)"
       },
       "ans": "E",
-      "why_ar": "الـ type II error = ما لقيتش فرق موجود فعلاً، وأشهر سبب عينة صغيرة (power قليل). الـ type I = لقيت فرق مش موجود.",
+      "why_ar": "(1) إن دراسة على 300 مريض تفشل في إثبات فرق وتيجي بعدها دراسة على 30,000 مريض تثبت الفرق ده مثال كلاسيكي لخطأ النوع التاني (Type II error / false negative) بسبب صغر العينة وضعف القوة الإحصائية (low power). (2) تكبير العينة بيرفع القدرة على اكتشاف الفروق الحقيقية الصغيرة.",
       "wrong": {
-        "A": "الـ publication bias عن نشر النتايج، مش سبب النتيجة السلبية.",
-        "B": "الـ type I = نتيجة إيجابية كاذبة، والدراسة الأولى كانت سلبية.",
-        "C": "العينة كانت صغيرة مش كبيرة، فده مش التفسير الصح للنتيجة.",
-        "D": "الـ blinding الكويس مش سبب لعدم ظهور فرق."
+        "A": "Publication bias suppresses studies rather than powering them.\nتحيز النشر مش سبب النتيجة السلبية.",
+        "B": "Type I error is a false positive—opposite to this negative trial.\nType I إيجابية كاذبة مش سلبية.",
+        "C": "300 patients was too SMALL, not too large.\nالعينة كانت صغيرة مش كبيرة.",
+        "D": "Good blinding lowers bias rather than causing low power.\nالـ blinding الكويس مش سبب النتيجة السلبية."
       },
-      "trap_ar": "سلبية كاذبة = type II = عينة صغيرة.",
+      "trap_ar": "عينة صغيرة = Type II (سلبية كاذبة)؛ إيجابية كاذبة = Type I!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A 300-patient trial failing to show a difference that a 30,000-patient trial confirms is a classic TYPE II error (beta error / false negative) caused by insufficient sample size and low statistical power. (2) Increasing sample size sharply increases power to detect real modest effects.",
+      "rule_en": "Small negative study overturned by huge positive study equals Type II error (underpowered).",
+      "rule_ar": "دراسة صغيرة سلبية أثبتت دراسة ضخمة عكسها = Type II error بسبب ضعف القوة الإحصائية.",
+      "trap_en": "Small n = Type II (false negative); false positive = Type I.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-143",
@@ -15196,17 +15316,22 @@
         "E": "Expert opinion"
       },
       "ans": "A",
-      "why_ar": "الـ RCT (خصوصاً double-blind) بيوزّع العوامل المعروفة والمجهولة بالتساوي، فأقل bias. الـ meta-analysis للـ RCTs أعلى في هرم الأدلة، بس هي تجميع مش تصميم تجربة.",
+      "why_ar": "(1) أحسن تصميم دراسة لتجربة دواء جديد والتحكم في التحيز والمتغيرات المربكة (bias and confounding) هو التجربة السريرية العشوائية (RCT) لأنها بتوزع العوامل المعروفة والمجهولة بالتساوي. (2) (الـ meta-analysis أعلى في هرم الأدلة بس هي تجميع لدراسات مش تصميم تجربة منفردة.)",
       "wrong": {
-        "B": "الـ case-control عرضة لـ recall وselection bias.",
-        "C": "الـ cross-sectional لقطة في وقت واحد وما بيثبتش سببية.",
-        "D": "الـ case report أضعف دليل ومفيهوش مجموعة مقارنة.",
-        "E": "رأي الخبراء أقل مستوى دليل في هرم الأدلة، مش الأعلى."
+        "B": "Case-control studies are observational and prone to recall/selection bias.\nعرضة لـ recall وselection bias.",
+        "C": "Cross-sectional surveys capture one snapshot and cannot prove causality.\nمش بتثبت السببية.",
+        "D": "Case reports lack comparison groups and represent very weak evidence.\nأضعف دليل من غير مقارنة.",
+        "E": "Expert opinion ranks lowest in the evidence hierarchy.\nأقل مستوى دليل."
       },
-      "trap_ar": "meta-analysis أعلى بس السؤال عن design بيتحكم في bias = RCT.",
+      "trap_ar": "الدراسات الرصدية (case-control وcross-sectional) عرضة عالية للتحيز والمتغيرات المربكة.",
       "source": "Evidence hierarchy · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Among single experimental study designs testing a new drug, a Randomized Controlled Trial (RCT) BEST controls bias and confounding by distributing known and unknown confounders evenly across arms. (2) (Meta-analysis pools completed RCTs rather than being a primary drug-testing study design.)",
+      "rule_en": "Best single primary design to minimize bias and confounding = double-blind RCT.",
+      "rule_ar": "أفضل تصميم دراسة أصلي لمنع التحيز والمتغيرات المربكة = تجربة عشوائية محكومة (RCT).",
+      "trap_en": "Case-control and cross-sectional designs are observational and much more vulnerable to confounding.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-144",
@@ -15220,17 +15345,22 @@
         "E": "A / (A + B)"
       },
       "ans": "B",
-      "why_ar": "الـ Sensitivity = TP/(TP+FN) = A/(A+C): قدرة الاختبار يكتشف المرضى. الـ Specificity = D/(B+D). الـ PPV = A/(A+B). الـ NPV = D/(C+D).",
+      "why_ar": "(1) في جدول 2 في 2 (A = TP وB = FP وC = FN وD = TN)، الحساسية (Sensitivity) بتقيس قدرة الاختبار يكتشف المرضى فعلاً: TP / (TP زائد FN) يعني A على (A زائد C). (2) قارنهم: Specificity = D/(B+D)؛ PPV = A/(A+B)؛ NPV = D/(C+D).",
       "wrong": {
-        "A": "D/(C+D) هي الـ negative predictive value.",
-        "C": "(A+D)/total هي الـ accuracy الكلية، مش القيمة المطلوبة هنا.",
-        "D": "D/(B+D) هي الـ specificity، مش القيمة المطلوبة في السؤال.",
-        "E": "A/(A+B) هي الـ positive predictive value."
+        "A": "D / (C + D) is Negative Predictive Value (NPV).\nده الـ NPV.",
+        "C": "(A + D) / total is overall Accuracy.\nده الدقة الكلية.",
+        "D": "D / (B + D) is Specificity.\nده النوعية (Specificity).",
+        "E": "A / (A + B) is Positive Predictive Value (PPV).\nده الـ PPV."
       },
-      "trap_ar": "sensitivity عمود المرضى (A, C)؛ PPV صف الإيجابيين (A, B).",
+      "trap_ar": "الفخ هو الخيار E اللي هو PPV (صف الإيجابيين)؛ الحساسية دايماً على عمود المرضى!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In a 2-by-2 table (A = TP, B = FP, C = FN, D = TN), SENSITIVITY measures how accurately a test catches people WITH the disease: TP / (TP + FN) = A / (A + C). (2) Check all 4 side by side: Sensitivity = A/(A+C); Specificity = D/(B+D); PPV = A/(A+B); NPV = D/(C+D).",
+      "rule_en": "Sensitivity = A / (A + C) [disease column]; remember SnNOut (high Sensitivity negative result rules OUT disease).",
+      "rule_ar": "الحساسية = A على (A زائد C) [عمود المرضى]؛ واستخدامها SnNOut (لو سلبية تستبعد المرض).",
+      "trap_en": "Trap E is PPV (A / (A + B), positive-test row)—always keep Sensitivity on the DISEASE column!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-145",
@@ -27837,5 +27967,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 921
+  "goldEnrichedCount": 947
 }
