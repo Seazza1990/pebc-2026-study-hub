@@ -7698,17 +7698,21 @@
         "E": "TMP-SMX"
       },
       "ans": "C",
-      "why_ar": "نشيل sulfa وFQ.",
+      "why_ar": "لأن المريض عنده حساسية سلفا (بتستبعد TMP-SMX) مع إطالة فترة QT (بتستبعد ciprofloxacin وmoxifloxacin وclarithromycin)، دواء nitrofurantoin هو أأمن خيار أول لالتهاب المثانة (طالما CrCl يساوي أو أكبر من 30).",
       "wrong": {
-        "A": "بيطوّل QT فممنوع مع مريض عنده QT طويل.",
-        "B": "بيطوّل QT فممنوع مع مريض عنده QT طويل.",
-        "D": "بيطوّل QT ومش للمسالك.",
-        "E": "sulfa وعنده حساسية."
+        "A": "Ciprofloxacin prolongs the QT interval and should be avoided here.\nدواء ciprofloxacin بيطوّل QT.",
+        "B": "Moxifloxacin markedly prolongs QT AND does not concentrate in urine.\nدواء moxifloxacin بيطوّل QT وكمان مش بيوصل للبول.",
+        "D": "Clarithromycin prolongs QT and is not used for UTIs.\nدواء clarithromycin بيطوّل QT ومش لالتهاب البول.",
+        "E": "TMP-SMX is contraindicated due to the sulfa allergy.\nدواء TMP-SMX ممنوع بسبب حساسية السلفا."
       },
-      "trap_ar": "cipro.",
+      "trap_ar": "فخ الامتحان: اختيار ciprofloxacin ونسيان إنه بيطوّل QT.",
       "source": "AMMI Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because the patient has both a sulfa allergy (excluding TMP-SMX) AND QT prolongation (excluding fluoroquinolones ciprofloxacin/moxifloxacin and macrolides like clarithromycin), NITROFURANTOIN is the safest, first-line oral UTI choice (assuming CrCl is 30 mL/min or higher).",
+      "rule_en": "(1) Layered cystitis safety filter: sulfa allergy removes TMP-SMX; QT prolongation removes FQs and macrolides; nitrofurantoin (or fosfomycin) remains safe.",
+      "rule_ar": "(1) فلتر أمان المثانة: حساسية السلفا بتشيل TMP-SMX؛ إطالة QT بتشيل الفلوروكينولون والماكرولايد؛ ويبقى nitrofurantoin (أو fosfomycin).",
+      "trap_en": "Exam trap: picking ciprofloxacin (A) and forgetting fluoroquinolones prolong QT."
     },
     {
       "id": "RQ-ID-104",
@@ -7722,17 +7726,21 @@
         "E": "Only IV"
       },
       "ans": "C",
-      "why_ar": "cross-reactivity قليل (side chain).",
+      "why_ar": "الأدلة الحديثة بتأكد إن الحساسية المتقاطعة بين البنسلين والسيفالوسبورين ضعيفة جداً (بتعتمد أساساً على السلسلة الجانبية R1). طفح بسيط قديم من amoxicillin مش بيمنع cefprozil؛ المنع الصارم بيكون في التفاعلات الشديدة (anaphylaxis أو SJS/TEN أو DRESS).",
       "wrong": {
-        "A": "مفيش داعي لـ premedication.",
-        "B": "مش ضروري في rash خفيف قديم.",
-        "D": "الحساسية البسيطة مش مانع.",
-        "E": "الطريقة مش القضية."
+        "A": "Prednisone premedication is not required for giving cefprozil after a mild remote maculopapular rash.\nمش محتاج كورتيزون قبله.",
+        "B": "Skin testing is not routinely required before cefprozil for mild remote non-severe rash.\nمش شرط اختبار جلد روتيني هنا.",
+        "D": "Blanket avoidance wastes safe effective beta-lactams and drives antibiotic resistance.\nالمنع المطلق خطأ وبيزود المقاومة.",
+        "E": "Oral cefprozil is safe and appropriate without needing IV administration.\nالمسار الفموي آمن ومناسب."
       },
-      "trap_ar": "never.",
+      "trap_ar": "فخ الامتحان: اختيار 'أبداً' بناءً على الرقم القديم الخاطئ (10%).",
       "source": "CSACI; Bugs & Drugs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Modern allergy evidence confirms penicillin-cephalosporin cross-reactivity is very low (driven mainly by R1 side-chain similarity, not the beta-lactam ring). A mild childhood/old maculopapular rash to amoxicillin does NOT forbid cefprozil; reserve strict avoidance for severe reactions (anaphylaxis, SJS/TEN, DRESS).",
+      "rule_en": "(1) Non-severe penicillin rash: 2nd/3rd-gen cephalosporins (like cefprozil/cefuroxime/ceftriaxone) are safe to use. (2) Severe reactions (anaphylaxis, SJS/TEN, DRESS, organ injury): strictly avoid and seek allergist assessment if needed.",
+      "rule_ar": "(1) طفح بنسلين بسيط غير شديد: سيفالوسبورين الجيل التاني والتالت آمنة غالباً. (2) تفاعل شديد (صدمة، SJS/TEN، DRESS): ممنوع.",
+      "trap_en": "Exam trap: picking 'never' (D) based on the outdated 10 percent cross-reactivity myth."
     },
     {
       "id": "RQ-ID-149",
@@ -7746,17 +7754,21 @@
         "E": "Red man"
       },
       "ans": "D",
-      "why_ar": "Health Canada حذر من FQ: aorta، أوتار، QT، سكر، أعصاب.",
+      "why_ar": "تحذيرات Health Canada لعائلة الفلوروكينولون بتشمل: تمدد وتسلخ الشريان الأورطي، التهاب وتمزق الأوتار، إطالة QT، اضطراب سكر الدم (هبوط وارتفاع)، واعتلال الأعصاب الطرفية.",
       "wrong": {
-        "A": "مش من تحذيرات Health Canada للـFQ.",
-        "B": "أثر aminoglycosides.",
-        "C": "أثر phenytoin.",
-        "E": "أثر vancomycin."
+        "A": "Agranulocytosis is classically tied to clozapine, methimazole, or ticlopidine.\nنقص المحببات مشهور مع clozapine وmethimazole.",
+        "B": "Ototoxicity is the hallmark of aminoglycosides, not fluoroquinolones.\nسمية الأذن للأمينوجليكوزيد.",
+        "C": "Gingival hyperplasia is tied to phenytoin, cyclosporine, and CCBs.\nتضخم اللثة من phenytoin وcyclosporine.",
+        "E": "Red-man flushing syndrome is caused by rapid IV vancomycin infusion.\nمتلازمة الرجل الأحمر من vancomycin."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: الخلط بين السميات المميزة للعائلات المختلفة.",
       "source": "Health Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Health Canada's class warnings for fluoroquinolones highlight aortic aneurysm/dissection, tendinopathy/tendon rupture, QT prolongation, dysglycemia (hypo/hyperglycemia), and peripheral neuropathy/CNS effects.",
+      "rule_en": "(1) Avoid fluoroquinolones as first-line when safer options work (simple UTI, sinusitis, mild bronchitis/AECOPD). (2) Counsel patients to stop immediately for sudden tendon pain, severe chest/back pain, or new tingling/numbness.",
+      "rule_ar": "(1) تجنب الفلوروكينولون لو فيه بديل أأمن. (2) انصح المريض يوقف الدواء ويكشف فوراً لو ظهر ألم مفاجئ بالوتر أو الصدر/الظهر أو تنميل.",
+      "trap_en": "Exam trap: confusing signature drug toxicities (red man = vancomycin; ototoxicity = aminoglycosides; gingival hyperplasia = phenytoin)."
     },
     {
       "id": "RQ-ID-183",
@@ -7770,17 +7782,21 @@
         "E": "Give epinephrine"
       },
       "ans": "B",
-      "why_ar": "vancomycin infusion reaction (red man) = histamine release مش allergy.",
+      "why_ar": "الاحمرار والحكة في الوجه والرقبة والصدر أثناء تسريب vancomycin السريع دي متلازمة الاحمرار (vancomycin flushing / red man) — إفراز هيستامين مباشر مش حساسية مناعية حقيقية! أوقف التسريب مؤقتاً حتى تهدأ الأعراض، ثم كمّله ببطء (على مدى 60 دقيقة على الأقل لكل 1 جرام) مع أو بدون مضاد هيستامين.",
       "wrong": {
-        "A": "مش حساسية؛ تفاعل سرعة التسريب.",
-        "C": "يسوء.",
-        "D": "مش بيتمتص للجسم.",
-        "E": "مش anaphylaxis."
+        "A": "Red-man flushing is NOT a true IgE allergy; permanently avoiding vancomycin is wrong.\nدي مش حساسية حقيقية ومش سبب لمنع الدواء.",
+        "C": "Infusing faster dramatically worsens histamine release and hypotension.\nالتسريع بيزود الأعراض جداً.",
+        "D": "Oral vancomycin is NOT absorbed systemically and cannot treat systemic infections.\nالفموي مش بيُمتص ومش للعدوى الجهازية.",
+        "E": "Epinephrine is for anaphylaxis (airway/wheeze/shock), not simple flushing syndrome.\nدواء epinephrine للـ anaphylaxis مش لـ red man."
       },
-      "trap_ar": "\"allergy\".",
+      "trap_ar": "فخ الامتحان: تسجيلها كحساسية دائمة أو التعامل معها كصدمة تحسسية بـ epinephrine.",
       "source": "CPS · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Flushing and pruritus of the face, neck, and upper chest during a rapid vancomycin infusion is vancomycin flushing syndrome ('red man syndrome') — direct histamine release, NOT a true IgE allergy. Stop the infusion until symptoms settle, then resume at a slower rate (at least 60 minutes per 1 g) with or without antihistamine pretreatment.",
+      "rule_en": "(1) Vancomycin flushing = rate-related histamine release (NOT allergy — do NOT ban vancomycin or give epinephrine!). (2) Management: pause, give antihistamine if needed, restart slower (60 min/g or longer).",
+      "rule_ar": "(1) متلازمة red man مش حساسية — ممنوع منع vancomycin نهائياً أو إعطاء epinephrine! (2) أوقف مؤقتاً وكمّل ببطء مع مضاد هيستامين لو لزم.",
+      "trap_en": "Exam trap: labeling it a lifelong allergy (A) or treating it like anaphylaxis with epinephrine (E)."
     },
     {
       "id": "RQ-ID-222",
@@ -7794,17 +7810,21 @@
         "E": "Oral H1 antihistamine (e.g., cetirizine or diphenhydramine) for itch, and still transfer to emergency for observation"
       },
       "ans": "E",
-      "why_ar": "antihistamine للأعراض الجلدية بس؛ epinephrine تاني لو أعراض تنفس/دورة رجعت. لازم ER (biphasic reaction).",
+      "why_ar": "بعد ما epinephrine يعيد التنفس والضغط طبيعيين في anaphylaxis، مضاد الهيستامين الفموي (زي cetirizine أو diphenhydramine) بيساعد في تهدئة الحكة المتبقية — ولازم المريض يتنقل للطوارئ للمراقبة بسبب خطر التفاعل الثنائي (biphasic reaction).",
       "wrong": {
-        "A": "غلط؛ ممكن sensitization.",
-        "B": "غلط؛ مفيش أعراض خطيرة.",
-        "C": "غلط؛ مش بديل للـ ER.",
-        "D": "لازم طوارئ (biphasic reaction)."
+        "A": "Topical diphenhydramine is ineffective for systemic post-anaphylaxis urticaria and risks contact sensitization.\nالدهان الموضعي غير مناسب هنا.",
+        "B": "Repeat epinephrine is for persistent/recurrent respiratory, CV, or severe multisystem symptoms, not isolated itching.\nالجرعة التانية مش للحكة لوحدها.",
+        "C": "Sending the patient home misses life-threatening biphasic anaphylaxis monitoring.\nترويح المريض خطر جداً بسبب التفاعل الثنائي.",
+        "D": "ER observation is mandatory even when initial breathing normalizes.\nلازم مراقبة الطوارئ دايماً."
       },
-      "trap_ar": "الإبينفرين التاني.",
+      "trap_ar": "فخ الامتحان: إعطاء جرعة epinephrine تانية لمجرد حكة فقط، أو ترويح المريض للبيت.",
       "source": "CSACI anaphylaxis · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "After IM epinephrine successfully restores normal breathing and circulation in anaphylaxis, an oral H1 antihistamine (e.g., cetirizine or diphenhydramine) helps relieve residual itching/hives—and the patient MUST still transfer to the emergency department for observation due to biphasic anaphylaxis risk.",
+      "rule_en": "(1) Anaphylaxis stepwise care: epinephrine IM FIRST (repeat every 5 to 15 min only if respiratory/CV/severe symptoms persist or return); antihistamine is ADJUNCT only for skin/itch; ALWAYS transfer to ER (biphasic reaction up to 24 to 72 h!).",
+      "rule_ar": "(1) خطوات anaphylaxis: epinephrine عضلي أولاً (كرره كل 5 إلى 15 دقيقة لو أعراض التنفس أو الضغط استمرت/رجعت)؛ مضاد الهيستامين مساعد للحكة فقط؛ والنقل للطوارئ إلزامي (خطر التفاعل الثنائي!).",
+      "trap_en": "Exam trap: giving a second epinephrine dose for isolated itching alone (B) or sending the patient home (C or D)."
     },
     {
       "id": "RQ-ID-223",
@@ -7818,17 +7838,21 @@
         "E": "Pull back on the plunger to check for blood before injecting"
       },
       "ans": "E",
-      "why_ar": "auto-injector مفيهوش aspiration.",
+      "why_ar": "أقلام الأدرينالين الذاتية (زي EpiPen) أجهزة زنبركية أوتوماتيكية مفيهاش مكبس يتسحب للخلف للتأكد من الدم (aspiration) — بتتحط مباشرة بقوة في الفخذ الخارجي (ممكن من فوق الملابس).",
       "wrong": {
-        "A": "عبارة صحيحة عن الحاقن، فمش هي الإجابة الخاطئة المطلوبة.",
-        "B": "عبارة صحيحة عن الحاقن، فمش هي الإجابة الخاطئة المطلوبة.",
-        "C": "عبارة صحيحة عن الحاقن، فمش هي الإجابة الخاطئة المطلوبة.",
-        "D": "عبارة صحيحة عن الحاقن، فمش هي الإجابة الخاطئة المطلوبة."
+        "A": "True statement: auto-injectors are designed to inject directly through normal clothing.\nعبارة صحيحة: مسموح الحقن من فوق الملابس.",
+        "B": "True statement: a second dose can be given after 5 to 15 minutes if symptoms persist.\nعبارة صحيحة: ممكن جرعة تانية بعد 5 إلى 15 دقيقة.",
+        "C": "True statement: the anterolateral thigh (vastus lateralis) is the recommended site.\nعبارة صحيحة: الفخذ الخارجي هو المكان الصحيح.",
+        "D": "True statement: some fluid normally remains inside the device after proper injection.\nعبارة صحيحة: السائل المتبقي طبيعي."
       },
-      "trap_ar": "\"take off clothes\".",
+      "trap_ar": "فخ الامتحان: افتكار إن السائل المتبقي معناه القلم مشتغلش.",
       "source": "CSACI / product monograph · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Epinephrine auto-injectors (e.g., EpiPen) are automatic spring-loaded devices with NO plunger to pull back for aspiration—you press firmly straight into the anterolateral thigh (through clothing if needed), hold for the instructed seconds, and massage/call 911.",
+      "rule_en": "(1) Auto-injector facts: anterolateral thigh (vastus lateralis), through clothing OK, repeat in 5 to 15 min if needed, remaining liquid inside cartridge afterward is NORMAL, NEVER aspirate/pull plunger.",
+      "rule_ar": "(1) حقائق قلم الأدرينالين: الفخذ الخارجي، فوق الملابس عادي، تكرار بعد 5 إلى 15 دقيقة لو لزم، السائل المتبقي جوه طبيعي، وممنوع سحب مكبس.",
+      "trap_en": "Exam trap: thinking remaining liquid inside means failure (D) or missing 'FALSE' in the stem."
     },
     {
       "id": "RQ-ID-233",
@@ -7842,17 +7866,21 @@
         "E": "SC into the right arm"
       },
       "ans": "B",
-      "why_ar": "Canadian Immunization Guide: epinephrine 1 mg/mL IM في الفخذ (vastus lateralis) لأنه أسرع امتصاص وأوثق؛ يتكرر كل 5 دقايق لو محتاج.",
+      "why_ar": "حسب الدليل الكندي للتطعيمات، حقن epinephrine (1 مجم/مل، بجرعة 0.01 مجم/كجم بحد أقصى 0.5 مجم للبالغين) لعلاج anaphylaxis لازم يكون عضلي في الفخذ الخارجي (vastus lateralis) لأنه أسرع وأوثق امتصاص من الذراع أو تحت الجلد.",
       "wrong": {
-        "A": "غلط: SC مش الموصى بيه، والدراع مش المكان المفضل.",
-        "C": "غلط: الدلتويد امتصاصه أبطأ من الفخذ، ونفس مكان اللقاح كمان.",
-        "D": "غلط: الفخذ أفضل من أي دلتويد في الـ anaphylaxis.",
-        "E": "غلط: SC امتصاصه أبطأ؛ الـ IM هو الموصى بيه."
+        "A": "Subcutaneous injection yields slower, less reliable epinephrine absorption.\nتحت الجلد أبطأ وأقل كفاءة.",
+        "C": "IM deltoid absorption is slower and less reliable than anterolateral thigh in anaphylaxis.\nالفخذ الخارجي أسرع وأوثق من الذراع.",
+        "D": "Same reason: thigh IM beats deltoid IM.\nالفخذ الخارجي أسرع من الذراع.",
+        "E": "Subcutaneous arm injection is too slow for life-threatening anaphylaxis.\nتحت الجلد بطيء جداً لحالة طارئة."
       },
-      "trap_ar": "الأسئلة بتخليك تختار بين دراع يمين وشمال؛ الإجابة الصح الفخذ.",
+      "trap_ar": "فخ الامتحان: الحيرة بين الذراع اليمين والشمال، بينما الصح هو الفخذ الخارجي!",
       "source": "Canadian Immunization Guide – anaphylaxis management · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per the Canadian Immunization Guide, epinephrine 1 mg/mL (0.01 mg/kg, max 0.5 mg adult) for anaphylaxis must be injected IM into the anterolateral THIGH (vastus lateralis)—providing faster, more reliable absorption than the deltoid or subcutaneous route.",
+      "rule_en": "(1) Anaphylaxis epinephrine site: ALWAYS IM anterolateral thigh (vastus lateralis) — repeat every 5 min as needed.",
+      "rule_ar": "(1) مكان حقن epinephrine في anaphylaxis: عضلي في الفخذ الخارجي دايماً.",
+      "trap_en": "Exam trap: debating right vs left deltoid (C or D) because the vaccine was given in the right deltoid."
     },
     {
       "id": "RQ-ID-248",
@@ -7866,17 +7894,21 @@
         "E": "Record vancomycin as an allergy"
       },
       "ans": "A",
-      "why_ar": "الـ red man (vancomycin infusion reaction) سببه إفراز هيستامين من سرعة الحقن، مش حساسية مناعية. الحل: إبطاء الحقن (60 دقيقة على الأقل لكل 1 g) ± antihistamine.",
+      "why_ar": "الاحمرار والحكة في الوجه وأعلى الجسم أثناء تسريب vancomycin سريع (15 دقيقة) دي متلازمة red man الناتجة عن إفراز هيستامين بسبب السرعة، مش حساسية مناعية حقيقية. الحل إيقاف أو إبطاء التسريب، وإعطاء الجرعات القادمة على مدى 60 دقيقة على الأقل لكل 1 جم.",
       "wrong": {
-        "B": "غلط: ده تفاعل متوقع من سرعة الحقن، مش anaphylaxis.",
-        "C": "غلط: مش محتاجين نغير الدوا؛ نبطّأ الحقن بس.",
-        "D": "غلط: الحقن السريع هو السبب أصلاً.",
-        "E": "غلط: دي مش allergy، وتسجيلها كده بيحرم المريض من دوا مهم."
+        "B": "This is a rate-related infusion reaction, not true anaphylaxis.\nدي متلازمة تسريب مش صدمة تحسسية.",
+        "C": "Permanent switching is unnecessary because slowing the infusion prevents recurrence.\nالتغيير الدائم مش مطلوب.",
+        "D": "IV push vancomycin triggers massive histamine release and severe hypotension.\nالحقن الوريدي السريع خطير جداً.",
+        "E": "Recording a false allergy needlessly blocks an essential MRSA antibiotic.\nتسجيل حساسية خاطئة بيحرم المريض من دواء مهم."
       },
-      "trap_ar": "افتكار إن أي احمرار وهرش = حساسية.",
+      "trap_ar": "فخ الامتحان: تسجيل الدواء كحساسية أو إعطاؤه دفعة وريدية سريعة.",
       "source": "Vancomycin product monograph · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Flushing and itching of the face/upper body during a rapid 15-minute vancomycin infusion is vancomycin flushing syndrome ('red man syndrome')—a rate-related histamine reaction, NOT a true immune allergy. Stop/slow the infusion and infuse future doses over at least 60 minutes per 1 g (with or without antihistamine).",
+      "rule_en": "(1) Do NOT log red man syndrome as a true allergy or report it as anaphylaxis! (2) Infuse vancomycin slowly (>= 60 min per 1 g) and add antihistamine if recurrent.",
+      "rule_ar": "(1) ماتسجلش red man كحساسية دائمة ولا تبلغها كـ anaphylaxis! (2) سرّب vancomycin ببطء (60 دقيقة على الأقل لكل جرام).",
+      "trap_en": "Exam trap: charting vancomycin as an allergy (E) or giving it as IV push (D, catastrophic hypotension!)."
     },
     {
       "id": "RQ-ID-252",
@@ -7890,17 +7922,21 @@
         "E": "Azithromycin"
       },
       "ans": "A",
-      "why_ar": "الأساس TMP-SMX. مع حساسية سلفا شديدة: atovaquone أو pentamidine استنشاق. dapsone ممكن لو الحساسية بسيطة بس مش مع تفاعل شديد زي SJS.",
+      "why_ar": "لوقاية مريض HIV من PJP (CD4 أقل من 200) مع وجود حساسية سلفا شديدة (زي SJS أو صدمة تحسسية)، تجنب كل من TMP-SMX وdapsone. البديل الآمن هو atovaquone (أو بخاخ pentamidine).",
       "wrong": {
-        "B": "غلط: dapsone فيه cross-sensitivity، وممنوع لو التفاعل كان شديد.",
-        "C": "غلط: ده سلفا، ممنوع مع الحساسية الشديدة.",
-        "D": "غلط: fluconazole للفطريات (Candida/Crypto)، مش للـ PJP.",
-        "E": "غلط: azithromycin وقاية لـ MAC مش PJP."
+        "B": "Dapsone is avoided after severe life-threatening sulfa reactions such as SJS/TEN.\nدواء dapsone يُتجنب بعد تفاعلات السلفا الشديدة زي SJS.",
+        "C": "TMP-SMX is strictly contraindicated in serious sulfonamide allergy.\nدواء TMP-SMX ممنوع تماماً.",
+        "D": "Fluconazole has no activity against Pneumocystis jirovecii.\nدواء fluconazole غير فعال ضد PJP.",
+        "E": "Azithromycin does not prevent PJP (historically MAC < 50).\nدواء azithromycin مش بيقي من PJP."
       },
-      "trap_ar": "اختيار dapsone من غير ما تبص على شدة الحساسية.",
+      "trap_ar": "فخ الامتحان: اختيار dapsone رغم وجود تفاعل سلفا شديد زي SJS.",
       "source": "DHHS OI guidelines (used in Canada) · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For HIV PJP prophylaxis (CD4 < 200) when a patient has a SERIOUS sulfonamide reaction (such as SJS/TEN or anaphylaxis), avoid both TMP-SMX and dapsone (avoid dapsone in severe sulfa reactions). Use ATOVAQUONE (or aerosolized pentamidine).",
+      "rule_en": "(1) PJP prophylaxis severe sulfa-allergy choice: atovaquone (take with high-fat meal!) or inhaled pentamidine. (2) Dapsone requires G6PD screen first and is avoided after severe reactions like SJS/TEN.",
+      "rule_ar": "(1) بديل PJP مع حساسية السلفا الشديدة: atovaquone (مع وجبة دسمة) أو pentamidine بالاستنشاق. (2) دواء dapsone بيحتاج فحص G6PD ويُتجنب بعد التفاعلات الشديدة زي SJS.",
+      "trap_en": "Exam trap: picking dapsone (B) without respecting the severe SJS-level sulfonamide reaction."
     },
     {
       "id": "RQ-ID-300",
@@ -7914,17 +7950,21 @@
         "E": "TMP-SMX for 5 days to prevent glomerulonephritis"
       },
       "ans": "D",
-      "why_ar": "penicillin V هو الاختيار الأول (مفيش مقاومة)، 10 أيام. الهدف الأساسي منع الحمى الروماتيزمية (وتقليل المدة والعدوى). حساسية السلفا مالهاش علاقة بالـ penicillin.",
+      "why_ar": "التهاب الحلق البكتيري (GAS) في مريض عنده حساسية سلفا بيتعالج بالخط الأول العادي: penicillin V لمدة 10 أيام (مفيش أي حساسية متقاطعة بين السلفا والبنسلين!) والهدف الأساسي منع الحمى الروماتيزمية الحادة.",
       "wrong": {
-        "A": "غلط: الـ quinolones مش مناسبة لـ strep throat.",
-        "B": "غلط: GAS المؤكد محتاج مضاد علشان يمنع rheumatic fever.",
-        "C": "غلط: macrolides للـ penicillin allergy بس، ومفيش علاقة بالـ febrile seizures.",
-        "E": "غلط: TMP-SMX مش بيقضي على GAS ومش موصى بيه."
+        "A": "Ciprofloxacin is ineffective for GAS pharyngitis.\nدواء ciprofloxacin ضعيف ضد GAS.",
+        "B": "Confirmed GAS pharyngitis requires antibiotic therapy to prevent rheumatic fever.\nلازم مضاد حيوي لمنع الحمى الروماتيزمية.",
+        "C": "Azithromycin is not first-line and antibiotics do not prevent febrile seizures.\nدواء azithromycin مش خط أول هنا.",
+        "E": "TMP-SMX is contraindicated (sulfa allergy), ineffective for GAS, and does not prevent glomerulonephritis.\nدواء TMP-SMX ممنوع ومش فعال ضد GAS."
       },
-      "trap_ar": "حساسية السلفا مش بتمنع penicillin.",
+      "trap_ar": "فخ الامتحان: تجنب البنسلين بدون سبب بسبب حساسية السلفا.",
       "source": "Bugs & Drugs; CPS pharyngitis · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Confirmed GAS pharyngitis in a patient with a SULFA allergy is treated with first-line PENICILLIN V for 10 days (zero cross-reactivity between sulfonamides and penicillins!), primarily to prevent acute rheumatic fever.",
+      "rule_en": "(1) Zero cross-reactivity between sulfa allergy and penicillins! (2) GAS pharyngitis antibiotic prevents acute rheumatic fever (NOT glomerulonephritis!).",
+      "rule_ar": "(1) مفيش أي تفاعل متقاطع بين حساسية السلفا والبنسلين! (2) علاج ستريب الحلق بيمنع الحمى الروماتيزمية مش glomerulonephritis.",
+      "trap_en": "Exam trap: needlessly avoiding penicillin because of a sulfa allergy, or picking TMP-SMX (E, fails against GAS AND sulfa-allergic!)."
     },
     {
       "id": "RQ-ID-358",
@@ -7938,17 +7978,21 @@
         "E": "Tell the patient to decide"
       },
       "ans": "D",
-      "why_ar": "الأولوية سلامة المريض: نوقف الجرعة ونكلّم الطبيب فورًا ونقترح بديل بدون sulfa. الـ incident report ييجي بعدين لو حصل خطأ.",
+      "why_ar": "سلامة المريض هي الأولوية الأولى: أوقف إعطاء TMP-SMX فوراً وكلّم الطبيب لتوضيح حساسية السلفا الشديدة المسجلة واقتراح بديل آمن بدون سلفا (زي atovaquone). أما تقرير الحوادث فيتعمل بعدين لو حصل خطأ فعلاً.",
       "wrong": {
-        "A": "Antihistamine مش بيمنع anaphylaxis، والجرعة ممكن تكون قاتلة.",
-        "B": "الـ incident report خطوة بعد منع الخطأ، مش بديل عن منعه.",
-        "C": "\"Test dose\" لمريض عنده anaphylaxis موثّقة خطر ومش قرار الصيدلي.",
-        "E": "المريض مش هو اللي يقرر جرعة بدواء ممكن يعمل anaphylaxis."
+        "A": "An antihistamine does NOT prevent fatal anaphylaxis from TMP-SMX.\nمضاد الهيستامين مش بيمنع الصدمة التحسسية القاتلة.",
+        "B": "Dispensing a known anaphylactic drug endangers the patient; prevent harm first.\nصرف دواء مسبب لصدمة تحسسية خطأ قاتل.",
+        "C": "Giving half a dose does not prevent anaphylaxis and risks immediate shock.\nنصف الجرعة مش بتمنع الصدمة التحسسية.",
+        "E": "The pharmacist must not shift clinical safety liability onto the patient.\nالمسؤولية المهنية بتحتم منع الضرر مش ترك القرار للمريض."
       },
-      "trap_ar": "اختيار \"incident report\" كأول خطوة.",
+      "trap_ar": "فخ الامتحان: صرف الدواء وتقديم تقرير بعدين، أو تجربة نص الجرعة!",
       "source": "NAPRA Model Standards (patient safety) · Q&A Focus 2019 handwritten recall (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Patient safety comes FIRST: halt administration of TMP-SMX immediately and contact the prescriber to clarify the documented sulfonamide anaphylaxis and recommend a safe non-sulfa regimen (e.g., atovaquone). Incident reports come afterward if an error actually occurred.",
+      "rule_en": "(1) Always act FIRST to prevent imminent patient harm (hold drug + call prescriber + recommend safe alternative). (2) Administrative documentation/incident reporting follows after patient safety is secured.",
+      "rule_ar": "(1) أول خطوة دايماً منع الضرر الفوري (أوقف الدواء وكلم الطبيب واقترح بديل). (2) التقرير الإداري بيجي بعد تأمين المريض.",
+      "trap_en": "Exam trap: dispensing first and filing an incident report later (B) or testing tolerance with half a dose (C)."
     },
     {
       "id": "RQ-OTHER-009",
@@ -7962,17 +8006,21 @@
         "E": "Right deltoid SC"
       },
       "ans": "A",
-      "why_ar": "thigh IM أفضل.",
+      "why_ar": "في صدمة الحساسية بعد أي تطعيم بغض النظر عن الذراع اللي اتطعم فيه، حقن epinephrine (تركيز 1 مجم/مل، 0.01 مجم/كجم بحد أقصى 0.5 مجم للبالغين) لازم يكون عضلي في الفخذ الخارجي (vastus lateralis).",
       "wrong": {
-        "B": "نفس مكان الامتصاص.",
-        "C": "تحت الجلد امتصاصه أبطأ؛ الأدرينالين IM في الفخذ الخارجي أسرع وأحسن.",
-        "D": "مش في الصيدلية.",
-        "E": "SC أبطأ، والديلتويد أقل من الفخذ؛ المكان الصح IM فخذ."
+        "B": "Anaphylaxis epinephrine goes into the anterolateral thigh, not the deltoid.\nالفخذ الخارجي أسرع وأوثق من الذراع.",
+        "C": "SC abdomen gives slower, erratic absorption during anaphylaxis.\nتحت الجلد في البطن بطيء جداً.",
+        "D": "IV push epinephrine in a community pharmacy risks lethal arrhythmias.\nالحقن الوريدي المباشر خطر قاتل في الصيدلية.",
+        "E": "Subcutaneous deltoid is inferior to IM anterolateral thigh.\nالعضلي في الفخذ هو الأفضل."
       },
-      "trap_ar": "deltoid.",
+      "trap_ar": "فخ الامتحان: اختيار الذراع أو تحت الجلد في البطن.",
       "source": "CIG anaphylaxis",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For vaccine-triggered anaphylaxis regardless of which arm received the vaccine, inject epinephrine 1 mg/mL (0.01 mg/kg, maximum 0.5 mg in adults) IM into the anterolateral THIGH (vastus lateralis).",
+      "rule_en": "(1) Epinephrine anaphylaxis dosing (Canada): 1 mg/mL (1:1000) IM anterolateral thigh — 0.01 mg/kg (max 0.3 mg children or per pen; max 0.5 mg adults); repeat every 5 min PRN + call 911.",
+      "rule_ar": "(1) جرعة epinephrine في anaphylaxis: تركيز 1 مجم/مل عضلي في الفخذ الخارجي، 0.01 مجم/كجم (بحد أقصى 0.5 مجم للكبار)، وتكرر كل 5 دقائق لو لزم مع الاتصال بـ 911.",
+      "trap_en": "Exam trap: picking deltoid (B or E) or subcutaneous abdomen (C)."
     },
     {
       "id": "RQ-OTHER-114",
@@ -7986,17 +8034,21 @@
         "E": "Headache"
       },
       "ans": "C",
-      "why_ar": "Epinephrine sympathomimetic: tachycardia، رعشة، صداع، قلق، ضغط عالي. مش بيعمل هبوط ضغط. وفي الـ anaphylaxis الفايدة أكبر من أي خطر.",
+      "why_ar": "دواء epinephrine محفز قوي للجهاز السمبثاوي (alpha وbeta) فبيرفع الضغط والنبض، وبيعمل سرعة قلب وخفقان ورعشة وقلق وصداع. لكنه مش بيعمل هبوط ضغط انتصابي (orthostatic hypotension).",
       "wrong": {
-        "A": "مش ده: tachycardia متوقعة، فهي عبارة صحيحة ومش الإجابة المطلوبة.",
-        "B": "مش ده: الرعشة من الآثار الشائعة.",
-        "D": "مش ده: القلق والتوتر متوقعين، فهي عبارة صحيحة ومش الإجابة المطلوبة.",
-        "E": "مش ده: الصداع متوقع، فهي عبارة صحيحة ومش الإجابة المطلوبة."
+        "A": "Tachycardia and palpitations are classic expected beta-1 effects of epinephrine.\nسرعة القلب والخفقان من الآثار المتوقعة.",
+        "B": "Tremor is a classic expected beta-2 effect of epinephrine.\nالرعشة من الآثار المتوقعة.",
+        "D": "Anxiety is a common expected sympathomimetic effect of epinephrine.\nالقلق عرض شائع متوقع.",
+        "E": "Headache can occur transiently from elevated blood pressure after epinephrine.\nالصداع ممكن يحصل بعد epinephrine."
       },
-      "trap_ar": "epinephrine بيرفع الضغط؛ مفيش مانع مطلق في anaphylaxis.",
+      "trap_ar": "فخ الامتحان: تفويت كلمة NOT.",
       "source": "Epinephrine · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Epinephrine is a potent sympathomimetic (alpha-1, beta-1, beta-2 agonist) that raises blood pressure and heart rate, causing tachycardia, palpitations, tremor, anxiety, and headache. It does NOT cause orthostatic hypotension.",
+      "rule_en": "(1) Expected epinephrine auto-injector side effects: tachycardia, palpitations, tremor, anxiety, headache, transient elevated BP (pale skin). (2) Remember: there are NO absolute contraindications to epinephrine in true anaphylaxis!",
+      "rule_ar": "(1) الأعراض المتوقعة لـ epinephrine: سرعة نبض وخفقان ورعشة وقلق وصداع وارتفاع بسيط مؤقت في الضغط. (2) مفيش أي مانع مطلق لـ epinephrine في anaphylaxis الحقيقية!",
+      "trap_en": "Exam trap: missing NOT and picking tachycardia or tremor."
     },
     {
       "id": "QB-ID-03-O1",
@@ -12900,5 +12952,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 444
+  "goldEnrichedCount": 457
 }
