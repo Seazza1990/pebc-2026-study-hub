@@ -10685,20 +10685,21 @@
         "E": "Check LFTs"
       },
       "ans": "C",
-      "why_ar": "PMP/dispensing data.",
+      "why_ar": "المتابعة الموضوعية عبر برنامج مراقبة الوصفات بالمقاطعة (PMP وسجل الصرف) بتكشف الصرف المبكر، وتعدد الأطباء والصيدليات بدقة أكبر بكتير من مجرد سؤال المريض أو فحص حدقة العين أو عد الحبوب مرة واحدة.",
       "wrong": {
-        "A": "مش عملي.",
-        "B": "كلام المريض لوحده مش كفاية لكشف الـ misuse.",
-        "D": "عدّ مرة واحدة مش كفاية؛ السجلات أدق.",
-        "E": "مش مقياس للسوء استخدام."
+        "A": "Measuring pupil size only checks acute intoxication or withdrawal right now; it cannot reliably detect chronic opioid misuse or doctor-shopping.\nقياس حدقة العين بيكشف بس التسمم أو الانسحاب اللحظي حالياً، ومش عملي ولا دقيق لكشف سوء الاستخدام المزمن أو تعدد الأطباء.",
+        "B": "Self-report alone misses covert early refills and multiple prescribers; always pair conversation with objective dispensing history.\nكلام المريض لوحده مش كفاية، وممكن يخفي الصرف المبكر أو تعدد الوصفات؛ لازم تربط الحوار بسجل الصرف الموضوعي.",
+        "D": "A single pill count is easy to miss or manipulate; PMP dispensing records give longitudinal proof across pharmacies.\nعد الحبوب مرة واحدة مش كافي وممكن يتجاوزوه؛ سجلات الصرف وبرنامج PMP بتدّي صورة كاملة عبر الصيدليات.",
+        "E": "Liver function tests (LFTs) do not measure opioid misuse or diversion patterns.\nتحاليل وظائف الكبد ملهاش علاقة بقياس سوء استخدام الأفيونات أو صرفها المبكر."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "لو اعتمدت على سؤال المريض فقط أو فحص حدقة العين، هتقع في الفخ وتفوّت الصرف المبكر وتعدد الأطباء (doctor-shopping)؛ دايماً ارجع لسجل الصرف الموضوعي PMP الأول.",
       "source": "2025 opioid guideline ⚑",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Objective monitoring via the provincial prescription monitoring program (PMP/dispensing history) detects early refills, multiple prescribers, and overlapping pharmacies — far more reliable than self-report, pupil exam, or a single pill count.",
       "rule_en": "Opioid safety & misuse screening: check PMP/dispensing history (early refills, multiple prescribers/pharmacies) and consider risk-based urine drug testing; avoid stigma.",
-      "trap_en": "Relying purely on asking the patient or checking pupils misses covert doctor-shopping and early-refill patterns."
+      "trap_en": "Relying purely on asking the patient or checking pupils misses covert doctor-shopping and early-refill patterns.",
+      "rule_ar": "سلامة الأفيونات وكشف سوء الاستخدام: افحص دائماً برنامج مراقبة الوصفات (PMP) وسجل الصرف لرصد الصرف المبكر أو تعدد الأطباء والصيدليات، وفكّر في تحليل البول حسب درجة الخطر، بدون وصمة أو اتهام مباشر للمريض."
     },
     {
       "id": "RQ-CNS-125",
@@ -10852,20 +10853,21 @@
         "E": "Normeperidine accumulation (neurotoxicity, seizures)"
       },
       "ans": "E",
-      "why_ar": "normeperidine metabolite بيتراكم (خصوصاً كلى) → twitching وتشنجات.",
+      "why_ar": "ميبيريدين (Demerol®) بيتحول في الكبد لناتج سام اسمه نورميبيريدين (normeperidine) ليه نصف عمر طويل جداً (15–30 ساعة) وبيتراكم بسرعة مع تكرار الجرعات كل 4 ساعات أو ضعف الكلى؛ ولما يتراكم بيعمل هياج ورعشة عضلات (twitching/myoclonus) وتشنجات، ونالوكسون مش بيعكسها بل ممكن يسوّأ التشنجات.",
       "wrong": {
-        "A": "مش النمط.",
-        "B": "المريضة بتاخد الدوا.",
-        "C": "مش متوافق.",
-        "D": "⚑ ممكن مع MAOI."
+        "A": "True allergy presents with urticaria, angioedema, wheezing, or hypotension — not twitching and CNS restlessness.\nالحساسية الحقيقية بتيجي بطفح أو تورم أو صفير أو هبوط ضغط، مش برعشة وهياج عصبي.",
+        "B": "She is actively receiving scheduled meperidine every 4 hours, so opioid withdrawal does not fit this presentation.\nالمريضة بتاخد ميبيريدين بانتظام كل 4 ساعات حالياً، فده مش انسحاب أفيون.",
+        "C": "Acute restlessness and myoclonic twitching on q4h meperidine point specifically to normeperidine neurotoxicity rather than hypoglycemia.\nالرعشة والهياج العصبي مع تكرار ميبيريدين كل 4 ساعات علامة كلاسيكية لسمية normeperidine، مش هبوط سكر.",
+        "D": "Serotonin syndrome can occur if meperidine is combined with an MAOI or SSRI/SNRI, but no interacting serotonergic drug is mentioned in this stem.\nمتلازمة السيروتونين ممكن تحصل لو المريضة بتاخد مثبط MAOI أو دواء سيروتونين مع ميبيريدين، لكن السؤال مش ذاكر أي دواء متفاعل؛ عشان كده سمية normeperidine هي الأدق."
       },
-      "trap_ar": "none.",
+      "trap_ar": "لو شفت مريضة بعد قيصرية على ميبيريدين كل 4 ساعات وجالها رعشة وتوتر، متختارش انسحاب أفيون لأنها أصلاً بتاخد الدواء، ولا حساسية؛ الصح إنك تشخّص سمية normeperidine وتوقفه فوراً.",
       "source": "—",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Meperidine is metabolized to normeperidine, an active CNS-toxic metabolite with a long half-life that accumulates — especially with repeated dosing or renal impairment — causing agitation, myoclonus/twitching, delirium, and seizures (NOT reversible by naloxone!).",
       "rule_en": "Avoid repeated meperidine (Demerol®) doses (ISMP/Beers): normeperidine accumulates and triggers neurotoxicity/seizures — naloxone does NOT reverse normeperidine seizures!",
-      "trap_en": "Post-op twitching/restlessness on q4h meperidine is normeperidine toxicity, not simple opioid withdrawal or allergy."
+      "trap_en": "Post-op twitching/restlessness on q4h meperidine is normeperidine toxicity, not simple opioid withdrawal or allergy.",
+      "rule_ar": "تجنّب تكرار جرعات ميبيريدين (Demerol®) لتسكين الألم حسب ISMP Canada وBeers: لما يتكرر بيتراكم ناتج normeperidine السام ويعمل هياج ورعشة عضلات وتشنجات لا يعكسها نالوكسون؛ بدّله فوراً بهيدرومورفون أو مورفين."
     },
     {
       "id": "RQ-CNS-189",
@@ -11075,20 +11077,21 @@
         "E": "Tramadol"
       },
       "ans": "B",
-      "why_ar": "Canadian Pain Society (neuropathic pain): first-line = gabapentinoids (pregabalin/gabapentin)، TCAs، SNRIs. tramadol والـ opioids second/third line.",
+      "why_ar": "الألم العصبي بعد الحزام الناري (postherpetic neuralgia) بيحتاج أدوية الألم العصبي؛ وحسب إرشادات Canadian Pain Society، الخط الأول يشمل الجابابنتينويدات (pregabalin أو gabapentin)، ومضادات الاكتئاب ثلاثية الحلقات (TCAs زي amitriptyline، ويُفضّل nortriptyline بكبار السن)، وSNRIs (duloxetine أو venlafaxine). أما الأفيونات والترامادول فهما خط تاني أو تالت.",
       "wrong": {
-        "A": "غلط: acetaminophen مش فعال في الألم العصبي.",
-        "C": "غلط: الـ opioids القوية third-line عشان مخاطر الإدمان والأعراض.",
-        "D": "غلط: codeine ضعيف في الألم العصبي ومش من الخيارات الموصى بيها.",
-        "E": "غلط: tramadol second-line في الألم العصبي، بعد فشل الـ first-line."
+        "A": "Acetaminophen is ineffective as monotherapy for neuropathic pain like postherpetic neuralgia.\nباراسيتامول لوحده مش فعّال لعلاج الألم العصبي زي ألم ما بعد الحزام الناري.",
+        "C": "Strong opioids such as morphine are reserved as later-line options due to dependence, sedation, and adverse-effect risks.\nالأفيونات القوية زي المورفين خط تالت بسبب مخاطر الاعتماد والنعاس والأعراض الجانبية.",
+        "D": "Codeine has poor efficacy for neuropathic pain and variable CYP2D6 metabolism, so it is not recommended here.\nالكوديين ضعيف جداً للألم العصبي وتكسيره متقلب حسب CYP2D6، فمش خيار مناسب هنا.",
+        "E": "Tramadol is considered a second-line choice for neuropathic pain only after first-line agents fail or are not tolerated.\nالترامادول خط تاني للألم العصبي، وميتاخدش إلا لو فشلت أدوية الخط الأول أو مريض ماستحملهاش."
       },
-      "trap_ar": "افتكار إن الألم الشديد = opioid؛ الألم العصبي ليه أدوية خاصة.",
+      "trap_ar": "مش معنى إن الألم شديد إنك تجري على مورفين أو كوديين؛ الألم العصبي استجابته ضعيفة لباراسيتامول والأفيونات قصيرة المفعول، فلازم تختار دواء أعصاب خط أول.",
       "source": "Canadian Pain Society neuropathic pain guideline ⚑ · recall May 2017",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Postherpetic neuralgia is neuropathic pain. Per Canadian Pain Society guidelines, first-line choices are gabapentinoids (pregabalin/gabapentin), TCAs (amitriptyline — prefer nortriptyline in older adults for less anticholinergic burden), and SNRIs (duloxetine/venlafaxine); opioids and tramadol are second/third line.",
       "rule_en": "Neuropathic pain first-line (CPS): gabapentinoids (pregabalin/gabapentin), TCAs (nortriptyline preferred in elderly), and SNRIs (duloxetine). Reserve opioids/tramadol for later lines.",
-      "trap_en": "Severe pain does NOT automatically call for morphine or codeine — neuropathic pain responds poorly to acetaminophen or short-acting opioids alone."
+      "trap_en": "Severe pain does NOT automatically call for morphine or codeine — neuropathic pain responds poorly to acetaminophen or short-acting opioids alone.",
+      "rule_ar": "الخط الأول للألم العصبي في كندا (CPS): جابابنتينويدات (pregabalin أو gabapentin)، أو TCAs (يفضّل nortriptyline بكبار السن لتقليل أعراض الكولين)، أو SNRIs (duloxetine). احتفظ بالترامادول والأفيونات للخط التاني والتالت فقط."
     },
     {
       "id": "RQ-CNS-324",
@@ -11326,20 +11329,21 @@
         "E": "Ankle sprain day 1"
       },
       "ans": "C",
-      "why_ar": "الاستخدام غير المصرح به (off-label) للاصقة nitroglycerin بربع جرعة (0.2 mg/h تقريباً) على موضع الوتر المزمن (زي Achilles أو الكوع) بيحفز التئام الأوتار عبر أكسيد النيتريك.",
+      "why_ar": "الاستخدام غير المصرح به (off-label) للصقة النيتروجليسرين بجرعة منخفضة (ربع لصقة 5 مجم/24 ساعة تقريباً فوق الوتر المصاب) ليه أدلة إنه بيساعد التئام الكولاجين عبر أكسيد النيتريك في التهاب الأوتار المزمن (زي وتر أخيل، ومرفق التنس، والكتف المدور).",
       "wrong": {
-        "A": "الكسر الإجهادي علاجه راحة وتقليل حمل؛ النيترو للـtendinopathy المزمن.",
-        "B": "الخلع علاجه ردّ المفصل.",
-        "D": "قطع الرباط الصليبي علاجه جراحة/تأهيل.",
-        "E": "الالتواء الحاد علاجه RICE/مسكنات، مش نيترو."
+        "A": "A tibial stress fracture is treated with rest, offloading, and bone healing — not topical nitroglycerin.\nالكسر الإجهادي بيتعالج بالراحة وتقليل الحمل عشان العضم يلتئم، مش بلصقة نيتروجليسرين.",
+        "B": "Shoulder dislocation requires urgent reduction and stabilization/rehabilitation.\nخلع الكتف علاجه ردّ المفصل وتثبيته والتأهيل الطبيعي.",
+        "D": "An ACL tear is a ligament injury managed with rehabilitation or surgical reconstruction, not nitroglycerin patches.\nقطع الرباط الصليبي إصابة رباط بتتعالج بالتأهيل أو الجراحة، مش بلصقة النيتروجليسرين.",
+        "E": "A day-1 acute ankle sprain is managed with RICE/early mobilization and standard analgesics, not chronic tendinopathy therapy.\nالتواء الكاحل الحاد باليوم الأول علاجه كمادات ودعم وحركة تدريجية ومسكنات، مش علاج أوتار مزمن."
       },
-      "trap_ar": "stress fracture.",
+      "trap_ar": "متختارش الكسور الإجهادية أو قطع الرباط الصليبي أو التواء الكاحل اليوم الأول؛ لصقة النيتروجليسرين مخصصة لالتهاب الأوتار المزمن فقط.",
       "source": "⚑ sports medicine",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Low-dose topical glyceryl trinitrate (nitroglycerin patch, roughly one-quarter of a 5 mg/24 h patch applied directly over the tender tendon) has off-label evidence supporting collagen healing via nitric oxide in chronic tendinopathies (Achilles, lateral epicondylitis, rotator cuff).",
       "rule_en": "Off-label topical nitroglycerin patch: chronic tendinopathy (Achilles, tennis elbow, rotator cuff) — avoid concurrent PDE5 inhibitors and counsel on headache.",
-      "trap_en": "Do NOT pick acute fractures, ACL tears, or day-1 ankle sprains; reserve for chronic tendinopathy."
+      "trap_en": "Do NOT pick acute fractures, ACL tears, or day-1 ankle sprains; reserve for chronic tendinopathy.",
+      "rule_ar": "الاستخدام off-label للصقة النيتروجليسرين الموضعية: فقط لالتهاب الأوتار المزمن (أخيل، مرفق التنس، الكتف المدور). ممنوع جمعها مع مثبطات PDE5، ولازم تنبّه المريض من الصداع المحتمل."
     },
     {
       "id": "RQ-MSK-045",
@@ -19647,9 +19651,9 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CNS-11 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Standard Canadian oral Morphine Milligram Equivalent (MME) conversion factors (RxFiles / McMaster 2025): Oxycodone PO = 1.5 (1 mg oxycodone ≈ 1.5 mg oral morphine — CORRECT!). Check the swapped distractors: Morphine PO = 1 (baseline reference, NOT 5!), Hydromorphone PO = 5 (NOT 1.5!), Codeine PO = 0.15 (NOT 1.5!), Tramadol PO = 0.1–0.2 (NOT 5!).",
-      "rule_en": "PEBC Oral MME Conversion Table (Multiply PO mg/day by Factor!): Morphine = 1 | Oxycodone = 1.5 | Hydromorphone = 5 | Codeine = 0.15 | Tramadol = 0.1–0.2 | Meperidine = 0.1 (avoid!). (Shortcut: 10 mg PO morphine = ~6.7 mg oxycodone = 2 mg hydromorphone = ~67 mg codeine!).",
-      "rule_ar": "جدول تحويل MME بالفم (احفظه صم!): مورفين = 1 | أوكسيكودون = 1.5 | هيدرومورفون = 5 | كودايين = 0.15 | ترامادول = 0.1–0.2. (المرجع: 10 مجم مورفين ≈ 2 مجم هيدرومورفون ≈ 6.7 مجم أوكسيكودون).",
-      "trap_en": "Classic decimal & swap trap! Codeine = 0.15 vs Oxycodone = 1.5 | Hydromorphone = 5 vs Morphine = 1! Write them down on scratch paper on exam day!",
+      "rule_en": "PEBC Oral MME Conversion Table (multiply PO mg/day by the factor):\nMorphine equals 1.\nOxycodone equals 1.5.\nHydromorphone equals 5.\nCodeine equals 0.15.\nTramadol equals 0.1–0.2.\nMeperidine equals 0.1 (avoid clinically due to normeperidine toxicity!).\nQuick anchor: 10 mg PO morphine is roughly 6.7 mg PO oxycodone, 2 mg PO hydromorphone, or about 67 mg PO codeine.",
+      "rule_ar": "جدول تحويل MME بالفم (اضرب جرعة الفم اليومية في المعامل):\nمورفين يساوي 1.\nأوكسيكودون يساوي 1.5.\nهيدرومورفون يساوي 5.\nكودايين يساوي 0.15.\nترامادول يساوي 0.1–0.2.\nميبيريدين يساوي 0.1 (تجنبه سريرياً بسبب سمية normeperidine!).\nمرجع سريع: 10 مجم مورفين فموي تعادل تقريباً 6.7 مجم أوكسيكودون، أو 2 مجم هيدرومورفون، أو حوالي 67 مجم كودايين.",
+      "trap_en": "Classic decimal and swap trap: Codeine is 0.15 (NOT 1.5!), whereas Oxycodone is 1.5. Hydromorphone is 5 (NOT 1!), whereas Morphine is 1. Write the exact 5 factors down on exam scratch paper first.",
       "gold": true
     },
     {
@@ -19664,7 +19668,7 @@
         "E": "2 mg"
       },
       "ans": "B",
-      "why_ar": "عند التبديل من أفيون لآخر، التعود على الأول مش بيتنقل بالكامل للتاني (incomplete cross-tolerance)، عشان كده لازم ننقص الجرعة المحسوبة بنسبة 25–50% كإجراء أمان! هنا المحسوب 12 مجم/يوم ← ننقص 25–50% تطلع البداية الصح 6–9 مجم/يوم!",
+      "why_ar": "عند التبديل من أفيون لآخر، التحمل (tolerance) على الدواء الأول مش بيتنقل بالكامل للدواء التاني (incomplete cross-tolerance)؛ عشان كده كإجراء أمان لازم تخفض الجرعة المكافئة المحسوبة بنسبة 25–50%. هنا المحسوب 12 مجم/يوم، فلما نخفض 25–50% تطلع البداية الآمنة 6–9 مجم/يوم!",
       "wrong": {
         "A": "Starting the full 12 mg/day ignores incomplete cross-tolerance and risks fatal overdose/respiratory depression!\nالبدء بـ 12 مجم كاملة يتجاهل قاعدة الأمان ويعرّض المريض لجرعة زائدة قاتلة!",
         "C": "Doubling to 24 mg/day is a catastrophic 2× overdose!\nمضاعفة الجرعة لـ 24 مجم خطأ قاتل!",
@@ -19693,21 +19697,21 @@
         "E": "Codeine 15 mg"
       },
       "ans": "C",
-      "why_ar": "جرعة الطوارئ (breakthrough) بتكون 10–15% من إجمالي الجرعة اليومية للأفيون الممتد (ويُفضّل من نفس الدواء الفوري IR!). هنا المريض بياخد 12 مجم مرتين = 24 مجم/يوم ← 10–15% من 24 = 2.4 إلى 3.6 مجم ← الأقرب عملياً هو hydromorphone IR 2–4 مجم عند اللزوم!",
+      "why_ar": "جرعة الطوارئ (breakthrough) بتتحسب كنسبة 10–15% من إجمالي الجرعة اليومية الثابتة للأفيون الممتد (ويفضّل نفس المادة بس فورية IR). هنا المريض بياخد 12 مجم مرتين باليوم يعني الإجمالي 24 مجم/يوم؛ و10–15% من 24 تساوي 2.4 إلى 3.6 مجم، فالأقرب عملياً هو hydromorphone IR 2–4 مجم عند اللزوم.",
       "wrong": {
         "A": "0.5 mg IR is only ~2% of 24 mg/day — far too small to relieve breakthrough pain.\nجرعة 0.5 مجم تمثل 2% فقط، ضعيفة جداً للألم الاختراقي.",
         "B": "12 mg IR is 50% of the entire daily dose (a full scheduled q12h dose!) — severe overdose risk!\nجرعة 12 مجم هي نص جرعة اليوم كله — خطر تسمم شديد!",
         "D": "Oral morphine 60 mg equals ~12 mg hydromorphone (50% of daily dose!) — huge overdose AND wrong opioid molecule.\n60 مجم مورفين تعادل 12 مجم هيدرومورفون — جرعة زائدة خطيرة ودواء مختلف!",
         "E": "Codeine 15 mg is subtherapeutic (~2.25 MME vs 10–18 MME needed!) and adds CYP2D6 variability.\n15 مجم كودايين ضعيفة جداً ولا تكافئ 10–15% من الهيدرومورفون."
       },
-      "trap_ar": "انتبه: 12 مجم مرتين في اليوم = 24 مجم يومياً (مش 12!)، و10–15% منها = 2.4–3.6 مجم ← يعني 2–4 مجم IR!",
+      "trap_ar": "انتبه للحسبة: 12 مجم مرتين في اليوم تساوي 24 مجم يومياً (مش 12!)، و10–15% منها تطلع 2.4–3.6 مجم، يعني الاختيار الصح هو 2–4 مجم IR عند اللزوم.",
       "source": "PEBC 2026 Original QB (CNS-11, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – CNS-11 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "Standard breakthrough (rescue) immediate-release (IR) opioid dosing is 10–15% of the TOTAL daily scheduled opioid dose (given q4h PRN, or q1h PRN in palliative care; using the SAME opioid molecule when possible!). Here: hydromorphone CR 12 mg q12h = 24 mg/day total → 10–15% of 24 mg = 2.4–3.6 mg IR → round neatly to hydromorphone IR 2–4 mg PRN!",
+      "why_en": "Standard breakthrough (rescue) immediate-release (IR) opioid dosing is 10–15% of the TOTAL daily scheduled opioid dose (given q4h PRN, or q1h PRN in palliative care; use the same opioid molecule whenever possible). Here, hydromorphone CR 12 mg q12h equals 24 mg/day total; 10–15% of 24 mg is 2.4–3.6 mg IR, which rounds practically to hydromorphone IR 2–4 mg PRN.",
       "rule_en": "Breakthrough Opioid Calculation: Breakthrough IR dose = 10–15% of Total Daily Scheduled Dose (TDD)! (Reassess regularly: if patient needs ≥3–4 breakthrough doses/day for uncontrolled pain, consider increasing scheduled CR dose by ~25% — unless palliative!). Use SAME opioid (IR) when feasible.",
-      "rule_ar": "حساب جرعة الطوارئ للأفيون: 10–15% من إجمالي الجرعة اليومية الثابتة! (يفضّل نفس الدواء الفوري IR). لو المريض احتاج أكتر من 3–4 جرعات طوارئ يومياً ← فكّر في مراجعة الجرعة الأساسية.",
-      "trap_en": "Quick math check: CR 12 mg q12h = 24 mg/day (NOT 12 mg/day!). 10% of 24 = 2.4 mg, 15% of 24 = 3.6 mg → IR 2–4 mg PRN!",
+      "rule_ar": "حساب جرعة الطوارئ للأفيون: 10–15% من إجمالي الجرعة اليومية الثابتة (يفضّل نفس الدواء الفوري IR). لو المريض احتاج أكتر من 3–4 جرعات طوارئ يومياً، لازم تراجع الطبيب عشان يزود أو يعيد ضبط الجرعة الأساسية.",
+      "trap_en": "Quick math check: CR 12 mg q12h equals 24 mg/day total (NOT 12 mg/day!). Taking 10% of 24 gives 2.4 mg and 15% gives 3.6 mg, so choose IR 2–4 mg PRN.",
       "gold": true
     },
     {
@@ -19734,8 +19738,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CNS-11 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Codeine is a prodrug with almost zero intrinsic analgesia — it MUST be O-demethylated by CYP2D6 into active MORPHINE to work! Fluoxetine (along with paroxetine, bupropion, quinidine!) is a STRONG CYP2D6 inhibitor, blocking conversion to morphine so codeine literally 'does nothing' (just like genetic CYP2D6 poor metabolizers!). Fix: switch to an analgesic unaffected by CYP2D6 (NSAID/APAP, or if an opioid is truly needed, low-dose morphine/hydromorphone — NOT tramadol, which also needs CYP2D6!).",
-      "rule_en": "CYP2D6 Prodrug Opioid Failure (PEBC Top 5 DDI!): Codeine (→ morphine) & Tramadol (→ O-desmethyltramadol M1) REQUIRE CYP2D6! Strong CYP2D6 inhibitors (FLUOXETINE, PAROXETINE, BUPROPION!) → NO pain relief! (Opposite risk: CYP2D6 ultra-rapid metabolizers → toxic morphine spike — fatal in children <12 & breastfeeding!). Safe alternative SSRIs: sertraline/escitalopram; or switch analgesic to APAP/NSAID/morphine.",
-      "rule_ar": "فشل الكودايين والترامادول بسبب CYP2D6: كلاهما يحتاج CYP2D6 للتحوّل للشكل الفعّال! مثبطات CYP2D6 القوية (fluoxetine، paroxetine، bupropion) ← تمنع المفعول تماماً! (والعكس: شديدو التكسير ← تسمم خطير في الأطفال والمرضعات!).",
+      "rule_en": "CYP2D6 Prodrug Opioid Failure (PEBC Top 5 DDI):\nCodeine (must convert to morphine) and tramadol (must convert to active M1 metabolite) both REQUIRE CYP2D6.\nWhen a patient takes a strong CYP2D6 inhibitor (fluoxetine, paroxetine, or bupropion), conversion is blocked, giving NO pain relief.\nOpposite risk: CYP2D6 ultra-rapid metabolizers convert too fast and spike toxic morphine (fatal in children < 12 [less than 12] and breastfeeding infants!).\nSafe SSRI alternatives are sertraline or escitalopram; or switch the analgesic to acetaminophen, an NSAID, or morphine.",
+      "rule_ar": "فشل الكودايين والترامادول بسبب CYP2D6:\nكلاهما محتاج إنزيم CYP2D6 عشان يتحوّل للشكل الفعّال (كودايين يتحوّل لمورفين، وترامادول للمركب النشط M1).\nلما المريض ياخد مثبط CYP2D6 قوي (fluoxetine أو paroxetine أو bupropion)، التحويل بيقف ومفيش أي تسكين.\nوالعكس: أصحاب الأيض فائق السرعة بيتسمموا بمستويات مورفين عالية جداً (خطر قاتل في الأطفال أقل من 12 سنة والرضّع!).\nالبدائل الآمنة: sertraline أو escitalopram كمضاد اكتئاب، أو بدّل المسكن لباراسيتامول أو NSAID أو مورفين.",
       "trap_en": "Memorize the Big 3 Strong CYP2D6 Inhibitors: Fluoxetine, Paroxetine, Bupropion — they ALL sabotage Codeine, Tramadol, AND Tamoxifen!",
       "gold": true
     },
@@ -19763,8 +19767,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CNS-11 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Tramadol is an atypical opioid that ALSO inhibits serotonin and norepinephrine reuptake (SNRI-like!). Combining tramadol with another serotonergic agent — especially an SNRI like VENLAFAXINE (or SSRIs, MAOIs, linezolid, dextromethorphan) — produces additive serotonergic excess and the HIGHEST risk of life-threatening SEROTONIN SYNDROME (agitation, clonus, hyperreflexia, hyperthermia, diaphoresis, tachycardia)! By contrast, phenanthrene opioids like morphine, hydromorphone, and oxycodone carry minimal direct serotonergic risk.",
-      "rule_en": "Opioids & Serotonin Syndrome Risk (High → Low): HIGHEST = Meperidine, TRAMADOL, Methadone, Fentanyl (+ linezolid, MAOIs, SNRIs/SSRIs!). LOWEST/SAFEST = Morphine, Hydromorphone, Oxycodone! Bonus tramadol red flags: seizures (esp. w/ bupropion/TCAs!), hypoglycemia, hyponatremia, CDSA Schedule I in Canada!",
-      "rule_ar": "خطر متلازمة السيروتونين مع الأفيونات: الأعلى ← tramadol، meperidine، methadone، fentanyl (خصوصاً مع SNRI/SSRI/MAOI/linezolid). الأقل والأكثر أماناً ← morphine، hydromorphone، oxycodone! ولا تنس إن tramadol يسبب تشنجات وهبوط سكر.",
+      "rule_en": "Opioids and Serotonin Syndrome Risk (High to Low):\nHighest risk opioids are meperidine, tramadol, methadone, and fentanyl — especially when combined with linezolid, MAOIs, SNRIs, or SSRIs.\nLowest/safest opioids are morphine, hydromorphone, and oxycodone.\nAdditional tramadol red flags: lowers seizure threshold (especially with bupropion or TCAs), can cause hypoglycemia and hyponatremia, and is CDSA Schedule I in Canada.",
+      "rule_ar": "خطر متلازمة السيروتونين مع الأفيونات (من الأعلى للأقل):\nالأعلى خطراً: tramadol وmeperidine وmethadone وfentanyl (خصوصاً مع SNRI أو SSRI أو MAOI أو linezolid).\nالأقل والأأمن: morphine وhydromorphone وoxycodone.\nتحذيرات إضافية لترامادول: يسبب تشنجات (خاصة مع bupropion وTCAs) وهبوط سكر ونقص صوديوم، ومُدرج جدول I تحت قانون CDSA الكندي.",
       "trap_en": "Always circle TRAMADOL (and meperidine/fentanyl/methadone!) when a question asks about serotonin syndrome with an opioid — morphine/hydromorphone are the safer picks!",
       "gold": true
     },
@@ -19792,8 +19796,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CNS-11 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Combining a scheduled opioid (morphine SR) with a benzodiazepine (clonazepam) in a 66-year-old with COPD creates a TRIPLE respiratory-depression threat (Health Canada boxed warning!). Never casually dispense it! Best pharmacist action: contact the prescriber about fatal respiratory-depression risk, suggest safer non-benzo anxiety options (e.g., SSRI/SNRI/CBT), and ALWAYS offer/provide a take-home NALOXONE kit with education!",
-      "rule_en": "High-Risk Opioid Respiratory Depression Triad (Health Canada Warning): Opioid + Benzodiazepine OR Gabapentinoid (pregabalin/gabapentin!) OR Alcohol + Risk Factors (age ≥65, COPD/OSA, renal impairment!) → avoid co-prescribing if possible, use lowest effective doses, AND ALWAYS co-dispense Take-Home Naloxone (THN)!",
-      "rule_ar": "تحذير Health Canada لكتم التنفس القاتل: جمع أفيون، بنزوديازيبين (أو gabapentinoid أو كحول) مع عوامل خطر (≥65 سنة، COPD، انقطاع نفس بالنوم، كلى) ← ناقش البديل مع الطبيب واصرف عدة naloxone منزلية دائماً!",
+      "rule_en": "High-Risk Opioid Respiratory Depression Triad (Health Canada Warning):\nCombining an opioid with a benzodiazepine, gabapentinoid (pregabalin or gabapentin), or alcohol — especially with risk factors (age ≥ 65 [greater than or equal to 65], COPD, OSA, or renal impairment) — sharply raises fatal respiratory depression risk.\nWhen you see this combination, contact the prescriber to avoid co-prescribing if possible, use lowest effective doses, and ALWAYS co-dispense a free Take-Home Naloxone (THN) kit.",
+      "rule_ar": "تحذير Health Canada لكتم التنفس القاتل:\nجمع أفيون مع بنزوديازيبين أو جابابنتينويد (pregabalin أو gabapentin) أو كحول — خصوصاً مع عوامل خطر (عمر ≥ 65 سنة [أكبر من أو يساوي 65]، COPD، انقطاع نفس بالنوم، أو ضعف كلى) — بيرفع جداً خطر كتم النفس القاتل.\nلما تقابلك الحالة دي، ناقش البديل مع الطبيب، واستخدم أقل جرعة فعالة، واصرف دايماً طقم naloxone منزلي مجاني.",
       "trap_en": "Option E ('switch to tramadol') is a sneaky trap — tramadol IS still an opioid and still causes respiratory depression with clonazepam in COPD!",
       "gold": true
     },
@@ -19845,7 +19849,7 @@
         "D": "Osteoarthritis failing acetaminophen is typically treated with topical/oral NSAIDs/exercise/physio first, though not an absolute AUD-level ban.\nالخشونة لا تُعد مانعاً مطلقاً مثل إدمان الكحول النشط.",
         "E": "Diabetes alone is not a strong contraindication to an opioid trial.\nالسكري وحده ليس مانعاً مطلقاً."
       },
-      "trap_ar": "فرق الامتحان: فوق 65 = حذر وجرعة صغيرة | إدمان كحول نشط (أو جرعة زائدة سابقة) = منع قوي!",
+      "trap_ar": "فرق الامتحان المهم: عمر أكبر من 65 سنة لوحده يعني حذر وبداية بجرعة صغيرة (مش منع مطلق)، لكن إدمان كحول نشط أو جرعة زائدة سابقة يعني منع قوي لبدء تجربة أفيون.",
       "source": "PEBC 2026 Original QB (CNS-11, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – CNS-11 (Dec 2026 original Canadian PEBC-style MCQ).",
@@ -19909,7 +19913,7 @@
       "auditNote": "Added from Drive QB – CNS-11 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Read 'EXCEPT'! Under Canadian Pain Society neuropathic pain guidelines, FIRST-line classes are: (1) Gabapentinoids (gabapentin, pregabalin), (2) Tricyclic antidepressants (TCAs — amitriptyline, nortriptyline, desipramine), and (3) SNRIs (duloxetine, venlafaxine). TRAMADOL (and controlled-release strong opioids!) is SECOND-line — NOT first-line!",
       "rule_en": "Chronic Neuropathic Pain Tiers (Canadian Pain Society): 1st-LINE = Gabapentinoids (gabapentin, pregabalin), TCAs (prefer nortriptyline in older adults!), SNRIs (duloxetine, venlafaxine). 2nd-LINE = Tramadol & CR strong opioids. 3rd-LINE = Cannabinoids (selected). 4th-LINE = Topical lidocaine, SSRIs, carbamazepine (exception: trigeminal neuralgia = carbamazepine 1st-line!).",
-      "rule_ar": "ترتيب علاج الألم العصبي في كندا: الخط الأول ← gabapentinoids، TCAs (نورتريبتيلين في كبار السن)، SNRIs (دولوكستين، فينلافاكسين). الخط التاني ← tramadol والأفيونات الممتدة! (استثناء: ألم العصب الخامس = carbamazepine خط أول!).",
+      "rule_ar": "ترتيب علاج الألم العصبي في كندا:\nالخط الأول: gabapentinoids، أو TCAs (يفضل nortriptyline بكبار السن)، أو SNRIs (duloxetine وvenlafaxine).\nالخط التاني: tramadol والأفيونات الممتدة.\nالاستثناء الوحيد: ألم العصب الخامس (trigeminal neuralgia) خطه الأول هو carbamazepine أو oxcarbazepine.",
       "trap_en": "Also remember the ONE exception where carbamazepine IS 1st-line: trigeminal neuralgia (TGN)!",
       "gold": true
     },
@@ -19968,7 +19972,7 @@
       "why_en": "Duloxetine is heavily metabolized by CYP1A2 (and CYP2D6). Strong CYP1A2 inhibitors — specifically CIPROFLOXACIN and FLUVOXAMINE — dramatically spike duloxetine plasma levels (serotonin toxicity, hepatotoxicity, hypertension, severe nausea/sedation)! Per the Health Canada Cymbalta® Product Monograph, co-administration with strong CYP1A2 inhibitors (ciprofloxacin, fluvoxamine) is NOT recommended / AVOIDED (contraindicated in US/EU labels; choose a non-CYP1A2-inhibiting UTI antibiotic like nitrofurantoin or fosfomycin!).",
       "rule_en": "CYP1A2 Strong Inhibitors & Classic Drug Targets (PEBC Gold List!): Inhibitors = CIPROFLOXACIN, FLUVOXAMINE! (Smoking = CYP1A2 INDUCER!). Victim Drugs (levels SPIKE when inhibited / after quitting smoking!): DULOXETINE, CLOZAPINE, OLANZAPINE, THEOPHYLLINE, RASAGILINE (cap 0.5 mg!), TIZANIDINE (severe hypotension — CI!), ROPINIROLE!",
       "rule_ar": "أقوى مثبطات CYP1A2: ciprofloxacin وfluvoxamine! أهم الأدوية اللي مستواها يضرب في السما معاهم (أو بعد الإقلاع عن التدخين): duloxetine، clozapine، olanzapine، theophylline، rasagiline (أقصى 0.5 مجم!)، tizanidine (ممنوع تماماً)، ropinirole!",
-      "trap_en": "Note BOTH direction and pair: Ciprofloxacin + Duloxetine = CYP1A2 inhibition → ↑↑ duloxetine levels! (Swap UTI drug to nitrofurantoin/TMP-SMX if renal/allergy permits!).",
+      "trap_en": "Watch BOTH the pair and direction: ciprofloxacin + duloxetine causes strong CYP1A2 inhibition, sharply raising duloxetine levels (contraindicated!). Switch the UTI antibiotic to nitrofurantoin or TMP-SMX if renal function and allergies allow.",
       "gold": true
     },
     {
@@ -19995,8 +19999,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CNS-11 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "At 26 weeks' gestation, ALL systemic NSAIDs (ibuprofen, naproxen, ketorolac, full-dose ASA 650 mg!) MUST BE AVOIDED! Per Health Canada safety advisory (starting at 20 WEEKS!), fetal renal dysfunction causes OLIGOHYDRAMNIOS (low amniotic fluid!) — and starting at ~28–30 weeks, premature closure of the fetal ductus arteriosus occurs! Acetaminophen is the FIRST-line safe analgesic throughout ALL trimesters of pregnancy!",
-      "rule_en": "NSAIDs in Pregnancy — Health Canada Two-Cutoff Rule: ≥20 WEEKS → AVOID systemic NSAIDs (fetal renal dysfunction → oligohydramnios; if unavoidable <30 wk, shortest duration + lowest dose + ultrasound monitoring!). ≥28–30 WEEKS → STRICTLY CONTRAINDICATED (premature closure of ductus arteriosus!). SAFE all trimesters = ACETAMINOPHEN! (Note: low-dose ASA 81–162 mg for preeclampsia prophylaxis is the exception!).",
-      "rule_ar": "قاعدة الحدين للـ NSAIDs في الحمل (Health Canada): من أول 20 أسبوع ← تجنبها (نقص السائل الأمنيوسي)! من 28–30 أسبوع ← ممنوعة تماماً (إغلاق القناة الشريانية للجنين)! الآمن طوال الحمل = باراسيتامول! (الاستثناء: الأسبرين الوقائي 81 مجم).",
+      "rule_en": "NSAIDs in Pregnancy — Health Canada Two-Cutoff Rule:\nAt ≥ 20 weeks gestation (greater than or equal to 20 weeks), AVOID systemic NSAIDs because they impair fetal renal function and lower amniotic fluid (oligohydramnios). If truly unavoidable before 30 weeks, use the lowest dose for the shortest time with ultrasound monitoring.\nAt ≥ 28–30 weeks (greater than or equal to 28–30 weeks), systemic NSAIDs are STRICTLY CONTRAINDICATED due to premature closure of the ductus arteriosus.\nAcetaminophen is the #1 safe analgesic across all trimesters. Exception: prescriber-directed low-dose ASA (81–162 mg/day) for preeclampsia prevention is safe and recommended.",
+      "rule_ar": "قاعدة الحدين للـ NSAIDs في الحمل (Health Canada):\nمن أول ≥ 20 أسبوعاً (أكبر من أو يساوي 20 أسبوعاً): تجنّب كل مسكنات NSAIDs الجهازية لأنها بتضر كلى الجنين وتنقص السائل الأمنيوسي.\nمن أول ≥ 28–30 أسبوعاً (أكبر من أو يساوي 28–30 أسبوعاً): ممنوعة منعاً تاماً لأنها بتقفل القناة الشريانية بقلب الجنين بدري.\nالمسكن الآمن طوال الحمل هو باراسيتامول. الاستثناء الوحيد: الأسبرين الوقائي بجرعة صغيرة (81–162 مجم/يوم) لمنع تسمم الحمل.",
       "trap_en": "Update from old 3rd-trimester-only teaching: Health Canada's warning starts at 20 WEEKS (so 26 weeks is already NO NSAIDs!). Pick acetaminophen!",
       "gold": true
     },
@@ -20023,9 +20027,9 @@
       "source": "PEBC 2026 Original QB (CNS-11, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – CNS-11 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "This patient is on an ACE inhibitor (lisinopril) PLUS a diuretic (HCTZ)! Adding ANY systemic NSAID (ibuprofen OR naproxen!) completes the deadly 'TRIPLE WHAMMY' → acute kidney injury (AKI)! How? Diuretic lowers volume, NSAID constricts the AFFERENT arteriole, and ACEi dilates the EFFERENT arteriole → glomerular filtration pressure crashes! Best OTC advice: recommend ACETAMINOPHEN (no renal hemodynamic hit!) and avoid ALL oral NSAIDs!",
-      "rule_en": "The 'Triple Whammy' (AKI Mechanism!): ACEi/ARB (dilates EFFERENT arteriole) + Diuretic (volume depletion) + Systemic NSAID (constricts AFFERENT arteriole) → acute glomerular pressure collapse → ACUTE KIDNEY INJURY (highest risk first 30 days & elderly/dehydrated!). Also avoid NSAIDs in HF, CKD, GI bleed! Safe OTC choice = Acetaminophen (or topical diclofenac carefully if localized!).",
-      "rule_ar": "الضربة الثلاثية (Triple Whammy): ACEi/ARB (يوسّع الخارج)، مدر بول (ينقص الحجم)، NSAID (يضيّق الداخل) ← هبوط ضغط التصفية وفشل كلوي حاد! الحل: باراسيتامول وتجنب كل الـ NSAIDs الفموية!",
+      "why_en": "This patient is on an ACE inhibitor (lisinopril) PLUS a diuretic (HCTZ). Adding ANY systemic NSAID (ibuprofen or naproxen) completes the deadly 'Triple Whammy' and can trigger acute kidney injury (AKI): the diuretic lowers volume, the NSAID constricts the afferent arteriole, and the ACE inhibitor dilates the efferent arteriole, crashing glomerular filtration pressure. Best OTC advice is to recommend acetaminophen and avoid all oral NSAIDs.",
+      "rule_en": "The 'Triple Whammy' AKI Mechanism:\nCombining an ACEi/ARB (dilates the efferent arteriole), a diuretic (depletes volume), and a systemic NSAID (constricts the afferent arteriole) collapses glomerular pressure and causes acute kidney injury — highest risk occurs in the first 30 days and in older or dehydrated patients.\nAlso avoid oral NSAIDs in heart failure, CKD, and active GI bleed. Safe OTC pick is acetaminophen (or carefully selected topical diclofenac if pain is localized and superficial).",
+      "rule_ar": "آلية الضربة الثلاثية للكلى (Triple Whammy):\nجمع مثبط ACEi أو ARB (يوسّع الشريان الخارج)، مع مدر بول (ينقص الحجم)، مع NSAID جهازي (يضيّق الشريان الداخل) بيوقع ضغط التصفية الكلوي وبيعمل فشل كلوي حاد (أعلى خطر بأول 30 يوماً أو مع كبار السن والجفاف).\nكمان تجنّب NSAIDs الفموية في فشل القلب وضعف الكلى ونزيف المعدة. الاختيار الآمن OTC هو باراسيتامول (أو جل ديكلوفيناك موضعي بحذر لمفصل سطحي).",
       "trap_en": "Option D ('take naproxen instead') traps students thinking naproxen is 'heart-safe' — it IS safer for CV events than diclofenac, NOT safer for the Triple Whammy kidney hit!",
       "gold": true
     },
@@ -20053,8 +20057,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CNS-11 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Naloxone (intranasal Narcan® 4 mg or IM 0.4 mg) is a competitive opioid antagonist with a SHORT duration of action (~30–90 minutes!). Most opioids (especially morphine CR, hydromorphone CR, methadone, fentanyl, oxycodone!) last MUCH LONGER — so fatal RE-NARCOTIZATION (return of respiratory depression!) happens once naloxone wears off! Therefore: give naloxone, CALL 911, stay with the person, and repeat q2–3 minutes if unresponsive! Note: in Canada, Take-Home Naloxone is NON-prescription (Schedule II / provincial free public programs)!",
-      "rule_en": "Naloxone Emergency Rules (Canada): (1) NON-prescription in Canada (Schedule II / free THN kits!). (2) Routes: Intranasal (4 mg) or IM (0.4 mg) — NOT oral (high first-pass!). (3) Duration ONLY 30–90 min (SHORTER than most opioids → RE-NARCOTIZATION!). (4) ALWAYS call 911, give rescue breaths/CPR, repeat q2–3 min if no response, and STAY until EMS arrives!",
-      "rule_ar": "قواعد النالوكسون في كندا: (1) بدون روشتة (وبرامج مجانية THN). (2) بالأنف أو بالعضل (مش بالفم!). (3) مفعوله 30–90 دقيقة فقط ← يرجع كتم التنفس! (4) اتصل 911 فوراً، كرر كل 2–3 دقائق لو مفيش استجابة، وافضل جنبه!",
+      "rule_en": "Naloxone Emergency Rules in Canada:\n1. Available WITHOUT a prescription in Canada (Schedule II / free Take-Home Naloxone kits).\n2. Routes are intranasal (4 mg) or IM (0.4 mg) — NEVER oral (destroyed by high first-pass metabolism).\n3. Effect lasts ONLY 30–90 minutes, which is shorter than most opioids (especially fentanyl and methadone), so re-narcotization can return!\n4. Always call 911 immediately, give rescue breaths/CPR, repeat every 2–3 minutes if no response, and STAY until EMS arrives.",
+      "rule_ar": "قواعد النالوكسون في كندا:\n1. متاح بدون روشتة في كندا (جدول II وضمن برامج THN المجانية).\n2. يُعطى ببخاخ أنف (4 مجم) أو عضل (0.4 مجم) — ممنوع بالفم (بيتكسر بالكبد فوراً).\n3. مفعوله يدوم 30–90 دقيقة فقط، وده أقصر من معظم الأفيونات فممكن يرجع كتم التنفس تاني.\n4. اتصل بـ 911 فوراً، واعمل تنفس إنقاذ/إنعاش، وكرر الجرعة كل 2–3 دقائق لو مفيش استجابة، وافضل مع المريض لحد ما الإسعاف يوصل.",
       "trap_en": "Remember all 3 naloxone traps: (1) Shorter duration than opioids (CALL 911 & STAY!). (2) Repeat q2–3 min! (3) Non-prescription in Canada (NOT oral!).",
       "gold": true
     },
@@ -20083,7 +20087,7 @@
       "auditNote": "Added from Drive QB – CNS-11 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Fibromyalgia is a centralized pain disorder (widespread pain + fatigue + non-restorative sleep!). The CORNERSTONE first-line therapy in Canadian fibromyalgia guidelines is graded AEROBIC EXERCISE (plus sleep hygiene, education, CBT!), combined when needed with evidence-based neuromodulators: low-dose AMITRIPTYLINE (at bedtime — helps pain + sleep!), cyclobenzaprine, duloxetine, pregabalin, or gabapentin! Strong opioids, NSAIDs alone, systemic corticosteroids, and bed rest are NOT recommended!",
       "rule_en": "Fibromyalgia Management (Canadian Guidelines): CORNERSTONE = Graded aerobic exercise + education + sleep hygiene/CBT! Evidence-based meds: low-dose Amitriptyline (QHS), Cyclobenzaprine, Duloxetine, Pregabalin, Gabapentin. AVOID / NOT effective: Strong opioids (worsen central sensitization!), Corticosteroids (not inflammatory!), NSAIDs alone, Bed rest!",
-      "rule_ar": "علاج الفيبروميالجيا (كندا): الأساس ← تمارين هوائية متدرجة مع تثقيف وعلاج نوم! الأدوية ← amitriptyline جرعة صغيرة قبل النوم، cyclobenzaprine، duloxetine، pregabalin، gabapentin. ممنوع/غير فعّال ← أفيونات قوية، كورتيزون، راحة بالسرير، NSAIDs لوحدها!",
+      "rule_ar": "علاج الفيبروميالجيا في كندا:\nالأساس: تمارين هوائية متدرجة مع تثقيف وعلاج اضطراب النوم.\nالأدوية المفيدة: amitriptyline جرعة صغيرة قبل النوم، أو cyclobenzaprine، أو duloxetine، أو pregabalin، أو gabapentin.\nالممنوع أو غير الفعّال: الأفيونات القوية، الكورتيزون، الراحة في السرير، وNSAIDs لوحدها.",
       "trap_en": "Never pick an opioid or prednisone for 'widespread chronic pain'! Remember: fibromyalgia = EXERCISE + low-dose QHS amitriptyline / duloxetine / pregabalin!",
       "gold": true
     },
