@@ -9013,17 +9013,22 @@
         "E": "Blame the nurse"
       },
       "ans": "C",
-      "why_ar": "system-based fix (ISMP).",
+      "why_ar": "(1) حسب ISMP Canada، الحلول النظامية والتكنولوجية (زي تنبيه إلكتروني أو Order set يمنع صرف نظام HIV ناقص) أقوى وأضمن بكتير من لوم الممرض أو الاعتماد على المريض يجيب أدويته. (الـ HIV محتاج التزام كامل بكل الأدوية لمنع مقاومة الفيروس فوراً!).",
       "wrong": {
-        "A": "لازم حل على مستوى النظام لمنع تكرار الخطأ.",
-        "B": "بيعتمد على المريض ومش بيمنع غلط النظام؛ الحل النظامي تنبيه إلكتروني/order set.",
-        "D": "خطر resistance.",
-        "E": "لوم الأفراد (blame culture) مش بيمنع تكرار الخطأ؛ الحل نظامي (تنبيه إلكتروني)."
+        "A": "Doing nothing guarantees repeated dangerous incomplete ARV errors.\nعدم فعل شيء بيكرر الخطأ الخطير.",
+        "B": "Relying solely on patients to bring home ARVs is unsafe and fails in emergency admissions.\nالاعتماد على المريض وحده غير آمن.",
+        "D": "Stopping ARVs causes rapid viral rebound and permanent antiretroviral resistance.\nإيقاف الأدوية بيسبب نشاط الفيروس ومقاومة دائمة.",
+        "E": "Blaming individuals ignores systemic causes and fails to prevent recurrence.\nلوم الموظفين مش بيمنع تكرار الخطأ."
       },
-      "trap_ar": "education بس.",
+      "trap_ar": "ممنوع توقف أدوية HIV في المستشفى أو تلوم الممرض!",
       "source": "ISMP Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Per ISMP Canada, system-level technological safeguards—such as a COMPUTER ALERT or standardized order set that flags incomplete antiretroviral (ARV) regimens—outperform individual blame, manual warnings, or relying on patients to supply home meds! (HIV requires strict adherence to all 3 agents to prevent rapid viral resistance.)",
+      "rule_en": "Incomplete HIV ARV inpatient order = ISMP system fix (computer alert / standardized order set). Never blame individuals!",
+      "rule_ar": "نقص دواء HIV في المستشفى = حل نظامي (تنبيه إلكتروني أو Order set موحد). لا تلوم الأشخاص!",
+      "trap_en": "Never stop ARVs in hospital (option D causes viral rebound and resistance!) and never blame staff (option E)!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-011",
@@ -9037,17 +9042,22 @@
         "E": "Lexicomp interactions"
       },
       "ans": "C",
-      "why_ar": "Trissel's.",
+      "why_ar": "(1) المرجع الذهبي المتخصص لتوافق أدوية الحقن الوريدي وثباتها (Y-site compatibility) هو كتاب Trissel's Handbook on Injectable Drugs (أو قسم التوافق في Micromedex/Lexicomp).",
       "wrong": {
-        "A": "CPS مش مرجع توافق حقن متخصص؛ Trissel's هو المرجع.",
-        "B": "ده مرجع الأدوية بدون روشتة (OTC).",
-        "D": "Martindale للأدوية الدولية، مش للتوافق الوريدي.",
-        "E": "drug interactions."
+        "A": "CPS monographs contain limited Y-site compatibility tables compared with Trissel's.\nCPS محدود في بيانات توافق Y-site.",
+        "B": "Patient Self-Care covers minor OTC ailments, not IV compatibility.\nمش مرجع توافق وريدي.",
+        "D": "Martindale specializes in international/foreign drug monographs, not detailed Y-site matrices.\nMartindale للأدوية الأجنبية.",
+        "E": "Drug-drug interaction checkers assess pharmacologic interactions, NOT physical IV Y-site precipitation.\nبرامج التفاعلات تقيس التفاعلات الدوائية مش الترسيب الفيزيائي في الوريد."
       },
-      "trap_ar": "CPS.",
+      "trap_ar": "خريطة المراجع السريعة: توافق الوريدي = Trissel's؛ أدوية أجنبية = Martindale؛ أمراض بسيطة = Minor Ailments؛ حمل/رضاعة = Briggs وLactMed.",
       "source": "Drug info",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The gold-standard specialized reference for IV Y-site compatibility and injectable drug stability (e.g., ceftriaxone + pantoprazole Y-site) is TRISSEL'S Handbook on Injectable Drugs (or Micromedex/Lexicomp IV compatibility databases derived from Trissel's).",
+      "rule_en": "IV Y-site compatibility / stability reference = TRISSEL'S Handbook on Injectable Drugs.",
+      "rule_ar": "مرجع توافق الحقن الوريدية (Y-site) وثباتها = Trissel's Handbook on Injectable Drugs.",
+      "trap_en": "Quick Canadian DI reference map: IV compatibility = Trissel's; Foreign drugs = Martindale; Minor ailments = Compendium of Therapeutics for Minor Ailments; Pregnancy/lactation = Briggs / LactMed.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-016",
@@ -9061,17 +9071,22 @@
         "E": "Use cups only"
       },
       "ans": "B",
-      "why_ar": "wrong route.",
+      "why_ar": "(1) لمنع الأخطاء الكارثية لإعطاء السائل الفموي بالوريد، لازم المستشفى تستخدم سرنجات فموية مخصصة (Non-Luer لا تركب على منفذ الوريد!) ومكتوب عليها بوضوح \"للاستخدام الفموي فقط\" (آلية إجبار أمان من ISMP).",
       "wrong": {
-        "A": "التدريب لوحده ضعيف؛ السرنجة الفموية اللي مش بتتركّب على Luer بتمنع الغلط هندسيًا.",
-        "C": "سرنجة الـIV (Luer) بتتركّب على الكانيولا → خطر إعطاء دوا فموي في الوريد.",
-        "D": "تلوين الخطوط بيساعد بس مش بيمنع التركيب؛ الحل سرنجات فموية مش بتتركّب على Luer.",
-        "E": "الأكواب أقل دقة في القياس، خصوصًا للجرعات الصغيرة."
+        "A": "Training staff alone is weak compared with a physical forcing function (non-Luer syringe).\nالتدريب لوحده أضعف بكتير من منع الاتصال فيزيائياً.",
+        "C": "Using IV syringes for oral liquids is the exact root cause of fatal wrong-route errors!\nده بالظبط سبب الخطأ القاتل!",
+        "D": "Colour-coding IV lines is weaker than physically incompatible oral syringes.\nالتلوين أضعف من السرنجة غير المتوافقة مع الوريد.",
+        "E": "Cups cannot accurately measure tiny pediatric/liquid doses.\nالأكواب غير دقيقة للجرعات الصغيرة."
       },
-      "trap_ar": "training.",
+      "trap_ar": "ممنوع سحب أي شراب فموي في سرنجة وريدية عادية!",
       "source": "ISMP Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) To prevent catastrophic WRONG-ROUTE errors (injecting an oral liquid IV!), hospitals must use dedicated ORAL (non-Luer / ENFit) syringes clearly labelled \"FOR ORAL USE ONLY\" that physically CANNOT connect to IV ports (forcing function per ISMP!).",
+      "rule_en": "Oral liquid syringe safety (forcing function) = dedicated ORAL (non-Luer/ENFit) syringes labelled \"ORAL ONLY\".",
+      "rule_ar": "أمان السرنجات الفموية = سرنجات فموية خاصة (Non-Luer) مكتوب عليها \"للفم فقط\" ولا تركب على الوريد.",
+      "trap_en": "NEVER draw oral liquids into standard Luer-lock IV syringes!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-019",
@@ -9085,17 +9100,22 @@
         "E": "Keep dressing dry"
       },
       "ans": "C",
-      "why_ar": "PICC: استخدام الدراع العادي مسموح؛ تجنب الحمل التقيل وضغط الدم على الدراع.",
+      "why_ar": "(1) النصيحة الغلط هي C: مريض قسطرة PICC مش لازم يبطّل يحرك دراعه خالص؛ الاستخدام اليومي العادي الخفيف مسموح! الممنوع فقط هو شيل الأشياء الثقيلة والرياضات العنيفة وبلّ الغيار وقياس الضغط على نفس الدراع.",
       "wrong": {
-        "A": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الغلط).",
-        "B": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الغلط).",
-        "D": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الغلط).",
-        "E": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الغلط)."
+        "A": "TRUE: report arm swelling/redness/pain (possible thrombosis or infection).\nصحيح: يجب الإبلاغ عن التورم فوراً.",
+        "B": "TRUE: report fever/chills immediately (possible CLABSI).\nصحيح: الإبلاغ عن السخونية فوراً.",
+        "D": "TRUE: avoid BP cuffs and blood draws on the PICC arm.\nصحيح: تجنب قياس الضغط على نفس الدراع.",
+        "E": "TRUE: keep the sterile dressing clean and dry (cover when showering).\nصحيح: إبقاء الغيار جافاً ونظيفاً."
       },
-      "trap_ar": "none.",
+      "trap_ar": "اقرأ السؤال بدقة (which is wrong) — منع الحركة تماماً يسبب تيبساً وجلطات.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The WRONG counselling point is C: patients with a PICC line DO NOT need to completely immobilize the arm—normal gentle everyday arm use is fine and encouraged! Avoid ONLY heavy lifting, strenuous pulling, contact sports, submerging the dressing, and blood pressure cuffs or venipuncture on that arm.",
+      "rule_en": "PICC line counselling: keep dry, avoid BP cuff/heavy lifting on that arm, report fever/swelling; NORMAL gentle arm movement IS fine.",
+      "rule_ar": "نصائح PICC: حافظ على الغيار جافاً، تجنب قياس الضغط وحمل الثقيل، بلّغ عن السخونية أو التورم؛ والحركة العادية الخفيفة مسموحة!",
+      "trap_en": "Read carefully for \"which is wrong\"—total immobilization risks stiffness/DVT.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-029",
@@ -9109,17 +9129,22 @@
         "E": "Positive predictive value (falls when prevalence is lower)"
       },
       "ans": "E",
-      "why_ar": "sensitivity/specificity/LR ثابتين نسبياً؛ PPV/NPV بيعتمدوا على prevalence.",
+      "why_ar": "(1) الحساسية (Sensitivity) والنوعية (Specificity) ونسبة الاحتمال (Likelihood ratio) خصائص ثابتة للاختبار نفسه ومش بتتغير تقريباً مع تغير انتشار المرض. (2) أما القيمة التنبؤية الإيجابية (PPV) فبتعتمد على انتشار المرض (Prevalence): لو نقلنا الاختبار من مستشفى (انتشار عالي) لمجتمع (انتشار قليل)، الـ PPV بتقل (النتائج الإيجابية الكاذبة بتزيد نسبياً)!",
       "wrong": {
-        "A": "غلط؛ خاصية الاختبار.",
-        "B": "غلط؛ من sens/spec.",
-        "C": "الثبات (reliability) مش بيتأثر بالمكان؛ نسبة المرض الأقل في المجتمع بتقلل PPV.",
-        "D": "الـspecificity خاصية ثابتة للاختبار مش بتتغير مع انتشار المرض؛ اللي بيتغير PPV."
+        "A": "Sensitivity is an intrinsic property and remains relatively constant across prevalence levels.\nالحساسية ثابتة نسبياً.",
+        "B": "Positive likelihood ratio depends on sensitivity/specificity and stays stable.\nنسبة الاحتمال ثابتة نسبياً.",
+        "C": "Intrinsic test reliability does not drop just because prevalence is lower.\nثبات الاختبار نفسه لا يتأثر بانتشار المرض.",
+        "D": "Specificity is an intrinsic test property unaffected directly by prevalence.\nالنوعية ثابتة نسبياً."
       },
-      "trap_ar": "sensitivity.",
+      "trap_ar": "قاعدة إحصاء مضمونة: PPV وNPV يتغيران مع انتشار المرض (Prevalence)!",
       "source": "Biostatistics · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Sensitivity, specificity, and likelihood ratios are intrinsic properties of a test and stay relatively CONSTANT across populations. (2) By contrast, Positive Predictive Value (PPV) and Negative Predictive Value (NPV) depend directly on disease PREVALENCE: when moved from a high-prevalence hospital to a LOWER-prevalence community, PPV FALLS (more false positives proportionally) while NPV rises!",
+      "rule_en": "Lower prevalence = ↓ PPV (↑ false positives) and ↑ NPV. Sensitivity, specificity, and LR stay relatively CONSTANT.",
+      "rule_ar": "انخفاض انتشار المرض = انخفاض PPV وارتفاع NPV. الحساسية والنوعية ونسبة الاحتمال ثابتة نسبياً.",
+      "trap_en": "Classic EBM exam rule: PPV & NPV move with Prevalence (remember P = Prevalence!).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-034",
@@ -9133,17 +9158,22 @@
         "E": "Chemotherapy (hazardous) IV preparation"
       },
       "ans": "E",
-      "why_ar": "الـ horizontal LAF بيحمي المنتج بس، والهوا بيخرج ناحية اللي شغال؛ المواد الـ hazardous لازم في biological safety cabinet (vertical, Class II) أو CACI حسب NAPRA.",
+      "why_ar": "(1) كابينة التدفق الأفقي بتدفع الهواء ناحية الصيدلي، فبتحمي الدواء فقط مش الصيدلي! الكيماوي والأدوية الخطرة ممنوع تتحضر فيها؛ لازم تتحضر في خزانة أمان بيولوجي Class II BSC بتدفق رأسي وضغط سلبي.",
       "wrong": {
-        "A": "غلط: الإلكترولايت non-hazardous ومناسب للـ horizontal hood.",
-        "B": "غلط: المضاد الحيوي الوريدي non-hazardous فينفع هناك.",
-        "C": "غلط: الـ TPN مش hazardous، فينفع في horizontal LAF.",
-        "D": "غلط: محلول العين المعقم non-hazardous، ينفع في LAF."
+        "A": "Non-hazardous electrolyte admixtures ARE prepared in horizontal laminar airflow hoods.\nالمحاليل غير الخطرة مسموحة.",
+        "B": "Non-hazardous IV antibiotic minibags ARE routinely prepared in horizontal hoods.\nالمضادات الحيوية العادية مسموحة.",
+        "C": "Large-volume TPN is non-hazardous and prepared in horizontal hoods.\nTPN غير خطر ومسموح.",
+        "D": "Non-hazardous sterile ophthalmic solutions ARE prepared in horizontal hoods.\nقطرات العين غير الخطرة مسموحة."
       },
-      "trap_ar": "تحسب إن أي حاجة sterile تنفع في أي hood؛ hazardous = حماية العامل = BSC.",
+      "trap_ar": "سؤال أساسي متكرر في NAPRA والأورام!",
       "source": "NAPRA Model Standards for Hazardous Sterile Compounding · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A HORIZONTAL laminar airflow hood blows sterile air outward toward the operator—protecting ONLY the drug product, NOT the staff! Hazardous cytotoxic CHEMOTHERAPY must NEVER be compounded in a horizontal hood; it MUST be prepared in a vertical-flow negative-pressure Class II Biological Safety Cabinet (BSC).",
+      "rule_en": "Horizontal laminar hood = non-hazardous sterile ONLY (NS, electrolytes, antibiotics, TPN, eye drops). Chemo/hazardous = Class II BSC!",
+      "rule_ar": "الكابينة الأفقية = المعقم غير الخطر فقط. الكيماوي/الخطر = خزانة Class II BSC رأسية!",
+      "trap_en": "Same cleanroom rule repeated across NAPRA & oncology—zero mistakes allowed on exam day!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-037",
@@ -9157,17 +9187,22 @@
         "E": "CDA-AMC (formerly CADTH) reimbursement review reports"
       },
       "ans": "E",
-      "why_ar": "CDA-AMC (CADTH سابقاً) بيعمل مراجعات للتكلفة والفعالية (pharmacoeconomic) وبيدّي توصيات للتغطية. Health Canada بيقيّم الأمان والفعالية بس، مش السعر.",
+      "why_ar": "(1) وكالة الأدوية الكندية CDA-AMC (وكانت سابقاً CADTH) هي الجهة الكندية المسؤولة عن تقييم الفعالية مقابل التكلفة (Cost-effectiveness) وتقديم توصيات التغطية للخطط الدوائية العامة.",
       "wrong": {
-        "A": "غلط: Canada Vigilance للأعراض الجانبية المبلّغ عنها.",
-        "B": "غلط: المونوجراف فيه الأمان والجرعة، ومفيهوش مقارنة تكلفة.",
-        "C": "غلط: DPD لبيانات المنتج المسوّق، مش التكلفة.",
-        "D": "غلط: إعلانات الشركة متحيزة ومش مصدر محايد."
+        "A": "Canada Vigilance collects post-marketing adverse drug reaction (ADR) reports.\nكندا فيجيلانس لجمع بلاغات الأعراض الجانبية.",
+        "B": "Health Canada monographs detail approved dosing, safety, and efficacy—not cost-effectiveness.\nمونوغراف Health Canada مش لمراجعات التكلفة والفعالية.",
+        "C": "Drug Product Database lists market status/DINs of authorized Canadian drugs.\nقاعدة بيانات المنتجات لعرض الأدوية المرخصة وأرقام DIN.",
+        "D": "Manufacturer advertising is biased and non-independent.\nدعاية الشركات متحيزة وغير مستقلة."
       },
-      "trap_ar": "Health Canada بيوافق على الدواء، مش بيقارن أسعاره.",
+      "trap_ar": "فرّق بين التلاتة: Health Canada = ترخيص وأمان؛ CDA-AMC/CADTH = تكلفة وفعالية؛ PMPRB = سقف أسعار الأدوية المحمية ببراءة اختراع!",
       "source": "CDA-AMC (CADTH) · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Canada's Drug Agency — CDA-AMC (formerly CADTH) conducts independent health technology assessments and pharmacoeconomic COST-EFFECTIVENESS reviews to guide public drug plan reimbursement recommendations across Canada!",
+      "rule_en": "Canadian cost-effectiveness / reimbursement reviews = CDA-AMC (formerly CADTH). Safety/efficacy approval = Health Canada.",
+      "rule_ar": "مراجعات التكلفة والفعالية والتغطية بكندا = CDA-AMC (سابقاً CADTH). الترخيص والأمان = Health Canada.",
+      "trap_en": "Distinguish Health Canada (approves safety/efficacy/quality, NOT cost-effectiveness!) vs CDA-AMC (evaluates value/cost-effectiveness for public formularies!) vs PMPRB (caps patented drug prices)!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-043",
@@ -9181,17 +9216,22 @@
         "E": "Brigg's Drugs in Pregnancy and Lactation"
       },
       "ans": "D",
-      "why_ar": "سؤال التوافق بين أدوية الحقن (compatibility/stability) مرجعه المتخصص Trissel's، وكمان موجود في Micromedex (IV Compatibility) وLexicomp. اختار المرجع اللي اتعمل للسؤال ده بالظبط.",
+      "why_ar": "(1) لسؤال توافق دواءين وريديين في نفس الخط (Y-site compatibility)، أفضل مرجع متخصص هو Trissel's Handbook on Injectable Drugs (أو قسم التوافق في Micromedex/Lexicomp).",
       "wrong": {
-        "A": "غلط: ده مرجع للأمراض البسيطة والعلاج من غير روشتة، مالوش علاقة بالحقن.",
-        "B": "غلط: Martindale مرجع ممتاز للأدوية الأجنبية والأسماء العالمية، مش للتوافق بين محاليل الحقن.",
-        "C": "غلط: Natural Medicines للأعشاب والمكملات، مش لتوافق أدوية الحقن.",
-        "E": "غلط: Brigg's مرجع للحمل والرضاعة، ومش بيجاوب على خلط أدوية الحقن."
+        "A": "CTMA addresses OTC minor ailments, not IV compatibility.\nCTMA للأمراض البسيطة OTC.",
+        "B": "Martindale covers international/foreign drug products.\nMartindale للأدوية الأجنبية.",
+        "C": "Natural Medicines database evaluates herbal/natural supplements.\nللأعشاب والمكملات الطبيعية.",
+        "E": "Briggs covers drug safety in pregnancy and lactation.\nBriggs للحمل والرضاعة."
       },
-      "trap_ar": "اختيار مرجع مشهور وعام (Martindale) بدل المرجع المتخصص في السؤال.",
+      "trap_ar": "احفظ كل مرجع وتخصصه: CTMA للأمراض البسيطة، Martindale للأجنبي، Natural Medicines للأعشاب، Briggs للحمل والرضاعة.",
       "source": "Drug information references (CPhA/PEBC reference list) · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For IV Y-site compatibility questions (running two IV drugs through the same line), the BEST reference is TRISSEL'S Handbook on Injectable Drugs (or Micromedex/Lexicomp IV Compatibility modules built on it).",
+      "rule_en": "IV Y-site compatibility = TRISSEL'S Handbook on Injectable Drugs (or Micromedex/Lexicomp IV compatibility).",
+      "rule_ar": "توافق الأدوية الوريدية (Y-site) = Trissel's Handbook on Injectable Drugs.",
+      "trap_en": "All other choices cover distinct niches: CTMA = minor ailments, Martindale = foreign drugs, Natural Medicines = herbals, Briggs = pregnancy/lactation!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-049",
@@ -9205,17 +9245,22 @@
         "E": "Porter delivery of monthly supplies"
       },
       "ans": "B",
-      "why_ar": "نظام الـ unit dose (جرعة جاهزة لكل مريض) بيقلل الأخطاء والهدر والسرقة، وبيخلي الصيدلي يراجع كل أمر قبل الصرف.",
+      "why_ar": "(1) نظام الجرعة الواحدة (Unit-dose system) هو الأفضل في المستشفيات لتقليل الأخطاء الدوائية والهدر والسرقة، لأنه بيخلي الصيدلي يراجع كل أمر قبل الصرف ويدي جرعة فردية معلمة لكل مريض.",
       "wrong": {
-        "A": "غلط: نفس مشكلة الـ ward stock؛ تحضير الممرضة بيزود فرصة الخطأ.",
-        "C": "غلط: أدوية المريض نفسه بتتستخدم أحياناً، بس مش النظام المفضل.",
-        "D": "غلط: الـ ward stock بيزود الأخطاء لأن الممرضة بتختار من مخزون كبير من غير مراجعة الصيدلي لكل جرعة.",
-        "E": "غلط: ده توصيل، مش نظام توزيع بيقلل الأخطاء."
+        "A": "Bulk floor stock lacks pre-administration pharmacist checks and carries the highest error rate.\nالمخزون العام بيزود الأخطاء بشدة.",
+        "C": "Relying solely on patient's own meds is unsafe/incomplete in acute hospital care.\nالاعتماد على أدوية المريض فقط غير كافٍ.",
+        "D": "Ward stock increases wrong-drug/wrong-dose errors and inventory loss.\nمخزون الجناح بيزود الأخطاء.",
+        "E": "Monthly porter bulk delivery delays therapy and weakens safety oversight.\nالتسليم الشهري بالجملة غير آمن."
       },
-      "trap_ar": "الخلط بين طريقة التوصيل ونظام التوزيع.",
+      "trap_ar": "المخزون العام في القسم بيزود الأخطاء لأنه بيفوّت مراجعة الصيدلي.",
       "source": "CSHP hospital pharmacy standards · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The UNIT-DOSE distribution system (each patient's individual pharmacist-verified doses supplied in single labelled packets/bins, usually 24-hour supply) is the preferred hospital standard because it minimizes medication errors, waste, and diversion while ensuring pharmacist order review before administration.",
+      "rule_en": "Preferred hospital drug distribution system (lowest error rate) = UNIT-DOSE distribution system.",
+      "rule_ar": "أفضل نظام توزيع أدوية بالمستشفى = نظام الجرعة الواحدة (Unit-dose).",
+      "trap_en": "Floor/ward bulk stock skips pharmacist pre-review and sharply increases selection/dosing errors!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-053",
@@ -9229,17 +9274,22 @@
         "E": "Re-educate nurses once a year"
       },
       "ans": "D",
-      "why_ar": "ISMP Canada: KCl المركز من أخطر الأدوية (high-alert). أقوى حل = شيله من الأقسام وتوفير محاليل جاهزة متخففة (forcing function)، مش الاعتماد على تحذير أو تدريب.",
+      "why_ar": "(1) أمبولات البوتاسيوم المركز (KCl) من أخطر الأدوية القاتلة لو اتحقنت بدون تخفيف! حسب ISMP Canada، أقوى حل نظامي (Forcing function) هو سحب البوتاسيوم المركز تماماً من الأقسام وتوفير أكياس جاهزة مخففة من الصيدلية.",
       "wrong": {
-        "A": "غلط: القفل مع المخدرات بيقلل الوصول بس، والممرضة لسه بتخفف بنفسها.",
-        "B": "غلط: الخبرة ما بتمنعش الخطأ؛ المشكلة في وجود المركز على القسم.",
-        "C": "غلط: الملصق التحذيري من أضعف الحلول في هرم السلامة.",
-        "E": "غلط: التدريب مهم بس ضعيف لوحده."
+        "A": "Storing KCl with narcotics still leaves lethal undiluted vials accessible on the ward.\nلسه موجود في القسم وقابل للخلط.",
+        "B": "Relying on \"senior nurses only\" is a weak human-dependent safeguard.\nحل ضعيف يعتمد على البشر.",
+        "C": "Warning labels alone are among the weakest ISMP defenses.\nالملصق لوحده حل ضعيف.",
+        "E": "Annual re-education is the weakest tier of error prevention.\nالتعليم لوحده أضعف طبقة حماية."
       },
-      "trap_ar": "اختيار الملصق أو التدريب لأنهم أسهل.",
+      "trap_ar": "الملصقات والأدراج المقفولة والتدريب السنوي حلول أضعف بكتير من إزالته تماماً من القسم!",
       "source": "ISMP Canada – concentrated potassium chloride · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Concentrated potassium chloride (KCl) vials are lethal high-alert medications if injected undiluted! Per ISMP Canada, the STRONGEST system-level safeguard (forcing function!) is to REMOVE concentrated KCl vials completely from patient-care wards and supply pharmacy-prepared PREMIXED IV potassium bags.",
+      "rule_en": "ISMP Canada concentrated KCl #1 safeguard = REMOVE from wards and use PREMIXED bags (forcing function!).",
+      "rule_ar": "أقوى حل لـ KCl المركز (ISMP Canada) = سحبه من الأقسام وتوفير أكياس جاهزة مخففة.",
+      "trap_en": "Labels, locked drawers, and annual education are ALL lower-tier weaker fixes compared with removing concentrated KCl from the unit!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-054",
@@ -9253,17 +9303,22 @@
         "E": "The family physician only"
       },
       "ans": "C",
-      "why_ar": "الـ BPMH (ISMP Canada) = مقابلة منظمة مع المريض أو مرافقه مع مقارنتها بمصدر تاني على الأقل (ملف الصيدلية، PharmaNet/DIS، الدكتور، الأدوية نفسها). المريض بيقول إيه بياخده فعلاً.",
+      "why_ar": "(1) حسب ISMP Canada، عمل أفضل تاريخ دوائي ممكن (BPMH) بيتطلب مقابلة منظمة مع المريض (أو مرافقه) مع التحقق منها بمصدر تاني موثوق على الأقل (زي سجل الصيدلية أو قاعدة البيانات الإقليمية أو علب الأدوية).",
       "wrong": {
-        "A": "غلط: القريب مصدر مساعد، مش الأساس لو المريض يقدر يتكلم.",
-        "B": "غلط: ملف الصيدلية بيقول إيه اتصرف، مش إيه بيتاخد، ومش فيه OTC والأعشاب.",
-        "D": "غلط: الملف القديم ممكن يكون اتغير.",
-        "E": "غلط: الدكتور ممكن ما يعرفش إيه بيتاخد فعلاً أو أدوية من غيره."
+        "A": "Relying on a relative only skips objective dispensing verification.\nمصدر واحد غير كافٍ.",
+        "B": "Pharmacy records miss OTCs, herbals, samples, and actual patient adherence/changes.\nسجل الصيدلية بيفوّت الأدوية بدون وصفة والأعشاب ومدى الالتزام.",
+        "D": "Previous hospital charts are often outdated after discharge changes.\nالتذكرة القديمة غالباً غير محدثة.",
+        "E": "Family physician lists alone often miss specialist/dental/OTC medications.\nقائمة طبيب الأسرة لوحدها ناقصة."
       },
-      "trap_ar": "افتكار إن الملف الإلكتروني أدق من المريض.",
+      "trap_ar": "ممنوع الاعتماد على مصدر واحد فقط (لا المريض لوحده ولا سجل الصيدلية لوحده)!",
       "source": "ISMP Canada BPMH guide · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Per ISMP Canada, a Best Possible Medication History (BPMH) requires a structured interview with the PATIENT (or caregiver) VERIFIED against AT LEAST ONE OTHER reliable independent source (e.g., community pharmacy profile, provincial PharmaNet/DIS database, pill vials, MAR).",
+      "rule_en": "BPMH standard (ISMP Canada) = Structured patient/caregiver interview + verification with >=1 additional source (pharmacy profile/DIS).",
+      "rule_ar": "معيار BPMH = مقابلة منظمة مع المريض أو المرافق مع مراجعة مصدر تاني على الأقل (ملف الصيدلية أو قاعدة البيانات).",
+      "trap_en": "Never accept ONE source alone (e.g., pharmacy profile only misses OTCs/herbals/non-adherence; patient only misses exact doses/names)!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-064",
@@ -9277,17 +9332,22 @@
         "E": "Measure insulin with mL syringes"
       },
       "ans": "A",
-      "why_ar": "ISMP Canada: حرف \"U\" بيتقري 0 أو 4 (10U → 100). insulin لازم بسرنجة units، وbig doses تتعمل double check. وما نستخدمش سرنجات mL.",
+      "why_ar": "(1) حسب قائمة ISMP Canada للاختصارات الممنوعة، ممنوع اختصار كلمة units بحرف \"U\" (لأنه بيتقري صفر أو 4 فـ 10U بتبقى 100 = جرعة قاتلة 10 أضعاف!). اكتب \"units\" كاملة واستخدم سرنجة إنسولين مدرجة بالوحدات فقط (مش سرنجة مليلتر!).",
       "wrong": {
-        "B": "غلط: ترك الإنسولين جنب السرير خطر.",
-        "C": "غلط: إنسولين البيت من غير تحقق ممكن يكون منتهي أو تركيز مختلف.",
-        "D": "غلط: \"U\" على قائمة Do Not Use.",
-        "E": "غلط: سرنجة mL بتعمل أخطاء جرعات كبيرة."
+        "B": "Unsecured bedside insulin creates mix-up and dosing error risks.\nترك الإنسولين جنب السرير خطر.",
+        "C": "Home insulin must be verified/reconciled and properly stored/labelled before inpatient use.\nلازم مراجعة وتأكيد الدواء الأول.",
+        "D": "Abbreviating \"U\" is a classic ISMP Do-Not-Use error (read as 0 = 10-fold overdose!).\nاختصار U ممنوع وخطر قاتل.",
+        "E": "Measuring insulin in mL syringes causes catastrophic dosing conversion errors.\nاستخدام سرنجة mL للإنسولين خطأ قاتل."
       },
-      "trap_ar": "اختيار حل بيسرّع بدل حل بيأمّن.",
+      "trap_ar": "افتكر كمان ممنوع: IU (تشبه IV)، والصفر بعد العلامة (5.0 تتقري 50)، ولازم صفر قبل العلامة (0.5 مش .5).",
       "source": "ISMP Canada Do Not Use list; high-alert meds · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Per ISMP Canada's Do-Not-Use abbreviations list, NEVER abbreviate \"units\" as \"U\" (misread as \"0\" or \"4\", turning \"10U\" into \"100\" = fatal 10-fold overdose!). Always write \"units\" in full and measure insulin strictly in insulin syringes graduated in UNITS (never tuberculin/mL syringes!).",
+      "rule_en": "Insulin error prevention (ISMP) = write \"units\" in FULL (never \"U\"!) + measure ONLY in unit-graduated insulin syringes (+ independent double check).",
+      "rule_ar": "منع أخطاء الإنسولين = اكتب units كاملة (ممنوع U!) واستخدم سرنجة إنسولين بالوحدات فقط.",
+      "trap_en": "Also avoid \"IU\" (looks like \"IV\"!) and trailing zeros (\"5.0\" reads as \"50\") and require leading zeros (\".5\" must be \"0.5\"!).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-066",
@@ -9301,17 +9361,22 @@
         "E": "Multi-dose nasal spray"
       },
       "ans": "D",
-      "why_ar": "الـ TPN بيتحضر معقم من غير مواد حافظة فلازم يتعلق خلال 24 ساعة (الدهون 12 ساعة لو لوحدها). الأشكال متعددة الجرعات محتاجة مادة حافظة.",
+      "why_ar": "(1) أكياس التغذية الوريدية الكاملة (TPN) محضرة معقمة بدون أي مواد حافظة (لأن حجمها كبير فالمادة الحافظة هتكون سامة!). عشان كده لازم الكيس يخلص خلال 24 ساعة (والدهون لوحدها خلال 12 ساعة). باقي المنتجات متعددة الجرعات بتحتاج مواد حافظة.",
       "wrong": {
-        "A": "غلط: القطرات متعددة الجرعات فيها حافظ (زي benzalkonium).",
-        "B": "غلط: قطرات الأذن متعددة الجرعات فيها حافظ.",
-        "C": "غلط: فيال الإنسولين متعدد الجرعات فيه m-cresol/phenol.",
-        "E": "غلط: بخاخات الأنف غالباً فيها حافظ."
+        "A": "Multi-dose eye drops require preservatives (single-use vials are preservative-free).\nقطرات العين متعددة الجرعات تحتوي مواد حافظة.",
+        "B": "Multi-dose ear drops contain preservatives.\nقطرات الأذن متعددة الجرعات تحتوي مواد حافظة.",
+        "C": "Multi-dose insulin vials contain preservatives (e.g., m-cresol/phenol).\nقوارير الإنسولين متعددة الجرعات تحتوي مواد حافظة.",
+        "E": "Multi-dose nasal sprays contain preservatives (e.g., benzalkonium chloride).\nبخاخات الأنف متعددة الجرعات تحتوي مواد حافظة."
       },
-      "trap_ar": "افتكار إن الـ TPN محتاج حافظ لأنه بيقعد.",
+      "trap_ar": "أي عبوة \"متعددة الجرعات\" بتحتاج مادة حافظة — استبعد A وB وC وE فوراً!",
       "source": "Sterile compounding (NAPRA) · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Large-volume parenteral preparations such as TOTAL PARENTERAL NUTRITION (TPN) bags contain NO preservatives (large volumes would deliver toxic preservative loads!). Therefore, TPN hangs for <=24 hours (standalone lipid emulsions <=12 hours). Multi-dose vials/eye/ear/nasal products require preservatives to stay sterile across repeated entries.",
+      "rule_en": "NO preservative = TPN bags (hang <=24 h; lipids alone <=12 h) AND intrathecal/epidural injections (neurotoxicity!).",
+      "rule_ar": "بدون مواد حافظة = أكياس TPN (تتعلق 24 ساعة بالكتير؛ الدهون 12 ساعة) وحقن النخاع (Intrathecal/epidural).",
+      "trap_en": "Every \"multi-dose\" container needs a preservative—instant elimination of A, B, C, E!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-068",
@@ -9325,17 +9390,22 @@
         "E": "Keep both vials together for easier access"
       },
       "ans": "C",
-      "why_ar": "ISMP Canada: الحلول النظامية (forcing functions، فصل التخزين، تغليف مختلف، تقليل مخزون الأدوية عالية الخطورة في الأقسام) أقوى من التعليم والتنبيهات.",
+      "why_ar": "(1) خلط قوارير الأدوية عالية الخطورة المتشابهة (إعطاء hydromorphone بدل ماء معقم!) بيتمنع بأقوى حل نظامي: فصل التخزين تماماً (أو إخراجها من مخزون القسم) واستخدام تغليف وملصقات مميزة مختلفة.",
       "wrong": {
-        "A": "غلط: لوم الشخص ما بيصلحش النظام اللي سمح بالخطأ.",
-        "B": "غلط: الملاحظات المكتوبة أضعف حل لأنها بتعتمد على ذاكرة الإنسان.",
-        "D": "غلط: زيادة الطاقم مش بتحل مشكلة تشابه العبوات.",
-        "E": "غلط: التخزين جنب بعض هو سبب الخطأ أصلاً."
+        "A": "Telling staff to be careful is the weakest error-prevention strategy.\nالتنبيه الشفوي أضعف وسيلة.",
+        "B": "Reminder notes quickly suffer alert fatigue and fail.\nأوراق التذكير حل ضعيف جداً.",
+        "D": "Adding staff does not eliminate look-alike packaging hazards.\nزيادة العدد لا تمنع تشابه العبوات.",
+        "E": "Storing look-alike vials side-by-side directly perpetuates the error!\nتخزينهم جنب بعض بيزود الخطأ!"
       },
-      "trap_ar": "اختيار التعليم بدل تغيير النظام.",
+      "trap_ar": "ارفض دايماً \"قول للممرضين يركزوا\" أو \"علّق ورقة تذكير\"!",
       "source": "ISMP Canada hierarchy of effectiveness · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Look-alike vial swaps involving high-alert opioids (hydromorphone given instead of sterile water!) are prevented best by SYSTEM changes: remove high-alert vials from general ward stock or SEPARATE storage physically, plus distinct packaging/warning labels (forcing functions > human reminders!).",
+      "rule_en": "Look-alike high-alert vial mix-up = separate storage / remove from ward stock + distinct packaging/labels (system fix > reminders).",
+      "rule_ar": "تشابه أمبولات الأفيونات الخطرة = فصل التخزين أو السحب من القسم مع تغليف وملصقات مميزة.",
+      "trap_en": "Always reject \"tell staff to be more careful\" or \"post a reminder note\"—weakest ISMP tier!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-085",
@@ -9349,17 +9419,22 @@
         "E": "Only re-train staff to pay attention"
       },
       "ans": "C",
-      "why_ar": "hydromorphone أقوى من morphine بحوالي 5 مرات → الخلط ممكن يقتل. الحلول القوية: فصل في التخزين، ملصقات تحذير مختلفة، Tall Man، double check مستقل، وتوحيد التركيزات.",
+      "why_ar": "(1) الهيدرومورفون أقوى من المورفين بحوالي 5 مرات — الخلط بينهم قاتل! الحل النظامي الأقوى: فصلهم في التخزين، ملصقات تحذير مميزة وأحرف Tall Man (HYDROmorphone)، ومراجعة مزدوجة مستقلة.",
       "wrong": {
-        "A": "غلط: hydromorphone دوا مهم ومحتاجينه؛ الحل في النظام مش الإلغاء.",
-        "B": "غلط: العقاب بيخلي الناس تخبي الأخطاء ومش بيصلح النظام.",
-        "D": "غلط: تخزينهم جنب بعض هو اللي بيعمل الخلط أصلاً.",
-        "E": "غلط: التدريب لوحده حل ضعيف بيعتمد على ذاكرة الإنسان."
+        "A": "Hydromorphone is an essential analgesic (especially preferred in CKD/severe pain)—improve safety systems instead of removing it.\nدواء أساسي مهم (خاصة بالكلى)؛ نصلح النظام مش نلغيه.",
+        "B": "Disciplining staff promotes hiding errors rather than fixing latent system flaws.\nمعاقبة الموظفين بتمنع الإبلاغ ومش بتحل المشكلة.",
+        "D": "Keeping look-alike opioids side-by-side causes deadly mix-ups.\nتخزينهم جنب بعض خطر قاتل.",
+        "E": "Education/attention alone is weak against look-alike high-alert confusion.\nالانتباه والتدريب فقط حل ضعيف."
       },
-      "trap_ar": "اختيار التدريب أو العقاب بدل حل نظامي.",
+      "trap_ar": "مش بنلغي الهيدرومورفون من المستشفى لأنه ضروري (وأأمن من المورفين في الفشل الكلوي!).",
       "source": "ISMP Canada (high-alert opioids) · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) HYDROMORPHONE is ~5 times MORE POTENT than morphine—confusing them can cause fatal respiratory depression! Best system-level safeguards: store SEPARATELY, apply distinct high-alert warning labels / Tall Man lettering (HYDROmorphone vs morphine), and require an independent double check.",
+      "rule_en": "HYDROmorphone (~5x morphine potency!) safety = separate storage + Tall Man lettering + high-alert label + independent double check.",
+      "rule_ar": "أمان HYDROmorphone (أقوى 5 مرات من المورفين) = فصل التخزين مع Tall Man مع ملصق عالي الخطورة ومراجعة مزدوجة.",
+      "trap_en": "Don't pick \"stop stocking hydromorphone\" (it is an essential hospital analgesic, e.g., preferred in CKD over morphine!) or \"discipline staff.\"",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-100",
@@ -9373,17 +9448,22 @@
         "E": "Prevents all medication errors"
       },
       "ans": "D",
-      "why_ar": "الـ therapeutic interchange بيخلي المستشفى يشيل دوا واحد من كل class (مثلاً PPI واحد)، فالمخزون والتكلفة يقلوا. بيتم حسب سياسة P&T committee.",
+      "why_ar": "(1) التبديل العلاجي الآلي بالمستشفى (Therapeutic interchange) بيوحد كل عائلة دوائية على دواء واحد أو اتنين في القائمة (مثلاً PPI واحد)، فبيقلل الأصناف المخزنة والتكلفة والهدر.",
       "wrong": {
-        "A": "غلط: الهدف تقليل الأصناف مش زيادتها.",
-        "B": "غلط: لازم مراجعة صيدلي للجرعة المكافئة.",
-        "C": "غلط: الفكرة إن الدوا بيتبدل بالمكافئ الموجود في الـ formulary.",
-        "E": "غلط: ممكن تقلل أخطاء بس مش كل الأخطاء، وممكن تعمل أخطاء تحويل."
+        "A": "Therapeutic interchange REDUCES (not increases) the number of brands stocked.\nبيقلل عدد الماركات مش بيزوده.",
+        "B": "Pharmacist review remains essential when applying interchange protocols.\nمراجعة الصيدلي تظل أساسية.",
+        "C": "Patients switch to the hospital-preferred equivalent rather than keeping every home brand.\nالمريض بيتحول للبديل المعتمد بالمستشفى.",
+        "E": "No single policy prevents ALL medication errors.\nلا توجد سياسة تمنع كل الأخطاء."
       },
-      "trap_ar": "\"prevent new drugs entering formulary\" مش هو الهدف.",
+      "trap_ar": "احذر الكلمات المطلقة زي \"يمنع كل الأخطاء\" أو \"يلغي مراجعة الصيدلي\"!",
       "source": "Hospital formulary management (P&T) · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Therapeutic interchange (auto-substitution under a P&T-approved hospital protocol) restricts a drug class to 1 or 2 preferred formulary agents (e.g., one PPI)—reducing the number of drugs stocked, lowering inventory complexity, and cutting acquisition/carrying costs.",
+      "rule_en": "Hospital therapeutic interchange benefit = fewer formulary items, lower inventory, and lower cost (under P&T-approved protocol).",
+      "rule_ar": "فائدة التبديل العلاجي بالمستشفى = أصناف أقل في القائمة ومخزون وتكلفة أقل (تحت بروتوكول لجنة P&T).",
+      "trap_en": "It does NOT \"prevent all medication errors\" (E) or eliminate pharmacist review (B)—always watch absolute words like \"all\"!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-101",
@@ -9397,17 +9477,22 @@
         "E": "Add a \"concentrated\" label"
       },
       "ans": "C",
-      "why_ar": "ISMP Canada: KCl المركز يتشال من الأقسام ويستخدم premixed. ده forcing function (أقوى حل). القفل والملصقات حلول أضعف.",
+      "why_ar": "(1) نفس الحل الذهبي من ISMP: سحب أمبولات البوتاسيوم المركز تماماً من الأقسام وتوفير أكياس جاهزة مخففة من الصيدلية (Forcing function).",
       "wrong": {
-        "A": "غلط: التخزين جنب المحاليل العادية بيزود الخلط.",
-        "B": "غلط: التدريب لوحده أضعف حل لأنه بيعتمد على ذاكرة البشر.",
-        "D": "غلط: القفل بيقلل لكن لسه ممكن الخطأ.",
-        "E": "غلط: الملصقات حل ضعيف بيعتمد على الانتباه."
+        "A": "Storing KCl beside normal saline directly causes fatal look-alike dilution mix-ups!\nتخزينه جنب محلول الملح كارثة قاتلة!",
+        "B": "Re-education alone is the weakest error-prevention tier.\nالتدريب لوحده أضعف حل.",
+        "D": "A locked drawer still leaves concentrated KCl accessible for fatal undiluted draw-up.\nالدرج المقفول بيسيبه موجود بالقسم ولسه فيه خطر.",
+        "E": "Labels alone are weak compared with complete removal and premixed bags.\nالملصق لوحده ضعيف."
       },
-      "trap_ar": "\"lock it up\" يبان قوي لكن الإزالة مع premixed أقوى.",
+      "trap_ar": "حتى الدرج المقفول في القسم أضعف من إزالته تماماً!",
       "source": "ISMP Canada (potassium chloride) · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Same gold-standard ISMP forcing function: REMOVE concentrated potassium chloride vials from ward stock and supply ready-to-use PREMIXED potassium IV bags from pharmacy!",
+      "rule_en": "Concentrated KCl errors = REMOVE from ward stock + supply PREMIXED bags.",
+      "rule_ar": "أخطاء KCl المركز = سحب من الأقسام وتوفير أكياس جاهزة مخففة.",
+      "trap_en": "Even a \"locked drawer\" on the ward is inferior to completely removing concentrated KCl from nursing units!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-102",
@@ -9421,17 +9506,22 @@
         "E": "Multi-dose eye drops"
       },
       "ans": "A",
-      "why_ar": "الحقن بكميات كبيرة (TPN) أو داخل الجهاز العصبي (intrathecal/epidural) مايكونش فيها preservatives لأنها هتتراكم أو تبقى سامة للأعصاب. الـ multi-dose محتاجة preservative.",
+      "why_ar": "(1) نوعين من الحقن المعقمة لازم يكونوا بدون مواد حافظة نهائياً: (أ) المحاليل كبيرة الحجم زي TPN (تجنباً لسمية المادة الحافظة بكميات كبيرة)، و(ب) حقن النخاع والـ epidural (لأن المواد الحافظة زي benzyl alcohol سامة مباشرة للأعصاب ومميتة لحديثي الولادة!).",
       "wrong": {
-        "B": "غلط: البخاخ متعدد الجرعات محتاج preservative.",
-        "C": "غلط: الفيالات متعددة الجرعات للعضل فيها preservative علشان التلوث.",
-        "D": "غلط: قطرات الأذن متعددة الجرعات فيها preservative عادي.",
-        "E": "غلط: قطرات العين متعددة الجرعات لازم فيها preservative (زي benzalkonium)."
+        "B": "Multi-dose nasal sprays require preservatives.\nبخاخ الأنف متعدد الجرعات فيه مادة حافظة.",
+        "C": "Multi-dose IM vials require preservatives.\nالقوارير متعددة الجرعات فيها مادة حافظة.",
+        "D": "Multi-dose otic drops require preservatives.\nقطرات الأذن متعددة الجرعات فيها مادة حافظة.",
+        "E": "Multi-dose eye drops require preservatives.\nقطرات العين متعددة الجرعات فيها مادة حافظة."
       },
-      "trap_ar": "افتكر \"large volume + CNS = no preservative\".",
+      "trap_ar": "كل العبوات متعددة الجرعات لازم يكون فيها مواد حافظة.",
       "source": "USP <797>; sterile compounding · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Two sterile parenteral categories MUST be PRESERVATIVE-FREE: (a) LARGE-VOLUME parenteral infusions such as TPN (toxic preservative load), and (b) INTRATHECAL / EPIDURAL injections (preservatives like benzyl alcohol are directly NEUROTOXIC to the CNS—and benzyl alcohol is also fatal as \"gasping syndrome\" in neonates!).",
+      "rule_en": "MUST be preservative-free = Large-volume TPN + Intrathecal/Epidural injections (+ neonatal IVs — benzyl alcohol \"gasping syndrome\"!).",
+      "rule_ar": "يجب أن تكون خالية من المواد الحافظة = TPN كبيرة الحجم وحقن النخاع والـ epidural (وحديثي الولادة — متلازمة اللهاث!).",
+      "trap_en": "All multi-dose vials/sprays/drops (B, C, D, E) require preservatives to maintain sterility across multiple entries.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-104",
@@ -9445,17 +9535,22 @@
         "E": "Case-control study"
       },
       "ans": "A",
-      "why_ar": "FMEA proactive (قبل الغلط)، بيحدد نقاط الفشل المحتملة ويرتبها. RCA reactive بعد ما الغلط يحصل.",
+      "why_ar": "(1) تحليل FMEA أداة استباقية (Proactive) بتتعمل قبل حدوث أي خطأ أو قبل تشغيل جهاز/نظام جديد عشان نتوقع نقاط الفشل المحتملة ونصمم حمايات ليها من الأول. (2) فرّقه عن Root Cause Analysis (RCA) اللي بيتعمل بعد ما الغلط يحصل بالفعل (Reactive).",
       "wrong": {
-        "B": "RCA بيتعمل بعد وقوع الخطأ مش قبله.",
-        "C": "الـ chart audit بيبص على اللي حصل خلاص.",
-        "D": "Incident reports بتتكتب بعد الحدث.",
-        "E": "Case-control دراسة وبائية مش أداة سلامة للعمليات."
+        "B": "RCA is REACTIVE—conducted AFTER a serious error has already occurred.\nRCA بيتعمل بعد وقوع الخطأ مش قبله.",
+        "C": "Retrospective chart audit reviews past events, not proactive pre-launch design.\nمراجعة الملفات السابقة استرجاعية.",
+        "D": "Incident report review analyzes errors that already happened.\nمراجعة البلاغات بعد وقوع الخطأ.",
+        "E": "Case-control study is an observational epidemiologic design, not a proactive workflow failure tool.\nدراسة وبائية مش أداة أمان تشغيلي."
       },
-      "trap_ar": "FMEA = Future (prospective)، RCA = Retrospective.",
+      "trap_ar": "احفظ الحرف الأول: FMEA = Future (قبل الخطأ)؛ RCA = Retrospective (بعد الخطأ)!",
       "source": "Medication safety · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) FAILURE MODE AND EFFECTS ANALYSIS (FMEA) is a PROACTIVE risk-assessment tool used BEFORE launching a new process/technology (or before any error occurs!) to identify potential failure points, score severity/likelihood/detectability, and redesign safeguards upfront. (2) Contrast with Root Cause Analysis (RCA), which is REACTIVE (investigating AFTER an adverse event has already happened).",
+      "rule_en": "FMEA = PROACTIVE (before any error occurs). RCA = REACTIVE (after an error occurs).",
+      "rule_ar": "تحليل FMEA = استباقي (قبل ما الغلط يحصل). تحليل RCA = رد فعل (بعد ما الغلط يحصل).",
+      "trap_en": "One of the highest-yield hospital-pharmacy QA exam pairs: FMEA (Future/Before) vs RCA (Retrospective/After)!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-117",
@@ -9469,17 +9564,22 @@
         "E": "The lipid emulsion component"
       },
       "ans": "D",
-      "why_ar": "الـ phlebitis في الـ peripheral PN سببها الأساسي الـ osmolarity العالية (الحد العملي حوالي 900 mOsm/L)، وده جاي من الدكستروز والأحماض الأمينية. الـ lipid emulsion osmolarity بتاعتها قليلة وبتساعد تحمي الوريد. علشان كده التركيزات العالية لازم central line.",
+      "why_ar": "(1) التهاب الوريد (Phlebitis) مع التغذية الوريدية الطرفية (PPN) سببه الرئيسي هو الأسموزية العالية (Osmolarity — الحد الأقصى للوريد الطرفي ~900 mOsm/L!) والناتجة أساساً من الدكستروز والأحماض الأمينية. لو أعلى من 900 لازم قسطرة وريدية مركزية.",
       "wrong": {
-        "A": "الصوديوم بيساهم بس بنسبة صغيرة، مش السبب الرئيسي.",
-        "B": "فيتامين K مش له علاقة بالتهاب الوريد في الـ PN.",
-        "C": "الحديد مش بيتحط روتينياً في الـ PN، ومش هو السبب.",
-        "E": "الـ lipid emulsion تقريباً isotonic وبيقلل الـ osmolarity الكلية، مش سبب الـ phlebitis."
+        "A": "Sodium contributes minimally compared with high-concentration dextrose and amino acids.\nتأثير الصوديوم أقل بكتير من الدكستروز والأحماض الأمينية.",
+        "B": "Vitamin K does not cause high-osmolarity phlebitis.\nفيتامين K ليس السبب.",
+        "C": "Iron content is not the main osmolar driver of PPN phlebitis.\nالحديد مش السبب الرئيسي.",
+        "E": "Lipid emulsions are nearly iso-osmolar and actually lower total TPN osmolarity.\nالدهون متعادلة الأسموزية وتقلل الأسموزية الكلية."
       },
-      "trap_ar": "الكتاب بيقول lipids؛ الصح: osmolarity عالية (dextrose/amino acids).",
+      "trap_ar": "مستحلب الدهون أسموزيته متعادلة وبيقلل أسموزية المحلول الكلية مش بيرفعها!",
       "source": "ASPEN / PN basics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Peripheral parenteral nutrition (PPN) causes chemical PHLEBITIS primarily because of HIGH OSMOLARITY (practical upper limit ~900 mOsm/L!) driven mainly by DEXTROSE and AMINO ACIDS! Formulations >900 mOsm/L MUST be infused through a CENTRAL venous access device (PICC/central line).",
+      "rule_en": "Peripheral PN phlebitis main cause = HIGH OSMOLARITY (>900 mOsm/L) from dextrose + amino acids (use central line if >900!).",
+      "rule_ar": "السبب الرئيسي لالتهاب الوريد من PPN = الأسموزية العالية (أعلى من 900 mOsm/L) من الدكستروز والأحماض الأمينية.",
+      "trap_en": "Lipid emulsions are actually ISO-osmolar and help LOWER overall solution osmolarity (not cause phlebitis!).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-124",
@@ -9493,17 +9593,22 @@
         "E": "Rely only on the old hospital discharge summary"
       },
       "ans": "C",
-      "why_ar": "الـ BPMH (موصى بيه من ISMP Canada) = تاريخ دوائي كامل من مصدرين على الأقل: مقابلة المريض أو مرافقه مع مصدر تاني (سجل الصيدلية، قاعدة البيانات الإقليمية، علب الأدوية). مع مريض dementia المرافق مصدر أساسي.",
+      "why_ar": "(1) لمريضة عندها خرف ومش فاكرة أدويتها، معيار BPMH من ISMP Canada بيطلب مقابلة أحد أفراد الأسرة/مقدم الرعاية مع التحقق من مصدر موضوعي تاني على الأقل (سجل الصيدلية أو قاعدة البيانات الإقليمية).",
       "wrong": {
-        "A": "قائمة الطبيب لوحدها ممكن تفوّت OTC والأعشاب وأدوية أطباء تانيين.",
-        "B": "المريضة عندها dementia فإجاباتها لوحدها مش موثوقة.",
-        "D": "تاريخ الأدوية أهم في مرضى الـ dementia لأنهم أكتر عرضة للأخطاء.",
-        "E": "تقرير خروج قديم ممكن ما يكونش محدّث بالأدوية الحالية."
+        "A": "Physician list alone skips secondary verification and caregiver input on adherence/OTCs.\nمصدر واحد غير كافٍ.",
+        "B": "A patient with dementia cannot reliably provide an accurate unverified medication list alone.\nغير موثوق لوحده مع الخرف.",
+        "D": "Skipping medication history creates catastrophic admission error risk.\nتجاهله خطر جداً.",
+        "E": "Old discharge summaries miss changes made after the previous hospital stay.\nملخص الخروج القديم غالباً ناقص وغير محدث."
       },
-      "trap_ar": "مصدر واحد؛ الـ BPMH = مصدرين أو أكتر.",
+      "trap_ar": "ممنوع إهمال التاريخ الدوائي أو الاعتماد على مصدر واحد قديم!",
       "source": "ISMP Canada BPMH · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For a patient with dementia unable to recall medications, ISMP Canada's BPMH standard calls for interviewing a close FAMILY MEMBER or caregiver AND verifying against AT LEAST ONE additional objective source (community pharmacy record or provincial drug database like PharmaNet/DIS).",
+      "rule_en": "BPMH in dementia/unable patient = Interview caregiver/family + verify with >=1 objective source (pharmacy record / provincial database).",
+      "rule_ar": "تاريخ دوائي (BPMH) لمريض خرف = مقابلة المرافق/الأسرة مع مراجعة مصدر موضوعي آخر على الأقل (ملف الصيدلية/قاعدة البيانات).",
+      "trap_en": "Never skip medication reconciliation or rely on a single outdated source!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-140",
@@ -9517,17 +9622,22 @@
         "E": "Report it to the Pharmacy and Therapeutics Committee first"
       },
       "ans": "B",
-      "why_ar": "أولوية أي خطأ دوائي = سلامة المريض الأول. الـ dabigatran مضاد تجلط وخطر نزيف في الجراحة، فلازم الجراح يعرف فوراً (يأجل أو يعكس). بعدها التوثيق والتبليغ الداخلي وبرامج التبليغ.",
+      "why_ar": "(1) سلامة المريض أولاً قبل كل شيء! المريض داخل جراحة مخ وأعصاب وهو واخد مسيل دم قوي (Dabigatran 150 مجم!) بالغلط بدل clopidogrel — يعني خطر نزيف دماغي قاتل! (2) أول خطوة فوراً: بلّغ الفريق الجراحي حالاً قبل العملية لتأجيلها والتعامل مع خطر النزيف. أما البلاغات الإدارية (Canada Vigilance أو CIHI) فتأتي بعد تأمين حياة المريض.",
       "wrong": {
-        "A": "Canada Vigilance للأعراض الجانبية، والأولوية هنا منع النزيف.",
-        "C": "تبليغ NSIR خطوة لاحقة، مش أولى.",
-        "D": "الانتظار لبعد العملية ممكن يسبب نزيف خطير.",
-        "E": "اللجنة مهمة للمتابعة، بس بعد حماية المريض."
+        "A": "Canada Vigilance reporting does NOT alert the surgeon about imminent bleeding—comes later.\nالبلاغ لـ Canada Vigilance بيتعمل بعدين مش قبل إنقاذ المريض.",
+        "C": "CIHI NSIR tracks aggregate medication incidents retrospectively, not emergency patient alerts.\nNSIR نظام بلاغات استرجاعي مش للطوارئ.",
+        "D": "Waiting until after surgery could result in fatal neurosurgical hemorrhage!\nالانتظار لبعد العملية كارثة قاتلة.",
+        "E": "P&T Committee handles policy long-term, not immediate surgical patient rescue.\nلجنة P&T للسياسات مش للطوارئ."
       },
-      "trap_ar": "التبليغ قبل الحماية؛ أول حاجة = المريض.",
+      "trap_ar": "أوعى تقدم البلاغ الورقي أو اللجنة على حياة المريض اللي داخل أوضة العمليات!",
       "source": "Medication incidents · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) PATIENT SAFETY FIRST! This patient is about to undergo elective NEUROSURGERY while inadvertently taking a direct thrombin inhibitor anticoagulant (DABIGATRAN 150 mg!) instead of clopidogrel—carrying catastrophic intracranial bleeding risk! (2) FIRST action: NOTIFY THE SURGICAL TEAM IMMEDIATELY so surgery can be postponed/managed safely. Reporting to Canada Vigilance, CIHI NSIR, or P&T comes AFTER securing patient safety.",
+      "rule_en": "Active dispensing error risking imminent surgical bleed (dabigatran!) = NOTIFY SURGICAL TEAM IMMEDIATELY first (patient safety > incident reporting!).",
+      "rule_ar": "خطأ صرف نشط يهدد بنزيف جراحي فوري (dabigatran) = بلّغ الفريق الجراحي فوراً أولاً (سلامة المريض قبل البلاغات!).",
+      "trap_en": "Classic triage trap: reporting agencies (Canada Vigilance, NSIR, P&T) are important—ALWAYS AFTER immediate patient harm is prevented!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-163",
@@ -9541,17 +9651,22 @@
         "E": "Separate storage, distinct labelling (e.g., Tall Man HYDROmorphone) and independent double checks"
       },
       "ans": "E",
-      "why_ar": "الأخطاء عالية الخطورة بتتحل بالـ system (ISMP Canada): فصل التخزين، Tall Man وتنبيهات، high-alert labels، والـ independent double check. العقاب و\"خلي بالك\" أضعف الحلول.",
+      "why_ar": "(1) منع أخطاء الخلط بين هيدرومورفون ومورفين بيكون بحلول النظام (ISMP Canada): فصل التخزين، ملصقات واضحة مع Tall Man (HYDROmorphone)، ومراجعة مزدوجة مستقلة.",
       "wrong": {
-        "A": "العقاب بيخلي الناس تخبي الأخطاء ومش بيصلح السبب.",
-        "B": "الدواء ضروري إكلينيكيًا، وإلغاؤه مش حل عملي.",
-        "C": "الاعتماد على شخص واحد مش system safeguard.",
-        "D": "التنبيه والتدريب أضعف حلول في هرم ISMP لأنها بتعتمد على الذاكرة."
+        "A": "Punitive discipline suppresses incident reporting and fails to fix system flaws.\nالعقاب بيمنع الإبلاغ ومش بيصلح النظام.",
+        "B": "Hydromorphone is an essential hospital analgesic (especially in renal impairment).\nدواء أساسي مينفعش يتلغي.",
+        "C": "Passing blame/burden solely onto nurses fails to fix upstream dispensing/storage risk.\nالاعتماد على الممرض فقط مش حل نظامي.",
+        "D": "Admonitions to \"pay more attention\" are the weakest ISMP intervention.\nالتنبيه الشفوي أضعف وسيلة."
       },
-      "trap_ar": "اختيار \"تدريب الموظفين\" لأنه يبان منطقي.",
+      "trap_ar": "معاقبة الموظف أو تنبيهه يركز أكتر خيارات غلط كلاسيكية في أسئلة ISMP.",
       "source": "ISMP Canada – high-alert medications · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Prevent lethal hydromorphone-morphine mix-ups via ISMP Canada system-level strategies: SEPARATE storage, distinct high-alert warning labels / Tall Man lettering (HYDROmorphone), and independent double checks.",
+      "rule_en": "Hydromorphone vs morphine mix-up = Separate storage + Tall Man (HYDROmorphone) + independent double checks.",
+      "rule_ar": "منع خلط هيدرومورفون ومورفين = فصل التخزين مع Tall Man ومراجعة مزدوجة مستقلة.",
+      "trap_en": "Punishing staff (A) and telling people to pay attention (D) are classic wrong answers on ISMP system-safety questions.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-190",
@@ -9565,17 +9680,22 @@
         "E": "A standing (scheduled) order"
       },
       "ans": "D",
-      "why_ar": "STAT = فورًا (طوارئ) → أولوية قصوى. الـ standing order بيتكرر حسب الجدول، والـ PRN عند الحاجة وغالبًا من floor stock.",
+      "why_ar": "(1) في صيدلية المستشفى، أمر STAT (طوارئ — يُنفذ فوراً خلال دقائق!) ليه الأولوية القصوى فوق كل الأوامر التانية (الروتيني أو المجدول أو عند اللزوم أو التاريخ الدوائي).",
       "wrong": {
-        "A": "الأوامر الروتينية الجديدة مهمة بس بعد الـ STAT.",
-        "B": "التاريخ الدوائي مهم بس مش أمر علاج عاجل.",
-        "C": "PRN عند الحاجة ومش أولوية في التحضير.",
-        "E": "Standing order مجدول ومش عاجل."
+        "A": "Routine new orders follow behind STAT emergency orders.\nالأمر الروتيني بعد STAT.",
+        "B": "BPMH/admission history is important (within 24 h) but does not outrank immediate STAT emergencies.\nالتاريخ الدوائي مهم لكن مش قبل طوارئ STAT.",
+        "C": "PRN orders are given as needed and do not outrank STAT orders.\nأمر PRN بعد STAT.",
+        "E": "Standing scheduled orders follow routine schedules, below immediate STAT orders.\nالأوامر المجدولة بعد STAT."
       },
-      "trap_ar": "الخلط بين standing وSTAT.",
+      "trap_ar": "قاعدة ثابتة في المستشفيات: STAT دايماً رقم 1 فوراً.",
       "source": "Hospital pharmacy practice · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In hospital pharmacy workflow, a STAT order (emergency—execute immediately, typically within <=15 to 30 min!) ALWAYS receives the HIGHEST processing priority above routine, standing, PRN, and admission-history orders.",
+      "rule_en": "Hospital order priority = STAT (immediate emergency) > urgent/now > routine/standing/PRN.",
+      "rule_ar": "أولوية أوامر المستشفى = STAT (طوارئ فوراً) قبل كل شيء.",
+      "trap_en": "Simple universal hospital workflow rule: STAT always jumps to the very front of the queue.",
+      "gold": true
     },
     {
       "id": "QB-OTH-08-O1",
@@ -14160,5 +14280,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 470
+  "goldEnrichedCount": 494
 }
