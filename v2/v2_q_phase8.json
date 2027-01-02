@@ -1024,17 +1024,21 @@
         "E": "No checks"
       },
       "ans": "D",
-      "why_ar": "hemolysis.",
+      "why_ar": "دواء primaquine (لعلاج ومنع انتكاسة ملاريا P. vivax وP. ovale) بيسبب تكسير حاد وخطير في كرات الدم الحمراء (hemolytic anemia) عند مرضى أنيميا الفول (G6PD deficiency)! (1) لازم نعمل تحليل G6PD قبل ما نوصفه، ونمنعه تمامًا في الحمل (لأن حالة الـ G6PD للجنين غير معروفة وفيه خطر تكسير دم الجنين).",
       "wrong": {
-        "A": "primaquine مش بيأثر على الدهون؛ الخطر تكسير كرات الدم مع نقص G6PD فلازم نكشف عليه الأول.",
-        "B": "مالوش علاقة؛ الخطر hemolysis مع نقص G6PD.",
-        "C": "مش شرط؛ الأهم G6PD.",
-        "E": "لازم كشف G6PD قبل primaquine (تكسير دم)."
+        "A": "Lipid panels are unrelated to primaquine safety.\nتحليل الدهون ملوش علاقة بأمان primaquine.",
+        "B": "TSH is not required before starting primaquine.\nتحليل الغدة الدرقية مش مطلوب هنا.",
+        "C": "Co-administration with doxycycline is not a mandatory pre-treatment requirement for primaquine anti-relapse therapy.\nمش شرط يتاخد مع doxycycline.",
+        "E": "Starting primaquine without G6PD screening risks life-threatening hemolysis.\nإعطاء primaquine من غير فحص G6PD بيعرض المريض لتكسير دم خطير."
       },
-      "trap_ar": "none.",
+      "trap_ar": "إياك تصرف primaquine من غير ما تتأكد من تحليل G6PD الأول!",
       "source": "CATMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Primaquine (used for radical cure / anti-relapse therapy of Plasmodium vivax and P. ovale hypnozoites) causes severe acute HEMOLYTIC ANEMIA in patients with G6PD deficiency! (1) ALWAYS check a quantitative G6PD level before prescribing primaquine, AND avoid primaquine in pregnancy (fetal G6PD status is unknown and risk of severe fetal hemolysis exists).",
+      "rule_en": "Primaquine Pre-Treatment Mandatory Safety Check: (1) Check G6PD level (avoid if deficient — severe hemolysis!). (2) Contraindicated in pregnancy (fetal G6PD unknown).",
+      "rule_ar": "فحص الأمان الإلزامي قبل primaquine: (1) تحليل G6PD (ممنوع مع نقص G6PD لتجنب تكسير الدم!). (2) ممنوع في الحمل.",
+      "trap_en": "Never skip G6PD testing before primaquine (or tafenoquine)—even in patients with no prior known anemia history."
     },
     {
       "id": "RQ-WOMEN-060",
@@ -1075,17 +1079,21 @@
         "E": "Not covered after 12 weeks"
       },
       "ans": "C",
-      "why_ar": "DMPA فعال لحد 15 أسبوع (13 + 2 grace).",
+      "why_ar": "حسب إرشادات SOGC وWHO، حقنة منع الحمل DMPA بتتاخد كل 13 أسبوعًا (91 يوم)، مع فترة سماح أسبوعين—يعني الحماية مستمرة لحد 15 أسبوعًا (105 أيام) من آخر حقنة! (1) عند 89 أو 96 يوم من آخر حقنة، المريضة لسه محمية تمامًا: نديها الحقنة دلوقتي ومفيش داعي لا لحبوب طوارئ (EC) ولا لوسيلة إضافية!",
       "wrong": {
-        "A": "مش لازم؛ تاخد الحقنة.",
-        "B": "لسه في فترة الحماية.",
-        "D": "مش لازم في فترة الحماية.",
-        "E": "فيه grace لحد 15 أسبوع."
+        "A": "Switching unnecessarily to pills disrupts reliable contraception when DMPA is still protective.\nالتحويل للحبوب ملوش داعي طالما الحقنة لسه شغالة.",
+        "B": "Emergency contraception is NOT needed because she is well within the 15-week grace period.\nحبوب الطوارئ مش مطلوبة لأنها جوه فترة السماح.",
+        "D": "A pregnancy test alone is unnecessary and delays giving her on-time/grace-period injection.\nمش لازم اختبار حمل وتأخير الحقنة هنا.",
+        "E": "Outdated cutoff—protection extends up to 15 weeks (13 plus 2 grace weeks), not just 12 weeks.\nحد 12 أسبوع قديم؛ الحماية مستمرة لحد 15 أسبوع."
       },
-      "trap_ar": "12 weeks.",
+      "trap_ar": "متستخدمش رقم 12 أسبوع القديم—إرشادات SOGC بتحمي المريضة لحد 15 أسبوعًا كاملين!",
       "source": "SOGC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under SOGC and WHO contraception guidelines, depot medroxyprogesterone acetate (DMPA / Depo-Provera) is normally injected every 13 weeks (91 days), WITH a 2-week GRACE PERIOD—so contraceptive protection continues up to 15 WEEKS (105 days) from the last injection! (1) At 89 to 96 days since the last shot, she is STILL fully protected: simply give the next injection now—no EC or backup contraception is needed!",
+      "rule_en": "DMPA (Depo-Provera) Grace Period Rule (SOGC): (1) Routine interval: every 12 to 13 weeks (91 days). (2) Protected window: up to 15 WEEKS (13 plus 2 weeks / 105 days)! (3) Over 15 weeks: rule out pregnancy, give shot with 7-day backup (and consider EC if recent unprotected sex).",
+      "rule_ar": "قاعدة فترة سماح حقنة DMPA (SOGC): (1) الميعاد المعتاد: كل 12 إلى 13 أسبوع (91 يوم). (2) فترة الحماية تمتد لحد 15 أسبوع (105 أيام)! (3) بعد 15 أسبوع: استبعد الحمل، ادي الحقنة مع وسيلة إضافية 7 أيام.",
+      "trap_en": "Do NOT use an outdated 12-week hard cutoff! SOGC explicitly provides protection through 15 weeks (13 plus 2 grace weeks)."
     },
     {
       "id": "RQ-WOMEN-064",
@@ -1099,17 +1107,21 @@
         "E": "Ignore always"
       },
       "ans": "A",
-      "why_ar": "early = estrogen; late = progestin.",
+      "why_ar": "التنقيط في أيام 14 إلى 17 (النص التاني من الدورة / late-cycle) بيشاور غالبًا على ضعف نسبي في البروجستين. (1) بعد استبعاد النسيان والتفاعلات والتدخين والعدوى والحمل، الحل نزود جرعة أو قوة البروجستين.",
       "wrong": {
-        "B": "البقع شائعة وبتتعالج بتعديل الهرمون.",
-        "C": "مفيش عدوى.",
-        "D": "الإستروجين للنزيف المبكر.",
-        "E": "أول 3 شهور ignore."
+        "B": "Stopping the pill leaves the patient unprotected against pregnancy.\nوقف الحبوب بيعرضها لحمل غير مرغوب.",
+        "C": "Antibiotics are not indicated unless infection/STI is confirmed.\nالمضاد الحيوي مش مطلوب من غير عدوى.",
+        "D": "Increasing estrogen addresses early-cycle spotting (days 1 to 9), not days 14 to 17.\nزيادة الاستروجين للنزيف البدري مش المتأخر.",
+        "E": "Persistent BTB beyond 3 months warrants investigation and possible formulation adjustment—never ignore always.\nلو استمر أكتر من 3 شهور لازم نفحص ونعدّل."
       },
-      "trap_ar": "estrogen.",
+      "trap_ar": "زيادة الاستروجين للنزيف البدري مش المتأخر (أيام 14 إلى 17)!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Spotting during the second half of the active pill cycle (days 14 to 17 / late-cycle BTB) suggests relative PROGESTIN insufficiency (unstable secretory endometrium). (1) After ruling out missed pills, interactions, smoking, STIs, and pregnancy (and completing 3 adjustment cycles if newly started), switch to a COC with a higher progestin dose or potency.",
+      "rule_en": "COC BTB Timing: (1) Early cycle (days 1 to 9): increase estrogen. (2) Late cycle (days 10 to 21): increase progestin.",
+      "rule_ar": "توقيت التنقيط مع COC: (1) بدري (أيام 1 إلى 9): زود الاستروجين. (2) متأخر (أيام 10 إلى 21): زود البروجستين.",
+      "trap_en": "Do not increase estrogen (option D)—estrogen is the adjustment for EARLY-cycle spotting (days 1 to 9)!"
     },
     {
       "id": "RQ-WOMEN-065",
@@ -1150,17 +1162,21 @@
         "E": "Always fridge at home"
       },
       "ans": "C",
-      "why_ar": "NuvaRing عند المريضة: room temp لحد 4 شهور.",
+      "why_ar": "تخزين حلقة NuvaRing بيختلف بين الصيدلية والمريضة: (1) في الصيدلية بتتحفظ في التلاجة (2 إلى 8 مئوية) لحد الصرف. (2) بعد الصرف للمريضة، تقدر تحفظها في درجة حرارة الغرفة لمدة لحد 4 شهور (وممنوع التجميد، ونكتب تاريخ الصلاحية 4 شهور على العلبة!).",
       "wrong": {
-        "A": "التجميد بيتلف الحلقة.",
-        "B": "زيادة عن المسموح (4 شهور).",
-        "D": "المدة في حرارة الغرفة 4 شهور.",
-        "E": "مش لازم؛ room temp 4 شهور."
+        "A": "Never freeze NuvaRing.\nممنوع تجميد NuvaRing.",
+        "B": "Room-temperature stability after dispensing is 4 months—not 1 full year.\nصلاحيتها بره التلاجة 4 شهور مش سنة كاملة.",
+        "D": "It remains stable at room temperature much longer than 1 week (up to 4 months).\nبتستحمل لحد 4 شهور مش أسبوع واحد.",
+        "E": "Patients do NOT have to refrigerate it constantly once dispensed (valid 4 months at room temperature).\nالمريضة تقدر تخزنها بره التلاجة لحد 4 شهور."
       },
-      "trap_ar": "none.",
+      "trap_ar": "مش لازم التلاجة دايمًا في البيت—متاح حفظها في درجة حرارة الغرفة لمدة 4 شهور بعد الصرف!",
       "source": "PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Proper NuvaRing (etonogestrel/ethinyl estradiol vaginal ring) storage differs between pharmacy and patient: (1) Pharmacy stores NuvaRing refrigerated (2 to 8 C) until dispensing. (2) Once dispensed to the patient, it may be kept at ROOM temperature (up to 30 C) for up to 4 MONTHS (do NOT freeze, and write the 4-month discard date on the package!).",
+      "rule_en": "NuvaRing Storage Rule: (1) Pharmacy = refrigerator (2 to 8 C). (2) Patient = room temperature (up to 30 C) for up to 4 months (do NOT freeze; avoid excessive heat).",
+      "rule_ar": "تخزين NuvaRing: (1) الصيدلية = تلاجة (2 إلى 8 مئوية). (2) المريضة = درجة حرارة الغرفة لحد 4 شهور (ممنوع التجميد).",
+      "trap_en": "Option E (\"always fridge at home\") is overly strict—patients can safely keep dispensed rings at room temp for up to 4 months!"
     },
     {
       "id": "RQ-WOMEN-067",
@@ -1174,17 +1190,21 @@
         "E": "None"
       },
       "ans": "D",
-      "why_ar": "ACEI teratogenic (2nd/3rd trimester fetal renal toxicity) → غيره لـ labetalol/nifedipine XL/methyldopa. الـ statins اتشال contraindication بتاعها من FDA 2021 لمعظم الناس بس في كندا الإرشاد العملي: نوقفهم وقت محاولة الحمل/الحمل. Levothyroxine نكمله (ونزود الجرعة).",
+      "why_ar": "مراجعة الأدوية قبل الحمل لمريضة ضغط وخمول غدة درقية وكوليسترول: (1) نوقف enalapril (الـ ACEi خطير جدًا على كلى الجنين—نبدله بـ labetalol أو nifedipine XL أو methyldopa). (2) نوقف atorvastatin (الإرشاد العملي الكندي بيوقف الستاتينات وقت التخطيط والحمل). (3) نكمّل levothyroxine (ضروري جدًا لنمو مخ الجنين وغالبًا جرعته بتزيد 25 إلى 30 في المية!).",
       "wrong": {
-        "A": "enalapril (ACEi) teratogenic كمان.",
-        "B": "atorvastatin برضه لازم يتوقف قبل الحمل.",
-        "C": "لازم يتكمل ويتزود.",
-        "E": "الاتنين لازم يتوقفوا قبل الحمل."
+        "A": "Enalapril (ACE inhibitor) MUST also be stopped due to severe fetal renal teratogenicity.\nلازم نوقف enalapril كمان مش atorvastatin فقط.",
+        "B": "Atorvastatin is also discontinued during pregnancy planning/pregnancy in Canadian practice.\nبنوقف atorvastatin كمان مع enalapril.",
+        "C": "Levothyroxine MUST be continued (and often increased) during pregnancy.\nدواء levothyroxine لازم يكمل ومينفعش يقف.",
+        "E": "Leaving a patient on enalapril during pregnancy exposes the fetus to severe renal injury and oligohydramnios.\nترك enalapril في الحمل خطر شديد على الجنين."
       },
-      "trap_ar": "يوقف levothyroxine علشان \"دواء في الحمل\"؛ ده لازم يزيد.",
+      "trap_ar": "إياك توقف levothyroxine خوفًا من الأدوية في الحمل—نقص هرمون الغدة خطر شديد على مخ الجنين!",
       "source": "SOGC HTN 2022 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Pre-conception medication review for hypertension plus hypothyroidism plus hyperlipidemia: (1) STOP enalapril (ACE inhibitor causes severe fetal renal toxicity/oligohydramnios/death—switch to labetalol, nifedipine XL, or methyldopa). (2) STOP atorvastatin (Canadian practical guidance recommends stopping statins while trying to conceive and during pregnancy). (3) CONTINUE levothyroxine (maternal thyroid hormone is critical for fetal brain development, and doses typically need to INCREASE 25 to 30 percent in pregnancy!).",
+      "rule_en": "Pre-Conception Stop vs Continue: (1) STOP: enalapril/ACEi/ARB and statins (Canadian practice). (2) CONTINUE (and monitor TSH): levothyroxine (usually needs 25 to 30 percent higher dose!).",
+      "rule_ar": "أوقف مقابل كمل قبل الحمل: (1) أوقف: ACEi وARB والستاتينات. (2) كمل وزود الجرعة حسب TSH: levothyroxine.",
+      "trap_en": "Never stop levothyroxine because of \"avoiding drugs in pregnancy\"—untreated hypothyroidism causes miscarriage and neurodevelopmental impairment!"
     },
     {
       "id": "RQ-WOMEN-069",
@@ -1198,17 +1218,21 @@
         "E": "Vaginal ring"
       },
       "ans": "C",
-      "why_ar": "phenytoin enzyme inducer → يقلل الهرمونات في COC/patch/ring/POP/implant. IUD (copper أو LNG-IUS) و DMPA مش متأثرين. CPS/SOGC: LARC أول خط للمراهقين.",
+      "why_ar": "الشابة دي (19 سنة) بتاخد phenytoin (محفز إنزيمات قوي) ومحتاجة منع حمل طويل المدى. (1) أنسب حل هو اللولب النحاسي (copper IUD) أو اللولب الهرموني (LNG-IUS): مش بيتأثروا بمحفزات الإنزيمات، أعلى فعالية، مش محتاجين تذكر يومي، وخط أول للمراهقات حسب CPS وSOGC!",
       "wrong": {
-        "A": "هرموني ويتأثر بـ phenytoin (inducer).",
-        "B": "interaction مع phenytoin.",
-        "D": "بيتأثر بالـ inducer أكتر.",
-        "E": "هرموني ويتأثر بالـ inducer."
+        "A": "Contraceptive patch hormones are cleared faster by phenytoin, causing failure.\nاللاصقة بتفشل مع phenytoin.",
+        "B": "Combined oral contraceptives are strongly reduced by phenytoin.\nالحبوب المركبة بتفشل مع phenytoin.",
+        "D": "Progestin-only pills lose efficacy with phenytoin enzyme induction.\nحبوب POP بتفشل مع phenytoin.",
+        "E": "Vaginal ring hormones are cleared faster by phenytoin, risking pregnancy.\nالحلقة المهبلية بتتأثر بـ phenytoin."
       },
-      "trap_ar": "DMPA مقبول كمان (مش متأثر) بس الأفضل IUD؛ ولو وزنها/عظامها مسألة.",
+      "trap_ar": "كل الاختيارات التانية (اللاصقة، الحبوب، الحلقة، POP) بتفشل مع phenytoin!",
       "source": "SOGC Contraception 2024 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "This 19-year-old needs LONG-TERM contraception that is (1) UNAFFECTED by phenytoin (strong CYP inducer) AND (2) first-line LARC for teens without daily adherence burden. (1) Choose the COPPER IUD (or LNG-IUS): zero CYP interaction, highest efficacy, rapid fertility return, and endorsed first-line for adolescents by CPS/SOGC.",
+      "rule_en": "Enzyme Inducer plus Teen Long-Term Contraception: (1) Best choice: Copper IUD or LNG-IUS (LARC, unaffected by phenytoin). (2) Avoid COC, patch, ring, POP, and implant (all impaired by strong CYP inducers!).",
+      "rule_ar": "منع حمل طويل المدى لمراهقة على محفز إنزيمات: (1) الأفضل: اللولب النحاسي أو LNG-IUS. (2) تجنب COC واللاصقة والحلقة وPOP والغرسة.",
+      "trap_en": "Every other option (patch, COC, POP, vaginal ring) is impaired by phenytoin! Only copper IUD / LNG-IUS (or DMPA) escapes enzyme induction."
     },
     {
       "id": "RQ-WOMEN-070",
@@ -1222,17 +1246,21 @@
         "E": "If out > 48 h no action needed"
       },
       "ans": "D",
-      "why_ar": "الـ ring بيقعد 3 أسابيع. لو برة < 3 ساعات: تغسله وترجعه. أكتر → backup 7 أيام (وممكن EC).",
+      "why_ar": "حلقة NuvaRing بتتحط 3 أسابيع وبعدين أسبوع راحة. (1) لو خرجت أو اتشالت لأقل من 3 ساعات: اغسلها بمية باردة أو فاترة ورجعها فورًا—ومفيش داعي لوسيلة إضافية! (2) لو فضلت برة أكتر من 3 ساعات (خصوصًا الأسبوع 1 أو 2): رجعها فورًا واستخدم وسيلة إضافية 7 أيام (وفكر في حبوب الطوارئ لو فيه جماع قريب في الأسبوع الأول).",
       "wrong": {
-        "A": "بيتغير كل 3 أسابيع.",
-        "B": "مش لازم يتشال وقت العلاقة.",
-        "C": "ممكن يبدأ أي يوم مع backup.",
-        "E": "برة >48 ساعة محتاج backup وممكن EC."
+        "A": "One ring stays in place for 3 continuous weeks, not changed daily.\nالحلقة بتقعد 3 أسابيع مش يوميًا.",
+        "B": "NuvaRing stays in place during intercourse (removing is optional only if <3 hours).\nمش لازم تتشال وقت الجماع.",
+        "C": "It may be inserted on day 1 to 5 of menses (or Quick Start with 7-day backup)—not solely day 5.\nينفع تتحط في أول 5 أيام من الدورة أو Quick Start.",
+        "E": "Out for over 3 hours—NOT 48 hours—requires reinsertion plus 7 days of backup contraception.\nأكثر من 3 ساعات مش 48 ساعة بيحتاج وسيلة إضافية 7 أيام."
       },
-      "trap_ar": "خلط بين قاعدة 3 ساعات (ring) و 48 ساعة (patch detachment).",
+      "trap_ar": "متخلطش بين مهلة الـ 3 ساعات بتاعة الحلقة ومهلة الـ 48 ساعة بتاعة اللاصقة!",
       "source": "SOGC · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "NuvaRing is worn continuously for 3 weeks, then removed for a 1-week ring-free interval. (1) If accidentally expelled or removed for LESS THAN 3 HOURS: rinse with cool or lukewarm water (never hot!) and reinsert immediately—NO backup contraception is needed! (2) If out for MORE than 3 hours (especially in week 1 or 2): reinsert ASAP, use 7 days of backup contraception (and consider EC if recent unprotected sex during week 1).",
+      "rule_en": "NuvaRing Removal Rule (Contrast with Patch!): (1) Ring out UNDER 3 hours: rinse and reinsert; NO backup needed. (2) Ring out OVER 3 hours: reinsert plus 7-day backup (compare patch detached OVER 48 hours!).",
+      "rule_ar": "قاعدة خروج حلقة NuvaRing (مقارنة باللاصقة): (1) أقل من 3 ساعات: اغسلها ورجعها بدون وسيلة إضافية. (2) أكثر من 3 ساعات: رجعها مع وسيلة إضافية 7 أيام (أما اللاصقة فمهلتها 48 ساعة!).",
+      "trap_en": "Do not mix up the 3-hour vaginal ring rule with the 48-hour patch detachment rule (option E)!"
     },
     {
       "id": "RQ-WOMEN-073",
@@ -1246,17 +1274,21 @@
         "E": "No amount of cannabis is known to be safe in pregnancy; advise avoiding it and discuss safer pain options"
       },
       "ans": "E",
-      "why_ar": "Health Canada/SOGC: تجنب الـ cannabis في الحمل والرضاعة (low birth weight، تأثير عصبي).",
+      "why_ar": "حسب إرشادات Health Canada وSOGC، مفيش أي كمية من القنب (cannabis) مثبت إنها آمنة في الحمل أو الرضاعة (الـ THC بيعدي المشيمة واللبن ومرتبط بنقص وزن المولود وتأثيرات عصبية). (1) ننصح بتجنب القنب تمامًا (سواء مدخن أو مأكول أو بوصفة طبية!) ومناقشة بدائل أأمن للألم.",
       "wrong": {
-        "A": "الـ medical authorization ≠ safety.",
-        "B": "مفيش طريقة آمنة للكانابيس في الحمل.",
-        "C": "مرتبط بوزن أقل وتأثيرات على نمو المخ.",
-        "D": "السن القانوني 18–21 حسب المقاطعة."
+        "A": "Medical authorization does NOT eliminate fetal neurodevelopmental risks from THC.\nالوصفة الطبية مش بتخلي القنب آمن للحمل.",
+        "B": "Inhaled cannabis delivers THC rapidly across the placenta plus combustion toxins—unsafe.\nالتدخين بينقل THC بسرعة للجنين وكمان سموم الحرق.",
+        "C": "Cannabis exposure in pregnancy is linked to low birth weight and neurodevelopmental risks.\nالقنب مرتبط بنقص وزن المولود وتأثيرات عصبية.",
+        "D": "This is a clinical safety question, not merely a recreational age-limit law question.\nده سؤال أمان طبي للحمل مش مجرد سن قانوني للشراء."
       },
-      "trap_ar": "سؤال قانون في شكل clinical.",
+      "trap_ar": "قانونية القنب أو وجود وصفة طبية مش بيخليه آمن للجنين أبدًا!",
       "source": "Health Canada / SOGC · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Health Canada and SOGC guidelines, NO amount of cannabis has been proven safe during pregnancy or breastfeeding (THC crosses the placenta and breast milk, risking low birth weight, preterm birth, and long-term neurodevelopmental effects). (1) Advise complete avoidance of cannabis (whether inhaled, edible, or prescribed medical cannabis!) and discuss safer, evidence-based pain management options.",
+      "rule_en": "Cannabis in Pregnancy & Lactation (SOGC / Health Canada): (1) NO safe amount—avoid ALL forms (medical or recreational, inhaled or edible).",
+      "rule_ar": "القنب في الحمل والرضاعة (SOGC / Health Canada): (1) مفيش أي كمية آمنة—تجنب كل الأشكال (طبي أو ترفيهي، تدخين أو أكل).",
+      "trap_en": "Legal status or having a medical authorization does NOT make cannabis safe for a developing fetus!"
     },
     {
       "id": "RQ-WOMEN-074",
@@ -1270,17 +1302,21 @@
         "E": "Low-dose ASA (81–162 mg at bedtime) from 12–16 weeks until 36 weeks"
       },
       "ans": "E",
-      "why_ar": "SOGC: ASA جرعة صغيرة للـ high risk (SLE، APS، CKD، HTN مزمن، diabetes).",
+      "why_ar": "حسب إرشادات SOGC الكندية، الحامل عالية الخطورة لتسمم الحمل (زي مريضة الذئبة SLE، الضغط المزمن، السكري، الكلى، أو تسمم حمل سابق) بتاخد أسبرين بجرعة قليلة (81 إلى 162 مجم وقت النوم) بداية من الأسبوع 12 إلى 16 لحد الأسبوع 36 تقريبًا!",
       "wrong": {
-        "A": "للسيطرة على lupus مش للوقاية من pre-eclampsia.",
-        "B": "مش بيقلل pre-eclampsia.",
-        "C": "الهيبارين لو فيه antiphospholipid syndrome بس.",
-        "D": "لعلاج الضغط مش للوقاية من preeclampsia."
+        "A": "Azathioprine controls lupus flares in pregnancy but does not specifically prevent pre-eclampsia.\nدواء azathioprine للذئبة مش للوقاية من تسمم الحمل.",
+        "B": "Prednisone does not prevent pre-eclampsia and may actually raise hypertension/GDM risk.\nالـ prednisone مش بيمنع تسمم الحمل وممكن يرفع الضغط.",
+        "C": "Heparin is NOT routinely recommended solely for pre-eclampsia prevention.\nالهيبارين مش روتيني للوقاية من تسمم الحمل.",
+        "D": "Calcium channel blockers treat elevated BP rather than serving as primary pre-eclampsia prevention.\nحاصرات الكالسيوم لعلاج الضغط المرتفع مش للوقاية الأولية."
       },
-      "trap_ar": "heparin.",
+      "trap_ar": "الهيبارين مش روتيني لمنع تسمم الحمل لوحده—الأسبرين بجرعة قليلة هو الأساس!",
       "source": "SOGC HDP 2022 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per SOGC guidelines, pregnant women at HIGH risk for pre-eclampsia (including SLE/lupus, antiphospholipid syndrome, chronic hypertension, pre-existing diabetes, chronic kidney disease, or prior pre-eclampsia) should take LOW-DOSE ASA (81 to 162 mg at BEDTIME), started at 12 to 16 weeks gestation and continued until ~36 weeks delivery window.",
+      "rule_en": "Pre-Eclampsia Prophylaxis (SOGC Canada): (1) Drug: Low-dose ASA 81 to 162 mg PO at BEDTIME. (2) Timing: start 12 to 16 weeks, stop around 36 weeks.",
+      "rule_ar": "الوقاية من تسمم الحمل (SOGC كندا): (1) أسبرين 81 إلى 162 مجم وقت النوم. (2) من الأسبوع 12 إلى 16 لحد الأسبوع 36.",
+      "trap_en": "Heparin is NOT routinely indicated for isolated pre-eclampsia prevention (it is used in APS with prior pregnancy morbidity/thrombosis)—low-dose ASA is the universal pre-eclampsia prophylaxis!"
     },
     {
       "id": "RQ-WOMEN-075",
@@ -1294,17 +1330,21 @@
         "E": "Yes, treat: nitrofurantoin 5–7 days (or cephalexin/amoxicillin per culture); fosfomycin is a single dose"
       },
       "ans": "E",
-      "why_ar": "ASB في الحمل لازم يتعالج (pyelonephritis/preterm). nitrofurantoin تجنبه قرب الولادة (≥ 38 wk).",
+      "why_ar": "الحمل هو واحد من الاستثناءين الكلاسيكيين اللي لازم نعالج فيهم البيلة الجرثومية اللاعرضية (ASB) لمنع التهاب الكلى والولادة المبكرة! (1) ومع وجود حساسية سلفا (ممنوع TMP-SMX)، بنختار nitrofurantoin لمدة 5 إلى 7 أيام (بنتجنبه قرب الولادة بعد الأسبوع 36 إلى 38)، أو cephalexin أو amoxicillin حسب المزرعة، أو جرعة واحدة fosfomycin.",
       "wrong": {
-        "A": "الحمل استثناء: لازم علاج (خطر pyelonephritis).",
-        "B": "عندها حساسية سلفا.",
-        "C": "fosfomycin جرعة واحدة 3 g.",
-        "D": "الكينولونات تتجنب في الحمل."
+        "A": "Pregnancy is a mandatory exception—untreated ASB risks pyelonephritis and preterm labour.\nالحمل استثناء إلزامي ولازم تتعالج.",
+        "B": "TMP-SMX is contraindicated by her sulfa allergy (and avoided in 1st trimester / near term).\nممنوع بسبب حساسية السلفا.",
+        "C": "Fosfomycin is dosed as a SINGLE 3 g dose, not daily for 3 days.\nدواء fosfomycin جرعة واحدة مش 3 أيام.",
+        "D": "Fluoroquinolones like ciprofloxacin are avoided throughout pregnancy.\nالفلوروكينولونات بتتجنب في الحمل."
       },
-      "trap_ar": "\"asymptomatic = don't treat\" — الحمل استثناء.",
+      "trap_ar": "انتبه إن الاختيار C حاطط fosfomycin يوميًا لمدة 3 أيام—هو جرعة واحدة فقط!",
       "source": "SOGC / AMMI · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "PREGNANCY is one of the two classic exceptions where asymptomatic bacteriuria (ASB) MUST ALWAYS be treated (to prevent pyelonephritis, preterm labour, and low birth weight!). (1) Because this patient has a sulfa allergy (rules out TMP-SMX), choose nitrofurantoin 100 mg BID for 5 to 7 days (avoid near delivery / after ~36 to 38 weeks due to rare neonatal hemolytic anemia risk if G6PD-deficient!), cephalexin/amoxicillin guided by culture, OR single-dose fosfomycin 3 g (never daily for 3 days!).",
+      "rule_en": "ASB in Pregnancy (Always Treat!): (1) Options per culture: nitrofurantoin (avoid close to delivery/38+ wk), cephalexin, amoxicillin, or SINGLE-dose fosfomycin 3 g. (2) AVOID fluoroquinolones (ciprofloxacin) and TMP-SMX in 1st trimester / near term (and if sulfa-allergic!).",
+      "rule_ar": "علاج ASB في الحمل (إلزامي!): (1) الخيارات حسب المزرعة: nitrofurantoin (تجنبه قرب الولادة)، cephalexin، amoxicillin، أو fosfomycin جرعة واحدة 3 جم. (2) تجنب ciprofloxacin تمامًا.",
+      "trap_en": "Remember: option C sneaks in \"fosfomycin daily for 3 days\"—fosfomycin for cystitis/ASB is a SINGLE 3 g dose!"
     },
     {
       "id": "RQ-WOMEN-079",
@@ -1318,17 +1358,21 @@
         "E": "ASA"
       },
       "ans": "C",
-      "why_ar": "LMWH مش بيعدي المشيمة. warfarin teratogenic. DOACs ممنوعة في الحمل.",
+      "why_ar": "الهيبارين منخفض الوزن الجزيئي (LMWH زي enoxaparin وdalteparin) هو العلاج الأول المعتمد للوقاية والعلاج من الجلطات في الحمل! (1) مش بيعدي المشيمة وخطر نقص الصفائح (HIT) وهشاشة العظام معاه أقل من الهيبارين العادي. (2) الوارفارين مشوّه للأجنة، والـ DOACs ممنوعة في الحمل.",
       "wrong": {
-        "A": "مشوّه للأجنة.",
-        "B": "DOACs ممنوعة في الحمل.",
-        "D": "بديل لو HIT بس.",
-        "E": "ASA مش كفاية لوقاية VTE في الحمل."
+        "A": "Warfarin crosses the placenta and causes warfarin embryopathy/fetal bleeding (avoid in pregnancy; OK in breastfeeding).\nالوارفارين مشوّه للأجنة وممنوع في الحمل (لكنه آمن في الرضاعة!).",
+        "B": "Rivaroxaban (DOAC) crosses the placenta and is avoided in pregnancy.\nدواء rivaroxaban ممنوع في الحمل.",
+        "D": "Fondaparinux is NOT first-line in pregnancy (reserved for rare cases such as severe heparin allergy/HIT).\nمش خط أول في الحمل.",
+        "E": "ASA alone is insufficient for preventing recurrent VTE.\nالأسبرين مش كافي لمنع الجلطات الوريدية."
       },
-      "trap_ar": "fondaparinux.",
+      "trap_ar": "دواء fondaparinux خط تاني نادر فقط—الـ LMWH دايمًا خط أول!",
       "source": "Thrombosis Canada / SOGC · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "LOW-MOLECULAR-WEIGHT HEPARIN (LMWH: enoxaparin, dalteparin, tinzaparin) is the DRUG OF CHOICE for antepartum thromboprophylaxis and VTE treatment in pregnancy! (1) LMWH does NOT cross the placenta (safe for the fetus) and carries lower risks of heparin-induced thrombocytopenia (HIT) and bone loss than unfractionated heparin. (2) Warfarin is teratogenic (avoid in pregnancy), and DOACs (rivaroxaban, apixaban, dabigatran) cross the placenta and are NOT recommended in pregnancy.",
+      "rule_en": "Anticoagulation in Pregnancy vs Breastfeeding: (1) PREGNANCY: LMWH preferred (NO warfarin, NO DOACs). (2) BREASTFEEDING: LMWH AND warfarin are BOTH compatible (DOACs avoided).",
+      "rule_ar": "مضادات التجلط في الحمل مقابل الرضاعة: (1) الحمل: LMWH مفضّل (ممنوع warfarin وممنوع DOACs). (2) الرضاعة: LMWH وwarfarin الاتنين آمنين (ممنوع DOACs).",
+      "trap_en": "Option D (fondaparinux) is only a rare second-line option (e.g., severe HIT/allergy) because small amounts may cross the placenta—LMWH is always first-line!"
     },
     {
       "id": "RQ-WOMEN-081",
@@ -1342,17 +1386,21 @@
         "E": "Stop breastfeeding"
       },
       "ans": "B",
-      "why_ar": "sertraline وparoxetine أقل نقل للبن. citalopram/fluoxetine أعلى. علاج الأم مهم.",
+      "why_ar": "دواء sertraline من أكثر مضادات الاكتئاب (SSRI) تفضيلًا في الرضاعة الطبيعية لأن وصوله لدم الرضيع شبه معدوم! (1) علاج اكتئاب الأم مهم جدًا ليها وللطفل—كمّلي sertraline والرضاعة بأمان بدون داعي لضخ اللبن ورميه.",
       "wrong": {
-        "A": "مستواه في اللبن قليل جداً؛ مفيش داعي.",
-        "C": "الإيقاف = خطر انتكاس؛ sertraline مفضل في الرضاعة.",
-        "D": "أطول half-life وأعلى في الطفل.",
-        "E": "sertraline مفضل في الرضاعة."
+        "A": "Pump-and-dump is completely unnecessary with sertraline.\nمفيش داعي لضخ اللبن ورميه مع sertraline.",
+        "C": "Stopping sertraline risks severe postpartum depressive relapse and impairs bonding/care.\nوقف الدواء بيعرض الأم والطفل لانتكاسة خطيرة.",
+        "D": "Fluoxetine has a much longer half-life and higher infant exposure than sertraline—never switch to it for lactation.\nدواء fluoxetine وصوله للرضيع أعلى بكتير من sertraline.",
+        "E": "Stopping breastfeeding for sertraline is completely unnecessary.\nوقف الرضاعة غير مبرر تمامًا."
       },
-      "trap_ar": "fluoxetine \"أشهر\".",
+      "trap_ar": "إياك تحوّل أم بترضع من sertraline إلى fluoxetine—الـ fluoxetine عمره طويل جدًا وبيتراكم في جسم الرضيع!",
       "source": "CANMAT perinatal / LactMed · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Sertraline is a FIRST-LINE preferred SSRI during breastfeeding because infant plasma exposure is typically negligible/undetectable (very low relative infant dose!). (1) Treating maternal postpartum depression is vital for BOTH mother and baby—continue sertraline without unnecessary pump-and-dump or stopping breastfeeding.",
+      "rule_en": "SSRIs in Breastfeeding: (1) Lowest milk transfer (preferred): sertraline (and paroxetine if already on it). (2) Higher transfer (avoid starting new if possible): fluoxetine (very long half-life!) and citalopram.",
+      "rule_ar": "مضادات الاكتئاب في الرضاعة: (1) الأقل وصولًا للبن (المفضّلة): sertraline. (2) الأعلى وصولًا للبن: fluoxetine (عمر نصف طويل جدًا!) وcitalopram.",
+      "trap_en": "Never switch a breastfeeding mother FROM sertraline TO fluoxetine (option D)—fluoxetine has a long-acting active metabolite (norfluoxetine) that accumulates much more in infants!"
     },
     {
       "id": "RQ-WOMEN-082",
@@ -1366,17 +1414,21 @@
         "E": "Start a new pack"
       },
       "ans": "B",
-      "why_ar": "SOGC: لو 2 حبة في أسبوع 1 أو مع isotretinoin → EC. وbackup 7 أيام.",
+      "why_ar": "بما إن المريضة بتاخد isotretinoin (مشوّه شديد جدًا للأجنة)، أي علاقة غير محمية بعد نسيان حبوب منع الحمل بتستدعي تدخل طوارئ فوري! (1) اديها حبوب منع الحمل الطارئة (EC) فورًا، وتاخد آخر حبة منسية وتكمّل الشريط، مع وسيلة إضافية (واقي ذكري) لمدة 7 أيام، وعمل اختبار حمل متابعة!",
       "wrong": {
-        "A": "ناقص؛ محتاجة EC وbackup.",
-        "C": "ناقص EC وbackup.",
-        "D": "تأخير؛ نقدّم EC فورًا ونكمل الحبوب.",
-        "E": "مش التعليمات؛ تاخد آخر حبة فاتت وتكمل مع backup."
+        "A": "Stopping isotretinoin alone does NOT prevent pregnancy from unprotected sex last night—give EC urgently.\nوقف isotretinoin لوحده مش بيمنع الحمل من علاقة إمبارح—لازم EC فورًا.",
+        "C": "Without EC and 7-day backup, she faces unacceptable teratogenic pregnancy risk.\nبدون EC وواقي 7 أيام الخطر كبير جدًا.",
+        "D": "Delaying EC via referral without acting wastes the time-sensitive EC window.\nالتأخير في التحويل بدون إعطاء EC بيضيع الوقت.",
+        "E": "Starting a new pack alone does not cover last night's unprotected intercourse.\nبداية شريط جديد مش بتحمي من علاقة إمبارح."
       },
-      "trap_ar": "نسيان إن isotretinoin بيخلي أي خطر حمل حرج.",
+      "trap_ar": "الاختيار A (وقف isotretinoin بدون EC) بيضيع فرصة منع الحمل الطارئ في الوقت الحرج!",
       "source": "SOGC Contraception · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because this patient is taking ISOTRETINOIN (an extreme human teratogen), ANY unprotected sex after missed contraception demands immediate emergency risk mitigation! (1) Under SOGC guidelines, for missing 2 active COC pills (48 hours or more since last pill) in week 2 with recent unprotected sex—ESPECIALLY on isotretinoin—offer EMERGENCY CONTRACEPTION immediately, instruct her to take the most recent missed pill now and continue the pack, and use BACKUP contraception (condoms) for 7 days (plus follow-up pregnancy testing!).",
+      "rule_en": "Missed 2+ Active COC Pills + Isotretinoin Rule: (1) High teratogen alert: give EC immediately, take most recent missed pill, discard earlier missed pills, continue pack, backup 7 days, monitor pregnancy test!",
+      "rule_ar": "نسيان حبتين COC مع isotretinoin: (1) ادي EC فورًا، خد آخر حبة منسية وكمل الشريط، استخدم واقي 7 أيام، وتابع باختبار حمل!",
+      "trap_en": "Option A (stop isotretinoin and do nothing else) misses the immediate window to PREVENT an isotretinoin-exposed pregnancy with emergency contraception!"
     },
     {
       "id": "RQ-WOMEN-084",
@@ -1390,17 +1442,21 @@
         "E": "Frequency"
       },
       "ans": "A",
-      "why_ar": "الإفرازات/الحكة تقلل احتمال UTI وتوجه لـ vaginitis أو STI. flank pain + fever = pyelonephritis (referral).",
+      "why_ar": "حرقة البول لما تيجي مع إفرازات مهبلية أو حكة بتبعد التشخيص عن التهاب المثانة البسيط (UTI) وتوجهه نحو التهاب مهبلي أو عدوى منقولة جنسيًا (STI)! (1) بينما ألم أسفل البطن والإلحاح وتكرار التبول دي الأعراض الكلاسيكية للـ UTI.",
       "wrong": {
-        "B": "البول العكر يتماشى مع UTI.",
-        "C": "ألم أسفل البطن علامة UTI.",
-        "D": "الإلحاح علامة UTI.",
-        "E": "كثرة التبول علامة UTI عادي."
+        "B": "Cloudy urine is non-specific and does not point specifically toward vaginitis/STI.\nالبول العكر مش علامة محددة للـ vaginitis أو STI.",
+        "C": "Suprapubic pain is a classic symptom of lower UTI (cystitis).\nألم أسفل البطن عرض كلاسيكي لالتهاب المثانة.",
+        "D": "Urinary urgency is a hallmark symptom of uncomplicated UTI.\nالإلحاح البولي عرض أساسي للـ UTI.",
+        "E": "Urinary frequency is a hallmark symptom of uncomplicated UTI.\nتكرار التبول عرض أساسي للـ UTI."
       },
-      "trap_ar": "flank pain (ده complicated UTI مش استبعاد).",
+      "trap_ar": "وجود إفرازات مهبلية أو حكة هو العرض اللي بيبعدنا تحديدًا عن الـ UTI البسيطة ناحية vaginitis أو STI!",
       "source": "AMMI / Patient Self-Care · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Acute dysuria WITH vaginal discharge or itching points AWAY from uncomplicated bacterial cystitis (UTI) and toward VAGINITIS (e.g., candidiasis, BV) or an STI (e.g., chlamydia, gonorrhea, trichomoniasis)! (1) By contrast, suprapubic pain, urinary urgency, and frequency are classic lower UTI symptoms.",
+      "rule_en": "UTI vs Vaginitis/STI Clue: (1) Vaginal discharge or itching = think VAGINITIS / STI (NOT uncomplicated UTI).",
+      "rule_ar": "الفرق بين UTI والتهاب المهبل أو STI: (1) إفرازات مهبلية أو حكة = فكر في التهاب مهبلي أو STI (مش UTI بسيطة).",
+      "trap_en": "Remember: cloudy urine alone is NOT diagnostic of UTI either, yet vaginal discharge/itching specifically shifts the diagnosis away from UTI toward vaginitis/STI!"
     },
     {
       "id": "RQ-WOMEN-085",
@@ -1414,17 +1470,21 @@
         "E": "Dispense with counselling — no age restriction or prescription needed in Canada"
       },
       "ans": "E",
-      "why_ar": "LNG EC unscheduled/OTC.",
+      "why_ar": "في كندا، حبوب منع الحمل الطارئة levonorgestrel (Plan B) غير مجدولة (unscheduled / متاحة مباشرة بدون روشتة)، بدون أي شرط سن وبدون موافقة ولي الأمر! (1) تصرف فورًا مع شرح محترم ومختصر (ميعادها، الغثيان وتغير الدورة، إعادة الجرعة لو رجعت خلال ساعتين، واختبار حمل لو الدورة اتأخرت).",
       "wrong": {
-        "A": "تأخير؛ بيتصرف بدون روشتة.",
-        "B": "LNG EC بدون روشتة في كندا.",
-        "C": "مفيش حد سن قانوني.",
-        "D": "مفيش شرط موافقة الأهل ولا سن."
+        "A": "No physician referral is required for OTC levonorgestrel EC.\nمش محتاجة تحويل للطبيب.",
+        "B": "Levonorgestrel EC is unscheduled/OTC in Canada—no prescription needed.\nمتاحة بدون روشتة في كندا.",
+        "C": "There is NO age restriction (no 16+ limit) for LNG EC in Canada.\nمفيش حد أدنى للسن في كندا.",
+        "D": "Parental consent is NOT required and demanding it breaches adolescent confidentiality.\nموافقة الأهل مش مطلوبة وده ينتهك سرية المريضة."
       },
-      "trap_ar": "parental consent.",
+      "trap_ar": "ممنوع تمنع صرفها بسبب السن أو تطلب موافقة الأهل في كندا!",
       "source": "Health Canada / NAPRA · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In Canada, levonorgestrel emergency contraception (Plan B / generics) is UNSCHEDULED (available off the shelf / OTC) with NO age restriction, NO prescription required, and NO parental consent needed! (1) Dispense promptly with brief, respectful counselling (timing, side effects like nausea/bleeding change, repeat dose if vomiting within 2 hours, pregnancy test in ~3 weeks if period delayed).",
+      "rule_en": "Canadian LNG EC Access Rule: (1) Unscheduled (OTC), NO prescription, NO minimum age, NO parental consent required. (2) Counsel on weight reduction (>75 to 80 kg) and Cu-IUD as most effective EC up to 7 days.",
+      "rule_ar": "قانون صرف levonorgestrel EC في كندا: (1) بدون روشتة، بدون حد أدنى للسن، وبدون موافقة الأهل. (2) نبه على تأثير الوزن (فوق 75 إلى 80 كجم) وإن اللولب النحاسي الأقوى لحد 7 أيام.",
+      "trap_en": "Never erect age or parental-consent barriers to emergency contraception in Canada—it violates access standards and patient confidentiality!"
     },
     {
       "id": "RQ-WOMEN-086",
@@ -1438,17 +1498,21 @@
         "E": "Use backup for 7 days and EC"
       },
       "ans": "C",
-      "why_ar": "SOGC: حبة واحدة متأخرة < 48 ساعة → خدها وكمل.",
+      "why_ar": "حسب إرشادات SOGC لنسيان حبوب منع الحمل، نسيان حبة واحدة نشطة فقط (أقل من 48 ساعة من آخر حبة) خطورته شبه معدومة: (1) خد الحبة المنسية فور ما تفتكر (حتى لو هتضطر تاخد حبتين في يوم واحد). (2) كمل باقي الشريط عادي. مفيش داعي لوسيلة إضافية ولا حبوب طوارئ لنسيان حبة واحدة!",
       "wrong": {
-        "A": "حبتين بس (الفايتة مع النهارده).",
-        "B": "تاخدها أول ما تفتكر.",
-        "D": "مالوش داعي لحبة واحدة فاتت.",
-        "E": "حبة واحدة فايتة مش محتاجة backup ولا EC."
+        "A": "Taking 3 pills at once is unnecessary and causes severe nausea.\nأخذ 3 حبوب سوا غلط ويعمل غثيان شديد.",
+        "B": "Skipping a missed pill reduces protection slightly when you should simply take it ASAP.\nلازم تاخد الحبة المنسية فورًا مش تفوتها.",
+        "D": "Discarding the pack is unnecessary and wastes active pills.\nرمي الشريط ملوش داعي.",
+        "E": "Backup for 7 days and EC apply to missing 2 or more pills (especially week 1), NOT a single missed pill.\nالواقي 7 أيام والـ EC لحبتين فأكثر مش حبة واحدة."
       },
-      "trap_ar": "EC.",
+      "trap_ar": "متبالغش مع نسيان حبة واحدة—الواقي 7 أيام والـ EC بنستخدمهم مع نسيان حبتين أو أكثر!",
       "source": "SOGC · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per SOGC missed-pill guidelines, missing ONE active COC pill (less than 48 hours since the last pill taken) carries minimal ovulation risk: (1) Take the missed pill as soon as remembered (even if it means taking 2 pills on the same day). (2) Continue the rest of the pack normally. NO backup contraception and NO emergency contraception are needed for a single missed pill!",
+      "rule_en": "SOGC Missed Active COC Pill Rule: (1) 1 missed pill (<48 h since last pill): take ASAP, continue pack, NO backup, NO EC. (2) 2 or more missed pills (>=48 h): take most recent missed pill, continue pack, BACKUP 7 days (and EC if week 1 / recent unprotected sex; skip placebo if week 3!).",
+      "rule_ar": "قاعدة SOGC لنسيان حبوب منع الحمل المركبة: (1) حبة واحدة: خدها فورًا وكمل الشريط من غير واقي إضافي ولا EC. (2) حبتين أو أكثر: خد آخر حبة منسية وكمل، واقي 7 أيام (وEC لو في الأسبوع الأول مع جماع قريب).",
+      "trap_en": "Do NOT over-react to a single missed active COC pill with 7-day backup and EC (option E)—save those for 2 or more missed pills!"
     },
     {
       "id": "RQ-WOMEN-088",
@@ -1462,17 +1526,21 @@
         "E": "Adequate calcium and vitamin D (diet ± supplements) only"
       },
       "ans": "E",
-      "why_ar": "bisphosphonates/denosumab/raloxifene ممنوعين في الحمل. Ca + vit D كفاية.",
+      "why_ar": "أثناء الحمل، كل أدوية هشاشة العظام (زي alendronate وdenosumab وraloxifene) ممنوعة بسبب مخاطرها على عظام الجنين أو خطر الجلطات! (1) الدعم الآمن الوحيد هو الكالسيوم وفيتامين D بالكميات المناسبة فقط.",
       "wrong": {
-        "A": "غلط؛ يتخزن في العظم ويعدي للجنين.",
-        "B": "ممنوع في الحمل.",
-        "C": "غلط؛ ممنوع (SERM).",
-        "D": "غلط؛ نفس السبب."
+        "A": "Bisphosphonates cross the placenta and remain in bone for years—avoid in pregnancy.\nدواء alendronate ممنوع في الحمل.",
+        "B": "Denosumab crosses the placenta and causes fetal skeletal abnormalities—contraindicated in pregnancy.\nدواء denosumab ممنوع في الحمل.",
+        "C": "Raloxifene is teratogenic and increases VTE risk—contraindicated in pregnancy.\nدواء raloxifene ممنوع في الحمل.",
+        "D": "Adding vitamin D does not make alendronate safe during pregnancy.\nإضافة فيتامين D مش بتخلي alendronate آمن."
       },
-      "trap_ar": "\"+ vit D\" بيخلي alendronate يبان آمن.",
+      "trap_ar": "إضافة فيتامين D مع alendronate مش بتخليه آمن في الحمل!",
       "source": "Osteoporosis Canada / SOGC · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "During pregnancy, ALL osteoporosis pharmacotherapy drugs (bisphosphonates such as alendronate, denosumab, and raloxifene) are CONTRAINDICATED/AVOIDED due to fetal skeletal/teratogenic/VTE risks. (1) Safe bone-health support in pregnancy is simply adequate dietary/supplemental CALCIUM and VITAMIN D only.",
+      "rule_en": "Pregnancy Bone Health Rule: (1) AVOID bisphosphonates, denosumab, raloxifene, romosozumab, teriparatide. (2) Use adequate calcium and vitamin D only.",
+      "rule_ar": "قاعدة صحة العظام في الحمل: (1) تجنب كل أدوية الهشاشة. (2) كالسيوم وفيتامين D فقط.",
+      "trap_en": "Adding \"+ vitamin D\" to alendronate (option D) does NOT make alendronate safe in pregnancy!"
     },
     {
       "id": "RQ-WOMEN-089",
@@ -1486,17 +1554,21 @@
         "E": "Pelvic floor muscle training (Kegel exercises)"
       },
       "ans": "E",
-      "why_ar": "SUI: PFMT أولاً (± vaginal estrogen لو atrophy). anticholinergics/mirabegron لـ urge (OAB).",
+      "why_ar": "لسلس البول الإجهادي (stress incontinence — تسريب مع الكحة أو الضحك أو المجهود)، الخط الأول هو تمارين تقوية عضلات قاع الحوض (Kegel، ويفضّل مع أخصائي علاج طبيعي). (1) فرّق كويس بينه وبين سلس البول الإلحاحي (urge / OAB) اللي بنستخدم فيه oxybutynin أو mirabegron!",
       "wrong": {
-        "A": "للـurge مش stress.",
-        "B": "غلط؛ مش معتمد في كندا لـ SUI.",
-        "C": "غلط؛ systemic بيزوّد.",
-        "D": "للـurge مش stress."
+        "A": "Oxybutynin treats urge incontinence (OAB), not stress incontinence.\nدواء oxybutynin لسلس البول الإلحاحي مش الإجهادي.",
+        "B": "Duloxetine is a non-first-line off-label option with significant nausea/discontinuation rates—not first-line over PFMT.\nدواء duloxetine مش خط أول قبل تمارين Kegel.",
+        "C": "Systemic oral estrogen actually WORSENS urinary incontinence in women (low-dose vaginal estrogen helps atrophy/recurrent UTIs).\nالاستروجين بالفم بيسوء سلس البول!",
+        "D": "Mirabegron treats urge incontinence (OAB), not stress incontinence.\nدواء mirabegron لسلس البول الإلحاحي مش الإجهادي."
       },
-      "trap_ar": "oxybutynin لأي incontinence.",
+      "trap_ar": "إياك تختار oxybutynin أو mirabegron لأي سلس بول—دول للـ urge مش للـ stress!",
       "source": "SOGC / CUA SUI · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For STRESS urinary incontinence (leakage with coughing, laughing, sneezing, or lifting due to pelvic-floor weakness), FIRST-LINE therapy is pelvic floor muscle training (Kegel exercises, ideally guided by a pelvic-floor physiotherapist) plus weight loss if overweight. (1) Contrast carefully with URGE incontinence / overactive bladder (OAB), where bladder training plus antimuscarinics (oxybutynin) or beta-3 agonist (mirabegron) are used!",
+      "rule_en": "Stress vs Urge Urinary Incontinence Rule: (1) STRESS (leak with cough/laugh): Kegel / PFMT first-line (+ local vaginal estrogen if atrophy). (2) URGE / OAB (sudden urge): bladder training, anticholinergic (tolterodine/oxybutynin/solifenacin) or mirabegron.",
+      "rule_ar": "الفرق بين سلس البول الإجهادي والإلحاحي: (1) الإجهادي (مع كحة أو ضحك): تمارين Kegel خط أول. (2) الإلحاحي (OAB): تدريب المثانة مع مضاد كولين أو mirabegron.",
+      "trap_en": "Do NOT prescribe oxybutynin or mirabegron reflexively for ALL incontinence—they treat URGE (OAB), NOT stress incontinence!"
     },
     {
       "id": "RQ-WOMEN-093",
@@ -1510,17 +1582,21 @@
         "E": "Urge (overactive bladder)"
       },
       "ans": "E",
-      "why_ar": "urge = حاجة مفاجئة.",
+      "why_ar": "الإحساس برغبة مفاجئة وملحة في التبول بدون تسريب مع الكحة أو الضحك هو تعريف سلس البول الإلحاحي (urge / فرط نشاط المثانة OAB).",
       "wrong": {
-        "A": "غلط؛ mixed = الاتنين مع بعض.",
-        "B": "غلط؛ overflow = احتباس وتنقيط مستمر.",
-        "C": "غلط؛ stress = تسريب مع الكحة/الضحك.",
-        "D": "غلط؛ functional = مشكلة حركة/إدراك."
+        "A": "Mixed incontinence requires BOTH urge and stress leakage.\nالمختلط يحتاج الاتنين مع بعض.",
+        "B": "Overflow incontinence involves incomplete emptying, high post-void residual, and constant dribbling.\nالـ overflow بسبب عدم تفريغ المثانة.",
+        "C": "Stress incontinence leaks with coughing, laughing, or physical exertion.\nالإجهادي بيحصل مع الكحة أو الضحك.",
+        "D": "Functional incontinence reflects mobility/cognitive barriers preventing reaching the toilet in time.\nالوظيفي سببه عدم القدرة على الوصول للحمام في الوقت المناسب."
       },
-      "trap_ar": "mixed.",
+      "trap_ar": "الجملة \"بدون تسريب مع الكحة أو الضحك\" بتستبعد الإجهادي والمختلط فورًا!",
       "source": "CUA · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Sudden, compelling urges to urinate (often with frequency/nocturia) WITHOUT leakage on coughing or laughing defines URGE urinary incontinence (overactive bladder, OAB—involuntary detrusor contractions).",
+      "rule_en": "Urinary Incontinence Subtypes Quick Match: (1) Sudden urge = Urge (OAB). (2) Cough/laugh/lift = Stress. (3) Both = Mixed. (4) Incomplete emptying/dribbling = Overflow.",
+      "rule_ar": "أنواع سلس البول بسرعة: (1) رغبة مفاجئة = إلحاحي (urge/OAB). (2) مع كحة أو ضحك = إجهادي (stress). (3) الاتنين = مختلط (mixed). (4) عدم تفريغ كامل وتنقيط = overflow.",
+      "trap_en": "The stem explicitly says \"no leakage with cough/laugh\"—ruling out both stress and mixed incontinence!"
     },
     {
       "id": "RQ-WOMEN-098",
@@ -1534,17 +1610,21 @@
         "E": "Progestin-only pill"
       },
       "ans": "C",
-      "why_ar": "aura = ممنوع estrogen (خطر stroke). وضعف الالتزام = طريقة طويلة المفعول مش محتاجة تذكّر (LARC).",
+      "why_ar": "ركز في الشرطين مع بعض: (1) صداع نصفي بهالة (aura — مانع مطلق للاستروجين بسبب خطر السكتة!) و(2) التزام ضعيف! (1) الحل المثالي هو اللولب (LNG-IUS أو نحاسي): خالي من الاستروجين (آمن تمامًا مع aura) وطويل المفعول مش محتاج تذكر يومي!",
       "wrong": {
-        "A": "غلط: فيه estrogen ممنوع.",
-        "B": "غلط: فيه estrogen ممنوع.",
-        "D": "غلط: فيها estrogen ممنوع مع aura.",
-        "E": "غلط: آمن بس محتاج التزام بنفس الميعاد يومياً."
+        "A": "Combined patch contains estrogen—contraindicated in migraine with aura.\nاللاصقة فيها استروجين وممنوعة مع aura.",
+        "B": "Combined vaginal ring contains estrogen—contraindicated in migraine with aura.\nالحلقة فيها استروجين وممنوعة مع aura.",
+        "D": "Combined pills contain estrogen—contraindicated in migraine with aura.\nالحبوب المركبة فيها استروجين وممنوعة مع aura.",
+        "E": "POP is safe in migraine with aura, yet its strict 3-hour daily window makes it a poor match for poor adherence compared with an IUD.\nحبوب POP غير مناسبة لالتزامها الضعيف مقارنة باللولب."
       },
-      "trap_ar": "اختيار POP كـ \"آمن\" ونسيان مشكلة الالتزام.",
+      "trap_ar": "حبوب POP بتحل مشكلة الـ aura لكنها بتفشل مع ضعف الالتزام لأن نافذة التأخير فيها 3 ساعات بس!",
       "source": "SOGC contraception guideline; WHO MEC · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Look at BOTH patient constraints: (1) migraine WITH AURA (WHO/SOGC Category 4 contraindication to ESTROGEN due to ischemic stroke risk!) AND (2) poor adherence! (1) Choose an IUD (LNG-IUS or copper IUD): estrogen-free (safe in migraine with aura!) AND effortless long-acting reversible contraception (eliminates daily adherence failures!).",
+      "rule_en": "Migraine with Aura plus Poor Adherence: (1) Avoid ALL estrogen methods (COC, patch, ring). (2) Choose LARC: LNG-IUS or copper IUD (beats POP because POP requires strict 3-hour daily adherence!).",
+      "rule_ar": "صداع نصفي بهالة مع التزام ضعيف: (1) ممنوع كل وسائل الاستروجين (COC، لاصقة، حلقة). (2) الأفضل لولب (LNG-IUS أو نحاسي) لأنه أضمن من POP اللي محتاج تذكر يومي دقيق كل 24 ساعة.",
+      "trap_en": "Option E (POP) solves migraine with aura but FAILS poor adherence—norethindrone POP has a strict 3-hour late-pill window!"
     },
     {
       "id": "RQ-WOMEN-099",
@@ -1558,17 +1638,21 @@
         "E": "Higher contraceptive efficacy than standard COCs"
       },
       "ans": "B",
-      "why_ar": "الهدف تقليل عدد الدورات لـ 4 في السنة (ومفيد لأعراض الدورة). الفعالية نفس COC العادي، وفي spotting أكتر أول شهور.",
+      "why_ar": "حبوب منع الحمل ممتدة الدورة (91 يوم: 84 فعالة و7 غير فعالة) ليها نفس فعالية الحبوب العادية في منع الحمل—الهدف الأساسي منها هو تقليل عدد الدورات الشهرية من 13 إلى حوالي 4 مرات فقط في السنة!",
       "wrong": {
-        "A": "غلط: الـ breakthrough spotting أشهر في أول شهور.",
-        "C": "غلط: فيه ethinyl estradiol.",
-        "D": "غلط: مفيش هرمونات بتحمي من الأمراض الجنسية.",
-        "E": "غلط: الفعالية مماثلة للـ COC العادي."
+        "A": "Unscheduled breakthrough bleeding/spotting is actually MORE common in the first months of extended-cycle regimens.\nالتنقيط المتقطع بيزيد شوية في الأول مش بيختفي تمامًا.",
+        "C": "Extended-cycle COCs DO contain estrogen (ethinyl estradiol).\nبتحتوي على استروجين عادي.",
+        "D": "Hormonal contraceptives offer zero protection against STIs (use condoms).\nمش بتحمي من الأمراض المنقولة جنسيًا.",
+        "E": "Contraceptive efficacy is comparable to standard 28-day COCs.\nالفعالية مساوية للحبوب العادية مش أعلى."
       },
-      "trap_ar": "افتكار إنه أقوى في منع الحمل.",
+      "trap_ar": "مش أقوى في منع الحمل ومش بتمنع التنقيط تمامًا—الهدف الرئيسي هو تقليل عدد الدورات لـ 4 في السنة!",
       "source": "SOGC contraception guideline · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "An extended-cycle 91-day COC (84 active hormone pills followed by 7 placebo/low-dose estrogen pills) offers the SAME contraceptive efficacy as a standard 28-day COC—its MAIN purpose is simply reducing scheduled withdrawal bleeds from 13 to about 4 PER YEAR (helpful for dysmenorrhea, menstrual migraine, endometriosis, or patient preference).",
+      "rule_en": "Extended-Cycle COC (91-Day): (1) Same contraceptive efficacy and same estrogen safety profile as standard COC. (2) Reduces withdrawal bleeds to ~4/year (more unscheduled spotting early on is common).",
+      "rule_ar": "الحبوب ممتدة الدورة (91 يوم): (1) نفس فعالية الحبوب العادية في منع الحمل. (2) بتقلل عدد النزيف لـ 4 مرات سنويًا (مع احتمال تنقيط متقطع في الشهور الأولى).",
+      "trap_en": "Do not claim extended-cycle COCs have \"higher contraceptive efficacy\" (option E) or \"zero breakthrough bleeding\" (option A—actually unscheduled spotting is MORE common during initial cycles!)."
     },
     {
       "id": "RQ-WOMEN-100",
@@ -1582,17 +1666,21 @@
         "E": "Light irregular spotting in the first 3 months"
       },
       "ans": "A",
-      "why_ar": "ACHES: Abdominal pain، Chest pain/ضيق نفس، Headache شديد، Eye (زغللة)، Severe leg pain/تورم = علامات جلطة أو stroke → تحويل فوراً.",
+      "why_ar": "علّمي كل مستخدمة لوسائل منع الحمل المركبة علامات الخطر (ACHES) اللي بتحتاج تقييم طبي فوري (احتمال جلطة، سكتة، أو مشكلة كبد): (1) A = ألم بطن شديد، C = ألم صدر أو ضيق نفس، H = صداع شديد أو جديد أو هالة، E = مشاكل رؤية أو زغللة، S = ألم أو تورم شديد في الساق!",
       "wrong": {
-        "B": "غلط: الكلف تجميلي، مش طوارئ.",
-        "C": "غلط: إسهال بسيط ممكن يقلل الامتصاص (backup) بس مش طوارئ.",
-        "D": "غلط: الصداع اللي بيروح بالمسكن مش علامة خطر (إلا لو aura جديدة).",
-        "E": "غلط: الـ spotting شائع أول 3 شهور."
+        "B": "Chloasma (melasma) is a benign cosmetic darkening worsened by sun—use sunscreen, no urgent danger.\nالكلف تغير تجميلي بسيط مش طوارئ.",
+        "C": "Mild self-limited diarrhea is not an ACHES red flag (severe prolonged diarrhea/vomiting may warrant backup guidance).\nالإسهال البسيط مش من علامات خطر ACHES.",
+        "D": "A mild headache relieved easily by acetaminophen is not an ACHES emergency (severe, sudden, or aura-associated headache is!).\nالصداع البسيط اللي بيروح بالباراسيتامول مش علامة خطر.",
+        "E": "Light irregular spotting in the first 3 months is expected and benign.\nالتنقيط الخفيف في أول 3 شهور أمر طبيعي."
       },
-      "trap_ar": "افتكار إن أي نزيف غير منتظم خطر.",
+      "trap_ar": "الكلف والتنقيط الخفيف في أول 3 شهور طبيعيين—ألم البطن الشديد هو علامة خطر ACHES!",
       "source": "SOGC contraception guideline · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Teach every combined hormonal contraceptive (CHC) user the ACHES danger-sign mnemonic requiring PROMPT medical evaluation (possible VTE, stroke, MI, hepatic/gallbladder crisis): (1) A = Abdominal pain (severe!), C = Chest pain / dyspnea, H = Headache (severe/new/aura), E = Eye problems (vision loss/blurring), S = Severe leg pain/swelling/redness!",
+      "rule_en": "CHC Warning Signs — ACHES: (1) Severe Abdominal pain, Chest pain/SOB, severe Headache, Eye/vision change, Severe leg pain/swelling = REFER URGENTLY.",
+      "rule_ar": "علامات خطر الـ CHC (اختصار ACHES): (1) ألم بطن شديد، ألم صدر وضيق نفس، صداع شديد، مشاكل عين، ألم/تورم ساق شديد = تحويل فوري.",
+      "trap_en": "Chloasma (benign skin darkening) and light spotting in the first 3 months are harmless common effects—severe abdominal pain is the true ACHES red flag!"
     },
     {
       "id": "RQ-WOMEN-101",
@@ -1606,17 +1694,21 @@
         "E": "Daily use is required for it to work"
       },
       "ans": "D",
-      "why_ar": "أهم نقطتين: الانتصاب أكتر من 4 ساعات (priapism) = طوارئ، وممنوع تماماً مع النترات (هبوط ضغط شديد). ممكن كمان تغير في رؤية الألوان (لون أزرق) وصداع واحمرار.",
+      "why_ar": "نقطتين حياة أو موت عند صرف sildenafil (وأدوية ضعف الانتصاب PDE-5i): (1) ممنوع تمامًا الجمع بينه وبين أي نترات (بما فيها بخاخ أو حبوب nitroglycerin عند اللزوم!) لأنها بتعمل هبوط ضغط شديد جدًا وممكن يكون قاتل! (نستنى 24 ساعة بعد sildenafil و48 ساعة بعد tadalafil.) (2) لازم يروح الطوارئ فورًا لو الانتصاب استمر أكثر من 4 ساعات (priapism — خطر تلف دائم!).",
       "wrong": {
-        "A": "غلط: مع النترات بيعمل هبوط ضغط خطير؛ ممنوع.",
-        "B": "غلط: الأكل الدسم بيأخر الامتصاص والمفعول.",
-        "C": "غلط: sildenafil محتاج إثارة جنسية علشان يشتغل.",
-        "E": "غلط: sildenafil بيتاخد عند الحاجة قبل ساعة تقريباً، مش يومي."
+        "A": "Sildenafil plus nitrates (including PRN nitroglycerin) causes life-threatening hypotension—absolutely contraindicated.\nممنوع تمامًا مع أي منتج نترات.",
+        "B": "A high-fat meal DELAYS—not speeds—sildenafil absorption and onset.\nالأكل الدسم بيأخر مفعوله مش بيسرّعه.",
+        "C": "Sildenafil requires sexual stimulation to release nitric oxide and work.\nمحتاج تحفيز جنسي عشان يشتغل.",
+        "E": "Sildenafil is taken PRN ~30 to 60 minutes before activity (only low-dose tadalafil has a daily regimen option).\nبيتاخد عند اللزوم مش لازم يوميًا."
       },
-      "trap_ar": "نسيان سؤال المريض عن nitroglycerin عند الحاجة.",
+      "trap_ar": "دايمًا اسأل صراحةً عن بخاخ أو حبوب nitroglycerin عند اللزوم لأن المرضى بينسوا يذكروه!",
       "source": "Viagra product monograph; CUA ED guideline · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Two life-saving counselling points are mandatory for PDE-5 inhibitors (sildenafil): (1) NEVER combine with ANY nitrate (including PRN sublingual nitroglycerin, isosorbide, or recreational \"poppers\")—causes catastrophic, potentially fatal hypotension! (Wait at least 24 h after sildenafil before giving nitrates; 48 h after tadalafil.) (2) Seek urgent emergency care immediately if an erection lasts MORE than 4 HOURS (priapism—risks permanent erectile tissue damage!).",
+      "rule_en": "Sildenafil (PDE-5i) Key Counselling: (1) Contraindicated with ALL nitrates (24 h washout for sildenafil/vardenafil; 48 h for tadalafil). (2) Priapism (>4 hours erection) = go to ER immediately! (3) Requires sexual stimulation; high-fat meal delays onset of sildenafil.",
+      "rule_ar": "أهم نصائح sildenafil: (1) ممنوع مع كل النترات (انتظر 24 ساعة بعد sildenafil و48 ساعة بعد tadalafil). (2) انتصاب أكتر من 4 ساعات = طوارئ فورًا! (3) محتاج تحفيز جنسي، والأكل الدسم بيأخر مفعوله.",
+      "trap_en": "Always ask explicitly about PRN nitroglycerin (patients often forget to list \"emergency spray\" as a regular medication!)."
     },
     {
       "id": "RQ-WOMEN-105",
@@ -1657,17 +1749,21 @@
         "E": "Treat only the baby"
       },
       "ans": "A",
-      "why_ar": "لازم نعالج الاتنين مع بعض علشان العدوى ما ترجعش رايح جاي. الرضاعة بتكمل. نستاتين للطفل بعد الرضعة (يفضل مدة أطول في البق)، وكريم مضاد فطريات للحلمة.",
+      "why_ar": "لو الأم المرضعة والرضيع الاتنين عندهم فطريات (في الحلمة وفي فم الطفل)، لازم نعالج الاتنين في نفس الوقت عشان العدوى مترجعش تروح وتيجي بينهم، مع الاستمرار في الرضاعة الطبيعية! (1) الرضيع: معلق nystatin للفم بعد الرضعة (عشان يقعد أطول فترة على اللسان والخد). (2) الأم: كريم مضاد فطريات موضعي للحلمات.",
       "wrong": {
-        "B": "غلط: الرضاعة الطبيعية مش لازم تتوقف.",
-        "C": "غلط: الطفل هيرجّع العدوى للأم.",
-        "D": "غلط: قبل الرضاعة اللبن بيغسل الدوا بسرعة؛ الأحسن بعد الرضعة.",
-        "E": "غلط: الأم هترجّع العدوى للطفل."
+        "B": "Breastfeeding should continue safely during concurrent thrush treatment.\nالرضاعة بتكمل عادي ومفيش داعي للتحويل للصناعي.",
+        "C": "Treating only the mother allows rapid re-infection from the infant's mouth.\nعلاج الأم لوحدها بيخلي العدوى ترجع من فم الطفل.",
+        "D": "Give nystatin AFTER feeds so medication coats the oral mucosa instead of being washed down by milk.\nلازم بعد الرضعة مش قبلها عشان يفضل في الفم أطول.",
+        "E": "Treating only the baby allows rapid re-infection from the mother's nipples.\nعلاج الطفل لوحده بيخلي العدوى ترجع من الأم."
       },
-      "trap_ar": "علاج طرف واحد بس.",
+      "trap_ar": "علاج طرف واحد بيرجع العدوى، وإعطاء nystatin قبل الرضعة بيغسله على المعدة!",
       "source": "Patient Self-Care; CPS breastfeeding · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When a breastfeeding mother and infant both have Candida (nipple thrush and infant oral thrush), you MUST treat BOTH SIMULTANEOUSLY to break the ping-pong re-infection cycle—while CONTINUING breastfeeding! (1) Infant: nystatin oral suspension applied AFTER feeds (so it stays in contact with the oral mucosa longer rather than being swallowed immediately!). (2) Mother: topical antifungal cream/ointment on the nipples (wipe off excess only if instructed; clotrimazole/miconazole safe).",
+      "rule_en": "Mother-Infant Thrush Dyad Rule: (1) Treat BOTH mother and baby simultaneously; continue breastfeeding. (2) Give baby's nystatin AFTER feeds for maximal oral contact time.",
+      "rule_ar": "قاعدة علاج فطريات الأم والرضيع: (1) عالج الاتنين مع بعض وكمل الرضاعة. (2) حط nystatin للرضيع بعد الرضعة عشان يفضل في فمه مدة أطول.",
+      "trap_en": "Treating only one side guarantees re-infection, and giving nystatin BEFORE feeding (option D) washes it straight down into the stomach!"
     },
     {
       "id": "RQ-WOMEN-112",
@@ -1681,17 +1777,21 @@
         "E": "High protein binding"
       },
       "ans": "B",
-      "why_ar": "الأدوية الصغيرة، الذائبة في الدهون، الأقل ارتباط بالبروتين، وغير المتأينة بتعدّي للبن أكتر. الأدوية القاعدية الضعيفة بتتحبس في اللبن (أحمض من البلازما).",
+      "why_ar": "الأدوية بتعدي للبن الأم أساسًا بالانتشار السلبي، وبيزيد وصولها لما تكون: (1) وزنها الجزيئي صغير، ذائبة في الدهون، ارتباطها بالبروتين قليل، وغير متأينة. (2) ولأن لبن الأم أحمض شوية من الدم، الأدوية القاعدية الضعيفة (weak bases) بتتأين وتتحبس جواه (ion trapping)!",
       "wrong": {
-        "A": "غلط: نصف العمر القصير بيقلّل التعرض، مش بيزوّد العبور.",
-        "C": "غلط: الذوبان القليل في الدهون بيقلّل العبور للبن.",
-        "D": "غلط: الجزيئات الكبيرة (زي insulin، heparin) بتعدي قليل جداً.",
-        "E": "غلط: الارتباط العالي بالبروتين بيقلّل الجزء الحر اللي بيعدي."
+        "A": "Short half-life alone does not maximize milk transfer (and makes timing after feeds even easier).\nقصر عمر النصف لوحده مش هو السبب.",
+        "C": "Low lipid solubility decreases passive transfer across mammary lipid membranes.\nقلة الذوبان في الدهون بتقلل الدخول للبن.",
+        "D": "High molecular weight restricts passage into breast milk.\nالوزن الجزيئي الكبير بيمنع أو بيقلل العبور للبن.",
+        "E": "High protein binding keeps the drug trapped in maternal plasma, minimizing milk transfer.\nالارتباط العالي بالبروتين بيحبس الدواء في دم الأم."
       },
-      "trap_ar": "نسيان إن لبن الأم أحمض من الدم فبيحبس القواعد.",
+      "trap_ar": "الارتباط العالي بالبروتين والوزن الجزيئي الكبير بيخلوا الدواء جوه دم الأم (يعني وصول أقل للبن!).",
       "source": "LactMed principles; Hale · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Drugs cross into human breast milk primarily by passive diffusion, and transfer is MAXIMIZED by: (1) Low molecular weight, HIGH lipid solubility, LOW maternal protein binding, and non-ionized state. (2) Because breast milk is slightly more ACIDIC (~pH 7.0 to 7.2) than maternal plasma (pH 7.4), WEAK BASES become ionized (\"ion-trapped\") in breast milk, increasing concentration!",
+      "rule_en": "High Breast-Milk Transfer Profile: (1) Small size (low MW), lipophilic, low protein binding, weak base (ion trapping in slightly acidic milk).",
+      "rule_ar": "صفات الدواء اللي بيعدي أكتر للبن الأم: (1) وزن جزيئي صغير، ذائب في الدهون، ارتباط بروتيني قليل، وقاعدي ضعيف.",
+      "trap_en": "Opposite of what many students guess: high protein binding and large molecular weight KEEP drugs inside maternal blood (low milk transfer!)."
     },
     {
       "id": "RQ-WOMEN-114",
@@ -1705,17 +1805,21 @@
         "E": "No backup is needed"
       },
       "ans": "B",
-      "why_ar": "لو بدأت الحبوب في أول 5 أيام من الدورة مفيش حاجة لوسيلة إضافية. أي وقت تاني (Quick Start) = وسيلة إضافية 7 أيام. وبعد EC نعمل اختبار حمل بعد 3 أسابيع.",
+      "why_ar": "حسب إرشادات SOGC لنظام البدء السريع (Quick Start)، المريضة تقدر تبدأ حبوب منع الحمل في أي يوم من الدورة (زي يوم 14) طالما استبعدنا الحمل! (1) وبما إنها مابدأتش في أول 5 أيام من الدورة، لازم تستخدم وسيلة إضافية (زي الواقي الذكري) خلال أول 7 أيام من الحبوب!",
       "wrong": {
-        "A": "غلط: الـ COC آمن ومناسب للمراهقات اللي محتاجين منع حمل.",
-        "C": "غلط: الزيادة صغيرة جداً ومش الرسالة الأهم.",
-        "D": "غلط: الـ Quick Start مقبول في أي يوم بعد ما نتأكد إن مفيش حمل.",
-        "E": "غلط: لما تبدأ بعد اليوم 5 لازم وسيلة إضافية 7 أيام."
+        "A": "COCs are safe and appropriate for eligible adolescents.\nالحبوب مناسبة وآمنة للمراهقات المؤهلات.",
+        "C": "Modern COCs do not greatly increase breast cancer risk in young teens (and lower ovarian/endometrial cancer risk).\nمش بتزود خطر سرطان الثدي بشكل كبير في السن ده.",
+        "D": "Waiting for the next period is outdated; Quick Start with 7-day backup is SOGC-endorsed.\nمش لازم تستنى الدورة الجاية.",
+        "E": "Backup for 7 days IS mandatory when starting outside days 1 to 5 of menses.\nلازم وسيلة إضافية 7 أيام."
       },
-      "trap_ar": "نسيان الـ backup 7 أيام.",
+      "trap_ar": "إجبارها تستنى الدورة الجاية توصية قديمة بتزود خطر الحمل غير المرغوب!",
       "source": "SOGC Contraception Consensus 2015/2016 · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under SOGC \"Quick Start\" guidance, a patient may start a COC on ANY day of her cycle (including day 14) once pregnancy is reasonably excluded—no need to wait for her next period! (1) Because she is NOT starting within the first 5 days of menses, she MUST use a backup contraceptive method (such as condoms) for the FIRST 7 DAYS of active pills (and consider follow-up pregnancy test in ~3 weeks if risk exists).",
+      "rule_en": "COC Start Timing Rule (SOGC): (1) Days 1 to 5 of menses: immediate protection (NO backup needed). (2) Day 6 or later (Quick Start): 7 DAYS of backup contraception!",
+      "rule_ar": "قاعدة توقيت بداية حبوب منع الحمل (SOGC): (1) أول 5 أيام من الدورة: حماية فورية بدون وسيلة إضافية. (2) بعد اليوم الخامس (Quick Start): وسيلة إضافية لمدة 7 أيام!",
+      "trap_en": "Forcing patients to wait for their next period (option D) is an outdated barrier that causes unintended pregnancies!"
     },
     {
       "id": "RQ-WOMEN-115",
@@ -1729,17 +1833,21 @@
         "E": "Gabapentin"
       },
       "ans": "C",
-      "why_ar": "المحفزات الإنزيمية (phenobarbital، carbamazepine، phenytoin، topiramate جرعة عالية، rifampin، St John's wort) بتقلّل فعالية الحبوب. معظم المضادات الحيوية (غير rifampin) مفيش دليل إنها بتقلّل الفعالية (SOGC).",
+      "why_ar": "محفزات إنزيمات الكبد القوية (CYP3A4 inducers) بتقلل فعالية حبوب منع الحمل المركبة بوضوح: (1) أهم القائمة: phenobarbital، phenytoin، carbamazepine، rifampin، St. John's wort، والجرعات العالية من topiramate. (2) معظم المضادات الحيوية العادية (غير rifampin، زي erythromycin وamoxicillin) مفيش دليل إنها بتبطل مفعول الحبوب!",
       "wrong": {
-        "A": "غلط: clonidine مالوش تأثير على الحبوب.",
-        "B": "غلط: acetaminophen مفيش تداخل مهم.",
-        "D": "غلط: erythromycin مثبط مش محفز؛ ومفيش دليل إنه بيقلّل الفعالية.",
-        "E": "غلط: gabapentin مش محفز إنزيمي ومفيش تداخل."
+        "A": "Clonidine does not induce CYP3A4 or reduce COC efficacy.\nدواء clonidine مش محفز إنزيمات.",
+        "B": "Acetaminophen does not impair oral contraceptive effectiveness.\nالباراسيتامول مش بيقلل فعالية الحبوب.",
+        "D": "Non-rifamycin antibiotics such as erythromycin do NOT clinically reduce COC efficacy per SOGC.\nالمضادات الحيوية غير rifampin مش بتقلل فعالية الحبوب.",
+        "E": "Gabapentin is renally cleared and does NOT induce hepatic enzymes or impair COCs.\nدواء gabapentin ملوش تفاعل مع الحبوب."
       },
-      "trap_ar": "افتكار إن أي مضاد حيوي بيبطّل الحبوب.",
+      "trap_ar": "الاختيار D (erythromycin) فخ لخرافة \"كل المضادات بتبوظ حبوب منع الحمل\"!",
       "source": "SOGC Contraception Consensus · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Strong CYP3A4 enzyme INDUCERS clearly reduce COC hormone levels and risk contraceptive failure: (1) Key culprits: PHENOBARBITAL, phenytoin, carbamazepine, primidone, topiramate (higher doses), rifampin/rifabutin, St. John's wort, and certain antiretrovirals. (2) Per SOGC, ordinary non-rifamycin antibiotics (amoxicillin, erythromycin, doxycycline, etc.) do NOT clinically impair COC efficacy!",
+      "rule_en": "COC Interaction Reality Check (SOGC): (1) TRUE inducers reducing COC: rifampin/rifabutin, carbamazepine, phenytoin, phenobarbital, St. John's wort, high-dose topiramate. (2) Non-rifamycin antibiotics (erythromycin, amoxicillin): NO proven failure!",
+      "rule_ar": "حقيقة تفاعلات حبوب منع الحمل (SOGC): (1) بتقلل الفعالية فعلًا: rifampin، carbamazepine، phenytoin، phenobarbital، St. John's wort. (2) المضادات الحيوية العادية (غير rifampin): مش بتبطل مفعول الحبوب!",
+      "trap_en": "Option D (erythromycin) catches students clinging to the outdated \"all antibiotics ruin birth control\" myth!"
     },
     {
       "id": "RQ-WOMEN-116",
@@ -1753,17 +1861,21 @@
         "E": "Pregnant women can never use any vaginal products"
       },
       "ans": "B",
-      "why_ar": "أول مرة = تحويل، والحمل كمان = تحويل علشان التشخيص. بعد التأكيد: azole موضعي 7 أيام (clotrimazole/miconazole). fluconazole بالفم يتجنب في الحمل (إجهاض وتشوهات).",
+      "why_ar": "المريضة عندها سببين إلزاميين للتحويل للدكتور: (1) إنها أول مرة تجيلها الأعراض (العلاج الذاتي مسموح فقط لو اتشخصت قبل كده!)، و(2) إنها حامل (لازم يتأكد التشخيص الأول!). (3) بعد تأكيد الفطريات في الحمل، العلاج هو azole مهبلي موضعي لمدة 7 أيام—وبنتجنب fluconazole بالفم في الحمل!",
       "wrong": {
-        "A": "غلط: candida من أشهر أسباب الحكة المهبلية.",
-        "C": "غلط: fluconazole بالفم يتجنب في الحمل.",
-        "D": "غلط: مش أكيد STI؛ محتاجة تشخيص.",
-        "E": "غلط: الـ azoles الموضعية آمنة في الحمل بعد التشخيص."
+        "A": "Candida is common in pregnancy, though other infections must still be ruled out.\nالفطريات شائعة في الحمل لكن لازم تشخيص الأول.",
+        "C": "Oral fluconazole is avoided in pregnancy due to miscarriage/malformation concerns.\nدواء fluconazole بالفم يُتجنب في الحمل.",
+        "D": "Itching/burning may be candidiasis, BV, or irritation—not automatically an STI.\nمش شرط تكون عدوى منقولة جنسيًا.",
+        "E": "Topical 7-day vaginal azoles ARE safe and first-line once VVC is diagnosed in pregnancy.\nمضادات الفطريات الموضعية 7 أيام آمنة في الحمل."
       },
-      "trap_ar": "افتكار إن الحمل بيمنع العلاج الموضعي.",
+      "trap_ar": "الحمل مش بيمنع العلاج الموضعي—بالعكس الكريم المهبلي 7 أيام هو الأآمن والمفضّل!",
       "source": "Patient Self-Care – VVC; SOGC · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "This patient has TWO mandatory referral criteria for vaginal itching/burning: (1) FIRST-ever episode (self-treatment requires prior clinician diagnosis!) AND (2) PREGNANCY (confirm infection accurately first!). (3) Once VVC is confirmed in pregnancy, use a 7-day topical intravaginal azole (clotrimazole or miconazole)—avoid oral fluconazole in pregnancy!",
+      "rule_en": "VVC in Pregnancy: (1) Refer to confirm diagnosis (especially first episode). (2) Preferred Rx: 7-day topical azole (clotrimazole/miconazole). AVOID oral fluconazole.",
+      "rule_ar": "الفطريات المهبلية في الحمل: (1) تحويل لتأكيد التشخيص. (2) العلاج المفضّل: مضاد فطريات مهبلي موضعي 7 أيام (تجنب fluconazole بالفم!).",
+      "trap_en": "Do not claim pregnancy bans topical vaginal products (option E)—7-day topical azoles ARE safe and preferred! Also avoid oral fluconazole (option C)."
     },
     {
       "id": "RQ-WOMEN-117",
@@ -1777,17 +1889,21 @@
         "E": "To reduce breast cancer risk"
       },
       "ans": "D",
-      "why_ar": "الاستروجين لوحده بيكبّر بطانة الرحم (هايبربلازيا وسرطان). البروجستين بيحميها. لو الرحم متشال: استروجين لوحده.",
+      "why_ar": "الاستروجين الجهازي لوحده بيحفز تضخم بطانة الرحم (endometrial hyperplasia) وبيرفع جدًا خطر سرطان بطانة الرحم! (1) عشان كده أي سيدة عندها رحم وبتاخد استروجين جهازي لازم يتضاف معاها بروجستين لحماية بطانة الرحم. (2) لكن لو عملت استئصال رحم (hysterectomy)، بتاخد استروجين لوحده!",
       "wrong": {
-        "A": "غلط: الهبات بتتحسن بالاستروجين؛ البروجستين للحماية.",
-        "B": "غلط: سرطان عنق الرحم سببه HPV.",
-        "C": "غلط: الاستروجين هو اللي بيحمي العظم أساساً.",
-        "E": "غلط: إضافة البروجستين ممكن تزوّد خطر الثدي شوية مش تقلّله."
+        "A": "Estrogen alone drives vasomotor relief; progestin is added specifically for endometrial protection.\nالاستروجين هو الأساس لتخفيف الهبات الساخنة.",
+        "B": "Cervical cancer is driven by HPV—not prevented by adding progestin.\nسرطان عنق الرحم سببه فيروس HPV.",
+        "C": "Bone density protection comes mainly from estrogen, not added progestin.\nحماية العظم أساسها الاستروجين.",
+        "E": "Adding synthetic progestin does NOT reduce breast cancer risk (combined therapy carries slightly higher risk than estrogen alone).\nإضافة البروجستين مش بتقلل سرطان الثدي."
       },
-      "trap_ar": "الخلط بين cervical وendometrial.",
+      "trap_ar": "متخلطش بين سرطان بطانة الرحم (endometrial — يحميه البروجستين) وسرطان عنق الرحم (cervical — سببه HPV)!",
       "source": "SOGC menopause guideline · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Unopposed systemic estrogen stimulates proliferation of the endometrium, markedly raising risk of ENDOMETRIAL HYPERPLASIA and ENDOMETRIAL CANCER! (1) Therefore, every woman WITH an intact uterus receiving systemic MHT MUST receive a progestin (or bazedoxifene) to protect the endometrium. (2) If she had a HYSTERECTOMY (no uterus), give estrogen ALONE (progestin is unnecessary!).",
+      "rule_en": "MHT Endometrial Protection Rule: (1) Intact uterus = Estrogen plus Progestin (prevents endometrial hyperplasia/cancer!). (2) Post-hysterectomy (no uterus) = Estrogen ALONE.",
+      "rule_ar": "قاعدة حماية بطانة الرحم في العلاج الهرموني: (1) رحم موجود = استروجين مع بروجستين. (2) بعد استئصال الرحم = استروجين لوحده.",
+      "trap_en": "Do NOT mix up ENDOMETRIAL cancer (prevented by progestin!) with CERVICAL cancer (caused by HPV; prevented by Gardasil 9 + Pap screening)!"
     },
     {
       "id": "RQ-WOMEN-118",
@@ -1801,17 +1917,21 @@
         "E": "If removed for 6 hours, no action is needed in week 1 or 2"
       },
       "ans": "C",
-      "why_ar": "الرينج 3 أسابيع جوه وأسبوع برا. لو اتشال أكتر من 3 ساعات (في الأسبوع 1 أو 2): يرجع على طول مع وسيلة إضافية 7 أيام. الصيدلية تخزنه في التلاجة وبعد الصرف 4 شهور في درجة الغرفة.",
+      "why_ar": "حلقة NuvaRing بتتحط 3 أسابيع جوه المهبل وبعدها أسبوع راحة بره (تنزل فيه الدورة). (1) ولسه بتدي حماية لو اتنسيت جوه لحد 4 أسابيع كاملة، والمريضة تقدر تحفظها بره التلاجة لحد 4 شهور بعد الصرف.",
       "wrong": {
-        "A": "غلط: بعد الصرف يتخزن في درجة الغرفة لحد 4 شهور.",
-        "B": "غلط: مش بيحمي من الأمراض المنقولة جنسياً.",
-        "D": "غلط: نفس الرينج بيقعد 3 أسابيع.",
-        "E": "غلط: لو اتشال أكتر من 3 ساعات لازم وسيلة إضافية 7 أيام."
+        "A": "Once dispensed to the patient, NuvaRing can remain at room temperature up to 4 months.\nبعد الصرف تتحفظ في درجة الغرفة لحد 4 شهور.",
+        "B": "Hormonal contraceptives offer zero protection against STIs.\nمش بتحمي من الأمراض المنقولة جنسيًا.",
+        "D": "The vaginal ring stays in for 3 weeks (the PATCH is changed weekly!).\nاللاصقة هي اللي بتتغير أسبوعيًا، مش الحلقة.",
+        "E": "Being out for 6 hours exceeds the 3-hour limit and requires 7 days of backup contraception.\nست ساعات أكتر من حد الـ 3 ساعات ولازم واقي 7 أيام."
       },
-      "trap_ar": "قاعدة الـ 3 ساعات vs 12 ساعة للحبوب.",
+      "trap_ar": "خد بالك من الاختيار E (6 ساعات)—أي خروج أكتر من 3 ساعات في الأسبوع 1 أو 2 بيحتاج واقي 7 أيام!",
       "source": "NuvaRing monograph; SOGC · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "NuvaRing is worn continuously for 3 WEEKS inside the vagina, then removed for a 1-WEEK ring-free interval (withdrawal bleed). (1) It retains contraceptive protection if accidentally left in up to 4 weeks total; pharmacy stores refrigerated, patient may keep uninserted rings at room temperature up to 4 months.",
+      "rule_en": "NuvaRing Cycle & Safety Summary: (1) 3 weeks in, 1 week out (still covered up to 4 weeks in). (2) Removed <3 h: rinse and reinsert, no backup; >3 h (week 1/2): backup 7 days.",
+      "rule_ar": "ملخص حلقة NuvaRing: (1) 3 أسابيع جوه، أسبوع بره (محمية لحد 4 أسابيع). (2) لو اتشالت أقل من 3 ساعات رجعها عادي؛ أكتر من 3 ساعات استخدم واقي 7 أيام.",
+      "trap_en": "Remember: option E sneaks in \"6 hours\"—any removal over 3 hours in week 1 or 2 requires 7-day backup!"
     },
     {
       "id": "RQ-WOMEN-119",
@@ -1825,17 +1945,21 @@
         "E": "Return the stock without telling patients"
       },
       "ans": "C",
-      "why_ar": "السلامة الأول: نكلم الستات اللي صرفنا لهم الدفعة، نبدّل، ننصح بوسيلة إضافية، ونتكلم عن EC واختبار الحمل لو لزم. ونسحب المخزون حسب الـ recall.",
+      "why_ar": "سحب تشغيلة (recall) حبوب منع حمل فيها أقراص فاضية بدل الفعالة خطر مباشر لحدوث حمل غير مرغوب! (1) سلامة المريض رقم 1: نتصل فورًا بكل السيدات اللي صرفوا التشغيلة دي، نبدّل العبوات، ننصح بوسيلة إضافية (واقي)، ونناقش حبوب الطوارئ (EC) واختبار الحمل لو لزم، مع عزل المخزون المتبقي.",
       "wrong": {
-        "A": "غلط: إبلاغ الطاقم بس مش كفاية؛ المريضات محتاجين يعرفوا.",
-        "B": "غلط: الدكاترة ممكن يتبلّغوا بس الصيدلية لازم تكلم مرضاها.",
-        "D": "غلط: الاستمرار في الصرف خطر حمل غير مقصود.",
-        "E": "غلط: الإرجاع من غير إبلاغ المريضات بيسيبهم في خطر."
+        "A": "Affected patients must be notified directly—informing staff alone leaves patients unprotected.\nإبلاغ الموظفين لوحده مش كافي.",
+        "B": "Patients themselves need urgent direct contact for backup/EC—not solely notifying nearby doctors.\nلازم نكلم المريضات أنفسهن فورًا.",
+        "D": "Continuing to dispense a recalled defective product is illegal and unsafe.\nالاستمرار في الصرف غير قانوني وخطير.",
+        "E": "Returning stock without warning patients leaves them exposed to unintended pregnancy.\nترجيع المخزون بدون تنبيه المريضات خطر كبير."
       },
-      "trap_ar": "التعامل مع الـ recall كمسألة مخزون بس.",
+      "trap_ar": "التعامل مع الـ recall كمشكلة مخزن فقط من غير ما تكلم المرضى تقصير مهني خطير!",
       "source": "Health Canada recall procedures · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A dispensing recall involving placebo tablets swapped for active oral contraceptive tablets creates an URGENT risk of unintended pregnancy! (1) Patient safety comes FIRST: promptly contact ALL affected patients who received the recalled lot, replace the defective packs immediately, advise backup contraception (condoms), and counsel on emergency contraception / pregnancy testing if recent unprotected sex occurred—while quarantining and returning remaining stock per recall notice.",
+      "rule_en": "Patient-Affecting Drug Recall Rule: (1) Quarantine stock AND proactively contact ALL affected patients, replace drug, and mitigate clinical risk immediately (e.g., backup/EC/pregnancy test for OC recall).",
+      "rule_ar": "قاعدة سحب الأدوية (recall) المؤثر على المريض: (1) اعزل المخزون واتصل فورًا بكل المرضى المتضررين وبدّل الدواء وامنع الخطر السريري.",
+      "trap_en": "Treating a recall purely as an inventory/warehouse task without alerting patients (option E) is a major professional failure!"
     },
     {
       "id": "RQ-WOMEN-121",
@@ -1849,17 +1973,21 @@
         "E": "Transdermal estradiol"
       },
       "ans": "B",
-      "why_ar": "Prometrium كبسولات فيها زيت فول سوداني؛ ممنوع مع حساسية الفول السوداني. نختار progestin تاني (MPA أو norethindrone) أو IUS.",
+      "why_ar": "كبسولات البروجستيرون الطبيعي (Prometrium) بتحتوي على زيت فول سوداني (peanut oil) كمادة مضافة، فممنوعة مع حساسية الفول السوداني! (1) البديل الآمن: progestin صناعي زي MPA أو norethindrone أو لولب LNG-IUS.",
       "wrong": {
-        "A": "غلط: norethindrone مفيهوش زيت فول سوداني.",
-        "C": "غلط: الـ IUS مفيهوش زيت فول سوداني.",
-        "D": "غلط: أقراص MPA مفيهاش زيت فول سوداني.",
-        "E": "غلط: لصقة الاستروجين مالهاش علاقة بالفول السوداني."
+        "A": "Norethindrone tablets do not contain peanut oil.\nأقراص norethindrone خالية من زيت الفول السوداني.",
+        "C": "Levonorgestrel IUS does not contain peanut oil.\nاللولب الهرموني خالي من زيت الفول السوداني.",
+        "D": "Medroxyprogesterone tablets do not contain peanut oil.\nأقراص MPA خالية من زيت الفول السوداني.",
+        "E": "Transdermal estradiol is estrogen (not progesterone) and contains no peanut oil.\nلاصقة الاستروجين مش بروجستيرون وخالية من الفول السوداني."
       },
-      "trap_ar": "افتكار إن البروجستيرون كله زي بعضه.",
+      "trap_ar": "احفظها بسهولة: حرف P مع P — Prometrium فيه Peanut oil!",
       "source": "Prometrium monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Micronized progesterone capsules (PROMETRIUM) are formulated with PEANUT OIL as an excipient—making them contraindicated in patients with severe peanut allergy! (1) Choose an alternative progestin (e.g., medroxyprogesterone acetate, norethindrone, or a levonorgestrel IUS).",
+      "rule_en": "Peanut-Oil Excipient Alert (Classic PEBC Pharmacy Law/Product Check): (1) Prometrium (oral micronized progesterone) contains peanut oil — AVOID in peanut allergy! (2) Also check IM progesterone/dimercaprol/some capsules.",
+      "rule_ar": "تحذير زيت الفول السوداني في الأدوية: (1) كبسولات Prometrium تحتوي على زيت فول سوداني — ممنوعة مع حساسية الفول السوداني!",
+      "trap_en": "All other progestin options (norethindrone, MPA, LNG-IUS) are peanut-free—remember Prometrium = Peanut oil!"
     },
     {
       "id": "RQ-WOMEN-122",
@@ -1873,17 +2001,21 @@
         "E": "Lindane"
       },
       "ans": "D",
-      "why_ar": "permethrin امتصاصه قليل جداً وآمن في الحمل والرضاعة؛ ممكن كمان dimeticone أو isopropyl myristate (فيزيائي).",
+      "why_ar": "كريم permethrin 1 في المية امتصاصه عبر الجلد قليل جدًا وآمن وخط أول لعلاج قمل الرأس في الحمل والرضاعة (ويتكرر بعد 7 إلى 10 أيام!). (1) وكمان البدائل الفيزيائية (dimeticone أو isopropyl myristate) آمنة. نبعد عن lindane (سمية عصبية) وivermectin بالفم.",
       "wrong": {
-        "A": "غلط: الخل مالوش دليل إنه بيقتل القمل أو بيشيل البيض.",
-        "B": "غلط: ivermectin بالفم مش أول خيار في الحمل.",
-        "C": "غلط: العلاج الموضعي مسموح ومش لازم تحويل.",
-        "E": "غلط: lindane سام للأعصاب ومش متاح/مش موصى به."
+        "A": "Vinegar does not kill live lice reliably.\nالخل مش بيقتل القمل الحي بكفاءة.",
+        "B": "Oral ivermectin is avoided routinely in pregnancy due to limited human safety data.\nدواء ivermectin بالفم يُتجنب في الحمل.",
+        "C": "Safe effective topical therapy (permethrin 1 percent) is readily available in pregnancy.\nفيه علاج موضعي آمن ومش لازم تتأخر.",
+        "E": "Lindane carries neurotoxicity risk and is contraindicated/avoided in pregnancy.\nدواء lindane سام عصبيًا وممنوع في الحمل."
       },
-      "trap_ar": "افتكار إن أي مبيد ممنوع في الحمل.",
+      "trap_ar": "مش كل أدوية القمل ممنوعة في الحمل—permethrin 1 في المية آمن تمامًا!",
       "source": "CPS head lice; Briggs · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Topical PERMETHRIN 1 percent cream rinse has minimal systemic absorption and is SAFE and first-line for treating head lice (pediculosis capitis) during pregnancy and breastfeeding (repeat in 7 to 10 days!). (1) Physical agents (isopropyl myristate, dimeticone) are also safe alternatives. AVOID lindane (neurotoxicity—removed/avoided!) and routine oral ivermectin in pregnancy.",
+      "rule_en": "Head Lice in Pregnancy (CPS / Patient Self-Care): (1) Safe first-line: permethrin 1 percent (repeat day 7 to 10) or physical agents (dimeticone, isopropyl myristate). (2) AVOID lindane and routine oral ivermectin.",
+      "rule_ar": "علاج قمل الرأس في الحمل: (1) آمن خط أول: permethrin 1 في المية (يتكرر بعد 7 إلى 10 أيام) أو dimeticone أو isopropyl myristate. (2) تجنب lindane وivermectin بالفم.",
+      "trap_en": "Don't assume all lice products are toxic in pregnancy—permethrin 1 percent is safe! And never recommend lindane or vinegar soaks."
     },
     {
       "id": "RQ-WOMEN-124",
@@ -4949,5 +5081,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 98
+  "goldEnrichedCount": 131
 }
