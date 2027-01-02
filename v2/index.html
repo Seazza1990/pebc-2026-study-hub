@@ -585,7 +585,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const LS_KEY = "pebc2026_v2_state_v1";
-  const defaultState = { learned: {}, starred: {}, fin05: {}, mocks: {}, mockStarred: {}, labQuiz: {}, labQuizStar: {}, rq: {}, rqStar: {}, mistakes: {}, srs: {}, trapsDone: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
+  const defaultState = { learned: {}, starred: {}, fin05: {}, mocks: {}, mockStarred: {}, labQuiz: {}, labQuizStar: {}, rq: {}, rqStar: {}, exc: {}, numDone: {}, mistakes: {}, srs: {}, trapsDone: {}, theme: "dark", expandedPhases: { 0: true, 1: true, 2: true } };
   let STATE = loadState();
   if (STATE.theme === "light") document.body.classList.add("light");
   updateThemeIcon();
@@ -605,6 +605,8 @@
         labQuizStar: p.labQuizStar || {},
         rq: p.rq || {},
         rqStar: p.rqStar || {},
+        exc: p.exc || {},
+        numDone: p.numDone || {},
         mistakes: p.mistakes || {},
         srs: p.srs || {},
         trapsDone: p.trapsDone || {},
@@ -1383,7 +1385,11 @@
                 </div>
                 <button class="act-btn star ${isStar ? "on" : ""}" data-rqstar="${esc(q.id)}" style="padding:4px 9px;font-size:12px">${isStar ? "⭐ مميزة" : "☆ تمييز"}</button>
               </div>
-              <div class="en" style="font-weight:700;margin:6px 0 10px">${esc(q.q)}</div>
+              <div class="en" style="font-weight:700;margin:6px 0 8px">${esc(q.q)}</div>
+              ${!picked ? `<details style="margin:0 0 9px;background:var(--gold-soft);border:1px solid rgba(245,158,11,0.38);border-radius:8px;padding:6px 9px">
+                <summary style="cursor:pointer;font-size:11.8px;font-weight:800;color:var(--gold);user-select:none">🕵️ تلميح الفخ قبل ما تختار</summary>
+                <div style="font-size:12.2px;color:var(--text);margin-top:4px;line-height:1.55">${esc(getSmartTrapClue(q))}</div>
+              </details>` : ""}
               <div style="display:flex;flex-direction:column;gap:6px;direction:ltr">
                 ${optKeys.map(k => {
                   let cls = "";
@@ -1826,6 +1832,11 @@
         <h1>🧰 أدوات المذاكرة السريعة</h1>
         <p>كل الأدوات القوية متوصلة هنا بضغطة واحدة (أشكال الأدوية، التحاليل، ورقة آخر أسبوع، والامتحانات التجريبية).</p>
       </div>
+      <button id="goStudyLab" type="button" class="tool-tile" style="width:100%;margin-bottom:10px;cursor:pointer;font-family:inherit;text-align:right;border:1.5px solid rgba(245,158,11,0.60);background:linear-gradient(135deg,var(--gold-soft),rgba(20,184,166,0.12))">
+        <span class="ico">🚀</span>
+        <span class="ttl" style="color:var(--gold)">مركز التثبيت السريع — اقرأ خفيف وحلّ فوراً!</span>
+        <span class="dsc">تحدي الاستثناءات (60) • سبرينت 3 سطور ← سؤال (5) • الأرقام القاتلة (50) • تلميح الفخ • الربط الذهني (28)</span>
+      </button>
       <div class="tools-grid">
         <button class="tool-tile" id="goNC11" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(56,189,248,0.45)"><span class="ico">🧴</span><span class="ttl">أشكال الأدوية (NC-11)</span><span class="dsc">الأقراص، ER/SR/EC، الحقن، والتحويلات</span></button>
         <button class="tool-tile" id="goLabsHub" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(20,184,166,0.45)"><span class="ico">🩺</span><span class="ttl">التحاليل SI والحاسبة (27 كارت)</span><span class="dsc">CrCl / Ca / Na / Phenytoin / INR</span></button>
@@ -1912,6 +1923,8 @@
       });
     });
     bindTopicChips(famListEl);
+    const gsl = $("goStudyLab");
+    if (gsl) gsl.addEventListener("click", () => openStudyLabView());
     const gnc11 = $("goNC11");
     if (gnc11) gnc11.addEventListener("click", () => { switchTab("topics"); openTopic(12, "NC-11"); });
     const gcs = $("goCheatSheet");
@@ -2070,6 +2083,337 @@
     }));
     bindBpSw();
     $("bpSearch").addEventListener("input", (e) => { bpQuery = e.target.value; refreshBp(); });
+  }
+
+  // -------------------- STUDY LAB (5 ADDITIVE TOOLS — ZERO EDITS TO ORIGINAL RULES/QS) --------------------
+  let SL_DATA = null, slSub = "exc", slExcCat = "ALL", slNumCat = "ALL", slMnCat = "ALL", slMnQuery = "";
+  let slNumFlip = {}, slSprintDeck = [], slSprintIdx = 0, slSprintGot = {};
+
+  function getSmartTrapClue(q) {
+    const txt = `${q.q || ""} ${Object.values(q.opts || {}).join(" ")} ${q.topic || ""}`.toLowerCase();
+    const clues = [];
+    if (/\b(pregnan|trimester|gestat|breastfeed|lactat|teratogen)\b/.test(txt)) clues.push("حالة حمل أو رضاعة — تأكد من الأمان حسب الثلث أو الرضاعة");
+    if (/\b(elderly|older|geriatr|senior|beers|fall|delirium|\b(6[5-9]|[7-9]\d)[- ]?(?:y|yr|year))\b/.test(txt)) clues.push("عمر المريض (كبار السن ≥ 65 سنة — معايير Beers والسقوط وQTc)");
+    if (/\b(child|infant|neonat|pediatr|toddler|month-old|\b([1-9]|1[0-2])[- ]?(?:y|yr|year)-old|\bkg\b)\b/.test(txt)) clues.push("أطفال — راجع الجرعة بالوزن (mg/kg) والسقف الأقصى والحد العمري الممنوع");
+    if (/\b(crcl|egfr|ckd|renal|kidney|dialysis|scr|creatinin|µmol|umol|mg\/dl)\b/.test(txt)) clues.push("وظائف الكلى ووحدات SI الكندية (µmol/L مقابل mg/dL وتعديل الجرعة)");
+    if (/\b(csr|cdsa|narcotic|controlled|targeted|forged|forgery|theft|loss|verbal|transfer|tramadol|zopiclone|zolpidem|destruction|travel|import)\b/.test(txt)) clues.push("قانون كندا الفيدرالي الحديث (CSR أكتوبر 2026) مقابل القاعدة القديمة أو قانون المقاطعة الأشد");
+    if (/\b(grapefruit|cyp|inducer|inhibitor|prodrug|clopidogrel|tamoxifen|omeprazole|clarithromycin|rifampin|st\.? john)\b/.test(txt)) clues.push("تداخل إنزيمات الكبد CYP أو دواء أولي (prodrug) أو عصير الجريب فروت");
+    if (/\b(warfarin|inr|apixaban|rivaroxaban|dabigatran|doac|mechanical valve|bleed)\b/.test(txt)) clues.push("قواعد السيولة الدقيقة (صمام معدني، مع الأكل، 2 من 3، الرطوبة، أو تداخل INR)");
+    if (/\b(blister|compliance pack|prn|as needed)\b/.test(txt)) clues.push("انتبه للأدوية عند اللزوم (PRN) أو الحساسة للرطوبة داخل علب الـ blister");
+    if (/\b(maoi|serotonin|linezolid|rasagiline|phenelzine|fluoxetine|washout)\b/.test(txt)) clues.push("فترات الغسيل وخطر متلازمة السيروتونين (14 يوم مقابل 5 أسابيع)");
+    if (/\b(vaccine|live|mmr|varicella|shingrix|zoster|tdap|yellow fever)\b/.test(txt)) clues.push("فرّق بين اللقاح الحي (ممنوع بالحمل/نقص المناعة) وغير الحي/المأشوب");
+    if (/\b(qtc|qt prolongation|torsades|domperidone|citalopram|escitalopram|macrolide)\b/.test(txt)) clues.push("خطر إطالة QTc والحد الأقصى للجرعة في كندا");
+    if (/\b(allergy|anaphylax|penicillin|cephalosporin|epinephrine|epipen|neffy)\b/.test(txt)) clues.push("تفاعل الحساسية المتصالب (السلسلة R1) أو علاج الطوارئ الأولي");
+    if (/\b(nnt|nnh|arr|rrr|ci|confidence interval|sensitivity|specificity|ppv|npv)\b/.test(txt)) clues.push("إحصاء حيوي: فرّق بين RRR وARR، وتقريب NNT للأعلى وNNH للأسفل، وفترة الثقة 95%");
+    if (/\b(shortage|discontinu|din|npn|mdall|recall|vanessa|vigilance|advertis|dtca|sap)\b/.test(txt)) clues.push("تمييز القواعد والمواعيد الفيدرالية الكندية (2025–2026) عن المسميات القديمة");
+    if (!clues.length) return "اقرأ آخر سطر في السؤال كويس، وابحث عن الاستثناء الكندي أو القاعدة الأشد أماناً قبل الاستعجال في الاختيار.";
+    return clues.slice(0, 2).join(" • ") + ".";
+  }
+
+  function pickSprintDeck() {
+    const fams = (FAM_DATA && FAM_DATA.families) ? FAM_DATA.families.slice() : [];
+    for (let i = fams.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [fams[i], fams[j]] = [fams[j], fams[i]];
+    }
+    slSprintDeck = fams.slice(0, 5);
+    slSprintIdx = 0;
+    slSprintGot = {};
+  }
+
+  async function openStudyLabView(initialTab) {
+    if (initialTab) slSub = initialTab;
+    const view = $("view-families");
+    const vq = encodeURIComponent((TOPICS_DATA && TOPICS_DATA.version) || Date.now());
+    if (!SL_DATA) {
+      view.innerHTML = `<div class="empty">⏳ جاري تحميل مركز التثبيت السريع (الاستثناءات، الأرقام، الربط الذهني)...</div>`;
+      try { SL_DATA = await fetch(`./v2_study_lab.json?v=${vq}`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+      catch (e) { view.innerHTML = `<div class="empty">⚠️ تعذر تحميل بيانات المركز (${esc(e.message)}).</div>`; return; }
+    }
+    if (!slSprintDeck.length) pickSprintDeck();
+
+    const excAll = SL_DATA.exceptions || [];
+    const numAll = SL_DATA.numbers || [];
+    const mnAll = SL_DATA.mnemonics || [];
+
+    const excCats = ["ALL", ...new Set(excAll.map(e => e.cat))];
+    const numCats = ["ALL", ...new Set(numAll.map(n => n.cat))];
+    const mnCats = ["ALL", ...new Set(mnAll.map(m => m.cat))];
+
+    const renderExcSection = () => {
+      const list = excAll.filter(e => slExcCat === "ALL" || e.cat === slExcCat);
+      const answered = excAll.filter(e => STATE.exc && STATE.exc[e.id]);
+      const right = answered.filter(e => STATE.exc[e.id] === e.ans);
+      return `
+        <div class="stats-row" style="margin-bottom:8px">
+          <span class="chip teal">محلول: ${answered.length}/${excAll.length}</span>
+          <span class="chip" style="border-color:rgba(16,185,129,0.45)">صح: ${right.length}</span>
+          <span class="chip" style="border-color:rgba(239,68,68,0.4)">غلط: ${answered.length - right.length}</span>
+          ${answered.length ? `<button id="slExcReset" type="button" class="chip" style="cursor:pointer;background:rgba(239,68,68,0.12);border-color:rgba(239,68,68,0.35);font-family:inherit;color:var(--text)">↺ إعادة المحاولة</button>` : ""}
+        </div>
+        <div class="filter-bar" style="margin-bottom:10px">
+          ${excCats.map(c => `<button class="fbtn ${slExcCat===c?"active":""}" data-slexccat="${esc(c)}">${c==="ALL"?`الكل (${excAll.length})`:esc(c)}</button>`).join("")}
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          ${list.map(e => {
+            const pk = STATE.exc && STATE.exc[e.id];
+            const ok = pk === e.ans;
+            return `
+              <article class="rule-card" style="margin-bottom:0">
+                <div class="rule-head" style="flex-wrap:wrap">
+                  <span class="badge-tier t1">${esc(e.id)}</span>
+                  <span class="chip teal">${esc(e.cat)}</span>
+                  <button class="chip" data-sltopic="${esc(e.topic)}" style="cursor:pointer;border:1px solid var(--line);background:rgba(20,184,166,0.12);color:var(--accent-strong);font-family:inherit">${esc(e.topic)} ↗</button>
+                </div>
+                <div class="en" style="font-weight:800;margin-bottom:4px;direction:ltr;text-align:left;line-height:1.5">${esc(e.q_en)}</div>
+                <div class="ar" style="font-size:12.8px;color:var(--muted);margin-bottom:8px;line-height:1.6">${esc(e.q_ar)}</div>
+                ${!pk ? `<details style="margin:0 0 8px;background:var(--gold-soft);border:1px solid rgba(245,158,11,0.40);border-radius:8px;padding:6px 9px">
+                  <summary style="cursor:pointer;font-size:11.8px;font-weight:800;color:var(--gold);user-select:none">🕵️ تلميح الفخ قبل ما تختار</summary>
+                  <div style="direction:ltr;text-align:left;font-size:12px;color:var(--text);margin-top:4px">${esc(e.hint_en)}</div>
+                  <div style="font-size:12.2px;color:var(--text);margin-top:2px;line-height:1.55">${esc(e.hint_ar)}</div>
+                </details>` : ""}
+                <div style="display:flex;flex-direction:column;gap:6px;direction:ltr">
+                  ${["A","B","C","D"].map(k => {
+                    let cls = "";
+                    if (pk) { if (k === e.ans) cls = "correct"; else if (k === pk) cls = "wrong"; }
+                    return `<button class="opt-btn ${cls}" data-slopt-id="${esc(e.id)}" data-slopt-k="${k}" style="direction:ltr;text-align:left;justify-content:flex-start"><span class="opt-key">${k}.</span><span>${esc(e.opts[k])}</span></button>`;
+                  }).join("")}
+                </div>
+                ${pk ? `<div style="margin-top:9px;border-radius:10px;padding:9px 10px;background:${ok ? "rgba(16,185,129,0.10)" : "rgba(239,68,68,0.10)"};border:1px solid ${ok ? "rgba(16,185,129,0.38)" : "rgba(239,68,68,0.38)"}">
+                  <div style="font-weight:900;font-size:13px;margin-bottom:5px">${ok ? "✅ إجابة صحيحة — الاستثناء اتثبّت!" : `❌ الإجابة الصح: ${e.ans} (أُضيف لبنك الأخطاء تلقائياً)`}</div>
+                  <div style="direction:ltr;text-align:left;font-size:12.4px;font-weight:600;margin-bottom:3px">${esc(e.why_en)}</div>
+                  <div style="font-size:12.5px;line-height:1.6;margin-bottom:6px">${esc(e.why_ar)}</div>
+                  <div style="background:var(--gold-soft);border:1px solid rgba(245,158,11,0.35);border-radius:8px;padding:6px 8px">
+                    <div style="direction:ltr;text-align:left;font-size:11.8px;color:var(--gold);font-weight:800">⚠️ PEBC Trap</div>
+                    <div style="direction:ltr;text-align:left;font-size:11.9px;color:var(--text)">${esc(e.trap_en)}</div>
+                    <div style="font-size:12px;color:var(--text);margin-top:2px">${esc(e.trap_ar)}</div>
+                  </div>
+                </div>` : ""}
+              </article>`;
+          }).join("")}
+        </div>`;
+    };
+
+    const renderSprintSection = () => {
+      if (!slSprintDeck.length) return `<div class="empty">حمّل قائمة العائلات أولاً.</div>`;
+      const f = slSprintDeck[slSprintIdx] || slSprintDeck[0];
+      const eqRaw = String(f.examQ || "");
+      const eqIdx = eqRaw.indexOf("Answer:");
+      const qPart = eqIdx >= 0 ? eqRaw.slice(0, eqIdx).trim() : eqRaw;
+      const aPart = eqIdx >= 0 ? eqRaw.slice(eqIdx + 7).trim() : "";
+      const gotCount = Object.values(slSprintGot).filter(v => v === "ok").length;
+      const pct = Math.round(((slSprintIdx + 1) / slSprintDeck.length) * 100);
+      return `
+        <div class="rule-card" style="border-color:rgba(20,184,166,0.45)">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap">
+            <span class="chip teal">⚡ كارت ${slSprintIdx + 1} من ${slSprintDeck.length}</span>
+            <span class="chip" style="border-color:rgba(16,185,129,0.4)">عرفت: ${gotCount}/${slSprintDeck.length}</span>
+            <button id="slSprintNew" type="button" class="chip" style="cursor:pointer;font-family:inherit;background:var(--gold-soft);border-color:rgba(245,158,11,0.45);color:var(--gold)">🔄 5 كروت جديدة</button>
+          </div>
+          <div style="height:6px;background:rgba(255,255,255,0.08);border-radius:999px;overflow:hidden;margin-bottom:12px">
+            <div style="height:100%;width:${pct}%;background:var(--accent);border-radius:999px"></div>
+          </div>
+          <div class="rule-badges" style="margin-bottom:6px;flex-wrap:wrap">
+            <span class="chip teal">${esc(f.cat)}</span>
+            <span class="chip t1">${esc(f.suffix)}</span>
+          </div>
+          <h3 class="rule-title-en" style="margin-bottom:8px">${esc(f.name)}</h3>
+          <div class="en-box" style="margin-bottom:6px">
+            <div style="font-size:11px;font-weight:800;color:var(--accent-strong);margin-bottom:2px">1️⃣ السطر الأول — الفكرة الأساسية</div>
+            <div style="direction:ltr;text-align:left;font-weight:700;font-size:12.6px">${esc(f.signature || f.examples)}</div>
+          </div>
+          <div style="background:var(--gold-soft);border:1px solid rgba(245,158,11,0.45);border-radius:10px;padding:8px 10px;margin-bottom:6px">
+            <div style="font-size:11px;font-weight:800;color:var(--gold);margin-bottom:2px">2️⃣ السطر الثاني — 👑 الاستثناء الذهبي</div>
+            <div style="direction:ltr;text-align:left;font-size:12.4px;font-weight:700;color:var(--text);margin-bottom:3px">${esc(f.exc_en || f.trap)}</div>
+            <div style="font-size:12.4px;color:var(--text);line-height:1.6">${esc(f.exc_ar || "")}</div>
+          </div>
+          <div class="ar-box" style="margin-bottom:8px">
+            <div style="font-size:11px;font-weight:800;color:var(--accent-strong);margin-bottom:2px">3️⃣ السطر الثالث — الخلاصة بالعربي</div>
+            <div style="font-size:12.6px;line-height:1.65">${esc(String(f.ar || "").split("\n")[0] || "")}</div>
+          </div>
+          ${qPart ? `<div style="direction:ltr;text-align:left;background:rgba(56,189,248,0.11);border:1px solid rgba(56,189,248,0.40);border-radius:10px;padding:9px 10px;margin-bottom:10px">
+            <div style="font-size:12px;font-weight:800;margin-bottom:5px">🎯 طبّق فوراً (How PEBC Asks It):</div>
+            <div style="font-size:12.8px;font-weight:600;line-height:1.5">${esc(qPart)}</div>
+            ${aPart ? `<details style="margin-top:7px"><summary style="cursor:pointer;font-weight:800;color:var(--accent-strong);font-size:12px;user-select:none">👁️ Show Answer — إظهار الإجابة</summary><div style="margin-top:5px;padding-top:5px;border-top:1px dashed rgba(56,189,248,0.35);font-size:12.6px;font-weight:700">${esc(aPart)}</div></details>` : ""}
+          </div>` : ""}
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button id="slSprintPrev" type="button" class="fbtn" ${slSprintIdx===0?"disabled style='opacity:0.45'":""}>→ السابق</button>
+            <button id="slSprintOk" type="button" class="fbtn active" style="flex:1">✅ عرفتها — التالي</button>
+            <button id="slSprintAgain" type="button" class="fbtn" style="border-color:rgba(245,158,11,0.5);color:var(--gold)">🔁 راجعها تاني</button>
+          </div>
+        </div>`;
+    };
+
+    const renderNumSection = () => {
+      const list = numAll.filter(n => slNumCat === "ALL" || n.cat === slNumCat);
+      const doneCnt = numAll.filter(n => STATE.numDone && STATE.numDone[n.id]).length;
+      return `
+        <div class="stats-row" style="margin-bottom:8px">
+          <span class="chip teal">تم تثبيتها: ${doneCnt}/${numAll.length}</span>
+          <button id="slNumFlipAll" type="button" class="chip" style="cursor:pointer;font-family:inherit;color:var(--text)">🔄 اقلب الكل</button>
+        </div>
+        <div class="filter-bar" style="margin-bottom:10px">
+          ${numCats.map(c => `<button class="fbtn ${slNumCat===c?"active":""}" data-slnumcat="${esc(c)}">${c==="ALL"?`الكل (${numAll.length})`:esc(c)}</button>`).join("")}
+        </div>
+        <div style="display:flex;flex-direction:column;gap:9px">
+          ${list.map(n => {
+            const flipped = !!slNumFlip[n.id];
+            const isDone = !!(STATE.numDone && STATE.numDone[n.id]);
+            return `
+              <article class="rule-card" style="margin-bottom:0;border-color:${isDone?"rgba(16,185,129,0.50)":"rgba(245,158,11,0.38)"}">
+                <div class="rule-head" style="justify-content:space-between;flex-wrap:wrap">
+                  <div style="display:flex;gap:5px;flex-wrap:wrap">
+                    <span class="chip teal">${esc(n.cat)}</span>
+                    <span class="chip">${esc(n.unit_label)}</span>
+                  </div>
+                  <button type="button" class="chip" data-slnumdone="${esc(n.id)}" style="cursor:pointer;font-family:inherit;background:${isDone?"rgba(16,185,129,0.20)":"rgba(255,255,255,0.06)"};border-color:${isDone?"rgba(16,185,129,0.5)":"var(--line)"};color:var(--text)">${isDone?"✅ عرفتها":"○ لسه"}</button>
+                </div>
+                <button type="button" data-slnumflip="${esc(n.id)}" style="width:100%;border:1px solid rgba(245,158,11,0.42);background:var(--gold-soft);border-radius:12px;padding:12px;cursor:pointer;font-family:inherit;text-align:center;color:var(--text)">
+                  ${!flipped
+                    ? `<div style="direction:ltr;font-size:22px;font-weight:900;color:var(--gold);margin-bottom:3px">${esc(n.num)}</div>
+                       <div style="font-size:12px;color:var(--muted)">اضغط لقلب الكارت وإظهار القاعدة والدواء 🔄</div>`
+                    : `<div style="direction:ltr;text-align:left;font-size:14px;font-weight:900;color:var(--gold);margin-bottom:4px">${esc(n.num)} — ${esc(n.title_en)}</div>
+                       <div style="direction:ltr;text-align:left;font-size:12.5px;font-weight:600;line-height:1.5;margin-bottom:5px">${esc(n.ans_en)}</div>
+                       <div style="direction:rtl;text-align:right;font-size:12.6px;line-height:1.6;padding-top:5px;border-top:1px dashed rgba(245,158,11,0.35);margin-bottom:4px">${esc(n.ans_ar)}</div>
+                       <div style="direction:rtl;text-align:right;font-size:11.8px;color:var(--gold);font-weight:700">⚠️ ${esc(n.trap_ar)}</div>`}
+                </button>
+              </article>`;
+          }).join("")}
+        </div>`;
+    };
+
+    const renderMnSection = () => {
+      const q = slMnQuery.trim().toLowerCase();
+      const list = mnAll.filter(m => (slMnCat === "ALL" || m.cat === slMnCat) && (!q || `${m.code} ${m.name_en} ${m.name_ar} ${m.breakdown_en} ${m.breakdown_ar} ${m.exc_en} ${m.exc_ar}`.toLowerCase().includes(q)));
+      return `
+        <div style="margin-bottom:8px">
+          <input id="slMnSearch" class="search-input" type="text" inputmode="search" style="margin-bottom:0" placeholder="ابحث: SADMANS, LOT, PINCH, RIPE, CHADS..." value="${esc(slMnQuery)}">
+        </div>
+        <div class="filter-bar" style="margin-bottom:10px">
+          ${mnCats.map(c => `<button class="fbtn ${slMnCat===c?"active":""}" data-slmncat="${esc(c)}">${c==="ALL"?`الكل (${mnAll.length})`:esc(c)}</button>`).join("")}
+        </div>
+        <div style="display:flex;flex-direction:column;gap:9px">
+          ${list.map(m => `
+            <article class="rule-card" style="margin-bottom:0">
+              <div class="rule-head" style="justify-content:space-between;flex-wrap:wrap">
+                <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+                  <span style="direction:ltr;display:inline-block;padding:4px 10px;border-radius:999px;font-weight:900;font-size:13px;background:var(--gold-soft);border:1px solid rgba(245,158,11,0.50);color:var(--gold)">${esc(m.code)}</span>
+                  <span class="chip teal">${esc(m.cat)}</span>
+                </div>
+                <button class="chip" data-sltopic="${esc(m.topic)}" style="cursor:pointer;border:1px solid var(--line);background:rgba(20,184,166,0.12);color:var(--accent-strong);font-family:inherit">${esc(m.topic)} ↗</button>
+              </div>
+              <div class="en" style="font-weight:800;font-size:13.5px;direction:ltr;text-align:left;margin-bottom:2px">${esc(m.name_en)}</div>
+              <div class="ar" style="font-weight:700;font-size:13px;color:var(--accent-strong);margin-bottom:6px">${esc(m.name_ar)}</div>
+              <div class="en-box" style="margin-bottom:5px;font-size:12.5px;line-height:1.55">${esc(m.breakdown_en)}</div>
+              <div class="ar-box" style="margin-bottom:6px;font-size:12.6px;line-height:1.6">${esc(m.breakdown_ar)}</div>
+              <div style="background:var(--gold-soft);border:1px solid rgba(245,158,11,0.40);border-radius:9px;padding:6px 9px">
+                <div style="direction:ltr;text-align:left;font-size:12px;font-weight:700;color:var(--text)">👑 ${esc(m.exc_en)}</div>
+                <div style="font-size:12px;color:var(--text);margin-top:2px">${esc(m.exc_ar)}</div>
+              </div>
+            </article>`).join("") || `<div class="empty">لا توجد اختصارات مطابقة.</div>`}
+        </div>`;
+    };
+
+    const buildBody = () => {
+      if (slSub === "exc") return renderExcSection();
+      if (slSub === "sprint") return renderSprintSection();
+      if (slSub === "num") return renderNumSection();
+      return renderMnSection();
+    };
+
+    view.innerHTML = `
+      <button class="back-btn" id="slBack">→ رجوع للعائلات والأدوات</button>
+      <div class="hero" style="margin-bottom:10px">
+        <h1>🚀 مركز التثبيت السريع (5 أدوات)</h1>
+        <p>إضافات مساعدة للمذاكرة بدون المساس بأي قاعدة أصلية: استثناءات سريعة • سبرينت 3 سطور ثم سؤال • أرقام قاتلة • تلميح الفخ • ربط ذهني.</p>
+      </div>
+      <div class="filter-bar" style="margin-bottom:10px">
+        <button class="fbtn ${slSub==="exc"?"active":""}" data-slsub="exc">🧩 الاستثناءات (${excAll.length})</button>
+        <button class="fbtn ${slSub==="sprint"?"active":""}" data-slsub="sprint">⚡ سبرينت 5 كروت</button>
+        <button class="fbtn ${slSub==="num"?"active":""}" data-slsub="num">🔢 الأرقام (${numAll.length})</button>
+        <button class="fbtn ${slSub==="mn"?"active":""}" data-slsub="mn">🧠 الربط الذهني (${mnAll.length})</button>
+      </div>
+      <div id="slBody">${buildBody()}</div>`;
+
+    const bindSlBody = () => {
+      const b = $("slBody");
+      b.querySelectorAll("[data-sltopic]").forEach(btn => btn.addEventListener("click", () => {
+        const pIdx = findTopicPhase(btn.dataset.sltopic);
+        if (pIdx !== null) { switchTab("topics"); openTopic(pIdx, btn.dataset.sltopic); }
+      }));
+      b.querySelectorAll("[data-slexccat]").forEach(btn => btn.addEventListener("click", () => {
+        slExcCat = btn.dataset.slexccat; b.innerHTML = buildBody(); bindSlBody();
+      }));
+      b.querySelectorAll("[data-slopt-id]").forEach(btn => btn.addEventListener("click", () => {
+        const id = btn.dataset.sloptId, k = btn.dataset.sloptK;
+        const item = excAll.find(x => x.id === id);
+        if (!item) return;
+        STATE.exc = STATE.exc || {};
+        STATE.exc[id] = k;
+        if (k !== item.ans) recordMistakeIfWrong("exc", id, k, item.ans, { topic: item.topic, src: "Exceptions Drill" });
+        saveState();
+        b.innerHTML = buildBody(); bindSlBody();
+      }));
+      const rst = $("slExcReset");
+      if (rst) rst.addEventListener("click", () => { STATE.exc = {}; saveState(); b.innerHTML = buildBody(); bindSlBody(); });
+
+      const spNew = $("slSprintNew");
+      if (spNew) spNew.addEventListener("click", () => { pickSprintDeck(); b.innerHTML = buildBody(); bindSlBody(); });
+      const spPrev = $("slSprintPrev");
+      if (spPrev) spPrev.addEventListener("click", () => { if (slSprintIdx > 0) slSprintIdx--; b.innerHTML = buildBody(); bindSlBody(); });
+      const spOk = $("slSprintOk");
+      if (spOk) spOk.addEventListener("click", () => {
+        slSprintGot[slSprintIdx] = "ok";
+        if (slSprintIdx < slSprintDeck.length - 1) slSprintIdx++;
+        else pickSprintDeck();
+        b.innerHTML = buildBody(); bindSlBody();
+      });
+      const spAg = $("slSprintAgain");
+      if (spAg) spAg.addEventListener("click", () => {
+        slSprintGot[slSprintIdx] = "again";
+        if (slSprintIdx < slSprintDeck.length - 1) slSprintIdx++;
+        b.innerHTML = buildBody(); bindSlBody();
+      });
+
+      b.querySelectorAll("[data-slnumcat]").forEach(btn => btn.addEventListener("click", () => {
+        slNumCat = btn.dataset.slnumcat; b.innerHTML = buildBody(); bindSlBody();
+      }));
+      b.querySelectorAll("[data-slnumflip]").forEach(btn => btn.addEventListener("click", () => {
+        const id = btn.dataset.slnumflip; slNumFlip[id] = !slNumFlip[id]; b.innerHTML = buildBody(); bindSlBody();
+      }));
+      b.querySelectorAll("[data-slnumdone]").forEach(btn => btn.addEventListener("click", () => {
+        const id = btn.dataset.slnumdone;
+        STATE.numDone = STATE.numDone || {};
+        if (STATE.numDone[id]) delete STATE.numDone[id]; else STATE.numDone[id] = true;
+        saveState(); b.innerHTML = buildBody(); bindSlBody();
+      }));
+      const flipAll = $("slNumFlipAll");
+      if (flipAll) flipAll.addEventListener("click", () => {
+        const allFlipped = numAll.every(n => slNumFlip[n.id]);
+        numAll.forEach(n => { slNumFlip[n.id] = !allFlipped; });
+        b.innerHTML = buildBody(); bindSlBody();
+      });
+
+      b.querySelectorAll("[data-slmncat]").forEach(btn => btn.addEventListener("click", () => {
+        slMnCat = btn.dataset.slmncat; b.innerHTML = buildBody(); bindSlBody();
+      }));
+      const mnInp = $("slMnSearch");
+      if (mnInp) mnInp.addEventListener("input", (e) => {
+        slMnQuery = e.target.value;
+        const pos = mnInp.selectionStart;
+        b.innerHTML = buildBody(); bindSlBody();
+        const ni = $("slMnSearch"); if (ni) { ni.focus(); ni.setSelectionRange(pos, pos); }
+      });
+    };
+
+    window.scrollTo({ top: 0, behavior: "instant" });
+    $("slBack").addEventListener("click", () => renderFamilies());
+    view.querySelectorAll("[data-slsub]").forEach(btn => btn.addEventListener("click", () => {
+      slSub = btn.dataset.slsub;
+      view.querySelectorAll("[data-slsub]").forEach(x => x.classList.toggle("active", x.dataset.slsub === slSub));
+      $("slBody").innerHTML = buildBody(); bindSlBody();
+    }));
+    bindSlBody();
   }
 
   // -------------------- TAB 4: GLOBAL SEARCH --------------------
@@ -3200,6 +3544,12 @@
         if (pk && pk !== q.ans) seen.add(mistakeUid("mock90", mid));
       });
     }
+    if (typeof SL_DATA !== "undefined" && SL_DATA && Array.isArray(SL_DATA.exceptions) && STATE.exc) {
+      SL_DATA.exceptions.forEach(e => {
+        const pk = STATE.exc[e.id];
+        if (pk && pk !== e.ans) seen.add(mistakeUid("exc", e.id));
+      });
+    }
     return seen.size;
   }
 
@@ -3383,6 +3733,8 @@
       || mistEntries.some(m => m && ["mock1","mock2","mock3","fin05"].includes(m.store));
     const needM90 = (STATE.mocks && STATE.mocks.mock90 && Object.keys(STATE.mocks.mock90).length > 0)
       || mistEntries.some(m => m && m.store === "mock90");
+    const needExc = Object.keys(STATE.exc || {}).length > 0
+      || mistEntries.some(m => m && m.store === "exc");
 
     const tasks = [];
     if (needRq && Object.keys(RQ_CACHE || {}).length < 13) {
@@ -3407,6 +3759,14 @@
         try {
           const res = await fetch(`./v2_mock90.json?v=${Date.now()}`, { cache: "no-store" });
           if (res.ok) window._tmpMock90 = await res.json();
+        } catch {}
+      })());
+    }
+    if (needExc && (typeof SL_DATA === "undefined" || !SL_DATA)) {
+      tasks.push((async () => {
+        try {
+          const res = await fetch(`./v2_study_lab.json?v=${Date.now()}`, { cache: "no-store" });
+          if (res.ok) SL_DATA = await res.json();
         } catch {}
       })());
     }
@@ -3545,6 +3905,25 @@
       });
     }
 
+    // 5. Quick Exceptions Drill (Study Lab)
+    if (typeof SL_DATA !== "undefined" && SL_DATA && Array.isArray(SL_DATA.exceptions)) {
+      SL_DATA.exceptions.forEach(e => {
+        const uid = mistakeUid("exc", e.id);
+        const livePk = STATE.exc && STATE.exc[e.id];
+        const saved = STATE.mistakes[uid];
+        const picked = (livePk && livePk !== e.ans) ? livePk : (saved ? saved.picked : null);
+        if (!picked || picked === e.ans) return;
+        put({
+          uid, store: "exc", srcKey: "EXC", src: "Exceptions Drill", id: e.id, topic: e.topic || "Exception",
+          flag2026: false, sourceLabel: "Exceptions Drill",
+          vignette: "", stem: e.q_en || "", opts: e.opts || {}, ans: e.ans, picked,
+          whyEn: e.why_en || "", whyAr: e.why_ar || "",
+          ruleEn: "", ruleAr: "", extraEn: "", extraAr: "", nextEn: "", nextAr: "",
+          wrongMap: null, trapEn: e.trap_en || "", trapAr: e.trap_ar || "", auditNote: ""
+        });
+      });
+    }
+
     return [...byUid.values()].sort((a, b) => (b.at - a.at) || (b.count - a.count));
   }
 
@@ -3655,9 +4034,12 @@
       || mistEntries.some(m => m && ["mock1","mock2","mock3","fin05"].includes(m.store));
     const needM90 = (STATE.mocks && STATE.mocks.mock90 && Object.keys(STATE.mocks.mock90).length > 0)
       || mistEntries.some(m => m && m.store === "mock90");
+    const needExc = Object.keys(STATE.exc || {}).length > 0
+      || mistEntries.some(m => m && m.store === "exc");
     if (needRq && Object.keys(RQ_CACHE || {}).length < 13) return true;
     if (needMocks && (typeof MOCKS_DATA === "undefined" || !MOCKS_DATA) && !window._tmpMocks) return true;
     if (needM90 && (typeof MOCK90_DATA === "undefined" || !MOCK90_DATA) && !window._tmpMock90) return true;
+    if (needExc && (typeof SL_DATA === "undefined" || !SL_DATA)) return true;
     return false;
   }
 
@@ -3713,7 +4095,7 @@
           </button>`).join("") + `</div>`
       : "";
 
-    const srcOrder = [["ALL","الكل"],["RQ","أسئلة المواضيع"],["MOCK1","MOCK 1"],["MOCK2","MOCK 2"],["MOCK3","MOCK 3"],["MOCK-90","MOCK-90"],["FIN-05","FIN-05"],["LAB","Lab Quiz"]];
+    const srcOrder = [["ALL","الكل"],["RQ","أسئلة المواضيع"],["EXC","الاستثناءات"],["MOCK1","MOCK 1"],["MOCK2","MOCK 2"],["MOCK3","MOCK 3"],["MOCK-90","MOCK-90"],["FIN-05","FIN-05"],["LAB","Lab Quiz"]];
     const srcChips = srcOrder.map(([k, lbl]) => {
       const cnt = k === "ALL" ? allMistakes.length : (bySrc[k] || 0);
       if (k !== "ALL" && cnt === 0) return "";
