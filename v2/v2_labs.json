@@ -17,7 +17,7 @@
       "normalSI": "≥90 (normal); 60–89 (mild); 30–59 (mod); 15–29 (severe); <15 (failure)",
       "usTrap": "US SCr is mg/dL (divide µmol/L by 88.4). Official PEBC Part I sheet uses constants 1.2 (male) / 1.02 (female = 1.2 × 0.85) with SCr in µmol/L (textbooks sometimes cite 1.23 / 1.04, ~2.5% higher — ALWAYS use the constant printed on your exam sheet!). Mixing units gives an ~88-fold error.",
       "whenCalc": "ALWAYS calculate Cockcroft-Gault for drug renal dose adjustments (DOACs, LMWH, antimicrobials, gabapentinoids, digoxin, allopurinol, colchicine, vancomycin) whenever SCr, age, sex, and weight are given. Do NOT blindly substitute lab eGFR for CrCl at decision boundaries!",
-      "formula": "CrCl (mL/min) = [(140 − Age) × Weight (kg) × N] ÷ SCr (µmol/L)   |   N = 1.2 (Male), 1.02 (Female = 1.2 × 0.85) [PEBC official sheet; textbooks ~1.23/1.04]\nWeight rule: TBW < IBW → use TBW | TBW 100–120% IBW → use IBW (or TBW per monograph) | Obese (TBW > 120% IBW) → use ABW = IBW + 0.4 × (TBW − IBW)",
+      "formula": "CrCl (mL/min) = [(140 − Age) × Weight (kg) × N] ÷ SCr (µmol/L); N = 1.2 (Male), 1.02 (Female = 1.2 × 0.85) [PEBC official sheet; textbooks ~1.23/1.04]\nWeight rule: TBW < IBW — use TBW; TBW 100–120% IBW — use IBW (or TBW per monograph); Obese (TBW > 120% IBW) — use ABW = IBW + 0.4 × (TBW − IBW)",
       "en": "Measures absolute creatinine clearance (mL/min, NOT indexed to 1.73 m² BSA). Most Health Canada product monographs were derived using Cockcroft-Gault. In extremes of weight (frail elderly <50 kg or obesity), lab eGFR can overestimate/underestimate clearance sharply. Never use Cockcroft-Gault in acute unstable AKI (rapidly shifting SCr).",
       "ar": "بيقيس تصفية الكرياتينين المطلقة (مل/دقيقة) وهو المعيار الرسمي لمعظم تعديلات جرعات الأدوية في كندا. لو المريض وزنه قليل جدًا (أقل من IBW) استخدم الوزن الفعلي؛ لو وزنه زائد أكتر من 120% من IBW استخدم الوزن المعدل (ABW). لا تعتمد على معادلة Cockcroft-Gault لو وظيفة الكلى بتتدهور فجأة (AKI غير مستقر).",
       "giveDrugs": [
@@ -33,7 +33,7 @@
         "Oral bisphosphonates if CrCl <30–35",
         "NSAIDs in CKD stage 3b–5 / AKI"
       ],
-      "examQ": "79F, 48 kg, SCr 98 µmol/L: lab eGFR looks okay (~50), BUT Cockcroft-Gault CrCl is ~32 mL/min! PEBC asks why dosing must follow CG → low body weight makes eGFR overestimate clearance for dabigatran/LMWH/enoxaparin/vancomycin.",
+      "examQ": "79F, 48 kg, SCr 98 µmol/L: lab eGFR looks okay (~50), BUT Cockcroft-Gault CrCl is ~32 mL/min! PEBC asks why dosing must follow CG — low body weight makes eGFR overestimate clearance for dabigatran/LMWH/enoxaparin/vancomycin.",
       "topic": "REN-01"
     },
     {
@@ -70,7 +70,7 @@
       "usTrap": "US normal is 0.6–1.2 mg/dL. Convert: mg/dL × 88.4 = µmol/L (e.g., 1.5 mg/dL ≈ 133 µmol/L — the exact apixaban cutoff!).",
       "whenCalc": "Check baseline SCr and repeat 1–4 weeks after starting/titrating ACEi, ARB, ARNI, MRA, finerenone, diuretics, or SGLT2i.",
       "formula": "% SCr Change = [(New SCr − Baseline SCr) ÷ Baseline SCr] × 100",
-      "en": "Up to a ≤30% SCr rise after starting ACEi/ARB/ARNI/SGLT2i is an EXPECTED hemodynamic efferent arteriole effect → continue & recheck! A >30% rise signals AKI, volume depletion, NSAID interaction ('triple whammy'), or bilateral renal artery stenosis → HOLD and investigate! Pseudo-rise (blocks tubular Cr secretion, NO real kidney injury): trimethoprim (TMP-SMX), cimetidine, dolutegravir, bictegravir, cobicistat, fenofibrate.",
+      "en": "Up to a ≤30% SCr rise after starting ACEi/ARB/ARNI/SGLT2i is an EXPECTED hemodynamic efferent arteriole effect — continue & recheck! A >30% rise signals AKI, volume depletion, NSAID interaction ('triple whammy'), or bilateral renal artery stenosis — HOLD and investigate! Pseudo-rise (blocks tubular Cr secretion, NO real kidney injury): trimethoprim (TMP-SMX), cimetidine, dolutegravir, bictegravir, cobicistat, fenofibrate.",
       "ar": "زيادة الكرياتينين لحد ≤30% بعد بدء ACEi/ARB أو SGLT2i دي زيادة طبيعية متوقعة (نكمل الدواء ونتابع). لو الزيادة >30% يبقى خطر فشل كلوي حاد (أوقف وابحث عن جفاف أو NSAID أو ضيق شريان كلوي). فخ شهير: بعض الأدوية ترفع SCr كذبًا بدون ضرر كلوي فعلي (trimethoprim، dolutegravir، bictegravir، cimetidine، fenofibrate).",
       "giveDrugs": [
         "Continue ACEi/ARB if SCr rise ≤30% and K+ <5.5",
@@ -80,7 +80,7 @@
         "Hold ACEi/ARB/NSAID if SCr rise >30%",
         "Avoid 'Triple Whammy' (ACEi/ARB + Diuretic + NSAID)"
       ],
-      "examQ": "Patient starts ramipril 5 mg; 2 weeks later SCr goes from 90 → 112 µmol/L (+24%), K+ 4.7 mmol/L. Action? CONTINUE ramipril (≤30% rise and K+ <5.5) and recheck!",
+      "examQ": "Patient starts ramipril 5 mg; 2 weeks later SCr goes from 90 — 112 µmol/L (+24%), K+ 4.7 mmol/L. Action? CONTINUE ramipril (≤30% rise and K+ <5.5) and recheck!",
       "topic": "REN-01"
     },
     {
@@ -101,7 +101,7 @@
         "Finerenone (if ACR >3, eGFR ≥25, K+ ≤5.0)"
       ],
       "holdDrugs": [
-        "Never combine ACEi + ARB (dual RAAS blockade → AKI & hyperkalemia!)"
+        "Never combine ACEi + ARB (dual RAAS blockade — AKI & hyperkalemia!)"
       ],
       "examQ": "T2D patient has BP 128/76, eGFR 78, but confirmed ACR 14 mg/mmol. First drug to start? ACEi or ARB (renoprotection independent of BP!) + SGLT2i!",
       "topic": "END-01"
@@ -115,7 +115,7 @@
       "normalSI": "2.5–7.5 mmol/L (adults)",
       "usTrap": "US BUN is mg/dL (normal 7–20; divide by 2.8 to get Canadian Urea in mmol/L! Never use US BUN:Cr >20:1 directly with SI units!).",
       "whenCalc": "Use when evaluating AKI etiology (dehydration/pre-renal vs intrinsic) or upper GI bleed.",
-      "formula": "SI Urea:SCr ratio = [Urea (mmol/L) × 1000] ÷ SCr (µmol/L)   |   >100 (SI) suggests pre-renal / dehydration or upper GI bleed",
+      "formula": "SI Urea:SCr ratio = [Urea (mmol/L) × 1000] ÷ SCr (µmol/L); >100 (SI) suggests pre-renal / dehydration or upper GI bleed",
       "en": "High urea disproportionately to SCr (SI ratio >100, equivalent to US BUN:Cr >20:1) indicates pre-renal azotemia (dehydration, HF, ACEi/diuretics), upper GI bleed (digested blood protein), or corticosteroids. Low urea occurs in liver failure, malnutrition, or overhydration.",
       "ar": "ارتفاع اليوريا بنسبة أكبر من ارتفاع الكرياتينين (نسبة >100 بالوحدات الكندية SI) يدل على سبب قبل الكلى (جفاف، هبوط قلب، مدرّات) أو نزيف معدة علوي أو كورتيزون. انخفاض اليوريا يحدث في فشل الكبد أو سوء التغذية.",
       "giveDrugs": [
@@ -136,8 +136,8 @@
       "normalSI": "3.5–5.0 mmol/L (Mod ↑: 5.5–5.9 · Severe ↑: ≥6.0 mmol/L — Diabetes Canada)",
       "usTrap": "mmol/L = mEq/L for monovalent ions (K+, Na+, Cl−, HCO3−) — NO conversion needed!",
       "whenCalc": "Check BEFORE starting RAASi/MRA/finerenone, within 1–4 wks of titration, in AKI/CKD, and check ECG immediately if K+ ≥6.0 or any cardiac symptoms!",
-      "formula": "Hyperkalemia Emergency Sequence:\n1) Peaked T waves / wide QRS / ≥6.5 → IV Calcium Gluconate FIRST (stabilizes myocardium in 1–3 min, does NOT lower K+!)\n2) Shift K+ into cells → IV Regular Insulin + Dextrose (+ nebulized salbutamol)\n3) Remove K+ from body → Loop diuretic / Sodium zirconium cyclosilicate (Lokelma®) or Patiromer (Veltassa®)",
-      "en": "Severe hyperkalemia causes peaked T waves → flattened P → widened QRS → sine wave → VF/asystole! Rule out pseudohyperkalemia (hemolyzed sample / prolonged tourniquet) if ECG normal and asymptomatic. Drug culprits: ACEi/ARB/ARNI, spironolactone/eplerenone/finerenone, TMP-SMX, NSAIDs, heparin/LMWH, tacrolimus/cyclosporine, beta-blockers, K+ supplements/salt substitutes.",
+      "formula": "Hyperkalemia Emergency Sequence:\n1) Peaked T waves / wide QRS / ≥6.5 — IV Calcium Gluconate FIRST (stabilizes myocardium in 1–3 min, does NOT lower K+!)\n2) Shift K+ into cells — IV Regular Insulin + Dextrose (+ nebulized salbutamol)\n3) Remove K+ from body — Loop diuretic / Sodium zirconium cyclosilicate (Lokelma®) or Patiromer (Veltassa®)",
+      "en": "Severe hyperkalemia causes peaked T waves — flattened P — widened QRS — sine wave — VF/asystole! Rule out pseudohyperkalemia (hemolyzed sample / prolonged tourniquet) if ECG normal and asymptomatic. Drug culprits: ACEi/ARB/ARNI, spironolactone/eplerenone/finerenone, TMP-SMX, NSAIDs, heparin/LMWH, tacrolimus/cyclosporine, beta-blockers, K+ supplements/salt substitutes.",
       "ar": "ارتفاع البوتاسيوم الشديد (≥6.0 أو تغييرات ECG) حالة طوارئ قلبية! الترتيب الذهبي: 1) كالسيوم جلوكونات IV فورًا لحماية القلب (لا ينزل البوتاسيوم لكن يمنع توقف القلب) 2) إنسولين مع جلوكوز (مع سالبوتامول) لإدخال البوتاسيوم داخل الخلايا 3) طرد البوتاسيوم من الجسم بمدرات أو Lokelma/Veltassa. تذكر استبعاد العينة المتحللة (hemolysis).",
       "giveDrugs": [
         "IV Calcium Gluconate FIRST if ECG changes / ≥6.0–6.5",
@@ -186,7 +186,7 @@
       "usTrap": "mmol/L = mEq/L. Glucose MUST be in mmol/L for the SI Katz formula (add 0.3 mmol/L per 1 mmol/L glucose >5.6 — NOT US 1.6 per 100 mg/dL!).",
       "whenCalc": "ALWAYS correct measured Na+ when blood glucose is elevated (>5.6 mmol/L, esp. in DKA/HHS) BEFORE diagnosing true hyponatremia!",
       "formula": "Corrected Na+ (Katz SI) = Measured Na+ + 0.3 × (Glucose [mmol/L] − 5.6)\nSAFE CORRECTION LIMIT (chronic >48 h): MAX ≤6–8 mmol/L per 24 h (prevents ODS / Osmotic Demyelination Syndrome!)",
-      "en": "HYPONATREMIA (<135): Assess volume status & osmolality. Drug-induced SIADH culprits: SSRIs/SNRIs (esp. older adults!), carbamazepine/oxcarbazepine, thiazide diuretics (classic in elderly women!), TCAs, antipsychotics, desmopressin (DDAVP), cyclophosphamide. Severe symptomatic (seizures/coma): 3% hypertonic saline! Never correct chronic low Na+ faster than 6–8 mmol/L/24 h → irreversible ODS. HYPERNATREMIA (>145): Free water deficit — classic cause: lithium-induced nephrogenic DI!",
+      "en": "HYPONATREMIA (<135): Assess volume status & osmolality. Drug-induced SIADH culprits: SSRIs/SNRIs (esp. older adults!), carbamazepine/oxcarbazepine, thiazide diuretics (classic in elderly women!), TCAs, antipsychotics, desmopressin (DDAVP), cyclophosphamide. Severe symptomatic (seizures/coma): 3% hypertonic saline! Never correct chronic low Na+ faster than 6–8 mmol/L/24 h — irreversible ODS. HYPERNATREMIA (>145): Free water deficit — classic cause: lithium-induced nephrogenic DI!",
       "ar": "في السكر العالي احسب الصوديوم المصحح الأول بالمعادلة الكندية: الصوديوم المقاس + 0.3 × (الجلوكوز − 5.6). نقص الصوديوم الدوائي (SIADH): SSRIs/SNRIs في كبار السن، ثيازيد (سيدات مسنات)، كاربامازيبين/أوكسكاربازيبين، ديزموبريسين. أهم قاعدة أمان: ممنوع رفع الصوديوم المزمن بأكتر من 6–8 mmol/L في 24 ساعة عشان نمنع تلف جذع المخ (ODS)!",
       "giveDrugs": [
         "3% NaCl ONLY for severe neurologic symptoms (seizure/coma)",
@@ -233,7 +233,7 @@
       "usTrap": "US Mg is mg/dL (divide by 2.43 for mmol/L). US PO4 is mg/dL (divide by 3.1 for mmol/L).",
       "whenCalc": "Check Mg2+ in refractory hypokalemia, hypocalcemia, long-term PPI use, alcoholism, diuretics, arrhythmias, or aminoglycosides/cisplatin. Check PO4 in refeeding syndrome, CKD, and DKA.",
       "formula": "Torsades de Pointes (TdP): IV MgSO4 2 g over 10–15 min IMMEDIATELY — even if serum Mg2+ is normal!",
-      "en": "HYPOMAGNESEMIA (<0.70): Chronic PPIs (>3–12 mo), loop/thiazide diuretics, aminoglycosides, cisplatin, amphotericin B, alcohol, diarrhea. Causes refractory ↓K+, refractory ↓Ca2+, and TdP! HYPERMAGNESEMIA (>1.05): Antacids/laxatives (milk of magnesia) in CKD (absent DTRs → respiratory arrest). HYPOPHOSPHATEMIA (<0.80): Refeeding syndrome (check + replace with thiamine!), severe DKA post-insulin (<0.5 mmol/L), aluminum/magnesium antacids.",
+      "en": "HYPOMAGNESEMIA (<0.70): Chronic PPIs (>3–12 mo), loop/thiazide diuretics, aminoglycosides, cisplatin, amphotericin B, alcohol, diarrhea. Causes refractory ↓K+, refractory ↓Ca2+, and TdP! HYPERMAGNESEMIA (>1.05): Antacids/laxatives (milk of magnesia) in CKD (absent DTRs — respiratory arrest). HYPOPHOSPHATEMIA (<0.80): Refeeding syndrome (check + replace with thiamine!), severe DKA post-insulin (<0.5 mmol/L), aluminum/magnesium antacids.",
       "ar": "نقص الماغنسيوم بيحصل مع الـ PPI لفترات طويلة، مدرّات البول، الكحول، وبعض أدوية الكيماوي؛ وبيمنع تصحيح البوتاسيوم والكالسيوم ويسبب Torsades. في Torsades: ندي MgSO4 وريدي فورًا حتى لو الماغنسيوم طبيعي! في القصور الكلوي (CKD) تجنب ملينات/مضادات حموضة الماغنسيوم. نقص الفوسفات علامة خطيرة في متلازمة إعادة التغذية (refeeding).",
       "giveDrugs": [
         "IV MgSO4 for Torsades de Pointes / severe ↓Mg2+",
@@ -256,9 +256,9 @@
       "normalSI": "No warfarin: 0.8–1.2 · Target: 2.0–3.0 (AF/VTE) · 2.5–3.5 (Mech mitral valve)",
       "usTrap": "Same unit globally, BUT Canadian PCC dosing (Octaplex®/Beriplex®) follows NAC Blood Canada: 25/35/50 IU/kg, max 3,000 IU single dose, CI in HIT!",
       "whenCalc": "Check INR within 3–7 days after starting ANY warfarin-interacting drug (TMP-SMX, metronidazole, fluconazole, amiodarone, rifampin, carbamazepine, macrolides, fluoroquinolones) or illness/diet change!",
-      "formula": "NO major bleeding:\n• INR 3.0–4.5 → Lower/skip 1 dose, recheck in 1–2 wks\n• INR 4.5–10 → Hold 1–2 doses (ASH/Thrombosis Canada: NO routine Vit K unless high bleed risk!)\n• INR >10 → Hold warfarin + LOW-dose ORAL Vitamin K 2.5–5 mg\nMAJOR/LIFE-THREATENING bleeding (any INR):\n• 4F-PCC (Octaplex®/Beriplex®: INR 2–<4: 25 IU/kg; 4–6: 35 IU/kg; >6: 50 IU/kg; unknown INR: 2,000 IU; max 3,000 IU) + IV Vitamin K 10 mg slowly CONCURRENTLY!",
+      "formula": "NO major bleeding:\n• INR 3.0–4.5 — Lower/skip 1 dose, recheck in 1–2 wks\n• INR 4.5–10 — Hold 1–2 doses (ASH/Thrombosis Canada: NO routine Vit K unless high bleed risk!)\n• INR >10 — Hold warfarin + LOW-dose ORAL Vitamin K 2.5–5 mg\nMAJOR/LIFE-THREATENING bleeding (any INR):\n• 4F-PCC (Octaplex®/Beriplex®: INR 2–<4: 25 IU/kg; 4–6: 35 IU/kg; >6: 50 IU/kg; unknown INR: 2,000 IU; max 3,000 IU) + IV Vitamin K 10 mg slowly CONCURRENTLY!",
       "en": "Why ALWAYS give IV Vitamin K WITH 4F-PCC? PCC acts in minutes but lasts only ~6 hours (Factor VII half-life); IV Vitamin K kicks in at ~6 hours for sustained reversal! Do NOT give IM or SC Vitamin K (erratic absorption / hematoma!). Avoid PCC if history of HIT (contains heparin!). Remember: liver disease elevates baseline INR, which poorly predicts bleeding and is NOT corrected prophylactically for low-risk procedures.",
-      "ar": "سلّم القرار الكندي للوارفارين: بدون نزيف: INR 4.5–10 → أوقف جرعة أو اتنين فقط (بدون فيتامين K روتيني إلا لو خطر نزيف عالي). INR >10 → أوقف مع فيتامين K فموي جرعة صغيرة (2.5–5 مجم). نزيف خطير: 4F-PCC (أوكتابليكس/بيريبليكس) مع فيتامين K وريدي 10 مجم مع بعض! السبب: مفعول PCC يخلص بعد 6 ساعات لما يبدأ فيتامين K يشتغل. ممنوع فيتامين K عضلي أو تحت الجلد، وPCC ممنوع مع تاريخ HIT!",
+      "ar": "سلّم القرار الكندي للوارفارين: بدون نزيف: INR 4.5–10 — أوقف جرعة أو اتنين فقط (بدون فيتامين K روتيني إلا لو خطر نزيف عالي). INR >10 — أوقف مع فيتامين K فموي جرعة صغيرة (2.5–5 مجم). نزيف خطير: 4F-PCC (أوكتابليكس/بيريبليكس) مع فيتامين K وريدي 10 مجم مع بعض! السبب: مفعول PCC يخلص بعد 6 ساعات لما يبدأ فيتامين K يشتغل. ممنوع فيتامين K عضلي أو تحت الجلد، وPCC ممنوع مع تاريخ HIT!",
       "giveDrugs": [
         "Oral Vitamin K (injectable ampoule given PO!) for INR >10 no bleed",
         "4F-PCC + IV Vitamin K 10 mg concurrently for major bleed",
@@ -281,7 +281,7 @@
       "normalSI": "Routine INR/aPTT NOT used to monitor DOACs!",
       "usTrap": "MAJOR 2025–2026 CANADA UPDATE: Ondexxya® (andexanet alfa, DIN 02538539) was Cancelled Post-Market in Canada on Aug 21, 2026 (and withdrawn from the US market Dec 22, 2025 due to fatal thrombosis!). Use 4F-PCC in Canada!",
       "whenCalc": "DOACs do NOT need routine INR/aPTT checks! Instead check CrCl (CG), CBC, and liver function at baseline and ≥annually (every 6 mo if ≥75 y or CrCl 30–60).",
-      "formula": "Major/life-threatening bleeding:\n• Dabigatran → Idarucizumab (Praxbind®) 5 g IV (2 × 2.5 g) [can also dialyze dabigatran!]\n• Apixaban / Rivaroxaban / Edoxaban → 4F-PCC (Octaplex®/Beriplex® 2,000 IU or 25–50 IU/kg, max 3,000 IU) + supportive care (NO Andexxa in Canada!)",
+      "formula": "Major/life-threatening bleeding:\n• Dabigatran — Idarucizumab (Praxbind®) 5 g IV (2 × 2.5 g) [can also dialyze dabigatran!]\n• Apixaban / Rivaroxaban / Edoxaban — 4F-PCC (Octaplex®/Beriplex® 2,000 IU or 25–50 IU/kg, max 3,000 IU) + supportive care (NO Andexxa in Canada!)",
       "en": "Normal INR does NOT rule out clinically significant apixaban/rivaroxaban/edoxaban effect! Normal aPTT makes significant dabigatran less likely, and normal thrombin time (TT) rules out dabigatran. Activated charcoal may be considered if last dose <2 h (up to 6 h for dabigatran). NEVER use DOACs in mechanical heart valves or severe mitral stenosis (warfarin ONLY!).",
       "ar": "فخ كندي مهم جدًا (2025–2026): دواء Ondexxya® (andexanet alfa، DIN 02538539) أُلغي رسمياً من السوق الكندي يوم 21 أغسطس 2026 (وكمان اتسحب من أمريكا ديسمبر 2025 بسبب جلطات مميتة)! لعكس نزيف خطير مع apixaban/rivaroxaban/edoxaban في كندا نستخدم 4F-PCC. أما dabigatran فعلاجه المحدد idarucizumab (Praxbind®) وممكن غسيل كلوي. ولا يُستخدم INR الطبيعي لاستبعاد مفعول DOAC!",
       "giveDrugs": [
@@ -304,7 +304,7 @@
       "normalSI": "aPTT: 25–35 sec (UFH target 1.5–2.5× control) · Platelets: 150–400 ×10⁹/L",
       "usTrap": "Canadian platelet units are ×10⁹/L (numerically equal to US ×10³/µL).",
       "whenCalc": "Monitor aPTT (or UFH anti-Xa) for IV UFH; monitor platelets baseline + q2–3 days days 4–14 for HIT! LMWH needs anti-Xa monitoring only in extremes (CrCl <30, pregnancy, extreme weight).",
-      "formula": "Heparin reversal: Protamine sulfate 1 mg per 100 units UFH (100% reversal; give slower!) | LMWH: ~60% partial reversal only!\nHIT Rule: Plt drop ≥50% (or <100 ×10⁹/L) days 5–10 post-heparin (earlier if prior exposure <100 d)",
+      "formula": "Heparin reversal: Protamine sulfate 1 mg per 100 units UFH (100% reversal; give slower!); LMWH: ~60% partial reversal only!\nHIT Rule: Plt drop ≥50% (or <100 ×10⁹/L) days 5–10 post-heparin (earlier if prior exposure <100 d)",
       "en": "Suspected HIT (high/intermediate 4Ts score): IMMEDIATE action = STOP ALL heparin (including catheter flushes & heparin-coated lines + LMWH!) AND start a NON-heparin anticoagulant (argatroban, danaparoid, or fondaparinux — NOT warfarin yet!). Giving warfarin in acute HIT causes venous limb gangrene/skin necrosis! Start warfarin only AFTER platelets recover to ≥150 ×10⁹/L (overlap ≥5 days).",
       "ar": "الاشتباه في HIT (انخفاض الصفائح ≥50% بعد 5–10 أيام من الهيبارين): أوقف كل أنواع الهيبارين فورًا (بما فيها حقن غسيل الكانيولا وLMWH!) وابدأ بديل غير هيبارين (argatroban أو danaparoid أو fondaparinux). ممنوع بدء الوارفارين فورًا (خطر غرغرينا!) — لا يبدأ إلا بعد رجوع الصفائح ≥150 مع تداخل ≥5 أيام. البروتامين يعكس UFH كاملًا وLMWH جزئيًا فقط (~60%).",
       "giveDrugs": [
@@ -316,7 +316,7 @@
         "Do NOT start warfarin until Plt ≥150 ×10⁹/L",
         "Do NOT give platelet transfusions in HIT unless active life-threatening bleed"
       ],
-      "examQ": "Day 7 of IV UFH: Plt dropped 260 → 105 ×10⁹/L (>50% drop!) with new DVT. Next best step? STOP all heparin + start argatroban (or fondaparinux) — NEVER switch UFH → LMWH (cross-reacts!) and NEVER start warfarin yet!",
+      "examQ": "Day 7 of IV UFH: Plt dropped 260 — 105 ×10⁹/L (>50% drop!) with new DVT. Next best step? STOP all heparin + start argatroban (or fondaparinux) — NEVER switch UFH — LMWH (cross-reacts!) and NEVER start warfarin yet!",
       "topic": "CVS-04"
     },
     {
@@ -328,7 +328,7 @@
       "normalSI": "Hgb: M 135–175, F 120–160 g/L · MCV: 80–100 fL · Ferritin: >30 µg/L (iron def)",
       "usTrap": "HUGE SI UNIT TRAP: Canada reports Hgb in g/L (120 g/L = US 12.0 g/dL — multiply US by 10!) and B12 in pmol/L!",
       "whenCalc": "ALWAYS classify anemia by MCV first (micro <80, normo 80–100, macro >100 fL) before picking iron vs B12 vs folate!",
-      "formula": "Microcytic (MCV <80): Ferritin <30 µg/L = iron deficiency (higher cutoff <100–300 in CKD/HF inflammation!) | Normal ferritin → consider thalassemia!\nMacrocytic (MCV >100): Check B12 + Folate + TSH + liver/alcohol + drugs (MTX, TMP-SMX, zidovudine, phenytoin)",
+      "formula": "Microcytic (MCV <80): Ferritin <30 µg/L = iron deficiency (higher cutoff <100–300 in CKD/HF inflammation!); Normal ferritin — consider thalassemia!\nMacrocytic (MCV >100): Check B12 + Folate + TSH + liver/alcohol + drugs (MTX, TMP-SMX, zidovudine, phenytoin)",
       "en": "IRON DEFICIENCY: Oral elemental iron every OTHER day (40–100 mg elemental Fe improves absorption & reduces GI upset via lower hepcidin!). Vitamin C slightly helps; separate from PPI/antacids/Ca/levothyroxine/fluoroquinolones/tetracyclines by ≥2 h! B12/FOLATE TRAP: In macrocytic anemia, NEVER give folic acid alone until B12 deficiency is ruled out — folate fixes the MCV/anemia while irreversible B12 neurological damage progresses! Drug-induced B12↓: long-term metformin & PPIs!",
       "ar": "في كندا الهيموجلوبين بـ g/L (مش g/dL زي أمريكا — 120 g/L = 12 g/dL). صنّف الأنيميا بـ MCV الأول! في نقص الحديد: حديد فموي يوم بعد يوم (أفضل امتصاص وأقل آثار معوية)، وافصل بينه وبين الكالسيوم والليفوثيروكسين والمضادات الحيوية ≥2 ساعة. فخ قاتل: في الأنيميا كبيرة الكريات ممنوع تعطي فوليك أسيد لوحده قبل ما تتأكد إن B12 طبيعي (الفوليك يخفي الأنيميا وتكمل إصابة الأعصاب!). الميتفورمين والـ PPI ينقصوا B12.",
       "giveDrugs": [
@@ -350,10 +350,10 @@
       "unitSI": "×10⁹/L",
       "normalSI": "Normal ANC: 1.5–8.0 ×10⁹/L · Febrile neutropenia: <0.5 ×10⁹/L",
       "usTrap": "Canada Health Canada clozapine zones use WBC + ANC thresholds (Green ≥2.0, Yellow 1.5–<2.0, Red <1.5 ×10⁹/L — stricter than US FDA REMS! Always follow Health Canada / CSAN / GenCAN on PEBC!).",
-      "whenCalc": "Mandatory before EVERY clozapine dispense (q1wk × 26 wks → q2wks × 26 wks → q4wks thereafter). Also in methimazole (sore throat/fever!), sulfasalazine, chemo!",
-      "formula": "Health Canada Clozapine ANC Zones (non-BEN):\n• GREEN: ANC ≥2.0 ×10⁹/L → Continue normally\n• YELLOW: ANC 1.5 to <2.0 (or drop ≥1.5 in 4 wks) → Continue + repeat WBC/ANC TWICE weekly until ≥2.0!\n• RED: ANC <1.5 ×10⁹/L (or <1.0 in BEN) → STOP clozapine immediately + monitor closely; <0.5 = agranulocytosis emergency!",
-      "en": "FEBRILE NEUTROPENIA (oncology emergency!): Single temp ≥38.3°C OR ≥38.0°C for ≥1 hour + ANC <0.5 ×10⁹/L (or expected to fall <0.5 in 48 h) → IMMEDIATE ER + IV empiric antipseudomonal β-lactam (piperacillin-tazobactam, cefepime, or meropenem) within 1 hour! Non-chemo culprits: clozapine, methimazole/PTU, sulfasalazine, carbamazepine, linezolid.",
-      "ar": "في كندا، نظام كلوزابين الصارم (Health Canada): أخضر (ANC ≥2.0) كمل طبيعي · أصفر (1.5 إلى أقل من 2.0) كمل مع تحليل مرتين أسبوعيًا · أحمر (أقل من 1.5) أوقف فورًا! (تذكر: أرقام كندا أشد من أمريكا!). طوارئ Febrile Neutropenia: حرارة ≥38.3°C مرة واحدة (أو ≥38.0°C لمدة ساعة) مع ANC أقل من 0.5 → طوارئ ومضاد حيوي وريدي يغطي Pseudomonas خلال ساعة!",
+      "whenCalc": "Mandatory before EVERY clozapine dispense (q1wk × 26 wks — q2wks × 26 wks — q4wks thereafter). Also in methimazole (sore throat/fever!), sulfasalazine, chemo!",
+      "formula": "Health Canada Clozapine ANC Zones (non-BEN):\n• GREEN: ANC ≥2.0 ×10⁹/L — Continue normally\n• YELLOW: ANC 1.5 to <2.0 (or drop ≥1.5 in 4 wks) — Continue + repeat WBC/ANC TWICE weekly until ≥2.0!\n• RED: ANC <1.5 ×10⁹/L (or <1.0 in BEN) — STOP clozapine immediately + monitor closely; <0.5 = agranulocytosis emergency!",
+      "en": "FEBRILE NEUTROPENIA (oncology emergency!): Single temp ≥38.3°C OR ≥38.0°C for ≥1 hour + ANC <0.5 ×10⁹/L (or expected to fall <0.5 in 48 h) — IMMEDIATE ER + IV empiric antipseudomonal β-lactam (piperacillin-tazobactam, cefepime, or meropenem) within 1 hour! Non-chemo culprits: clozapine, methimazole/PTU, sulfasalazine, carbamazepine, linezolid.",
+      "ar": "في كندا، نظام كلوزابين الصارم (Health Canada): أخضر (ANC ≥2.0) كمل طبيعي · أصفر (1.5 إلى أقل من 2.0) كمل مع تحليل مرتين أسبوعيًا · أحمر (أقل من 1.5) أوقف فورًا! (تذكر: أرقام كندا أشد من أمريكا!). طوارئ Febrile Neutropenia: حرارة ≥38.3°C مرة واحدة (أو ≥38.0°C لمدة ساعة) مع ANC أقل من 0.5 — طوارئ ومضاد حيوي وريدي يغطي Pseudomonas خلال ساعة!",
       "giveDrugs": [
         "Piperacillin-tazobactam / cefepime / meropenem immediately for febrile neutropenia",
         "Twice-weekly CBC if clozapine Yellow zone"
@@ -374,8 +374,8 @@
       "normalSI": "Normal A1C <6.0% · Prediabetes 6.0–6.4% · T2D ≥6.5% · FPG ≥7.0 mmol/L",
       "usTrap": "US glucose is mg/dL (divide by 18 for Canadian mmol/L! e.g. 70 mg/dL ≈ 3.9 mmol/L; 126 mg/dL = 7.0 mmol/L; 200 mg/dL = 11.1 mmol/L!).",
       "whenCalc": "Diagnose diabetes with 2 abnormal tests (or 1 if classic symptoms + random PG ≥11.1 mmol/L). Caution: A1C is UNRELIABLE in hemoglobinopathies, hemolytic anemia, recent transfusion, severe CKD/dialysis, or pregnancy!",
-      "formula": "Diabetes Canada Diagnosis: A1C ≥6.5% | FPG ≥7.0 mmol/L | 2hPG (75g OGTT) ≥11.1 mmol/L | Random PG ≥11.1 + symptoms\nRule of 15 (Hypoglycemia <4.0 mmol/L): 15 g fast carbs → recheck in 15 min → snack if next meal >1 h!",
-      "en": "Most adults target A1C ≤7.0% (≤6.5% selected low-hypo risk; ≤7.1–8.5% frail elderly/limited life expectancy!). Hypoglycemia (<4.0 mmol/L): oral 15 g fast-acting carb (glucose tabs, 150 mL juice, 1 tbsp honey) — NOTE: patients on ACARBOSE MUST use pure glucose (dextrose/tablets), NOT sucrose/table sugar! Unconscious/unable to swallow → glucagon (intranasal Baqsimi® or IM/SC)!",
+      "formula": "Diabetes Canada Diagnosis: A1C ≥6.5%; FPG ≥7.0 mmol/L; 2hPG (75g OGTT) ≥11.1 mmol/L; Random PG ≥11.1 + symptoms\nRule of 15 (Hypoglycemia <4.0 mmol/L): 15 g fast carbs — recheck in 15 min — snack if next meal >1 h!",
+      "en": "Most adults target A1C ≤7.0% (≤6.5% selected low-hypo risk; ≤7.1–8.5% frail elderly/limited life expectancy!). Hypoglycemia (<4.0 mmol/L): oral 15 g fast-acting carb (glucose tabs, 150 mL juice, 1 tbsp honey) — NOTE: patients on ACARBOSE MUST use pure glucose (dextrose/tablets), NOT sucrose/table sugar! Unconscious/unable to swallow — glucagon (intranasal Baqsimi® or IM/SC)!",
       "ar": "في كندا السكر بـ mmol/L (اقسم أرقام أمريكا على 18!). تشخيص السكري: A1C ≥6.5% أو صائم ≥7.0 أو بعد ساعتين ≥11.1 أو عشوائي ≥11.1 مع أعراض. الهبوط (<4.0): قاعدة 15 (15 جم سكريات سريعة ثم قياس بعد 15 دقيقة). فخ مهم: مريض acarbose لازم ياخد جلوكوز صافي (مش سكر عادي!). لو فاقد الوعي: Baqsimi® (بخاخ أنف) أو حقنة جلوكاجون.",
       "giveDrugs": [
         "Metformin + organ-protective SGLT2i / GLP-1 RA",
@@ -398,9 +398,9 @@
       "normalSI": "DKA: Glu >14 (can be lower on SGLT2i!), pH <7.3, HCO3 <15–18, AG >12, BHB ≥3.0 · HHS: Glu >33, Osm >320, minimal ketones",
       "usTrap": "Diabetes Canada Ch. 15 specifically holds insulin when K+ <3.3 mmol/L (replace K+ at 40 mmol/h FIRST!) and adds dextrose at 14.0 mmol/L! (Pediatric CPS: >3.0 mmol/L + NO insulin bolus!).",
       "whenCalc": "Check K+, pH, HCO3, blood β-hydroxybutyrate (NOT urine dipstick alone — misses BHB!), Anion Gap, and Corrected Na+ in any ill diabetic!",
-      "formula": "Serum Osmolality (SI) = 2 × Na+ + Glucose + Urea (all mmol/L)   |   Normal: 280–295 mmol/kg\nEuglycemic DKA Trap: SGLT2i + normal/mildly ↑ glucose (<14 mmol/L) + high AG acidosis + ↑ ketones → HOLD SGLT2i!",
-      "en": "Classic PEBC emergency sequence: 1) IV 0.9% NaCl FIRST (resuscitation). 2) CHECK K+: if K+ <3.3 mmol/L → HOLD INSULIN and replace K+ until ≥3.3! (Starting insulin early drives K+ into cells → fatal arrhythmia!). 3) If K+ 3.3–5.0 → start IV regular insulin + add K+ to fluids. 4) If K+ >5.0–5.5 → start insulin, hold K+ until it falls <5–5.5 & urinating. 5) Add dextrose when glucose reaches 14.0 mmol/L (keep 12–14 while closing anion gap!). SGLT2i trap: STOP 3 days before elective surgery (4 d ertugliflozin) and during acute illness!",
-      "ar": "في طوارئ DKA (حسب Diabetes Canada): 1) محلول ملح 0.9% IV الأول. 2) افحص البوتاسيوم قبل الإنسولين! لو K+ أقل من 3.3 → ممنوع بدء الإنسولين (عوض بوتاسيوم الأول 40 mmol/h عشان القلب!). 3) لما السكر يوصل 14.0 → ضيف جلوكوز وحافظ عليه بين 12–14 لحد ما تقفل الـ Anion Gap. فخ مهم جدًا: أدوية SGLT2i تسبب euglycemic DKA (حموضة وكيتونات عالية مع سكر شبه طبيعي!) — أوقفها قبل العمليات بـ 3 أيام وأثناء المرض الحاد!",
+      "formula": "Serum Osmolality (SI) = 2 × Na+ + Glucose + Urea (all mmol/L); Normal: 280–295 mmol/kg\nEuglycemic DKA Trap: SGLT2i + normal/mildly ↑ glucose (<14 mmol/L) + high AG acidosis + ↑ ketones — HOLD SGLT2i!",
+      "en": "Classic PEBC emergency sequence: 1) IV 0.9% NaCl FIRST (resuscitation). 2) CHECK K+: if K+ <3.3 mmol/L — HOLD INSULIN and replace K+ until ≥3.3! (Starting insulin early drives K+ into cells — fatal arrhythmia!). 3) If K+ 3.3–5.0 — start IV regular insulin + add K+ to fluids. 4) If K+ >5.0–5.5 — start insulin, hold K+ until it falls <5–5.5 & urinating. 5) Add dextrose when glucose reaches 14.0 mmol/L (keep 12–14 while closing anion gap!). SGLT2i trap: STOP 3 days before elective surgery (4 d ertugliflozin) and during acute illness!",
+      "ar": "في طوارئ DKA (حسب Diabetes Canada): 1) محلول ملح 0.9% IV الأول. 2) افحص البوتاسيوم قبل الإنسولين! لو K+ أقل من 3.3 — ممنوع بدء الإنسولين (عوض بوتاسيوم الأول 40 mmol/h عشان القلب!). 3) لما السكر يوصل 14.0 — ضيف جلوكوز وحافظ عليه بين 12–14 لحد ما تقفل الـ Anion Gap. فخ مهم جدًا: أدوية SGLT2i تسبب euglycemic DKA (حموضة وكيتونات عالية مع سكر شبه طبيعي!) — أوقفها قبل العمليات بـ 3 أيام وأثناء المرض الحاد!",
       "giveDrugs": [
         "IV 0.9% NaCl FIRST",
         "K+ replacement FIRST if K+ <3.3 mmol/L",
@@ -423,7 +423,7 @@
       "normalSI": "TSH: 0.4–4.0 mIU/L (check pregnancy trimester-specific!) · FT4: ~10–22 pmol/L",
       "usTrap": "BIOTIN INTERFERENCE: OTC biotin (hair/skin/nails supplements) falsely LOWERS TSH and RAISES FT4 (mimics Graves' disease!) — hold biotin 2–3 days before lab!",
       "whenCalc": "Recheck TSH 6–8 weeks after starting or changing levothyroxine dose (long t½ ~7 days!). Check baseline + q6 mo on amiodarone or lithium!",
-      "formula": "↑TSH + ↓FT4 = Primary hypothyroidism (treat!)\n↑TSH + Normal FT4 = Subclinical hypo → treat if TSH ≥10, pregnant/planning, symptomatic, or goiter/TPO+\n↓TSH + ↑FT4 = Hyperthyroidism (methimazole 1st-line; PTU ONLY in 1st trimester pregnancy or thyroid storm!)",
+      "formula": "↑TSH + ↓FT4 = Primary hypothyroidism (treat!)\n↑TSH + Normal FT4 = Subclinical hypo — treat if TSH ≥10, pregnant/planning, symptomatic, or goiter/TPO+\n↓TSH + ↑FT4 = Hyperthyroidism (methimazole 1st-line; PTU ONLY in 1st trimester pregnancy or thyroid storm!)",
       "en": "LEVOTHYROXINE: Empty stomach 30–60 min pre-breakfast; separate ≥4 hours from Ca, Fe, PPI/antacids, bile acid sequestrants, soy! (Taking consistently at bedtime works if separated from food!). Older adults/CAD: start low (12.5–25 mcg/d!). AMIODARONE can cause BOTH hypo- and hyperthyroidism (high iodine content!); LITHIUM causes hypothyroidism. Pregnancy: levothyroxine dose needs ↑~25–30% immediately upon positive test!",
       "ar": "الليفوثيروكسين يُقاس TSH بعد 6–8 أسابيع من التعديل! خده على معدة فاضية قبل الفطار بـ 30–60 دقيقة وافصله ≥4 ساعات عن الكالسيوم، الحديد، مضادات الحموضة، والـ PPI. في الحمل: زوّد الجرعة فورًا ~25–30%! فخ شهير: مكملات البيوتين للشعر/الأظافر بتعطي تحليل كاذب شبيه بفرط الغدة الدرقية! فرط الغدة: methimazole خط أول، لكن PTU يُفضل في الثلث الأول من الحمل فقط.",
       "giveDrugs": [
@@ -448,8 +448,8 @@
       "usTrap": "US LDL/Chol is mg/dL (÷38.67 = mmol/L!). US TG is mg/dL (÷88.57 = mmol/L!). US uric acid is mg/dL (×59.48 = µmol/L!).",
       "whenCalc": "Non-fasting lipid panel is acceptable in Canada unless TG >4.5 mmol/L (then repeat fasting!). Add ezetimibe / PCSK9i if LDL ≥1.8 (or non-HDL ≥2.4 / ApoB ≥0.7) on max tolerated statin in ASCVD!",
       "formula": "non-HDL-C = Total Cholesterol − HDL-C (preferred if TG >1.5–4.5 mmol/L!)",
-      "en": "TRIGLYCERIDES ≥10.0 mmol/L → acute PANCREATITIS risk → start FIBRATE (fenofibrate — avoid gemfibrozil w/ statins!) + strict diet/stop alcohol! Moderate TG (1.5–5.6) + ASCVD/DM on statin → consider icosapent ethyl (Vascepa®). URIC ACID TRAP: Serum urate may be NORMAL or LOW during an acute gout flare — never exclude gout using urate alone, and NEVER stop/start allopurinol solely during an acute flare!",
-      "ar": "في كندا الدهون بـ mmol/L (اقسم LDL أمريكا على 38.7!). لو الدهون الثلاثية TG ≥10 → خطر التهاب بنكرياس حاد (ابدأ fenofibrate فورًا وتجنب gemfibrozil مع الستاتين!). في النقرس: حمض اليوريك ممكن يكون طبيعي أثناء النوبة الحادة — لا تعتمد عليه لاستبعاد النوبة، ولا توقف أو تبدأ allopurinol وقت النوبة الحادة فقط!",
+      "en": "TRIGLYCERIDES ≥10.0 mmol/L — acute PANCREATITIS risk — start FIBRATE (fenofibrate — avoid gemfibrozil w/ statins!) + strict diet/stop alcohol! Moderate TG (1.5–5.6) + ASCVD/DM on statin — consider icosapent ethyl (Vascepa®). URIC ACID TRAP: Serum urate may be NORMAL or LOW during an acute gout flare — never exclude gout using urate alone, and NEVER stop/start allopurinol solely during an acute flare!",
+      "ar": "في كندا الدهون بـ mmol/L (اقسم LDL أمريكا على 38.7!). لو الدهون الثلاثية TG ≥10 — خطر التهاب بنكرياس حاد (ابدأ fenofibrate فورًا وتجنب gemfibrozil مع الستاتين!). في النقرس: حمض اليوريك ممكن يكون طبيعي أثناء النوبة الحادة — لا تعتمد عليه لاستبعاد النوبة، ولا توقف أو تبدأ allopurinol وقت النوبة الحادة فقط!",
       "giveDrugs": [
         "High-intensity statin ± ezetimibe ± PCSK9i if ASCVD LDL ≥1.8",
         "Fenofibrate if TG ≥10 mmol/L",
@@ -471,9 +471,9 @@
       "normalSI": "ALT/AST: <35–40 U/L · ALP: 40–130 U/L · Total Bili: <20 µmol/L · Albumin: 35–50 g/L",
       "usTrap": "US bilirubin is mg/dL (×17.1 = Canadian µmol/L; e.g., 2 mg/dL ≈ 34 µmol/L!).",
       "whenCalc": "Determine pattern FIRST: Hepatocellular (↑ALT/AST) vs Cholestatic (↑ALP + ↑GGT/Bili) vs Synthetic Failure (↓Albumin + ↑INR + ↑Bili = Child-Pugh!).",
-      "formula": "Hy's Law (HIGH mortality ~10%!): ALT or AST >3× ULN AND Total Bilirubin >2× ULN (without cholestasis/obstruction) → STOP offending drug IMMEDIATELY!",
+      "formula": "Hy's Law (HIGH mortality ~10%!): ALT or AST >3× ULN AND Total Bilirubin >2× ULN (without cholestasis/obstruction) — STOP offending drug IMMEDIATELY!",
       "en": "HEPATOCELLULAR culprits: acetaminophen, isoniazid (INH), valproate, methotrexate, statins (hold if persistent >3× ULN or symptoms!), amiodarone, ketoconazole, terbinafine. CHOLESTATIC culprits: amoxicillin-clavulanate, macrolides (erythromycin/clarithromycin), estrogen/OCPs, chlorpromazine, anabolic steroids. AST:ALT ≥2:1 suggests alcoholic liver disease! Child-Pugh C: avoid/reduce hepatically cleared drugs (e.g., high-dose acetaminophen ≤2 g/d chronic!).",
-      "ar": "فرّق بين النمطين الأول: ارتفاع ALT/AST (تلف خلايا الكبد — مثل الباراسيتامول، INH، الميثوتريكسات، الفالبروات، الستاتين) مقابل ارتفاع ALP/GGT/Bili (انسداد صفراوي — مثل أوجمنتين، ماكرولايد، حبوب منع الحمل). قانون Hy's Law الخطر: ALT/AST >3× مع Bilirubin >2× → أوقف الدواء المشتبه فورًا! نسبة AST:ALT ≥2:1 تشير لكحول.",
+      "ar": "فرّق بين النمطين الأول: ارتفاع ALT/AST (تلف خلايا الكبد — مثل الباراسيتامول، INH، الميثوتريكسات، الفالبروات، الستاتين) مقابل ارتفاع ALP/GGT/Bili (انسداد صفراوي — مثل أوجمنتين، ماكرولايد، حبوب منع الحمل). قانون Hy's Law الخطر: ALT/AST >3× مع Bilirubin >2× — أوقف الدواء المشتبه فورًا! نسبة AST:ALT ≥2:1 تشير لكحول.",
       "giveDrugs": [
         "Repeat statin LFTs only if symptoms / clinically indicated (routine periodic ALT NOT required if normal baseline!)"
       ],
@@ -493,7 +493,7 @@
       "normalSI": "4-hour treatment threshold: ≥993 µmol/L (≈1,000 µmol/L = US 150 µg/mL!)",
       "usTrap": "HUGE SI UNIT TRAP: US nomogram uses 150 µg/mL at 4 h — Canada uses µmol/L (multiply µg/mL × 6.62 ≈ 1,000 µmol/L at 4 h!).",
       "whenCalc": "Single acute ingestion: draw serum acetaminophen level at ≥4 HOURS post-ingestion (levels drawn <4 h are UNINTERPRETABLE for the nomogram!).",
-      "formula": "4 h post-ingestion: ≥1,000 µmol/L (~150 µg/mL) → Start IV N-acetylcysteine (NAC) immediately!\nMax chronic daily adult dose: ≤4 g/day healthy (≤2 g/day cirrhosis / chronic heavy alcohol / frail <50 kg!)",
+      "formula": "4 h post-ingestion: ≥1,000 µmol/L (~150 µg/mL) — Start IV N-acetylcysteine (NAC) immediately!\nMax chronic daily adult dose: ≤4 g/day healthy (≤2 g/day cirrhosis / chronic heavy alcohol / frail <50 kg!)",
       "en": "NAC is most effective when given within 8 hours of ingestion — replenishes hepatic glutathione to neutralize toxic NAPQI metabolite! Activated charcoal helps only if presentation <4 hours (ideally 1–2 h) post-ingestion. Do NOT rely on Rumack-Matthew nomogram for staggered/repeated supratherapeutic ingestions or ER formulations without serial levels/expert poison centre (Canada Toll-Free 1-844-POISON-X) guidance!",
       "ar": "فخ الوحدات الكندية: خط علاج الباراسيتامول بعد 4 ساعات هو ~1,000 µmol/L (وليس 150 µg/mL!). لا تقرأ التحليل قبل 4 ساعات من البلع! أفضل فاعلية لمضاد السم NAC (إن-أسيتيل سيستين) لو أُعطي خلال 8 ساعات. الحد الأقصى اليومي للبالغ السليم ≤4 جم (≤2 جم في تليف الكبد/الكحول المزمن!).",
       "giveDrugs": [
@@ -516,7 +516,7 @@
       "usTrap": "US uses 10–20 µg/mL (×3.964 ≈ 40–80 µmol/L!). Canadian SI Sheiner-Tozer uses 0.02 × Albumin [g/L] + 0.1 (ESRD: 0.01 × Alb + 0.1)!",
       "whenCalc": "ALWAYS correct total phenytoin when albumin <35–40 g/L OR ESRD (CrCl <10 mL/min) — or order FREE phenytoin directly! (90% albumin-bound!)",
       "formula": "Normal Renal: Corrected = Measured ÷ [(0.02 × Albumin [g/L]) + 0.1]\nESRD (CrCl <10): Corrected = Measured ÷ [(0.01 × Albumin [g/L]) + 0.1]",
-      "en": "Zero-order (non-linear / saturable) Michaelis-Menten kinetics! A TINY dose increase (e.g., 300 → 400 mg/d) can cause a MASSIVE jump into toxicity! Classic toxicity: nystagmus (>80), ataxia (>120), slurred speech/lethargy (>160). Always use small increments (30–50 mg/d)! Also check valproic acid displacement (VPA displaces phenytoin AND inhibits CYP2C9!).",
+      "en": "Zero-order (non-linear / saturable) Michaelis-Menten kinetics! A TINY dose increase (e.g., 300 — 400 mg/d) can cause a MASSIVE jump into toxicity! Classic toxicity: nystagmus (>80), ataxia (>120), slurred speech/lethargy (>160). Always use small increments (30–50 mg/d)! Also check valproic acid displacement (VPA displaces phenytoin AND inhibits CYP2C9!).",
       "ar": "الفينيتوين مرتبط 90% بالألبومين، فلو الألبومين قليل لازم تصححه بالمعادلة الكندية: المقاس ÷ [(0.02 × الألبومين) + 0.1] (وفي الفشل الكلوي النهائي ESRD نستخدم 0.01 مكان 0.02!). الفينيتوين يتبع حركية Zero-order — يعني زيادة صغيرة جدًا في الجرعة ترفعه للسمية (nystagmus ثم ataxia). المدى الكندي: 40–80 µmol/L.",
       "giveDrugs": [
         "Order FREE phenytoin level if available in hypoalbuminemia/ESRD/VPA co-therapy",
@@ -534,11 +534,11 @@
       "name": "Lithium — 12-Hour Trough & Drug Traps",
       "shortName": "Lithium",
       "unitSI": "mmol/L",
-      "normalSI": "ON Health Sep 16, 2026 Age-Specific (12-h trough): < 60 y: maint 0.6–1.0 / acute 0.8–1.2 mmol/L (ISBD 0.6–0.8) | 60–79 y: 0.4–0.8 mmol/L | ≥ 80 y: 0.4–0.7 mmol/L | Critical tox ≥ 1.5 mmol/L",
+      "normalSI": "ON Health Sep 16, 2026 Age-Specific (12-h trough): < 60 y: maint 0.6–1.0 / acute 0.8–1.2 mmol/L (ISBD 0.6–0.8); 60–79 y: 0.4–0.8 mmol/L; ≥ 80 y: 0.4–0.7 mmol/L; Critical tox ≥ 1.5 mmol/L",
       "usTrap": "mmol/L = mEq/L (no conversion!). Always draw 12 HOURS post-evening dose at steady state (5–7 days)!",
       "whenCalc": "Check baseline SCr/eGFR, TSH, Ca2+, ECG (>40 y), pregnancy test! Repeat level 5–7 days after dose change or starting interacting drugs, then q3–6 mo.",
-      "formula": "Mild toxicity (1.5–2.0): coarse tremor, GI/diarrhea, polyuria | Mod (2.0–2.5): ataxia, confusion | Severe (>2.5): seizures, coma → consider HEMODIALYSIS!",
-      "en": "100% renally excreted & handled like Na+ in proximal tubule! ANYTHING causing Na+ loss/dehydration or ↓GFR raises lithium sharply → toxicity: NSAIDs (use acetaminophen/sulindac trap? Better: acetaminophen!), thiazide diuretics (strongest!), ACEi/ARB, vomiting/diarrhea, low-salt diet, fever! Conversely, high caffeine or pregnancy lowers lithium!",
+      "formula": "Mild toxicity (1.5–2.0): coarse tremor, GI/diarrhea, polyuria; Mod (2.0–2.5): ataxia, confusion; Severe (>2.5): seizures, coma — consider HEMODIALYSIS!",
+      "en": "100% renally excreted & handled like Na+ in proximal tubule! ANYTHING causing Na+ loss/dehydration or ↓GFR raises lithium sharply — toxicity: NSAIDs (use acetaminophen/sulindac trap? Better: acetaminophen!), thiazide diuretics (strongest!), ACEi/ARB, vomiting/diarrhea, low-salt diet, fever! Conversely, high caffeine or pregnancy lowers lithium!",
       "ar": "الليثيوم يُسحب بعد 12 ساعة بالظبط من آخر جرعة! الصيانة 0.6–0.8 · الهوس الحاد 0.8–1.2 · السمية >1.5. يُفرز 100% من الكلى ويعامَل مثل الصوديوم، لذلك أي جفاف أو دواء ينقص تصفية الكلى/الصوديوم يرفع مستواه لحد السمية فورًا: NSAIDs (الأشهر!)، الثيازيد (الأقوى!)، ACEi/ARB، والقيء/الإسهال!",
       "giveDrugs": [
         "IV 0.9% NaCl hydration for mild-moderate toxicity",
@@ -561,7 +561,7 @@
       "usTrap": "US uses ng/mL (×1.281 = Canadian nmol/L! e.g., 0.8 ng/mL ≈ 1.0 nmol/L; >2.6 nmol/L ≈ >2.0 ng/mL toxic!).",
       "whenCalc": "Draw sample ≥6–8 HOURS (ideally 8–12 h) post-dose — drawing earlier gives a FALSELY HIGH pre-distribution level!",
       "formula": "Older adults / HF dose limit: ≤0.125 mg/day (often q48h if low CrCl!). Toxicity triggers: ↓K+, ↓Mg2+, ↑Ca2+, renal failure, P-gp inhibitors!",
-      "en": "Classic toxicity: GI (anorexia, N/V), vision (xanthopsia — yellow-green halos!), arrhythmias (PVC, AV block, atrial tachycardia w/ block). Drug interactions (P-gp / ↓renal): amiodarone (HALVE digoxin dose!), verapamil, diltiazem, clarithromycin, erythromycin, quinidine, dronedarone! Severe/life-threatening toxicity → Digoxin Immune Fab (DigiFab®)! Note: DigiFab® messes up future serum digoxin levels (measures bound + free!).",
+      "en": "Classic toxicity: GI (anorexia, N/V), vision (xanthopsia — yellow-green halos!), arrhythmias (PVC, AV block, atrial tachycardia w/ block). Drug interactions (P-gp / ↓renal): amiodarone (HALVE digoxin dose!), verapamil, diltiazem, clarithromycin, erythromycin, quinidine, dronedarone! Severe/life-threatening toxicity — Digoxin Immune Fab (DigiFab®)! Note: DigiFab® messes up future serum digoxin levels (measures bound + free!).",
       "ar": "اسحب تحليل الديجوكسين بعد ≥6–8 ساعات على الأقل من آخر جرعة (قبل كده النتيجة كاذبة وعالية!). المدى الكندي في هبوط القلب: 0.6–1.2 nmol/L. حد الجرعة لكبار السن ≤0.125 مجم/يوم. السمية تزيد مع نقص البوتاسيوم/الماغنسيوم، زيادة الكالسيوم، وتفاعل أدوية مثل amiodarone (اقسم الجرعة للنصف!)، verapamil، clarithromycin. علاج السمية الشديدة: DigiFab®!",
       "giveDrugs": [
         "Check K+, Mg2+, SCr alongside digoxin level",
@@ -585,8 +585,8 @@
       "usTrap": "Carbamazepine, Valproate, and Theophylline are reported in µmol/L in Canada (much bigger numbers than US µg/mL!).",
       "whenCalc": "Draw troughs 30 min BEFORE the 4th dose (steady state!). For extended-interval aminoglycosides (once-daily gentamicin/tobramycin), draw Hartford nomogram level 6–14 h post-infusion!",
       "formula": "Key Nephrotoxin Combo: Vancomycin + Piperacillin-Tazobactam (↑↑ AKI risk! Consider cefepime/meropenem if MRSA coverage needed!)\nVanco Infusion Reaction ('Red Man' — histamine, NOT IgE allergy!): slow infusion to ≥2 h + diphenhydramine!",
-      "en": "Aminoglycosides (gentamicin/tobramycin): concentration-dependent killing (high peak/MIC!) + post-antibiotic effect; toxicity = NEPHROtoxicity (reversible) + OTOtoxicity (irreversible!). Carbapenem + Valproic Acid = MASSIVE 60–90% drop in VPA levels within 24–48 h → breakthrough seizures (AVOID combo!). Smoking/caffeine induces CYP1A2 (↓ theophylline & clozapine levels — stopping smoking causes sudden toxicity!).",
-      "ar": "مهم جدًا للامتحان: الفانكومايسين (AUC/MIC 400–600؛ تفاعل الاحمرار ليس حساسية IgE → بطّئ الحقن ≥2 ساعة مع antihistamine). اتحاد فانكومايسين مع بيبيراسيللين-تازوباكتام يضاعف خطر الفشل الكلوي! الكاربابينيم (meropenem/ertapenem) يخسف مستوى valproic acid بـ 60–90% → نوبات صرع (تجنبهم مع بعض!). الإقلاع عن التدخين يرفع مستوى theophylline وclozapine فجأة!",
+      "en": "Aminoglycosides (gentamicin/tobramycin): concentration-dependent killing (high peak/MIC!) + post-antibiotic effect; toxicity = NEPHROtoxicity (reversible) + OTOtoxicity (irreversible!). Carbapenem + Valproic Acid = MASSIVE 60–90% drop in VPA levels within 24–48 h — breakthrough seizures (AVOID combo!). Smoking/caffeine induces CYP1A2 (↓ theophylline & clozapine levels — stopping smoking causes sudden toxicity!).",
+      "ar": "مهم جدًا للامتحان: الفانكومايسين (AUC/MIC 400–600؛ تفاعل الاحمرار ليس حساسية IgE — بطّئ الحقن ≥2 ساعة مع antihistamine). اتحاد فانكومايسين مع بيبيراسيللين-تازوباكتام يضاعف خطر الفشل الكلوي! الكاربابينيم (meropenem/ertapenem) يخسف مستوى valproic acid بـ 60–90% — نوبات صرع (تجنبهم مع بعض!). الإقلاع عن التدخين يرفع مستوى theophylline وclozapine فجأة!",
       "giveDrugs": [
         "Slow vancomycin infusion + antihistamine for infusion reaction",
         "Check peak/trough (or Hartford 6–14 h) for aminoglycosides"
@@ -595,7 +595,7 @@
         "AVOID carbapenem + valproic acid",
         "Watch nephrotoxicity on Vanco + Pip-Tazo or Aminoglycosides + NSAID/loop"
       ],
-      "examQ": "Seizure patient stable on valproic acid gets meropenem for sepsis; 48 h later breakthrough seizure! Why? Carbapenems inhibit acylpeptide hydrolase → plummet VPA levels 60–90%!",
+      "examQ": "Seizure patient stable on valproic acid gets meropenem for sepsis; 48 h later breakthrough seizure! Why? Carbapenems inhibit acylpeptide hydrolase — plummet VPA levels 60–90%!",
       "topic": "NC-10"
     },
     {
@@ -617,7 +617,7 @@
       "holdDrugs": [
         "Hold metformin in lactic acidosis / shock / sepsis / hypoxic states"
       ],
-      "examQ": "Man drinks windshield washer fluid: pH 7.18, Na 140, Cl 100, HCO3 12 → AG = 28 (HIGH!) + high osmolar gap. Antidote? Fomepizole (blocks alcohol dehydrogenase → prevents toxic metabolites!).",
+      "examQ": "Man drinks windshield washer fluid: pH 7.18, Na 140, Cl 100, HCO3 12 — AG = 28 (HIGH!) + high osmolar gap. Antidote? Fomepizole (blocks alcohol dehydrogenase — prevents toxic metabolites!).",
       "topic": "NC-05"
     },
     {
@@ -629,9 +629,9 @@
       "normalSI": "CK: <200 U/L (>10× ULN = rhabdo!) · QTc: <470 M / <480 F (>500 ms = critical TdP!)",
       "usTrap": "ARNI (sacubitril/valsartan = Entresto®) FALSELY ELEVATES BNP (neprilysin degrades BNP!) — ALWAYS monitor NT-proBNP instead!",
       "whenCalc": "Check baseline CK ONLY if high risk (CKD, hypothyroidism, prior myopathy, heavy exercise). Check QTc before combining ≥2 QT-prolonging drugs or if syncope/↓K+/↓Mg2+!",
-      "formula": "Statin Myopathy Ladder: Mild myalgia (normal CK) → check TSH/Vit D, hold 2 wks, rechallenge lower/alternate | CK >10× ULN + dark tea urine/AKI → RHABDOMYOLYSIS (STOP statin + aggressive IV fluids!)",
+      "formula": "Statin Myopathy Ladder: Mild myalgia (normal CK) — check TSH/Vit D, hold 2 wks, rechallenge lower/alternate; CK >10× ULN + dark tea urine/AKI — RHABDOMYOLYSIS (STOP statin + aggressive IV fluids!)",
       "en": "CRITICAL QT-PROLONGING DRUGS: Macrolides (clarithromycin/azithromycin), fluoroquinolones (moxifloxacin > levo/cipro), ondansetron, domperidone (Canada >30 mg/d caution!), citalopram (≤20 mg ≥65 y) / escitalopram (≤10 mg ≥65 y), haloperidol/quetiapine/ziprasidone, methadone, amiodarone/sotalol, fluconazole, lithium. ALWAYS check K+ and Mg2+ alongside QTc!",
-      "ar": "فخ شهير في هبوط القلب: دواء Entresto® (ARNI) بيرفع الـ BNP كذبًا — لازم تتابع بـ NT-proBNP! في الستاتين: آلام عضلات خفيفة وCK طبيعي → افحص TSH/Vit D وجرب ستاتين بديل أو جرعة أقل؛ لكن CK >10× مع بول غامق = رهابدميوليسيس (أوقف الستاتين مع سوائل وريدية فورًا!). راقب QTc (>500 مللي ثانية خطر Torsades!) مع citalopram (حد 20 مجم ≥65 سنة)، domperidone، macrolides، fluoroquinolones، methadone، ondansetron.",
+      "ar": "فخ شهير في هبوط القلب: دواء Entresto® (ARNI) بيرفع الـ BNP كذبًا — لازم تتابع بـ NT-proBNP! في الستاتين: آلام عضلات خفيفة وCK طبيعي — افحص TSH/Vit D وجرب ستاتين بديل أو جرعة أقل؛ لكن CK >10× مع بول غامق = رهابدميوليسيس (أوقف الستاتين مع سوائل وريدية فورًا!). راقب QTc (>500 مللي ثانية خطر Torsades!) مع citalopram (حد 20 مجم ≥65 سنة)، domperidone، macrolides، fluoroquinolones، methadone، ondansetron.",
       "giveDrugs": [
         "Monitor NT-proBNP (NOT BNP) on Entresto®",
         "Correct K+ & Mg2+ to lower TdP risk"
@@ -703,7 +703,7 @@
       "Allopurinol",
       "CrCl / eGFR",
       "Start LOW (50–100 mg/d; 50 mg if CKD) & titrate slowly to urate <360 µmol/L",
-      "Screen HLA-B*58:01 (high-risk Asian/Black) → SJS/DRESS!"
+      "Screen HLA-B*58:01 (high-risk Asian/Black) — SJS/DRESS!"
     ],
     [
       "Colchicine",
@@ -721,13 +721,13 @@
       "Gabapentin / Pregabalin",
       "CrCl",
       "Adjust dose & interval below CrCl 60 mL/min (100% renal!)",
-      "Accumulation → sedation, falls, myoclonus, respiratory depression"
+      "Accumulation — sedation, falls, myoclonus, respiratory depression"
     ],
     [
       "NSAIDs (ibuprofen/naproxen)",
       "eGFR",
       "<30–45 mL/min or AKI/HF/cirrhosis: AVOID",
-      "Triple Whammy (ACEi/ARB + Diuretic + NSAID) → acute AKI!"
+      "Triple Whammy (ACEi/ARB + Diuretic + NSAID) — acute AKI!"
     ],
     [
       "Morphine / Codeine / Meperidine",
@@ -763,7 +763,7 @@
       "Atenolol / Sotalol",
       "CrCl",
       "Adjust <35–60 mL/min (sotalol contraindicated <40 in AF!)",
-      "Unadjusted sotalol → Torsades de Pointes!"
+      "Unadjusted sotalol — Torsades de Pointes!"
     ]
   ],
   "inrLadder": [
@@ -777,7 +777,7 @@
     ],
     [
       "INR 4.5–10.0 (No bleed)",
-      "Hold 1–2 doses of warfarin & recheck INR in 1–3 days. Routine Vitamin K NOT recommended (unless very high bleeding risk → PO 1–2.5 mg)."
+      "Hold 1–2 doses of warfarin & recheck INR in 1–3 days. Routine Vitamin K NOT recommended (unless very high bleeding risk — PO 1–2.5 mg)."
     ],
     [
       "INR >10.0 (No bleed)",
@@ -797,84 +797,84 @@
       "Glucose",
       "mmol/L",
       "mg/dL",
-      "× 18 (mg/dL → mmol/L: ÷ 18)",
+      "× 18 (mg/dL — mmol/L: ÷ 18)",
       "7.0 mmol/L = 126 mg/dL · 11.1 = 200"
     ],
     [
       "Serum Creatinine (SCr)",
       "µmol/L",
       "mg/dL",
-      "÷ 88.4 (mg/dL → µmol/L: × 88.4)",
+      "÷ 88.4 (mg/dL — µmol/L: × 88.4)",
       "133 µmol/L = 1.5 mg/dL (apixaban!)"
     ],
     [
       "Total Calcium (Ca²⁺)",
       "mmol/L",
       "mg/dL",
-      "× 4 (mg/dL → mmol/L: ÷ 4)",
+      "× 4 (mg/dL — mmol/L: ÷ 4)",
       "2.50 mmol/L = 10.0 mg/dL"
     ],
     [
       "LDL / HDL / Total Chol",
       "mmol/L",
       "mg/dL",
-      "× 38.67 (mg/dL → mmol/L: ÷ 38.67)",
+      "× 38.67 (mg/dL — mmol/L: ÷ 38.67)",
       "1.8 mmol/L = 70 mg/dL"
     ],
     [
       "Triglycerides (TG)",
       "mmol/L",
       "mg/dL",
-      "× 88.57 (mg/dL → mmol/L: ÷ 88.57)",
+      "× 88.57 (mg/dL — mmol/L: ÷ 88.57)",
       "10.0 mmol/L = 886 mg/dL"
     ],
     [
       "Hemoglobin (Hgb)",
       "g/L",
       "g/dL",
-      "÷ 10 (g/dL → g/L: × 10)",
+      "÷ 10 (g/dL — g/L: × 10)",
       "120 g/L = 12.0 g/dL"
     ],
     [
       "Total Bilirubin",
       "µmol/L",
       "mg/dL",
-      "÷ 17.1 (mg/dL → µmol/L: × 17.1)",
+      "÷ 17.1 (mg/dL — µmol/L: × 17.1)",
       "34 µmol/L = 2.0 mg/dL"
     ],
     [
       "Uric Acid (Urate)",
       "µmol/L",
       "mg/dL",
-      "÷ 59.48 (mg/dL → µmol/L: × 59.48)",
+      "÷ 59.48 (mg/dL — µmol/L: × 59.48)",
       "360 µmol/L = 6.0 mg/dL"
     ],
     [
       "Urea (BUN)",
       "mmol/L",
       "mg/dL",
-      "× 2.8 (mg/dL → mmol/L: ÷ 2.8)",
+      "× 2.8 (mg/dL — mmol/L: ÷ 2.8)",
       "7.1 mmol/L = 20 mg/dL"
     ],
     [
       "Acetaminophen (APAP)",
       "µmol/L",
       "µg/mL",
-      "÷ 6.62 (µg/mL → µmol/L: × 6.62)",
+      "÷ 6.62 (µg/mL — µmol/L: × 6.62)",
       "993 µmol/L ≈ 150 µg/mL (4 h!)"
     ],
     [
       "Phenytoin",
       "µmol/L",
       "µg/mL",
-      "÷ 3.964 (µg/mL → µmol/L: × 3.964)",
+      "÷ 3.964 (µg/mL — µmol/L: × 3.964)",
       "40–80 µmol/L = 10–20 µg/mL"
     ],
     [
       "Digoxin",
       "nmol/L",
       "ng/mL",
-      "÷ 1.281 (ng/mL → nmol/L: × 1.281)",
+      "÷ 1.281 (ng/mL — nmol/L: × 1.281)",
       "0.6–1.2 nmol/L = 0.5–0.9 ng/mL"
     ],
     [
