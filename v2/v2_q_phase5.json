@@ -745,20 +745,21 @@
         "E": "Pantoprazole"
       },
       "ans": "B",
-      "why_ar": "⚑ ACEi cough جاف، ممكن يظهر بعد أسابيع/شهور. الحل: ARB.",
+      "why_ar": "الكحة الجافة المستمرة مع راميبريل هي كحة مثبطات ACE الكلاسيكية بسبب تراكم البراديكينين، وممكن تظهر بعد أسابيع أو شهور أو حتى سنين من بدء الدواء.\nالحل الصحيح هو التحويل مباشرة إلى ARB بدون فترة توقف، وده يحافظ على حماية القلب والكلى ويوقف الكحة.",
       "wrong": {
-        "A": "البزموت بيسود البراز واللسان، مش بيعمل كحة.",
-        "C": "الأموكسيسيلين ممكن يعمل طفح/إسهال، مش كحة جافة مستمرة.",
-        "D": "الكورس خلص، فمش هو سبب الكحة الحالية.",
-        "E": "PPI مش بيعمل كحة (GERD ممكن بس أقل)."
+        "A": "Bismuth darkens stool and tongue but does NOT cause a persistent dry cough.\nالبزموت بيسود البراز واللسان، مش بيعمل كحة جافة مستمرة.",
+        "C": "Amoxicillin may cause rash or diarrhea rather than a persistent dry cough.\nالأموكسيسيلين ممكن يعمل طفح أو إسهال، مش كحة جافة مستمرة.",
+        "D": "The clarithromycin course is already completed, so it does NOT explain the current cough.\nكورس الكلاريثرومايسين خلص بالفعل، فمش هو سبب الكحة الحالية.",
+        "E": "PPIs do not cause dry cough (reflux itself can, but ACEi cough is far more classic here).\nالـ PPI مش بيعمل كحة (الارتجاع نفسه ممكن، بس راميبريل هو السبب الأوضح)."
       },
-      "trap_ar": "يلوم الـ antibiotic الجديد.",
+      "trap_ar": "الفخ إنك تلوم الـ PPI أو كورس جرثومة المعدة اللي خلص، وتنسى تبص على راميبريل (ACEi) في ملف المريض.",
       "source": "Hypertension Canada",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "A persistent dry, tickling cough in a patient taking ramipril is classic ACE-inhibitor-induced cough (bradykinin accumulation), which can begin weeks, months, or even years after starting therapy. Switching to an ARB resolves the cough without losing renoprotective/BP benefit.",
-      "rule_en": "ACEi dry cough can start ANY time (even months/years later) → switch directly to an ARB with NO washout period.",
-      "trap_en": "Do NOT blame the PPI or recently completed H. pylori therapy before checking an ACE inhibitor on the profile."
+      "rule_en": "ACEi dry cough can start ANY time (even months or years later) — switch directly to an ARB with NO washout period.",
+      "trap_en": "Do NOT blame the PPI or recently completed H. pylori therapy before checking an ACE inhibitor on the profile.",
+      "rule_ar": "كحة مثبطات ACE الجافة:\nممكن تبدأ في أي وقت حتى بعد شهور أو سنين.\nحوّل المريض مباشرة إلى ARB بدون فترة انتظار (ولا تبدّل لـ ACEi تاني)."
     },
     {
       "id": "RQ-RES-021",
@@ -6407,7 +6408,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – MA-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "ACE-inhibitor cough is bradykinin-mediated, non-dose-dependent, affects the entire ACEi class, and can begin days, months, or even years after initiation. Stopping lisinopril and switching to an ARB resolves the cough in ~1–4 weeks (occasionally up to 3 months).",
-      "rule_en": "ACE-inhibitor dry cough pearls: (1) onset can be delayed months to years; (2) NOT dose-related (halving dose fails!); (3) CLASS effect (switching to another ACEi like ramipril or perindopril fails!); (4) rule out HF/pulmonary causes first; (5) switch to an ARB → cough resolves in 1–4 weeks (up to 3 mo).",
+      "rule_en": "ACE-Inhibitor Dry Cough Pearls:\n1) Onset can be delayed months to years.\n2) NOT dose-related (halving the dose fails).\n3) Class effect (switching to another ACEi like ramipril or perindopril fails).\n4) Rule out HF/pulmonary causes first.\n5) Switch to an ARB; cough typically resolves in 1–4 wk (up to 3 mo).",
       "rule_ar": "قواعد كحة مثبطات ACE: قد تظهر بعد شهور أو سنين؛ غير مرتبطة بالجرعة (تقليل الجرعة لا يفيد)؛ تشمل الفصيلة كلها (التحويل لـ ramipril أو perindopril لا يفيد)؛ استبعد فشل القلب وأمراض الرئة أولاً؛ التحويل إلى ARB ينهي الكحة خلال 1 إلى 4 أسابيع.",
       "trap_en": "Ruling out ACEi cough just because the patient tolerated lisinopril for 2 years, or switching to another '-pril' instead of an ARB.",
       "gold": true
@@ -6755,7 +6756,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – MA-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Non-asthmatic eosinophilic bronchitis (NAEB) — one of the classic causes of chronic cough (>8 weeks) with normal CXR and normal spirometry/no airway hyperresponsiveness — responds well to inhaled corticosteroids (ICS).",
-      "rule_en": "Top causes of chronic cough (>8 weeks, non-smoker, normal CXR, no ACEi): (1) Upper airway cough syndrome (UACS) → 1st-gen antihistamine/decongestant or INCS; (2) Asthma / cough-variant asthma → ICS; (3) NAEB → ICS; (4) GERD → PPI only if typical reflux symptoms (heartburn/regurgitation) exist!",
+      "rule_en": "Top Causes of Chronic Cough (> 8 wk, non-smoker, normal CXR, no ACEi):\n1) Upper airway cough syndrome (UACS): 1st-gen antihistamine/decongestant or INCS.\n2) Asthma / cough-variant asthma: ICS.\n3) Non-asthmatic eosinophilic bronchitis (NAEB): ICS.\n4) GERD: PPI only if typical reflux symptoms (heartburn/regurgitation) exist.",
       "rule_ar": "أشهر أسباب الكحة المزمنة (أكثر من 8 أسابيع، غير مدخن، أشعة سليمة): متلازمة المجرى التنفسي العلوي (مضاد هيستامين/بخاخ أنف)، الربو أو NAEB (كورتيزون مستنشق ICS)، وارتجاع المريء (PPI فقط لو في أعراض ارتجاع واضحة!).",
       "trap_en": "Giving empiric PPI for GERD cough WITHOUT heartburn, or forgetting that NAEB requires ICS just like asthma even when spirometry is normal!",
       "gold": true
@@ -6871,7 +6872,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – MA-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Increased dyspnea plus increased sputum volume/purulence in a COPD patient defines a likely acute exacerbation of COPD (AECOPD) requiring prompt medical referral (inhaled bronchodilators, oral steroids ± antibiotics per Anthonisen criteria). Suppressing a productive cough risks mucus plugging and respiratory failure.",
-      "rule_en": "COPD Anthonisen criteria (increased dyspnea, sputum volume, sputum purulence) = AECOPD red flag → REFER immediately! NEVER suppress a productive cough with dextromethorphan or codeine in COPD/asthma (mucus retention & hypoventilation!).",
+      "rule_en": "COPD Anthonisen criteria (increased dyspnea, sputum volume, sputum purulence) signal an AECOPD red flag — REFER immediately.\nNEVER suppress a productive cough with dextromethorphan or codeine in COPD or asthma because of mucus retention and hypoventilation.",
       "rule_ar": "علامات نوبة تفاقم COPD (زيادة ضيق النفس وكمية وقيح البلغم) تستلزم التحويل الفوري! وممنوع تثبيط الكحة المنتجة بـ dextromethorphan أو codeine في COPD أو الربو.",
       "trap_en": "Treating increased sputum + dyspnea as a routine cold cough instead of recognizing an acute COPD exacerbation.",
       "gold": true
