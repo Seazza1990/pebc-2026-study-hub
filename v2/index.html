@@ -502,6 +502,20 @@
   .bp-top { display:flex; justify-content:space-between; font-size:12px; font-weight:700; }
   .bp-track { height:6px; border-radius:99px; background:var(--line); overflow:hidden; }
   .bp-fill { height:100%; background:#ef4444; border-radius:99px; }
+  .bp-bar-row.clickable { width:100%; text-align:right; color:var(--text); cursor:pointer; font-family:inherit; }
+  .bp-bar-row.clickable.active { border-color:var(--accent); background:var(--accent-soft); }
+  .mist-card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:12px 13px; margin-bottom:10px; box-shadow:var(--shadow); }
+  .mist-card.retry-ok { border-color:rgba(34,197,94,0.52); }
+  .mist-opt { display:flex; align-items:flex-start; justify-content:space-between; gap:8px; width:100%; direction:ltr; text-align:left; padding:9px 11px; border-radius:10px; border:1px solid var(--line); background:var(--card2); color:var(--text); font-family:inherit; font-size:12.8px; line-height:1.45; }
+  .mist-opt.interactive { cursor:pointer; transition:border-color .15s, background .15s; }
+  .mist-opt.interactive:hover, .mist-opt.interactive:active { border-color:var(--accent); background:var(--accent-soft); }
+  .mist-opt.correct { background:var(--green-soft); border-color:var(--green); color:var(--text); }
+  .mist-opt.wrong { background:var(--red-soft); border-color:var(--red); color:var(--text); }
+  .mist-tag { flex-shrink:0; font-size:10.5px; font-weight:800; padding:2px 7px; border-radius:999px; direction:rtl; }
+  .mist-tag.ok { background:var(--green-soft); color:var(--ok-text); border:1px solid var(--green); }
+  .mist-tag.bad { background:var(--red-soft); color:var(--bad-text); border:1px solid var(--red); }
+  .mist-wrong-row { padding:6px 8px; border-radius:8px; background:var(--card2); border:1px solid var(--line); margin-bottom:5px; }
+  .mist-wrong-row.picked { background:var(--red-soft); border-color:rgba(244,63,94,0.45); }
 
 </style>
 </head>
@@ -1835,7 +1849,7 @@
       <button id="goStudyLab" type="button" class="tool-tile" style="width:100%;margin-bottom:10px;cursor:pointer;font-family:inherit;text-align:right;border:1.5px solid rgba(245,158,11,0.60);background:linear-gradient(135deg,var(--gold-soft),rgba(20,184,166,0.12))">
         <span class="ico">🚀</span>
         <span class="ttl" style="color:var(--gold)">مركز التثبيت السريع — اقرأ خفيف وحلّ فوراً!</span>
-        <span class="dsc">تحدي الاستثناءات (60) • سبرينت 3 سطور ← سؤال (5) • الأرقام القاتلة (50) • تلميح الفخ • الربط الذهني (28)</span>
+        <span class="dsc">تحدي الاستثناءات (60) • سبرينت 3 سطور ثم سؤال (5) • الأرقام القاتلة (50) • تلميح الفخ • الربط الذهني (28)</span>
       </button>
       <div class="tools-grid">
         <button class="tool-tile" id="goNC11" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(56,189,248,0.45)"><span class="ico">🧴</span><span class="ttl">أشكال الأدوية (NC-11)</span><span class="dsc">الأقراص، ER/SR/EC، الحقن، والتحويلات</span></button>
