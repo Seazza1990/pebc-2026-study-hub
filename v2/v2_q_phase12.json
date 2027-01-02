@@ -8235,17 +8235,22 @@
         "E": "0.5 mL over at least 15 seconds"
       },
       "ans": "C",
-      "why_ar": "الحجم = 2 mg ÷ 4 mg/mL = 0.5 mL. أقصى معدل 2 mg/min، يبقى 2 mg تتحقن على دقيقة على الأقل (يعني حوالي 0.125 mL كل 15 ثانية).",
+      "why_ar": "(1) الحجم المسحوب = 2 مجم ÷ 4 مجم/مل = 0.5 مل. (2) أقل مدة للحقن = 2 مجم ÷ أقصى معدل (2 مجم/دقيقة) = دقيقة واحدة على الأقل!",
       "wrong": {
-        "A": "2 mL ده لو التركيز 1 mg/mL، والتركيز هنا 4 mg/mL.",
-        "B": "0.25 mL = 1 mg بس، نص الجرعة المطلوبة 2 mg.",
-        "D": "1 mL = 4 mg ضعف الجرعة، وكمان 30 ثانية أسرع من الحد الأقصى.",
-        "E": "الحجم صح بس 15 ثانية أسرع من الحد (يبقى 8 mg/min)، خطر هبوط تنفس."
+        "A": "2 mL supplies 8 mg (4× overdose!).\n2 مل فيها 8 مجم (4 أضعاف!).",
+        "B": "0.25 mL supplies only 1 mg (half dose).\n0.25 مل نصف الجرعة.",
+        "D": "1 mL gives 4 mg (double dose) AND 30 s is twice too fast.\nضعف الجرعة وسرعة مضاعفة.",
+        "E": "15 seconds pushes 8 mg/min (4× above max safe rate!).\n15 ثانية سريعة جداً وخطيرة."
       },
-      "trap_ar": "تحسب الحجم صح وتنسى سرعة الحقن (max rate) اللي هي safety item.",
+      "trap_ar": "لورازيبام بالوريد لازم يتحقن ببطء (أقل من أو يساوي 2 مجم/دقيقة) لمنع هبوط التنفس والضغط.",
       "source": "IV push rate · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Volume to draw up = 2 mg ÷ 4 mg/mL = 0.5 mL. (2) Minimum push duration = 2 mg ÷ max rate (2 mg/min) = at least 1 minute!",
+      "rule_en": "IV push calc: Vol = dose ÷ conc; Min time = dose ÷ max rate (mg/min).",
+      "rule_ar": "حساب الحقن الوريدي البطيء: الحجم = الجرعة ÷ التركيز؛ أقل زمن = الجرعة ÷ أقصى معدل.",
+      "trap_en": "Remember lorazepam IV requires gentle dilution/slow push (<=2 mg/min) to prevent respiratory depression, hypotension, and phlebitis!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-157",
@@ -8259,17 +8264,22 @@
         "E": "0.2 mL/h"
       },
       "ans": "A",
-      "why_ar": "10 units = 10,000 milliunits في 1,000 mL → 10 mU/mL. 2 mU/min ÷ 10 = 0.2 mL/min × 60 = 12 mL/h.",
+      "why_ar": "(1) وحّد الوحدات: 10 وحدات = 10,000 ملي وحدة في 1,000 مل = 10 ملي وحدة/مل! (2) السرعة = 2 ÷ 10 = 0.2 مل/دقيقة × 60 = 12 مل/ساعة!",
       "wrong": {
-        "B": "2 mL/h لو اعتبرت التركيز 1 mU/mL وما ضربتش في 60 صح.",
-        "C": "6 mL/h لو التركيز 20 mU/mL، والتركيز هنا 10 mU/mL.",
-        "D": "120 mL/h لو نسيت إن الوحدة milliunits مش units (خطأ في 1000).",
-        "E": "0.2 ده mL/min قبل التحويل للساعة."
+        "B": "2 mL/h delivers only 0.33 mU/min.\nقليلة جداً.",
+        "C": "6 mL/h delivers only 1 mU/min (half dose).\nنصف الجرعة.",
+        "D": "120 mL/h delivers 20 mU/min (10× overdose!).\n10 أضعاف الجرعة!",
+        "E": "0.2 is mL/min, forgetting × 60 min/h!\n0.2 ده مل/دقيقة."
       },
-      "trap_ar": "units ↔ milliunits (×1000). خطأ بتلاتة أصفار في الـ oxytocin خطير جداً.",
+      "trap_ar": "الخيار E (0.2) ده مل/دقيقة؛ متنساش تضرب في 60!",
       "source": "Oxytocin infusion · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Convert units: 10 units = 10,000 milliunits (mU) in 1,000 mL = 10 mU/mL! (2) Flow rate = (2 mU/min ÷ 10 mU/mL) = 0.2 mL/min × 60 min/h = 12 mL/h!",
+      "rule_en": "Oxytocin (10 U / 1,000 mL = 10 mU/mL): mL/h = mU/min × 6. (2 × 6 = 12 mL/h!)",
+      "rule_ar": "أوكسيتوسين (10 وحدات في لتر = 10 mU/mL): مل/ساعة = mU/min × 6!",
+      "trap_en": "Option E (0.2) is mL/min—don't forget × 60! Option D (120) is off by 10×.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-158",
@@ -8283,17 +8293,22 @@
         "E": "8 mL/h"
       },
       "ans": "D",
-      "why_ar": "التركيز = 40 mEq/1000 mL = 0.04 mEq/mL. 5 ÷ 0.04 = 125 mL/h (الكيس يخلص في 8 ساعات).",
+      "why_ar": "(1) تركيز البوتاسيوم = 40 ÷ 1,000 = 0.04 mEq/mL. (2) السرعة = 5 ÷ 0.04 = 125 مل/ساعة (الكيس بيخلص في 8 ساعات)!",
       "wrong": {
-        "A": "40 mL/h خلطت بين الـ mEq في الكيس والـ mL/h.",
-        "B": "25 mL/h لو قسمت 1000 على 40، ده mL لكل mEq مش المعدل.",
-        "C": "200 mL/h لو المعدل 8 mEq/h، والأوردر 5 mEq/h.",
-        "E": "8 ده عدد الساعات اللي الكيس يخلص فيها، مش mL/h."
+        "A": "40 mL/h gives only 1.6 mEq/h.\nقليلة جداً.",
+        "B": "25 mL/h gives only 1 mEq/h.\nقليلة جداً.",
+        "C": "200 mL/h gives 8 mEq/h.\nأعلى من 5 mEq/h.",
+        "E": "8 is the number of hours to finish the bag (40 ÷ 5), NOT mL/h!\n8 ده عدد الساعات مش السرعة!"
       },
-      "trap_ar": "تخلط عدد الساعات بالمعدل. ولاحظ: IV potassium عادة لا يتعدى 10 mEq/h في الوريد الطرفي.",
+      "trap_ar": "تسهيل ذهني: 40 ÷ 5 = 8 ساعات؛ 1,000 مل ÷ 8 ساعات = 125 مل/ساعة!",
       "source": "Electrolyte infusion · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) KCl concentration = 40 mEq ÷ 1,000 mL = 0.04 mEq/mL. (2) Flow rate = 5 mEq/h ÷ 0.04 mEq/mL = 125 mL/h (finishes the 1 L bag in 8 h)!",
+      "rule_en": "Flow rate (mL/h) = bag_mL × (ordered_mEq/h ÷ bag_mEq). (1,000 × 5 ÷ 40 = 125 mL/h.)",
+      "rule_ar": "سرعة الكيس = حجم الكيس × (الجرعة المطلوبة بالساعة ÷ إجمالي الكيس).",
+      "trap_en": "Intuitive check: 40 mEq at 5 mEq/h takes 8 hours; 1,000 mL ÷ 8 h = 125 mL/h!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-159",
@@ -8307,17 +8322,22 @@
         "E": "36 mL/h"
       },
       "ans": "D",
-      "why_ar": "الجرعة = 18 × 75 = 1,350 U/h. التركيز = 25,000/500 = 50 U/mL. المعدل = 1,350 ÷ 50 = 27 mL/h.",
+      "why_ar": "(1) الجرعة بالساعة = 18 × 75 = 1,350 وحدة/ساعة. (2) تركيز الكيس = 25,000 ÷ 500 = 50 وحدة/مل. (3) سرعة المضخة = 1,350 ÷ 50 = 27 مل/ساعة!",
       "wrong": {
-        "A": "13.5 mL/h لو التركيز 100 U/mL، يعني ضعف التركيز الحقيقي.",
-        "B": "18 هو الـ units/kg/h من الأوردر نفسه مش المعدل بالـ mL.",
-        "C": "1,350 ده units/h مش mL/h، لسه محتاج تقسم على 50 U/mL.",
-        "E": "36 mL/h لو حسبت التركيز 37.5 U/mL أو الوزن 100 kg."
+        "A": "13.5 mL/h assumes 100 U/mL (250 mL bag) instead of 50 U/mL (500 mL bag)!\nافترض كيس 250 مل مش 500 مل.",
+        "B": "18 is the units/kg/h rate, not mL/h.\n18 ده الجرعة لكل كجم.",
+        "C": "1,350 is units/h, forgetting to divide by 50 U/mL!\n1,350 دي وحدة/ساعة.",
+        "E": "36 mL/h overdoses heparin (1,800 U/h).\nجرعة زيادة."
       },
-      "trap_ar": "الوقوف عند U/h. والـ nomogram الكندي للـ VTE عادة bolus 80 U/kg ثم 18 U/kg/h.",
+      "trap_ar": "الخيار A (13.5) افترض كيس 250 مل بدل 500 مل!",
       "source": "Heparin weight-based infusion · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Dose rate = 18 units/kg/h × 75 kg = 1,350 units/h. (2) Bag concentration = 25,000 units ÷ 500 mL = 50 units/mL. (3) Pump rate = 1,350 ÷ 50 = 27 mL/h!",
+      "rule_en": "Heparin pump rate (mL/h) = (units/kg/h × kg) ÷ (bag_units ÷ bag_mL).",
+      "rule_ar": "معدل الهيبارين = (الوحدات لكل كجم بالساعة × الوزن) ÷ تركيز الكيس (وحدة/مل).",
+      "trap_en": "Option A (13.5 mL/h) divides by 100 U/mL (thinking 25,000 in 250 mL) instead of 50 U/mL (25,000 in 500 mL)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-160",
@@ -8331,17 +8351,22 @@
         "E": "1,000 mL"
       },
       "ans": "E",
-      "why_ar": "جرامات الدكستروز = 1,700 ÷ 3.4 = 500 g. الـ D50W فيه 50 g/100 mL → 500 g في 1,000 mL. (ملاحظة: 3.4 kcal لكل جرام مش لكل mL، الكتاب الأصلي كتبها لكل mL وده غلط.)",
+      "why_ar": "(1) جرامات الدكستروز المطلوبة = 1,700 ÷ 3.4 = 500 جم. (2) محلول 50% دكستروز فيه 50 جم لكل 100 مل (0.5 جم/مل). (3) الحجم = 500 ÷ 0.5 = 1,000 مل!",
       "wrong": {
-        "A": "850 mL لو استخدمت 4 kcal/g بدل 3.4 أو قسمت على 2 غلط.",
-        "B": "2,000 mL لو استخدمت D25W بدل D50W.",
-        "C": "3,400 لو ضربت بدل ما تقسم، فده مش الناتج المطلوب في السؤال.",
-        "D": "500 ده جرامات الدكستروز مش الـ mL من محلول 50%."
+        "A": "850 mL provides only 1,445 kcal.\nأقل من المطلوب.",
+        "B": "2,000 mL provides 3,400 kcal (double!).\nضعف المطلوب.",
+        "C": "3,400 mL vastly exceeds target.\nمبالغ فيها جداً.",
+        "D": "500 is the GRAMS of dextrose (500 g = 1,000 mL of D50W!).\n500 ده الجرامات مش المل!"
       },
-      "trap_ar": "dextrose = 3.4 kcal/g (monohydrate) مش 4 kcal/g، ومش لكل mL.",
+      "trap_ar": "الخيار D (500) ده عدد الجرامات مش الحجم بالمل!",
       "source": "PN calories · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Grams dextrose needed = 1,700 kcal ÷ 3.4 kcal/g = 500 g dextrose. (2) D50W (50% dextrose) contains 50 g per 100 mL (0.5 g/mL). (3) Volume = 500 ÷ 0.5 = 1,000 mL!",
+      "rule_en": "D50W volume for target kcal = (kcal ÷ 3.4) ÷ 0.50 (1 L D50W = 500 g = 1,700 kcal!).",
+      "rule_ar": "حجم D50W = (السعرات ÷ 3.4) ÷ 0.50. (لتر D50W = 500 جم = 1,700 سعرة!).",
+      "trap_en": "Option D (500) is the GRAMS of dextrose—don't forget D50W is 0.5 g/mL, so 500 g takes 1,000 mL!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-161",
@@ -8355,17 +8380,22 @@
         "E": "100 mL"
       },
       "ans": "A",
-      "why_ar": "الحجم = 100 ÷ 4 = 25 mL.",
+      "why_ar": "(1) الحجم = 100 mEq ÷ 4 mEq/mL = 25 مل!",
       "wrong": {
-        "B": "4 ده التركيز (mEq/mL) مش الحجم المطلوب.",
-        "C": "400 ضربت بدل ما تقسم، فده مش الناتج المطلوب في السؤال.",
-        "D": "2.5 mL قسمة غلط بعشرة (10 مرات أقل من الصح).",
-        "E": "100 ده عدد الـ mEq مش الـ mL، الاتنين مختلفين لأن التركيز 4."
+        "B": "4 mL supplies only 16 mEq.\n16 mEq فقط.",
+        "C": "400 mL multiplies 100 × 4 (1,600 mEq—lethal!).\nضرب بالغلط.",
+        "D": "2.5 mL supplies only 10 mEq.\n10 mEq فقط.",
+        "E": "100 mL supplies 400 mEq (4× too much).\n4 أضعاف."
       },
-      "trap_ar": "ضرب بدل قسمة في سؤال سهل. اعمل sanity check.",
+      "trap_ar": "تركيز 4 mEq/mL ده محلول الملح المركز 23.4% (عالي الخطورة!).",
       "source": "PN additives · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Volume = desired mEq ÷ stock mEq/mL = 100 mEq ÷ 4 mEq/mL = 25 mL!",
+      "rule_en": "Volume = mEq needed ÷ stock mEq/mL (100 ÷ 4 = 25 mL).",
+      "rule_ar": "الحجم = المطلوب mEq ÷ التركيز mEq/mL.",
+      "trap_en": "Note: 4 mEq/mL NaCl = 23.4% hypertonic NaCl (concentrated high-alert electrolyte!).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-162",
@@ -8379,17 +8409,22 @@
         "E": "About 278 mOsm/L"
       },
       "ans": "B",
-      "why_ar": "D10W = 100 g/L. mOsm/L = (100 ÷ 180) × 1 × 1000 ≈ 556 mOsm/L (hypertonic).",
+      "why_ar": "(1) دكستروز 10% = 100 جم/لتر (الدكستروز لا يتفكك = جزيء واحد). (2) الأسموزية = (100 ÷ 180) × 1 × 1,000 = 556 mOsm/L تقريباً (محلول عالي التوتر)!",
       "wrong": {
-        "A": "308 ده osmolarity محلول NaCl 0.9% مش محلول دكستروز.",
-        "C": "1,000 لو اعتبرت MW 100 بدل 180، فده مش الناتج المطلوب في السؤال.",
-        "D": "505 لو استخدمت MW 198 (monohydrate) ده تقريب مختلف عن المعطى في السؤال.",
-        "E": "278 ده تركيز D5W (50 g/L)، مش D10W اللي فيه 100 g/L."
+        "A": "308 mOsm/L is 0.9% NaCl (normal saline).\n308 ده محلول الملح 0.9%.",
+        "C": "1,000 mOsm/L overestimates nearly double.\nأعلى بكتير.",
+        "D": "505 mOsm/L miscalculates MW/particle count.\nخطأ حسابي.",
+        "E": "278 mOsm/L is D5W (half of D10W!).\n278 ده D5W مش D10W."
       },
-      "trap_ar": "تخلط D5W مع D10W. الدكستروز species = 1 (مش بيتفكك).",
+      "trap_ar": "احفظ D5W ≈ 278؛ يبقى D10W ضعفها على طول = 556!",
       "source": "Osmolarity · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) D10W = 10 g/100 mL = 100 g/L. Dextrose does NOT dissociate (1 particle). (2) mOsm/L = (100 ÷ 180) × 1 × 1,000 = 555.6 ≈ 556 mOsm/L (hypertonic!).",
+      "rule_en": "D10W ≈ 556 mOsm/L (D5W ≈ 278 mOsm/L isotonic; D10W = 2× D5W!).",
+      "rule_ar": "دكستروز 10% ≈ 556 mOsm/L (ضعف D5W اللي هو ≈ 278 mOsm/L!).",
+      "trap_en": "Memorize D5W ≈ 278 mOsm/L so D10W instantly pops out as 2 × 278 = 556 mOsm/L!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-163",
@@ -8403,17 +8438,22 @@
         "E": "About 45 mOsm/L"
       },
       "ans": "D",
-      "why_ar": "0.45% = 4.5 g/L. mOsm/L = (4.5 ÷ 58.5) × 2 × 1000 ≈ 154 mOsm/L (hypotonic).",
+      "why_ar": "(1) ملح 0.45% = 4.5 جم/لتر (بيتفكك لأيونين = 2). (2) الأسموزية = (4.5 ÷ 58.5) × 2 × 1,000 = 154 mOsm/L تقريباً (ناقص التوتر)!",
       "wrong": {
-        "A": "616 ضربت في 4 أو حسبت 0.9% وضربت في 2 مرة زيادة.",
-        "B": "77 نسيت تضرب في 2 (Na+ و Cl−).",
-        "C": "308 ده NS 0.9%، ضعف تركيز الـ half-normal saline.",
-        "E": "45 حسبت g/L غلط أو نسيت تضرب في 1000/MW، فده مش الناتج المطلوب في السؤال."
+        "A": "616 mOsm/L is 1.8% NaCl (2× normal saline).\nدي لتركيز 1.8%.",
+        "B": "77 mOsm/L forgot to multiply by 2 dissociated ions (Na+ and Cl−)!\nنسي يضرب في 2!",
+        "C": "308 mOsm/L is 0.9% NaCl (double 0.45%!).\n308 دي لملح 0.9%.",
+        "E": "45 mOsm/L is wrong decimal math.\nخطأ حسابي."
       },
-      "trap_ar": "نسيان species = 2 للـ NaCl.",
+      "trap_ar": "الخيار B (77) نسي يضرب في 2 (عدد أيونات NaCl)!",
       "source": "Osmolarity · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) 0.45% NaCl = 4.5 g/L. NaCl dissociates into 2 particles (Na+ and Cl−). (2) mOsm/L = (4.5 ÷ 58.5) × 2 × 1,000 = 153.8 ≈ 154 mOsm/L (hypotonic!).",
+      "rule_en": "NaCl osmolarity anchors: 0.9% NS ≈ 308 mOsm/L; 0.45% NS ≈ 154 mOsm/L; 3% NaCl ≈ 1,026 mOsm/L.",
+      "rule_ar": "أسموزية محاليل الملح: 0.9% ≈ 308؛ 0.45% ≈ 154؛ 3% ≈ 1,026 mOsm/L.",
+      "trap_en": "Option B (77 mOsm/L) forgets to multiply by 2 particles!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-164",
@@ -8427,17 +8467,22 @@
         "E": "480 mL"
       },
       "ans": "A",
-      "why_ar": "C1V1 = C2V2: 600 × 240 = 300 × V2 → V2 = 480 mL. الماية المضافة = 480 − 240 = 240 mL.",
+      "why_ar": "(1) تنزيل الأسموزية للنص (من 600 إلى 300) معناه مضاعفة الحجم الكلي: 240 × 2 = 480 مل! (2) الماء المطلوب إضافته: 480 ناقص 240 = 240 مل!",
       "wrong": {
-        "B": "300 خلطت بين التركيز والحجم، فده مش الناتج المطلوب في السؤال.",
-        "C": "120 mL يوصّل لـ 400 mOsm/L بس مش 300.",
-        "D": "360 mL حساب نسبة غلط (1.5 ضعف)، يدي 240 mOsm/L تقريباً.",
-        "E": "480 ده الحجم النهائي، ونسيت تطرح الـ 240 الأصلية."
+        "B": "300 mL yields ~267 mOsm/L.\nأقل من 300.",
+        "C": "120 mL yields 400 mOsm/L.\n400 مش 300.",
+        "D": "360 mL yields 240 mOsm/L.\n240 مش 300.",
+        "E": "480 mL is the FINAL total volume—forgot to subtract initial 240 mL!\nنسي يطرح الـ 240 مل الأصلية!"
       },
-      "trap_ar": "الحجم النهائي مقابل حجم المخفف المضاف.",
+      "trap_ar": "الخيار E (480 مل) هو الحجم النهائي مش الماء المضاف!",
       "source": "Dilution C1V1 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Halving osmolarity (600 to 300 mOsm/L) requires DOUBLING the total volume: 240 × 2 = 480 mL final! (2) Water to ADD = 480 − 240 = 240 mL sterile water!",
+      "rule_en": "C1V1 = C2V2 for osmolarity: Water to add = V2 − V1.",
+      "rule_ar": "تخفيف الأسموزية C1V1 = C2V2: الماء المضاف = الحجم النهائي ناقص المبدئي.",
+      "trap_en": "Option E (480 mL) is final total volume, NOT added water!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-169",
@@ -8451,17 +8496,22 @@
         "E": "9 mL"
       },
       "ans": "C",
-      "why_ar": "C1V1 = C2V2: 90 × V1 = 3 × 100 → V1 = 300/90 ≈ 3.3 mL (وتكمل بالمذيب لـ 100 mL).",
+      "why_ar": "(1) قانون التخفيف: 90 × V1 = 3 × 100. (2) V1 = 300 ÷ 90 = 3.3 مل تقريباً من المحلول المركز!",
       "wrong": {
-        "A": "2.7 mL ضربت 3 × 0.9 بدل ما تقسم 300 على 90.",
-        "B": "0.33 mL غلط بعشرة (عشر الكمية الصح)، يدي تركيز 0.3% بس.",
-        "D": "30 mL لو قسمت على 10 بدل 90، فده مش الناتج المطلوب في السؤال.",
-        "E": "9 mL لو اعتبرت الستوك 33%، وهو 90%."
+        "A": "2.7 mL gives only 2.43%.\nأقل من المطلوب.",
+        "B": "0.33 mL is 10× too low.\nأصغر 10 أضعاف.",
+        "D": "30 mL is the dilution factor, not stock mL (gives 27%!).\n30 ده معامل التخفيف مش الحجم!",
+        "E": "9 mL gives 8.1%.\nأعلى من المطلوب."
       },
-      "trap_ar": "تبديل C1 و C2 في المعادلة. الستوك العالي = الحجم الصغير.",
+      "trap_ar": "تأكد سريع: 90% أقوى 30 مرة من 3%؛ اقسم 100 على 30 = 3.3 مل!",
       "source": "Dilution C1V1 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) C1V1 = C2V2: 90% × V1 = 3% × 100 mL. (2) V1 = 300 ÷ 90 = 3.33 mL (≈ 3.3 mL stock, qs to 100 mL)!",
+      "rule_en": "V1 = (C2 × V2) ÷ C1 (3 × 100 ÷ 90 = 3.3 mL).",
+      "rule_ar": "حجم المركز = (التركيز المطلوب × الحجم النهائي) ÷ تركيز المخزون.",
+      "trap_en": "Sanity check: 90% is 30× stronger than 3%, so divide 100 mL by 30 = 3.33 mL!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-171",
@@ -8475,17 +8525,22 @@
         "E": "1.7"
       },
       "ans": "C",
-      "why_ar": "من كل 100 جزيء: 70 بيتفككوا لـ 3 أيونات = 210، و 30 مش متفككين = 30. المجموع 240 → i = 2.4.",
+      "why_ar": "(1) لإلكتروليت ثلاثي الأيونات متفكك بنسبة 70%: معامل i = 1 زائد 0.70 × (3 ناقص 1) = 2.4! (2) للفهم (من 100 جزيء): 70 يتفككوا لـ 210 أيونات مع 30 غير متفككة = 240 ÷ 100 = 2.4!",
       "wrong": {
-        "A": "2.7 لو اعتبرت نسبة التفكك 85%، فده مش الناتج المطلوب في السؤال.",
-        "B": "3.0 لو التفكك 100%، والسؤال قال 70% بس.",
-        "D": "2.1 حسبت الأيونات بس (210) ونسيت الـ 30 جزيء اللي ما اتفككوش.",
-        "E": "1.7 ده للإلكتروليت الثنائي (2 أيون) بنسبة تفكك 70%."
+        "A": "2.7 adds 1 + 1.7 erroneously.\nخطأ حسابي.",
+        "B": "3.0 represents 100% dissociation, not 70%.\n3.0 لتفكك 100%.",
+        "D": "2.1 multiplies 0.7 × 3, omitting the 30% intact molecules!\nنسي الـ 30% غير المتفككة.",
+        "E": "1.7 is for a 2-ion electrolyte at 70% dissociation.\n1.7 ده لثنائي الأيونات مش ثلاثي."
       },
-      "trap_ar": "نسيان الجزيئات غير المتفككة. i = 1 + α(n − 1).",
+      "trap_ar": "الخيار D (2.1) نسي الجزيئات غير المتفككة (0.3)!",
       "source": "Dissociation factor · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For a 3-ion electrolyte (n = 3) with 70% dissociation (alpha = 0.70): i = 1 + alpha × (n − 1) = 1 + 0.70 × (3 − 1) = 1 + 1.4 = 2.4! (2) Intuitive check (100 molecules): 70 split into 210 ions + 30 intact = 240 particles ÷ 100 = 2.4!",
+      "rule_en": "Dissociation factor i = 1 + alpha × (n − 1) (3-ion, 70% = 2.4).",
+      "rule_ar": "معامل التفكك i = 1 زائد نسبة التفكك × (عدد الأيونات ناقص 1).",
+      "trap_en": "Option D (2.1) multiplies 0.7 × 3 = 2.1 forgetting the 30% undissociated molecules (+ 0.3 = 2.4)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-172",
@@ -8499,17 +8554,22 @@
         "E": "150 drops/min"
       },
       "ans": "B",
-      "why_ar": "100 mL ÷ 40 min = 2.5 mL/min × 20 gtt/mL = 50 gtt/min.",
+      "why_ar": "(1) السرعة = 100 ÷ 40 = 2.5 مل/دقيقة. (2) معدل التنقيط = 2.5 × 20 = 50 نقطة/دقيقة!",
       "wrong": {
-        "A": "2.5 ده mL/min قبل ما تضرب في 20 نقطة.",
-        "C": "100 لو اعتبرت الوقت 20 دقيقة بدل 40.",
-        "D": "25 لو استخدمت drop factor 10 بدل 20.",
-        "E": "150 ده mL/h (2.5 × 60) مش نقط في الدقيقة."
+        "A": "2.5 is mL/min, omitting the 20 gtt/mL factor.\nنسي الضرب في 20.",
+        "C": "100 drops/min finishes in 20 min (double!).\nضعف السرعة.",
+        "D": "25 drops/min uses 10 gtt/mL instead of 20.\nاستخدم معامل 10.",
+        "E": "150 drops/min is 3× too fast.\n3 أضعاف."
       },
-      "trap_ar": "الخلط بين mL/h و gtt/min.",
+      "trap_ar": "الخيار A (2.5) ده مل/دقيقة؛ اضرب في 20!",
       "source": "IV drip rate · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Flow rate = 100 mL ÷ 40 min = 2.5 mL/min. (2) Drip rate = 2.5 mL/min × 20 gtt/mL = 50 drops/min!",
+      "rule_en": "Drip rate (gtt/min) = (mL ÷ min) × (gtt/mL).",
+      "rule_ar": "التنقيط = (مل ÷ دقائق) × معامل الجهاز.",
+      "trap_en": "Option A (2.5) is mL/min—remember to multiply by 20 gtt/mL!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-173",
@@ -8523,17 +8583,22 @@
         "E": "15 drops/min"
       },
       "ans": "C",
-      "why_ar": "125 mL/h ÷ 60 = 2.08 mL/min × 15 = 31.25 ≈ 31 gtt/min.",
+      "why_ar": "(1) التدفق = 3,000 ÷ 24 = 125 مل/ساعة. (2) التنقيط = (125 × 15) ÷ 60 = 31.25 ≈ 31 نقطة/دقيقة!",
       "wrong": {
-        "A": "125 ده mL/h مش gtt/min، لسه محتاج تحويل.",
-        "B": "47 لو استخدمت drop factor 20 أو 22.5 بدل 15.",
-        "D": "8 لو استخدمت microdrip معكوس أو قسمت على 4 غلط.",
-        "E": "15 ده الـ drop factor نفسه، فده مش الناتج المطلوب في السؤال."
+        "A": "125 is mL/h, not drops/min.\n125 ده مل/ساعة.",
+        "B": "47 drops/min is ~1.5× too fast.\nأسرع بكتير.",
+        "D": "8 drops/min divides 31 by 4 again.\nقليلة جداً.",
+        "E": "15 is merely the drop factor.\n15 ده معامل الجهاز."
       },
-      "trap_ar": "شورت كت مفيد: لو set = 15 → gtt/min = mL/h ÷ 4.",
+      "trap_ar": "لأن 15 ÷ 60 = ربع، فأي جهاز 15 نقطة/مل اقسم مل/ساعة على 4!",
       "source": "IV drip rate · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Flow rate = 3,000 mL ÷ 24 h = 125 mL/h. (2) Drip rate = (125 × 15) ÷ 60 = 31.25 ≈ 31 drops/min!",
+      "rule_en": "Drip rate = (mL/h × gtt/mL) ÷ 60. Quick shortcut with 15 gtt/mL: mL/h ÷ 4!",
+      "rule_ar": "اختصار سريع لجهاز 15 نقطة/مل: اقسم مل/ساعة على 4! (125 ÷ 4 = 31.25!).",
+      "trap_en": "Notice 15 ÷ 60 = 1/4! So for any 15 gtt/mL set, just divide mL/h by 4.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-175",
@@ -8547,17 +8612,22 @@
         "E": "2.94 g"
       },
       "ans": "D",
-      "why_ar": "الكالسيوم ثنائي التكافؤ: 1 mEq = MW/2 = 73.5 mg. 20 × 73.5 = 1,470 mg = 1.47 g.",
+      "why_ar": "(1) الكالسيوم ثنائي التكافؤ: 1 mEq = 147 ÷ 2 = 73.5 مجم. (2) 20 × 73.5 = 1,470 مجم = 1.47 جم!",
       "wrong": {
-        "A": "147 g ده الـ MW بالجرام لمول كامل، مش 20 mEq.",
-        "B": "0.4 g ده الكالسيوم العنصري لـ 20 mEq لو قسمت غلط، مش الملح.",
-        "C": "0.8 g ده وزن عنصر الكالسيوم نفسه (20 × 20 mg) مش الملح.",
-        "E": "2.94 g نسيت تقسم على الـ valence 2."
+        "A": "147 g is one full mole (2,000 mEq!).\n147 جم ده مول كامل!",
+        "B": "0.4 g is elemental calcium (400 mg), not CaCl2·2H2O salt.\nده وزن الكالسيوم العنصري.",
+        "C": "0.8 g doubles elemental Ca.\nخطأ.",
+        "E": "2.94 g forgets valence 2!\nنسي يقسم على 2!"
       },
-      "trap_ar": "نسيان valence = 2 للكالسيوم والمغنيسيوم.",
+      "trap_ar": "الخيار E (2.94 جم) نسي القسمة على التكافؤ 2!",
       "source": "mEq of divalent ions · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Calcium is divalent (valence 2): 1 mEq CaCl2·2H2O = 147 ÷ 2 = 73.5 mg. (2) 20 mEq × 73.5 mg/mEq = 1,470 mg = 1.47 g!",
+      "rule_en": "Divalent calcium: g = (mEq × MW ÷ 2) ÷ 1,000.",
+      "rule_ar": "الكالسيوم ثنائي التكافؤ: الجرام = (mEq × 147 ÷ 2) ÷ 1,000.",
+      "trap_en": "Option E (2.94 g) forgets to divide by valence 2!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-176",
@@ -8571,17 +8641,22 @@
         "E": "30 mL"
       },
       "ans": "B",
-      "why_ar": "30 mEq × 74.5 mg = 2,235 mg = 2.235 g KCl. الـ 15% = 15 g/100 mL → 2.235/0.15 ≈ 14.9 mL.",
+      "why_ar": "(1) حوّل 30 mEq إلى جرام: 30 × 74.5 = 2,235 مجم = 2.235 جم KCl. (2) تركيز 15% = 0.15 جم/مل؛ الحجم = 2.235 ÷ 0.15 = 14.9 مل!",
       "wrong": {
-        "A": "20 mL لو حسبت 40 mEq بدل 30، فده مش الناتج المطلوب في السؤال.",
-        "C": "2.2 ده عدد جرامات KCl المطلوبة مش حجم المحلول بالـ mL.",
-        "D": "7.5 mL لو اعتبرت KCl ثنائي التكافؤ وقسمت على 2.",
-        "E": "30 ده عدد الـ mEq، والمحلول مش 1 mEq/mL."
+        "A": "20 mL gives ~40 mEq.\n20 مل تدي 40 mEq.",
+        "C": "2.2 mL is the grams of KCl, not mL!\n2.2 ده الجرامات مش المل!",
+        "D": "7.5 mL gives only 15 mEq (half).\nنصف المطلوب.",
+        "E": "30 mL gives ~60 mEq (double!).\nضعف المطلوب."
       },
-      "trap_ar": "تحويل % w/v لـ g/mL قبل الحساب.",
+      "trap_ar": "تأكد ذهني سريع: 30 ÷ 2 = 15 مل (بالظبط 14.9)!",
       "source": "mEq from % solution · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Convert 30 mEq KCl (monovalent, MW 74.5) to grams: 30 × 74.5 = 2,235 mg = 2.235 g. (2) 15% w/v = 0.15 g/mL. Volume = 2.235 ÷ 0.15 = 14.9 mL!",
+      "rule_en": "15% KCl ≈ 2 mEq/mL; therefore 30 mEq ≈ 15 mL (exact: 14.9 mL)!",
+      "rule_ar": "15% KCl ≈ 2 mEq/mL؛ يبقى 30 mEq ≈ 15 مل (بالظبط 14.9 مل)!",
+      "trap_en": "Mental check confirms immediately: 15% KCl is 2 mEq/mL, so 30 ÷ 2 = 15 mL ≈ 14.9 mL!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-177",
@@ -8595,17 +8670,22 @@
         "E": "45 mL"
       },
       "ans": "A",
-      "why_ar": "5 mL × 40 mg/mL = 200 mg. لـ 2 mg/mL الحجم النهائي = 100 mL. المضاف = 100 − 5 = 95 mL.",
+      "why_ar": "(1) 4% w/v = 40 مجم/مل؛ في 5 مل = 200 مجم! (2) الحجم النهائي لتركيز 2 مجم/مل = 200 ÷ 2 = 100 مل. (3) المذيب المضاف: 100 ناقص 5 = 95 مل!",
       "wrong": {
-        "B": "100 mL ده الحجم النهائي، ونسيت تطرح الـ 5 mL الأصلية.",
-        "C": "195 mL لو اعتبرت 4% = 80 mg/mL في الحساب، فده مش الناتج المطلوب في السؤال.",
-        "D": "20 mL لو اعتبرت 4% = 4 mg/mL، والصح 40 mg/mL.",
-        "E": "45 mL يدي حجم 50 mL وتركيز 4 mg/mL مش 2."
+        "B": "100 mL is the FINAL total volume—forgot to subtract initial 5 mL!\nنسي يطرح الـ 5 مل.",
+        "C": "195 mL gives 1 mg/mL (half desired strength).\nنصف التركيز.",
+        "D": "20 mL gives 8 mg/mL.\nتركيز عالي.",
+        "E": "45 mL gives 4 mg/mL (double strength).\nضعف التركيز."
       },
-      "trap_ar": "1% w/v = 10 mg/mL، وتطرح الحجم الأصلي من النهائي.",
+      "trap_ar": "الخيار B (100 مل) نسي يطرح الـ 5 مل الأصلية!",
       "source": "Dilution · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) 4% w/v = 40 mg/mL. Total drug in 5 mL = 5 × 40 = 200 mg! (2) Final volume for 2 mg/mL = 200 ÷ 2 = 100 mL. (3) Diluent TO ADD = 100 − 5 = 95 mL!",
+      "rule_en": "Diluent to ADD = V_final − V_stock (100 − 5 = 95 mL).",
+      "rule_ar": "المذيب المضاف = الحجم النهائي ناقص الحجم المبدئي.",
+      "trap_en": "Option B (100 mL) forgets to subtract the original 5 mL!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-182",
@@ -8619,17 +8699,22 @@
         "E": "$41.20"
       },
       "ans": "B",
-      "why_ar": "Cost/tab = 60/100 = $0.60 → 45 × 0.60 = $27.00 → markup 20% = 5.40 → 32.40 → + fee 11.50 = $43.90. Sanity: أكبر من التكلفة + الرسوم (38.50).",
+      "why_ar": "(1) تكلفة القرص = 60 ÷ 100 = 0.60 دولار كندي؛ تكلفة 45 قرصاً = 45 × 0.60 = 27.00 دولار كندي. (2) أضف 20% Markup على التكلفة: 27.00 × 1.20 = 32.40 دولار كندي. (3) أضف رسوم الصرف (11.50): 32.40 زائد 11.50 = 43.90 دولار كندي!",
       "wrong": {
-        "A": "38.50 = التكلفة مع الرسوم من غير الـ markup.",
-        "C": "32.40 = التكلفة مع الـ markup من غير رسوم الصرف.",
-        "D": "45.40 ناتج حساب markup على الرسوم كمان وده غلط.",
-        "E": "41.20 ناتج حساب markup بنسبة غلط."
+        "A": "38.50 forgets the 20% markup (27.00 + 11.50).\nنسي نسبة الـ 20%!",
+        "C": "32.40 forgets the 11.50 dispensing fee!\nنسي رسوم الصرف!",
+        "D": "45.40 miscalculates markup.\nخطأ حسابي.",
+        "E": "41.20 miscalculates cost/markup.\nخطأ حسابي."
       },
-      "trap_ar": "نسيان الـ fee أو تطبيق الـ markup عليه.",
+      "trap_ar": "الـ Markup بيتحسب على تكلفة الدواء فقط مش على رسوم الصرف!",
       "source": "Pharmacy calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Cost per tablet = 60.00 ÷ 100 = 0.60 CAD. Cost for 45 tablets = 45 × 0.60 = 27.00 CAD. (2) Add 20% markup on cost: 27.00 × 1.20 = 32.40 CAD (markup = 5.40 CAD). (3) Add 11.50 CAD dispensing fee: 32.40 + 11.50 = 43.90 CAD!",
+      "rule_en": "Rx price = (Acquisition cost × [1 + markup %]) + Dispensing fee.",
+      "rule_ar": "سعر الروشتة = (تكلفة الشراء × [1 زائد نسبة Markup]) زائد رسوم الصرف.",
+      "trap_en": "Markup applies to DRUG COST only (NOT the dispensing fee!).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-183",
@@ -8643,17 +8728,22 @@
         "E": "154 mg"
       },
       "ans": "A",
-      "why_ar": "الوزن: 154 ÷ 2.2 = 70 kg → جرعة = 70 mg كل 4 ساعات → 24/4 = 6 جرعات → 70 × 6 = 420 mg/day. Sanity: 6 مرات الجرعة الواحدة.",
+      "why_ar": "(1) حوّل الوزن: 154 رطل ÷ 2.2 = 70 كجم! (2) الجرعة الواحدة: 70 مجم كل 4 ساعات (6 مرات في اليوم). (3) الإجمالي اليومي: 70 × 6 = 420 مجم/يوم!",
       "wrong": {
-        "B": "70 مج دي جرعة واحدة مش الجرعة اليومية.",
-        "C": "924 مج ناتج استخدام الوزن بالرطل في الحساب اليومي.",
-        "D": "280 مج = 4 جرعات بس في اليوم بدل 6 جرعات.",
-        "E": "154 مج ناتج استخدام الوزن بالرطل كجرعة واحدة."
+        "B": "70 mg is ONLY one single dose, not 24 hours!\nجرعة واحدة فقط.",
+        "C": "924 mg forgot to convert 154 lb to 70 kg!\nنسي تحويل الرطل لكجم!",
+        "D": "280 mg uses q6h (4 doses) instead of q4h (6 doses).\nحسب 4 مرات بدل 6.",
+        "E": "154 mg is the weight in lb.\nالوزن بالرطل."
       },
-      "trap_ar": "نسيان تحويل الرطل لكيلو أو عدد الجرعات.",
+      "trap_ar": "الخيار C (924) نسي يحوّل 154 رطل لكجم!",
       "source": "Pharmacy calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Convert weight: 154 lb ÷ 2.2 = 70 kg! (2) Single dose = 1 mg/kg × 70 kg = 70 mg q4h. (3) Doses/day = 24 ÷ 4 = 6 doses. Total daily = 70 × 6 = 420 mg/day!",
+      "rule_en": "Daily dose = (lb ÷ 2.2) × mg/kg × (24 ÷ interval_h).",
+      "rule_ar": "الجرعة اليومية = الوزن بالكجم × الجرعة × عدد المرات اليومية.",
+      "trap_en": "Option C (924 mg) forgets to convert 154 lb into 70 kg (154 × 6 = 924)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-184",
@@ -8667,17 +8757,22 @@
         "E": "0.5 mL"
       },
       "ans": "B",
-      "why_ar": "المطلوب = 100 mL × 100 U/mL = 10,000 U → من تركيز 10,000 U/mL = 10,000/10,000 = 1 mL. Sanity: الهيبارين عالي التركيز (خطأ ×10 خطير).",
+      "why_ar": "(1) المطلوب = 100 مل × 100 وحدة/مل = 10,000 وحدة. (2) المتوفر = 10,000 وحدة/مل؛ الحجم = 10,000 ÷ 10,000 = 1 مل!",
       "wrong": {
-        "A": "0.1 مل تدي 1000 وحدة بس، عُشر المطلوب.",
-        "C": "10 مل تدي 100,000 وحدة، 10 أضعاف المطلوب.",
-        "D": "100 مل من التركيز العالي جرعة قاتلة.",
-        "E": "0.5 مل تدي 5000 وحدة بس، نص المطلوب."
+        "A": "0.1 mL supplies only 1,000 units (10× low).\nأصغر 10 أضعاف.",
+        "C": "10 mL supplies 100,000 units (10× lethal overdose!).\n10 أضعاف الجرعة (قاتلة!).",
+        "D": "100 mL supplies 1,000,000 units.\nخطأ قاتل.",
+        "E": "0.5 mL supplies only 5,000 units.\nنصف الجرعة."
       },
-      "trap_ar": "خطأ في الأصفار مع الهيبارين.",
+      "trap_ar": "الهيبارين عالي الخطورة: اتأكد دايماً من أصفار التركيز!",
       "source": "Pharmacy calculations / ISMP heparin · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total heparin needed = 100 mL × 100 units/mL = 10,000 units. (2) Stock = 10,000 units/mL. Volume = 10,000 ÷ 10,000 = 1 mL!",
+      "rule_en": "C1V1 = C2V2: 10,000 × V1 = 100 × 100; V1 = 1 mL.",
+      "rule_ar": "حجم السحب = 10,000 ÷ 10,000 = 1 مل.",
+      "trap_en": "High-alert check: always verify heparin concentration (100 vs 1,000 vs 10,000 units/mL) independently!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-185",
@@ -8691,17 +8786,22 @@
         "E": "10% v/v"
       },
       "ans": "C",
-      "why_ar": "C1V1 = C2V2 → 20 × 300 = C2 × 1200 → C2 = 6000/1200 = 5%. Sanity: الحجم زاد 4 مرات فالتركيز يقل 4 مرات.",
+      "why_ar": "(1) الحجم زاد 4 مرات (من 300 إلى 1,200 مل)، فالتركيز هيقل 4 مرات: 20% ÷ 4 = 5%!",
       "wrong": {
-        "A": "80% معناها التركيز زاد مع التخفيف وده مستحيل.",
-        "B": "15% ناتج طرح بدل قسمة في معادلة التخفيف.",
-        "D": "4% ناتج حسابي غلط في القسمة على الحجم النهائي.",
-        "E": "10% معناها الحجم اتضاعف مرتين بس."
+        "A": "80% multiplied by 4 (diluting lowers strength, never raises!).\nالتخفيف بيقلل التركيز مش بيرفعه!",
+        "B": "15% is wrong dilution math.\nخطأ حسابي.",
+        "D": "4% confuses 4× factor with %.\nخطأ.",
+        "E": "10% assumes only 2× dilution (600 mL).\nللتخفيف الضعف فقط."
       },
-      "trap_ar": "ضرب بدل قسمة.",
+      "trap_ar": "الخيار A ضرب في 4 بدل ما يقسم!",
       "source": "Pharmacy calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Volume quadrupled (300 to 1,200 mL = 4× dilution), so concentration quarters: 20% ÷ 4 = 5% v/v! (C1V1 = C2V2: 20 × 300 ÷ 1,200 = 5%.)",
+      "rule_en": "C2 = (C1 × V1) ÷ V2 = (20 × 300) ÷ 1,200 = 5% v/v.",
+      "rule_ar": "التركيز النهائي = (20 × 300) ÷ 1,200 = 5%.",
+      "trap_en": "Option A (80%) multiplied by 4 instead of dividing!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-188",
@@ -8715,17 +8815,22 @@
         "E": "168 mL"
       },
       "ans": "E",
-      "why_ar": "الجرعة اليومية = 30 × 2 = 60 mg → 60/5 = 12 mL/day (2 mL كل 4 ساعات × 6) → 12 × 14 = 168 mL. Sanity: نفس الإجمالي اليومي بس متقسم.",
+      "why_ar": "(1) إجمالي المورفين اليومي = 30 × 2 = 60 مجم/يوم. (2) الحجم اليومي من 5 مجم/مل = 60 ÷ 5 = 12 مل/يوم (2 مل كل 4 ساعات × 6). (3) لمدة 14 يوماً = 12 × 14 = 168 مل!",
       "wrong": {
-        "A": "60 مل ناتج خلط الملليجرام بالملليلتر.",
-        "B": "84 مل نص الكمية، ناتج حساب جرعة واحدة بس يوميًا.",
-        "C": "12 مل دي كمية يوم واحد بس مش 14 يوم.",
-        "D": "336 مل ضعف الكمية بخطأ في الحساب."
+        "A": "60 mL is total daily mg (number mismatch).\n60 ده مجم يومياً.",
+        "B": "84 mL forgot BID (used 30 mg/day instead of 60 mg/day!).\nنسي مرتين يومياً.",
+        "C": "12 mL is for ONLY 1 day, not 14 days.\nليوم واحد فقط.",
+        "D": "336 mL doubles the needed volume.\nضعف المطلوب."
       },
-      "trap_ar": "نسيان ضرب في عدد الأيام أو خلط mg وmL.",
+      "trap_ar": "الخيار B نسي إن الممتد مرتين يومياً!",
       "source": "Pharmacy calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total daily morphine = 30 mg × 2 (BID) = 60 mg/day. (2) Daily volume of 5 mg/mL solution = 60 ÷ 5 = 12 mL/day (2 mL q4h × 6 doses = 12 mL/day). (3) For 14 days = 12 mL/day × 14 days = 168 mL!",
+      "rule_en": "14-day oral solution qty = (daily mg ÷ mg/mL) × 14 days.",
+      "rule_ar": "كمية الشراب لـ 14 يوماً = (الجرعة اليومية ÷ التركيز) × 14.",
+      "trap_en": "Option B (84 mL) used 30 mg/day (forgot BID); Option D (336 mL) doubled daily dose!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-189",
@@ -8739,17 +8844,22 @@
         "E": "0.2% w/v"
       },
       "ans": "E",
-      "why_ar": "المادة = 50 × 4% = 2 g. الحجم الكلي = 950 + 50 = 1000 mL (أضاف لـ، مش \"كمل لحد\"). % = 2/1000 × 100 = 0.2%. لو كان \"diluted to 950\" الحساب يختلف.",
+      "why_ar": "(1) كمية اليود الصافي = 50 × 0.04 = 2 جم. (2) انتبه للصياغة: أضاف 50 مل إلى 950 مل ماء، يعني الحجم الكلي = 1,000 مل! (3) النسبة النهائية = (2 ÷ 1,000) × 100 = 0.2%!",
       "wrong": {
-        "A": "4% دي التركيز قبل التخفيف، وده مش الجواب الصحيح.",
-        "B": "2% دي الجرامات مش النسبة المئوية.",
-        "C": "0.4% ناتج خطأ في الحجم أو التركيز بمعامل 2.",
-        "D": "0.21% ناتج القسمة على 950 بس بدل الحجم الكلي."
+        "A": "4% ignores dilution.\nتجاهل التخفيف.",
+        "B": "2% confuses 2 g with 2%.\nخلط بين الجرام والنسبة.",
+        "C": "0.4% is double true strength.\nضعف الصح.",
+        "D": "0.21% divides 2 ÷ 950 mL (forgot to add 50 mL!).\nقسم على 950 بدل 1,000!"
       },
-      "trap_ar": "القسمة على حجم المية بس.",
+      "trap_ar": "الخيار D (0.21%) قسم على 950 مل ونسي يجمع الـ 50 مل!",
       "source": "Pharmacy calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Pure iodine = 50 mL × (4 g ÷ 100 mL) = 2 g iodine! (2) Watch wording: \"adds 50 mL TO 950 mL water\" = FINAL total volume = 50 + 950 = 1,000 mL! (3) Final % w/v = (2 g ÷ 1,000 mL) × 100 = 0.2% w/v!",
+      "rule_en": "Watch \"added TO\" (sum volumes: V1 + V_water) vs \"qs TO\" (final volume given).",
+      "rule_ar": "فرّق بين \"أضاف إلى\" (اجمع الحجمين) و\"أكمل حتى\" (الحجم النهائي ثابت).",
+      "trap_en": "Option D (0.21%) divided by 950 mL instead of 1,000 mL total!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-191",
@@ -8763,17 +8873,22 @@
         "E": "1 mL"
       },
       "ans": "D",
-      "why_ar": "الوزن = 220/2.2 = 100 kg → الجرعة = 100 × 100 = 10,000 units → الحجم = 10,000/5,000 = 2 mL.",
+      "why_ar": "(1) الوزن = 220 ÷ 2.2 = 100 كجم! (2) الجرعة = 100 × 100 = 10,000 وحدة. (3) الحجم من 5,000 وحدة/مل = 10,000 ÷ 5,000 = 2 مل!",
       "wrong": {
-        "A": "4.4 مل ناتج استخدام الوزن بالرطل في الحساب.",
-        "B": "0.2 مل عُشر الجرعة المطلوبة، وده مش الجواب الصحيح.",
-        "C": "20 مل عشر أضعاف الجرعة، خطأ قاتل محتمل.",
-        "E": "1 مل نص الجرعة المطلوبة، وده مش الجواب الصحيح."
+        "A": "4.4 mL forgot to convert 220 lb to 100 kg (2.2× overdose!).\nنسي تحويل الرطل لكجم!",
+        "B": "0.2 mL is 10× too low.\nأصغر 10 أضعاف.",
+        "C": "20 mL is 10× lethal overdose!\n10 أضعاف قاتلة!",
+        "E": "1 mL gives only 5,000 units (half dose).\nنصف الجرعة."
       },
-      "trap_ar": "استخدام الرطل مباشرة.",
+      "trap_ar": "الخيار A (4.4 مل) نسي يحوّل 220 رطل إلى 100 كجم (ضعف الجرعة!).",
       "source": "Pharmacy calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Weight = 220 lb ÷ 2.2 = 100 kg! (2) Bolus dose = 100 units/kg × 100 kg = 10,000 units. (3) Volume from 5,000 units/mL = 10,000 ÷ 5,000 = 2 mL!",
+      "rule_en": "Heparin bolus mL = ([lb ÷ 2.2] × units/kg) ÷ stock units/mL.",
+      "rule_ar": "حجم بلعة الهيبارين = (الوزن بالكجم × الوحدات/كجم) ÷ تركيز المحلول.",
+      "trap_en": "Option A (4.4 mL) forgets to convert 220 lb to 100 kg (2.2× overdose!).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-192",
@@ -8787,17 +8902,22 @@
         "E": "300 mL/h"
       },
       "ans": "B",
-      "why_ar": "المدة = 30 mEq ÷ 3 mEq/h = 10 h → الرايت = 1000 mL ÷ 10 h = 100 mL/h. Sanity: البوتاسيوم الوريدي الطرفي عادة ≤10 mEq/h.",
+      "why_ar": "(1) المدة = 30 ÷ 3 = 10 ساعات. (2) السرعة = 1,000 ÷ 10 = 100 مل/ساعة!",
       "wrong": {
-        "A": "50 مل/ساعة ناتج مدة 20 ساعة غلط.",
-        "C": "30 مل/ساعة ناتج خلط mEq بالـ mL.",
-        "D": "10 مل/ساعة دي عدد الساعات مش الرايت.",
-        "E": "300 مل/ساعة سريعة جدًا وخطر على القلب."
+        "A": "50 mL/h gives only 1.5 mEq/h.\nنصف المطلوب.",
+        "C": "30 mL/h gives only 0.9 mEq/h.\nقليلة جداً.",
+        "D": "10 is the total HOURS (30 ÷ 3), not mL/h!\n10 ده عدد الساعات.",
+        "E": "300 mL/h gives 9 mEq/h (3× too fast!).\n3 أضعاف."
       },
-      "trap_ar": "خلط الوحدات.",
+      "trap_ar": "الخيار D (10) ده عدد الساعات مش السرعة!",
       "source": "Pharmacy calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total infusion time = 30 mEq ÷ 3 mEq/h = 10 hours. (2) Flow rate = 1,000 mL ÷ 10 h = 100 mL/h! (Note: 3 mEq/h is safe peripherally — well below 10 mEq/h max!)",
+      "rule_en": "Flow rate = bag_mL ÷ (bag_mEq ÷ ordered_mEq/h).",
+      "rule_ar": "سرعة الكيس = حجم الكيس ÷ عدد الساعات المطلوبة.",
+      "trap_en": "Option D (10) is the number of HOURS, not mL/h!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-193",
@@ -8811,17 +8931,22 @@
         "E": "30 mL/h"
       },
       "ans": "E",
-      "why_ar": "التركيز = 1000 mg/250 mL = 4 mg/mL → 2 mg/min ÷ 4 = 0.5 mL/min → × 60 = 30 mL/h.",
+      "why_ar": "(1) تركيز ليدوكين = 1,000 مجم ÷ 250 مل = 4 مجم/مل. (2) السرعة = 2 ÷ 4 = 0.5 مل/دقيقة × 60 = 30 مل/ساعة!",
       "wrong": {
-        "A": "120 مل/ساعة ناتج ضرب بدل قسمة على التركيز.",
-        "B": "15 مل/ساعة نص الرايت الصحيح، وده مش الجواب الصحيح.",
-        "C": "0.5 دي بالدقيقة مش بالساعة، وده مش الجواب الصحيح.",
-        "D": "60 مل/ساعة ضعف الرايت الصحيح، وده مش الجواب الصحيح."
+        "A": "120 mL/h delivers 8 mg/min (toxic!).\n4 أضعاف (سامة!).",
+        "B": "15 mL/h delivers only 1 mg/min (half dose).\nنصف الجرعة.",
+        "C": "0.5 is mL/min, omitting × 60!\nنسي يضرب في 60.",
+        "D": "60 mL/h delivers 4 mg/min (double!).\nضعف الجرعة."
       },
-      "trap_ar": "نسيان التحويل من دقيقة لساعة.",
+      "trap_ar": "الخيار C (0.5) ده مل/دقيقة؛ متنساش تضرب في 60!",
       "source": "Pharmacy calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Lidocaine concentration = 1,000 mg ÷ 250 mL = 4 mg/mL. (2) mL/min = 2 mg/min ÷ 4 mg/mL = 0.5 mL/min × 60 min/h = 30 mL/h!",
+      "rule_en": "mg/min to mL/h = (mg/min ÷ conc mg/mL) × 60.",
+      "rule_ar": "تحويل مجم/دقيقة لمل/ساعة = (الجرعة ÷ التركيز) × 60.",
+      "trap_en": "Option C (0.5) is mL/min—don't forget × 60! Note lidocaine IV standard 1 to 4 mg/min.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-194",
@@ -25732,5 +25857,5 @@
       "auditNote": ""
     }
   ],
-  "goldEnrichedCount": 500
+  "goldEnrichedCount": 525
 }
