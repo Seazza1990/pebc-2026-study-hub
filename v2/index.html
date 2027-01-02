@@ -204,26 +204,79 @@
   .rule-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 8px; }
   .rule-badges { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
   .rule-id { font-size: 11px; font-weight: 800; color: var(--accent-strong); direction: ltr; unicode-bidi: isolate; }
-  .rule-title-en { font-size: 14.5px; font-weight: 800; direction: ltr; text-align: left; line-height: 1.38; margin: 0 0 9px; color: var(--text); }
+  .rule-title-en {
+    font-size: 16.5px; font-weight: 900; direction: ltr; text-align: left;
+    line-height: 1.38; margin: 2px 0 10px; color: var(--text); letter-spacing: -0.005em;
+  }
   .en-box {
     direction: ltr; text-align: left;
-    background: color-mix(in srgb, var(--bg) 52%, transparent);
-    border-left: 3px solid var(--blue); border-radius: 8px;
-    padding: 10px 11px; font-size: 13.5px; line-height: 1.58; margin-bottom: 8px;
+    background: color-mix(in srgb, var(--bg) 56%, transparent);
+    border-left: 4px solid var(--blue); border-radius: 10px;
+    padding: 12px 13px; font-size: 14.2px; line-height: 1.62; margin-bottom: 9px;
   }
   .ar-box {
     direction: rtl; text-align: right;
-    background: color-mix(in srgb, var(--bg) 42%, transparent);
-    border-right: 3px solid var(--accent); border-radius: 8px;
-    padding: 10px 11px; font-size: 14px; line-height: 1.68; margin-bottom: 8px;
+    background: color-mix(in srgb, var(--bg) 46%, transparent);
+    border-right: 4px solid var(--accent); border-radius: 10px;
+    padding: 12px 13px; font-size: 14.8px; line-height: 1.72; margin-bottom: 9px;
+  }
+  .core-lead-en { font-size: 15px; font-weight: 800; line-height: 1.5; color: var(--text); margin-bottom: 6px; }
+  .core-lead-en:last-child { margin-bottom: 0; }
+  .core-lead-ar { font-size: 15.5px; font-weight: 800; line-height: 1.62; color: var(--text); margin-bottom: 6px; }
+  .core-lead-ar:last-child { margin-bottom: 0; }
+  .core-rule-box {
+    margin-top: 9px; padding: 11px 12px; border-radius: 11px;
+    background: rgba(20,184,166,0.12); border: 1px solid rgba(20,184,166,0.45);
+    border-inline-start: 4px solid #14b8a6;
+  }
+  .core-rule-hdr {
+    font-weight: 900; color: var(--teal-text); font-size: 12.6px; margin-bottom: 7px;
+    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  }
+  .core-rule-sep { height: 1px; background: rgba(20,184,166,0.28); margin: 8px 0; }
+  .pt-list { margin: 0; padding: 0; list-style: none; }
+  .pt-item {
+    position: relative; padding-inline-start: 16px; margin-bottom: 6px;
+    line-height: 1.6;
+  }
+  .pt-item:last-child { margin-bottom: 0; }
+  .pt-item::before {
+    content: "•"; position: absolute; inset-inline-start: 2px; top: 0;
+    font-weight: 900; font-size: 1.08em; color: var(--accent-strong);
+  }
+  .pt-list.ar .pt-item { line-height: 1.72; }
+  .pt-list.ok .pt-item::before { color: var(--ok-text); }
+  .pt-list.teal .pt-item::before { color: var(--teal-text); }
+  .pt-list.trap .pt-item::before { color: var(--trap-title); }
+  .wrong-card {
+    background: color-mix(in srgb, var(--bg) 48%, transparent);
+    border: 1px solid var(--line); border-radius: 10px;
+    padding: 8px 10px; margin-bottom: 7px;
+  }
+  .wrong-card:last-child { margin-bottom: 0; }
+  .wrong-head {
+    display: flex; align-items: flex-start; gap: 8px;
+    direction: ltr; text-align: left; font-size: 12.6px; line-height: 1.56; color: var(--text);
+  }
+  .wrong-badge {
+    flex: 0 0 auto; min-width: 22px; height: 22px; border-radius: 7px;
+    display: inline-flex; align-items: center; justify-content: center;
+    background: rgba(239,68,68,0.16); border: 1px solid rgba(239,68,68,0.42);
+    color: var(--bad-text); font-weight: 900; font-size: 11.8px; direction: ltr;
+  }
+  .wrong-ar {
+    direction: rtl; text-align: right; font-size: 12.7px; line-height: 1.65;
+    color: var(--muted); margin-top: 5px; padding-top: 5px;
+    border-top: 1px dashed color-mix(in srgb, var(--line) 80%, transparent);
   }
   .note-box {
-    border-radius: 10px; padding: 8px 10px; font-size: 12.2px; line-height: 1.52; margin-top: 7px;
+    border-radius: 10px; padding: 10px 12px; font-size: 12.8px; line-height: 1.6; margin-top: 8px;
   }
-  .note-box.why { background: var(--blue-soft); border: 1px solid rgba(56,189,248,0.25); }
-  .note-box.exc { background: var(--red-soft); border: 1px solid rgba(244,63,94,0.28); }
-  .note-box .en-line { direction: ltr; text-align: left; margin-bottom: 4px; }
+  .note-box.why { background: var(--blue-soft); border: 1px solid rgba(56,189,248,0.28); }
+  .note-box.exc { background: var(--red-soft); border: 1px solid rgba(244,63,94,0.3); }
+  .note-box .en-line { direction: ltr; text-align: left; margin-bottom: 6px; }
   .note-box .ar-line { direction: rtl; text-align: right; }
+  .note-sub-hdr { font-weight: 800; font-size: 12.2px; margin-bottom: 4px; display: block; }
   .trap-wrap {
     margin-top: 10px; padding: 11px; border-radius: 13px;
     background: color-mix(in srgb, var(--bg) 52%, transparent);
@@ -618,6 +671,144 @@
     // Safe HTML-escaped bold **text** + newline renderer
     return esc(s).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>");
   }
+  function splitReadablePoints(raw) {
+    const txt = String(raw ?? "").replace(/\r\n/g, "\n").trim();
+    if (!txt) return [];
+    // 1) Explicit newlines
+    let parts = txt.split(/\n+/).map(x => x.trim()).filter(Boolean);
+    if (parts.length > 1) return parts;
+    // 2) Explicit bullet or pipe separators
+    if (txt.includes(" • ")) {
+      parts = txt.split(/\s+•\s+/).map(x => x.trim()).filter(Boolean);
+      if (parts.length > 1) return parts;
+    }
+    if (txt.includes(" | ")) {
+      parts = txt.split(/\s+\|\s+/).map(x => x.trim()).filter(Boolean);
+      if (parts.length > 1) return parts;
+    }
+    // 3) Numbered inline markers like "(1) ... (2) ..."
+    if (/\(\s*1\s*\)\s+/.test(txt) && /\(\s*2\s*\)\s+/.test(txt)) {
+      const m = txt.match(/^(.*?)\s*(?=\(\s*1\s*\)\s+)/);
+      const out = [];
+      const lead = m && m[1] ? m[1].replace(/[:\-—\s]+$/, "").trim() : "";
+      const rest = m ? txt.slice(m[0].length) : txt;
+      if (lead) out.push(lead);
+      const segs = rest.split(/\s*(?=\(\s*\d+\s*\)\s+)/).map(x => x.trim()).filter(Boolean);
+      for (const sg of segs) out.push(sg);
+      if (out.length > 1) return out;
+    }
+    // 4) Semicolons outside parentheses when segments are substantive
+    const semiSegs = [];
+    let depth = 0, buf = "";
+    for (let i = 0; i < txt.length; i++) {
+      const ch = txt[i];
+      if (ch === "(" || ch === "[") depth++;
+      else if ((ch === ")" || ch === "]") && depth > 0) depth--;
+      if (depth === 0 && (ch === ";" || ch === "؛")) {
+        const piece = buf.trim();
+        if (piece) semiSegs.push(piece);
+        buf = "";
+        continue;
+      }
+      buf += ch;
+    }
+    if (buf.trim()) semiSegs.push(buf.trim());
+    if (semiSegs.length > 1 && semiSegs.every(p => p.length >= 16)) {
+      return semiSegs;
+    }
+    // 5) Multi-sentence prose (> 90 chars): split safely outside abbreviations, initials & decimals
+    if (txt.length > 90) {
+      const abbrev = /\b(?:e\.g|i\.e|vs|Dr|Mr|Mrs|Ms|St|No|approx|min|max|Fig|Tab|etc|cf|s|C|vol|p|pp|ed|inc|ltd|Jr|Sr|ref|Refs)\.$/i;
+      const sents = [];
+      let start = 0;
+      for (let i = 0; i < txt.length - 2; i++) {
+        const ch = txt[i];
+        if ((ch === "." || ch === "!" || ch === "?" || ch === "؟") && /\s/.test(txt[i + 1])) {
+          const prev = txt.slice(Math.max(0, i - 10), i + 1);
+          const next = txt.slice(i + 1).match(/^\s+([A-Z\u0600-\u06FF])/);
+          if (!next) continue;
+          const isInitial = /(?:^|\s)[A-Z]\.$/.test(prev);
+          const isDecimal = /\d\.$/.test(prev) && !/[A-Z\u0600-\u06FF]/.test(next[1]);
+          if (ch === "." && (abbrev.test(prev) || abbrev.test(prev.replace(/^\S*\s+/, "")) || isInitial || isDecimal)) continue;
+          const piece = txt.slice(start, i + 1).trim();
+          if (piece.length >= 22) {
+            sents.push(piece);
+            start = i + 1;
+          }
+        }
+      }
+      const tail = txt.slice(start).trim();
+      if (tail) sents.push(tail);
+      if (sents.length > 1) return sents;
+    }
+    return [txt];
+  }
+  function stripListPrefix(p) {
+    return String(p || "").replace(/^(?:[•\-*]\s+|\(\s*\d+\s*\)\s+)/, "").trim();
+  }
+  function fmtBulletBlock(raw, dir = "ltr", tone = "") {
+    const pts = splitReadablePoints(raw);
+    if (!pts.length) return "";
+    if (pts.length === 1) {
+      return `<div dir="${dir}" style="text-align:${dir === "rtl" ? "right" : "left"};line-height:${dir === "rtl" ? "1.7" : "1.58"}">${fmt(pts[0])}</div>`;
+    }
+    return `<ul class="pt-list ${dir} ${tone}" dir="${dir}" style="text-align:${dir === "rtl" ? "right" : "left"}">${pts.map(p => `<li class="pt-item">${fmt(stripListPrefix(p))}</li>`).join("")}</ul>`;
+  }
+  function fmtCoreRuleBlock(raw, dir = "ltr") {
+    const pts = splitReadablePoints(raw);
+    if (!pts.length) return "";
+    const leadCls = dir === "rtl" ? "core-lead-ar" : "core-lead-en";
+    const lead = `<div class="${leadCls}" dir="${dir}" style="text-align:${dir === "rtl" ? "right" : "left"}">${fmt(stripListPrefix(pts[0]))}</div>`;
+    if (pts.length === 1) return lead;
+    const rest = pts.slice(1);
+    return `${lead}<ul class="pt-list ${dir} teal" dir="${dir}" style="text-align:${dir === "rtl" ? "right" : "left"};font-size:${dir === "rtl" ? "13.2px" : "12.8px"};color:var(--muted)">${rest.map(p => `<li class="pt-item">${fmt(stripListPrefix(p))}</li>`).join("")}</ul>`;
+  }
+  function buildWrongCardHTML(wk, wv) {
+    const parts = String(wv || "").split("\n").map(x => x.trim()).filter(Boolean);
+    if (parts.length > 1) {
+      const enHtml = fmtBulletBlock(parts[0], "ltr", "");
+      const arHtml = fmtBulletBlock(parts.slice(1).join("\n"), "rtl", "");
+      return `<div class="wrong-card"><div class="wrong-head"><span class="wrong-badge">${esc(wk)}</span><div style="flex:1;min-width:0">${enHtml}</div></div><div class="wrong-ar">${arHtml}</div></div>`;
+    }
+    const isAr = /[\u0600-\u06FF]/.test(String(wv || ""));
+    if (isAr) {
+      return `<div class="wrong-card"><div style="display:flex;align-items:flex-start;gap:8px;direction:rtl;text-align:right;font-size:12.7px;line-height:1.65"><span class="wrong-badge">${esc(wk)}</span><div style="flex:1;min-width:0">${fmtBulletBlock(wv, "rtl", "")}</div></div></div>`;
+    }
+    return `<div class="wrong-card"><div class="wrong-head"><span class="wrong-badge">${esc(wk)}</span><div style="flex:1;min-width:0">${fmtBulletBlock(wv, "ltr", "")}</div></div></div>`;
+  }
+  function buildQExplainBlocks(q, wrongEntries) {
+    const whyBlock = `
+      <div style="margin-bottom:8px">
+        ${q.why_en ? `<div dir="ltr" style="text-align:left;font-size:12.8px;margin-bottom:6px"><span class="note-sub-hdr" style="color:var(--ok-text)">✅ Why ${esc(q.ans)} is right:</span>${fmtBulletBlock(q.why_en, "ltr", "ok")}</div>` : ""}
+        ${q.why_ar ? `<div dir="rtl" style="text-align:right;font-size:13.1px"><span class="note-sub-hdr" style="color:var(--ok-text)">الصح ليه:</span>${fmtBulletBlock(q.why_ar, "rtl", "ok")}</div>` : ""}
+      </div>`;
+    const ruleBlock = (q.rule_en || q.rule_ar) ? `
+      <div class="core-rule-box">
+        <div class="core-rule-hdr">
+          <span>📘 القاعدة الأساسية المستفادة</span>
+          <span style="direction:ltr">Core Exam Rule</span>
+        </div>
+        ${q.rule_en ? fmtCoreRuleBlock(q.rule_en, "ltr") : ""}
+        ${(q.rule_en && q.rule_ar) ? `<div class="core-rule-sep"></div>` : ""}
+        ${q.rule_ar ? fmtCoreRuleBlock(q.rule_ar, "rtl") : ""}
+      </div>` : "";
+    const wrongBlock = wrongEntries.length ? `
+      <div style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--line)">
+        <div style="font-weight:900;color:var(--bad-text);font-size:12.5px;margin-bottom:6px;direction:rtl;text-align:right">❌ ليه باقي الاختيارات غلط (Why Others Are Wrong)</div>
+        ${wrongEntries.map(([wk, wv]) => buildWrongCardHTML(wk, wv)).join("")}
+      </div>` : "";
+    const trapBlock = (q.trap_en || q.trap_ar) ? `
+      <div style="margin-top:9px;padding:10px 12px;border-radius:10px;background:var(--trap-bg);border:1px solid var(--trap-bd);border-inline-start:4px solid var(--trap-title);font-size:12.5px">
+        <div style="font-weight:900;color:var(--trap-title);font-size:12.4px;margin-bottom:6px;display:flex;justify-content:space-between;gap:6px"><span>⚠️ فخ الامتحان والتريكة</span><span style="direction:ltr">PEBC Trap &amp; Trick</span></div>
+        ${q.trap_en ? `<div dir="ltr" style="text-align:left;color:var(--text);margin-bottom:${q.trap_ar ? "6px" : "0"}">${fmtBulletBlock(q.trap_en, "ltr", "trap")}</div>` : ""}
+        ${q.trap_ar ? `<div dir="rtl" style="text-align:right;color:var(--trap-ar);font-weight:600">${fmtBulletBlock(q.trap_ar, "rtl", "trap")}</div>` : ""}
+      </div>` : "";
+    const auditBlock = q.auditNote ? `
+      <div class="en" style="margin-top:8px;padding:6px 9px;border-radius:9px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.38);font-size:11.6px">
+        <b>🩺 Canada 2026 Audit Note:</b> ${esc(q.auditNote)}
+      </div>` : "";
+    return whyBlock + ruleBlock + wrongBlock + trapBlock + auditBlock;
+  }
   function parseTrapParts(txt) {
     if (!txt) return null;
     const raw = String(txt).replace(/\r\n/g, "\n").trim();
@@ -651,9 +842,10 @@
       if (raw.includes(" • ")) parts = raw.split(/\s+•\s+/);
       else if (raw.includes(" | ")) parts = raw.split(/\s+\|\s+/);
       else if (/\s+—\s+OR\s+|\s+—\s+أو\s+/.test(raw)) parts = raw.split(/\s+—\s+(?=OR\s+|أو\s+)/);
+      else parts = splitReadablePoints(raw);
     }
     if (parts.length > 1) {
-      return parts.map(p => `<div class="trap-bul">${fmt(p.replace(/^[•\-*]\s*/, "").trim())}</div>`).join("");
+      return parts.map(p => `<div class="trap-bul">${fmt(stripListPrefix(p))}</div>`).join("");
     }
     return fmt(raw);
   }
@@ -685,8 +877,8 @@
     }
     return `
       <div class="note-box exc">
-        ${enText ? `<div class="en-line"><strong>Trap / Technique:</strong><br>${fmt(enText)}</div>` : ""}
-        ${arText ? `<div class="ar-line"><strong>فخ وتكنيك الامتحان:</strong><br>${fmt(arText)}</div>` : ""}
+        ${enText ? `<div class="en-line"><span class="note-sub-hdr">⚠️ Trap / Technique:</span>${fmtBulletBlock(enText, "ltr", "trap")}</div>` : ""}
+        ${arText ? `<div class="ar-line"><span class="note-sub-hdr">فخ وتكنيك الامتحان:</span>${fmtBulletBlock(arText, "rtl", "trap")}</div>` : ""}
       </div>`;
   }
   function toast(msg) {
@@ -782,15 +974,15 @@
         <summary>📌 قواعد فرعية (${subs.length})</summary>
         ${subs.map(sp => `
           <div class="sub-item">
-            <div class="sub-en">${fmt(sp[0])}</div>
-            <div class="sub-ar">${fmt(sp[1])}</div>
+            <div class="sub-en">${fmtBulletBlock(sp[0], "ltr", "")}</div>
+            <div class="sub-ar">${fmtBulletBlock(sp[1], "rtl", "")}</div>
           </div>`).join("")}
       </details>` : "";
 
     const whyHTML = (r.why_en || r.why_ar) ? `
       <div class="note-box why">
-        ${r.why_en ? `<div class="en-line"><strong>Why:</strong> ${fmt(r.why_en)}</div>` : ""}
-        ${r.why_ar ? `<div class="ar-line"><strong>السبب الطبي:</strong> ${fmt(r.why_ar)}</div>` : ""}
+        ${r.why_en ? `<div class="en-line"><span class="note-sub-hdr">🩺 Why:</span>${fmtBulletBlock(r.why_en, "ltr", "")}</div>` : ""}
+        ${r.why_ar ? `<div class="ar-line"><span class="note-sub-hdr">السبب الطبي:</span>${fmtBulletBlock(r.why_ar, "rtl", "")}</div>` : ""}
       </div>` : "";
 
     const excHTML = buildTrapHTML(r.exc_en, r.exc_ar);
@@ -810,8 +1002,8 @@
           </div>
         </div>
         <h3 class="rule-title-en">${fmt(r.title_en)}</h3>
-        <div class="en-box">${fmt(r.en)}</div>
-        <div class="ar-box">${fmt(r.ar)}</div>
+        <div class="en-box">${fmtCoreRuleBlock(r.en, "ltr")}</div>
+        <div class="ar-box">${fmtCoreRuleBlock(r.ar, "rtl")}</div>
         ${whyHTML}
         ${subsHTML}
         ${excHTML}
@@ -1204,30 +1396,8 @@
               </div>
               ${picked ? `
                 <div style="margin-top:10px;border-radius:11px;padding:10px;background:${isRight ? "rgba(16,185,129,0.10)" : "rgba(239,68,68,0.10)"};border:1px solid ${isRight ? "rgba(16,185,129,0.38)" : "rgba(239,68,68,0.38)"}">
-                  <div style="font-weight:800;font-size:12.8px;margin-bottom:6px">${isRight ? "✅ إجابة صحيحة!" : `❌ الإجابة الصحيحة: ${q.ans}`}</div>
-                  ${q.why_en ? `<div class="en" dir="ltr" style="font-size:12.6px;line-height:1.58;text-align:left;margin-bottom:4px"><b style="color:var(--ok-text)">✅ Why ${esc(q.ans)} is right:</b> ${esc(q.why_en)}</div>` : ""}
-                  <div class="ar" dir="rtl" style="font-size:12.8px;line-height:1.62;text-align:right"><b>الصح ليه:</b> ${esc(q.why_ar)}</div>
-                  ${(q.rule_en || q.rule_ar) ? `
-                    <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(20,184,166,0.12);border:1px solid rgba(20,184,166,0.42)">
-                      <div style="font-weight:800;color:var(--teal-text);font-size:12px;margin-bottom:3px">📘 القاعدة الأساسية المستفادة (Core Rule)</div>
-                      ${q.rule_en ? `<div dir="ltr" style="font-size:12.2px;line-height:1.52;text-align:left;color:var(--text)">${esc(q.rule_en)}</div>` : ""}
-                      ${q.rule_ar ? `<div dir="rtl" style="font-size:12.3px;line-height:1.58;text-align:right;color:var(--muted);margin-top:2px">${esc(q.rule_ar)}</div>` : ""}
-                    </div>` : ""}
-                  ${wrongEntries.length ? `
-                    <div class="ar" style="margin-top:8px;padding-top:7px;border-top:1px dashed var(--line);font-size:12.3px;line-height:1.58">
-                      <div style="font-weight:800;color:var(--bad-text);margin-bottom:4px">❌ ليه باقي الاختيارات غلط (Why Others Are Wrong):</div>
-                      ${wrongEntries.map(([wk, wv]) => { const parts = String(wv||"").split("\n").map(x=>x.trim()).filter(Boolean); if (parts.length > 1) { return `<div style="margin-bottom:6px"><div dir="ltr" style="text-align:left;color:var(--text)"><b style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(parts[0])}</div>${parts.slice(1).map(p => `<div dir="rtl" style="text-align:right;color:var(--muted);margin-top:1px">${esc(p)}</div>`).join("")}</div>`; } const isAr = /[\u0600-\u06FF]/.test(String(wv||"")); return `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"};margin-bottom:3px"><b dir="ltr" style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(wv)}</div>`; }).join("")}
-                    </div>` : ""}
-                  ${(q.trap_en || q.trap_ar) ? `
-                    <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:var(--trap-bg);border:1px solid var(--trap-bd);font-size:12.2px">
-                      <div style="font-weight:800;color:var(--trap-title);margin-bottom:2px">⚠️ فخ الامتحان والتريكة (PEBC Trap &amp; Trick)</div>
-                      ${q.trap_en ? `<div dir="ltr" style="text-align:left;line-height:1.5;color:var(--text)">${esc(q.trap_en)}</div>` : ""}
-                      ${q.trap_ar ? `<div dir="rtl" style="text-align:right;line-height:1.56;color:var(--trap-ar);margin-top:2px;font-weight:600">${esc(q.trap_ar)}</div>` : ""}
-                    </div>` : ""}
-                  ${q.auditNote ? `
-                    <div class="en" style="margin-top:7px;padding:6px 9px;border-radius:9px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.38);font-size:11.6px">
-                      <b>🩺 Canada 2026 Audit Note:</b> ${esc(q.auditNote)}
-                    </div>` : ""}
+                  <div style="font-weight:900;font-size:13.2px;margin-bottom:8px">${isRight ? "✅ إجابة صحيحة!" : `❌ الإجابة الصحيحة: ${q.ans}`}</div>
+                  ${buildQExplainBlocks(q, wrongEntries)}
                 </div>` : ""}
             </article>`;
         }).join("") || `<div class="empty">لا توجد أسئلة مطابقة لهذا الفلتر.</div>`}
@@ -2473,30 +2643,8 @@
                 <span class="chip">${starStore[q.id] ? "⭐ مميزة" : "❌ خطأ"}</span>
               </div>
               <div class="en" style="font-weight:700;margin:6px 0 8px">${esc(q.q)}</div>
-              <div style="font-size:12.4px;margin-bottom:6px;direction:ltr;text-align:left"><b>✅ Answer ${esc(q.ans)}:</b> ${esc((q.opts||{})[q.ans]||"")}</div>
-              ${q.why_en ? `<div class="en" dir="ltr" style="font-size:12.3px;line-height:1.55;text-align:left;margin-bottom:4px"><b style="color:var(--ok-text)">✅ Why ${esc(q.ans)} is right:</b> ${esc(q.why_en)}</div>` : ""}
-              <div class="ar" dir="rtl" style="font-size:12.5px;line-height:1.6;text-align:right"><b>الصح ليه:</b> ${esc(q.why_ar)}</div>
-              ${(q.rule_en || q.rule_ar) ? `
-                <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:rgba(20,184,166,0.12);border:1px solid rgba(20,184,166,0.42)">
-                  <div style="font-weight:800;color:var(--teal-text);font-size:12px;margin-bottom:3px">📘 القاعدة الأساسية المستفادة (Core Rule)</div>
-                  ${q.rule_en ? `<div dir="ltr" style="font-size:12px;line-height:1.5;text-align:left;color:var(--text)">${esc(q.rule_en)}</div>` : ""}
-                  ${q.rule_ar ? `<div dir="rtl" style="font-size:12.1px;line-height:1.56;text-align:right;color:var(--muted);margin-top:2px">${esc(q.rule_ar)}</div>` : ""}
-                </div>` : ""}
-              ${wrongEntries.length ? `
-                <div class="ar" style="margin-top:8px;padding-top:6px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted)">
-                  <div style="font-weight:800;color:var(--bad-text);margin-bottom:4px">❌ ليه باقي الاختيارات غلط (Why Others Are Wrong):</div>
-                  ${wrongEntries.map(([wk,wv])=>{ const parts = String(wv||"").split("\n").map(x=>x.trim()).filter(Boolean); if (parts.length > 1) { return `<div style="margin-bottom:5px"><div dir="ltr" style="text-align:left;color:var(--text)"><b style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(parts[0])}</div>${parts.slice(1).map(p => `<div dir="rtl" style="text-align:right;color:var(--muted);margin-top:1px">${esc(p)}</div>`).join("")}</div>`; } const isAr = /[\u0600-\u06FF]/.test(String(wv||"")); return `<div dir="${isAr ? "rtl" : "ltr"}" style="text-align:${isAr ? "right" : "left"};margin-bottom:3px"><b dir="ltr" style="color:var(--accent-strong)">${esc(wk)}.</b> ${esc(wv)}</div>`; }).join("")}
-                </div>` : ""}
-              ${(q.trap_en || q.trap_ar) ? `
-                <div style="margin-top:8px;padding:8px 10px;border-radius:9px;background:var(--trap-bg);border:1px solid var(--trap-bd);font-size:12px">
-                  <div style="font-weight:800;color:var(--trap-title);margin-bottom:2px">⚠️ فخ الامتحان والتريكة (PEBC Trap &amp; Trick)</div>
-                  ${q.trap_en ? `<div dir="ltr" style="text-align:left;line-height:1.5;color:var(--text)">${esc(q.trap_en)}</div>` : ""}
-                  ${q.trap_ar ? `<div dir="rtl" style="text-align:right;line-height:1.56;color:var(--trap-ar);margin-top:2px;font-weight:600">${esc(q.trap_ar)}</div>` : ""}
-                </div>` : ""}
-              ${q.auditNote ? `
-                <div class="en" style="margin-top:7px;padding:6px 9px;border-radius:9px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.38);font-size:11.6px">
-                  <b>🩺 Canada 2026 Audit Note:</b> ${esc(q.auditNote)}
-                </div>` : ""}
+              <div style="font-size:12.6px;margin-bottom:8px;direction:ltr;text-align:left"><b>✅ Answer ${esc(q.ans)}:</b> ${esc((q.opts||{})[q.ans]||"")}</div>
+              ${buildQExplainBlocks(q, wrongEntries)}
             </article>`;
         }).join("") || `<div class="empty">🎉 ممتاز! مفيش أخطاء أو أسئلة مميزة حاليًا — كل إجاباتك صح!</div>`}
       </div>`;
