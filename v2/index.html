@@ -1849,13 +1849,13 @@
       <button id="goStudyLab" type="button" class="tool-tile" style="width:100%;margin-bottom:10px;cursor:pointer;font-family:inherit;text-align:right;border:1.5px solid rgba(245,158,11,0.60);background:linear-gradient(135deg,var(--gold-soft),rgba(20,184,166,0.12))">
         <span class="ico">🚀</span>
         <span class="ttl" style="color:var(--gold)">مركز التثبيت السريع — اقرأ خفيف وحلّ فوراً!</span>
-        <span class="dsc">تحدي الاستثناءات (60) • سبرينت 3 سطور ثم سؤال (5) • الأرقام القاتلة (50) • تلميح الفخ • الربط الذهني (28)</span>
+        <span class="dsc">تحدي الاستثناءات (126 — 107/107 موضوع) • سبرينت 3 سطور ثم سؤال (5) • الأرقام القاتلة (100) • تلميح الفخ • الربط الذهني (50)</span>
       </button>
       <div class="tools-grid">
         <button class="tool-tile" id="goNC11" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(56,189,248,0.45)"><span class="ico">🧴</span><span class="ttl">أشكال الأدوية (NC-11)</span><span class="dsc">الأقراص، ER/SR/EC، الحقن، والتحويلات</span></button>
         <button class="tool-tile" id="goLabsHub" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(20,184,166,0.45)"><span class="ico">🩺</span><span class="ttl">التحاليل SI والحاسبة (27 كارت)</span><span class="dsc">CrCl / Ca / Na / Phenytoin / INR</span></button>
         <button class="tool-tile" id="goCheatSheet" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(245,158,11,0.45)"><span class="ico">⚡</span><span class="ttl">ورقة آخر أسبوع (100)</span><span class="dsc">الأرقام والفخاخ وتحديثات كندا 2025–2027</span></button>
-        <button class="tool-tile" id="goBigPillars" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(167,139,250,0.45)"><span class="ico">🏛️</span><span class="ttl">الأعمدة الكبرى (12 + 24 + 28)</span><span class="dsc">الدروس الكبرى والسيناريوهات والتحويلات</span></button>
+        <button class="tool-tile" id="goBigPillars" style="cursor:pointer;font-family:inherit;text-align:right;border-color:rgba(167,139,250,0.45)"><span class="ico">🏛️</span><span class="ttl">الأعمدة الكبرى (12 + 32 + 58 + 20)</span><span class="dsc">الدروس الكبرى، الأمراض المشتركة، التحويلات ومقارنات مين ضد مين</span></button>
         <button class="tool-tile" id="goMocksHub" style="cursor:pointer;font-family:inherit;text-align:right"><span class="ico">🏆</span><span class="ttl">الامتحانات التجريبية (644 حالة)</span><span class="dsc">Mock 1 / 2 / 3 وFIN-05 وFIN-07</span></button>
         <button class="tool-tile" id="goMock90" style="cursor:pointer;font-family:inherit;text-align:right"><span class="ico">⏱️</span><span class="ttl">امتحان 2026 المصغر (90 سؤال)</span><span class="dsc">مؤقت 120 دقيقة للتدريب السريع</span></button>
       </div>
@@ -1954,7 +1954,7 @@
   }
 
   let CS_DATA = null, csCat = "ALL", csQuery = "";
-  let BP_DATA = null, bpSub = "pillars", bpQuery = "", bpSwCat = "ALL";
+  let BP_DATA = null, bpSub = "pillars", bpQuery = "", bpSwCat = "ALL", bpH2hCat = "ALL";
 
   async function openCheatSheetView() {
     const view = $("view-families");
@@ -2022,10 +2022,16 @@
       catch (e) { view.innerHTML = `<div class="empty">⚠️ تعذر تحميل البيانات (${esc(e.message)}).</div>`; return; }
     }
     const swCats = ["ALL", ...new Set((BP_DATA.switches || []).map(s => s[0]))];
+    const h2hAll = BP_DATA.headToHead || [];
+    const h2hCats = ["ALL", ...new Set(h2hAll.map(h => h.cat))];
+    const pLen = (BP_DATA.pillars || []).length;
+    const cLen = (BP_DATA.comorbid || []).length;
+    const sLen = (BP_DATA.switches || []).length;
+    const hLen = h2hAll.length;
     const buildBpBody = () => {
       const q = bpQuery.trim().toLowerCase();
       if (bpSub === "pillars") {
-        const list = (BP_DATA.pillars || []).filter(p => !q || `${p.id} ${p.title_en} ${p.title_ar} ${p.target_en} ${p.ar_summary}`.toLowerCase().includes(q));
+        const list = (BP_DATA.pillars || []).filter(p => !q || `${p.id} ${p.title_en} ${p.title_ar} ${p.target_en} ${p.ar_summary} ${(p.traps||[]).join(" ")}`.toLowerCase().includes(q));
         return `<div class="rules-list">${list.map(p => `
           <details class="rule-card" style="cursor:pointer">
             <summary style="list-style:none">
@@ -2037,7 +2043,7 @@
               <div class="en" style="font-size:12.8px;margin-bottom:6px;direction:ltr;text-align:left"><b>Target:</b> ${esc(p.target_en || "")}</div>
               ${(p.steps || []).map(st => `<div style="margin-bottom:6px;direction:ltr;text-align:left;font-size:12.6px"><b>${esc(st[0])}:</b> ${esc(st[1])}</div>`).join("")}
               <div class="ar" style="margin-top:8px;padding:7px 9px;border-radius:9px;background:rgba(20,184,166,0.10);font-size:12.8px"><b>الخلاصة بالعربي:</b> ${esc(p.ar_summary || "")}</div>
-              ${(p.traps || []).length ? `<div style="margin-top:7px;padding:7px 9px;border-radius:9px;background:rgba(245,158,11,0.12);font-size:12.3px;direction:ltr;text-align:left"><b>⚠️ Exam Traps:</b><br>${p.traps.map(t => `• ${esc(t)}`).join("<br>")}</div>` : ""}
+              ${(p.traps || []).length ? `<div style="margin-top:7px;padding:7px 9px;border-radius:9px;background:var(--gold-soft);border:1px solid rgba(245,158,11,0.38);font-size:12.3px;direction:ltr;text-align:left;color:var(--text)"><b style="color:var(--gold)">⚠️ Exam Traps:</b><br>${p.traps.map(t => `• ${esc(t)}`).join("<br>")}</div>` : ""}
             </div>
           </details>`).join("") || `<div class="empty">لا توجد نتائج.</div>`}</div>`;
       } else if (bpSub === "comorbid") {
@@ -2046,41 +2052,70 @@
           <article class="rule-card">
             <div class="rule-head"><span class="chip">${esc(c[1])}</span><span class="badge-tier t1">${esc(c[2])}</span><span class="chip">${esc(c[3])}</span></div>
             <div class="en" style="font-size:13px;font-weight:700;direction:ltr;text-align:left">✅ ${esc(c[4])}</div>
-            <div class="en" style="font-size:12.4px;color:#fca5a5;margin-top:3px;direction:ltr;text-align:left">${esc(c[5])}</div>
+            <div class="en" style="font-size:12.4px;color:var(--bad-text);margin-top:3px;direction:ltr;text-align:left">${esc(c[5])}</div>
             <div class="ar" style="margin-top:5px;font-size:12.8px">${esc(c[6])}</div>
           </article>`).join("") || `<div class="empty">لا توجد نتائج.</div>`}</div>`;
+      } else if (bpSub === "h2h") {
+        const list = h2hAll.filter(h => (bpH2hCat === "ALL" || h.cat === bpH2hCat) && (!q || `${h.id} ${h.cat} ${h.title_en} ${h.title_ar} ${(h.cols||[]).join(" ")} ${(h.rows||[]).flat().join(" ")} ${h.ar_tip}`.toLowerCase().includes(q)));
+        return `
+          <div class="filter-bar" style="margin-bottom:8px">${h2hCats.map(k => `<button class="fbtn ${bpH2hCat===k?"active":""}" data-bph2h="${esc(k)}">${k==="ALL"?`الكل (${hLen})`:esc(k)}</button>`).join("")}</div>
+          <div class="rules-list">${list.map(h => `
+            <article class="rule-card">
+              <div class="rule-head"><span class="badge-tier t1">${esc(h.id)}</span><span class="chip teal">${esc(h.cat)}</span></div>
+              <div class="en" style="font-weight:800;font-size:13.2px;direction:ltr;text-align:left;margin-bottom:2px">${esc(h.title_en)}</div>
+              <div class="ar" style="font-weight:700;font-size:12.8px;color:var(--accent-strong);margin-bottom:7px">${esc(h.title_ar)}</div>
+              <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;direction:ltr;margin-bottom:7px">
+                <table style="width:100%;border-collapse:collapse;font-size:12px;min-width:460px;background:var(--card2);border-radius:9px;overflow:hidden">
+                  <thead>
+                    <tr>${(h.cols||[]).map((col,ci) => `<th style="padding:7px 8px;text-align:left;border-bottom:1.5px solid var(--line);color:${ci===0?"var(--muted)":"var(--accent-strong)"};font-weight:800;white-space:nowrap">${esc(col)}</th>`).join("")}</tr>
+                  </thead>
+                  <tbody>
+                    ${(h.rows||[]).map(r => `<tr>${r.map((cell,ci) => `<td style="padding:7px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);color:var(--text);font-weight:${ci===0?"700":"500"};line-height:1.45">${esc(cell)}</td>`).join("")}</tr>`).join("")}
+                  </tbody>
+                </table>
+              </div>
+              <div style="background:var(--gold-soft);border:1px solid rgba(245,158,11,0.40);border-radius:9px;padding:7px 9px;font-size:12.5px;color:var(--text);line-height:1.6">
+                <b style="color:var(--gold)">👑 الخلاصة الفاصلة:</b> ${esc(h.ar_tip)}
+              </div>
+            </article>`).join("") || `<div class="empty">لا توجد مقارنات مطابقة.</div>`}</div>`;
       } else {
         const list = (BP_DATA.switches || []).filter(s => (bpSwCat === "ALL" || s[0] === bpSwCat) && (!q || s.join(" ").toLowerCase().includes(q)));
         return `
-          <div class="filter-bar" style="margin-bottom:8px">${swCats.map(k => `<button class="fbtn ${bpSwCat===k?"active":""}" data-bpsw="${esc(k)}">${k==="ALL"?"الكل":esc(k)}</button>`).join("")}</div>
+          <div class="filter-bar" style="margin-bottom:8px">${swCats.map(k => `<button class="fbtn ${bpSwCat===k?"active":""}" data-bpsw="${esc(k)}">${k==="ALL"?`الكل (${sLen})`:esc(k)}</button>`).join("")}</div>
           <div class="rules-list">${list.map(s => `
             <article class="rule-card">
               <div class="rule-head"><span class="badge-tier t2">${esc(s[0])}</span></div>
               <div class="en" style="font-weight:700;font-size:13px;direction:ltr;text-align:left">${esc(s[1])}</div>
-              <div class="en" style="font-size:12.6px;color:var(--accent-strong);margin-top:3px;direction:ltr;text-align:left">${/^switch\s+to\b/i.test(String(s[2] || "").trim()) ? esc(s[2]) : `<b>Switch to:</b> ${esc(s[2])}`}</div>
-              <div class="ar" style="margin-top:5px;font-size:12.8px">${esc(s[3])}</div>
+              <div class="en" style="font-size:12.6px;color:var(--accent-strong);margin-top:3px;direction:ltr;text-align:left;line-height:1.5">${/^switch\s+to\b/i.test(String(s[2] || "").trim()) ? esc(s[2]) : `<b>Action:</b> ${esc(s[2])}`}</div>
+              <div class="ar" style="margin-top:5px;font-size:12.8px;line-height:1.6">${esc(s[3])}</div>
             </article>`).join("") || `<div class="empty">لا توجد نتائج.</div>`}</div>`;
       }
     };
     view.innerHTML = `
       <button class="back-btn" id="bpBack">→ رجوع للعائلات والأدوات</button>
       <div class="hero" style="margin-bottom:10px">
-        <h1>🏛️ الأعمدة الكبرى (أوفلاين)</h1>
-        <p>12 درساً كبيراً • 24 سيناريو أمراض مشتركة • 28 تحويلة دوائية سريعة.</p>
+        <h1>🏛️ الأعمدة الكبرى (أوفلاين — محدّث 2026)</h1>
+        <p>${pLen} درساً كبيراً • ${cLen} سيناريو أمراض مشتركة • ${sLen} تحويلة دوائية • ${hLen} مقارنة مين ضد مين.</p>
       </div>
       <div class="filter-bar" style="margin-bottom:8px">
-        <button class="fbtn ${bpSub==="pillars"?"active":""}" data-bpsub="pillars">📘 12 درساً كبرى</button>
-        <button class="fbtn ${bpSub==="comorbid"?"active":""}" data-bpsub="comorbid">🩺 24 أمراض مشتركة</button>
-        <button class="fbtn ${bpSub==="switches"?"active":""}" data-bpsub="switches">🔄 28 تحويلة دوائية</button>
+        <button class="fbtn ${bpSub==="pillars"?"active":""}" data-bpsub="pillars">📘 ${pLen} درساً كبرى</button>
+        <button class="fbtn ${bpSub==="comorbid"?"active":""}" data-bpsub="comorbid">🩺 ${cLen} أمراض مشتركة</button>
+        <button class="fbtn ${bpSub==="switches"?"active":""}" data-bpsub="switches">🔄 ${sLen} تحويلة دوائية</button>
+        <button class="fbtn ${bpSub==="h2h"?"active":""}" data-bpsub="h2h">⚔️ ${hLen} مين ضد مين؟</button>
       </div>
       <div style="margin-bottom:10px">
-        <input id="bpSearch" class="search-input" type="search" style="margin-bottom:0" placeholder="ابحث (مثلاً: pregnancy, HTN, cough, CKD)..." value="${esc(bpQuery)}">
+        <input id="bpSearch" class="search-input" type="text" inputmode="search" style="margin-bottom:0" placeholder="ابحث (مثلاً: warfarin, ARNI, neffy, tamoxifen, fluoxetine, CSR)..." value="${esc(bpQuery)}">
       </div>
       <div id="bpBody">${buildBpBody()}</div>`;
     window.scrollTo({ top: 0, behavior: "instant" });
     const bindBpSw = () => {
       $("bpBody").querySelectorAll("[data-bpsw]").forEach(b => b.addEventListener("click", () => {
         bpSwCat = b.dataset.bpsw;
+        $("bpBody").innerHTML = buildBpBody();
+        bindBpSw();
+      }));
+      $("bpBody").querySelectorAll("[data-bph2h]").forEach(b => b.addEventListener("click", () => {
+        bpH2hCat = b.dataset.bph2h;
         $("bpBody").innerHTML = buildBpBody();
         bindBpSw();
       }));
