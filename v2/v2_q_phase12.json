@@ -3493,17 +3493,22 @@
         "E": "Identical refill"
       },
       "ans": "A",
-      "why_ar": "أي تغيير علاجي.",
+      "why_ar": "(1) أي تغيير علاجي في الروشتة — زي تغيير جرعة amlodipine من 5 مجم إلى 10 مجم — بيحتاج تقييم إكلينيكي ومراجعة الصيدلي قبل الصرف! أما المهام الكتابية والتقنية (تغيير عنوان، سعر، إعادة طباعة ملصق، إعادة صرف مطابقة) فممكن الفني المرخص يعملها.",
       "wrong": {
-        "B": "تحديث بيانات مش قرار علاجي.",
-        "C": "عمل إداري؛ الفني يقدر يرد.",
-        "D": "إداري من غير تغيير علاجي.",
-        "E": "refill مطابق ممكن الفني يجهزه ضمن صلاحياته؛ التغيير في الجرعة هو اللي محتاج صيدلي."
+        "B": "Updating a patient address is a routine clerical task.\nتعديل العنوان مهمة إدارية روتينية.",
+        "C": "Answering a price inquiry does not require clinical pharmacist review.\nالاستفسار عن السعر مش بيحتاج تقييم إكلينيكي.",
+        "D": "Reprinting an identical prescription label is a technical task.\nإعادة طباعة نفس الملصق مهمة تقنية.",
+        "E": "An unchanged identical refill can be processed technically before final clinical checks per protocol.\nإعادة الصرف المطابقة تماماً مهمة تقنية."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "الفني يتأكد من الدقة التقنية؛ الصيدلي مسؤول عن الملاءمة الإكلينيكية.",
       "source": "NAPRA tech scope",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Any THERAPEUTIC change on a prescription—such as a DOSE CHANGE from amlodipine 5 mg to 10 mg—requires clinical judgment and PHARMACIST review before processing/dispensing! Routine clerical tasks (address update, price check, label reprint, identical refill check) can be handled by a regulated technician.",
+      "rule_en": "Technician vs Pharmacist boundary = ANY therapeutic change (dose, drug, strength, frequency) requires PHARMACIST clinical review.",
+      "rule_ar": "حدود الفني والصيدلي = أي تغيير علاجي (جرعة أو دواء أو تركيز) يحتاج مراجعة الصيدلي الإكلينيكية فوراً.",
+      "trap_en": "Regulated technicians verify technical accuracy (right drug/strength/label); pharmacists own clinical appropriateness!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-021",
@@ -3544,17 +3549,22 @@
         "E": "Dextromethorphan"
       },
       "ans": "D",
-      "why_ar": "pseudoephedrine = precursor → Behind the counter (NAPRA: alone = Schedule II, in combination = Schedule III; no prescription needed) ومقيد الكمية.",
+      "why_ar": "(1) السودوإفيدرين (Pseudoephedrine — لوحده أو في تركيبة) مادة أولية (Precursor) بتُستخدم بشكل غير قانوني لتصنيع الميثامفيتامين، عشان كده بيتحط ورا الكاونتر وبيتراقب بكمياته حسب لوائح Precursor Control وNAPRA!",
       "wrong": {
-        "A": "OTC.",
-        "B": "unscheduled (بيتباع حر).",
-        "C": "OTC.",
-        "E": "OTC (abuse ممكن بس مش precursor)."
+        "A": "Naproxen 220 mg is an OTC NSAID, not a methamphetamine precursor.\nنابروكسين مش مادة أولية.",
+        "B": "Loratadine alone is a non-precursor antihistamine.\nلوراتادين لوحده مش مادة أولية.",
+        "C": "Diphenhydramine is a sedating antihistamine, not a methamphetamine precursor.\nديفينهيدرامين مش مادة أولية.",
+        "E": "Dextromethorphan is an antitussive (misuse potential exists), NOT a methamphetamine precursor.\nديكستروميثورفان مش مادة أولية للميثامفيتامين."
       },
-      "trap_ar": "dextromethorphan عشان abuse.",
+      "trap_ar": "فرّق بين pseudoephedrine (مادة أولية لتصنيع الميثامفيتامين) وبين باقي أدوية البرد والحساسية.",
       "source": "NAPRA schedules; Precursor Control Regs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) PSEUDOEPHEDRINE (alone or in combination, e.g., loratadine/pseudoephedrine) is a chemical PRECURSOR used illegally to manufacture methamphetamine—regulated under Canada's Precursor Control Regulations and kept behind the counter (NAPRA Schedule II single-ingredient, Schedule III in combination; watch provincial limits/quantity screening)!",
+      "rule_en": "Pseudoephedrine = methamphetamine precursor (Precursor Control Regulations; NAPRA Schedule II alone, III in combination; restrict large/suspicious sales).",
+      "rule_ar": "سودوإفيدرين = مادة أولية للميثامفيتامين (مقيد تحت Precursor Control وNAPRA Schedule II/III؛ راقب الكميات الكبيرة).",
+      "trap_en": "Do not confuse dextromethorphan (non-precursor antitussive, though watch misuse) or diphenhydramine with pseudoephedrine!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-047",
@@ -3568,17 +3578,22 @@
         "E": "Tell her it is for focus"
       },
       "ans": "D",
-      "why_ar": "لازم موافقة.",
+      "why_ar": "(1) سرية معلومات المريض بتسري بالكامل على الأطفال والكبار — ممنوع تماماً الإفصاح عن دواء الحفيد أو سببه للجدة بدون موافقة صريحة من الأهل/ولي الأمر (أو القاصر الناضج). وجّهها بلطف تسأل الأهل أو المريض.",
       "wrong": {
-        "A": "خرق سرية ومالوش علاقة بالسؤال.",
-        "B": "إفشاء لمعلومات صحية سرية من غير موافقة المريض.",
-        "C": "إفشاء لمعلومات صحية سرية من غير موافقة المريض.",
-        "E": "إفشاء لمعلومات صحية سرية من غير موافقة المريض."
+        "A": "Calling the school without authorization is a severe privacy breach.\nالاتصال بالمدرسة خرق خطير للسرية.",
+        "B": "Showing the profile breaches federal/provincial privacy legislation.\nإظهار الملف مخالفة خصوصية صريحة.",
+        "C": "Explaining ADHD treatment confirms the patient's diagnosis without consent.\nشرح علاج ADHD بيفشي التشخيص.",
+        "E": "Saying \"it is for focus\" still improperly discloses the indication.\nقول \"للتركيز\" برضه إفشاء غير مصرح به."
       },
-      "trap_ar": "تبان مساعدة.",
+      "trap_ar": "حتى تلميح بسيط زي \"ده للتركيز بس\" يعتبر خرقاً للسرية المهنية!",
       "source": "NAPRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Patient CONFIDENTIALITY strictly applies to minors and adults alike—NEVER disclose a grandchild's diagnosis or medication reason to a grandmother without explicit consent from the parent/guardian (or mature minor!). Politely refer her to the parents/patient.",
+      "rule_en": "Confidentiality rule = NEVER disclose medication or diagnosis to grandparents/relatives/schools without explicit consent; refer to parents/patient.",
+      "rule_ar": "قاعدة السرية = ممنوع إفشاء دواء أو تشخيص لأجداد أو أقارب أو مدرسة بدون إذن؛ وجّههم للأهل أو المريض.",
+      "trap_en": "Even saying \"it is just for focus\" (option E!) violates confidentiality by disclosing the therapeutic indication!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-071",
@@ -3592,17 +3607,22 @@
         "E": "Refuse until doctor returns"
       },
       "ans": "B",
-      "why_ar": "continuity of care.",
+      "why_ar": "(1) لما مريض ضغط مستقر يخلص دواءه والدكتور مسافر أسبوعين، الحل المهني الصح في كندا هو صرف كمية طارئة لاستمرار العلاج (حسب صلاحية المقاطعة) مع إخطار الطبيب/العيادة — مش وقف العلاج ولا تحويله للطوارئ بدون داعي!",
       "wrong": {
-        "A": "التوقف = ارتفاع ضغط وrebound.",
-        "C": "كتير؛ كمية طوارئ لحد ما يشوف الطبيب.",
-        "D": "مش طوارئ؛ الصيدلي يقدر يدي continued-care supply.",
-        "E": "خطر على المريض."
+        "A": "Stopping antihypertensives abruptly risks rebound hypertension, stroke, or MI.\nوقف أدوية الضغط خطر جداً.",
+        "C": "Giving 3 months may exceed interim emergency continuity needs when the MD returns in 2 weeks (tailor quantity appropriately).\n3 شهور مبالغ فيه لحين عودة الطبيب بعد أسبوعين.",
+        "D": "Sending a stable asymptomatic patient to the ER wastes emergency resources.\nتحويل مريض مستقر للطوارئ تصرف غير مناسب.",
+        "E": "Refusing continuity jeopardizes patient safety.\nالرفض يعرّض المريض لمضاعفات خطيرة."
       },
-      "trap_ar": "refuse.",
+      "trap_ar": "الصرف الطارئ بيكون كمية مؤقتة تكفي لحين رجوع الطبيب أو المتابعة، ومش نرفض الصرف ونقطع علاج الضغط!",
       "source": "Provincial pharmacist renewal",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a patient on stable chronic antihypertensives runs out and the physician is unavailable for 2 weeks, Canadian continuity-of-care standards support providing an EMERGENCY / continued-care supply (renewing per provincial scope/authority) and NOTIFYING the prescriber/clinic—never leaving blood pressure untreated or sending a stable patient to the ER needlessly!",
+      "rule_en": "Stable chronic Rx ran out + MD away = provide emergency/interim continued-care supply (per provincial scope) + notify prescriber.",
+      "rule_ar": "مريض مزمن مستقر خلص دواؤه والطبيب غائب = صرف طارئ لاستمرار العلاج (حسب المقاطعة) مع إبلاغ الطبيب.",
+      "trap_en": "Remember: emergency supplies are INTERIM short supplies (typically enough until prescriber returns, NOT an arbitrary 3 months unless authorized by provincial renewal rules!).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-081",
@@ -3616,17 +3636,22 @@
         "E": "Refund and resell"
       },
       "ans": "B",
-      "why_ar": "post-consumer.",
+      "why_ar": "(1) قلم EpiPen اتصرف من يومين وخرج برة الصيدلية يعتبر دواءً مرتجعاً — ممنوع إعادة بيعه أو إرجاعه للرف أبداً! اقبله للتخلص الآمن وانصح المريض يفضل معاه قلم ساري الصلاحية.",
       "wrong": {
-        "A": "غالبًا مش مقبول بعد الصرف.",
-        "C": "ممنوع.",
-        "D": "ممنوع.",
-        "E": "ممنوع."
+        "A": "Manufacturers do not accept dispensed post-consumer returns for credit/resale as unused stock.\nالشركة لا تقبله كغير مستخدم.",
+        "C": "Returning exited medications to active stock violates safety standards.\nإرجاعه للرف مخالفة أمان.",
+        "D": "Re-dispensing returned product to another patient is dangerous and illegal.\nصرفه لمريض تاني خطير وغير قانوني.",
+        "E": "Reselling a returned epinephrine auto-injector risks life-threatening device failure.\nإعادة بيعه خطر قاتل."
       },
-      "trap_ar": "sealed.",
+      "trap_ar": "مفيش استثناء لأي دواء خرج برة الصيدلية: ممنوع يرجع للرف!",
       "source": "Provincial standards",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) An EpiPen dispensed 2 days ago that left pharmacy custody is a POST-CONSUMER return—storage temperature and tampering cannot be verified, so it CANNOT be resold or returned to stock! Accept it strictly for safe disposal (pharmacy absorbs cost if returning/replacing as appropriate) and counsel the patient on maintaining an in-date epinephrine auto-injector.",
+      "rule_en": "Dispensed EpiPen (even 2 d ago) = CANNOT be resold/restocked; accept for disposal only and ensure patient has in-date device.",
+      "rule_ar": "قلم EpiPen خرج من الصيدلية = ممنوع إعادة بيعه أو إرجاعه للمخزون؛ يُقبل للإعدام الآمن فقط.",
+      "trap_en": "Always prioritize medication integrity—never restock ANY returned drug once it leaves pharmacy custody!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-088",
@@ -3640,17 +3665,22 @@
         "E": "Leave sash fully open"
       },
       "ans": "C",
-      "why_ar": "critical zone.",
+      "why_ar": "(1) جوه خزانة الأمان البيولوجي (BSC)، اشتغل في العمق بعيداً عن الحافة الأمامية (6 بوصات / 15 سم على الأقل)، ومتسدش شبكات الهواء الأمامية أو الخلفية، وسيب المروحة شغالة والواجهة الزجاجية على الارتفاع المحدد.",
       "wrong": {
-        "A": "لازم يبقى شغال.",
-        "B": "تلوث.",
-        "D": "بيقطع تدفق الهوا.",
-        "E": "بيكسر الحماية."
+        "A": "Turning the blower off removes ALL operator and product protection!\nإيقاف المروحة يلغي الحماية تماماً.",
+        "B": "Working at the edge violates the sterile critical zone and air barrier.\nالشغل عند الحافة يفسد الأمان والتعقيم.",
+        "D": "Placing items on the front grille disrupts protective airflow curtains.\nوضع أدوات على الشبكة الأمامية يفسد تدفق الهواء.",
+        "E": "Leaving the sash fully open breaks face-velocity containment.\nفتح الزجاج على الآخر بيلغي الأمان."
       },
-      "trap_ar": "edge.",
+      "trap_ar": "سد الشبكة الأمامية بيكسر حاجز الهواء الحامي وبيخلي الأبخرة الخطرة تطلع للصيدلي!",
       "source": "NAPRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Inside a Biological Safety Cabinet (BSC — vertical laminar airflow), work WELL INSIDE the cabinet (at least ~6 inches / 15 cm from the front opening), keep the sash at the specified working height, keep the blower ON, and NEVER block front or rear air grilles (disrupts protective air curtain!).",
+      "rule_en": "BSC technique = work >=6 in (15 cm) inside + NEVER block front/rear grilles + blower ON + sash at working height.",
+      "rule_ar": "طريقة الشغل في BSC = على بعد 15 سم (6 بوصات) للداخل مع عدم سد شبكات الهواء وإبقاء المروحة شغالة.",
+      "trap_en": "Blocking the front grille breaks the inward protective air curtain, letting hazardous drug vapors escape toward the operator!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-092",
@@ -3664,17 +3694,22 @@
         "E": "Audiologist (and physician); report AEFI if suspected"
       },
       "ans": "E",
-      "why_ar": "سمع = audiologist.",
+      "why_ar": "(1) طفل بيعاني من ضعف سمع يُحوّل إلى أخصائي السمعيات (Audiologist) مع الطبيب للتقييم الصحيح! (2) وبما إن الأم شاكّة إن السبب لقاح، بلّغ عن الحدث كـ AEFI محتمل للصحة العامة (الإبلاغ لا يعني ثبوت السببية!).",
       "wrong": {
-        "A": "للكلام.",
-        "B": "للجلد.",
-        "C": "محتاج متخصص سمع.",
-        "D": "للأسنان."
+        "A": "Speech-language pathologists evaluate speech/language/swallowing, not primary hearing loss.\nأخصائي التخاطب للكلام مش لتشخيص السمع.",
+        "B": "Dermatologists manage skin conditions, not hearing loss.\nطبيب الجلدية مش للسمع.",
+        "C": "Hearing loss in a child exceeds pharmacist-only management.\nيحتاج تقييماً متخصصاً.",
+        "D": "Dentists treat oral/dental health, not hearing loss.\nطبيب الأسنان مش للسمع."
       },
-      "trap_ar": "SLP.",
+      "trap_ar": "فرّق بين أخصائي السمعيات (السمع والتوازن) وأخصائي التخاطب (الكلام واللغة).",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Refer a child with suspected hearing loss to an AUDIOLOGIST (hearing specialist) AND physician for proper assessment! (2) Whenever a caregiver suspects a serious adverse event following immunization (hearing loss blamed on a vaccine), ALSO report it as a suspected AEFI to public health (note: reporting does NOT imply proven causation!).",
+      "rule_en": "Suspected hearing loss = Audiologist + MD. Suspected vaccine adverse event = report AEFI to public health (reporting != proof of causation).",
+      "rule_ar": "ضعف السمع = أخصائي سمعيات وطبيب. اشتباه عرض خطير بعد تطعيم = أبلغ AEFI للصحة العامة.",
+      "trap_en": "Don't confuse Audiologist (hearing/balance) with Speech-language pathologist (speech/language/swallowing)!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-120",
@@ -3688,17 +3723,22 @@
         "E": "How did you pay?"
       },
       "ans": "D",
-      "why_ar": "أول حاجة نعرف المريض اتأذى ولا لأ (سلامة)؛ بعدها التصحيح والتبليغ.",
+      "why_ar": "(1) عند اكتشاف خطأ في ملصق الصرف (3 مرات أسبوعياً بدل 3 مرات يومياً!)، أول سؤال للمريض لازم يكون عن أعراضه وحالته الحالية وهل حصل أي ضرر — سلامة المريض الأول قبل التصحيح والتبليغ!",
       "wrong": {
-        "A": "مش الأولوية.",
-        "B": "مش الأولوية.",
-        "C": "مش الأولوية.",
-        "E": "مش الأولوية."
+        "A": "Financial refund questions ignore immediate clinical safety assessment.\nالفلوس مش الأولوية.",
+        "B": "Who picked up the Rx is irrelevant compared with assessing patient harm.\nمش ده السؤال الأول.",
+        "C": "Prescriber identity is already on the Rx; check patient status first.\nاطمئن على المريض الأول.",
+        "E": "Payment method has zero bearing on patient safety.\nطريقة الدفع ملهاش علاقة."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الفلوس والتقارير واللوم كلهم بعد الاطمئنان على صحة المريض!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a dispensing label error is discovered (3 times weekly typed instead of TID = massive underdosing!), the FIRST question to ask the patient is about their CURRENT SYMPTOMS, clinical status, and ANY HARM (assess patient outcome and safety immediately!), before moving on to correction, documentation, and reporting.",
+      "rule_en": "Discovered dispensing error FIRST step = assess patient symptoms, adherence, and ANY harm immediately (safety first!).",
+      "rule_ar": "أول خطوة عند اكتشاف خطأ صرف = اسأل عن أعراض المريض وأي ضرر حالي فوراً (سلامة المريض أولاً!).",
+      "trap_en": "Every single question about refunds, billing, or staff blame comes WAY behind checking whether the patient is harmed!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-125",
@@ -3712,17 +3752,22 @@
         "E": "Wrong label"
       },
       "ans": "A",
-      "why_ar": "محلي = توزيع.",
+      "why_ar": "(1) لما حقنة تتسحب من السوق في مدينة واحدة فقط (نطاق جغرافي ضيق!)، أقرب سبب هو كسر في سلسلة التبريد أثناء التوزيع أو التخزين المحلي في المدينة دي — مش عيب تصنيع في المصنع كله!",
       "wrong": {
-        "B": "لو العيب في التصنيع أو الملصق السحب هيبقى على مستوى البلد كلها، مش مدينة واحدة.",
-        "C": "تغيير السعر مش سبب سحب.",
-        "D": "لو العيب في التصنيع أو الملصق السحب هيبقى على مستوى البلد كلها، مش مدينة واحدة.",
-        "E": "لو العيب في التصنيع أو الملصق السحب هيبقى على مستوى البلد كلها، مش مدينة واحدة."
+        "B": "A plant manufacturing defect typically triggers nationwide multi-city recalls.\nعيب المصنع بيشمل مدناً كتير مش مدينة واحدة.",
+        "C": "Price changes never trigger safety drug recalls.\nتغيير السعر مش سبب سحب.",
+        "D": "Plant contamination affects entire lots nationally, not just one city.\nتلوث المصنع بيضرب التشغيلة كلها.",
+        "E": "Wrong factory labelling affects the whole distributed lot, not a single city.\nخطأ الملصق بيشمل كل المناطق."
       },
-      "trap_ar": "manufacturing.",
+      "trap_ar": "استخدم النطاق الجغرافي كدليل: مدينة واحدة = توزيع/تبريد؛ كل الدولة = مصنع!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When an injectable drug is recalled in ONLY ONE CITY (geographically localized!), the most likely cause is a localized COLD-CHAIN BREACH during regional storage/distribution rather than a plant-wide manufacturing defect or nationwide labelling error!",
+      "rule_en": "Single-city/localized injectable recall = localized cold-chain/distribution breach. Nationwide recall = plant manufacturing/labelling defect.",
+      "rule_ar": "سحب حقنة في مدينة واحدة = كسر سلسلة التبريد أثناء التوزيع المحلي. سحب على مستوى الدولة = عيب تصنيع بالمصنع.",
+      "trap_en": "Use geographic scope as your clue: ONE city = local distribution/cold-chain; MANY provinces = manufacturer lot/plant!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-135",
@@ -3736,17 +3781,22 @@
         "E": "Ask patients to pressure doctors"
       },
       "ans": "D",
-      "why_ar": "كسب ثقة الأطباء بالحوار أول خطوة لأي خدمة جديدة.",
+      "why_ar": "(1) لما تيجي توسّع خدمة صيدلانية زي متابعة الأدوية المزمنة والأطباء المحليين متشككين، أفضل خطوة أولى هي مقابلة الأطباء مباشرة لمناقشة مخاوفهم وتوضيح البروتوكول وبناء الثقة والتعاون!",
       "wrong": {
-        "A": "استسلام من غير محاولة.",
-        "B": "هيزود رفض الأطباء.",
-        "C": "مش بيبني الثقة.",
-        "E": "غير مهني."
+        "A": "Abandoning a valuable patient-care service prematurely avoids healthy collaboration.\nالتخلي عن الخدمة فوراً غلط.",
+        "B": "Starting unilaterally worsens distrust and interprofessional conflict.\nالبدء بدون تنسيق بيزود التوتر.",
+        "C": "Advertising alone does not resolve physician skepticism.\nالإعلان مش بيحل قلق الأطباء.",
+        "E": "Pressuring doctors through patients damages interprofessional relationships.\nالضغط عبر المرضى غير مهني."
       },
-      "trap_ar": "none.",
+      "trap_ar": "ممنوع تحرّض المرضى يضغطوا على الأطباء؛ الحوار المباشر هو الأسلوب المهني الصح.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When launching a collaborative pharmacy service (chronic-refill program) and local physicians are skeptical, the BEST FIRST step is to MEET WITH THE PHYSICIANS directly to listen to concerns, explain workflow/protocols clearly, and build interprofessional trust!",
+      "rule_en": "Skeptical local physicians on new pharmacy service = MEET directly to discuss, collaborate, and build interprofessional trust first.",
+      "rule_ar": "تشكك الأطباء في خدمة جديدة = اجتمع معهم مباشرة للحوار وبناء الثقة التعاونية أولاً.",
+      "trap_en": "Never use patients to pressure physicians (E—adversarial and unprofessional!) or bypass physician communication (B).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-142",
@@ -3787,17 +3837,22 @@
         "E": "Use expired one"
       },
       "ans": "B",
-      "why_ar": "تغيير مكون = تغيير الروشتة → لازم الواصف.",
+      "why_ar": "(1) لو مادة فعالة ناقصة في تركيبة صيدلانية، ممنوع تستبدلها أو تشيلها أو تستخدم مادة منتهية الصلاحية من نفسك! تغيير مكون معناها تغيير الروشتة ولازم تتواصل مع الواصف لأخذ موافقته أو بديل.",
       "wrong": {
-        "A": "قرار الطبيب.",
-        "C": "تغيير للوصفة.",
-        "D": "مش أول حل.",
-        "E": "ممنوع."
+        "A": "Unilaterally substituting another ingredient alters the prescription without authorization.\nالاستبدال بدون إذن الطبيب ممنوع.",
+        "C": "Omitting a prescribed ingredient yields an ineffective/incorrect compound.\nحذف مكون يفسد العلاج.",
+        "D": "Refusing outright before consulting the prescriber abandons care opportunities.\nالرفض قبل التواصل مع الطبيب مش حل.",
+        "E": "Using expired ingredients is unsafe and illegal.\nاستخدام مواد منتهية الصلاحية غير قانوني وخطير."
       },
-      "trap_ar": "none.",
+      "trap_ar": "أي تغيير في التركيبة يحتاج موافقة الواصف.",
       "source": "NAPRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Changing or substituting an active ingredient in a compounded prescription alters the prescription itself—ALWAYS contact the PRESCRIBER for authorization/an alternative! Never substitute, omit, or use expired ingredients on your own.",
+      "rule_en": "Compounding missing active ingredient = contact prescriber for authorization/alternative (never substitute/omit/use expired!).",
+      "rule_ar": "نقص مادة في تركيبة = تواصل مع الطبيب لبديل وموافقة (ممنوع الاستبدال أو الحذف أو المنتهي الصلاحية).",
+      "trap_en": "Even minor-seeming ingredient substitutions require prescriber approval if altering active drug/strength/clinical effect.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-171",
@@ -3838,17 +3893,22 @@
         "E": "Potential diversion to methamphetamine production; pharmacist should be involved in large/suspicious pseudoephedrine sales"
       },
       "ans": "E",
-      "why_ar": "pseudoephedrine = precursor (PCR). Schedule II/III؛ الصيدلي لازم يتدخل في الكميات الكبيرة.",
+      "why_ar": "(1) السودوإفيدرين مادة أولية (Precursor) لتصنيع الميثامفيتامين! بيع 13 علبة لعميل واحد شبهة تسريب واضحة؛ لازم الصيدلي يتدخل في الكميات الكبيرة أو المشبوهة ويرفض البيع لو فيه شبهة.",
       "wrong": {
-        "A": "مش Rx؛ behind-the-counter.",
-        "B": "فيه شك تحويل لتصنيع ميثامفيتامين.",
-        "C": "pseudoephedrine precursor للـ methamphetamine؛ الكمية مقلقة.",
-        "D": "مسموح بحدود."
+        "A": "Normal small personal quantities do NOT require a prescription in Canada.\nالكمية الشخصية العادية مش محتاجة روشتة.",
+        "B": "13 boxes is a huge red flag for illicit diversion.\n13 علبة علامة خطر كبيرة.",
+        "C": "Public safety and precursor regulations supersede retail sales revenue.\nأمان المجتمع أهم من المبيعات.",
+        "D": "Pseudoephedrine IS legal to sell in Canada under NAPRA/precursor rules.\nبيعه قانوني في كندا تحت شروط."
       },
-      "trap_ar": "Rx.",
+      "trap_ar": "السودوإفيدرين قانوني بدون وصفة في كندا، لكن الكميات الكبيرة المشبوهة يجب رفضها وتقييمها.",
       "source": "NAPRA / Precursor Control Regs · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Pseudoephedrine is a regulated chemical PRECURSOR for illegal methamphetamine synthesis (Precursor Control Regulations). Selling 13 boxes to one customer raises immediate suspicion of DIVERSION—pharmacists must oversee large/suspicious pseudoephedrine sales and restrict/refuse sales when diversion is suspected!",
+      "rule_en": "Large pseudoephedrine purchase (e.g., 13 boxes) = methamphetamine diversion risk (Precursor Control Regulations); pharmacist must assess/intervene.",
+      "rule_ar": "شراء كمية كبيرة من سودوإفيدرين = شبهة تصنيع ميثامفيتامين؛ تدخل الصيدلي إلزامي.",
+      "trap_en": "Pseudoephedrine is legal OTC/behind-the-counter (NOT prescription-only!), yet bulk/suspicious purchases MUST be screened/refused by the pharmacist.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-183",
@@ -3862,17 +3922,22 @@
         "E": "Return to manufacturer for credit"
       },
       "ans": "B",
-      "why_ar": "الأدوية اللي خرجت من الصيدلية ما ترجعش المخزون (integrity/storage مش مضمون).",
+      "why_ar": "(1) كل الأدوية المرتجعة من بيت مريض متوفى — حتى لو أقراص مقفولة أو إينوكسابارين أو بخاخ — لازم تتعدم/تتلف بأمان وممنوع إرجاع أي واحد منها للمخزون أو إعادة صرفه!",
       "wrong": {
-        "A": "كل الأدوية المرتجعة ماينفعش تتصرف تاني.",
-        "C": "ممنوع.",
-        "D": "ممنوع.",
-        "E": "مش مسموح بعد ما اتصرف."
+        "A": "ALL returned items (not just expired salbutamol) must be discarded.\nكل المرتجع يُتلف مش المنتهي فقط.",
+        "C": "Sealed tablets that left the pharmacy can NEVER return to active stock.\nممنوع إرجاع الأقراص المقفولة للرف.",
+        "D": "Refrigerated injectables returned from home carry unknown cold-chain integrity and can NEVER be re-dispensed.\nإينوكسابارين المرتجع غير مضمون التبريد.",
+        "E": "Manufacturers do not issue credits for post-consumer deceased-patient returns.\nالشركة لا تعوض مرتجعات المرضى."
       },
-      "trap_ar": "\"sealed\".",
+      "trap_ar": "مفيش أي استثناء لعلبة مقفولة أو حقنة غالية!",
       "source": "NAPRA / provincial · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) ALL medications returned from a deceased patient's home—whether sealed tablets, refrigerated enoxaparin, or expired salbutamol—MUST be safely DISPOSED OF/destroyed. Once outside pharmacy custody, storage integrity and tampering cannot be verified, so NONE can be re-dispensed or returned to stock!",
+      "rule_en": "Returned household meds (even sealed/unopened) = dispose of ALL safely; NEVER re-dispense or return to stock.",
+      "rule_ar": "الأدوية المرتجعة من المنزل (حتى لو مقفولة!) = تُتلف كلها بأمان؛ ممنوع إعادة صرف أي منها.",
+      "trap_en": "No exceptions for \"sealed tablets\" (C) or \"expensive enoxaparin\" (D)!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-194",
@@ -3886,17 +3951,22 @@
         "E": "It has a UPC"
       },
       "ans": "D",
-      "why_ar": "NPN/DIN-HM للـ NHP؛ DIN للأدوية.",
+      "why_ar": "(1) المنتج الصحي الطبيعي المرخص في كندا (NHP) لازم يكون عليه رقم NPN من 8 أرقام (أو DIN-HM للمعالجة المثلية) من Health Canada! أما الأدوية العادية فعليها رقم DIN.",
       "wrong": {
-        "A": "غلط؛ DIN للأدوية (ممكن DIN-HM للهوميوباثي).",
-        "B": "غلط؛ GMP شرط تصنيع مش رقم ترخيص.",
-        "C": "غلط؛ lot number للتتبع.",
-        "E": "غلط؛ UPC باركود تجاري."
+        "A": "DIN is for conventional pharmaceutical drugs, NOT licensed NHPs.\nرقم DIN للأدوية العادية مش للمنتجات الطبيعية.",
+        "B": "GMP refers to Good Manufacturing Practices quality standards, not the NHP product license identifier.\nGMP معيار تصنيع مش رقم الترخيص.",
+        "C": "Lot numbers identify manufacturing batches for recalls, not product licensing.\nرقم التشغيلة للتتبع والسحب.",
+        "E": "UPC is a commercial retail barcode, not a Health Canada license.\nUPC باركود تجاري فقط."
       },
-      "trap_ar": "DIN.",
+      "trap_ar": "متخلطش بين رقم التشغيلة (Lot) أو الباركود وبين رقم الترخيص (NPN / DIN-HM).",
       "source": "Natural Health Products Regulations · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A licensed Natural Health Product (NHP) in Canada displays an 8-digit NPN (Natural Product Number) or DIN-HM (for homeopathic medicines) issued by Health Canada! Conventional drugs display a DIN (Drug Identification Number).",
+      "rule_en": "Canadian Health Canada license IDs: Drugs = DIN (8 digits). Natural Health Products = NPN (8 digits) or DIN-HM (homeopathic).",
+      "rule_ar": "أرقام ترخيص Health Canada: الأدوية = DIN؛ المنتجات الطبيعية (NHP) = NPN أو DIN-HM.",
+      "trap_en": "Do not confuse lot numbers (batch tracking) or UPC barcodes (retail checkout) with Health Canada product licensing!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-210",
@@ -3910,17 +3980,22 @@
         "E": "Tell the technician to counsel on OTC drugs only"
       },
       "ans": "C",
-      "why_ar": "حسب NAPRA: الاستشارة الدوائية للروشتة الجديدة مسؤولية الصيدلي (الفني ممكن يدي معلومات تقنية بس). الأولوية سلامة المريض: نكلّمه ونستشيره، ونصحّح الموقف مع الفني ونوثّق.",
+      "why_ar": "(1) حسب NAPRA والقوانين الكندية، الاستشارة الدوائية لروشتة جديدة مسؤولية الصيدلي فقط (الفني لا يقدم استشارة إكلينيكية!). (2) الأولوية رقم 1: تواصل مع المريض فوراً لتقديم الاستشارة الصح؛ والأولوية رقم 2: نبّه الفني بحدود صلاحياته!",
       "wrong": {
-        "A": "غلط: لازم نتابع مع المريض لأنه ما اخدش استشارة صيدلي.",
-        "B": "غلط: المريض ما رفضش؛ توثيق رفض مش حقيقي غلط.",
-        "D": "غلط: خطوة مبالغ فيها كأول تصرف؛ نصحّح بالتعليم والمتابعة.",
-        "E": "غلط: الاستشارة العلاجية (حتى للـ OTC) مسؤولية الصيدلي، مش الفني."
+        "A": "Doing nothing leaves the patient without mandatory pharmacist counselling.\nالسكوت يترك المريض بدون استشارة الصيدلي.",
+        "B": "Falsifying that the patient refused counselling is unethical and fraudulent!\nتزوير إن المريض رفض مخالفة أخلاقية وقانونية جسيمة.",
+        "D": "Immediate regulatory reporting is premature without addressing the lapse internally first (unless repeated/malicious/harm).\nالإبلاغ الفوري للكلية مبالغ فيه قبل التوجيه الداخلي.",
+        "E": "Technicians cannot give clinical counselling on OTC drugs either (clinical recommendations belong to pharmacists).\nالاستشارة الإكلينيكية في OTC أيضاً دور الصيدلي."
       },
-      "trap_ar": "التركيز على عقاب الفني بدل سلامة المريض.",
+      "trap_ar": "أوعى تزوّر السجل وتكتب \"المريض رفض الاستشارة\" (تزوير وخطر!) أو تبلّغ الكلية فوراً بدل التوجيه والتصحيح.",
       "source": "NAPRA Model Standards of Practice; Pharmacy Technician scope · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under NAPRA and Canadian provincial standards, clinical COUNSELLING on a new prescription is strictly the PHARMACIST'S responsibility (technicians may gather BPMH/provide technical device mechanics only, NOT clinical drug counselling!). (2) Priority #1: CONTACT THE PATIENT to deliver proper pharmacist counselling; priority #2: coach/remind the technician about scope boundaries!",
+      "rule_en": "Technician counselled new Rx = (1) contact patient to give pharmacist counselling AND (2) remind/coach technician on scope boundaries.",
+      "rule_ar": "الفني قدم استشارة روشتة جديدة = (1) اتصل بالمريض واديله الاستشارة بنفسك، (2) وجّه الفني بحدود دوره.",
+      "trap_en": "Reporting to the college immediately (D) is overly punitive for a first coaching/scope lapse—patient outreach + internal coaching comes first! (And NEVER falsify documentation as \"patient refused\" in option B!)",
+      "gold": true
     },
     {
       "id": "RQ-LAW-219",
@@ -3934,17 +4009,22 @@
         "E": "Sold in the self-selection area of the pharmacy; pharmacist may intervene"
       },
       "ans": "B",
-      "why_ar": "Schedule II = behind the counter ومحتاج تدخل الصيدلي وقت البيع. Schedule III = في الصيدلية على الرف (self-selection) والصيدلي متاح. Unscheduled = أي محل.",
+      "why_ar": "(1) جداول NAPRA الكندية: Schedule I = بوصفة طبية؛ Schedule II = بدون وصفة لكن ورا الكاونتر (بدون وصول مباشر للمريض) ويحتاج تدخل الصيدلي وقت البيع؛ Schedule III = على رفوف الصيدلية (مع تواجد الصيدلي)؛ Unscheduled = يتباع في أي محل عادي.",
       "wrong": {
-        "A": "غلط: الروشتة شرط Schedule I مش Schedule II.",
-        "C": "غلط: ده غلط؛ Schedule II لازم الصيدلي يتدخل.",
-        "D": "غلط: ده وصف المنتجات غير المجدولة (Unscheduled).",
-        "E": "غلط: الرف في الصيدلية مع صيدلي متاح ده وصف Schedule III."
+        "A": "Requiring a prescription defines NAPRA Schedule I, NOT Schedule II.\nالوصفة الطبية ده Schedule I.",
+        "C": "Schedule II explicitly requires pharmacist intervention.\nSchedule II لازم تدخل الصيدلي.",
+        "D": "Any retail outlet defines UNSCHEDULED products.\nأي محل ده Unscheduled.",
+        "E": "Pharmacy self-selection area describes NAPRA Schedule III, NOT Schedule II.\nالرفوف المفتوحة بالصيدلية ده Schedule III."
       },
-      "trap_ar": "الخلط بين Schedule II و III.",
+      "trap_ar": "الخيار E هو تعريف Schedule III (الرفوف المفتوحة بالصيدلية) — فخ تبديل كلاسيكي!",
       "source": "NAPRA National Drug Schedules · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) NAPRA Drug Schedules overview: Schedule I = Prescription required; SCHEDULE II = Non-prescription kept BEHIND the counter (no public self-selection), requiring professional PHARMACIST intervention at point of sale; Schedule III = Pharmacy self-selection shelf (pharmacist available); Unscheduled = any retail store.",
+      "rule_en": "NAPRA Schedule II = NO Rx, kept BEHIND the counter, REQUIRES pharmacist intervention at sale (e.g., low-dose codeine, glucagon, insulin, some pseudoephedrine).",
+      "rule_ar": "جدول NAPRA II = بدون وصفة، ورا الكاونتر، ويحتاج تدخل الصيدلي وقت البيع.",
+      "trap_en": "Option E literally describes Schedule III (self-selection area in pharmacy)—classic Schedule II vs III exam swap!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-221",
@@ -3958,17 +4038,22 @@
         "E": "It must be sold in pharmacies only"
       },
       "ans": "B",
-      "why_ar": "NPN = Health Canada رخّصت المنتج الطبيعي (Natural Health Products Regulations). أغلبها unscheduled وتتباع في أي محل.",
+      "why_ar": "(1) رقم NPN معناه منتج صحي طبيعي مرخص من Health Canada. وأغلب المنتجات الطبيعية دي غير مجدولة (Unscheduled) فبتتباع في أي محل أو سوبرماركت أو صيدلية!",
       "wrong": {
-        "A": "غلط: مش محتاج تدخل صيدلي عموماً.",
-        "C": "غلط: المنتجات الطبيعية مش محتاجة روشتة.",
-        "D": "غلط: المنتج الطبيعي مش محصور في رف الصيدلية.",
-        "E": "غلط: مش لازم في الصيدلية إلا لو مجدول."
+        "A": "Most NPN products do not require mandatory pharmacist intervention.\nمش كلها محتاجة تدخل الصيدلي.",
+        "C": "NHPs with NPNs do NOT require a prescription.\nمش بتحتاج روشتة.",
+        "D": "Restricting to pharmacy self-selection applies to NAPRA Schedule III drugs, not unscheduled NHPs.\nمش محصورة في الصيدليات.",
+        "E": "Unscheduled NPN products can be sold outside pharmacies (health-food stores/grocers).\nبتتباع خارج الصيدليات عادي."
       },
-      "trap_ar": "الخلط بين NPN و DIN المجدول.",
+      "trap_ar": "أغلب المنتجات الطبيعية NPN غير مجدولة وتُباع في أي متجر.",
       "source": "Natural Health Products Regulations · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) An NPN (Natural Product Number) indicates a Natural Health Product licensed by Health Canada under the Natural Health Products Regulations. Most licensed NHPs are UNSCHEDULED and therefore can be sold in ANY retail outlet (grocery, health-food store, pharmacy).",
+      "rule_en": "NPN = Health Canada licensed Natural Health Product (most are unscheduled and sold in any retail outlet).",
+      "rule_ar": "رقم NPN = منتج طبيعي مرخص من Health Canada (وأغلبه يُباع في أي متجر عادي).",
+      "trap_en": "Notice the key caveat \"if unscheduled\"—some NHPs above certain doses or warnings may carry scheduling restrictions, though most are unscheduled!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-233",
@@ -3982,17 +4067,22 @@
         "E": "It requires a prescription"
       },
       "ans": "A",
-      "why_ar": "pseudoephedrine = precursor للـ methamphetamine (Precursor Control Regulations) ومحطوط تحت إشراف الصيدلي (NAPRA). كمية كبيرة جداً لناس مش موجودين = شك في التسريب وما فيش تقييم للمريض.",
+      "why_ar": "(1) طلب شراء 1,000 قرص سودوإفيدرين 60 مجم دفعة واحدة علامة تسريب خطيرة لأن السودوإفيدرين مادة أولية لتصنيع الميثامفيتامين (Precursor Control Regulations)!",
       "wrong": {
-        "B": "غلط: التداخلات موجودة بس مش السبب الأساسي للرفض هنا.",
-        "C": "غلط: الصيدلي هو اللي بيصرفه أصلاً، مش الدكتور بس.",
-        "D": "غلط: بيعه قانوني في كندا بكميات مناسبة وبعد تقييم.",
-        "E": "غلط: pseudoephedrine مش محتاج روشتة؛ بيتباع تحت إشراف الصيدلي."
+        "B": "Drug interactions are not the primary regulatory reason to refuse 1,000 tablets.\nمش التفاعلات الدوائية هي سبب الرفض هنا.",
+        "C": "Pharmacists sell legitimate personal quantities without physician supply.\nمش محتاج طبيب.",
+        "D": "Small legal personal sales are permitted in Canada.\nبيعه مسموح بكميات محدودة.",
+        "E": "Pseudoephedrine does not require a prescription in Canada.\nمش بيحتاج روشتة."
       },
-      "trap_ar": "اختيار إنه محتاج روشتة.",
+      "trap_ar": "الدواء قانوني بكميات صغيرة شخصية؛ الكمية الضخمة هي سبب الرفض.",
       "source": "Precursor Control Regulations; NAPRA drug schedules · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Buying 1,000 tablets of pseudoephedrine 60 mg at once is a huge diversion red flag because pseudoephedrine is a regulated chemical PRECURSOR for illegal methamphetamine synthesis (Precursor Control Regulations)!",
+      "rule_en": "Bulk pseudoephedrine request (1,000 tabs) = REFUSE due to methamphetamine precursor diversion risk.",
+      "rule_ar": "طلب كمية ضخمة من سودوإفيدرين (1,000 قرص) = ارفض لشبهة تسريبه لتصنيع الميثامفيتامين.",
+      "trap_en": "Pseudoephedrine is legal OTC behind-the-counter in small personal quantities—it is the EXCESSIVE quantity/diversion risk that requires refusal!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-238",
@@ -4006,17 +4096,22 @@
         "E": "Refund him and return the medication to stock"
       },
       "ans": "C",
-      "why_ar": "الدوا اللي خرج من الصيدلية ما ينفعش يرجع المخزون أو يتصرف لحد تاني (ما نعرفش اتخزن إزاي). الفلوس قرار تجاري، بس الدوا يتعدم صح.",
+      "why_ar": "(1) بمجرد خروج الدواء من الصيدلية، ممنوع تماماً يرجع للمخزون أو يتصرف لمريض تاني. أما رد الفلوس (Refund) فده قرار تجاري راجع لسياسة الصيدلية (مش ممنوع قانوناً!).",
       "wrong": {
-        "A": "غلط: مفيش قانون بيمنع رد الفلوس؛ ده قرار الصيدلية.",
-        "B": "غلط: إعادة صرفه لمريض تاني ممنوعة لنفس السبب وخطر على السلامة.",
-        "D": "غلط: الشركة المصنعة مش هي اللي بتتعامل مع مرتجعات المرضى.",
-        "E": "غلط: إرجاع الدوا للمخزون ممنوع لأن ظروف تخزينه غير معروفة."
+        "A": "Refunding money at pharmacy discretion is NOT illegal.\nرد الفلوس مش ممنوع قانوناً.",
+        "B": "Re-dispensing returned meds at a discount is unsafe and illegal.\nإعادة الصرف خطير وغير قانوني.",
+        "D": "Patients do not mail dispensed medications back to manufacturers.\nالمريض مش بيرجعه للشركة.",
+        "E": "Never return exited medications to active stock for resale.\nممنوع إرجاعه للرف."
       },
-      "trap_ar": "الخلط بين رد الفلوس (مسموح) وإرجاع الدوا للمخزون (ممنوع).",
+      "trap_ar": "افصل بين قرار الفلوس (قرار تجاري للصيدلية) وقانون الأمان (ممنوع يرجع للرف أبداً)!",
       "source": "NAPRA Model Standards; provincial pharmacy regulations · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Once ANY medication leaves the pharmacy, it can NEVER be returned to stock or re-dispensed to another patient (integrity/storage unknown!). Whether to issue a financial REFUND is a pharmacy business policy decision (not prohibited by law!).",
+      "rule_en": "Dispensed med return = refund is pharmacy DISCRETION (not illegal); NEVER restock or re-dispense!",
+      "rule_ar": "مرتجع دواء مصروف = رد الفلوس حسب سياسة الصيدلية (مش غير قانوني)؛ وممنوع إرجاعه للرف أو إعادة صرفه!",
+      "trap_en": "Separate BUSINESS policy (refunding money = allowed at discretion) from SAFETY law (restocking/reselling = strictly forbidden!).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-242",
@@ -4030,17 +4125,22 @@
         "E": "Allow it under general supervision"
       },
       "ans": "C",
-      "why_ar": "الـ counselling على الدوا الجديد (معلومة علاجية وتقييم) من مسؤولية الصيدلي. الـ technician يقدر يعمل الجزء التقني (إدخال، تحضير، تحقق تقني) بس مش التقييم العلاجي.",
+      "why_ar": "(1) الاستشارة الدوائية لروشتة جديدة مسؤولية الصيدلي حصرياً! وجّه الفني بلطف بحدود دوره وقدّم الاستشارة للمريض بنفسك (النشرة الورقية لا تغني أبداً عن الاستشارة الشفوية!).",
       "wrong": {
-        "A": "غلط: قراية الورقة مش counselling؛ الـ counselling محتاج تقييم علاجي من الصيدلي.",
-        "B": "غلط: الورقة مكملة ومش بديل عن الـ counselling الإجباري.",
-        "D": "غلط: بالعكس؛ الأدوية بالروشتة هي اللي محتاجة الصيدلي أكتر.",
-        "E": "غلط: الـ supervision مايخليش الـ technician يقوم بدور علاجي خارج نطاقه."
+        "A": "Reading a leaflet does not confer clinical counselling scope onto a technician.\nقراءة النشرة مش استشارة دوائية.",
+        "B": "Written leaflets supplement—never replace—verbal pharmacist counselling.\nالنشرة لا تغني عن كلام الصيدلي.",
+        "D": "Clinical counselling for BOTH Rx and OTC falls within pharmacist scope.\nالاستشارة الإكلينيكية للصيدلي.",
+        "E": "Even under general supervision, clinical counselling cannot be delegated to a technician.\nلا يجوز تفويض الاستشارة الإكلينيكية للفني."
       },
-      "trap_ar": "\"under supervision\" بتبان آمنة لكن الـ counselling العلاجي مش بيتفوض.",
+      "trap_ar": "إن الفني يقرأ النشرة للمريض لا يحقق الاستشارة الدوائية المطلوبة قانوناً!",
       "source": "NAPRA Model Standards (scope of technicians) · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Clinical counselling on a new prescription is strictly the PHARMACIST'S responsibility! Politely stop/remind the technician of scope boundaries and personally counsel the patient (never delegate counselling simply because a leaflet is attached!).",
+      "rule_en": "New Rx counselling = PHARMACIST role ONLY (leaflets do NOT replace pharmacist counselling; technicians cannot do clinical counselling).",
+      "rule_ar": "الاستشارة لروشتة جديدة = دور الصيدلي فقط (النشرة لا تغني عنها، والفني لا يقدم استشارة إكلينيكية).",
+      "trap_en": "Option A (\"as long as technician reads the leaflet\") is a classic scope violation trap!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-252",
@@ -4054,17 +4154,22 @@
         "E": "Explain the Special Access Program if relevant"
       },
       "ans": "B",
-      "why_ar": "دور الصيدلي: يدور على الدليل، يراجع أدويتها، يتواصل مع طبيب الأورام، ويشرح SAP. مش دوره يروّج لعلاج كيماوي off-label.",
+      "why_ar": "(1) اقرأ كلمة EXCEPT: دور الصيدلي يبحث في الدليل العلمي، ويراجع أدويتها، ويتواصل مع طبيب الأورام، ويشرح برنامج SAP لو مناسب. لكن ممنوع يروّج لعلاج كيماوي غير معتمد أو off-label!",
       "wrong": {
-        "A": "مش ده: التنسيق مع طبيب الأورام هو الطريق الصحيح.",
-        "C": "مش ده: البحث عن الدليل العلمي دور أساسي للصيدلي.",
-        "D": "مش ده: مراجعة أدويتها مهمة علشان التفاعلات.",
-        "E": "مش ده: SAP هو الطريق القانوني للأدوية غير المعتمدة في كندا."
+        "A": "Discussing findings with her oncologist IS appropriate interprofessional care.\nالتواصل مع طبيب الأورام صح.",
+        "C": "Searching objective evidence IS core pharmacist drug-information practice.\nالبحث في الدليل صح.",
+        "D": "Reviewing her profile for interactions/safety IS essential.\nمراجعة ملفها صح.",
+        "E": "Explaining SAP as a legal Canadian pathway for unmarketed drugs IS helpful.\nشرح SAP صح."
       },
-      "trap_ar": "\"promote\" كلمة غلط في أي دور صيدلي مهني.",
+      "trap_ar": "الصيدلي موضوعي ومبني على الدليل العلمي ولا يروّج لعلاجات غير معتمدة.",
       "source": "Health Canada Special Access Program · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Read \"EXCEPT\": a pharmacist should objectively search evidence on the unapproved drug, review the patient's current medication profile, collaborate with her oncologist, and explain Health Canada's Special Access Program (SAP) if appropriate. A pharmacist must NEVER PROMOTE an unapproved/off-label chemotherapy!",
+      "rule_en": "Unapproved drug inquiry: search evidence + review profile + discuss with oncologist + explain SAP if relevant. NEVER promote off-label chemo.",
+      "rule_ar": "سؤال عن دواء غير معتمد = ابحث في الدليل، راجع ملفها، كلم طبيب الأورام، واشرح SAP. ممنوع الترويج لعلاج غير معتمد.",
+      "trap_en": "Evidence-based objectivity beats hype or promoting unproven/off-label oncology regimens.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-257",
@@ -4078,17 +4183,22 @@
         "E": "They never need counselling"
       },
       "ans": "C",
-      "why_ar": "Schedule II: مش محتاجة روشتة، لكن ورا الكاونتر ومحتاجة تدخل الصيدلي قبل البيع. Schedule III: على رف الصيدلية للـ self-selection والصيدلي متاح. Unscheduled: أي محل.",
+      "why_ar": "(1) منتجات NAPRA Schedule II بدون وصفة، تُحفظ ورا الكاونتر بدون وصول مباشر من الجمهور، وبتتطلب تدخل الصيدلي قبل البيع.",
       "wrong": {
-        "A": "الـ self-selection في الصيدلية = Schedule III.",
-        "B": "البيع في أي محل = unscheduled.",
-        "D": "الروشتة شرط لـ Schedule I مش Schedule II.",
-        "E": "Schedule II بالذات محتاجة تدخل الصيدلي."
+        "A": "Self-selection inside the pharmacy describes Schedule III.\nالاختيار الذاتي بالصيدلية ده Schedule III.",
+        "B": "Any retail store describes Unscheduled products.\nأي محل ده Unscheduled.",
+        "D": "Requiring a prescription describes Schedule I.\nالروشتة ده Schedule I.",
+        "E": "Schedule II specifically mandates pharmacist assessment/intervention.\nSchedule II يحتاج تدخل الصيدلي."
       },
-      "trap_ar": "II = behind counter + pharmacist، III = self-select في الصيدلية.",
+      "trap_ar": "ملخص سريع: I روشتة؛ II ورا الكاونتر؛ III رفوف الصيدلية؛ Unscheduled أي محل.",
       "source": "NAPRA schedules · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) NAPRA Schedule II products are NON-prescription, kept BEHIND the counter with NO public self-access, and REQUIRE pharmacist intervention before sale.",
+      "rule_en": "NAPRA Schedule II = NO Rx + behind counter + pharmacist intervention required.",
+      "rule_ar": "جدول NAPRA II = بدون روشتة، ورا الكاونتر، ويلزم تدخل الصيدلي.",
+      "trap_en": "Classic summary lock-in: I = Rx; II = behind counter/pharmacist; III = pharmacy shelf; Unscheduled = any store.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-260",
@@ -4102,17 +4212,22 @@
         "E": "Codeine cannot be prescribed by anyone"
       },
       "ans": "D",
-      "why_ar": "الـ practitioner بيكتب controlled substances في حدود ممارسته بس. ألم الضهر المزمن مش علاج أسنان.",
+      "why_ar": "(1) أي واصف فيدرالي (زي طبيب الأسنان) مسموح له يكتب المواد الخاضعة للرقابة في حدود تخصصه فقط! ألم أسفل الظهر المزمن برة تخصص الأسنان — اتكلم مع الطبيب بأدب وحوّل المريض لطبيب بشري!",
       "wrong": {
-        "A": "المشكلة في الـ scope مش الكمية.",
-        "B": "غلط: الكتابة خارج نطاق الممارسة مخالفة.",
-        "C": "السن مش هو المشكلة هنا، المشكلة نطاق ممارسة الأسنان.",
-        "E": "Codeine بيتكتب عادي بس من prescriber مناسب."
+        "A": "Scope of practice—not quantity alone—is violated here.\nالمخالفة في نطاق التخصص مش الكمية فقط.",
+        "B": "Dentists are strictly restricted to dental-scope prescribing.\nطبيب الأسنان مقيد بمجال الأسنان فقط.",
+        "C": "Age over 65 is irrelevant to dental prescribing authority.\nالعمر ملوش علاقة بنطاق التخصص.",
+        "E": "Codeine CAN be prescribed lawfully within proper practitioner scope.\nالكوديين مسموح وصفه ضمن التخصص."
       },
-      "trap_ar": "صاحبك أو معروف = مش سبب للتجاوز.",
+      "trap_ar": "حتى لو تعرف طبيب الأسنان شخصياً، القانون يمنع صرف مخدر خارج تخصصه!",
       "source": "Scope of prescribing · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Federal practitioners (physicians, dentists, vets, NPs, midwives, podiatrists) may prescribe controlled substances ONLY WITHIN THEIR SCOPE OF PRACTICE! Chronic low back pain is outside dental practice scope—discuss professionally with the dentist and refer the patient to a physician!",
+      "rule_en": "Controlled-substance Rx MUST fall within prescriber SCOPE of practice (dentist = dental/oral conditions ONLY, NOT low back pain!).",
+      "rule_ar": "وصفة المخدرات لازم تكون ضمن تخصص الواصف فقط (طبيب الأسنان للأسنان فقط مش لألم الظهر!).",
+      "trap_en": "Even if you \"know the dentist personally,\" scope-of-practice law cannot be bent!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-280",
@@ -4126,17 +4241,22 @@
         "E": "SAP authorizes a manufacturer to sell a drug that otherwise cannot be sold in Canada"
       },
       "ans": "B",
-      "why_ar": "الـ SAP للأدوية غير المسوقة في كندا، لحالات خطيرة لما العلاجات المتاحة فشلت أو مش مناسبة، بطلب من الطبيب لمريض معين. الـ off-label لدوا مسوق مش محتاج SAP؛ الطبيب يكتبه بمسؤوليته.",
+      "why_ar": "(1) العبارة الغلط هي B: برنامج الوصول الخاص (SAP) مخصص للأدوية غير المسوّقة في كندا فقط — مش لطلب أدوية موجودة أصلاً في السوق للاستخدام خارج التسمية (Off-label)!",
       "wrong": {
-        "A": "مش ده: الشرط حالة خطيرة وفشل أو عدم ملاءمة العلاجات.",
-        "C": "مش ده: ده بالظبط هدف الـ SAP، فهو جملة صحيحة مش الاستثناء.",
-        "D": "مش ده: الطلب بيكون من الطبيب لمريض محدد.",
-        "E": "مش ده: الـ SAP بيسمح للشركة تبيع الدوا للحالة دي."
+        "A": "TRUE: SAP targets serious/life-threatening conditions when conventional options fail/unsuitable.\nصحيح: للحالات الخطيرة عند فشل البدائل.",
+        "C": "TRUE: SAP strictly provides access to drugs NOT marketed in Canada.\nصحيح: للأدوية غير المسوّقة بكندا.",
+        "D": "TRUE: requests come from a practitioner for a specific named patient.\nصحيح: بطلب الممارس لمريض محدد.",
+        "E": "TRUE: SAP authorizes the manufacturer to sell an otherwise unmarketed drug in Canada.\nصحيح: يسمح للشركة ببيع الدواء استثنائياً."
       },
-      "trap_ar": "off-label ≠ SAP.",
+      "trap_ar": "باقي الخيارات الأربعة هي الشروط الحقيقية لبرنامج SAP!",
       "source": "Health Canada SAP · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The INCORRECT statement is B: Health Canada's Special Access Program (SAP) is strictly for drugs NOT MARKETED in Canada—it is NOT used to order already-marketed drugs for off-label use!",
+      "rule_en": "SAP INCORRECT myth = \"for marketed drugs used off-label\" (FALSE! SAP is ONLY for unmarketed drugs in Canada).",
+      "rule_ar": "معلومة غلط عن SAP = \"لطلب أدوية موجودة بالسوق off-label\" (غلط! SAP لغير المرخص في كندا فقط).",
+      "trap_en": "Read carefully for \"INCORRECT\"—A, C, D, and E are the exact four pillars of Health Canada SAP!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-288",
@@ -4150,17 +4270,22 @@
         "E": "Refuse and give no further information"
       },
       "ans": "A",
-      "why_ar": "الـ conscientious objection (NAPRA/الكليات): الصيدلي يقدر يعتذر، بس لازم يضمن وصول المريضة للخدمة في الوقت المناسب من غير حكم أو تأخير. الـ EC حساس للوقت.",
+      "why_ar": "(1) حسب معايير الاعتراض الأخلاقي/الضميري في كندا (NAPRA والكليات الإقليمية)، الصيدلي يقدر يعتذر عن صرف حبوب منع الحمل الطارئة لأسباب شخصية، لكن لازم يرتب تحويلاً فورياً بدون أي لوم أو أحكام لصيدلي أو مكان تاني يوفرها بدون تأخير!",
       "wrong": {
-        "B": "الوعظ ضد احترام استقلالية المريضة وخصوصيتها.",
-        "C": "مفيش شرط موافقة أهل للـ EC، والتأخير بيقلل فعاليته.",
-        "D": "الكذب ممنوع ومخالف للأمانة (veracity).",
-        "E": "الرفض من غير بديل بيضر المريضة ومخالف للمعايير."
+        "B": "Lecturing a patient is unprofessional, judgemental, and violates ethical care.\nالوعظ غير مهني وضد أخلاقيات الرعاية.",
+        "C": "Parental consent is NOT required for emergency contraception and delaying compromises efficacy.\nلا تشترط موافقة الأهل والتأخير يضر المريضة.",
+        "D": "Dishonestly claiming it is out of stock violates honesty/integrity ethics.\nالكذب إنها غير متوفرة مخالفة أخلاقية.",
+        "E": "Refusing with no referral abandons the patient and breaches conscientious-objection standards.\nالرفض بدون تحويل مخالف للمعايير الكندية."
       },
-      "trap_ar": "افتكار إن الرفض مسموح من غير إحالة.",
+      "trap_ar": "حبوب منع الحمل الطارئة لا تحتاج موافقة الأهل، وأي تأخير بيضيع فعاليتها!",
       "source": "NAPRA / Provincial colleges · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under Canadian conscientious-objection standards (NAPRA/provincial colleges), a pharmacist may decline to dispense emergency contraception for personal/moral reasons, BUT MUST ensure timely, non-judgemental care by arranging a seamless referral to another pharmacist or provider who can supply it WITHOUT delay!",
+      "rule_en": "Conscientious objection = timely, non-judgemental referral to another provider who supplies care without delay (never lecture, delay, or abandon!).",
+      "rule_ar": "الاعتراض الضميري بكندا = تحويل فوري بدون أحكام أو تأخير لصيدلي/مكان آخر يوفر الخدمة (ممنوع الوعظ أو المماطلة!).",
+      "trap_en": "Notice teen access: emergency contraception does NOT require parental consent, and delaying risks lost efficacy (LNG best <=72 h)!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-289",
@@ -4174,17 +4299,22 @@
         "E": "The national voluntary professional association that advocates for pharmacists and patient care"
       },
       "ans": "E",
-      "why_ar": "CPhA = جمعية وطنية تطوعية للدفاع عن المهنة (advocacy) وبتنشر CPS/RxTx وPatient Self-Care. الترخيص = provincial colleges؛ الموافقة على الأدوية = Health Canada؛ الامتحان = PEBC؛ الـ model standards = NAPRA؛ safe medication practices = ISMP Canada.",
+      "why_ar": "(1) الجمعية الكندية للصيادلة (CPhA) هي الجمعية الوطنية التطوعية اللي بتدافع عن المهنة ورعاية المرضى (وبتنشر مراجع CPS وRxTx والأمراض البسيطة!). (2) الترخيص والرقابة = الكلية الإقليمية؛ امتحان الكفاءة = PEBC؛ اعتماد الأدوية = Health Canada.",
       "wrong": {
-        "A": "امتحانات التأهيل بيعملها PEBC مش CPhA.",
-        "B": "الـ regulatory college جهة إقليمية للتنظيم مش جمعية تطوعية.",
-        "C": "الموافقة على الأدوية مسؤولية Health Canada.",
-        "D": "الترخيص مسؤولية الـ colleges في كل مقاطعة مش CPhA."
+        "A": "PEBC sets and administers the qualifying exams, not CPhA.\nPEBC هي المسؤولة عن الامتحان.",
+        "B": "Provincial regulatory colleges handle licensing and discipline, not CPhA.\nالكلية الإقليمية للترخيص والرقابة.",
+        "C": "Health Canada approves new drugs in Canada.\nHealth Canada هي اللي بتعتمد الأدوية.",
+        "D": "Pharmacy licensing in Canada is provincial/territorial, NOT federal.\nالترخيص إقليمي مش فيدرالي."
       },
-      "trap_ar": "خلط CPhA بـ NAPRA أو الكلية.",
+      "trap_ar": "افصل دايماً بين الدفاع عن المهنة (CPhA) وبين التنظيم والترخيص لحماية الجمهور (الكليات الإقليمية)!",
       "source": "CPhA / NAPRA · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The CANADIAN PHARMACISTS ASSOCIATION (CPhA) is the NATIONAL, VOLUNTARY professional association that advocates for pharmacists and patient care (and publishes CPS/RxTx and Minor Ailments resources!). (2) Licensing/regulation = Provincial Regulatory Colleges; PEBC exam = PEBC; Drug approvals = Health Canada.",
+      "rule_en": "CPhA = national voluntary ADVOCACY association (publishes CPS). Colleges = licensing/regulation. PEBC = exams. Health Canada = drug approval.",
+      "rule_ar": "CPhA = جمعية وطنية تطوعية للدفاع عن المهنة (تنشر CPS). الكليات الإقليمية = الترخيص. PEBC = الامتحانات. Health Canada = اعتماد الأدوية.",
+      "trap_en": "Always separate ADVOCACY (CPhA, provincial associations) from REGULATION/PUBLIC PROTECTION (provincial colleges, NAPRA)!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-088",
@@ -4198,17 +4328,22 @@
         "E": "Patients refusing generics"
       },
       "ans": "D",
-      "why_ar": "أسباب النقص: مشاكل التصنيع والجودة، نقص المادة الخام (API)، توقف الشركة، الطلب العالمي. الإبلاغ إلزامي على Drug Shortages Canada.",
+      "why_ar": "(1) مشاكل التصنيع والتوريد (نقص المادة الخام API أو توقف الإنتاج أو السحب) هي السبب الأول لنقص الأدوية في كندا.",
       "wrong": {
-        "A": "غلط: بالعكس، التخزين الزايد (hoarding) هو اللي بيزود النقص.",
-        "B": "غلط: الاستخدام off-label مش سبب رئيسي لنقص الأدوية.",
-        "C": "غلط: لوائح الصيادلة مش سبب النقص؛ السبب في سلسلة التوريد.",
-        "E": "غلط: رفض الجنيس مالوش علاقة بنقص المصنع."
+        "A": "Local pharmacy ordering is not the main national shortage cause.\nمش طلب الصيدليات.",
+        "B": "Off-label prescribing rarely drives national supply disruptions compared with manufacturing.\nمش السبب الرئيسي.",
+        "C": "Pharmacy regulations do not drive most shortages.\nمش اللوائح.",
+        "E": "Generic refusal does not cause national manufacturing shortages.\nمش رفض الجنيس."
       },
-      "trap_ar": "فكرة إن الصيدلية تطلب كمية كبيرة؛ ده بيزود النقص مش بيمنعه.",
+      "trap_ar": "سؤال متكرر وسهل في البيبك.",
       "source": "Health Canada Drug Shortages Canada · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Manufacturing and supply issues (raw-material/API shortages, production disruptions, recalls) are the #1 most common cause of drug shortages in Canada (mandatory reporting at drugshortagescanada.ca).",
+      "rule_en": "Canadian drug shortages #1 cause = Manufacturing/quality & API supply disruptions.",
+      "rule_ar": "أشهر سبب لنقص الأدوية بكندا = مشاكل التصنيع والجودة والمادة الخام (API).",
+      "trap_en": "Quick repeated federal supply-chain rule.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-122",
@@ -4222,17 +4357,22 @@
         "E": "Because NAPRA competencies say so"
       },
       "ans": "A",
-      "why_ar": "التوثيق هدفه الأساسي رعاية المريض واستمراريتها (أي صيدلي تاني يفهم اللي حصل). الجوانب القانونية والمحاسبية والفوترة فوايد ثانوية.",
+      "why_ar": "(1) الهدف الرئيسي والأول من التوثيق في الصيدلية هو دعم استمرارية وجودة رعاية المريض (عشان أي صيدلي تاني يكمل الرعاية ويفهم كل التقييمات والخطط السابقة!). الحماية القانونية والمحاسبة أهداف ثانوية.",
       "wrong": {
-        "B": "الحماية القانونية فايدة جانبية، مش السبب الرئيسي.",
-        "C": "الفوترة مرتبطة ببعض الخدمات بس، ومش الهدف الأساسي.",
-        "D": "التوثيق مطلوب قانوناً فعلاً، بس ده مش الهدف الأساسي.",
-        "E": "معايير NAPRA بتطلبه، بس السبب وراه هو رعاية المريض."
+        "B": "Legal protection is a secondary benefit, NOT the primary patient-centred purpose.\nالحماية القانونية فائدة ثانوية.",
+        "C": "Billing is secondary and never the main clinical purpose.\nالفوترة سبب ثانوي.",
+        "D": "Documentation goes beyond mere legal compliance to actively improve care.\nمش للالتزام القانوني فقط.",
+        "E": "NAPRA competencies reinforce care quality rather than serving as an end in themselves.\nرعاية المريض هي الهدف الأساسي."
       },
-      "trap_ar": "legal record؛ الأساس = patient care.",
+      "trap_ar": "أوعى تختار \"الحماية من القضايا\" أو \"تحصيل الفلوس\" كسبب رئيسي للتوثيق!",
       "source": "NAPRA documentation · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The MAIN, primary purpose of documenting patient care in community pharmacy is to support CONTINUITY AND QUALITY OF PATIENT CARE (so every pharmacist/clinician seeing the patient understands prior assessments, interventions, and follow-up plans!). Legal protection and billing are secondary benefits.",
+      "rule_en": "Primary reason for documentation = continuity and quality of patient care (legal protection/billing are secondary).",
+      "rule_ar": "السبب الأول للتوثيق = استمرارية وجودة رعاية المريض (وليس القضايا أو الفوترة فقط).",
+      "trap_en": "Classic ethics/practice trap: NEVER pick \"protect from lawsuits\" (B) or \"bill for services\" (C) as the MAIN reason!",
+      "gold": true
     },
     {
       "id": "QB-NC-04-O01",
@@ -4739,17 +4879,22 @@
         "E": "Contact suppliers/manufacturer for alternatives and plan a substitute with prescribers/P&T, communicate to staff"
       },
       "ans": "E",
-      "why_ar": "shortage management منظم.",
+      "why_ar": "(1) عند نقص دواء مستشفى حرج (زي fosphenytoin للصرع الطارئ) لأجل غير مسمى: تواصل مع الموردين والشركة للبدائل، نسّق مع الأطباء ولجنة P&T لوضع بروتوكول بديل آمن (زي phenytoin وريدي أو levetiracetam)، وبلّغ الفريق الطبي بوضوح!",
       "wrong": {
-        "A": "status epilepticus طارئ قاتل؛ لازم بديل (phenytoin IV/levetiracetam IV).",
-        "B": "إهمال؛ لازم خطة بديلة.",
-        "C": "مش آمن.",
-        "D": "استيراد غير قانوني ومنتج غير معتمد."
+        "A": "Abandoning status epilepticus treatment is fatal.\nترك الصرع الطارئ بدون علاج قاتل.",
+        "B": "Doing nothing guarantees crisis stockout.\nعدم التصرف يسبب كارثة.",
+        "C": "Compounding IV fosphenytoin from bulk powder poses extreme sterility/dosing hazards when approved alternatives exist.\nتحضيره من بودرة خطير جداً.",
+        "D": "Importing from unverified US websites violates federal importation rules.\nالاستيراد من مواقع أمريكية غير قانوني."
       },
-      "trap_ar": "import.",
+      "trap_ar": "ممنوع الاستيراد من مواقع أجنبية أو تحضير دواء صرع وريدي من بودرة خام!",
       "source": "Drug shortages Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a critical hospital drug (fosphenytoin for status epilepticus) faces an indefinite shortage, follow structured shortage management: contact suppliers/manufacturer for alternatives/ETA, collaborate with prescribers and the P&T committee to establish a safe therapeutic substitute protocol (e.g., IV phenytoin/levetiracetam/valproate), and communicate clearly to clinical staff!",
+      "rule_en": "Critical hospital drug shortage = contact suppliers + collaborate with prescribers/P&T for approved therapeutic substitute + communicate staff-wide.",
+      "rule_ar": "نقص دواء مستشفى حرج = تواصل مع الموردين ونسّق مع الأطباء ولجنة P&T لبديل آمن مع إبلاغ الجميع.",
+      "trap_en": "Never import from random US websites (illegal!) or compound sterile anticonvulsants from bulk powder without validated standards!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-085",
@@ -4790,17 +4935,22 @@
         "E": "Insulin syringe"
       },
       "ans": "D",
-      "why_ar": "hazardous = BSC.",
+      "why_ar": "(1) الباكليتاكسيل (Paclitaxel) علاج كيماوي خطر لازم يتحضر داخل خزانة أمان بيولوجي (Class II BSC بتدفق رأسي وضغط سلبي). باقي المحاليل (ملح، هيبارين، سيفازولين، إنسولين) غير خطرة.",
       "wrong": {
-        "A": "مش دوا خطر (hazardous) فمش محتاج كابينة سلامة بيولوجية.",
-        "B": "مش دوا خطر (hazardous) فمش محتاج كابينة سلامة بيولوجية.",
-        "C": "laminar flow hood.",
-        "E": "مش دوا خطر (hazardous) فمش محتاج كابينة سلامة بيولوجية."
+        "A": "Normal saline is non-hazardous.\nمحلول الملح غير خطر.",
+        "B": "Heparin flush is high-alert (bleeding error risk), NOT a hazardous cytotoxic drug.\nهيبارين مش كيماوي خطر.",
+        "C": "Cefazolin is a standard non-hazardous antibiotic.\nسيفازولين غير خطر.",
+        "E": "Insulin is high-alert (hypoglycemia error risk), NOT a hazardous cytotoxic drug.\nإنسولين مش كيماوي خطر."
       },
-      "trap_ar": "cefazolin.",
+      "trap_ar": "دايماً اختار الدواء الكيماوي للتحضير داخل BSC.",
       "source": "NAPRA hazardous compounding standards",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) PACLITAXEL is a hazardous cytotoxic antineoplastic chemotherapy agent requiring sterile compounding inside a negative-pressure Class II BIOLOGICAL SAFETY CABINET (vertical airflow). Non-hazardous IV products (NS, heparin flush, cefazolin, insulin) do not require hazardous-drug BSC containment.",
+      "rule_en": "Hazardous antineoplastic (paclitaxel) = Class II Biological Safety Cabinet (BSC).",
+      "rule_ar": "الكيماوي الخطر (paclitaxel) = خزانة أمان بيولوجي Class II BSC.",
+      "trap_en": "Easy classification—always pick the cytotoxic antineoplastic for the BSC!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-103",
@@ -4814,17 +4964,22 @@
         "E": "CredibleMeds"
       },
       "ans": "C",
-      "why_ar": "Beers = قائمة الأدوية غير المناسبة لكبار السن؛ STOPP/START أوروبي مكمل.",
+      "why_ar": "(1) معايير Beers (AGS 2023) هي المرجع الأشهر للأدوية غير المناسبة لكبار السن (65 سنة فأكثر)، ومعها معايير STOPP/START الأوروبية المكملة.",
       "wrong": {
-        "A": "للمنتجات المسوقة.",
-        "B": "للأدوية الخطرة.",
-        "D": "لتوافق الحقن.",
-        "E": "لـ QT."
+        "A": "DPD (Drug Product Database) lists authorized Canadian drug products and status.\nDPD لحالة الأدوية في كندا.",
+        "B": "NIOSH lists hazardous drugs for worker exposure safety.\nNIOSH لقائمة الأدوية الخطرة.",
+        "D": "Trissel's covers IV compatibility/stability.\nTrissel's لتوافق الوريدي.",
+        "E": "CredibleMeds covers QT-prolonging drugs.\nCredibleMeds لأدوية QT."
       },
-      "trap_ar": "none.",
+      "trap_ar": "احفظ كل مرجع: Beers لكبار السن؛ DPD لترخيص كندا؛ NIOSH للأدوية الخطرة؛ Trissel's للوريدي؛ CredibleMeds لـ QT.",
       "source": "AGS 2023",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The AGS BEERS CRITERIA (updated 2023) is the flagship reference listing potentially inappropriate medications (PIMs) in older adults (aged >=65 yr), complemented by European STOPP/START criteria!",
+      "rule_en": "Potentially inappropriate medications in older adults (>=65 yr) = AGS Beers Criteria (2023) / STOPP-START.",
+      "rule_ar": "الأدوية غير المناسبة لكبار السن = معايير Beers (2023) وSTOPP/START.",
+      "trap_en": "Map every niche tool: Beers/STOPP-START = older adults; DPD = Canadian drug market status; NIOSH = hazardous drugs; Trissel's = IV compatibility; CredibleMeds = QT drugs.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-127",
@@ -4838,17 +4993,22 @@
         "E": "Ignore"
       },
       "ans": "C",
-      "why_ar": "withdrawal نهائي = لازم خطة بديلة لكل مريض بالتعاون مع الواصف.",
+      "why_ar": "(1) لما شركة تسحب دواء نهائياً من السوق، الصيدلي بيبلّغ الأطباء والمرضى المتأثرين، ويساعد في إيجاد بديل علاجي آمن، ويدير المخزون المتبقي بمسؤولية.",
       "wrong": {
-        "A": "مش الحل.",
-        "B": "ده مش سحب لعيب؛ مش لازم إتلاف.",
-        "D": "المخزون هيخلص والمرضى محتاجين خطة.",
-        "E": "لازم بديل."
+        "A": "Unauthorized routine compounding does not replace approved alternative planning.\nالتركيب العشوائي مش الحل الأساسي.",
+        "B": "Destroying non-recalled safe stock wastes needed transition supply.\nالإتلاف لو مفيش مشكلة أمان بيضيع الدواء.",
+        "D": "Silently continuing without notifying patients/prescribers causes abrupt therapy gaps.\nالسكوت يسبب انقطاع علاج مفاجئ.",
+        "E": "Ignoring permanent discontinuation harms patient continuity of care.\nالتجاهل يضر المرضى."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فرّق بين سحب الأمان (وقف فوري!) والتوقف التجاري (تحويل منظم للبدائل).",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a manufacturer permanently withdraws/discontinues a drug, the pharmacist should proactively NOTIFY prescribers and affected patients, help identify and transition to safe therapeutic alternatives, and manage remaining inventory responsibly.",
+      "rule_en": "Indefinite drug withdrawal = notify prescribers & patients + arrange safe alternatives + manage remaining stock.",
+      "rule_ar": "سحب دواء نهائياً = إبلاغ الأطباء والمرضى مع إيجاد بدائل آمنة وإدارة المخزون.",
+      "trap_en": "Check whether the withdrawal is a safety recall (stop immediately!) vs commercial discontinuation (transition orderly using remaining safe stock).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-150",
@@ -4862,17 +5022,22 @@
         "E": "Neither"
       },
       "ans": "A",
-      "why_ar": "hydroxyurea = antineoplastic (NIOSH) → جوانتي وصينية مخصصة؛ adapalene عادي.",
+      "why_ar": "(1) الهيدروكسي يوريا (Hydroxyurea) دواء كيماوي خطر (NIOSH): يحتاج قفازات وصينية عد مخصصة وممنوع تماماً يتحط في روبوت العد الآلي (لتجنب تلويث باقي الأدوية!). أما أدابالين الموضعي فمش محتاج احتياطات كيماوي.",
       "wrong": {
-        "B": "دايمًا، مش لو اتسحق بس.",
-        "C": "adapalene مش خطر.",
-        "D": "مش hazardous.",
-        "E": "hydroxyurea خطر."
+        "B": "Even intact hydroxyurea capsules require hazardous-drug precautions (gloves, dedicated tray, no robot).\nحتى الكبسولات السليمة بتحتاج احتياطات.",
+        "C": "Adapalene does not require chemo-handling gloves/dedicated counting trays.\nأدابالين مش دواء كيماوي خطر.",
+        "D": "Reversed—hydroxyurea is the NIOSH hazardous antineoplastic.\nمعكوسة تماماً.",
+        "E": "Hydroxyurea strictly requires safe hazardous-drug handling.\nهيدروكسي يوريا يحتاج احتياطات إلزامية."
       },
-      "trap_ar": "none.",
+      "trap_ar": "حتى الكبسولات السليمة ممنوع تدخل الروبوت عشان الغبار الدوائي بيلوث باقي الأدوية!",
       "source": "NIOSH",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) HYDROXYUREA is a NIOSH Group 1 hazardous antineoplastic drug: wear chemotherapy-rated gloves, use a DEDICATED counting tray/spatula (cleaned carefully to prevent cross-contamination!), and NEVER place it into an automated counting robot/cassette! Adapalene (topical retinoid) does not require chemo-handling precautions (avoid in pregnancy only).",
+      "rule_en": "Oral NIOSH hazardous (hydroxyurea) = chemo gloves + dedicated tray/spatula + NEVER put in counting robot!",
+      "rule_ar": "دواء خطر بالفم (hydroxyurea) = قفازات وصينية عد مخصصة وممنوع وضعه في روبوت العد الآلي!",
+      "trap_en": "Even intact hazardous capsules/tablets must NOT go into automated dispensing robots—micro-dust contaminates every subsequent prescription!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-151",
@@ -4913,17 +5078,22 @@
         "E": "Acetaminophen"
       },
       "ans": "A",
-      "why_ar": "NIOSH hazardous drugs list: antineoplastics والـ hormonal زي exemestane/letrozole/tamoxifen.",
+      "why_ar": "(1) إيكسيميستان (Exemestane — دواء هرموني مضاد للأورام) مدرج في قائمة الأدوية الخطرة NIOSH، ويحتاج قفازات كيماوي عند التعامل مع الأقراص غير المغلفة! باقي الأدوية مش أدوية أورام خطرة.",
       "wrong": {
-        "B": "مش hazardous.",
-        "C": "مش hazardous drug.",
-        "D": "controlled بس مش hazardous.",
-        "E": "مش hazardous."
+        "B": "Hydroxychloroquine is not a NIOSH hazardous antineoplastic.\nهيدروكسي كلوروكين مش دواء NIOSH.",
+        "C": "Pramipexole is a non-hazardous Parkinson agent.\nبراميبيكسول مش خطر.",
+        "D": "Hydromorphone is a high-alert opioid, NOT a NIOSH hazardous drug requiring chemo gloves.\nهيدرومورفون عالي الخطورة لكنه مش NIOSH.",
+        "E": "Acetaminophen is non-hazardous.\nأسيتامينوفين غير خطر."
       },
-      "trap_ar": "hydromorphone (controlled ≠ hazardous).",
+      "trap_ar": "معلومة مهمة بالبيبك: أدوية الأورام الهرمونية (زي exemestane وtamoxifen) محسوبة ضمن قائمة NIOSH الخطرة!",
       "source": "NIOSH 2024 / NAPRA compounding · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) EXEMESTANE (steroidal aromatase inhibitor — antineoplastic hormonal agent) is listed on the NIOSH hazardous-drugs list (reproductive/hormonal hazard) requiring chemotherapy-type gloves when handling unpackaged tablets! Hydroxychloroquine, pramipexole, hydromorphone, and acetaminophen are NOT hazardous antineoplastics.",
+      "rule_en": "NIOSH hazardous oral hormonal oncology drugs (require gloves/dedicated tray) = exemestane, letrozole, anastrozole, tamoxifen.",
+      "rule_ar": "أدوية الأورام الهرمونية المدرجة كخطرة (NIOSH) = exemestane وletrozole وanastrozole وtamoxifen.",
+      "trap_en": "Students often miss hormonal antineoplastics (exemestane, tamoxifen) thinking only \"cytotoxic chemo\" counts as NIOSH hazardous—hormonal oncology drugs count too (reproductive risk)!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-191",
@@ -4964,17 +5134,22 @@
         "E": "Refer her to her physician"
       },
       "ans": "C",
-      "why_ar": "الأصل child-resistant containers، بس المريض أو وكيله يقدر يطلب عبوات سهلة الفتح. وثّق الطلب ونبّه إن الأدوية تتحط بعيد عن الأطفال. الـ blister pack اختيار تاني لو فيه مشكلة التزام.",
+      "why_ar": "(1) الأصل هو العبوات المقاومة لفتح الأطفال (Child-resistant)، لكن لو مريضة مسنة عندها روماتيزم/خشونة في إيدها تقدر تطلب عبوات سهلة الفتح (Easy-open)؛ الصيدلي يلبّي الطلب ويوثّقه في ملفها وينبّه تحفظ الدواء بعيد عن متناول الأطفال!",
       "wrong": {
-        "A": "وقف الأدوية بسبب العبوة تصرف خطير ومالوش مبرر.",
-        "B": "الاعتماد على الابن كل يوم مش عملي ويقلل استقلالية المريضة.",
-        "D": "القانون بيسمح بالعبوات العادية لو المريض طلب، فالإصرار غلط.",
-        "E": "الطبيب مش لازم هنا؛ ده قرار تغليف يقدر الصيدلي يعمله."
+        "A": "Stopping necessary medications causes harm.\nإيقاف الأدوية خطأ خطير.",
+        "B": "Patients should be empowered for independent self-care with easy-open vials.\nلازم نسهل للمريضة اعتمادها على نفسها.",
+        "D": "Regulations explicitly permit easy-open containers upon documented patient request.\nالقانون يسمح بالعبوات السهلة بطلب المريض وتوثيقه.",
+        "E": "This is a straightforward pharmacy dispensing accommodation, not a physician referral.\nده تعديل بسيط من الصيدلي."
       },
-      "trap_ar": "\"القانون يمنع\"؛ الصح: ممكن بطلب المريض مع توثيق.",
+      "trap_ar": "ممنوع تجبر مريضة عندها خشونة على علبة مش عارفة تفتحها!",
       "source": "Packaging · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) While child-resistant packaging is the default safety standard, a patient (or authorized representative) with arthritis or dexterity limitation may explicitly request EASY-OPEN (non-child-resistant) containers! Document the request in the patient profile and counsel clearly to store all medications securely out of reach/sight of children!",
+      "rule_en": "Arthritis / cannot open vials = dispense in EASY-OPEN container upon patient request + DOCUMENT request + counsel keep away from children.",
+      "rule_ar": "مريض لا يستطيع فتح العبوات = اصرف في عبوة سهلة الفتح بطلبه، وثّق الطلب، وانصح بإبعادها عن الأطفال.",
+      "trap_en": "Never rigidly refuse easy-open caps (option D causes non-adherence!)—simply document consent + reinforce safe storage away from kids!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-323",
@@ -4988,17 +5163,22 @@
         "E": "A blister of oral antibiotics"
       },
       "ans": "B",
-      "why_ar": "الـ pneumatic tube بيهز ويخبط الحاجات وممكن تتكسر. ممنوع نبعت فيه أدوية الـ hazardous/cytotoxic لأن أي تسريب بيلوّث النظام ويعرّض العاملين. وكمان بنتجنب الأدوية الحساسة للرج وبعض المنتجات الغالية أو الزجاج الكبير.",
+      "why_ar": "(1) أكياس الكيماوي المحضرة (Cytotoxic/hazardous) ممنوع إرسالها في نظام الأنابيب الهوائية بالمستشفى (Pneumatic tube) لأن الاهتزاز والصدمات ممكن تكسرها وتسرب كيماوي سام يلوث الشبكة كلها! تتسلم باليد في حاوية محكمة.",
       "wrong": {
-        "A": "الأقراص العادية آمنة تتبعت في الأنبوب.",
-        "C": "محلول ملحي صغير منخفض الخطر، وده مش الجواب الصحيح.",
-        "D": "الكريم في أنبوبة مش خطر لو اتهز.",
-        "E": "الـ blister packs أقراص فموية آمنة الإرسال."
+        "A": "Boxed non-hazardous acetaminophen tablets travel safely via pneumatic tube.\nالأسيتامينوفين آمن بالأنابيب.",
+        "C": "Non-hazardous plastic normal saline flushes are safe.\nملح الغسيل غير خطر.",
+        "D": "Hydrocortisone cream tubes are non-hazardous.\nكريم الهيدروكورتيزون غير خطر.",
+        "E": "Blister-packed oral antibiotics are non-hazardous.\nشرائط المضاد الحيوي غير خطرة."
       },
-      "trap_ar": "افتكار إن السرعة أهم من السلامة للأدوية الخطرة.",
+      "trap_ar": "تسريب كيس كيماوي واحد جوه الأنابيب بيعطل الشبكة كلها ويعمل تلوثاً كبيراً!",
       "source": "NAPRA hazardous drug standards; hospital policy · MG Comprehensive / Marian calculations (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Prepared CYTOTOXIC (hazardous) IV bags should generally NOT be sent through hospital pneumatic tube systems—rapid acceleration/deceleration impacts can puncture/rupture bags, causing widespread hazardous-drug contamination across the tube network! Hand-deliver in sealed spill-resistant transport containers.",
+      "rule_en": "Do NOT send via pneumatic tube = prepared cytotoxic/hazardous IV bags (plus glass/fragile/expensive/high-risk items). Hand-deliver sealed!",
+      "rule_ar": "ممنوع بالأنابيب الهوائية = أكياس الكيماوي الخطرة (والأشياء الزجاجية القابلة للكسر)؛ تُسلّم باليد في عبوة محكمة.",
+      "trap_en": "Remember: a single ruptured chemo bag contaminates an entire hospital pneumatic tube network requiring major shutdown/decontamination!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-063",
@@ -5039,17 +5219,22 @@
         "E": "Promote proper use"
       },
       "ans": "A",
-      "why_ar": "الـ auxiliary labels بتكمّل الـ counselling مش بتحل محله.",
+      "why_ar": "(1) الملصقات التحذيرية (Auxiliary labels) بتدي تعليمات تخزين وتحذيرات تفاعلات وتساعد في الاستخدام الصحيح — لكنها تكمل الاستشارة الشفوية للصيدلي ولا تحل محلها أبداً!",
       "wrong": {
-        "B": "مش ده: تعليمات الحفظ (ثلاجة مثلاً) من وظايفها.",
-        "C": "مش ده: بعض الـ labels مطلوبة قانونياً.",
-        "D": "مش ده: التحذير من النعاس مثلاً من أهم وظايفها.",
-        "E": "مش ده: الاستخدام الصحيح هدف أساسي للـ labels."
+        "B": "Storage instructions (\"refrigerate\") ARE a valid auxiliary label purpose.\nالتخزين هدف صحيح.",
+        "C": "Meeting regulatory labelling rules IS a valid purpose.\nالمتطلبات القانونية هدف صحيح.",
+        "D": "Warning about drowsiness/alcohol/dairy interactions IS a valid purpose.\nالتحذير من الآثار والتفاعلات هدف صحيح.",
+        "E": "Promoting safe proper use (\"shake well\") IS a valid purpose.\nالاستخدام الصحيح هدف صحيح."
       },
-      "trap_ar": "لا يوجد شيء يحل محل الـ counselling.",
+      "trap_ar": "الملصق عمره ما يعوّض الاستشارة الشفوية!",
       "source": "Labelling · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Auxiliary and caution labels exist to give storage instructions, meet regulatory requirements, warn of key adverse effects/interactions (e.g., avoid alcohol, finish full course), and promote proper use—they SUPPLEMENT, and NEVER REPLACE, verbal pharmacist counselling!",
+      "rule_en": "Auxiliary labels SUPPLEMENT — never REPLACE — verbal pharmacist counselling.",
+      "rule_ar": "الملصقات التحذيرية تُكمّل الاستشارة الشفوية ولا تغني عنها أبداً.",
+      "trap_en": "Read \"EXCEPT\" carefully—option A is the exact classic PEBC professionalism violation!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-118",
@@ -5063,17 +5248,22 @@
         "E": "In a small bar fridge kept only for medications"
       },
       "ans": "B",
-      "why_ar": "الـ vaccines بتتخزن 2–8 °C في ثلاجة مخصصة للأدوية (purpose-built)، مش في الباب ولا لازقة في الحيطة، مع data logger ومراقبة مرتين يومياً. ثلاجات الـ bar مش مستحبة لأن حرارتها مش ثابتة. التجميد بيبوّظ أغلب اللقاحات غير الحية.",
+      "why_ar": "(1) تُخزن اللقاحات في ثلاجة طبية مخصصة (Purpose-built) عند 2 إلى 8 درجات مئوية، في الرفوف الوسطى بعيداً عن الباب والجدار الخلفي (لتجنب التجميد أو تغير الحرارة)، مع مراقبة رقمية مستمرة للحرارة (Data logger / Min-Max).",
       "wrong": {
-        "A": "باب الثلاجة أكتر مكان حرارته بتتغير، فممنوع تخزين لقاحات فيه.",
-        "C": "التجميد بيدمر أغلب اللقاحات غير الحية زي الإنفلونزا والـ Tdap.",
-        "D": "المدى الصح 2–8 °C، والصفر ممكن يجمّد اللقاحات ويبوظها.",
-        "E": "ثلاجات الـ bar الصغيرة حرارتها بتتذبذب وغير موصى بيها للقاحات."
+        "A": "Door shelves experience the widest warm temperature swings whenever opened.\nأرفف الباب أكتر مكان بيتعرض لتذبذب الحرارة.",
+        "C": "Freezing permanently ruins inactivated/adjuvanted vaccines.\nالتجميد بيتلف أغلب اللقاحات نهائياً.",
+        "D": "0 to 8 C risks freezing at 0 C—standard target is strictly 2 to 8 C!\nدرجة صفر خطر تجميد؛ الصحيح 2 إلى 8 درجات.",
+        "E": "Bar fridges lack uniform airflow/temperature stability and are unacceptable for vaccine storage.\nثلاجة البار الصغيرة غير مناسبة للقاحات."
       },
-      "trap_ar": "\"0–8\" قريبة من الصح؛ المدى 2–8 وبدون تجميد.",
+      "trap_ar": "ممنوع الميني بار (حرارته غير ثابتة)، وممنوع الباب (أدفأ مكان)، وممنوع ملامسة الحائط الخلفي (تجميد)!",
       "source": "PHAC vaccine storage guidelines · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Store vaccines in a PURPOSE-BUILT pharmaceutical refrigerator strictly maintained at 2 to 8 degrees C, placed centrally on middle shelves AWAY from door shelves and back walls/vents (preventing freezing or warm fluctuations!), with continuous digital temperature monitoring (min/max or data logger checked twice daily!).",
+      "rule_en": "Vaccine storage (CIG) = purpose-built fridge, 2 to 8 C, middle shelves (NOT door/walls!), continuous temp monitoring (check min/max 2x/day).",
+      "rule_ar": "تخزين اللقاحات = ثلاجة طبية مخصصة 2 إلى 8 درجات، بعيداً عن الباب والجدران، مع مراقبة حرارة مستمرة (مرتين يومياً).",
+      "trap_en": "Never use a small bar fridge (unstable temp!) or store vaccines in the door (warmest area!) or touching cooling walls (freezing ruins vaccines!).",
+      "gold": true
     },
     {
       "id": "QB-NC-05-O01",
@@ -19644,17 +19834,22 @@
         "E": "Price only"
       },
       "ans": "A",
-      "why_ar": "BUD أهم بيان على المستحضر؛ مالوش DIN.",
+      "why_ar": "(1) ملصق أي تركيبة صيدلانية لازم يحتوي على تاريخ انتهاء الاستخدام بعد التحضير (Beyond-Use Date - BUD) مع المكونات والتخزين — ومفيش للمستحضر المركب رقم DIN!",
       "wrong": {
-        "B": "المستحضر المركب مالوش DIN.",
-        "C": "بيتسجل في سجل التحضير مش ملصق المريض.",
-        "D": "المطلوب BUD للمنتج النهائي.",
-        "E": "السعر مش من المتطلبات الأساسية؛ BUD والمكونات والتخزين أهم."
+        "B": "Compounded preparations do NOT have a Health Canada DIN.\nالتركيبات الصيدلانية مالهاش DIN.",
+        "C": "Ingredient lot numbers stay inside the pharmacy master compounding log, not required on the patient-facing label.\nأرقام التشغيلة بتتحفظ في سجل التحضير الداخلي مش على علبة المريض.",
+        "D": "Raw material expiry does NOT equal the shorter compounded product BUD.\nصلاحية المادة الخام غير BUD للمركب النهائي.",
+        "E": "Price alone omits mandatory safety/stability information.\nالسعر لوحده مش كافي."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فرّق بين BUD (للتركيبات الصيدلانية) وتاريخ الصلاحية Expiry (لأدوية الشركات).",
       "source": "NAPRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Every compounded product label MUST display a BEYOND-USE DATE (BUD) — NOT a manufacturer expiry date! — alongside active ingredients/strengths, dosage/directions, storage instructions, patient/prescriber/pharmacy details. Compounded preparations do NOT have a manufacturer DIN!",
+      "rule_en": "Compounded label MUST include Beyond-Use Date (BUD), ingredients/strengths, storage (NO manufacturer DIN!).",
+      "rule_ar": "ملصق التركيبة الصيدلانية لازم يشمل BUD والمكونات والتخزين (ومالوش رقم DIN).",
+      "trap_en": "Distinguish BUD (assigned by compounder for compounded preparations) vs Expiry Date (assigned by manufacturer after stability testing)!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-146",
@@ -19668,17 +19863,22 @@
         "E": "30 days room temp"
       },
       "ans": "A",
-      "why_ar": "NAPRA non-sterile: aqueous بدون مادة حافظة = 14 يوم في التلاجة.",
+      "why_ar": "(1) حسب معايير NAPRA وUSP <795>، أي شراب أو معلق مائي محضّر بدون مادة حافظة ليه تاريخ استخدام أقصى (BUD) افتراضي 14 يوماً فقط في الثلاجة (2 إلى 8 درجات مئوية)!",
       "wrong": {
-        "B": "طويل جدًا.",
-        "C": "قصير.",
-        "D": "طويل جدًا لمستحضر مائي من غير مادة حافظة.",
-        "E": "ده لمستحضر فيه مادة حافظة."
+        "B": "One year drastically risks microbial spoilage and chemical degradation.\nسنة كاملة خطر تلوث وتلف.",
+        "C": "24 hours applies to certain sterile/immediate-use products, not refrigerated non-sterile oral suspensions.\n24 ساعة مش القاعدة الافتراضية للشراب غير المعقم.",
+        "D": "6 months applies only to non-aqueous formulations (or validated monograph stability), not non-preserved aqueous.\n6 شهور مش للسوائل المائية بدون مادة حافظة.",
+        "E": "Non-preserved aqueous liquids MUST be refrigerated and capped at 14 days, not 30 days at room temperature.\nلازم ثلاجة و14 يوم فقط مش حرارة غرفة."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الرقم الأشهر في التركيبات: 14 يوماً بالثلاجة بدون مادة حافظة!",
       "source": "NAPRA non-sterile",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under NAPRA Model Standards / USP <795> (classic default!), a NON-PRESERVED water-containing (aqueous) compounded oral suspension/liquid has a default Beyond-Use Date (BUD) of 14 DAYS stored REFRIGERATED (2 to 8 degrees C) — unless stability/testing supports a different date! (Note: updated USP <795> 2023 also states 14 days for non-preserved aqueous dosage forms refrigerated.)",
+      "rule_en": "NAPRA/USP <795> default BUD = 14 days refrigerated for NON-preserved aqueous oral liquids (35 d preserved aqueous; 90 d non-aqueous!).",
+      "rule_ar": "صلاحية BUD الافتراضية = 14 يوماً بالثلاجة للسائل المائي بدون مادة حافظة.",
+      "trap_en": "High-yield compounding BUD number: 14 days refrigerated (non-preserved aqueous oral)!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-148",
@@ -25107,5 +25307,5 @@
       "auditNote": ""
     }
   ],
-  "goldEnrichedCount": 375
+  "goldEnrichedCount": 415
 }
