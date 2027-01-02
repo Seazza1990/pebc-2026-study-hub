@@ -20553,17 +20553,22 @@
         "E": "0.5 mL q6h"
       },
       "ans": "D",
-      "why_ar": "0.5 × 80 = 40 mg؛ 200/5 = 40 mg/mL → 1 mL.",
+      "why_ar": "(1) جرعة co-trimoxazole الوريدية = 0.5 مل في 80 مجم/مل = 40 مجم سلفاميثوكسازول في الجرعة الواحدة (كل 6 ساعات). (2) المعلق الفموي تركيزه 200 مجم لكل 5 مل = 40 مجم/مل. (3) إذن الحجم المطلوب لكل جرعة = 40 مقسومة على 40 = 1 مل كل 6 ساعات.",
       "wrong": {
-        "A": "ضعف الجرعة المطلوبة.",
-        "B": "ده إجمالي اليوم مش الجرعة.",
-        "C": "خمس أضعاف الجرعة.",
-        "E": "ده حجم الوريدي (0.5 × 80 = 40 mg)؛ المعلق الفموي 200 mg/5 mL = 40 mg/mL → محتاج 1 mL."
+        "A": "2 mL q6h delivers 80 mg SMX per dose (double the ordered dose).\n2 مل ضعف الجرعة المطلوبة.",
+        "B": "4 mL is the total daily volume rather than the per-dose q6h volume.\n4 مل ده إجمالي اليوم مش الجرعة الواحدة.",
+        "C": "5 mL delivers 200 mg SMX (5 times the intended dose).\n5 مل خمس أضعاف الجرعة المطلوبة.",
+        "E": "0.5 mL is the IV volume delivering 40 mg, whereas oral suspension is 40 mg/mL so 1 mL is required.\n0.5 مل ده حجم الوريدي مش المعلق الفموي."
       },
-      "trap_ar": "يكتب 4 mL (الإجمالي).",
+      "trap_ar": "الخيار B (4 مل) هو إجمالي اليوم كله مش حجم الجرعة الواحدة (1 مل)!",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) IV co-trimoxazole dose = 0.5 mL times 80 mg SMX/mL = 40 mg SMX per dose (q6h). (2) Oral suspension = 200 mg SMX per 5 mL = 40 mg SMX/mL. (3) Therefore, volume per dose = 40 mg divided by 40 mg/mL = 1 mL q6h.",
+      "rule_en": "Match dose per administration first (mg), then divide by the new oral concentration (mg/mL).",
+      "rule_ar": "احسب جرعة المرة الواحدة بالمجم الأول، وبعدين اقسمها على تركيز المعلق الفموي بالمجم/مل.",
+      "trap_en": "Option B (4 mL) is the total DAILY volume (1 mL times 4 doses), not the volume PER dose!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-048",
@@ -20577,17 +20582,22 @@
         "E": "6 g"
       },
       "ans": "D",
-      "why_ar": "60 × 6% = 3.6 − 1.2.",
+      "why_ar": "(1) إجمالي الهيدروكينون المطلوب في 60 جم بتركيز 6% = 60 في 0.06 = 3.6 جم. (2) خلط الكريمين بنسبة 1 إلى 1 يعني 30 جم من كريم هيدروكينون 4% (مع 30 جم هيدروكورتيزون). (3) الهيدروكينون الموجود بالفعل = 30 في 0.04 = 1.2 جم؛ البودرة المضافة = 3.6 ناقص 1.2 = 2.4 جم!",
       "wrong": {
-        "A": "ده الموجود أصلًا، مش اللي نضيفه.",
-        "B": "حسبة غلط؛ المطلوب 3.6 − 1.2 = 2.4.",
-        "C": "ده الإجمالي المطلوب؛ نسي يطرح 1.2 g الموجودين في الكريم 4%.",
-        "E": "ده 10% من الكمية مش الإضافة المطلوبة."
+        "A": "1.2 g is the HQ already present in the 4% cream, not the powder to add.\n1.2 ده الموجود أصلاً مش المطلوب إضافته.",
+        "B": "0.6 g falls far short of reaching 3.6 g total HQ.\n0.6 أقل بكتير من المطلوب.",
+        "C": "3.6 g is total HQ required, forgetting to subtract 1.2 g already supplied.\n3.6 ده الإجمالي قبل طرح 1.2 الموجودين.",
+        "E": "6 g equals 10% of 60 g rather than the needed top-up.\n6 جم دي 10 بالمئة مش الإضافة المطلوبة."
       },
-      "trap_ar": "3.6.",
+      "trap_ar": "الخيار C (3.6 جم) نسي يطرح الـ 1.2 جم الموجودين بالفعل في كريم 4%!",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total hydroquinone (HQ) needed for 60 g of 6% = 60 times 0.06 = 3.6 g. (2) Mixing 4% HQ cream and 1% hydrocortisone cream 1:1 uses 30 g of 4% HQ cream (plus 30 g of hydrocortisone cream). (3) HQ already supplied = 30 times 0.04 = 1.2 g. Pure HQ powder to add = 3.6 minus 1.2 = 2.4 g!",
+      "rule_en": "Powder needed = Total target drug (g) minus drug already contributed by stock cream (g).",
+      "rule_ar": "البودرة المطلوبة = إجمالي المادة الفعالة المطلوبة ناقص الكمية الموجودة بالفعل في الكريم.",
+      "trap_en": "Trap C (3.6 g) forgets to subtract the 1.2 g HQ already inside the 30 g of 4% cream!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-054",
@@ -20601,17 +20611,22 @@
         "E": "127 mL"
       },
       "ans": "D",
-      "why_ar": "7500 mg؛ 70 mg/mL → 107 mL total − 23 mL powder.",
+      "why_ar": "(1) كمية الدواء الكلية في الزجاجة = 150 في 50 = 7,500 مجم. (2) حجم البودرة المزاح (powder volume) = 150 ناقص 127 = 23 مل! (3) التركيز الجديد المطلوب = 350 على 5 = 70 مجم/مل؛ الحجم النهائي الجديد = 7,500 على 70 = 107.1 مل. (4) كمية المياه اللي هتضيفها = 107.1 ناقص 23 (حجم البودرة) = 84.1 مل يعني حوالي 84 مل!",
       "wrong": {
-        "A": "نسي حجم البودرة (23 mL) في الحساب.",
-        "B": "ده الحجم النهائي مش المية المطلوبة.",
-        "C": "حسبة غلط لحجم البودرة (23 mL).",
-        "E": "ده حجم الماء الأصلي، مش المطلوب للتركيز الجديد."
+        "A": "107 mL is the new total final volume—forgetting to subtract 23 mL powder displacement!\n107 نسي يطرح حجم البودرة (23 مل)!",
+        "B": "150 mL is the original final volume.\n150 ده الحجم الأصلي.",
+        "C": "64 mL underestimates the required water.\n64 مل حسبة غلط لحجم البودرة.",
+        "E": "127 mL is the original water volume producing 50 mg/mL, not 70 mg/mL.\n127 ده حجم المية الأصلي مش المطلوب للتركيز الجديد."
       },
-      "trap_ar": "107.",
+      "trap_ar": "الخيار A (107 مل) هو الحجم النهائي بالبودرة! لو ضفت 107 مل مية الحجم هيبقى 130 مل والتركيز هيقل عن المطلوب!",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total drug in the bottle = 150 mL times 50 mg/mL = 7,500 mg. (2) Powder displacement volume = 150 mL final minus 127 mL water = 23 mL! (3) Desired concentration = 350 mg per 5 mL = 70 mg/mL. New total final volume = 7,500 divided by 70 = 107.1 mL. (4) Water to add = 107.1 minus 23 mL powder = 84.1 mL, approximately 84 mL!",
+      "rule_en": "Reconstitution water adjustment: always subtract powder displacement volume (V_final minus V_water_original) from the new target total volume.",
+      "rule_ar": "تعديل مياه الحل: اطرح دايماً حجم البودرة (الحجم النهائي ناقص المياه الأصلية) من الحجم النهائي الجديد.",
+      "trap_en": "Trap A (107 mL) is the new TOTAL volume including the 23 mL powder—adding 107 mL of water yields 130 mL (57.7 mg/mL, too dilute)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-057",
@@ -20625,17 +20640,22 @@
         "E": "20 + 80"
       },
       "ans": "A",
-      "why_ar": "5 : 10.",
+      "why_ar": "(1) بطريقة Alligation لصناعة 10% من 20% و5%: أجزاء الـ 20% = 10 ناقص 5 = 5 أجزاء؛ أجزاء الـ 5% = 20 ناقص 10 = 10 أجزاء (الإجمالي 15 جزء). (2) كمية 20% = (5 على 15) في 100 = 33.3 جم؛ كمية 5% = (10 على 15) في 100 = 66.7 جم. (3) تأكيد: 6.66 زائد 3.34 = 10 جم = 10 بالمئة!",
       "wrong": {
-        "B": "مقلوب؛ = 15%.",
-        "C": "= 12.5%.",
-        "D": "= 8.75%.",
-        "E": "= 8%."
+        "B": "Reversing the weights yields 15% rather than 10%.\nمقلوب؛ بيدي 15 بالمئة مش 10 بالمئة.",
+        "C": "Equal parts (50/50) yield the midpoint 12.5%.\n50 و50 بيدوا المتوسط 12.5 بالمئة.",
+        "D": "25 g of 20% with 75 g of 5% yields 8.75%.\nبيدي 8.75 بالمئة.",
+        "E": "20 g of 20% with 80 g of 5% yields 8%.\nبيدي 8 بالمئة."
       },
-      "trap_ar": "مقلوب.",
+      "trap_ar": "الخيار B عاكس الكميتين (بيدي 15% مش 10%)! دايماً شوف الهدف أقرب لأنهي تركيز.",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Alligation alternate for 20% and 5% to make 10%: parts of 20% = 10 minus 5 = 5 parts; parts of 5% = 20 minus 10 = 10 parts (total 15 parts). (2) Amount of 20% = (5 / 15) times 100 g = 33.3 g; amount of 5% = (10 / 15) times 100 g = 66.7 g. (3) Check: (33.3 times 0.20) plus (66.7 times 0.05) = 6.66 plus 3.34 = 10.0 g = 10%!",
+      "rule_en": "Alligation sanity check: target 10% is closer to 5% than to 20%, so you need MORE of the 5% ointment (66.7 g).",
+      "rule_ar": "تحقق سريع: التركيز المطلوب 10% أقرب لـ 5% من 20%، يبقى أكيد محتاجين كمية أكبر من 5% (66.7 جم).",
+      "trap_en": "Option B reverses the two quantities (gives 15% instead of 10%). Always verify which strength is closer to the target.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-069",
@@ -20649,17 +20669,22 @@
         "E": "1500 mg"
       },
       "ans": "C",
-      "why_ar": "الكلي 75 g فيه 750 mg. (750 + x)/(75000 + x) = 0.02 → 0.98x = 750 → x ≈ 765 mg.",
+      "why_ar": "(1) إجمالي الجل الموجود = 30 أنبوبة في 2.5 جم = 75 جم (75,000 مجم) بتركيز 1%، يعني فيه 750 مجم تستوستيرون. (2) عند إضافة x مجم بودرة نقية، الدواء والوزن الكلي الاتنين بيزيدوا: (750 زائد x) مقسومة على (75,000 زائد x) = 0.02. (3) بالحل: 0.98x = 750 يعني x = 765.3 مجم (حوالي 765 مجم)!",
       "wrong": {
-        "A": "نسي إن البودرة بتزود الوزن.",
-        "B": "غلط في التحويل.",
-        "D": "قريب بس من غير مراعاة الحسبة الدقيقة.",
-        "E": "الكمية الكلية مش المضافة."
+        "A": "750 mg ignores the added powder weight in the denominator (gives only 1.98%).\n750 نسي إن البودرة بتزود الوزن الكلي.",
+        "B": "300 mg results from a unit-conversion error.\n300 غلط في التحويل.",
+        "D": "780 mg slightly overshoots the exact 765 mg mass-balance solution.\n780 أعلى بقليل من الحساب الدقيق (765 مجم).",
+        "E": "1,500 mg is total testosterone in 75 g of 2% gel, ignoring 750 mg already present.\n1,500 دي الكمية الكلية مش المضافة."
       },
-      "trap_ar": "750 mg.",
+      "trap_ar": "الخيار A (750 مجم) نسي إن البودرة المضافة بتزوّد الوزن الكلي للمستحضر!",
       "source": "Calculation · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total base gel = 30 tubes times 2.5 g = 75 g = 75,000 mg of 1% gel, containing 750 mg testosterone. (2) Adding x mg of pure testosterone powder increases BOTH active drug AND total mass: (750 + x) / (75,000 + x) = 0.02. (3) Solve: 750 + x = 1,500 + 0.02x; 0.98x = 750; x = 765.3 mg, approximately 765 mg!",
+      "rule_en": "Fortifying with pure powder (100%): account for added powder mass in the denominator via alligation or mass balance.",
+      "rule_ar": "تقوية الكريم أو الجل ببودرة نقية (100%): لازم تحسب وزن البودرة المضافة في المقام (معادلة الكتلة أو alligation).",
+      "trap_en": "Trap A (750 mg) ignores that adding powder increases the total gel weight from 75 g to 75.765 g!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-085",
@@ -20673,17 +20698,22 @@
         "E": "Metabolic alkalosis"
       },
       "ans": "D",
-      "why_ar": "pH واطي = acidosis. HCO3 واطي = metabolic. CO2 واطي = تعويض تنفسي (والأسبرين كمان بيحفّز التنفس مباشرة). في الأول alkalosis تنفسي، وبعدين metabolic acidosis.",
+      "why_ar": "(1) قيمة pH = 7.20 أقل من 7.35 يعني حموضة (acidosis). انخفاض البيكربونات HCO3- يعني إنها metabolic acidosis. (2) انخفاض PaCO2 يعكس تعويضاً تنفسياً. وفي تسمم الساليسيلات (الأسبرين) بيظهر كلاسيكياً اضطراب مختلط: قلوية تنفسية في الأول ثم حموضة أيضية بفجوة أنيونية عالية.",
       "wrong": {
-        "A": "غلط: الـ pH واطي فمش alkalosis.",
-        "B": "غلط: القيم مش طبيعية؛ pH 7.20 حمضي بوضوح.",
-        "C": "غلط: الـ respiratory acidosis = CO2 عالي.",
-        "E": "غلط: الـ HCO3 واطي والـ pH واطي."
+        "A": "With pH 7.20 (below 7.35), the patient is acidemic, not alkalotic alone.\nالـ pH واطي (7.20) فمستحيل يكون قلوية لوحدها.",
+        "B": "pH 7.20 is markedly abnormal and indicates significant acidemia.\nالنتيجة مش طبيعية خالص.",
+        "C": "Respiratory acidosis presents with elevated PaCO2, not low PaCO2.\nالحموضة التنفسية بيكون فيها PaCO2 عالي مش واطي.",
+        "E": "Metabolic alkalosis shows elevated pH and elevated HCO3-.\nالقلوية الأيضية فيها pH وHCO3- عاليين."
       },
-      "trap_ar": "CO2 الواطي يشد لـ respiratory alkalosis.",
+      "trap_ar": "متتخدعش بإن PaCO2 قليل فتختار respiratory alkalosis؛ الـ pH هنا 7.20 يعني حموضة واضحة!",
       "source": "ABG interpretation · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) pH 7.20 is less than 7.35, so the primary state is ACIDEMIA (acidosis). Low HCO3- points to METABOLIC acidosis. (2) Low PaCO2 reflects respiratory compensation (blowing off CO2). Classically, salicylate toxicity causes a mixed disorder: early respiratory alkalosis (direct medullary stimulation) followed by or coexisting with high-anion-gap metabolic acidosis.",
+      "rule_en": "ABG step-by-step: pH below 7.35 equals acidosis; low HCO3- equals metabolic acidosis; low PaCO2 equals respiratory compensation.",
+      "rule_ar": "قراءة ABG: قيمة pH أقل من 7.35 يعني acidosis؛ نزول HCO3- يعني metabolic؛ نزول PaCO2 يعني تعويض تنفسي.",
+      "trap_en": "Do not pick \"respiratory alkalosis alone\" simply because PaCO2 is low—pH 7.20 is unmistakably acidemic!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-086",
@@ -20697,17 +20727,22 @@
         "E": "10 g of 5% and 40 g of 1%"
       },
       "ans": "B",
-      "why_ar": "Alligation: 5−2.5 = 2.5 جزء من الـ 1%، و2.5−1 = 1.5 جزء من الـ 5%. المجموع 4. الـ 5%: 1.5/4 × 50 = 18.75 g. الـ 1%: 2.5/4 × 50 = 31.25 g. تأكيد: 0.9375 + 0.3125 = 1.25 g = 2.5% ✓.",
+      "why_ar": "(1) بطريقة Alligation لصناعة 2.5% من 5% و1%: أجزاء 5% = 2.5 ناقص 1 = 1.5 جزء؛ أجزاء 1% = 5 ناقص 2.5 = 2.5 جزء (الإجمالي 4 أجزاء). (2) كمية 5% = (1.5 على 4) في 50 = 18.75 جم؛ كمية 1% = (2.5 على 4) في 50 = 31.25 جم. (3) تأكيد: 0.9375 زائد 0.3125 = 1.25 جم = 2.5 بالمئة!",
       "wrong": {
-        "A": "غلط: 20×5% + 30×1% = 1.3 g = 2.6%.",
-        "C": "غلط: 25×5% + 25×1% = 1.5 g = 3%.",
-        "D": "غلط: 15×5% + 35×1% = 1.1 g = 2.2%.",
-        "E": "غلط: 10 g×5% + 40 g×1% = 0.9 g = 1.8% بس."
+        "A": "20 g of 5% with 30 g of 1% yields 2.6% (1.3 g total drug).\nبيدي 2.6 بالمئة مش 2.5 بالمئة.",
+        "C": "25 g of each yields the midpoint 3.0%.\nبيدي 3 بالمئة مش 2.5 بالمئة.",
+        "D": "15 g of 5% with 35 g of 1% yields 2.2%.\nبيدي 2.2 بالمئة.",
+        "E": "10 g of 5% with 40 g of 1% yields only 1.8%.\nبيدي 1.8 بالمئة فقط."
       },
-      "trap_ar": "ربط نسبة كل كريم بالمسافة الغلط في الـ alligation.",
+      "trap_ar": "اتأكد دايماً إنك بتحط الفرق بشكل قطري في alligation عشان التركيز الأقرب للهدف ياخد الجزء الأكبر.",
       "source": "Pharmaceutical calculations · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Alligation for 5% and 1% to make 2.5%: parts of 5% = 2.5 minus 1 = 1.5 parts; parts of 1% = 5 minus 2.5 = 2.5 parts (total 4 parts). (2) Weight of 5% = (1.5 / 4) times 50 g = 18.75 g. Weight of 1% = (2.5 / 4) times 50 g = 31.25 g. (3) Check: (18.75 times 0.05) plus (31.25 times 0.01) = 0.9375 plus 0.3125 = 1.25 g = 2.5%!",
+      "rule_en": "Alligation check: 2.5% is closer to 1% than to 5%, so use MORE 1% cream (31.25 g) than 5% cream (18.75 g).",
+      "rule_ar": "تحقق سريع: تركيز 2.5% أقرب لـ 1% من 5%، يبقى لازم نستخدم كمية أكبر من 1% (31.25 جم).",
+      "trap_en": "Always match each subtracted difference across the diagonal so the closer concentration receives the larger fraction.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-106",
@@ -20721,17 +20756,22 @@
         "E": "12 capsules"
       },
       "ans": "E",
-      "why_ar": "الكمية الكلية = 2.5 × 120 = 300 mg. عدد الكبسولات = 300 ÷ 25 = 12.",
+      "why_ar": "(1) كمية الـ indomethacin المطلوبة = 2.5 في 120 = 300 مجم. (2) عدد كبسولات 25 مجم = 300 مقسومة على 25 = 12 كبسولة!",
       "wrong": {
-        "A": "غلط: 24 كبسولة = 600 mg، ضعف الكمية المطلوبة.",
-        "B": "غلط: 10 كبسولات = 250 mg، أقل من المطلوب.",
-        "C": "غلط: 6 كبسولات = 150 mg، نص الكمية المطلوبة.",
-        "D": "غلط: 15 كبسولة = 375 mg، أكتر من المطلوب."
+        "A": "24 capsules provide 600 mg (double needed).\n24 كبسولة بتدي 600 مجم (ضعف المطلوب).",
+        "B": "10 capsules provide 250 mg (too low).\n10 كبسولات بتدي 250 مجم فقط.",
+        "C": "6 capsules provide 150 mg (half needed).\n6 كبسولات نص المطلوب.",
+        "D": "15 capsules provide 375 mg (too high).\n15 كبسولة بتدي 375 مجم."
       },
-      "trap_ar": "نسيان ضرب التركيز في الحجم الكلي.",
+      "trap_ar": "احسب إجمالي المجم الأول (300 مجم) وبعدين اقسم على 25 مجم.",
       "source": "Compounding calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total indomethacin required = 2.5 mg/mL times 120 mL = 300 mg. (2) Using 25 mg capsules: 300 mg divided by 25 mg/capsule = 12 capsules!",
+      "rule_en": "Capsule count = (target mg/mL times total mL) / mg per capsule.",
+      "rule_ar": "عدد الكبسولات = (التركيز المطلوب في الحجم الكلي) مقسومة على تركيز الكبسولة.",
+      "trap_en": "Double-check units so total mg (300 mg) is computed before dividing by 25 mg.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-109",
@@ -20745,17 +20785,22 @@
         "E": "$66"
       },
       "ans": "B",
-      "why_ar": "التكلفة = 3 × 20 = $60. الـ markup 10% = $6. المجموع 66 + 12 رسوم = $78.",
+      "why_ar": "(1) تكلفة الكريم = 3 في 20 = 60 دولار. (2) أضف markup بنسبة 10 بالمئة على التكلفة = 6 دولار (المجموع 66 دولار). (3) أضف رسوم الصرف 12 دولار = 66 زائد 12 = 78 دولار إجمالي!",
       "wrong": {
-        "A": "غلط: $60 تكلفة الدوا بس من غير markup ولا رسوم.",
-        "C": "غلط: $72 = التكلفة مع الرسوم من غير markup.",
-        "D": "غلط: $84 لو حسبت markup 20% بدل 10% المطلوبة.",
-        "E": "غلط: $66 = التكلفة مع markup من غير رسوم الصرف."
+        "A": "60 CAD covers drug cost only, omitting markup and dispensing fee.\n60 ده التكلفة بس من غير markup ولا رسوم.",
+        "C": "72 CAD adds the dispensing fee but forgets the 10% markup.\n72 نسي نسبة markup (6 دولار).",
+        "D": "84 CAD mistakenly applies a 20% markup instead of 10%.\n84 حسب markup 20 بالمئة مش 10.",
+        "E": "66 CAD includes markup but omits the 12 CAD dispensing fee.\n66 نسي رسوم الصرف (12 دولار)."
       },
-      "trap_ar": "نسيان واحد من التلات أجزاء: التكلفة والـ markup والرسوم.",
+      "trap_ar": "راجع الأجزاء التلاتة: لو نسيت الـ markup يطلع 72، ولو نسيت الرسوم يطلع 66!",
       "source": "Pharmacy business calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Acquisition cost = 3.00 CAD/g times 20 g = 60 CAD. (2) Add 10% markup on cost = 60 times 0.10 = 6 CAD (subtotal = 66 CAD). (3) Add 12 CAD dispensing fee = 66 + 12 = 78 CAD total!",
+      "rule_en": "Prescription retail price = Cost + (Cost times markup%) + Dispensing fee.",
+      "rule_ar": "سعر الروشتة النهائي = التكلفة زائد (التكلفة في نسبة markup) زائد رسوم الصرف.",
+      "trap_en": "Check all three pieces carefully—missing markup gives 72 CAD (C), missing fee gives 66 CAD (E), missing both gives 60 CAD (A).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-116",
@@ -20769,17 +20814,22 @@
         "E": "90 g"
       },
       "ans": "E",
-      "why_ar": "C1V1 = C2V2: 25 × X = 10 × 150 → X = 60 g من 25%. الـ base = 150 − 60 = 90 g.",
+      "why_ar": "(1) معادلة التخفيف: 25 في W1 = 10 في 150. (2) وزن كريم اليوريا 25% = 1,500 مقسومة على 25 = 60 جم. (3) وزن القاعدة الفاضية (base) = 150 ناقص 60 = 90 جم!",
       "wrong": {
-        "A": "غلط: 40 g base هيخلي التركيز أعلى من 10%.",
-        "B": "غلط: 75 g نص الكمية من غير حساب.",
-        "C": "غلط: 110 g هيخلي التركيز أقل من 10%.",
-        "D": "غلط: 60 g هي كمية الكريم المركز مش الـ base."
+        "A": "40 g base leaves the cream much stronger than 10% (about 18.3%).\n40 جم قاعدة تخلي التركيز أعلى بكتير من 10 بالمئة.",
+        "B": "75 g base produces 12.5% cream rather than 10%.\n75 جم قاعدة تدي 12.5 بالمئة.",
+        "C": "110 g base dilutes the cream below 10% (about 6.7%).\n110 جم قاعدة تخلي التركيز أقل من 10 بالمئة.",
+        "D": "60 g is the weight of the 25% urea cream, NOT the plain base.\n60 جم ده الكريم المركز مش الـ base!"
       },
-      "trap_ar": "الإجابة بكمية الكريم المركز بدل الـ base.",
+      "trap_ar": "الخيار D (60 جم) هو الكريم المركز؛ السؤال طالب كمية الـ base (90 جم)!",
       "source": "Dilution calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Dilution equation C1 times W1 = C2 times W2: 25% times W1 = 10% times 150 g. (2) Weight of 25% urea cream = 1,500 divided by 25 = 60 g. (3) Plain base needed = 150 minus 60 = 90 g!",
+      "rule_en": "When asked \"how much base?\", subtract stock cream weight from final total weight.",
+      "rule_ar": "لما السؤال يقول \"كام جرام base؟\" متنساش تطرح وزن الكريم المركز من الوزن النهائي!",
+      "trap_en": "Trap D (60 g) is the amount of 25% cream—the question asks for BASE (90 g)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-121",
@@ -20793,17 +20843,22 @@
         "E": "Use 20 tablets in a clear bottle"
       },
       "ans": "C",
-      "why_ar": "الكمية = 1 × 200 = 200 mg ÷ 5 = 40 قرص. الدوا بيتأثر بالضوء → زجاجة amber. isopropyl alcohol سام بالفم.",
+      "why_ar": "(1) كمية البريدنيزولون المطلوبة = 1 في 200 = 200 مجم؛ عدد أقراص 5 مجم = 200 على 5 = 40 قرصاً. (2) لأن الدواء حساس للضوء، يُعبّأ في زجاجة داكنة (amber bottle). وممنوع تماماً استخدام الكحول الأيزوبروبيلي لأنه سام بالفم.",
       "wrong": {
-        "A": "غلط: 200 قرص = 1000 mg، خمس أضعاف المطلوب.",
-        "B": "غلط: isopropyl alcohol سام ومينفعش يتاخد بالفم.",
-        "D": "غلط: 8 أقراص = 40 mg بس، أقل بكتير من 200 mg.",
-        "E": "غلط: 20 قرص = 100 mg بس، والزجاجة الشفافة مش بتحمي من الضوء."
+        "A": "200 tablets supply 1,000 mg (5 times too high).\n200 قرص يعني 1,000 مجم (خمس أضعاف المطلوب).",
+        "B": "Isopropyl alcohol is toxic if ingested orally and must never replace water.\nالكحول الأيزوبروبيلي سام وممنوع بالفم.",
+        "D": "8 tablets deliver only 40 mg total (1/5 of required dose).\n8 أقراص بتدي 40 مجم بس.",
+        "E": "20 tablets give half strength, and a clear bottle fails light protection.\n20 قرص نص التركيز والزجاجة الشفافة مش بتحمي من الضوء."
       },
-      "trap_ar": "نسيان شرط الحماية من الضوء مع إن الحساب صح.",
+      "trap_ar": "متنساش شرط الزجاجة الداكنة (amber) ولا تقع في فخ الكحول الأيزوبروبيلي السام بالفم!",
       "source": "Compounding calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total prednisolone needed = 1 mg/mL times 200 mL = 200 mg. Using 5 mg tablets: 200 divided by 5 = 40 tablets. (2) Because prednisolone is light-sensitive, package in an amber (light-resistant) bottle—never use toxic isopropyl alcohol orally.",
+      "rule_en": "Compounding checklist: calculate tablet count accurately AND check packaging/stability requirements (light-sensitive requires amber bottle).",
+      "rule_ar": "قائمة التحضير: احسب عدد الأقراص بدقة وراجع شروط الثبات (الحساس للضوء يحتاج زجاجة داكنة amber).",
+      "trap_en": "Never forget packaging constraints (amber bottle) or toxic solvent traps (isopropyl alcohol is strictly external!).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-125",
@@ -20817,17 +20872,22 @@
         "E": "About 0.77 g"
       },
       "ans": "E",
-      "why_ar": "X + 0.5 = 0.025 (50 + X) → X + 0.5 = 1.25 + 0.025X → 0.975X = 0.75 → X = 0.77 g.",
+      "why_ar": "(1) الهيدروكورتيزون الموجود في 50 جم كريم 1% = 0.5 جم. (2) إضافة x جم بودرة نقية بتزود الدواء والوزن الكلي: (0.5 زائد x) مقسومة على (50 زائد x) = 0.025. (3) بالحل: 0.975x = 0.75 يعني x = 0.769 جم (حوالي 0.77 جم)!",
       "wrong": {
-        "A": "غلط: 0.5 g هي الموجودة أصلاً في الكريم.",
-        "B": "غلط: 0.75 g لو نسيت إن البودرة بتزود الوزن الكلي.",
-        "C": "غلط: 1.25 g هي الكمية الكلية المطلوبة في 50 g مش الإضافة.",
-        "D": "غلط: 2.5 g كتير جداً وتدي حوالي 5.7%."
+        "A": "0.5 g is the hydrocortisone already present in the starting cream.\n0.5 دي الكمية الموجودة أصلاً.",
+        "B": "0.75 g ignores that added powder increases final total weight.\n0.75 نسي زيادة الوزن الكلي بالبودرة.",
+        "C": "1.25 g is total drug in 50 g of 2.5% cream, ignoring 0.5 g already present.\n1.25 ده الإجمالي مش المضاف.",
+        "D": "2.5 g creates roughly 5.7% strength, far too high.\n2.5 جم بيدي تركيز عالي جداً (~5.7%)."
       },
-      "trap_ar": "نسيان إن الوزن الكلي بيزيد بالبودرة المضافة.",
+      "trap_ar": "الخيار B (0.75 جم) نسي إن البودرة بتزود الوزن الكلي في المقام؛ الإجابة الدقيقة 0.77 جم!",
       "source": "Fortification calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Active hydrocortisone already in 50 g of 1% cream = 50 times 0.01 = 0.5 g. (2) Adding x g pure powder increases both active drug and total weight: (0.5 + x) / (50 + x) = 0.025. (3) Solve: 0.5 + x = 1.25 + 0.025x; 0.975x = 0.75; x = 0.769 g, approximately 0.77 g!",
+      "rule_en": "Pure powder fortification: (drug_initial + x) / (weight_initial + x) = target decimal.",
+      "rule_ar": "تقوية الكريم ببودرة نقية: (المادة الموجودة زائد x) مقسومة على (الوزن الأصلي زائد x) = النسبة المطلوبة.",
+      "trap_en": "Trap B (0.75 g) omits \"+ x\" from the denominator; exact answer is 0.77 g!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-143",
@@ -20841,17 +20901,22 @@
         "E": "22.5 g of cream and 7.5 g base"
       },
       "ans": "C",
-      "why_ar": "0.1 × X = 0.025 × 30 → X = 7.5 g. الـ base = 22.5 g.",
+      "why_ar": "(1) بمعادلة التخفيف: 0.1 في W1 = 0.025 في 30. (2) وزن كريم 0.1% المطلوب = 7.5 جم. (3) وزن الـ base = 30 ناقص 7.5 = 22.5 جم!",
       "wrong": {
-        "A": "غلط: 0.75 g هيدي 0.0025%، عشر المطلوب.",
-        "B": "غلط: 3 g هيدي 0.01% بس، فده مش الناتج المطلوب في السؤال.",
-        "D": "غلط: نص ونص يدي 0.05%، الضعف، فده مش الناتج المطلوب في السؤال.",
-        "E": "غلط: قلب الكميات يدي 0.075%، فده مش الناتج المطلوب في السؤال."
+        "A": "0.75 g yields only 0.0025% (one-tenth of target).\n0.75 جم بيدي عشر المطلوب.",
+        "B": "3 g yields 0.01% rather than 0.025%.\n3 جم بيدي 0.01 بالمئة.",
+        "D": "15 g of each yields 0.05% (double target).\nنص ونص بيدي 0.05 بالمئة (الضعف).",
+        "E": "Swapping amounts yields 0.075% (three times target).\nعكس الكميات بيدي 0.075 بالمئة."
       },
-      "trap_ar": "قلب كمية الكريم والـ base.",
+      "trap_ar": "الخيار E عكس الكميتين وبيدي 0.075% بدل 0.025%!",
       "source": "Dilution calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) C1 times W1 = C2 times W2: 0.1% times W1 = 0.025% times 30 g. (2) Stock 0.1% cream = (0.025 times 30) divided by 0.1 = 7.5 g. (3) Base needed = 30 minus 7.5 = 22.5 g!",
+      "rule_en": "Target 0.025% is one-quarter of 0.1%, so use one-quarter stock cream (7.5 g) and three-quarters base (22.5 g).",
+      "rule_ar": "التركيز المطلوب 0.025% هو ربع 0.1%، يبقى ربع الوزن كريم مركز (7.5 جم) وثلاث أرباع base (22.5 جم).",
+      "trap_en": "Option E swaps the two amounts (giving 0.075% instead of 0.025%).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-144",
@@ -20865,17 +20930,22 @@
         "E": "24 g"
       },
       "ans": "C",
-      "why_ar": "المطلوب نيتروجلسرين = 0.4% × 30 g = 0.12 g. كل 1 g من الـ 2% فيه 0.02 g، يبقى محتاج 0.12/0.02 = 6 g من الأنبوبة (والباقي 24 g base). الباقي في الأنبوبة = 50 − 6 = 44 g.",
+      "why_ar": "(1) النيتروجلسرين المطلوب لـ 30 جم بتركيز 0.4% = 0.12 جم. (2) وزن مرهم 2% اللي هتاخده = 0.12 مقسومة على 0.02 = 6 جم (والباقي 24 جم base). (3) المتبقي جوه أنبوبة الـ 50 جم = 50 ناقص 6 = 44 جم!",
       "wrong": {
-        "A": "49.88 g طرحت جرامات الدوا النقي (0.12 g) بدل ما تطرح وزن المرهم الـ 2% (6 g).",
-        "B": "6 g ده اللي هتاخده من الأنبوبة مش اللي هيفضل فيها، السؤال بيسأل عن الباقي.",
-        "D": "30 g ده وزن الروشتة كلها، وانت مش هتاخد 30 g من الـ 2% لأن التركيز كده هيبقى 2% مش 0.4%.",
-        "E": "24 g دي كمية الـ base اللي هتضيفها عشان توصل لـ 30 g، مش الباقي في الأنبوبة."
+        "A": "49.88 g mistakenly subtracted pure nitroglycerin (0.12 g) instead of 2% ointment (6 g).\n49.88 طرح المادة الفعالة النقية بدل وزن المرهم 2%.",
+        "B": "6 g is the amount removed from the tube, not what remains.\n6 جم دي الكمية المأخوذة مش الباقية.",
+        "D": "30 g is the total prescription weight, not what was taken from the 2% tube.\n30 ده وزن الروشتة الكلي.",
+        "E": "24 g is the inert base added to make 30 g, not what stays in the 50 g tube.\n24 دي كمية الـ base مش المتبقي في الأنبوبة."
       },
-      "trap_ar": "تطرح وزن المادة الفعالة بدل وزن المستحضر المركز. دايماً حوّل لـ g من المرهم المركز الأول.",
+      "trap_ar": "تلات فخاخ: A طرح المادة النقية (0.12)، B الكمية المسحوبة (6)، E كمية الـ base (24)!",
       "source": "Dilution of ointment · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Nitroglycerin needed for 30 g of 0.4% ointment = 30 times 0.004 = 0.12 g. (2) Weight of 2% ointment needed = 0.12 divided by 0.02 = 6 g (with 24 g inert base). (3) Remaining inside the 50 g tube = 50 minus 6 = 44 g!",
+      "rule_en": "Subtract the weight of STOCK OINTMENT used (6 g), NOT pure active drug (0.12 g), from the starting tube weight (50 g).",
+      "rule_ar": "اطرح وزن المرهم المركز المسحوب (6 جم) مش وزن المادة النقية (0.12 جم) من وزن الأنبوبة (50 جم).",
+      "trap_en": "Three sneaky traps: A (49.88 g subtracted 0.12 g!), B (6 g is amount USED), E (24 g is BASE added)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-145",
@@ -20889,17 +20959,22 @@
         "E": "One 100 mL bottle of 125 mg/5 mL"
       },
       "ans": "D",
-      "why_ar": "الكورس = 200 × 2 × 10 = 4,000 mg. زجاجة 250 mg/5 mL فيها 5,000 mg (تكفي) بـ $6.50. زجاجة 125 mg/5 mL فيها 2,500 mg بس، فمحتاج اتنين = $8.00.",
+      "why_ar": "(1) إجمالي الكورس كامل (10 أيام) = 200 في 2 في 10 = 4,000 مجم. (2) زجاجة 125 mg/5 mL (100 مل) فيها 2,500 مجم فقط فمش هتكفي (محتاج زجاجتين = 8 دولار). (3) زجاجة واحدة 250 mg/5 mL (100 مل) فيها 5,000 مجم (بتكفي الكورس كله) وسعرها 6.50 دولار فقط — الأرخص!",
       "wrong": {
-        "A": "زجاجتين 250 = 10,000 mg بـ $13، ضعف الاحتياج وأغلى من غير داعي.",
-        "B": "زجاجة من كل نوع = 7,500 mg بـ $10.50، بتكفي لكن أغلى من زجاجة 250 لوحدها.",
-        "C": "اتنين من الـ 125 بيكفّوا (5,000 mg) بس بـ $8.00، أغلى من زجاجة واحدة 250 بـ $6.50.",
-        "E": "زجاجة واحدة 125 فيها 2,500 mg بس، مش هتكفي الـ 4,000 mg المطلوبين للكورس كامل."
+        "A": "Two 250 mg/5 mL bottles supply 10,000 mg and cost 13.00 CAD unnecessarily.\nزجاجتين 250 بـ 13 دولار؛ أكتر وأغلى من غير داعي.",
+        "B": "One bottle of each costs 10.50 CAD, pricier than a single 250 mg/5 mL bottle.\nزجاجة من كل نوع بـ 10.50 دولار، أغلى.",
+        "C": "Two 125 mg/5 mL bottles cover 5,000 mg but cost 8.00 CAD versus 6.50 CAD.\nزجاجتين 125 بـ 8 دولار، أغلى من 6.50.",
+        "E": "One 125 mg/5 mL bottle holds only 2,500 mg—insufficient for the 4,000 mg course.\nزجاجة واحدة 125 فيها 2,500 مجم بس ومش هتكفي."
       },
-      "trap_ar": "تختار الأرخص سعراً للزجاجة من غير ما تحسب إجمالي الـ mg اللي الكورس محتاجه.",
+      "trap_ar": "الزجاجة الـ 4 دولار (خيار E) بتبان أرخص بس فيها 2,500 مجم ومش هتكفي الكورس (4,000 مجم)!",
       "source": "Cost comparison · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total drug for full 10-day course = 200 mg times 2 doses/day times 10 days = 4,000 mg. (2) One 100 mL bottle of 125 mg/5 mL contains 2,500 mg (insufficient; need 2 bottles = 8.00 CAD). (3) One 100 mL bottle of 250 mg/5 mL contains 5,000 mg (covers full 4,000 mg course) for only 6.50 CAD—lowest cost!",
+      "rule_en": "Compare total COURSE cost (enough total mg for all days), never sticker price of a single insufficient bottle.",
+      "rule_ar": "قارن التكلفة الكلية للكورس بالكامل (إجمالي المجم المطلوب)، مش سعر الزجاجة الواحدة اللي مش هتكفي!",
+      "trap_en": "Trap E (one 125 mg/5 mL bottle) looks cheapest at 4.00 CAD but leaves the child short by 1,500 mg!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-149",
@@ -20913,17 +20988,22 @@
         "E": "3 tablets"
       },
       "ans": "A",
-      "why_ar": "mEq = mg × valence / MW = 600 × 1 / 74.5 ≈ 8 mEq للقرص. 16 mEq ÷ 8 = قرصين.",
+      "why_ar": "(1) كلوريد البوتاسيوم KCl أحادي التكافؤ (التكافؤ = 1، الوزن الجزيئي = 74.5). القرص 600 مجم فيه: 600 على 74.5 = 8.05 mEq (حوالي 8 mEq). (2) عدد الأقراص المطلوبة لـ 16 mEq = 16 على 8 = قرصين!",
       "wrong": {
-        "B": "4 أقراص = 32 mEq ضعف الجرعة، يحصل لو افترضت القرص 4 mEq.",
-        "C": "8 أقراص لو اعتبرت القرص 2 mEq أو قسمت على valence 2، والبوتاسيوم أحادي التكافؤ.",
-        "D": "قرص واحد = 8 mEq بس، نص الجرعة المطلوبة 16 mEq.",
-        "E": "3 أقراص = 24 mEq، أكتر من المطلوب بـ 50%، فده مش الناتج المطلوب في السؤال."
+        "B": "4 tablets deliver about 32 mEq (double the prescribed dose).\n4 أقراص = 32 mEq (ضعف الجرعة).",
+        "C": "8 tablets wrongly assume 2 mEq per tablet.\n8 أقراص حسبة غلط.",
+        "D": "1 tablet supplies only about 8 mEq (half the dose).\nقرص واحد = 8 mEq فقط.",
+        "E": "3 tablets supply about 24 mEq (50% too high).\n3 أقراص = 24 mEq زيادة."
       },
-      "trap_ar": "نسيان إن KCl أحادي التكافؤ، أو استخدام MW البوتاسيوم 39 بدل 74.5.",
+      "trap_ar": "استخدم الوزن الجزيئي لملح KCl كله (74.5) مش البوتاسيوم لوحده (39)!",
       "source": "mEq conversion · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) KCl is monovalent (valence = 1, MW = 74.5). One 600 mg tablet provides: mEq = (600 times 1) divided by 74.5 = 8.05 mEq, about 8 mEq. (2) Tablets needed for 16 mEq daily = 16 divided by 8 = 2 tablets!",
+      "rule_en": "Classic Canadian KCl conversion: 600 mg KCl equals about 8 mEq; 750 mg KCl equals about 10 mEq.",
+      "rule_ar": "أرقام KCl الذهبية: قرص 600 مجم = حوالي 8 mEq؛ وقرص 750 مجم = حوالي 10 mEq.",
+      "trap_en": "Always use the molecular weight of the full salt KCl (74.5), NOT elemental potassium alone (39).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-170",
@@ -20937,17 +21017,22 @@
         "E": "2 : 2 : 15 (40% : 25% : 4%)"
       },
       "ans": "E",
-      "why_ar": "كل تركيز أعلى يتربط بالـ 4%: الـ 40% ياخد 10−4 = 6 أجزاء، والـ 4% ياخد 40−10 = 30. الـ 25% ياخد 6 أجزاء، والـ 4% ياخد 25−10 = 15. المجموع: 6 : 6 : 45 = 2 : 2 : 15. تحقق: (80+50+60)/19 = 10%.",
+      "why_ar": "(1) في alligation بتلات تركيزات اربط كل تركيز أعلى من 10% بالتركيز الأقل 4%: (أ) 40% مع 4%: الـ 40% ياخد 6 أجزاء، والـ 4% ياخد 30 جزء. (ب) 25% مع 4%: الـ 25% ياخد 6 أجزاء، والـ 4% ياخد 15 جزء. (2) اجمع أجزاء الـ 4% (30 زائد 15 = 45): النسبة = 6 : 6 : 45، وبالقسمة على 3 = 2 : 2 : 15! (3) تحقق: (80 زائد 50 زائد 60) مقسومة على 19 = 10 بالمئة بالظبط!",
       "wrong": {
-        "A": "15:2:2 عكست الترتيب، فالخليط هيبقى حوالي 35% مش 10%.",
-        "B": "1:1:1 يدي متوسط (40+25+4)/3 = 23% مش 10%.",
-        "C": "1:2:5 يدي (40+50+20)/8 ≈ 14% مش 10%.",
-        "D": "6:15:30 حطيت الـ 15 للـ 25% بدل الـ 4%، الأجزاء اتلخبطت."
+        "A": "15:2:2 reverses the ratio and produces about 35% ointment.\nعكس الترتيب بيدي حوالي 35 بالمئة.",
+        "B": "1:1:1 yields the simple average (40+25+4)/3 = 23%.\nبيدي 23 بالمئة مش 10.",
+        "C": "1:2:5 gives (40+50+20)/8 = 13.75%.\nبيدي حوالي 14 بالمئة مش 10.",
+        "D": "6:15:30 assigns 15 parts to 25% instead of summing into 4%.\nالأجزاء متلخبطة بين 25% و4%."
       },
-      "trap_ar": "في alligation بتلات تركيزات لازم كل عالي يتربط بواطي، وتجمع أجزاء الواطي.",
+      "trap_ar": "دايماً عوّض النسبة في المتوسط المرجّح للتأكد؛ الخيار A عكس الترتيب وبيدي ~35%!",
       "source": "Alligation (3 lots) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Pair each stronger lot with the weaker 4% lot to hit 10% target: (a) 40% with 4%: 40% gets (10 minus 4) = 6 parts; 4% gets (40 minus 10) = 30 parts. (b) 25% with 4%: 25% gets (10 minus 4) = 6 parts; 4% gets (25 minus 10) = 15 parts. (2) Sum the 4% parts (30 + 15 = 45): ratio 40% : 25% : 4% = 6 : 6 : 45 = divide by 3 gives 2 : 2 : 15! (3) Check: (2 times 40 + 2 times 25 + 15 times 4) / (2 + 2 + 15) = 190 / 19 = 10.0% exact!",
+      "rule_en": "Three-lot alligation: pair every strength above target with a strength below target, sum shared parts, simplify, and verify weighted average.",
+      "rule_ar": "في alligation لتلات تركيزات: اربط كل تركيز عالي بتركيز واطي، اجمع أجزاء المشترك، بسّط النسبة، وتحقق بالمتوسط المرجّح.",
+      "trap_en": "Always plug your final ratio back into the weighted-average check—Option A reverses order and gives ~35%!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-174",
@@ -20961,17 +21046,22 @@
         "E": "772 g of 20% ointment + 136 g base"
       },
       "ans": "A",
-      "why_ar": "2 lb = 908 g. البنزوكايين = 3% × 908 = 27.24 g. من مرهم 20%: 27.24/0.2 = 136.2 g. الـ base = 908 − 136 = 772 g.",
+      "why_ar": "(1) حوّل 2 رطل لجرامات: 2 في 454 = 908 جم. (2) البنزوكايين النقي المطلوب = 908 في 0.03 = 27.24 جم. (3) وزن مرهم 20% = 27.24 مقسومة على 0.20 = 136.2 جم (حوالي 136 جم). الـ base = 908 ناقص 136 = 772 جم!",
       "wrong": {
-        "B": "27 g ده البنزوكايين النقي، مش مرهم 20% اللي فيه البنزوكايين.",
-        "C": "نص ونص يدي 10% مش 3%، الحساب مش مبني على التركيز.",
-        "D": "182 g لو حسبت 2 lb = 1,210 g أو تركيز 4%، فده مش الناتج المطلوب في السؤال.",
-        "E": "عكست الكميتين، فالتركيز هيطلع حوالي 17% مش 3%."
+        "B": "27 g is pure benzocaine powder, forgetting to divide by 0.20 for the 20% ointment.\n27 ده المادة النقية مش مرهم 20%.",
+        "C": "Equal parts (454/454) yield 10% instead of 3%.\nنص ونص بيدي 10 بالمئة مش 3.",
+        "D": "182 g overestimates the stock ointment required.\n182 حسبة غلط.",
+        "E": "Swapping weights yields roughly 17% ointment.\nعكس الكميتين بيدي ~17 بالمئة."
       },
-      "trap_ar": "تحويل lb لـ g (454) ونسيان إنك بتحسب مرهم 20% مش مادة نقية.",
+      "trap_ar": "الخيار B (27 جم) ده البنزوكايين النقي مش مرهم 20%!",
       "source": "Dilution of ointment · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Convert 2 lb to grams: 2 times 454 g = 908 g total ointment. (2) Pure benzocaine needed = 908 times 0.03 = 27.24 g. (3) Weight of 20% ointment needed = 27.24 divided by 0.20 = 136.2 g (about 136 g). Plain base = 908 minus 136.2 = 771.8 g (about 772 g)!",
+      "rule_en": "Remember 1 lb (avoirdupois) = 454 g; convert to stock ointment weight by dividing pure drug by decimal stock strength.",
+      "rule_ar": "تذكر إن 1 lb يساوي 454 جم؛ ولازم تحسب وزن مرهم 20% مش المادة النقية.",
+      "trap_en": "Trap B (27 g) is pure benzocaine powder—not 20% ointment!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-186",
@@ -20985,17 +21075,22 @@
         "E": "12.5 mL"
       },
       "ans": "D",
-      "why_ar": "الجرام المطلوب = 500 × 4% = 20 g → الحجم = الكتلة/الكثافة = 20/1.25 = 16 mL. Sanity: كثافة >1 يعني الحجم أقل من الجرامات.",
+      "why_ar": "(1) وزن الجليسرين المطلوب = 500 في 0.04 = 20 جم. (2) الحجم = الكتلة مقسومة على الكثافة = 20 على 1.25 = 16 مل!",
       "wrong": {
-        "A": "25 مل ناتج ضرب الجرامات في الكثافة بدل القسمة.",
-        "B": "40 مل ضعف المطلوب بخطأ في النسبة.",
-        "C": "20 مل = الجرامات من غير قسمة على الكثافة.",
-        "E": "12.5 مل ناتج حساب غلط لنسبة الجليسرين في المرهم."
+        "A": "25 mL multiplies 20 by 1.25 instead of dividing.\n25 ضرب في الكثافة بدل القسمة.",
+        "B": "40 mL doubles the needed mass/volume.\n40 ضعف المطلوب.",
+        "C": "20 mL forgets to divide 20 g by density 1.25 g/mL.\n20 نسي يقسم على الكثافة.",
+        "E": "12.5 mL reflects an arithmetic percentage error.\n12.5 حسبة غلط."
       },
-      "trap_ar": "ضرب في الكثافة بدل القسمة.",
+      "trap_ar": "الخيار A (25 مل) ضرب في الكثافة بدل ما يقسم! الجليسرين أثقل من المية، فـ 20 جم حجمهم أقل من 20 مل (16 مل).",
       "source": "Pharmacy calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Grams of glycerin required = 500 g times 0.04 = 20 g. (2) Volume = Mass divided by density = 20 g divided by 1.25 g/mL = 16 mL!",
+      "rule_en": "Convert grams to millilitres: mL = g / specific gravity (density). When density exceeds 1, mL is smaller than g.",
+      "rule_ar": "التحويل من جرام لمل: الحجم = الكتلة مقسومة على الكثافة (لما الكثافة أكبر من 1، الحجم أصغر من الجرامات).",
+      "trap_en": "Trap A (25 mL) multiplies 20 times 1.25 instead of dividing! Check: glycerin is heavier than water, so 20 g occupies LESS than 20 mL.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-187",
@@ -21009,17 +21104,22 @@
         "E": "10%"
       },
       "ans": "E",
-      "why_ar": "المادة الفعالة = 25 × 60% = 15 g. الوزن الكلي = 25 + 125 = 150 g. % = 15/150 × 100 = 10%. Sanity: أقل من 60% بكتير لأن القاعدة كبيرة.",
+      "why_ar": "(1) المادة الفعالة = 25 في 0.60 = 15 جم. (2) الوزن الكلي النهائي = 25 جم بودرة زائد 125 جم قاعدة = 150 جم. (3) النسبة النهائية = (15 مقسومة على 150) في 100 = 10 بالمئة w/w!",
       "wrong": {
-        "A": "60% دي قوة البودرة نفسها قبل الخلط مع القاعدة.",
-        "B": "20% ناتج قسمة غلط ومش متوافق مع الأوزان.",
-        "C": "12% ناتج قسمة على وزن القاعدة بس (15/125).",
-        "D": "15% ناتج اعتبار الجرامات نسبة مباشرة."
+        "A": "60% is the starting powder strength before dilution.\n60 بالمئة دي قوة البودرة قبل الخلط.",
+        "B": "20% results from an arithmetic division error.\n20 بالمئة حسبة غلط.",
+        "C": "12% mistakenly divides 15 g by 125 g base instead of 150 g total.\n12 بالمئة قسم على وزن القاعدة فقط.",
+        "D": "15% mistakes grams of active drug for percentage.\n15 ده وزن المادة الفعالة بالجرام مش النسبة."
       },
-      "trap_ar": "القسمة على وزن القاعدة بدل الوزن الكلي.",
+      "trap_ar": "الخيار C (12 بالمئة) قسم على وزن القاعدة بس (125) مش الوزن الكلي (150)!",
       "source": "Pharmacy calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Active drug = 25 g times 0.60 = 15 g. (2) Total final ointment weight = 25 g powder + 125 g base = 150 g. (3) Final % w/w = (15 g divided by 150 g) times 100 = 10% w/w!",
+      "rule_en": "Final % w/w = (Active g / TOTAL final weight g) times 100—always include both powder and base in the denominator.",
+      "rule_ar": "النسبة النهائية w/w = (المادة الفعالة مقسومة على الوزن الكلي النهائي) في 100.",
+      "trap_en": "Trap C (12%) divides by base weight alone (125 g) instead of total weight (150 g)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-190",
@@ -21033,17 +21133,22 @@
         "E": "27.5 lb"
       },
       "ans": "C",
-      "why_ar": "الحجم اليومي = 1.5 × 5 × 2 = 15 mL → الجرعة = 15 × 50 mg/mL = 750 mg/day → الوزن = 750/30 = 25 kg → × 2.2 = 55 lb. Sanity: طفل 25 كج معقول.",
+      "why_ar": "(1) الحجم اليومي = 1.5 ملعقة في 5 مل في مرتين = 15 مل يومياً. (2) التركيز 250 على 5 = 50 مجم/مل؛ الجرعة اليومية = 15 في 50 = 750 مجم/يوم. (3) الوزن بالكيلو = 750 على 30 = 25 كجم. (4) التحويل للرطل: 25 في 2.2 = 55 رطل (lb)!",
       "wrong": {
-        "A": "25 دي بالكيلو مش بالرطل، وده مش الجواب الصحيح.",
-        "B": "110 ضعف الوزن بخطأ في الحساب، وده مش الجواب الصحيح.",
-        "D": "12.5 ناتج حساب جرعة واحدة بس في اليوم.",
-        "E": "27.5 ناتج حساب جرعة واحدة ثم تحويل للرطل."
+        "A": "25 is the child weight in kilograms, not pounds.\n25 ده بالكيلو مش بالرطل.",
+        "B": "110 lb doubles the correct weight.\n110 ضعف الوزن الصح.",
+        "D": "12.5 represents a single dose in kg rather than daily lb.\n12.5 حسب جرعة واحدة وبالكيلو.",
+        "E": "27.5 lb omits multiplying by twice-daily dosing.\n27.5 نسي مرتين يومياً."
       },
-      "trap_ar": "نسيان التحويل لرطل أو عدد الجرعات.",
+      "trap_ar": "الخيار A (25) ده بالكيلو نسي يحول لرطل؛ والخيار E (27.5) نسي إنها مرتين يومياً!",
       "source": "Pharmacy calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Daily volume = 1.5 tsp times 5 mL/tsp times 2 doses/day = 15 mL/day. (2) Concentration = 250 mg/5 mL = 50 mg/mL. Total daily dose = 15 times 50 = 750 mg/day. (3) Child weight in kg = 750 mg/day divided by 30 mg/kg/day = 25 kg. (4) Convert to pounds: 25 kg times 2.2 lb/kg = 55 lb!",
+      "rule_en": "Weight-from-dose check: compute total mg/day, divide by mg/kg/day for kg, then multiply by 2.2 for lb.",
+      "rule_ar": "حساب الوزن من الجرعة: احسب إجمالي المجم يومياً، اقسم على mg/kg/day تطلع كجم، ثم اضرب في 2.2 تطلع رطل.",
+      "trap_en": "Trap A (25 lb) forgets to convert 25 kg to pounds; Trap E (27.5 lb) forgot BID (× 2)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-201",
@@ -21057,17 +21162,22 @@
         "E": "5 capsules"
       },
       "ans": "B",
-      "why_ar": "1.25 mg = 1250 mcg × 40 = 50,000 IU في الكبسولة. 100,000/50,000 = 2 كبسولة. ⚠ الكتاب كاتب 100 mcg = 400 IU وده غلط؛ الصح 10 mcg = 400 IU (1 mcg = 40 IU).",
+      "why_ar": "(1) حوّل قوة الكبسولة إلى ميكروجرام: 1.25 مجم = 1,250 mcg. (2) بما إن 1 mcg = 40 IU (يعني 25 mcg = 1,000 IU): الكبسولة الواحدة فيها 1,250 في 40 = 50,000 IU! (3) عدد الكبسولات لتحضير 100,000 IU = 100,000 مقسومة على 50,000 = كبسولتين!",
       "wrong": {
-        "A": "8 كبسولات تطلع لو استخدمت التحويل الغلط بتاع الكتاب (100 mcg = 400 IU).",
-        "C": "20 كبسولة غلط في التحويل من mg لـ mcg.",
-        "D": "كبسولة واحدة = 50,000 IU بس، نص المطلوب.",
-        "E": "5 كبسولات رقم مش طالع من أي حساب صح."
+        "A": "8 capsules comes from the erroneous factor 100 mcg = 400 IU.\n8 كبسولات ناتج عن معامل تحويل خاطئ.",
+        "C": "20 capsules arises from a 10-fold mg-to-mcg conversion error.\n20 كبسولة خطأ تحويل عشري.",
+        "D": "1 capsule supplies only 50,000 IU (half of 100,000 IU).\nكبسولة واحدة فيها 50,000 IU بس.",
+        "E": "5 capsules supply 250,000 IU (2.5 times too high).\n5 كبسولات فيها 250,000 IU."
       },
-      "trap_ar": "تحويل vitamin D الغلط؛ احفظ: 1 mcg = 40 IU (1000 IU = 25 mcg).",
+      "trap_ar": "انتبه لخطأ شائع في بعض الكتب (100 mcg = 400 IU يطلع 8 كبسولات غلط)؛ الصح في Health Canada هو 10 mcg = 400 IU!",
       "source": "Vitamin D unit conversion (Health Canada) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Convert capsule strength to mcg: 1.25 mg = 1,250 mcg. (2) Given 1 mcg = 40 IU (so 10 mcg = 400 IU, 25 mcg = 1,000 IU): each capsule holds 1,250 times 40 = 50,000 IU! (3) Number of capsules for 100,000 IU = 100,000 divided by 50,000 = 2 capsules!",
+      "rule_en": "Vitamin D (cholecalciferol/ergocalciferol): 1 mcg = 40 IU (25 mcg = 1,000 IU; 1.25 mg = 50,000 IU).",
+      "rule_ar": "تحويل فيتامين د الذهبي: 1 mcg يساوي 40 IU (و25 mcg يساوي 1,000 IU، و1.25 مجم يساوي 50,000 IU).",
+      "trap_en": "Watch out for the common textbook typo \"100 mcg = 400 IU\" (that yields wrong Option A = 8 capsules); Health Canada confirms 10 mcg = 400 IU.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-202",
@@ -21081,17 +21191,22 @@
         "E": "6 g"
       },
       "ans": "B",
-      "why_ar": "المطلوب من النيترو = 0.4% × 30 = 0.12 g. كل 1 g من مرهم 2% فيه 0.02 g → 0.12/0.02 = 6 g مرهم. الباقي = 60 − 6 = 54 g.",
+      "why_ar": "(1) النيتروجلسرين المطلوب = 30 في 0.004 = 0.12 جم. (2) وزن مرهم 2% المسحوب = 0.12 على 0.02 = 6 جم. (3) المتبقي في أنبوبة الـ 60 جم = 60 ناقص 6 = 54 جم!",
       "wrong": {
-        "A": "57 g تطلع لو التركيز المطلوب 0.2% (الرقم الأصلي للسؤال القديم).",
-        "C": "24 g = 30 − 6، طرح من حجم المستحضر مش من الأنبوبة.",
-        "D": "48 g غلط في الحساب (استخدم 12 g).",
-        "E": "6 g هي الكمية المستخدمة مش الباقية."
+        "A": "57 g corresponds to preparing 0.2% ointment (3 g used) rather than 0.4%.\n57 بتطلع لو كان التركيز المطلوب 0.2% مش 0.4%.",
+        "C": "24 g equals 30 minus 6 (plain base added), not remaining in the 60 g tube.\n24 دي كمية الـ base مش الباقي في الأنبوبة.",
+        "D": "48 g subtracts 12 g instead of 6 g.\n48 طرح 12 جم بدل 6 جم.",
+        "E": "6 g is the ointment withdrawn, not what remains in the tube.\n6 جم هي الكمية المسحوبة مش الباقية."
       },
-      "trap_ar": "الإجابة بالكمية المستخدمة بدل الباقية.",
+      "trap_ar": "الخيار E (6 جم) هو المسحوب؛ والخيار C (24 جم) طرح من 30 بدل ما يطرح من أنبوبة الـ 60 جم!",
       "source": "Compounding calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Nitroglycerin needed for 30 g of 0.4% ointment = 30 times 0.004 = 0.12 g. (2) Amount of 2% ointment needed = 0.12 divided by 0.02 = 6 g. (3) Remaining inside the 60 g tube = 60 minus 6 = 54 g!",
+      "rule_en": "Remaining in tube = Original tube weight (60 g) minus stock ointment withdrawn (6 g).",
+      "rule_ar": "المتبقي في الأنبوبة = وزن الأنبوبة الأصلية (60 جم) ناقص المسحوب منها (6 جم).",
+      "trap_en": "Trap E (6 g) is the amount REMOVED; Trap C (24 g) subtracted 6 from 30 instead of from the 60 g tube!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-205",
@@ -26842,5 +26957,5 @@
       "auditNote": ""
     }
   ],
-  "goldEnrichedCount": 722
+  "goldEnrichedCount": 745
 }
