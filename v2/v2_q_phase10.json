@@ -2119,18 +2119,19 @@
       "ans": "A",
       "why_ar": "للوقاية الطويلة من الملاريا يُتجنب doxycycline تحت 8 سنين (تصبغ الأسنان). لكن حسب CPS/CATMAT: الكورس القصير (<21 يوم — مثل جرعة Lyme الواحدة) مسموح تحت 8 سنين!",
       "wrong": {
-        "B": "OK ≤10% (أو icaridin).",
-        "C": "متاح أقراص أطفال.",
-        "D": "آمن في الأطفال بالجرعة حسب الوزن.",
-        "E": "ينفع بالوزن."
+        "B": "DEET <= 10% (or icaridin) is safe for a 4-year-old when applied appropriately.\nغلط: طارد الحشرات DEET بتركيز ≤ 10% (أو إيكاريدين) آمن لطفل 4 سنين.",
+        "C": "Pediatric atovaquone-proguanil tablets are available and dosed by weight.\nغلط: متاح أقراص أطفال من أتوفاكوون-بروغوانيل وتتحسب بالوزن.",
+        "D": "Chloroquine is safe in children when dosed appropriately by weight.\nغلط: كلوروكين آمن في الأطفال بالجرعة المناسبة حسب الوزن.",
+        "E": "Mefloquine can be used in children dosed by weight when indicated and no CI exists.\nغلط: ميفلوكين ينفع للأطفال بالوزن لو مفيش مانع نفسي أو صرع."
       },
-      "trap_ar": "DEET.",
+      "trap_ar": "الفخ إنك تختار DEET لأن اسمه مخيف أو تنسى الفرق بين الوقاية الطويلة (ممنوع تحت 8) والكورس القصير (مسموح!).",
       "source": "CATMAT",
       "flag2026": true,
       "auditNote": "CPS/CATMAT Canada nuance: AVOID prolonged malaria prophylaxis doxycycline <8 y, BUT short-course doxycycline (<21 d, e.g., Lyme PEP) IS acceptable <8 y!",
       "why_en": "For prolonged malaria chemoprophylaxis, doxycycline is avoided in children < 8 years old due to permanent tooth discoloration and enamel hypoplasia risk (note per CPS/CATMAT: short-course < 21 days for acute infections like Lyme/RMSF IS acceptable in young children!).",
-      "rule_en": "Doxycycline pediatric nuance (CPS/CATMAT): AVOID < 8 y for LONG-term malaria prophylaxis; SHORT courses (< 21 d) for acute infections (Lyme, RMSF) are generally safe!",
-      "trap_en": "Distinguish prolonged prophylaxis (< 8 y CI) from short-course emergency treatment!"
+      "rule_en": "Doxycycline pediatric nuance (CPS/CATMAT):\n• AVOID under 8 years for LONG-term malaria prophylaxis (permanent tooth discoloration).\n• SHORT courses (< 21 days) for acute infections (Lyme PEP, RMSF) are generally safe even under age 8!",
+      "trap_en": "Distinguish prolonged prophylaxis (< 8 y CI) from short-course emergency treatment!",
+      "rule_ar": "قاعدة الدوكسيسيكلين للأطفال (CPS/CATMAT):\n• يُتجنب تحت 8 سنين للوقاية الطويلة من الملاريا (تصبغ دائم بالأسنان).\n• الكورسات القصيرة (< 21 يوماً) للعدوى الحادة (زي جرعة Lyme الواحدة أو RMSF) مسموحة عموماً حتى تحت 8 سنين!"
     },
     {
       "id": "RQ-ID-062",
@@ -2678,18 +2679,19 @@
       "ans": "E",
       "why_ar": "حسب دليل التطعيم الكندي (CIG / NACI)، الجرعة المنخفضة من MTX (≤0.4 mg/kg/week) غالباً لا تُعد تثبيطاً مناعياً شديداً؛ قرار اللقاح الحي يتاخد بالتنسيق مع الأخصائي وحسب الحالة.",
       "wrong": {
-        "A": "جرعة MTX قليلة ومش بتعتبر ضعف مناعة كبير.",
-        "B": "مضاعفة جرعة اللقاح مالهاش أساس.",
-        "C": "جرعات عالية = CI.",
-        "D": "مبالغة للجرعة المنخفضة."
+        "A": "Stopping MTX for 1 year is unnecessary at low weekly anti-inflammatory doses.\nغلط: جرعة MTX المنخفضة مش ضعف مناعة كبير، فمفيش داعي لإيقافه سنة.",
+        "B": "Doubling a vaccine dose has no clinical evidence or guideline basis.\nغلط: مضاعفة جرعة اللقاح مالهاش أي أساس علمي.",
+        "C": "High-dose immunosuppressive MTX is a contraindication to live vaccines, so it is not always fine.\nغلط: الجرعات العالية ممنوع معاها اللقاحات الحية، فمش \"دايماً عادي\".",
+        "D": "Labeling low-dose weekly MTX as absolutely contraindicated overstates its immunosuppressive risk.\nغلط: اعتبار الجرعة المنخفضة مانع مطلق فيه مبالغة ومخالف لتوصية NACI."
       },
-      "trap_ar": "absolute CI.",
+      "trap_ar": "الفخ إنك تختار \"ممنوع تماماً\" تلقائياً مع أي مريض بياخد ميثوتريكسات، وتنسى إن الجرعة المنخفضة مش ضعف مناعة شديد.",
       "source": "CIG",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Per the Canadian Immunization Guide (NACI), low-dose methotrexate (≤ 0.4 mg/kg/week, as commonly used for RA/psoriasis) is generally NOT considered significantly immunosuppressive — live vaccines may often be given after specialist consultation rather than automatically withheld.",
-      "rule_en": "NACI low-dose MTX threshold: ≤ 0.4 mg/kg/wk (and azathioprine ≤ 3 mg/kg/d) is NOT high-level immunosuppression — review live vaccine eligibility with specialist!",
-      "trap_en": "Do NOT reflexively ban every live vaccine for every patient taking low-dose weekly methotrexate."
+      "rule_en": "NACI low-dose MTX threshold:\n• Weekly methotrexate <= 0.4 mg/kg/week (and azathioprine <= 3 mg/kg/day) is generally NOT considered high-level immunosuppression.\n• Review live vaccine eligibility collaboratively with the specialist rather than banning automatically!",
+      "trap_en": "Do NOT reflexively ban every live vaccine for every patient taking low-dose weekly methotrexate.",
+      "rule_ar": "حد جرعة ميثوتريكسات المنخفضة حسب NACI:\n• ميثوتريكسات ≤ 0.4 مجم/كجم/أسبوع (وأزاثيوبرين ≤ 3 مجم/كجم/يوم) غالباً لا يُعتبر تثبيطاً مناعياً شديداً.\n• قرار اللقاح الحي يتاخد بالتنسيق مع الأخصائي مش بالمنع التلقائي!"
     },
     {
       "id": "RQ-ID-140",
@@ -2750,7 +2752,7 @@
     {
       "id": "RQ-ID-142",
       "topic": "SP-03",
-      "q": "Old pneumococcal sequence PCV13 → PPSV23 → PPSV23. Current NACI?",
+      "q": "Old pneumococcal sequence: PCV13 followed by PPSV23 followed by PPSV23. Current NACI?",
       "opts": {
         "A": "No vaccine",
         "B": "PPSV23 only",
@@ -3500,20 +3502,21 @@
         "E": "Preferred for adults ≥65"
       },
       "ans": "C",
-      "why_ar": "NACI: LAIV intranasal live → 2–59 سنة فقط؛ ممنوع للحمل/مناعة ضعيفة/أسبرين طويل في الأطفال/ربو شديد. (توافره في كندا اتغير في المواسم الأخيرة ⚑).",
+      "why_ar": "دليل NACI: لقاح LAIV (بخاخ الأنف الحي FluMist®) مخصص للأعمار 2–59 سنة فقط؛ ممنوع في الحمل، وضعف المناعة، والأطفال على أسبرين مزمن، والربو الشديد (وتوافره في كندا قد يختلف من موسم للتاني).",
       "wrong": {
-        "A": "حي وممنوع في الحمل.",
-        "B": "غلط؛ intranasal.",
-        "D": "غلط؛ أقل من سنتين = wheeze.",
-        "E": "غلط؛ high-dose/adjuvanted."
+        "A": "LAIV is a live attenuated vaccine and is contraindicated during pregnancy.\nغلط: لقاح حي وممنوع تماماً في الحمل.",
+        "B": "LAIV is administered intranasally, not by intramuscular injection.\nغلط: بيتاخد بخاخ بالأنف مش حقن في العضل.",
+        "D": "Children under 2 years have higher wheezing risk, so LAIV is contraindicated < 2 y.\nغلط: أقل من سنتين ممنوع لأنه بيزود خطر الصفير والتنفس.",
+        "E": "Older adults >= 65 y should receive high-dose, adjuvanted, or recombinant inactivated flu vaccine, not LAIV.\nغلط: كبار السن يفضلوا اللقاح عالي الجرعة أو المعزّز غير الحي."
       },
-      "trap_ar": "\"older adults\".",
+      "trap_ar": "الفخ إنك تفتكر إن البخاخ الأنف مناسب لكبار السن أو الأطفال أقل من سنتين.",
       "source": "NACI Statement on Seasonal Influenza · recall May 2018",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "In Canada, live attenuated intranasal influenza vaccine (LAIV, FluMist®) is authorized for ages 2–59 years — NOT for children < 2 y, adults ≥ 60 y, pregnancy, immunocompromise, children on long-term ASA (Reye syndrome), or severe uncontrolled asthma/wheezing within 7 days.",
-      "rule_en": "LAIV (FluMist® Canada): live intranasal, ages 2–59 y ONLY! Avoid in pregnancy, immunocompromise, < 2 y, ≥ 60 y, severe asthma, or chronic ASA in kids.",
-      "trap_en": "Note seasonal Canadian supply may vary — verify active product availability each flu season alongside NACI contraindications."
+      "rule_en": "LAIV (FluMist® Canada):\n• Live intranasal influenza vaccine authorized for ages 2–59 years ONLY.\n• Avoid in pregnancy, immunocompromise, children < 2 y, adults >= 60 y, severe uncontrolled asthma, or long-term ASA therapy in kids.",
+      "trap_en": "Note seasonal Canadian supply may vary — verify active product availability each flu season alongside NACI contraindications.",
+      "rule_ar": "لقاح الإنفلونزا البخاخ الحي (FluMist® في كندا):\n• مخصص للأعمار من 2 إلى 59 سنة فقط.\n• ممنوع في الحمل وضعف المناعة وتحت سنتين وفوق 60 سنة والربو الشديد وأسبرين الأطفال المزمن."
     },
     {
       "id": "RQ-ID-217",
@@ -3703,18 +3706,19 @@
       "ans": "E",
       "why_ar": "NACI: HPV9 من سن 9 للبنات والولاد؛ بيحمي من سرطان عنق الرحم والشرج والبلعوم والـ genital warts. (NACI 2024 سمح بجرعة واحدة لـ 9–20 سنة).",
       "wrong": {
-        "A": "غلط: موصى بيه للذكور كمان.",
-        "B": "غلط: لقاح recombinant (VLP) مش حي.",
-        "C": "غلط: مالوش علاقة بسرطان الثدي.",
-        "D": "غلط: NACI بقى يوصي بجرعة واحدة لبعض الأعمار ⚑."
+        "A": "HPV vaccination is recommended for all genders, not females only.\nغلط: موصى بيه للذكور والإناث معاً.",
+        "B": "HPV vaccine is a recombinant non-live VLP vaccine, not a live vaccine.\nغلط: لقاح غير حي (recombinant VLP) مش حي.",
+        "C": "HPV vaccine prevents cervical, anal, and oropharyngeal cancers, not breast cancer.\nغلط: مالوش علاقة بسرطان الثدي.",
+        "D": "NACI updated guidance to recommend a 1-dose schedule for immunocompetent 9–20-year-olds.\nغلط: NACI حدّثت التوصية وأصبحت جرعة واحدة للأصحاء من 9 إلى 20 سنة."
       },
       "trap_ar": "افتكار إنه للبنات بس.",
       "source": "Canadian Immunization Guide – HPV (NACI 2024) · recall Nov 2016",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Per NACI/CIG Canada, the 9-valent HPV vaccine is recommended starting at age 9 years for ALL genders (protecting against cervical, anal, oropharyngeal cancers, and genital warts). Note NACI 2024–2026 now endorses a 1-dose schedule for immunocompetent individuals aged 9–20 years!",
-      "rule_en": "Canada HPV (CIG 2024–Dec 2026): start at age 9 y for ALL genders! Immunocompetent 9–20 y = 1 DOSE; 21–26 y = 2 doses; ≥ 27 y = 2 doses; immunocompromised = 3 doses!",
-      "trap_en": "HPV is NOT only for girls — boys benefit directly from anal/oropharyngeal cancer and wart protection."
+      "rule_en": "Canada HPV (CIG 2024–Dec 2026):\n• Start at age 9 years for ALL genders!\n• Immunocompetent 9–20 y = 1 DOSE; 21–26 y = 2 doses; >= 27 y = 2 doses; immunocompromised = 3 doses!",
+      "trap_en": "HPV is NOT only for girls — boys benefit directly from anal/oropharyngeal cancer and wart protection.",
+      "rule_ar": "تطعيم HPV في كندا (دليل 2024–ديسمبر 2026):\n• يبدأ من سن 9 سنين للبنات والولاد معاً!\n• سليم المناعة 9–20 سنة = جرعة واحدة؛ 21–26 سنة = جرعتان؛ ≥ 27 سنة = جرعتان؛ ضعف المناعة = 3 جرعات!"
     },
     {
       "id": "RQ-ID-250",
@@ -3806,7 +3810,7 @@
     {
       "id": "RQ-ID-261",
       "topic": "SP-03",
-      "q": "Which is correct about pneumococcal vaccination in adults 65 and older in Canada (NACI 2024–25)? ⚑",
+      "q": "Which is correct about pneumococcal vaccination in adults 65 and older in Canada (NACI 2024–25)?",
       "opts": {
         "A": "One dose of a conjugate vaccine (PCV20 or PCV21) is recommended; routine revaccination every 5–10 years is not",
         "B": "It must not be given at the same visit as influenza vaccine",
@@ -3817,18 +3821,19 @@
       "ans": "A",
       "why_ar": "NACI الحالية: جرعة واحدة PCV20 أو PCV21 لكل الكبار ≥65 (وبعض ذوي الخطر الأصغر). ممكن يتاخد مع لقاح الإنفلونزا نفس الزيارة في مكان مختلف.",
       "wrong": {
-        "B": "غلط: ممكن يتاخد مع الإنفلونزا في نفس الزيارة.",
-        "C": "غلط: بيحمي من pneumococcus بس، مش كل أسباب الالتهاب.",
-        "D": "غلط: كل الناس ≥65 مستحقين، مش بس أمراض الرئة.",
-        "E": "غلط: التكرار كل 5 سنين كان قاعدة قديمة لـ PPSV23 في بعض الحالات؛ مش روتيني دلوقتي."
+        "B": "Pneumococcal vaccine can be safely co-administered with influenza vaccine at the same visit using separate sites.\nغلط: ممكن يتاخد مع الإنفلونزا في نفس الزيارة في مكانين مختلفين.",
+        "C": "It protects against Streptococcus pneumoniae only, not all bacterial endocarditis causes.\nغلط: بيحمي من بكتيريا pneumococcus بس، مش كل أسباب التهاب الشغاف.",
+        "D": "All adults >= 65 years are eligible regardless of chronic lung disease.\nغلط: كل الناس ≥ 65 سنة مستحقين، مش بس مرضى الرئة.",
+        "E": "Routine 5-year revaccination was an outdated PPSV23 schedule and is no longer recommended.\nغلط: التكرار كل 5 سنين قاعدة قديمة لـ PPSV23 ومش روتينية دلوقتي."
       },
       "trap_ar": "معلومات PPSV23 القديمة.",
       "source": "NACI statement pneumococcal 2024/2025; CIG · recall May 2015",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Per current NACI/CIG Dec 2026 guidance, ALL adults ≥ 65 years should receive ONE single dose of a higher-valency conjugate pneumococcal vaccine (Pneu-C-20 or Pneu-C-21) — routine revaccination every 5–10 years is NOT recommended.",
-      "rule_en": "Adult pneumococcal (Canada CIG Dec 2026): 1 dose Pneu-C-20 OR Pneu-C-21 for all adults ≥ 65 y (replaces legacy PCV13/PPSV23 5-yr repeats!).",
-      "trap_en": "Stop memorizing outdated PPSV23-only or 5-year booster rules for routine healthy seniors."
+      "rule_en": "Adult pneumococcal (Canada CIG Dec 2026):\n• Give ONE single dose of conjugate Pneu-C-20 OR Pneu-C-21 for ALL adults >= 65 years.\n• This replaces legacy PCV13/PPSV23 and routine 5-year revaccination schedules.",
+      "trap_en": "Stop memorizing outdated PPSV23-only or 5-year booster rules for routine healthy seniors.",
+      "rule_ar": "تطعيم المكورات الرئوية للكبار في كندا (دليل ديسمبر 2026):\n• جرعة واحدة فقط من اللقاح المقترن Pneu-C-20 أو Pneu-C-21 لكل البالغين ≥ 65 سنة.\n• ده لغى النظام القديم (PCV13/PPSV23) وتكرار كل 5 سنين روتينياً."
     },
     {
       "id": "RQ-ID-262",
@@ -4161,20 +4166,21 @@
         "E": "One dose of a conjugate vaccine (PCV20 or PCV21), at least 1 year after the polysaccharide dose"
       },
       "ans": "E",
-      "why_ar": "NACI (2023–2024): كل البالغين ≥ 65 ياخدوا جرعة واحدة PCV20 أو PCV21، حتى لو خدوا Pneu-P-23 قبل كده (بفاصل سنة على الأقل). ⚑ راجع الدليل المحدّث.",
+      "why_ar": "توصيات NACI الحالية: كل البالغين ≥ 65 سنة ياخدوا جرعة واحدة PCV20 أو PCV21، حتى لو أخدوا Pneu-P-23 قبل كده (بفاصل سنة على الأقل).",
       "wrong": {
-        "A": "إعادة Pneu-P-23 كل 5 سنين مش توصية روتينية.",
-        "B": "التوصية الحالية إضافة conjugate للـ ≥ 65.",
-        "C": "الترتيب ده قديم ومش متوافق مع NACI الحالية.",
-        "D": "PCV13 اتستبدل بـ PCV20/21 في البالغين."
+        "A": "Routine revaccination with Pneu-P-23 every 5 years is no longer recommended.\nغلط: إعادة Pneu-P-23 كل 5 سنين مش توصية روتينية.",
+        "B": "Current NACI guidance still recommends one conjugate dose at >= 65 y despite prior Pneu-P-23.\nغلط: التوصية الحالية بتطلب إضافة جرعة conjugate واحدة للـ ≥ 65 سنة.",
+        "C": "Repeating Pneu-P-23 and delaying PCV20 by 5 years is outdated and inconsistent with NACI.\nغلط: الترتيب ده قديم ومش متوافق مع توصيات NACI الحالية.",
+        "D": "PCV13 has been replaced by higher-valency PCV20 or PCV21 for Canadian adults.\nغلط: PCV13 اتستبدل بـ PCV20 أو PCV21 في البالغين."
       },
       "trap_ar": "الإجابات القديمة (polysaccharide وبعدين revaccination) ⚠.",
       "source": "Pneumococcal vaccine (NACI) · ⚑ PharmacyPrep mock (paraphrased)",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Even if a healthy 66-year-old previously received polysaccharide Pneu-P-23 at age 60, current NACI guidance still recommends ONE dose of conjugate Pneu-C-20 or Pneu-C-21 given at least 1 year after Pneu-P-23 (minimum 8 weeks only if pre-immunosuppression!).",
-      "rule_en": "Prior Pneu-P-23 interval to Pneu-C-20/21 (CIG Dec 2026): wait ≥ 1 year routinely (≥ 8 weeks only if imminent immunosuppression!).",
-      "trap_en": "Do NOT tell seniors with a prior Pneu-P-23 shot that they are permanently 'done' with pneumococcal vaccines."
+      "rule_en": "Prior Pneu-P-23 interval to Pneu-C-20/21 (CIG Dec 2026):\n• Routinely wait >= 1 year after Pneu-P-23 before giving Pneu-C-20 or Pneu-C-21.\n• A shorter >= 8-week gap is used only when immunosuppression is imminent.",
+      "trap_en": "Do NOT tell seniors with a prior Pneu-P-23 shot that they are permanently 'done' with pneumococcal vaccines.",
+      "rule_ar": "الفاصل بعد Pneu-P-23 القديم قبل Pneu-C-20/21 (دليل ديسمبر 2026):\n• في الحالات الروتينية استنى ≥ سنة كاملة بعد Pneu-P-23 قبل إعطاء Pneu-C-20 أو Pneu-C-21.\n• الفاصل القصير (≥ 8 أسابيع) فقط لو فيه تثبيط مناعي قريب."
     },
     {
       "id": "RQ-ID-314",
@@ -4246,20 +4252,21 @@
         "E": "Influenza every year and pneumococcal polysaccharide every 5 years"
       },
       "ans": "D",
-      "why_ar": "NACI: الإنفلونزا سنويًا لكل الناس (خاصة الأمراض المزمنة). البالغين 18–64 مع عوامل خطر (COPD، سكر…) ياخدوا جرعة واحدة Pneu-C-20 أو Pneu-C-21. ⚑ نظام Pneu-P-23 كل 5 سنين قديم.",
+      "why_ar": "توصيات NACI: الإنفلونزا سنوياً لكل الناس (وخصوصاً الأمراض المزمنة). البالغين 18–64 سنة مع عوامل خطر (زي COPD أو السكر) ياخدوا جرعة واحدة Pneu-C-20 أو Pneu-C-21 (نظام تكرار Pneu-P-23 كل 5 سنين قديم).",
       "wrong": {
-        "A": "الإنفلونزا بس ناقصة؛ المريض محتاج حماية من النيموكوكس.",
-        "B": "عنده أمراض مزمنة فالنيموكوكس مستحق دلوقتي مش بعد 65.",
-        "C": "الإنفلونزا لازم كل سنة لأن السلالات بتتغير.",
-        "E": "تكرار الـ polysaccharide كل 5 سنين نظام قديم اتغير للـ conjugate."
+        "A": "Influenza alone is incomplete; chronic lung disease and diabetes warrant pneumococcal protection.\nغلط: الإنفلونزا بس ناقصة؛ المريض محتاج حماية من النيموكوكس.",
+        "B": "High-risk adults with COPD and diabetes qualify now rather than waiting until age 65.\nغلط: عنده أمراض مزمنة فالنيموكوكس مستحق دلوقتي مش بعد سن 65.",
+        "C": "Influenza vaccination is required annually because circulating strains change every season.\nغلط: الإنفلونزا لازم تتاخد كل سنة لأن السلالات بتتغير.",
+        "E": "Repeating polysaccharide Pneu-P-23 every 5 years is outdated and replaced by conjugate Pneu-C-20/21.\nغلط: تكرار Pneu-P-23 كل 5 سنين نظام قديم اتغير بالـ conjugate."
       },
       "trap_ar": "اختيار نظام الـ 5 سنين القديم.",
       "source": "NACI / Canadian Immunization Guide ⚑ · PharmacyPrep mock (paraphrased)",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Adults aged 18–64 with chronic medical risk factors (such as COPD and type 2 diabetes) should receive annual influenza vaccine PLUS one dose of conjugate pneumococcal vaccine (Pneu-C-20 or Pneu-C-21) per current NACI guidance.",
-      "rule_en": "High-risk adults 18–64 y (COPD, DM, CKD, heart/liver disease): annual flu + 1 dose Pneu-C-20 or Pneu-C-21!",
-      "trap_en": "Don't wait until age 65 to vaccinate adults with chronic pulmonary or metabolic disease against pneumococcus."
+      "rule_en": "High-risk adults 18–64 y (COPD, DM, CKD, heart/liver disease):\n• Give annual influenza vaccination PLUS one single dose of conjugate Pneu-C-20 or Pneu-C-21!",
+      "trap_en": "Don't wait until age 65 to vaccinate adults with chronic pulmonary or metabolic disease against pneumococcus.",
+      "rule_ar": "البالغون ذوو عوامل الخطر 18–64 سنة (COPD، سكر، كلى، قلب/كبد):\n• ياخدوا تطعيم الإنفلونزا سنوياً مع جرعة واحدة من اللقاح المقترن Pneu-C-20 أو Pneu-C-21!"
     },
     {
       "id": "RQ-ID-348",
@@ -5590,7 +5597,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – SP-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Per NACI and the Canadian Immunization Guide (updated July 2024 and reaffirmed in 2026 schedules), immunocompetent individuals aged 9 to 20 years (inclusive) should receive ONE dose of nonavalent HPV vaccine (9vHPV, Gardasil 9)! (21–26 y = 2 doses; >=27 y = 2 doses via shared decision-making; IMMUNOCOMPROMISED any age = 3 doses!)",
-      "rule_en": "NACI HPV 9vHPV Schedule (Canada 2024–2026): Immunocompetent 9–20 y = 1 DOSE! | 21–26 y = 2 doses (6 mo apart) | >=27 y = 2 doses (shared decision-making) | IMMUNOCOMPROMISED (incl. HIV!) = 3 doses (0, 2, 6 mo)! Safe in pregnancy? NACI now says HPV can be offered in pregnancy (no routine preg test needed)!",
+      "rule_en": "NACI HPV 9vHPV Schedule (Canada 2024–2026):\n• Immunocompetent 9–20 y: 1 DOSE!\n• 21–26 y: 2 doses (6 mo apart)\n• >= 27 y: 2 doses (shared decision-making)\n• IMMUNOCOMPROMISED (incl. HIV!): 3 doses (0, 2, 6 mo)! Safe in pregnancy: NACI now says HPV can be offered in pregnancy (no routine preg test needed)!",
       "rule_ar": "جدول لقاح HPV في كندا (NACI 2024–2026): 9–20 سنة سليم مناعياً = جرعة واحدة! 21–26 = جرعتان؛ 27 فأكثر = جرعتان بقرار مشترك؛ ضعاف المناعة = 3 جرعات!",
       "trap_en": "Exam Trap: Using the OLD 2-dose (<15 y) / 3-dose (>=15 y) rule! NACI 2024–2026 moved Canada to 1 dose (9–20 y) and 2 doses (21–26 y) for immunocompetent people!",
       "gold": true
@@ -5647,7 +5654,7 @@
       "source": "PEBC 2026 Original QB (SP-03, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – SP-03 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "Current oral antibiotic therapy for a mild/moderate infection (like amoxicillin for otitis media) is NOT a contraindication to vaccination! True contraindications include anaphylaxis to a prior dose/component, and live vaccines in pregnancy (MMR, varicella, yellow fever), severe immunocompromise (e.g., infliximab/TNF-i -> NO LAIV!), and yellow fever <6 months (encephalitis risk!).",
+      "why_en": "Current oral antibiotic therapy for a mild/moderate infection (like amoxicillin for otitis media) is NOT a contraindication to vaccination! True contraindications include anaphylaxis to a prior dose/component, live vaccines in pregnancy (MMR, varicella, yellow fever), severe immunocompromise (e.g., infliximab/TNF-i means NO LAIV!), and yellow fever < 6 months (encephalitis risk!).",
       "rule_en": "NOT Contraindications (False Excuses — VACCINATE!): Mild acute illness (+/- low fever), current antibiotics (except oral live typhoid/cholera!), prematurity (vaccinate by chronological age!), breastfeeding (except caution yellow fever <9 mo), local soreness from prior dose, family history of AEFI! True Live-Vaccine CI: anaphylaxis, pregnancy, severe immunosuppression, YF <6 mo!",
       "rule_ar": "ليست موانع للتطعيم (طعّم عادي!): مرض بسيط بحرارة خفيفة، مضاد حيوي حالي (عدا التيفويد الفموي الحي!)، ولادة مبكرة (نطعم حسب العمر الفعلي)، والرضاعة الطبيعية (مع حذر الحمى الصفراء). الموانع الحقيقية: حساسية مفرطة سابقة، لقاح حي في الحمل أو ضعف المناعة الشديد، والحمى الصفراء تحت 6 شهور.",
       "trap_en": "Exam Trap: One subtle exception to 'antibiotics don't block vaccines' — systemic antibiotics DO kill oral LIVE bacterial typhoid (Vivotif) vaccine (separate by >=3 days post-abx!). Ordinary injectable vaccines are totally fine with amoxicillin!",
@@ -5706,7 +5713,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – SP-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Per NACI's Seasonal Influenza Vaccine Statement for 2026–2027 (May/Sep/Dec 2026), adults aged >=65 years should be offered high-dose inactivated (IIV-HD, e.g., Fluzone HD), adjuvanted inactivated (IIV-Adj, e.g., Fluad), or recombinant (RIV, e.g., Supemtek) influenza vaccine over standard-dose vaccine, because these enhanced formulations provide superior protection against severe influenza and hospitalization in older adults.",
-      "rule_en": "NACI Influenza 2026–2027 Highlights: Annual dose for ALL >=6 months! Ages >=65 y -> PREFERRED: IIV-HD, IIV-Adj, or RIV (don't delay vaccination if only standard-dose is on hand — take what's available!). LAIV (FluMist) is ages 2–59 y ONLY (NOT >=65, NOT pregnant, NOT severe asthma, NOT immunocompromised!). Children 6 mo–<9 y FIRST season ever = 2 doses >=4 wk apart!",
+      "rule_en": "NACI Influenza 2026–2027 Highlights: Annual dose for ALL >= 6 months! Ages >= 65 y PREFERRED: IIV-HD, IIV-Adj, or RIV (don't delay vaccination if only standard-dose is on hand — take what's available!). LAIV (FluMist) is ages 2–59 y ONLY (NOT >= 65, NOT pregnant, NOT severe asthma, NOT immunocompromised!). Children 6 mo to < 9 y FIRST season ever = 2 doses >= 4 wk apart!",
       "rule_ar": "إنفلونزا 2026–2027 (NACI): سنوياً للجميع من >=6 شهور. >=65 سنة: يُفضّل عالي الجرعة أو المدعم أو المؤتلف. بخاخ FluMist لعمر 2–59 فقط (ممنوع >=65 والحمل وضعاف المناعة). أطفال 6 شهور إلى <9 سنوات أول مرة = جرعتان بينهم 4 أسابيع!",
       "trap_en": "Exam Trap: Remember egg allergy is NO longer a contraindication to ANY influenza vaccine in Canada (CIG) — AND never delay a 70-year-old's shot if only standard dose is stocked!",
       "gold": true
@@ -5735,9 +5742,9 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – SP-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Systemic corticosteroids equivalent to prednisone >=20 mg/day (or >=2 mg/kg/day in children >10 kg) for >=14 consecutive days are considered HIGH-DOSE immunosuppressive therapy. Here the patient took 40 mg/day for 6 weeks! Per the Canadian Immunization Guide, live attenuated vaccines (MMR, varicella, yellow fever) MUST be delayed for AT LEAST 4 weeks (1 month) after stopping high-dose corticosteroids.",
-      "rule_en": "High-Dose Steroid + Live Vaccine Rule (CIG): Prednisone >=20 mg/d (or >=2 mg/kg/d) for >=14 days -> AVOID live vaccines during therapy AND wait >=4 weeks AFTER stopping! (Inhaled, topical, intra-articular, OR short <14 d, OR low-dose <20 mg/d = NOT immunosuppressive -> live vaccines OK!)",
-      "rule_ar": "قاعدة الكورتيزون واللقاحات الحية (CIG): بريدنيزون >=20 مجم/يوم لمدة >=14 يوماً ← ممنوع اللقاح الحي أثناء العلاج وحتى مرور 4 أسابيع بعد الإيقاف! (الكورتيزون المستنشق أو الموضعي أو أقل من 14 يوماً لا يمنع اللقاح الحي!)",
-      "trap_en": "Exam Trap: Lock in the '20 / 14 / 4' steroid rule (>=20 mg/d x >=14 d -> wait 4 wk!), and contrast with biologics/anti-CD20 (wait 6–12 mo after rituximab!).",
+      "rule_en": "High-Dose Steroid + Live Vaccine Rule (CIG): Prednisone >= 20 mg/d (or >= 2 mg/kg/d) for >= 14 days means AVOID live vaccines during therapy AND wait >= 4 weeks AFTER stopping! (Inhaled, topical, intra-articular, OR short < 14 d, OR low-dose < 20 mg/d is NOT immunosuppressive, so live vaccines are OK!)",
+      "rule_ar": "قاعدة الكورتيزون واللقاحات الحية (CIG): بريدنيزون ≥ 20 مجم/يوم لمدة ≥ 14 يوماً معناها ممنوع اللقاح الحي أثناء العلاج وحتى مرور 4 أسابيع بعد الإيقاف! (الكورتيزون المستنشق أو الموضعي أو أقل من 14 يوماً لا يمنع اللقاح الحي!)",
+      "trap_en": "Exam Trap: Lock in the '20 / 14 / 4' steroid rule (>= 20 mg/d x >= 14 d means wait 4 wk!), and contrast with biologics/anti-CD20 (wait 6–12 mo after rituximab!).",
       "gold": true
     },
     {
@@ -5793,8 +5800,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – SP-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Shoulder Injury Related to Vaccine Administration (SIRVA) occurs when a vaccine is injected TOO HIGH into the subdeltoid/subacromial bursa or shoulder joint capsule, causing severe prolonged bursitis/pain and restricted ROM. To landmark safely in adults/older children, inject at 90 degrees into the thick central triangle of the deltoid: 2–3 finger-widths (~2.5–5 cm) BELOW the acromion process!",
-      "rule_en": "IM Injection Landmarks (CIG Canada): Adults/older kids -> DELTOID, 2–3 finger-widths (~2.5–5 cm) BELOW acromion, ABOVE axillary fold, 90° angle (prevents SIRVA + radial nerve injury!). Infants <12 mo -> anterolateral thigh (VASTUS LATERALIS) ONLY (NEVER buttock — sciatic nerve!).",
-      "rule_ar": "مواضع الحقن العضلي (CIG): البالغون ← منتصف الدلتويد بعرض 2–3 أصابع أسفل بروز الكتف لمنع SIRVA (وبزاوية 90°). الرضع <12 شهراً ← عضلة الفخذ الأمامية الجانبية (ممنوع الألية لخطر العصب الوركي!).",
+      "rule_en": "IM Injection Landmarks (CIG Canada): Adults/older kids = DELTOID, 2–3 finger-widths (~2.5–5 cm) BELOW acromion, ABOVE axillary fold, 90° angle (prevents SIRVA and radial nerve injury!). Infants < 12 mo = anterolateral thigh (VASTUS LATERALIS) ONLY (NEVER buttock — sciatic nerve!).",
+      "rule_ar": "مواضع الحقن العضلي (CIG): البالغون: منتصف الدلتويد بعرض 2–3 أصابع أسفل بروز الكتف لمنع SIRVA (وبزاوية 90°). الرضع < 12 شهراً: عضلة الفخذ الأمامية الجانبية (ممنوع الألية لخطر العصب الوركي!).",
       "trap_en": "Exam Trap: Too HIGH = SIRVA (subacromial bursa!); too LOW = radial nerve injury; buttock in infants = sciatic nerve + poor immunogenicity!",
       "gold": true
     },
@@ -5938,7 +5945,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – SP-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Per the Canadian Immunization Guide (Tetanus chapter, updated Dec 22, 2026), wound management checks TWO things: (1) primary history (<3 doses/unknown vs >=3 doses), and (2) wound type (clean/minor vs dirty/contaminated/non-clean/major). An adult with UNKNOWN history AND a DIRTY wound needs BOTH tetanus toxoid-containing vaccine (Td/Tdap — Tdap preferred if no prior adult Tdap!) AND Tetanus Immune Globulin (TIg — given at a separate site/syringe!)!",
-      "rule_en": "CIG Tetanus Wound Matrix (Dec 22, 2026): <3 doses OR UNKNOWN: clean/minor -> VACCINE ONLY (no TIg); DIRTY/non-minor -> VACCINE + TIg (separate syringe/site!). >=3 doses: clean/minor -> vaccine ONLY if >=10 yr since last; DIRTY/non-minor -> vaccine if >=5 yr since last (NO TIg unless severe immunocompromise/HIV!).",
+      "rule_en": "CIG Tetanus Wound Matrix (Dec 22, 2026):\n• < 3 doses OR UNKNOWN: clean/minor = VACCINE ONLY (no TIg); DIRTY/non-minor = VACCINE and TIg (separate syringe/site!).\n• >= 3 doses: clean/minor = vaccine ONLY if >= 10 yr since last; DIRTY/non-minor = vaccine if >= 5 yr since last (NO TIg unless severe immunocompromise/HIV!).",
       "rule_ar": "جدول جروح التيتانوس (CIG 2026): أقل من 3 جرعات أو غير معروف: نظيف = لقاح فقط؛ ملوث = لقاح مع TIg (حقنتان منفصلتان!). 3 جرعات فأكثر: نظيف = لقاح لو >=10 سنين؛ ملوث = لقاح لو >=5 سنين (بدون TIg إلا مع ضعف مناعة شديد).",
       "trap_en": "Exam Trap: Lock in the 2x2 grid — <3/unknown + dirty = BOTH; >=3 + dirty = vaccine if >=5 yr (NOT 10 yr!); >=3 + clean = vaccine if >=10 yr!",
       "gold": true
@@ -5996,7 +6003,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – SP-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Doxycycline is a blood schizonticide (suppresses blood-stage parasites, does NOT kill liver hypnozoites/early hepatic forms). Therefore, per CATMAT (Canada), start doxycycline 1–2 days before entering the malaria area, take daily while there, AND CONTINUE FOR 4 FULL WEEKS (28 days) after leaving to catch parasites emerging later from the liver!",
-      "rule_en": "Malaria Prophylaxis Timing (CATMAT Canada): (1) Atovaquone-proguanil (Malarone): start 1–2 d before -> continue 7 DAYS after (causal/liver-stage activity!); (2) Doxycycline: start 1–2 d before -> continue 4 WEEKS after (photosensitivity + esophagitis -> stay upright 30 min!); (3) Mefloquine: start 2–3 wk before -> continue 4 WEEKS after (weekly dosing!).",
+      "rule_en": "Malaria Prophylaxis Timing (CATMAT Canada):\n• Atovaquone-proguanil (Malarone): start 1–2 d before, continue 7 DAYS after (causal/liver-stage activity!).\n• Doxycycline: start 1–2 d before, continue 4 WEEKS after (photosensitivity and esophagitis — stay upright 30 min!).\n• Mefloquine: start 2–3 wk before, continue 4 WEEKS after (weekly dosing!).",
       "rule_ar": "مواعيد الوقاية من الملاريا (CATMAT): أتوفاكون-بروغوانيل: قبل بيوم أو يومين وحتى 7 أيام بعد؛ دوكسيسيكلين: قبل بيوم أو يومين وحتى 4 أسابيع بعد؛ ميفلوكين: قبل 2–3 أسابيع وحتى 4 أسابيع بعد.",
       "trap_en": "Exam Trap: Swapping the 7-day rule (Malarone — great for last-minute/short trips!) with the 4-week rule (doxycycline, mefloquine, chloroquine)!",
       "gold": true
@@ -6025,7 +6032,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – SP-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Consistent across both Canadian pediatric and travel medicine guidance (Health Canada, CPS, CATMAT), NEITHER DEET NOR icaridin may be applied to infants under 6 months old (here 3 months!). For travel to Mexico, protect the baby with fine mosquito netting over the stroller/crib/car seat, light long-sleeved protective clothing, screened/air-conditioned rooms, and avoiding dusk-to-dawn outdoor exposure.",
-      "rule_en": "Travel Insect Protection <6 mo (Canada): ZERO topical repellents (NO DEET, NO icaridin, NO citronella, NO oil of lemon eucalyptus!). Use mosquito nets, protective clothing, A/C + window screens. Remember: >=6 mo -> icaridin (1st choice for many!) or DEET <=10% (1x/d until 2 y)!",
+      "rule_en": "Travel Insect Protection < 6 mo (Canada): ZERO topical repellents (NO DEET, NO icaridin, NO citronella, NO oil of lemon eucalyptus!). Use mosquito nets, protective clothing, A/C and window screens. Remember: >= 6 mo allows icaridin (1st choice for many!) or DEET <= 10% (1x/d until 2 y)!",
       "rule_ar": "حماية الرضيع تحت 6 شهور أثناء السفر (كندا): صفر طاردات موضعية (لا DEET ولا إيكاريدين ولا سيترونيلا ولا زيت ليمون الكافور)! ناموسية وملابس وتكييف فقط.",
       "trap_en": "Exam Trap: Notice BOTH errors packed into option B (too young <6 mo AND 3x/day instead of 1x/day!) — and remember oil of lemon eucalyptus (PMD) is NOT allowed until age >=3 years in Canada!",
       "gold": true
