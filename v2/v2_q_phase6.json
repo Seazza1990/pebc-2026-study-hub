@@ -1637,17 +1637,21 @@
         "E": "Any symptoms in spring"
       },
       "ans": "C",
-      "why_ar": "ARIA.",
+      "why_ar": "حسب تصنيف ARIA العالمي لحساسية الأنف، بنقسم الحساسية حسب التكرار والمدة: (1) متقطعة (intermittent): أعراض أقل من 4 أيام في الأسبوع أو أقل من 4 أسابيع متواصلة. (2) مستمرة (persistent): أعراض أكثر من 4 أيام في الأسبوع وأكثر من 4 أسابيع متواصلة مع بعض. (3) والشدة بتتحدد بشكل منفصل (بسيطة أو متوسطة لشديدة) حسب تأثيرها على النوم والشغل أو الدراسة.",
       "wrong": {
-        "A": "التوقيت مش جزء من التعريف.",
-        "B": "لازم >4 أيام/أسبوع و>4 أسابيع متتالية.",
-        "D": "التصنيف حسب مدة الأعراض مش وجود asthma.",
-        "E": "ده وصف \"موسمي\" مش تعريف persistent (>4 أيام/أسبوع و>4 أسابيع)."
+        "A": "Nighttime-only symptoms do not define persistent rhinitis under ARIA.\nالأعراض الليلية لوحدها مش هي تعريف الحساسية المستمرة.",
+        "B": "Daily symptoms for only 1 week are classified as intermittent (less than 4 consecutive weeks).\nأعراض يومية لمدة أسبوع واحد فقط بتتصنف متقطعة (لأنها أقل من 4 أسابيع).",
+        "D": "Allergic rhinitis can occur independently of asthma, though the two frequently coexist.\nحساسية الأنف مش لازم يكون معاها ربو عشان تتصنف مستمرة.",
+        "E": "Spring symptoms describe \"seasonal\" exposure—an older term replaced by ARIA intermittent/persistent frequency.\nأعراض الربيع بتوصف الحساسية \"الموسمية\"، وده مصطلح قديم اتبدل بتصنيف ARIA للمتقطعة والمستمرة."
       },
-      "trap_ar": "seasonal.",
+      "trap_ar": "ركز في كلمة AND: الحساسية المستمرة بتحتاج الشرطين مع بعض (أكثر من 4 أيام في الأسبوع وأكثر من 4 أسابيع متتالية)، مش مجرد إنها في الربيع أو بالليل.",
       "source": "ARIA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under the ARIA (Allergic Rhinitis and its Impact on Asthma) classification, allergic rhinitis is categorized by symptom duration/frequency: (1) Intermittent: symptoms fewer than 4 days per week OR for fewer than 4 consecutive weeks. (2) Persistent: symptoms MORE than 4 days per week AND for MORE than 4 consecutive weeks. (3) Severity is graded separately as mild vs moderate-to-severe based on sleep, daily activities, and work/school impact.",
+      "rule_en": "ARIA Allergic Rhinitis Classification: (1) Intermittent: under 4 days/week OR under 4 consecutive weeks. (2) Persistent: over 4 days/week AND over 4 consecutive weeks.",
+      "rule_ar": "تصنيف ARIA لحساسية الأنف: (1) متقطعة: أقل من 4 أيام أسبوعيًا أو أقل من 4 أسابيع متتالية. (2) مستمرة: أكثر من 4 أيام أسبوعيًا وأكثر من 4 أسابيع متتالية.",
+      "trap_en": "Watch the logical connector: PERSISTENT requires BOTH (>4 days/week AND >4 consecutive weeks), not just spring exposure (\"seasonal\") or nighttime symptoms."
     },
     {
       "id": "RQ-RES-025",
@@ -1661,17 +1665,21 @@
         "E": "Decongestant spray daily"
       },
       "ans": "B",
-      "why_ar": "immunotherapy.",
+      "why_ar": "لما حساسية الأنف الشديدة تفشل رغم الاستخدام الصحيح لبخاخ الكورتيزون الأنفي (INCS)، ومضاد الهيستامين، وإضافة ipratropium، الخطوة التالية المعتمدة هي التحويل لدكتور حساسية للعلاج المناعي (allergen immunotherapy: حقن تحت الجلد SCIT أو تحت اللسان SLIT). (1) العلاج المناعي هو الوحيد اللي بيعدل طبيعة المرض وبيعمل تحمل مناعي طويل المدى.",
       "wrong": {
-        "A": "الكورتيزون بالفم طويل المدى أضراره (عظام، سكر، كتاراكت) أكبر من فايدته؛ الخطوة الجاية immunotherapy.",
-        "C": "مفيش دليل على فايدة إضافية وبيزود الآثار.",
-        "D": "مفيش عدوى بكتيرية؛ دي حساسية.",
-        "E": "استخدام يومي = rebound congestion (rhinitis medicamentosa)."
+        "A": "Long-term systemic oral steroids carry unacceptable toxicity (diabetes, osteoporosis, adrenal suppression) for allergic rhinitis.\nالكورتيزون الفموي طويل المدى أضراره خطيرة جدًا ومش مناسب لحساسية الأنف.",
+        "C": "Routinely doubling antihistamine dose offers minimal extra benefit here compared with allergist evaluation for immunotherapy (exception: specialist-directed chronic urticaria uses up to 4x dosing, not routine AR).\nمضاعفة مضاد الهيستامين مش حل فعال مقارنة بالعلاج المناعي هنا.",
+        "D": "Allergic rhinitis is immune-mediated inflammation, not a bacterial infection.\nحساسية الأنف التهاب تحسسي ومش عدوى بكتيرية.",
+        "E": "Daily topical decongestant spray past 3 to 5 days triggers severe rebound congestion (rhinitis medicamentosa).\nبخاخ مزيل الاحتقان اليومي أكثر من 3 إلى 5 أيام بيعمل احتقان ارتدادي شديد."
       },
-      "trap_ar": "oral steroid.",
+      "trap_ar": "تجنب الكورتيزون الفموي طويل المدى (سمية خطيرة)، أو مزيل الاحتقان اليومي (احتقان ارتدادي)، أو المضادات الحيوية.",
       "source": "CSACI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When severe allergic rhinitis fails optimal intranasal corticosteroid (INCS), second-generation antihistamine, and targeted add-ons such as intranasal ipratropium, the next guideline-supported step is referral to an allergist for allergen immunotherapy (subcutaneous SCIT or sublingual SLIT). (1) Immunotherapy is the only disease-modifying treatment that induces long-term immune tolerance.",
+      "rule_en": "Refractory Severe Allergic Rhinitis Step-Up: (1) Check adherence, nasal spray technique, and trigger avoidance first. (2) Refer for allergen immunotherapy (SCIT or SLIT) when optimal pharmacotherapy fails.",
+      "rule_ar": "التصعيد في حساسية الأنف الشديدة المستعصية: (1) راجع الالتزام وطريقة البخاخ وتجنب المحفزات الأول. (2) حوّل للعلاج المناعي (SCIT أو SLIT) لو العلاج الدوائي الكامل فشل.",
+      "trap_en": "Avoid chronic oral corticosteroids (severe systemic toxicity), prolonged daily nasal decongestants (rhinitis medicamentosa), or routine antibiotics."
     },
     {
       "id": "RQ-RES-029",
@@ -1685,17 +1693,21 @@
         "E": "Antibiotics for all"
       },
       "ans": "D",
-      "why_ar": "supportive.",
+      "why_ar": "التهاب الجيوب الأنفية الحاد (acute rhinosinusitis) فيروسي في الأغلبية الساحقة من الحالات (98 في المية أو أكثر). (1) العلاج الداعم الأساسي بيشمل: غسول المحلول الملحي، بخاخ كورتيزون أنفي (لتقليل الالتهاب)، مسكن ألم (acetaminophen أو NSAID)، وممكن مزيل احتقان موضعي لفترة قصيرة أقصاها 3 أيام فقط لمنع الاحتقان الارتدادي.",
       "wrong": {
-        "A": "أكتر من 3–5 أيام = rebound.",
-        "B": "مضادات الهيستامين مش مفيدة في الجيوب إلا لو فيه حساسية مصاحبة.",
-        "C": "الكودايين مالوش دور في الجيوب الأنفية.",
-        "E": "أغلبه فيروسي؛ المضاد فقط لو شديد أو >7–10 أيام."
+        "A": "Two weeks of topical decongestant causes severe rebound congestion (rhinitis medicamentosa); cap at 3 days (up to 5 days max).\nأسبوعين مزيل احتقان موضعي بيعمل احتقان ارتدادي شديد؛ الحد الأقصى 3 إلى 5 أيام.",
+        "B": "Oral antihistamines are NOT routinely recommended for non-allergic acute rhinosinusitis (first-gen agents thicken secretions).\nمضادات الهيستامين الفموية مش مُوصى بها روتينيًا في التهاب الجيوب الفيروسي.",
+        "C": "Codeine has no role in routine sinusitis pain and carries opioid/safety risks.\nالكودين ملوش دور في ألم الجيوب الأنفية البسيط وليه مخاطر أفيونات.",
+        "E": "Over 98 percent of acute rhinosinusitis cases are viral; routine antibiotics provide harm without benefit.\nأكثر من 98 في المية من الحالات فيروسية والمضاد الحيوي الروتيني مضر بدون فايدة."
       },
-      "trap_ar": "antihistamine.",
+      "trap_ar": "انتبه لفخين: مزيل احتقان لمدة أسبوعين (يعمل احتقان ارتدادي!)، ومضاد هيستامين روتيني (مش مفيد إلا لو فيه حساسية أنف أصلًا وممكن يتخّن المخاط).",
       "source": "CSO/AMMI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Acute rhinosinusitis is viral in the vast majority of cases (98 percent or more). (1) Core symptomatic management includes saline nasal irrigation, an intranasal corticosteroid (reduces mucosal inflammation), oral analgesics (acetaminophen or NSAID for facial pain/fever), and optional short-term topical decongestant for AT MOST 3 days (3 to 5 days max) to prevent rebound congestion.",
+      "rule_en": "Acute Viral Rhinosinusitis Care (Canada): (1) Saline irrigation, intranasal corticosteroid, analgesics, topical decongestant 3 days or less. (2) Avoid routine antibiotics (reserve for severe/persistent/double-sickening bacterial criteria) and routine oral antihistamines (over-drying).",
+      "rule_ar": "علاج التهاب الجيوب الأنفية الحاد (كندا): (1) غسول ملحي، بخاخ كورتيزون أنفي، مسكنات، ومزيل احتقان موضعي 3 أيام أو أقل. (2) تجنب المضادات الحيوية الروتينية ومضادات الهيستامين الروتينية (بتزود الجفاف).",
+      "trap_en": "Watch two distractors: topical decongestant for 2 weeks (causes rhinitis medicamentosa!) and routine oral antihistamines (not helpful unless patient has underlying allergic rhinitis—may thicken mucus)."
     },
     {
       "id": "RQ-RES-035",
@@ -1709,17 +1721,21 @@
         "E": "Blow nose after"
       },
       "ans": "B",
-      "why_ar": "تقليل epistaxis.",
+      "why_ar": "الطريقة الصحيحة لبخاخ الكورتيزون الأنفي (fluticasone) بتحقق أعلى فعالية وبتمنع نزيف الأنف (epistaxis) وتآكل الحاجز الأنفي. (1) رج البخاخ بلطف، حضّره (prime) لو جديد، نظف الأنف برفق، مل براسك لقدام شوية، وجّه الفوهة ناحية الجدار الخارجي/الأذن (بعيد عن الحاجز الأنفي!)، اضغط مع شهيق لطيف (مش شفط جامد).",
       "wrong": {
-        "A": "الدوا بيروح للحلق ويتبلع بدل ما يفضل في الأنف.",
-        "C": "التوجيه للحاجز بيعمل نزيف أنف وتهيّج؛ نوجّه للجدار الخارجي.",
-        "D": "regular better.",
-        "E": "تفّين قبل مش بعد عشان الدوا مايطلعش."
+        "A": "Tilting the head back and sniffing hard pulls the medication straight into the throat instead of the nasal mucosa.\nترجيع الراس لورا والشفط القوي بينزل الدواء على الحلق بدل الغشاء الأنفي.",
+        "C": "Aiming at the nasal septum markedly raises risk of dryness, crusting, epistaxis, and rare septal perforation.\nالرش على الحاجز الأنفي بيزود جدًا خطر الجفاف والنزيف (epistaxis).",
+        "D": "Intranasal corticosteroids work best with regular DAILY use; PRN-only use gives suboptimal inflammation control.\nالكورتيزون الأنفي بيشتغل أحسن بالاستخدام اليومي المنتظم مش وقت الأعراض فقط.",
+        "E": "Blowing the nose right after spraying expels the medication before it can absorb.\nتنظيف الأنف بعد الرش فورًا بيطرد الدواء قبل ما يشتغل."
       },
-      "trap_ar": "head back.",
+      "trap_ar": "المرضى كتير بيرجعوا راسهم لورا ويشفطوا جامد (فالدواء بينزل الحلق!) أو يرشوا على الحاجز الأنفي مباشرة (فيحصل نزيف!).",
       "source": "Allergic rhinitis",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Proper intranasal corticosteroid (fluticasone) spray technique maximizes mucosal coverage and prevents epistaxis (nosebleeds) and septal perforation. (1) Shake gently, prime if new/unused, gently blow nose, tilt head SLIGHTLY forward (looking toward toes), insert tip pointing slightly LATERALLY toward the outer wall/ear (AWAY from the nasal septum!), spray while inhaling gently (not hard sniffing), and repeat as directed.",
+      "rule_en": "Intranasal Steroid Spray Technique (High-Yield PEBC): (1) Use opposite-hand cross-hand technique to aim AWAY from the septum (toward outer eye/ear). (2) Head slightly forward; sniff gently (avoid hard sniffing into the throat). (3) Use daily regularly—full benefit takes several days to 2 weeks.",
+      "rule_ar": "طريقة بخاخ الكورتيزون الأنفي (مهمة في الـ PEBC): (1) وجّه الفوهة بعيد عن الحاجز الأنفي (ناحية الأذن) لتجنب نزيف الأنف. (2) الراس مائلة قدام قليلًا والشهيق لطيف (مش شفط قوي للحلق). (3) يُستخدم يوميًا بانتظام لأن النتيجة الكاملة بتحتاج أيام لأسبوعين.",
+      "trap_en": "Patients often tilt their head back and sniff hard (sends steroid straight down the throat!) or aim straight at the septum (causes nosebleeds!)."
     },
     {
       "id": "RQ-RES-036",
@@ -1733,17 +1749,21 @@
         "E": "Nasal saline only"
       },
       "ans": "A",
-      "why_ar": "rhinorrhea.",
+      "why_ar": "رغم إن بخاخ الكورتيزون الأنفي (INCS) هو أقوى علاج شامل لحساسية الأنف، إلا إنه لو الرشح المائي الغزير فضل مستمر رغم استخدامه يوميًا، الإضافة المحددة والفعالة هي بخاخ الأنف ipratropium bromide. (1) دواء ipratropium بيشتغل موضعيًا كمضاد كولين لتجفيف الإفرازات المائية بسرعة بدون نعاس أو احتقان ارتدادي.",
       "wrong": {
-        "B": "بيرفع الضغط ومش بيقلل الإفرازات.",
-        "C": "مفيش عدوى بكتيرية؛ الرشح المائي = ipratropium.",
-        "D": "أضعف من INCS ومش للرشح المائي.",
-        "E": "مساعد بس مش كفاية."
+        "B": "Long-term oral decongestants raise blood pressure, worsen insomnia/BPH, and treat congestion rather than watery rhinorrhea.\nمزيلات الاحتقان بالفم طويلة المدى بترفع الضغط ومخصصة للاحتقان مش الرشح المائي.",
+        "C": "Antibiotics have no role in non-infectious allergic watery rhinorrhea.\nالمضادات الحيوية ملهاش أي دور في الرشح التحسسي المائي.",
+        "D": "Montelukast is weak for allergic rhinitis and is not the targeted add-on for isolated watery rhinorrhea.\nدواء montelukast ضعيف لحساسية الأنف ومش الإضافة المستهدفة للرشح المائي.",
+        "E": "Saline helps hygiene and clearing mucus, yet ipratropium specifically shuts down persistent cholinergic watery secretions.\nالمحلول الملحي مساعد لطيف، لكن ipratropium هو اللي بيوقف الرشح المائي المستمر بفعالية."
       },
-      "trap_ar": "none.",
+      "trap_ar": "تجنب اختيار مزيل احتقان بالفم طويل المدى (بيرفع الضغط ومش للرشح المائي) أو مضاد حيوي.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Intranasal corticosteroids (INCS) are the most effective monotherapy for allergic rhinitis overall, yet when profuse WATERY rhinorrhea persists despite daily INCS, the targeted add-on is INTRANASAL IPRATROPIUM bromide (0.03 percent for allergic rhinitis). (1) Ipratropium acts locally as an anticholinergic to dry glandular watery secretions rapidly without systemic drowsiness or rebound congestion.",
+      "rule_en": "Persistent Watery Rhinorrhea Add-On Rule: (1) Already on INCS plus still dripping watery nose: ADD ipratropium nasal spray. (2) Note: ipratropium nasal spray ONLY treats rhinorrhea—NOT sneezing, itching, or congestion.",
+      "rule_ar": "قاعدة الرشح المائي المستمر رغم الكورتيزون الأنفي: (1) أضف بخاخ الأنف ipratropium لتقليل الإفرازات المائية. (2) خد بالك: بخاخ ipratropium بيعالج الرشح فقط—مش الاحتقان ولا العطس ولا الحكة.",
+      "trap_en": "Watch out for recommending long-term oral decongestants (BP/insomnia risks, poor efficacy for watery drip) or oral antibiotics (viral/allergic)."
     },
     {
       "id": "RQ-RES-047",
@@ -1757,17 +1777,21 @@
         "E": "Saline only"
       },
       "ans": "C",
-      "why_ar": "ipratropium للـ rhinorrhea.",
+      "why_ar": "لو الرشح المائي مستمر رغم بخاخ الكورتيزون الأنفي اليومي، الإضافة الأدق هي بخاخ الأنف ipratropium bromide. (1) بيقفل مستقبلات الماسكارين في غدد الأنف موضعيًا فيوقف الرشح المائي بسرعة بدون آثار مضادات الكولين في باقي الجسم.",
       "wrong": {
-        "A": "ممكن بس أضعف للـ rhinorrhea.",
-        "B": "استخدام طويل = rebound، ومش بيوقف الرشح المائي.",
-        "D": "بيقلل الاحتقان مش الرشح، وأضراره جهازية.",
-        "E": "المحلول الملحي لوحده مش كفاية للرشح المائي الشديد؛ ipratropium الأنفي مخصوص للرشح."
+        "A": "Oral loratadine helps itch/sneezing more than refractory watery rhinorrhea already failing INCS.\nدواء loratadine أفضل للعطس والحكة، مش الإضافة الأدق لرشح مائي عنيد رغم الكورتيزون الأنفي.",
+        "B": "Long-term xylometazoline causes severe rebound congestion (rhinitis medicamentosa).\nاستخدام xylometazoline طويل المدى بيعمل احتقان ارتدادي شديد.",
+        "D": "Oral pseudoephedrine targets nasal congestion (not watery dripping) and carries blood pressure and CNS side effects.\nدواء pseudoephedrine للاحتقان مش للرشح المائي وليه أضرار على الضغط.",
+        "E": "Saline alone is generally insufficient when watery rhinorrhea persists despite INCS.\nالمحلول الملحي لوحده غالبًا غير كافي مع رشح مائي مستمر رغم الكورتيزون."
       },
-      "trap_ar": "loratadine.",
+      "trap_ar": "الـ loratadine كويس للعطس والحكة، لكن بخاخ ipratropium الأنفي هو الحل المتخصص للرشح المائي العنيد فوق الـ INCS.",
       "source": "Allergic rhinitis guideline · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When watery rhinorrhea persists despite daily intranasal corticosteroid therapy, add intranasal ipratropium bromide (0.03 percent for allergic rhinitis / 0.06 percent for common cold or non-allergic rhinitis). (1) It locally blocks muscarinic receptors on nasal submucosal glands, sharply reducing watery discharge without systemic anticholinergic side effects.",
+      "rule_en": "Symptom-Targeted AR Add-On: (1) Predominant persistent watery rhinorrhea despite INCS: add intranasal ipratropium.",
+      "rule_ar": "الإضافة الموجهة حسب العرض في حساسية الأنف: (1) رشح مائي مستمر رغم INCS: أضف بخاخ أنف ipratropium.",
+      "trap_en": "Second-generation oral antihistamines (loratadine) help sneezing and itching well, yet ipratropium nasal spray is specifically superior for stubborn refractory watery rhinorrhea on top of INCS."
     },
     {
       "id": "RQ-RES-051",
@@ -1781,17 +1805,21 @@
         "E": "Pyrantel pamoate oral suspension"
       },
       "ans": "A",
-      "why_ar": "الـ dry powder inhalers (Turbuhaler، Diskus) مش بتترج؛ الـ Turbuhaler بيتلف grip لتحميل الجرعة ويتمسك واقف. أي suspension (قطرة، شراب، بخاخ أنف) لازم يترج.",
+      "why_ar": "بخاخات البودرة الجافة (DPIs) زي budesonide/formoterol Turbuhaler مش بتترج قبل الاستخدام—لازم تتمسك واقفة عموديًا وقت لف القاعدة لتحميل الجرعة صح. (1) على العكس، أي دواء معلق (suspension) زي قطرات العين (nepafenac أو tobramycin/dexamethasone)، أو الشراب المعلق (pyrantel)، أو بخاخ الأنف المعلق (fluticasone) لازم يترج كويس قبل كل استخدام!",
       "wrong": {
-        "B": "غلط: nepafenac (Nevanac) suspension ولازم يترج.",
-        "C": "غلط: بخاخ fluticasone الأنفي suspension ولازم يترج.",
-        "D": "غلط: Tobradex suspension؛ لازم رج عشان الدواء يتوزع بالتساوي.",
-        "E": "غلط: pyrantel suspension ولازم يترج قبل قياس الجرعة."
+        "B": "Nepafenac ophthalmic suspension MUST be shaken well prior to instillation to ensure uniform dosing.\nقطرة nepafenac المعلقة لازم تترج كويس قبل الاستخدام.",
+        "C": "Fluticasone nasal spray is an aqueous suspension that MUST be shaken gently before use.\nبخاخ أنف fluticasone معلق لازم يترج بلطف قبل كل استخدام.",
+        "D": "Tobramycin/dexamethasone eye suspension MUST be shaken well before use so steroid/antibiotic particles disperse evenly.\nقطرة tobramycin مع dexamethasone المعلقة لازم تترج كويس قبل التقطير.",
+        "E": "Pyrantel pamoate oral suspension settles upon standing and MUST be shaken thoroughly before measuring.\nشراب pyrantel pamoate المعلق لازم يترج كويس قبل المعايرة."
       },
-      "trap_ar": "كل البخاخات بتترج؛ الـ MDI آه، الـ DPI لأ.",
+      "trap_ar": "طلاب كتير بيعمموا القاعدة (\"كل البخاخات بتترج\"). لازم تفرق بين MDI (يترج!) وDPI زي Turbuhaler (لا يترج، يتمسك واقف!).",
       "source": "Product monographs; Canadian asthma inhaler technique resources · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dry powder inhalers (DPIs) such as budesonide/formoterol Turbuhaler MUST NOT be shaken before use—you hold it upright while twisting the grip to load the dose accurately. (1) By contrast, EVERY liquid suspension (eye drop suspensions such as nepafenac or tobramycin/dexamethasone, oral suspensions such as pyrantel pamoate, and aqueous nasal spray suspensions such as fluticasone) MUST be shaken well before every use to re-suspend settled drug particles.",
+      "rule_en": "Shake vs Do-NOT-Shake Exam Rule: (1) SHAKE: pressurized MDIs, nasal spray suspensions, eye drop suspensions, oral suspensions. (2) DO NOT SHAKE: dry powder inhalers (Turbuhaler, Diskus, HandiHaler) and clear solutions.",
+      "rule_ar": "قاعدة يترج مقابل لا يترج في الامتحان: (1) يترج: بخاخات MDI، بخاخات الأنف المعلقة، قطرات العين المعلقة، والشراب المعلق. (2) لا يترج: بخاخات البودرة الجافة (Turbuhaler وDiskus وHandiHaler).",
+      "trap_en": "Many students lump all inhalers together (\"shake every inhaler\"). Always separate MDI (shake!) from DPI Turbuhaler (hold upright, twist grip, do NOT shake!)."
     },
     {
       "id": "RQ-RES-053",
@@ -1805,17 +1833,21 @@
         "E": "Intranasal decongestant long-term"
       },
       "ans": "B",
-      "why_ar": "ipratropium الأنفي بيقلل الإفرازات المائية (anticholinergic) وبيتضاف للكورتيزون لو الرشح مستمر.",
+      "why_ar": "مع استمرار الرشح المائي رغم الالتزام ببخاخ الأنف الكورتيزون (mometasone)، أفضل إضافة موجهة هي بخاخ الأنف ipratropium 0.03 في المية. (1) بيقلل الإفرازات المائية موضعيًا بسرعة من غير احتقان ارتدادي ولا نعاس.",
       "wrong": {
-        "A": "غلط: الكورتيزون هو الأساس؛ مش نوقفه.",
-        "C": "غلط: المحلول الملحي مساعد بس، ومش بيوقف الإفرازات.",
-        "D": "غلط: بيعالج الانسداد مش الرشح، وبيرفع الضغط.",
-        "E": "غلط: الـ decongestant الأنفي أكتر من 3–5 أيام بيعمل rebound (rhinitis medicamentosa)، وما بيعالجش الرشح المائي."
+        "A": "Stopping mometasone worsens overall allergic inflammation, congestion, itching, and sneezing.\nوقف mometasone بيسوء التهاب الحساسية والاحتقان والعطس والحكة.",
+        "C": "Saline alone provides only temporary mechanical flushing without stopping cholinergic watery secretion.\nالمحلول الملحي لوحده مش بيوقف الإفرازات المائية المستمرة.",
+        "D": "Long-term oral pseudoephedrine targets congestion rather than watery drip and raises cardiovascular/insomnia risks.\nدواء pseudoephedrine للاحتقان ومش للرشح المائي وليه آثار على الضغط والأرق.",
+        "E": "Long-term intranasal decongestant causes rebound congestion (rhinitis medicamentosa).\nمزيل الاحتقان الأنفي طويل المدى بيعمل احتقان ارتدادي شديد."
       },
-      "trap_ar": "اختيار decongestant لكل أعراض الأنف.",
+      "trap_ar": "متوقفش بخاخ الكورتيزون الفعال (A)، ومتوصفش مزيلات احتقان طويلة المدى (ضغط عالي أو احتقان ارتدادي).",
       "source": "ARIA; Canadian allergic rhinitis guidance · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For persistent watery rhinorrhea despite consistent intranasal mometasone (INCS) therapy, the best targeted add-on is intranasal ipratropium 0.03 percent nasal spray. (1) It provides rapid, localized anticholinergic drying of watery nasal secretions without rebound congestion or systemic sedation.",
+      "rule_en": "Ipratropium 0.03 Percent Nasal Spray: (1) Targeted add-on for persistent watery rhinorrhea in allergic rhinitis (even on top of INCS). (2) Safe for long-term use without rebound congestion (unlike oxymetazoline/xylometazoline).",
+      "rule_ar": "بخاخ الأنف ipratropium 0.03 في المية: (1) إضافة موجهة للرشح المائي المستمر في حساسية الأنف حتى مع وجود INCS. (2) آمن بدون احتقان ارتدادي (عكس مزيلات الاحتقان الموضعية).",
+      "trap_en": "Do not stop the effective INCS (option A) or recommend long-term decongestants (options D and E—cause hypertension or rhinitis medicamentosa)."
     },
     {
       "id": "RQ-RES-055",
@@ -1829,17 +1861,21 @@
         "E": "Shake well before each use"
       },
       "ans": "A",
-      "why_ar": "الـ Turbuhaler بودرة (dry powder): مفيش propellant ولا spacer، والاستنشاق لازم يكون سريع وعميق وقوي علشان يسحب البودرة، وما ننفخش جوه الجهاز. نشطف بقنا بعده.",
+      "why_ar": "التحويل إلى Symbicort Turbuhaler (بخاخ بودرة جافة DPI) بيحتاج تعليم تكنيك الـ DPI الصح: (1) زفير هادئ بعيد عن الجهاز الأول (ممنوع النفخ جوه البخاخ!). (2) شهيق سريع وعميق وقوي من البخاخ عشان يسحب البودرة للرئة. (3) مش محتاج spacer ومفيهوش غاز دافع ومش بيترج بعد تحميل الجرعة. (4) المضمضة والبصق بالماء بعد الاستخدام لمنع فطريات الفم وبحة الصوت.",
       "wrong": {
-        "B": "غلط: النفس البطيء للـ MDI؛ الـ DPI محتاج نفس سريع وقوي.",
-        "C": "غلط: النفخ جوه الجهاز بيرطّب البودرة وبيبوّظ الجرعة.",
-        "D": "غلط: الـ spacer للـ MDI بس؛ الـ DPI ما بيشتغلش معاه.",
-        "E": "غلط: الرج للـ MDI (suspension)؛ الـ Turbuhaler ما بيترجّش."
+        "B": "Slow 5-second inhalation is for pressurized MDIs; Turbuhaler DPI requires a QUICK, forceful deep inhalation.\nالشهيق البطيء بتاع الـ MDI؛ أما Turbuhaler فبيحتاج شهيق سريع وقوي.",
+        "C": "Never exhale into a DPI—moisture clumps the dry powder and ruins future doses.\nممنوع الزفير جوه الـ DPI لأن الرطوبة بتكتّل البودرة وتبوظ الجرعات.",
+        "D": "Spacers are ONLY for pressurized MDIs, never for dry powder inhalers like Turbuhaler.\nالـ spacer للـ MDI فقط، مش لأجهزة البودرة الجافة.",
+        "E": "Do NOT shake a Turbuhaler DPI—hold it upright while turning the grip to load.\nممنوع رج الـ Turbuhaler؛ امسكه عمودي فقط وقت التحميل."
       },
-      "trap_ar": "نقل تعليمات الـ MDI (رج، spacer، نفس بطيء) على الـ DPI.",
+      "trap_ar": "الأربع اختيارات الغلط بيحاولوا يلبسوك تعليمات الـ MDI (شهيق بطيء، spacer، رج) أو ينفخ جوه الجهاز!",
       "source": "CTS asthma 2021; Symbicort monograph · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Switching from an MDI/Diskus combo to budesonide/formoterol (Symbicort Turbuhaler) requires teaching TRUE dry powder inhaler (DPI) technique: (1) Breathe OUT gently away from the device first (never exhale into it!). (2) Inhale QUICKLY, deeply, and forcefully through the mouthpiece. (3) NO spacer is used and it contains NO propellant (do NOT shake after loading). (4) Rinse mouth with water and spit after each use to prevent oral candidiasis and dysphonia from the ICS.",
+      "rule_en": "Symbicort Turbuhaler (DPI) Counselling Checklist: (1) Hold upright, load dose, do NOT shake. (2) Exhale AWAY, inhale QUICKLY and deeply, no spacer, no propellant. (3) Rinse mouth and spit after use (ICS component).",
+      "rule_ar": "قائمة تعليمات Symbicort Turbuhaler: (1) امسكه واقف وحمّل الجرعة ومتترجش. (2) زفير بعيد عن الجهاز، شهيق سريع وقوي، بدون spacer أو غاز دافع. (3) مضمضة وبصق بعد الاستخدام.",
+      "trap_en": "Four distractors (B, C, D, E) try to sneak pressurized MDI rules (slow 5-second breath, spacer, shaking) or moisture damage (exhaling into device) onto a DPI!"
     },
     {
       "id": "RQ-RES-058",
@@ -1853,17 +1889,21 @@
         "E": "It works within minutes so use only when needed"
       },
       "ans": "C",
-      "why_ar": "الكورتيزون الأنفي أفضل علاج للـ allergic rhinitis المستمر. بيحتاج استخدام يومي منتظم وبياخد أيام. الرش بعيد عن الحاجز (ناحية الأذن) علشان النزيف. الـ rebound مع decongestants مش الكورتيزون.",
+      "why_ar": "بخاخات الكورتيزون الأنفية (زي mometasone) هي أقوى علاج صيانة لحساسية الأنف المستمرة. (1) لازم يُستخدم يوميًا بانتظام؛ التحسن الجزئي ممكن يبدأ في يوم أو يومين، لكن الفائدة الكاملة بتحتاج عدة أيام لأسبوعين. (2) عكس مزيلات الاحتقان الموضعية، الكورتيزون الأنفي مش بيعمل احتقان ارتدادي، ولازم يُرش بعيد عن الحاجز الأنفي لمنع النزيف.",
       "wrong": {
-        "A": "غلط: الـ rebound مع oxymetazoline/xylometazoline بعد 3–5 أيام.",
-        "B": "غلط: الرش ناحية الحاجز بيزوّد النزيف والثقب.",
-        "D": "غلط: محلول الملح مفيد لتنظيف الأنف بس مش شرط قبل كل رشة.",
-        "E": "غلط: مفعوله تدريجي؛ مش زي decongestant."
+        "A": "Rebound congestion happens with topical decongestants (oxymetazoline), NOT intranasal corticosteroids.\nالاحتقان الارتدادي بيحصل مع مزيلات الاحتقان الموضعية مش الكورتيزون الأنفي.",
+        "B": "Aiming at the septum increases irritation and epistaxis; always aim laterally toward the outer wall/ear.\nالرش على الحاجز الأنفي بيزود النزيف؛ الصح التوجيه للجدار الخارجي.",
+        "D": "Saline rinsing before INCS can help clear heavy mucus but is NOT mandatory every time.\nالمحلول الملحي قبل البخاخ مفيد لو فيه مخاط كتير لكنه مش إجباري دايمًا.",
+        "E": "Intranasal corticosteroids do not act within minutes like decongestants; full effect builds over days to 2 weeks of regular use.\nالكورتيزون الأنفي مش بيشتغل في دقايق؛ مفعوله الكامل بيتبني مع الاستخدام اليومي المنتظم."
       },
-      "trap_ar": "الخلط بينه وبين decongestant spray.",
+      "trap_ar": "الاختيارين A وE بيخلطوا بين الكورتيزون الأنفي ومزيلات الاحتقان الموضعية (اللي بتشتغل في دقايق ولازم تقف بعد 3 إلى 5 أيام)!",
       "source": "Patient Self-Care – allergic rhinitis · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Intranasal corticosteroids (such as mometasone) are the most effective maintenance therapy for persistent allergic rhinitis. (1) Use it REGULARLY every day—partial relief may start in 1 to 2 days, but full maximal benefit takes several days to 2 weeks. (2) Unlike topical decongestants, INCS sprays do NOT cause rebound congestion (rhinitis medicamentosa) and should be aimed away from the nasal septum to prevent epistaxis.",
+      "rule_en": "Intranasal Corticosteroid Counselling: (1) Daily regular use; peak effect takes several days to 2 weeks. (2) NO rebound congestion (safe long-term). (3) Aim laterally away from the septum to avoid nosebleeds.",
+      "rule_ar": "تعليمات بخاخ الكورتيزون الأنفي: (1) استخدام يومي منتظم؛ النتيجة الكاملة بتاخد أيام لأسبوعين. (2) مفيش احتقان ارتدادي مع الاستخدام الطويل. (3) وجّه الفوهة بعيد عن الحاجز الأنفي لتجنب النزيف.",
+      "trap_en": "Options A and E confuse intranasal corticosteroids with topical decongestants (oxymetazoline/xylometazoline), which work in minutes and MUST stop after 3 to 5 days!"
     },
     {
       "id": "RQ-RES-069",
@@ -1877,17 +1917,21 @@
         "E": "Desloratadine (non-sedating antihistamine) or an intranasal corticosteroid"
       },
       "ans": "E",
-      "why_ar": "في الضغط نتجنب الـ decongestants (pseudoephedrine/phenylephrine) لأنها بترفع الضغط. intranasal corticosteroid هو الأقوى لـ AR، والـ 2nd-gen antihistamine آمن.",
+      "why_ar": "لمريض عنده حساسية أنف ومعاها ارتفاع ضغط دم، لازم نتجنب مزيلات الاحتقان الفموية (pseudoephedrine وphenylephrine) لأنها بترفع الضغط والنبض. (1) الخيارات الآمنة والفعالة بدون روشتة هي بخاخ كورتيزون أنفي (الأقوى عمومًا) أو مضاد هيستامين من الجيل التاني بدون نعاس (زي desloratadine أو cetirizine أو loratadine—وابعد عن منتجات الـ \"D\" أو \"Sinus\" اللي فيها مزيل احتقان!).",
       "wrong": {
-        "A": "غلط: pseudoephedrine sympathomimetic بيرفع الضغط.",
-        "B": "غلط: phenylephrine بالفم decongestant وبرضه ممكن يرفع الضغط.",
-        "C": "غلط: oxymetazoline أكتر من 3–5 أيام = rebound congestion.",
-        "D": "غلط: diphenhydramine بيعمل نعاس وanticholinergic؛ مش مفضل."
+        "A": "Oral pseudoephedrine increases blood pressure and heart rate and should be avoided in hypertension.\nدواء pseudoephedrine بيرفع الضغط والنبض وممنوع/يُتجنب مع ارتفاع الضغط.",
+        "B": "Oral phenylephrine can elevate blood pressure (and has very poor oral decongestant efficacy).\nدواء phenylephrine ممكن يرفع الضغط وفعاليته بالفم ضعيفة جدًا أصلًا.",
+        "C": "Using oxymetazoline for weeks triggers severe rebound congestion (rhinitis medicamentosa).\nاستخدام oxymetazoline لأسابيع بيعمل احتقان ارتدادي شديد.",
+        "D": "Long-term diphenhydramine causes sedation, impaired cognition, falls, and anticholinergic toxicity (especially risky in older adults).\nالاستخدام الطويل لـ diphenhydramine بيسبب نعاس ومشاكل ذاكرة وسقوط وآثار مضادات كولين."
       },
-      "trap_ar": "نسيان إن decongestant مخبي في منتجات \"cold & sinus\".",
+      "trap_ar": "انتبه لفخين: مزيلات الاحتقان المخبية في منتجات Allergy-D وSinus، ومضادات الهيستامين الجيل الأول (diphenhydramine) اللي بتسبب نعاس ودوخة وآثار مضادات كولين.",
       "source": "Allergic Rhinitis Canadian guideline; Patient Self-Care · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In a patient with allergic rhinitis AND hypertension, oral sympathomimetic decongestants (pseudoephedrine, phenylephrine) should be avoided because they elevate blood pressure and heart rate and can worsen cardiovascular risk. (1) Safe, effective OTC choices are an intranasal corticosteroid (most potent overall, e.g., fluticasone/triamcinolone/mometasone where OTC) OR a second-generation non-sedating oral antihistamine (such as desloratadine, cetirizine, or loratadine—avoid \"D\" combo products!).",
+      "rule_en": "Allergic Rhinitis in Hypertension Rule: (1) AVOID pseudoephedrine, phenylephrine (check hidden \"D\" / \"Cold and Sinus\" labels!), and long-term topical decongestants. (2) CHOOSE intranasal corticosteroid or plain 2nd-generation antihistamine (no \"D\").",
+      "rule_ar": "قاعدة حساسية الأنف مع الضغط المرتفع: (1) ابعد عن pseudoephedrine وphenylephrine (ودوّر دايمًا على الحرف D المخبي في علب البرد والجيوب!) وعن مزيل الاحتقان الموضعي طويل المدى. (2) اختار بخاخ كورتيزون أنفي أو مضاد هيستامين جيل تاني سادة بدون D.",
+      "trap_en": "Remember two traps: hidden decongestants inside \"allergy-D\" or \"sinus\" brands, and long-term first-gen sedating antihistamines (diphenhydramine causes sedation, falls, and anticholinergic effects—avoid especially long-term)."
     },
     {
       "id": "RQ-RES-070",
@@ -1901,17 +1945,21 @@
         "E": "Dextromethorphan inactivates inhaled steroids"
       },
       "ans": "B",
-      "why_ar": "الكحة الليلية في الربو علامة إن التحكم ضعيف. إخفاؤها بالـ suppressant بيأخر العلاج. قيّم الـ control، التكنيك، الالتزام، والـ triggers.",
+      "why_ar": "ظهور كحة ناشفة بالليل عند مريض ربو (حتى لو بياخد fluticasone وsalbutamol) علامة تحذير كلاسيكية إن الربو غير مسيطر عليه (poor control)—مش مجرد كحة برد عادية. (1) إخفاء الكحة بمهدئ كحة زي dextromethorphan أو codeine بيأخر العلاج الصحيح وبيعرضه لنوبة شديدة. (2) الصح نقيم درجة السيطرة على الربو، والالتزام، وطريقة البخاخ، والمحفزات، ونحوله للطبيب لو محتاج تعديل.",
       "wrong": {
-        "A": "الكحة ممكن تكون عرض لربو مش متحكم فيه، مش مجرد كحة عادية.",
-        "C": "وقف الـ ICS هيسوء الربو، والكحة مش منه أصلاً.",
-        "D": "Codeine بيثبط التنفس ومش حل للربو.",
-        "E": "مفيش تفاعل بين DM والـ ICS يبطّل مفعولهم."
+        "A": "Blindly recommending dextromethorphan ignores a likely loss of asthma control and delays proper treatment.\nصرف dextromethorphan تلقائي بيتجاهل احتمال فقدان السيطرة على الربو وبيأخر العلاج.",
+        "C": "Fluticasone treats—rather than causes—asthma inflammation; stopping it dangerously worsens control.\nدواء fluticasone بيعالج التهاب الربو ومش سبب الكحة؛ إيقافه خطير جدًا.",
+        "D": "Codeine is an opioid cough suppressant that risks respiratory depression and masks uncontrolled asthma without treating it.\nالكودين مسكن أفيوني ممكن يثبط التنفس ويخفي أعراض ربو غير مسيطر عليه.",
+        "E": "Dextromethorphan does NOT chemically inactivate inhaled corticosteroids.\nدواء dextromethorphan مش بيبوظ مفعول الكورتيزون المستنشق كيميائيًا."
       },
-      "trap_ar": "كحة ليلية مع ربو = assess control، مش OTC.",
+      "trap_ar": "طلبات أدوية الكحة من الصيدلية كتير بتخبي وراها ربو مش مسيطر عليه! دايمًا اسأل عن الربو قبل ما تصرف أي مهدئ كحة.",
       "source": "Asthma control · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A new dry NIGHTTIME cough in a patient with asthma (even on fluticasone plus salbutamol) is a classic warning sign of POOR asthma control or cough-variant flare—NOT a simple common-cold cough. (1) Masking it with an OTC cough suppressant (dextromethorphan or codeine) delays necessary anti-inflammatory adjustment and risks worsening exacerbation. (2) Assess CTS asthma control criteria, adherence, inhaler technique, and triggers, and refer to the prescriber if uncontrolled.",
+      "rule_en": "Cough in Asthma Red-Flag Rule: (1) New nocturnal/dry cough in asthma = think UNCONTROLLED ASTHMA until proven otherwise. (2) Do NOT suppress blindly with OTC dextromethorphan or codeine; assess control, adherence, technique, and triggers.",
+      "rule_ar": "قاعدة الكحة الليلية عند مريض الربو: (1) كحة ليلية ناشفة جديدة في مريض ربو معناها ربو غير مسيطر عليه لحد ما يثبت العكس. (2) متكتمهاش بـ dextromethorphan أو codeine؛ راجع السيطرة والالتزام والتكنيك والمحفزات.",
+      "trap_en": "Self-care requests for cough syrup frequently hide uncontrolled asthma! Always ask about asthma/COPD before selling any cough suppressant."
     },
     {
       "id": "RQ-RES-083",
@@ -1925,17 +1973,21 @@
         "E": "Explain rebound congestion (rhinitis medicamentosa), stop the decongestant and start an intranasal corticosteroid"
       },
       "ans": "E",
-      "why_ar": "مزيلات الاحتقان الموضعية أكتر من 3–5 أيام بتعمل rhinitis medicamentosa. الحل: إيقاف المزيل، والـ INCS (كمان هو العلاج الأساسي للحساسية الموسمية)، ومحلول ملحي. التحويل لو ما اتحسنش.",
+      "why_ar": "استخدام بخاخ مزيل احتقان موضعي (oxymetazoline) يوميًا لمدة 3 أسابيع—أكثر بكتير من الحد الأقصى (3 إلى 5 أيام)—بيعمل احتقان ارتدادي كلاسيكي (rhinitis medicamentosa). (1) الحل الصحيح: اشرح السبب للمريضة، وقف oxymetazoline (فجأة أو بالتدريج من فتحة واحدة لو صعب)، وابدأ بخاخ كورتيزون أنفي (هيعالج الاحتقان الارتدادي وكمان حساسية الأنف الموسمية نفسها!) مع محلول ملحي مساعد.",
       "wrong": {
-        "A": "زيادة الجرعة بتزود الـ rebound والاعتماد.",
-        "B": "إضافة منبه فموي مش بتحل الـ rebound وبتزود الآثار الجانبية.",
-        "C": "الزايلوميتازولين نفس المجموعة وهيعمل نفس المشكلة.",
-        "D": "الاستمرار بيطوّل الـ rebound ويخلي الاعتماد أسوأ."
+        "A": "Increasing oxymetazoline dose worsens rebound congestion and prolongs dependence.\nزيادة جرعة oxymetazoline بتسوء الاحتقان الارتدادي وتطول الاعتماد عليه.",
+        "B": "Adding oral pseudoephedrine fails to address the ongoing topical rebound cycle and adds systemic cardiovascular risks.\nإضافة pseudoephedrine مش بتحل دورة الاحتقان الارتدادي الموضعي وبتضيف خطر على الضغط.",
+        "C": "Xylometazoline is another topical alpha-agonist decongestant in the same class and will worsen—not cure—rhinitis medicamentosa.\nدواء xylometazoline من نفس عيلة مزيلات الاحتقان وهيزود المشكلة مش هيحلها.",
+        "D": "Continuing oxymetazoline any longer maintains receptor downregulation and rebound swelling.\nالاستمرار على oxymetazoline لسه بيحافظ على التورم الارتدادي."
       },
-      "trap_ar": "تبديل لمزيل احتقان تاني من نفس العيلة.",
+      "trap_ar": "الاختيار C (التبديل من oxymetazoline إلى xylometazoline) هو الفخ الأشهر—الاتنين من نفس العيلة وهيكملوا الاحتقان الارتدادي!",
       "source": "CTMA – nasal congestion · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Using a topical nasal decongestant (oxymetazoline) daily for 3 weeks—well beyond the maximum 3 to 5 days—causes classic REBOUND CONGESTION (rhinitis medicamentosa) via alpha-receptor downregulation and reactive vasodilation. (1) Management: explain the cause clearly, STOP oxymetazoline (abruptly or tapered one nostril at a time if severe), and START an intranasal corticosteroid (treats both withdrawal congestion and her underlying seasonal allergic rhinitis!), optionally supported by saline spray.",
+      "rule_en": "Rhinitis Medicamentosa (Rebound Congestion) Protocol: (1) Trigger: topical nasal decongestant (oxymetazoline/xylometazoline) used longer than 3 to 5 days. (2) Fix: STOP the decongestant (never switch to another decongestant!) and START an intranasal corticosteroid plus saline.",
+      "rule_ar": "بروتوكول علاج الاحتقان الارتدادي (rhinitis medicamentosa): (1) السبب: استخدام مزيل احتقان أنفي أكثر من 3 إلى 5 أيام. (2) الحل: وقف المزيل (ممنوع تبديل لمزيل تاني!) وابدأ بخاخ كورتيزون أنفي مع محلول ملحي.",
+      "trap_en": "Option C (switching oxymetazoline to xylometazoline) is the classic trap—both are topical alpha-agonist decongestants in the SAME class and simply perpetuate rhinitis medicamentosa!"
     },
     {
       "id": "QB-RES-03-O1",
@@ -3417,5 +3469,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 109
+  "goldEnrichedCount": 122
 }
