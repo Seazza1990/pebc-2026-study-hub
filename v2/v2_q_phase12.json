@@ -21220,17 +21220,22 @@
         "E": "9 g"
       },
       "ans": "A",
-      "why_ar": "Alligation: النقي 100% والمرهم 4% والمطلوب 10%. أجزاء النقي = 10 − 4 = 6، أجزاء المرهم = 100 − 10 = 90. يعني 150 g مرهم يقابلهم 150 × 6/90 = 10 g. Check: (6 + 10)/160 = 10%.",
+      "why_ar": "(1) بطريقة Alligation باستخدام قطران فحم نقي (100%) مع مرهم 4% لعمل 10%: أجزاء النقي = 10 ناقص 4 = 6 أجزاء؛ أجزاء مرهم 4% = 100 ناقص 10 = 90 جزء. (2) الكمية المطلوبة لـ 150 جم مرهم 4% = 150 في (6 على 90) = 10 جم! (3) تحقق: (6 زائد 10) مقسومة على 160 = 10 بالمئة بالظبط!",
       "wrong": {
-        "B": "6 g هو الفرق في الأجزاء مش كمية.",
-        "C": "15 g = 10% من 150 بس، من غير alligation.",
-        "D": "25 g كتير جدًا، هيطلع التركيز حوالي 17%.",
-        "E": "9 g غلط في الحساب، وده مش الجواب الصحيح."
+        "B": "6 g is merely the difference in parts (10 minus 4), not grams needed.\n6 ده فرق الأجزاء مش عدد الجرامات.",
+        "C": "15 g calculates 10% of 150 g, yielding 12.7% rather than 10%.\n15 ده 10 بالمئة من 150 مباشرة مش alligation.",
+        "D": "25 g yields about 17.7% coal tar, far too strong.\n25 جم بيدي تركيز عالي جداً (~17%).",
+        "E": "9 g falls slightly short of the exact 10 g solution.\n9 جم حسبة غلط."
       },
-      "trap_ar": "حساب 10% من الوزن مباشرة.",
+      "trap_ar": "الخيار C (15 جم) حسب 10 بالمئة من 150 مباشرة — ده بيطلع تركيز أعلى من المطلوب (12.7%)!",
       "source": "Compounding calculations (alligation) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Alligation with pure coal tar (100%) and 4% ointment to make 10%: parts of pure coal tar = 10 minus 4 = 6 parts; parts of 4% ointment = 100 minus 10 = 90 parts. (2) Pure coal tar needed for 150 g of 4% ointment = 150 times (6 / 90) = 10 g! (3) Check: (150 times 0.04 + 10) / (150 + 10) = 16 / 160 = 10.0% exact!",
+      "rule_en": "Pure-drug fortification via alligation: treat pure ingredient as 100% and divide by (100 minus target%).",
+      "rule_ar": "تقوية بمادة نقية عن طريق alligation: اعتبر المادة النقية تركيز 100 بالمئة.",
+      "trap_en": "Trap C (15 g) just computes 10% of 150 g directly—that gives 12.7% total instead of 10%!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-215",
@@ -21244,17 +21249,22 @@
         "E": "67.5 g of cream and 22.5 g of base"
       },
       "ans": "A",
-      "why_ar": "C1V1 = C2V2 → 0.1 × X = 0.025 × 90 → X = 22.5 g من الكريم المركز، والباقي base = 90 − 22.5 = 67.5 g.",
+      "why_ar": "(1) معادلة التخفيف: 0.1 في W1 = 0.025 في 90. (2) وزن كريم 0.1% = 22.5 جم، ووزن الـ base = 90 ناقص 22.5 = 67.5 جم!",
       "wrong": {
-        "B": "45 g من كل واحد هيدي 0.05% مش 0.025%.",
-        "C": "9 g هتدي 0.01%، وده مش الجواب الصحيح.",
-        "D": "من غير تخفيف هيبقى 0.1% (أربع أضعاف).",
-        "E": "ده العكس؛ هيدي 0.075%، وده مش الجواب الصحيح."
+        "B": "45 g of each yields 0.05% (double target).\n45 من كل واحد بيدي 0.05 بالمئة.",
+        "C": "9 g cream yields 0.01% (too weak).\n9 جم بيدي 0.01 بالمئة.",
+        "D": "Using 90 g undiluted leaves strength at 0.1% (4-fold too high).\nبدون تخفيف هيفضل 0.1 بالمئة.",
+        "E": "Swapping amounts produces 0.075% rather than 0.025%.\nده العكس وبيدي 0.075 بالمئة."
       },
-      "trap_ar": "عكس كميات الكريم والـ base.",
+      "trap_ar": "الخيار E عكس الكميتين وبيدي 0.075% بدل 0.025%!",
       "source": "Compounding (dilution) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Dilution equation C1 times W1 = C2 times W2: 0.1% times W1 = 0.025% times 90 g. (2) Weight of 0.1% cream = 22.5 g; plain base = 90 minus 22.5 = 67.5 g!",
+      "rule_en": "0.025% is one-quarter of 0.1%: use 1/4 stock cream (22.5 g) and 3/4 plain base (67.5 g).",
+      "rule_ar": "تركيز 0.025% يساوي ربع 0.1%: يعني ربع الوزن كريم مركز (22.5 جم) وثلاث أرباع base (67.5 جم).",
+      "trap_en": "Option E swaps cream and base (produces 0.075% instead of 0.025%).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-217",
@@ -21268,17 +21278,22 @@
         "E": "50 mg"
       },
       "ans": "C",
-      "why_ar": "التركيز = 3000 mg/150 mL = 20 mg/mL × 5 mL = 100 mg.",
+      "why_ar": "(1) إجمالي البنسلين V = 3 جم = 3,000 مجم في 150 مل. (2) التركيز في 1 مل = 3,000 على 150 = 20 مجم/مل. (3) الكمية في 5 مل = 20 في 5 = 100 مجم!",
       "wrong": {
-        "A": "20 mg هو التركيز في 1 mL بس، وده مش الجواب الصحيح.",
-        "B": "300 mg = غلط بعامل 3، وده مش الجواب الصحيح.",
-        "D": "150 هو الحجم الكلي، وده مش الجواب الصحيح.",
-        "E": "50 mg = نص الإجابة، وده مش الجواب الصحيح."
+        "A": "20 mg is contained in 1 mL, not 5 mL!\n20 ده في 1 مل بس مش 5 مل!",
+        "B": "300 mg is 3 times the true content per 5 mL.\n300 ده تلات أضعاف الصح.",
+        "D": "150 is the total bottle volume in mL.\n150 ده حجم الزجاجة الكلي.",
+        "E": "50 mg is half the actual amount per 5 mL.\n50 ده نص الإجابة الصح."
       },
-      "trap_ar": "الإجابة بالـ mg/mL بدل mg/5 mL.",
+      "trap_ar": "الخيار A (20 مجم) وقف عند 1 مل ونسي يضرب في 5 مل!",
       "source": "Reconstitution calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total penicillin V = 3 g = 3,000 mg in 150 mL final volume. (2) Concentration per mL = 3,000 divided by 150 = 20 mg/mL. (3) Amount in 5 mL = 20 mg/mL times 5 mL = 100 mg!",
+      "rule_en": "Always scale concentration to the asked volume: multiply mg/mL by 5 to report mg per 5 mL.",
+      "rule_ar": "لازم تضرب التركيز في الحجم المطلوب (اضرب mg/mL في 5 عشان تطلع الجرعة في 5 مل).",
+      "trap_en": "Option A (20 mg) stops at mg per 1 mL instead of multiplying by 5 mL!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-219",
@@ -21292,17 +21307,22 @@
         "E": "272.4 g"
       },
       "ans": "C",
-      "why_ar": "C1V1 = C2V2 → 2.5 × X = 1 × 454 → X = 181.6 g من المرهم 2.5%، والباقي 272.4 g فازلين.",
+      "why_ar": "(1) الوزن المطلوب 1 رطل = 454 جم بتركيز 1%. (2) معادلة التخفيف: 2.5 في W1 = 1 في 454. (3) وزن المرهم 2.5% المطلوب = 454 على 2.5 = 181.6 جم (ومعاه 272.4 جم فازلين).",
       "wrong": {
-        "A": "454 g هو الوزن الكلي، وده مش الجواب الصحيح.",
-        "B": "113.5 g غلط في الحساب (ربع الكمية).",
-        "D": "227 g نص الكمية، هيدي 1.25%، وده مش الجواب الصحيح.",
-        "E": "272.4 g هي كمية الفازلين مش المرهم المركز."
+        "A": "454 g is total finished ointment weight, not stock cream.\n454 ده الوزن الكلي النهائي.",
+        "B": "113.5 g is one-quarter of 454 g (gives 0.625%).\n113.5 ده ربع الكمية.",
+        "D": "227 g is half of 454 g (gives 1.25%).\n227 ده نص الكمية وبيدي 1.25 بالمئة.",
+        "E": "272.4 g is the white petrolatum base, NOT the 2.5% ointment.\n272.4 ده الفازلين مش المرهم 2.5%!"
       },
-      "trap_ar": "الإجابة بكمية الـ base.",
+      "trap_ar": "الخيار E (272.4 جم) هو كمية الفازلين مش المرهم المركز (181.6 جم)!",
       "source": "Compounding (dilution) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) 1 lb = 454 g of target 1% hydrocortisone ointment. (2) C1 times W1 = C2 times W2: 2.5% times W1 = 1% times 454 g. (3) Weight of 2.5% ointment needed = 454 divided by 2.5 = 181.6 g (diluted with 272.4 g white petrolatum).",
+      "rule_en": "Stock ointment needed = (Target% times Total g) / Stock%. Check whether the prompt asks for stock OR diluent.",
+      "rule_ar": "كمية المرهم المركز = (النسبة المطلوبة في الوزن الكلي) على النسبة المتوفرة؛ وتأكد هل السؤال طالب المركز ولا القاعدة.",
+      "trap_en": "Option E (272.4 g) is the white petrolatum diluent—the question asks for the 2.5% ointment (181.6 g)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-221",
@@ -21316,17 +21336,22 @@
         "E": "50 capsules"
       },
       "ans": "B",
-      "why_ar": "المطلوب = 50 × 100 = 5000 mg ÷ 200 = 25 كبسولة.",
+      "why_ar": "(1) إجمالي الدواء المطلوب = 50 في 100 = 5,000 مجم. (2) عدد كبسولات 200 مجم = 5,000 مقسومة على 200 = 25 كبسولة!",
       "wrong": {
-        "A": "4 كبسولات = 200/50 (عكس)، وده مش الجواب الصحيح.",
-        "C": "20 كبسولة = 4000 mg بس، وده مش الجواب الصحيح.",
-        "D": "10 كبسولات = 2000 mg بس، وده مش الجواب الصحيح.",
-        "E": "50 هو التركيز مش عدد الكبسولات."
+        "A": "4 capsules erroneously divides 200 by 50.\n4 ناتج قسمة معكوسة.",
+        "C": "20 capsules supply only 4,000 mg.\n20 كبسولة بتدي 4,000 مجم بس.",
+        "D": "10 capsules supply only 2,000 mg.\n10 كبسولات بتدي 2,000 مجم بس.",
+        "E": "50 is the concentration in mg/mL, not capsule count.\n50 ده التركيز مش عدد الكبسولات."
       },
-      "trap_ar": "قسمة غلط.",
+      "trap_ar": "متقلبش القسمة (200/50 = 4 غلط) ولا تخلط بين التركيز 50 وعدد الكبسولات 25!",
       "source": "Compounding calculations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total drug needed = 50 mg/mL times 100 mL = 5,000 mg. (2) Using 200 mg capsules: 5,000 divided by 200 = 25 capsules!",
+      "rule_en": "Capsules needed = (mg/mL times mL) / mg per capsule.",
+      "rule_ar": "عدد الكبسولات = (التركيز في الحجم) مقسومة على قوة الكبسولة.",
+      "trap_en": "Never flip the ratio (200 / 50 = 4 capsules) or confuse concentration (50 mg/mL) with capsule count (25).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-223",
@@ -21340,17 +21365,22 @@
         "E": "Hypertonic"
       },
       "ans": "D",
-      "why_ar": "NaCl equivalent = Σ (% × E) = 0.25×0.15 + 1.2×0.52 = 0.0375 + 0.624 = 0.66% → أقل من 0.9% → hypotonic (محتاج نضيف NaCl ~0.24% لو عايزينه isotonic).",
+      "why_ar": "(1) مكافئ كلوريد الصوديوم الكلي = مجموع (النسبة المئوية في معامل E) لكل مادة دايبة. (2) كبريتات الزنك = 0.25 في 0.15 = 0.0375%؛ حمض البوريك = 1.2 في 0.52 = 0.624%. (3) الإجمالي = 0.6615% (حوالي 0.66%)، وده أقل من 0.9% يعني المحلول ناقص التوتر (hypotonic)! (محتاج حوالي 0.24% ملح زيادة عشان يبقى isotonic.)",
       "wrong": {
-        "A": "Isotonic لازم المجموع ≈ 0.9%، وده مش الجواب الصحيح.",
-        "B": "الحساب بيدي 0.66% مش 0.9%، وده مش الجواب الصحيح.",
-        "C": "البيانات كفاية تمامًا للحساب بطريقة E value.",
-        "E": "Hypertonic لو المجموع أكبر من 0.9%."
+        "A": "Isotonic requires a NaCl equivalent near 0.9%, not 0.66%.\nالـ isotonic لازم حوالي 0.9 بالمئة مش 0.66.",
+        "B": "The sum equals 0.66% NaCl equivalent, below 0.9%.\nالمجموع 0.66 مش 0.9.",
+        "C": "Both percentages and E-values are provided, so tonicity IS fully determinable.\nالمعطيات كافية جداً للحساب.",
+        "E": "Hypertonic exceeds 0.9% NaCl equivalent (adding raw % ignores E values!).\nالـ hypertonic فوق 0.9%؛ متجمعش النسب بدون ضربها في E!"
       },
-      "trap_ar": "جمع النسب المئوية من غير ضربها في E.",
+      "trap_ar": "لو جمعت النسب المئوية من غير ما تضرب في E (1.45%) هتقع في فخ إنك تختار hypertonic غلط!",
       "source": "Pharmaceutical calculations – E values · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Sodium chloride equivalent total = sum of (% times E value) for every solute. (2) Zinc sulfate contribution = 0.25 times 0.15 = 0.0375%. Boric acid contribution = 1.2 times 0.52 = 0.624%. (3) Total NaCl equivalent = 0.0375 + 0.624 = 0.6615% (about 0.66%), which is LESS than 0.9% NaCl—therefore HYPOTONIC! (Need ~0.24% extra NaCl to become isotonic.)",
+      "rule_en": "Tonicity by E-value: compare sum of (% times E) against 0.9% (below 0.9 = hypotonic; equal to 0.9 = isotonic; above 0.9 = hypertonic).",
+      "rule_ar": "تحديد التوتر بمعامل E: قارن مجموع (% في E) بالرقم 0.9% (أقل = hypotonic؛ يساوي = isotonic؛ أكبر = hypertonic).",
+      "trap_en": "If you wrongly add raw percentages without multiplying by E (0.25 + 1.2 = 1.45%), you get trapped into picking hypertonic!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-224",
@@ -21364,17 +21394,22 @@
         "E": "4 tablets"
       },
       "ans": "D",
-      "why_ar": "mEq = mg × valence ÷ MW = 750 × 1 ÷ 74.5 ≈ 10 mEq للقرص → 20 mEq = قرصين.",
+      "why_ar": "(1) كلوريد البوتاسيوم KCl أحادي التكافؤ (التكافؤ = 1، الوزن الجزيئي = 74.5). كل قرص 750 مجم فيه: 750 على 74.5 = 10.07 يعني حوالي 10 mEq. (2) عدد الأقراص لـ 20 mEq = 20 على 10 = قرصين!",
       "wrong": {
-        "A": "3 أقراص = 30 mEq زيادة، وده مش الجواب الصحيح.",
-        "B": "قرص واحد = 10 mEq بس، نص المطلوب.",
-        "C": "10 أقراص خلط بين mEq وعدد الأقراص.",
-        "E": "4 أقراص = 40 mEq ضعف الجرعة، وده مش الجواب الصحيح."
+        "A": "3 tablets supply 30 mEq (50% too high).\n3 أقراص = 30 mEq.",
+        "B": "1 tablet supplies only 10 mEq (half dose).\nقرص واحد = 10 mEq فقط.",
+        "C": "10 confuses mEq per tablet with tablet count.\n10 ده mEq في القرص مش عدد الأقراص.",
+        "E": "4 tablets supply 40 mEq (double dose).\n4 أقراص = 40 mEq."
       },
-      "trap_ar": "نسيان القسمة على الوزن الجزيئي.",
+      "trap_ar": "متتلخبطش بين 10 mEq في القرص وبين 10 أقراص (الخيار C)!",
       "source": "Pharmaceutical calculations – milliequivalents · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) KCl is monovalent (valence = 1, MW = 74.5). mEq per 750 mg tablet = (750 times 1) divided by 74.5 = 10.07 mEq, about 10 mEq. (2) Tablets needed for 20 mEq = 20 divided by 10 = 2 tablets!",
+      "rule_en": "KCl 750 mg ER tablet equals 10 mEq (600 mg equals 8 mEq).",
+      "rule_ar": "قرص KCl بتركيز 750 مجم = 10 mEq (وتركيز 600 مجم = 8 mEq).",
+      "trap_en": "Do not confuse 10 mEq per tablet with 10 tablets (Option C)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-225",
@@ -21388,17 +21423,22 @@
         "E": "15 g cream plus 15 g base"
       },
       "ans": "D",
-      "why_ar": "C1V1 = C2V2: 0.1% × X = 0.025% × 30 g → X = 7.5 g من الـ 0.1%، والباقي 30 − 7.5 = 22.5 g base. Sanity: التركيز ربع → الكمية ربع.",
+      "why_ar": "(1) معادلة التخفيف: 0.1 في W1 = 0.025 في 30. (2) كريم 0.1% = 7.5 جم؛ والـ base = 30 ناقص 7.5 = 22.5 جم!",
       "wrong": {
-        "A": "0.75 g بيدي 0.0025%، أقل بعشر مرات.",
-        "B": "3 g بيدي 0.01% مش 0.025%، وده مش الجواب الصحيح.",
-        "C": "ده عكس الكميتين وبيدي 0.075%، وده مش الجواب الصحيح.",
-        "E": "15 g بيدي 0.05%، ضعف المطلوب، وده مش الجواب الصحيح."
+        "A": "0.75 g yields 0.0025% (10-fold too dilute).\n0.75 جم بيدي عشر المطلوب.",
+        "B": "3 g yields 0.01% rather than 0.025%.\n3 جم بيدي 0.01 بالمئة.",
+        "C": "Swapping weights yields 0.075% instead of 0.025%.\nعكس الكميتين بيدي 0.075 بالمئة.",
+        "E": "15 g yields 0.05% (double strength).\n15 جم بيدي 0.05 بالمئة."
       },
-      "trap_ar": "عكس الكميات أو نسيان إن الإجمالي 30 g.",
+      "trap_ar": "الخيار C عاكس الكميتين وبيدي 0.075%!",
       "source": "Pharmaceutical calculations – dilution · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) C1 times W1 = C2 times W2: 0.1% times W1 = 0.025% times 30 g. (2) Stock 0.1% cream = 7.5 g; compatible plain base = 30 minus 7.5 = 22.5 g!",
+      "rule_en": "Check dilution ratio quickly: 0.025% is 1/4 of 0.1%, so 1/4 of 30 g = 7.5 g cream with 22.5 g base.",
+      "rule_ar": "اختصار سريع: 0.025% يساوي ربع 0.1%، يعني 7.5 جم كريم مركز مع 22.5 جم base.",
+      "trap_en": "Option C flips the two weights (producing 0.075%).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-237",
@@ -21412,17 +21452,22 @@
         "E": "45 g"
       },
       "ans": "B",
-      "why_ar": "المطلوب: جرامات. مرة واحدة على 15% = 30 × 0.15 = 4.5 g. مرتين يوميًا = 9 g/يوم. × 10 أيام = 90 g.",
+      "why_ar": "(1) كمية الكريم للمرة الواحدة (15% من الجسم) = 30 في 0.15 = 4.5 جم. (2) مرتين يومياً = 4.5 في 2 = 9 جم يومياً. (3) لمدة 10 أيام = 9 في 10 = 90 جم إجمالي!",
       "wrong": {
-        "A": "600 g = الجسم كله مرتين يوميًا، ونسيت الـ 15%.",
-        "C": "9 g ده احتياج يوم واحد بس، وده مش الجواب الصحيح.",
-        "D": "300 g = 30 × 10؛ ده للجسم كله مرة يوميًا.",
-        "E": "45 g بيطلع لو حسبت مرة واحدة يوميًا بدل مرتين."
+        "A": "600 g covers 100% of the body twice daily, forgetting 15%.\n600 ده للجسم كله ونسي 15 بالمئة.",
+        "C": "9 g covers only 1 day instead of 10 days.\n9 جم ليوم واحد فقط.",
+        "D": "300 g covers 100% of the body once daily for 10 days.\n300 ده للجسم كله مرة يومياً.",
+        "E": "45 g calculates once daily instead of twice daily.\n45 جم حسب مرة واحدة يومياً بدل مرتين."
       },
-      "trap_ar": "نسيان عدد المرات اليومية أو نسبة المساحة.",
+      "trap_ar": "راجع عدد المرات والأيام: E (45 جم) نسي مرتين يومياً؛ وC (9 جم) نسي الـ 10 أيام!",
       "source": "Pharmaceutical calculations · MG Comprehensive / Marian calculations (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Cream per application (15% of body) = 30 g times 0.15 = 4.5 g. (2) Twice daily = 4.5 times 2 = 9 g/day. (3) For 10 days = 9 g/day times 10 days = 90 g total!",
+      "rule_en": "Topical supply = (whole-body g times %BSA) times doses/day times days.",
+      "rule_ar": "كمية الكريم المطلوبة = (كمية الجسم الكامل في نسبة المساحة) في عدد المرات يومياً في عدد الأيام.",
+      "trap_en": "Check frequency and BSA: Option E (45 g) forgot twice daily; Option C (9 g) forgot 10 days!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-082",
@@ -21436,17 +21481,22 @@
         "E": "Discard all"
       },
       "ans": "D",
-      "why_ar": "cold chain break.",
+      "why_ar": "(1) طبقاً لدليل التخزين الكندي (PHAC)، ثلاجة اللقاحات لازم تفضل بين 2 و8 درجات مئوية؛ وجودها عند 8 درجات بعد ساعات العمل معناه احتمال ارتفاعها فوق 8 درجات وانقطاع التبريد. (2) ممنوع تستخدم اللقاحات وممنوع ترميها فوراً: اعزلها في التبريد، اكتب عليها \"DO NOT USE\"، سجل درجات الحرارة والمدة، وارجع للصحة العامة أو الشركة المصنعة لقرار الثبات.",
       "wrong": {
-        "A": "الأول نعزل ونتواصل مع الصحة العامة.",
-        "B": "cold chain break؛ لازم \"Do not use\" واستشارة public health/الشركة.",
-        "C": "التجميد بيبوّظ اللقاح.",
-        "E": "ممكن يكون صالح."
+        "A": "Quarantine and public-health stability review come before wholesaler contact.\nالأول العزل ومراجعة الصحة العامة مش الإرجاع للموزع.",
+        "B": "Using vaccines after a suspected excursion risks administering ineffective doses.\nالاستخدام بعد شبهة انقطاع التبريد مخاطرة بفعالية اللقاح.",
+        "C": "Freezing permanently damages refrigerated vaccines.\nالتجميد بيبوظ اللقاحات نهائياً.",
+        "E": "Immediate disposal may waste viable vaccines before stability is evaluated.\nالرمي الفوري ممكن يضيع لقاحات لسه صالحة."
       },
-      "trap_ar": "discard.",
+      "trap_ar": "ممنوع تجمّد اللقاحات للتعويض (التجميد بيتلفها نهائياً) وممنوع ترميها قبل قرار الصحة العامة!",
       "source": "National Vaccine Storage and Handling Guidelines",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Per PHAC National Vaccine Storage and Handling Guidelines, pharmaceutical vaccine fridges must stay strictly between 2 and 8 degrees Celsius; finding a unit at 8 degrees C after hours signals possible cold-chain excursion above 8 degrees C if unmonitored. (2) Do NOT administer or discard prematurely: keep refrigerated properly, quarantine with a clear \"DO NOT USE\" label, record min/max temperatures and duration, and contact public health or the manufacturer for stability advice.",
+      "rule_en": "Suspected vaccine cold-chain excursion: quarantine refrigerated (2 to 8 C), label DO NOT USE, log temps/time, and consult public health/manufacturer.",
+      "rule_ar": "عند الاشتباه في انقطاع تبريد لقاحات: اعزلها مبردة مع ملصق DO NOT USE، سجل الحرارة والمدة، واستشر الصحة العامة أو الشركة.",
+      "trap_en": "Never freeze refrigerated vaccines to \"make up\" for warmth—freezing irreversibly ruins inactivated/adjuvanted vaccines—and never discard before public health confirms stability.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-087",
@@ -21460,17 +21510,22 @@
         "E": "Class II biological safety cabinet (vertical airflow), in a negative-pressure room"
       },
       "ans": "E",
-      "why_ar": "vertical, protects operator.",
+      "why_ar": "(1) تحضير أدوية الكيماوي المعقمة الخطرة بيتم جوه كابينة أمان بيولوجي (Class II BSC) بتدفق هواء رأسي، وموجودة جوه غرفة ضغط سلبي (negative-pressure room) حسب معايير NAPRA. (2) النظام ده بيحمي الصيدلي المحضّر والمنتج المعقم والبيئة المحيطة.",
       "wrong": {
-        "A": "بيدفع الهوا على الشخص.",
-        "B": "تعرض العامل والتلوث؛ لازم BSC class II/CACI.",
-        "C": "مش بيحمي المنتج.",
-        "D": "للكيماويات المتطايرة."
+        "A": "Horizontal laminar airflow blows hazardous aerosols directly toward the operator.\nالهود الأفقي بيدفع الهوا الخطر في وش الصيدلي.",
+        "B": "An open bench offers zero sterility or hazardous-drug containment.\nالتحضير على بنش مفتوح خطر جداً وتلوث.",
+        "C": "Class I cabinets protect personnel/environment but do NOT protect the sterile product.\nكابينة Class I مش بتحمي تعقيم المنتج.",
+        "D": "Chemical fume hoods are for volatile chemicals, not sterile chemotherapy preparations.\nالـ fume hood للكيماويات المتطايرة مش الأدوية المعقمة."
       },
-      "trap_ar": "horizontal.",
+      "trap_ar": "ممنوع تماماً تحضير الكيماوي في horizontal hood لأنه بيدفع الرذاذ السام مباشرة في وش المحضّر!",
       "source": "NAPRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Hazardous sterile chemotherapy compounding requires a Class II Biological Safety Cabinet (BSC) with vertical airflow, housed inside a negative-pressure cleanroom buffer zone (NAPRA hazardous sterile compounding standards). (2) This protects the operator, the sterile product, AND the surrounding environment.",
+      "rule_en": "Hazardous sterile compounding (chemo): Class II BSC (vertical airflow) inside a negative-pressure room.",
+      "rule_ar": "تحضير الكيماوي المعقم الخطر: كابينة Class II BSC (هواء رأسي) داخل غرفة ضغط سلبي.",
+      "trap_en": "Never prepare chemotherapy in a horizontal laminar airflow hood—it blows cytotoxic aerosols straight into the operator face!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-145",
@@ -21542,17 +21597,22 @@
         "E": "Work at front edge"
       },
       "ans": "D",
-      "why_ar": "الهود محتاج وقت يعمل laminar flow نظيف؛ والشغل جوه critical zone.",
+      "why_ar": "(1) طبقاً لمعايير NAPRA، الهود لازم يفضل شغال أو يشتغل قبل البدء بـ 30 دقيقة على الأقل عشان تدفق الهواء النقي (HEPA) يستقر. (2) ولازم كل شغلك يكون على بعد 6 بوصة (15 سم) على الأقل داخل الهود بعيد عن الحافة الأمامية.",
       "wrong": {
-        "A": "لازم يفضل شغال.",
-        "B": "لازم يشتغل ≥30 دقيقة.",
-        "C": "بيكسر التعقيم.",
-        "E": "لازم 6 بوصة جوه."
+        "A": "Turning the hood off between preparations destroys clean airflow stability.\nلازم الهود يفضل شغال ومينفعش يتقفل بين التحضيرات.",
+        "B": "Using immediately after startup risks unpurged contaminated air.\nلازم يشتغل 30 دقيقة على الأقل قبل الاستخدام.",
+        "C": "Blocking airflow creates turbulence and breaks sterile protection.\nسد مسار الهوا بيكسر التعقيم.",
+        "E": "The front edge mixes with non-sterile room air; work at least 6 inches inside.\nالحافة الأمامية ملوثة بهوا الغرفة."
       },
-      "trap_ar": "none.",
+      "trap_ar": "انتبه لفخ الوحدات: 6 بوصة (inches) يساوي 15 سم — متختارش 6 سم أبداً!",
       "source": "NAPRA sterile",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under NAPRA sterile compounding standards, a laminar airflow hood must run continuously (or run at least 30 minutes before use if restarted) to stabilize clean HEPA-filtered airflow. (2) Always perform aseptic manipulations at least 6 inches (15 cm) inside the hood within the critical first-air zone—never at the front edge.",
+      "rule_en": "Laminar hood basics: run at least 30 min prior to use and work at least 6 inches (15 cm) inside without blocking first air.",
+      "rule_ar": "أساسيات الهود: شغّله 30 دقيقة على الأقل قبل الشغل واشتغل على بعد 6 بوصة (15 سم) جوه الهود.",
+      "trap_en": "Watch unit swaps on exams: 6 INCHES equals 15 CM—never pick \"6 cm\"!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-152",
@@ -21566,17 +21626,22 @@
         "E": "Only filgrastim"
       },
       "ans": "B",
-      "why_ar": "dexamethasone وfilgrastim مش hazardous؛ غسيل الإيد كفاية.",
+      "why_ar": "(1) حسب قائمة NIOSH للأدوية الخطرة، لا dexamethasone ولا filgrastim مصنفين كأدوية خطرة أو سامة للخلايا. (2) عشان كده غسيل الإيد العادي وإجراءات النظافة القياسية كافية، ومش محتاجين جوانتي كيماوي ولا كابينة BSC.",
       "wrong": {
-        "A": "مش خطر.",
-        "C": "الاتنين مش خطرين.",
-        "D": "الاتنين مش hazardous drugs.",
-        "E": "مش خطر."
+        "A": "Dexamethasone is not on the NIOSH hazardous-drug list.\nالديكساميثازون مش دواء خطر.",
+        "C": "Chemo gloves are required for hazardous drugs, not dexamethasone or filgrastim.\nالاتنين مش محتاجين جوانتي كيماوي.",
+        "D": "Biosafety cabinets are reserved for hazardous/biohazard preparations.\nمش محتاجين BSC.",
+        "E": "Filgrastim is a non-hazardous biologic supportive agent.\nالفيلجراستيم مش دواء خطر."
       },
-      "trap_ar": "none.",
+      "trap_ar": "مش معنى إن الدواء بيستخدم مع مرضى الأورام يبقى كيماوي خطر؛ dex وfilgrastim مش hazardous!",
       "source": "NIOSH",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under NIOSH hazardous-drug lists, neither dexamethasone (a corticosteroid) nor filgrastim (a G-CSF biologic) is classified as a hazardous antineoplastic or reproductive-toxin drug. (2) Standard aseptic handling and routine hand hygiene are sufficient—chemo gloves and BSC containment are unnecessary (unlike cytotoxic drugs).",
+      "rule_en": "Supportive oncology drugs like dexamethasone and filgrastim are NOT NIOSH hazardous drugs; standard hand hygiene applies.",
+      "rule_ar": "أدوية الدعم زي dexamethasone وfilgrastim مش ضمن قائمة NIOSH للأدوية الخطرة؛ غسيل الإيد القياسي كافي.",
+      "trap_en": "Just because a drug is used in cancer patients (like filgrastim or dexamethasone) does not make it hazardous cytotoxic chemotherapy!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-017",
@@ -21590,17 +21655,22 @@
         "E": "Doxorubicin"
       },
       "ans": "C",
-      "why_ar": "hazardous → BSC.",
+      "why_ar": "(1) الهود الأفقي (horizontal laminar flow) مخصص فقط للمستحضرات المعقمة غير الخطرة (زي قطرات العين غير الخطرة) لأن الهوا بيطلع من الفلتر ناحية وش المحضّر. (2) أما أدوية الكيماوي الخطرة (methotrexate وcyclophosphamide وvincristine وdoxorubicin) فبتتحضر فقط في كابينة أمان بيولوجي رأسية (Class II BSC).",
       "wrong": {
-        "A": "سام للخلايا → BSC.",
-        "B": "سام للخلايا → BSC.",
-        "D": "دوا خطر (سام للخلايا) لازم في biological safety cabinet رأسي، مش أفقي (الأفقي بينفخ على المحضّر).",
-        "E": "سام للخلايا → BSC رأسي عشان يحمي المحضّر."
+        "A": "Methotrexate is hazardous/cytotoxic and requires a vertical BSC.\nميثوتريكسات خطر ولازم BSC رأسي.",
+        "B": "Cyclophosphamide is cytotoxic and requires a vertical BSC.\nسيكلوفوسفاميد سام للخلايا ولازم BSC رأسي.",
+        "D": "Vincristine is hazardous and must be prepared in a vertical BSC (in a minibag!).\nفينكريستين خطر ولازم BSC رأسي.",
+        "E": "Doxorubicin is cytotoxic and requires a vertical BSC.\nدوكسوروبيسين سام للخلايا ولازم BSC رأسي."
       },
-      "trap_ar": "none.",
+      "trap_ar": "كل أدوية الكيماوي المذكورة خطر تتحضر في أفقي — فقط قطرة العين غير الخطرة!",
       "source": "NAPRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Horizontal laminar airflow hoods are used exclusively for NON-hazardous sterile preparations (such as non-hazardous sterile eye drops), because air blows from the HEPA filter directly toward the operator. (2) Hazardous cytotoxic drugs (methotrexate, cyclophosphamide, vincristine, doxorubicin) must ALWAYS be prepared in a vertical Class II BSC.",
+      "rule_en": "Horizontal laminar flow hood equals NON-hazardous sterile ONLY; hazardous/chemo drugs ALWAYS require a vertical BSC.",
+      "rule_ar": "الهود الأفقي = معقم غير خطر فقط؛ أدوية الكيماوي الخطرة = كابينة BSC رأسية دايماً.",
+      "trap_en": "Every chemotherapy drug listed must go inside a vertical negative-pressure BSC to protect the pharmacist.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-026",
@@ -21614,17 +21684,22 @@
         "E": "Place items directly in front of the HEPA filter blocking airflow"
       },
       "ans": "A",
-      "why_ar": "التنظيف من جوه لبرة (back to front) ومن فوق لتحت.",
+      "why_ar": "(1) الممارسة الصحيحة للهود الأفقي: شغّله 30 دقيقة على الأقل قبل الشغل واشتغل على بعد 15 سم (6 بوصة) على الأقل جوه الهود. (2) التنظيف يكون من الخلف (جهة الفلتر النظيف) للأمام (الحافة الخارجية)، وممنوع تسد الهوا قدام الفلتر أو تشغّل لمبة الـ UV أثناء العمل.",
       "wrong": {
-        "B": "UV ضار للجلد والعين ومش بيتشغّل أثناء الشغل؛ الصح تشغيل الهود قبلها بـ30 دقيقة والشغل ≥15 cm جوه.",
-        "C": "العكس: ننظف من ورا (ناحية الفلتر) لقدام.",
-        "D": "الحافة فيها هوا الغرفة الملوث؛ نشتغل ≥15 cm جوه.",
-        "E": "وضع حاجة قدام الفلتر بيعمل \"ظل\" ويقطع الهوا النضيف عن اللي وراها."
+        "B": "UV light harms skin and eyes and must never run while staff are working.\nأشعة UV ضارة للعين والجلد وممنوع تشغيلها أثناء الشغل.",
+        "C": "Always clean from back (HEPA filter side) to front, not front to back.\nالصح التنظيف من ورا لقدام مش من قدام لورا.",
+        "D": "The very front edge contains turbulent room air contamination.\nالحافة الأمامية ملوثة بهوا الغرفة.",
+        "E": "Placing objects in front of the HEPA filter creates dirty air shadows downstream.\nحط حاجة قدام الفلتر بيقطع الهوا النظيف ويعمل ظل ملوث."
       },
-      "trap_ar": "6 cm (هي 6 inches).",
+      "trap_ar": "احفظ: 6 بوصة = 15 سم (مش 6 سم!)، والتنظيف من ورا لقدام (من الأنظف للأقل نظافة).",
       "source": "NAPRA sterile compounding · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Best practice for a horizontal laminar airflow hood: run it at least 30 minutes before starting (or per manufacturer) and work at least 15 cm (6 inches) inside the hood. (2) Clean from back (cleanest HEPA side) to front (dirtiest outer edge), never block the HEPA filter, and never turn on UV light while working.",
+      "rule_en": "Horizontal hood rules: run >=30 min, work >=15 cm (6 in) inside, clean back-to-front (cleanest to dirtiest), keep UV OFF during work.",
+      "rule_ar": "قواعد الهود الأفقي: تشغيل 30 دقيقة على الأقل، الشغل 15 سم (6 بوصة) جوه، التنظيف من ورا لقدام، وقفل UV أثناء العمل.",
+      "trap_en": "Remember: 6 inches = 15 cm (NOT 6 cm!), and clean BACK-to-FRONT (cleanest toward dirtiest).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-035",
@@ -21665,17 +21740,22 @@
         "E": "Suspension"
       },
       "ans": "A",
-      "why_ar": "المحلول مفيهوش خطوة ذوبان (dissolution)، فالدوا جاهز للامتصاص وفروق التصنيع أقل. الأشكال المعقدة (SR، EC، patch) أصعب في إثبات التكافؤ.",
+      "why_ar": "(1) المحلول الفموي (oral solution) بيكون الدواء فيه دايب تماماً وجاهز للامتصاص بدون خطوة تفكك أو ذوبان، عشان كده أسهل شكل لإثبات التكافؤ الحيوي (bioequivalence). (2) أما الأشكال المعقدة (الممتد SR والمغلّف EC واللصقة patch والمعلق suspension) فبتتأثر بحجم الجزيئات والطلاء وآلية الإطلاق، فإثبات تكافؤها أصعب بكتير.",
       "wrong": {
-        "B": "غلط: الـ patch معقد جداً في الإطلاق عبر الجلد.",
-        "C": "غلط: الـ enteric coating بيضيف متغير تاني للإطلاق.",
-        "D": "غلط: الـ SR فيه تقنية إطلاق معقدة وأصعب في التكافؤ.",
-        "E": "غلط: المعلّق محتاج ذوبان الجزيئات وحجمها بيفرق."
+        "B": "Transdermal patches involve complex skin-permeation matrices that are difficult to match.\nاللصقة الجلدية معقدة جداً في الإطلاق.",
+        "C": "Enteric coatings introduce variable pH-dependent release.\nالتغليف المعوي بيضيف متغيرات في الإطلاق.",
+        "D": "Sustained-release tablets use intricate release technologies that challenge bioequivalence.\nالأقراص الممتدة أصعب في إثبات التكافؤ.",
+        "E": "Suspensions require particle dissolution; particle size alters absorption rate.\nالمعلق محتاج ذوبان الجزيئات فمش أسهل من المحلول."
       },
-      "trap_ar": "اختيار شكل \"بسيط\" زي المعلّق.",
+      "trap_ar": "متخلطش بين المعلق (suspension) والمحلول (solution)؛ المعلق فيه جزيئات صلبة لازم تدوب الأول!",
       "source": "Health Canada bioequivalence guidance · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) An oral solution is already completely dissolved and ready for absorption—there is NO disintegration or dissolution step, minimizing formulation-driven bioavailability differences. (2) Complex modified-release forms (SR, EC, transdermal patches) and suspensions depend heavily on particle size, coatings, and release matrices, making bioequivalence much harder to prove.",
+      "rule_en": "Bioequivalence ease: Oral solution (already dissolved, easiest) compared with suspension, EC, SR, and transdermal patches (hardest).",
+      "rule_ar": "سهولة التكافؤ الحيوي: المحلول الفموي أسهل واحد (دايب جاهز)، وأصعبهم الأشكال المعقدة زي EC وSR وpatch.",
+      "trap_en": "Do not mistake a suspension for a solution—suspended solid particles still require dissolution, so particle size impacts absorption!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-074",
@@ -21689,17 +21769,22 @@
         "E": "0.22 micrometre membrane filter"
       },
       "ans": "E",
-      "why_ar": "الترشيح المعقم = غشاء 0.22 µm (بيحجز البكتيريا). الـ HEPA فلتر للهوا في الـ hood مش للمحلول. الوحدة micrometre مش mm.",
+      "why_ar": "(1) التعقيم بالترشيح للمحاليل الحساسة للحرارة بيتم باستخدام فلتر غشائي 0.22 ميكرومتر (0.22 µm) لأنه بيحجز البكتيريا. (2) احفظ المقاسات الذهبية: 0.22 µm = تعقيم؛ 0.45 µm = تصفية جزيئات (غير معقم)؛ 1.2 µm = محاليل دهنية/TPN؛ 5 µm = إبرة فلتر لشظايا الزجاج من الأمبول.",
       "wrong": {
-        "A": "غلط: الرقم والوحدة غلط؛ التعقيم بيتكلم بالـ micrometre و0.22 مش 0.33.",
-        "B": "غلط: 0.45 µm بيشيل جزيئات وبعض البكتيريا بس مش بيعتبر معقم.",
-        "C": "غلط: فلتر 1.2 µm بيستخدم لمستحلبات/TPN فيها دهون عشان يحجز جزيئات، مش للتعقيم.",
-        "D": "غلط: filter needle 5 µm بيحجز شظايا الزجاج من الأمبول بس، مش بيعقم."
+        "A": "Both unit (millimetre) and value (0.33) are wrong; sterilizing filters are 0.22 micrometre.\nالوحدة والرقم غلط.",
+        "B": "0.45 micrometre clarifies particulates but is NOT sterilizing grade.\nفلتر 0.45 غير معقم.",
+        "C": "1.2 micrometre filters are used for lipid-containing TPN emulsions, not cold sterilization.\nفلتر 1.2 لمستحلبات الدهون وTPN.",
+        "D": "5 micrometre filter needles trap glass ampoule shards only, not bacteria.\nإبرة الفلتر 5 لشظايا الزجاج فقط."
       },
-      "trap_ar": "الخلط بين HEPA (هوا) وفلتر المحلول، أو اختيار 0.45.",
+      "trap_ar": "انتبه لفخ الوحدة (mm بدل micrometre) وفخ 0.45 µm (ده مش فلتر تعقيم)!",
       "source": "NAPRA Model Standards for Sterile Compounding (non-hazardous) · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Cold sterilizing filtration of heat-labile parenteral solutions requires a 0.22 micrometre (0.22 micron) sterilizing-grade membrane filter, which retains bacteria. (2) Distinguish key filter sizes: 0.22 micrometre = sterilizing filtration; 0.45 micrometre = clarifying/particulate (NOT sterile); 1.2 micrometre = lipid/TPN emulsions; 5 micrometre = filter needle for glass ampoule shards.",
+      "rule_en": "Membrane filter sizes: 0.22 micrometre (sterilizing); 1.2 micrometre (lipids/TPN); 5 micrometre (glass ampoule filter needle).",
+      "rule_ar": "مقاسات الفلاتر المهمة: 0.22 ميكرومتر (تعقيم)؛ 1.2 ميكرومتر (مستحلبات الدهون وTPN)؛ 5 ميكرومتر (إبرة فلتر زجاج الأمبول).",
+      "trap_en": "Watch both unit traps (\"millimetre\" instead of \"micrometre\"!) and picking 0.45 micrometre (does NOT achieve true sterilization).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-075",
@@ -21713,17 +21798,22 @@
         "E": "Syrup (solution)"
       },
       "ans": "B",
-      "why_ar": "مش بيدوب في المية = مايبقاش محلول. الحل: suspension (الجزيئات معلقة ونرج قبل الاستعمال). الـ elixir فيه كحول ومش مناسب للأطفال، وكمان الدوا بيدوب جزئياً بس.",
+      "why_ar": "(1) دواء مش بيدوب في المية وبيدوب جزئياً فقط في الكحول، مستحيل يتعمل محلول مائي أو شراب أو نقط محلول أو elixir صافي. (2) أنسب شكل فموي للأطفال هو المعلق (suspension) مع نصيحة \"يرج جيداً قبل كل استخدام\". كما أن الـ elixir فيه كحول ومش مفضل للأطفال.",
       "wrong": {
-        "A": "غلط: الدوا مش بيدوب في المية أصلاً، فمستحيل نعمل محلول مائي.",
-        "C": "غلط: الـ elixir فيه كحول (مش مفضل للأطفال)، والدوا بيدوب جزئياً بس في الكحول فمش هيبقى محلول كامل.",
-        "D": "غلط: النقط دي محلول مركز، والدوا مش بيدوب فمينفعش.",
-        "E": "غلط: الشراب محلول سكري مائي، والدوا مش بيدوب في المية."
+        "A": "Because the drug is insoluble in water, an aqueous solution cannot form.\nالدواء مش بيدوب في المية.",
+        "C": "Elixirs contain alcohol (avoided in children) and partial solubility fails to dissolve the full dose.\nالـ elixir فيه كحول والدواء بيدوب جزئياً بس.",
+        "D": "Oral drop solutions require complete dissolution.\nالنقط المحلول محتاجة ذوبان كامل.",
+        "E": "Syrups are aqueous sugar solutions unsuitable for water-insoluble powders.\nالشراب محلول مائي ومش هيدوّب الدواء."
       },
-      "trap_ar": "اختيار elixir علشان الدوا بيدوب شوية في الكحول.",
+      "trap_ar": "فخ الـ elixir بسبب جملة \"بيدوب جزئياً في الكحول\"؛ الذوبان الجزئي مش كافي والكحول مش مناسب للأطفال!",
       "source": "Pharmaceutics: dosage-form selection · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A drug powder that is insoluble in water and only partly soluble in alcohol cannot form a true aqueous solution, syrup, drops solution, or clear elixir. (2) The best oral dosage form for a child is a SUSPENSION (solid drug dispersed evenly in a liquid vehicle; counsel \"shake well before each use\"). Also, elixirs contain alcohol, which is avoided in pediatrics.",
+      "rule_en": "Insoluble drug for pediatric oral use requires a suspension (shake well); avoid alcohol-containing elixirs in children.",
+      "rule_ar": "دواء غير ذائب لاستخدام الأطفال الفموي يتعمل معلق (suspension) مع الرج جيداً؛ وتجنب الـ elixir الكحولي في الأطفال.",
+      "trap_en": "Option C (elixir) tempts candidates because of \"partly soluble in alcohol\"—partly soluble does NOT yield a complete solution, and alcohol is undesirable in kids!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-076",
@@ -21737,17 +21827,22 @@
         "E": "The disinfectant (sterile 70% isopropyl alcohol)"
       },
       "ans": "D",
-      "why_ar": "أكبر مصدر تلوث في الـ hood هو الإنسان: اللمس، الكلام، إيدك بين الفلتر والـ critical site. عشان كده الـ aseptic technique والتدريب هما الأساس.",
+      "why_ar": "(1) أكبر وأشهر مصدر للتلوث داخل الهود هو العنصر البشري (المحضّر نفسه): اللمس الغلط، الكلام، أو وضع الإيد بين الفلتر والمنطقة الحرجة (critical site). (2) عشان كده التدريب على aseptic technique واللبس المعقم والتقييم الدوري هما أساس معايير NAPRA.",
       "wrong": {
-        "A": "غلط: هوا الـ HEPA هو المصدر النظيف (first air)؛ التلوث بيحصل لما حد يسد طريقه.",
-        "B": "غلط: المنتج المعقم نفسه نظيف أصلاً؛ التلوث بيجيله من اللي بيشتغل.",
-        "C": "غلط: الجوانتي المعقم بيقلل التلوث؛ المشكلة بتيجي لما الشخص يلمس بيه أسطح غير معقمة.",
-        "E": "غلط: الكحول 70% المعقم هو وسيلة تطهير مش مصدر تلوث رئيسي."
+        "A": "HEPA-filtered air is clean first air protecting the critical site.\nهوا HEPA هو الهوا النضيف نفسه.",
+        "B": "Commercial sterile products start sterile before operator handling.\nالمنتج المعقم نفسه نضيف أصلاً.",
+        "C": "Sterile gloves prevent contamination unless touched to non-sterile surfaces by the operator.\nالجوانتي المعقم بيحمي طول ما المحضّر ملوثوش.",
+        "E": "Sterile 70% isopropyl alcohol is a disinfectant, not the primary contamination source.\nالكحول 70% المعقم مطهر مش مصدر تلوث."
       },
-      "trap_ar": "افتكار إن الجوانتي أو المطهر هما المشكلة، والمشكلة الحقيقية تصرفات الشخص.",
+      "trap_ar": "هوا HEPA والجوانتي المعقم والكحول 70% أدوات حماية؛ الخطأ البشري هو مصدر التلوث الحقيقي!",
       "source": "NAPRA Model Standards for Pharmacy Compounding of Non-hazardous Sterile Preparations · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The single MOST common source of contamination inside a laminar airflow hood is the OPERATOR—through touch contamination, talking, coughing, or placing hands between the HEPA filter and the critical site. (2) That is why strict aseptic technique, proper garbing, and ongoing competency testing are cornerstones of NAPRA sterile compounding standards.",
+      "rule_en": "Most common sterile-compounding contamination source: the operator (touch and poor aseptic technique).",
+      "rule_ar": "أشهر مصدر للتلوث في التحضير المعقم: الشخص المحضّر (اللمس وسوء التعقيم).",
+      "trap_en": "HEPA air, sterile gloves, and sterile 70% isopropyl alcohol protect sterility—human errors introduce microbes!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-083",
@@ -21761,17 +21856,22 @@
         "E": "Non-sterile items may be placed freely in the hood"
       },
       "ans": "A",
-      "why_ar": "الهوا النظيف (first air) طالع من الفلتر ناحيتك؛ ما تحطش إيدك أو حاجة بينه وبين الـ critical site. شغل 15 سم (6 inches) جوه. الكيماوي في vertical BSC مش horizontal.",
+      "why_ar": "(1) في الهود الأفقي، الهواء النقي (first air) بيتجه مباشرة من فلتر HEPA ناحيتك. (2) عشان كده القاعدة الذهبية: إوعى تحط إيدك أو أي أداة بين الفلتر والـ critical site عشان متعملش منطقة ملوثة وراها.",
       "wrong": {
-        "B": "غلط: الشغل لازم يكون 15 سم على الأقل جوه الـ hood مش على الحافة.",
-        "C": "غلط: الـ horizontal بيطلع الهوا ناحيتك فممنوع للمواد الخطرة؛ بنستخدم BSC.",
-        "D": "غلط: رش الكحول على الفلتر بيبوظه؛ الفلتر ما يتلمسش.",
-        "E": "غلط: الحاجات غير المعقمة بتلوث الهوا والمنطقة."
+        "B": "Working at the front edge exposes preparations to contaminated room air.\nالشغل على الحافة ملوث بهوا الغرفة.",
+        "C": "Horizontal hoods blow aerosols toward the operator and are banned for hazardous drugs.\nالهود الأفقي ممنوع تماماً للكيماوي والأدوية الخطرة.",
+        "D": "Spraying alcohol onto a HEPA filter damages it; never wet or touch the filter.\nرش الكحول على الفلتر بيبوظه.",
+        "E": "Non-sterile items inside the hood introduce particles and microbes.\nالأدوات غير المعقمة بتلوث المنطقة."
       },
-      "trap_ar": "استخدام horizontal hood للكيماوي.",
+      "trap_ar": "ممنوع ترش كحول على فلتر HEPA نفسه (بيتلفه!)، وممنوع الكيماوي جوه الهود الأفقي.",
       "source": "NAPRA Model Standards for non-hazardous sterile compounding · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In a horizontal laminar airflow hood, clean HEPA-filtered \"first air\" flows directly horizontally toward the operator. (2) Never place hands, bottles, or items between the HEPA filter and the critical injection/opening site (prevent turbulent air shadows). Also work >=15 cm inside and reserve vertical BSCs for chemotherapy.",
+      "rule_en": "Horizontal laminar hood: keep an unobstructed path of HEPA \"first air\" directly reaching every critical site.",
+      "rule_ar": "الهود الأفقي: حافظ على مسار الهواء النقي (first air) مفتوح ومباشر لكل منطقة حرجة (critical site).",
+      "trap_en": "Never spray alcohol directly onto a HEPA filter (damages delicate filter media!), and never compound chemo horizontally.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-086",
@@ -21785,17 +21885,22 @@
         "E": "Drug Facts and Comparisons"
       },
       "ans": "B",
-      "why_ar": "التوافق الوريدي: Trissel (جوه Micromedex)، King Guide to Parenteral Admixtures، وLexicomp IV compatibility. والـ monograph بتاع الشركة للثبات.",
+      "why_ar": "(1) أفضل مرجع لفحص توافق وثبات الأدوية الوريدية (IV compatibility/stability) هو Trissel (المدمج في Micromedex وLexicomp) ودليل King Guide to Parenteral Admixtures. (2) افتكر دور باقي المراجع الكندية: Patient Self-Care للـ OTC، وTherapeutic Choices لاختيار علاج الأمراض.",
       "wrong": {
-        "A": "غلط: Patient Self-Care لأدوية الـ OTC والعناية الذاتية.",
-        "C": "غلط: Therapeutic Choices لاختيار العلاج للأمراض مش لتوافق المحاليل.",
-        "D": "غلط: PDR مرجع أمريكي لمعلومات الوصف، مش مخصص للتوافق الوريدي.",
-        "E": "غلط: Facts and Comparisons مقارنة أدوية عامة، مش أفضل مصدر للتوافق."
+        "A": "Patient Self-Care covers minor ailments and OTC counselling, not IV admixtures.\nمرجع Patient Self-Care للـ OTC والعناية الذاتية.",
+        "C": "Therapeutic Choices guides disease pharmacotherapy selection, not IV Y-site compatibility.\nمرجع Therapeutic Choices لاختيار العلاج مش توافق المحاليل.",
+        "D": "PDR is a general US prescribing compilation, not the dedicated IV compatibility standard.\nالـ PDR مرجع أمريكي عام مش متخصص في توافق الوريد.",
+        "E": "Drug Facts and Comparisons offers broad drug comparisons rather than specialized IV compatibility data.\nمش أفضل مصدر للتوافق الوريدي."
       },
-      "trap_ar": "اختيار PDR لأنه مرجع مشهور.",
+      "trap_ar": "ابعد عن PDR لأنه مرجع أمريكي عام مش متخصص في التوافق الوريدي.",
       "source": "Canadian drug-information references (CPhA) · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For IV drug compatibility, Y-site compatibility, and admixture stability, the gold-standard references are Trissel (integrated in Micromedex / Lexicomp) and the King Guide to Parenteral Admixtures (plus product monographs). (2) Know the classic Canadian reference roles: Patient Self-Care (OTC), Therapeutic Choices (disease therapy), and CPS (general Canadian drug monographs).",
+      "rule_en": "IV compatibility/stability gold-standard references: Trissel (Micromedex / Lexicomp IV) and King Guide.",
+      "rule_ar": "أفضل مرجعين لتوافق المحاليل الوريدية: Trissel (في Micromedex) وKing Guide.",
+      "trap_en": "Avoid picking PDR (US prescribing labels) simply because it sounds familiar.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-179",
@@ -21809,17 +21914,22 @@
         "E": "Intra-arterial"
       },
       "ans": "A",
-      "why_ar": "الـ suspension فيه جزيئات صلبة → ممنوع IV أو intra-arterial (emboli). بيتدي IM أو SC. المحاليل الشفافة بتتدي IV/IM/SC.",
+      "why_ar": "(1) المعلّقات القابلة للحقن (injectable suspensions) فيها جزيئات صلبة غير ذائبة لو دخلت الدم ممكن تسد الشعيرات الدموية وتعمل جلطة أو انسداد قاتل (embolism). (2) عشان كده المعلق بيتعطى في العضل (IM) أو تحت الجلد (SC) فقط — وممنوع تماماً وريد (IV) أو شريان أو سائل شوكي!",
       "wrong": {
-        "B": "الحقن في السائل الشوكي للـ suspensions خطر جدًا.",
-        "C": "الجزيئات الصلبة في الوريد ممكن تعمل انسداد (emboli).",
-        "D": "IV ممنوع للـ suspensions، وده مش الجواب الصحيح.",
-        "E": "الحقن في الشريان ممنوع للـ suspensions."
+        "B": "Intrathecal injection of unapproved suspensions risks severe neurological injury.\nالحقن الشوكي للمعلقات خطر جداً.",
+        "C": "IV administration of solid particles causes dangerous pulmonary/vascular embolism.\nالحقن الوريدي للمعلق ممكن يعمل انسداد وجلطات قاتلة.",
+        "D": "IV route is strictly prohibited for injectable suspensions.\nالوريد ممنوع تماماً للمعلقات.",
+        "E": "Intra-arterial injection causes severe distal ischemia and gangrene.\nالحقن الشرياني ممنوع تماماً."
       },
-      "trap_ar": "افتكار إن أي حقنة ممكن تتدي وريد.",
+      "trap_ar": "قبل أي حقن وريدي اتأكد إنه محلول صافي خالي من الجزيئات الصلبة!",
       "source": "Pharmaceutics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Injectable suspensions contain suspended SOLID drug particles that can occlude small blood vessels and cause life-threatening embolism or ischemia if injected into the bloodstream. (2) Therefore, suspensions may be given INTRAMUSCULAR (IM) or SUBCUTANEOUS (SC) ONLY—NEVER IV, intra-arterial, or intrathecal! Only clear true solutions are appropriate for IV administration.",
+      "rule_en": "Injectable suspensions: IM or SC ONLY—NEVER IV, intra-arterial, or intrathecal (risk of particulate embolism).",
+      "rule_ar": "الحقن المعلقة (suspensions): عضل (IM) أو تحت الجلد (SC) فقط — ممنوع تماماً وريد أو شريان أو intrathecal.",
+      "trap_en": "Before hanging or pushing ANY IV dose, visually verify it is a clear particle-free solution (note lipid emulsions are specialized exceptions, NOT solid suspensions).",
+      "gold": true
     },
     {
       "id": "QB-NC-12-O01",
@@ -26957,5 +27067,5 @@
       "auditNote": ""
     }
   ],
-  "goldEnrichedCount": 745
+  "goldEnrichedCount": 767
 }
