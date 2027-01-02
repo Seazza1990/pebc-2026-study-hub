@@ -1467,17 +1467,21 @@
         "E": "Refer to a physician urgently (possible GI bleed)"
       },
       "ans": "E",
-      "why_ar": "melena + ASA مع كحول = نزيف → referral.",
+      "why_ar": "البراز الأسود القطراني (melena) لعدة أسابيع في مريض بياخد أسبرين وكحول علامة خطر كبيرة لنزيف في الجهاز الهضمي العلوي. لازم تحويل عاجل للطبيب أو الطوارئ فوراً بدل إعطاء bismuth أو PPI أو حديد بدون طبيب.",
       "wrong": {
-        "A": "براز أسود مع NSAID/كحول = نزيف محتمل؛ لازم referral.",
-        "B": "البزموت بيسوّد البراز فيخبّي العرض، والمشكلة نزيف محتمل.",
-        "C": "بيأخر تشخيص نزيف خطير؛ لازم تحويل عاجل.",
-        "D": "الحديد مش حل لنزيف لسه مستمر وبيسوّد البراز."
+        "A": "Weeks of black stools with ASA and alcohol must never be reassured without ruling out upper GI bleed.\nالبراز الأسود مع أسبرين وكحول خطر جداً وممنوع التطمين.",
+        "B": "Bismuth contains salicylate (worsens bleeding risk) and further masks melena by turning stools black.\nدواء bismuth فيه ساليسيلات ويزود النزيف ويغطي على السبب.",
+        "C": "An OTC PPI alone delays urgent evaluation and endoscopy for suspected GI bleeding.\nصرف PPI لوحده بيأخر تشخيص النزيف.",
+        "D": "Oral iron treats anemia only after bleeding is diagnosed and controlled, and blackens stools.\nالحديد مش علاج لنزيف نشط."
       },
-      "trap_ar": "bismuth بيسود البراز.",
+      "trap_ar": "فخ الامتحان: تطمين المريض أو إعطاؤه bismuth (اللي فيه ساليسيلات وبيزود النزيف وكمان بيسوّد البراز!).",
       "source": "Patient Self-Care alarm features",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Black tarry stools (melena) for weeks in a patient taking ASA and alcohol is a serious alarm sign for upper gastrointestinal bleeding. Refer URGENTLY to a physician/emergency department rather than offering bismuth, PPI, or iron OTC.",
+      "rule_en": "(1) Black stools warning: ask about bismuth subsalicylate or oral iron (harmless causes of black stool) — without those (especially with ASA/NSAID/alcohol/dizziness/anemia), treat as upper GI bleed alarm and refer urgently!",
+      "rule_ar": "(1) قاعدة البراز الأسود: اسأل عن bismuth أو الحديد (أسباب غير ضارة) — لكن مع غيابهم وخصوصاً مع أسبرين أو NSAID أو كحول أو دوخة، اعتبرها نزيف هضمي علوي وحوّل عاجل!",
+      "trap_en": "Exam trap: assuming black stools are harmless (A) or recommending bismuth (B, which itself blackens stools and worsens bleed via salicylate!)."
     },
     {
       "id": "RQ-GI-005",
@@ -1491,17 +1495,21 @@
         "E": "PEG 3350"
       },
       "ans": "E",
-      "why_ar": "PEG آمن. Mg/Na loads خطر في الكلى/HF.",
+      "why_ar": "دواء PEG 3350 ملين أسموزي خامل ومش بيمتص تقريباً في الدم — وده بيخليه أأمن خط أول لمريضة مسنة عندها هبوط قلب وضغط مرتفع. تجنب حقن فوسفات الصوديوم وأملاح المغنيسيوم (خطر تراكم صوديوم أو مغنيسيوم) وdocusate (فاعليته ضعيفة).",
       "wrong": {
-        "A": "ضعيف ومش فعال لوحده.",
-        "B": "خطر استنشاق في كبار السن.",
-        "C": "حمل صوديوم وفوسفات خطر في HF والكلى.",
-        "D": "الماغنسيوم ممكن يتراكم في كبار السن/الكلى."
+        "A": "Docusate performs poorly and offers little real benefit for chronic constipation compared with PEG 3350.\nدواء docusate فاعليته ضعيفة جداً مقارنة بـ PEG 3350.",
+        "B": "Oral mineral oil carries severe aspiration lipoid pneumonia risk in older adults.\nزيت البرافين خطر الشفط الرئوي في كبار السن.",
+        "C": "Sodium phosphate enemas risk severe hyperphosphatemia, hypocalcemia, and sodium/volume overload in HF/elderly.\nحقن فوسفات الصوديوم خطيرة جداً في هبوط القلب والمسنين.",
+        "D": "Magnesium citrate risks electrolyte imbalance/hypermagnesemia in older adults with possible reduced renal function.\nأملاح المغنيسيوم غير مفضلة في هبوط القلب وضعف الكلى."
       },
-      "trap_ar": "docusate.",
+      "trap_ar": "فخ الامتحان: اختيار docusate (فاعليته ضعيفة جداً) أو زيت البرافين (خطر شفط رئوي).",
       "source": "Constipation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "PEG 3350 is an inert osmotic laxative with minimal systemic electrolyte absorption—making it the safest first-line choice in an older adult with heart failure and hypertension. Avoid sodium phosphate enemas and magnesium salts (fluid/sodium/Mg overload risk in HF/CKD) and docusate (weak efficacy).",
+      "rule_en": "(1) Best first-line osmotic laxative in elderly, HF, CKD, pediatrics: PEG 3350 (dissolve in water/juice/tea). (2) Avoid sodium phosphate enemas/magnesium salts in HF or CKD; avoid mineral oil in older adults (aspiration lipid pneumonia!).",
+      "rule_ar": "(1) أفضل ملين أسموزي في المسنين وهبوط القلب والكلى والأطفال: PEG 3350. (2) تجنب فوسفات الصوديوم والمغنيسيوم في القلب والكلى، وزيت البرافين في المسنين (خطر التهاب رئوي دهني).",
+      "trap_en": "Exam trap: picking docusate (A, proven essentially equal to placebo in chronic constipation) or mineral oil (B, aspiration risk)."
     },
     {
       "id": "RQ-GI-007",
@@ -1515,17 +1523,21 @@
         "E": "It contains salicylate"
       },
       "ans": "C",
-      "why_ar": "bismuth بيستخدم في dyspepsia/diarrhea؛ صح: black stool، salicylate.",
+      "why_ar": "دواء bismuth subsalicylate بيُستخدم أصلاً في عسر الهضم (dyspepsia) والغثيان والإسهال — عشان كده القول إنه 'يُتجنب في عسر الهضم' جملة غلط! باقي العبارات كلها صحيحة.",
       "wrong": {
-        "A": "عبارة صحيحة، فمش هي الإجابة (السؤال عايز الغلط).",
-        "B": "عبارة صحيحة، فمش هي الإجابة (السؤال عايز الغلط).",
-        "D": "عبارة صحيحة (خطر Reye من السالسيلات)، فمش هي الغلط.",
-        "E": "عبارة صحيحة، فمش هي الإجابة (السؤال عايز الغلط)."
+        "A": "True statement: bismuth subsalicylate exerts antimicrobial and antisecretory effects.\nعبارة صحيحة.",
+        "B": "True statement: harmless blackening of stools and tongue occurs from bismuth sulfide.\nعبارة صحيحة (غير ضار).",
+        "D": "True statement: avoid in children and teens with viral illness due to Reye syndrome risk from salicylate.\nعبارة صحيحة (خطر متلازمة Reye).",
+        "E": "True statement: it contains salicylate (caution with ASA allergy, anticoagulants, CKD).\nعبارة صحيحة."
       },
-      "trap_ar": "black stool = نزيف.",
+      "trap_ar": "فخ الامتحان: تفويت كلمة FALSE.",
       "source": "Patient Self-Care",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Bismuth subsalicylate IS actually used for dyspepsia, nausea, and mild/travellers' diarrhea—so saying 'it should be avoided in dyspepsia' is FALSE. All other statements are true (antimicrobial/antisecretory, harmless black stools/tongue, salicylate content, avoid in kids/teens with viral illness due to Reye syndrome).",
+      "rule_en": "(1) Bismuth subsalicylate key facts: antimicrobial/antisecretory, benign black tongue/stools (bismuth sulfide), contains salicylate (avoid in ASA allergy, warfarin, renal failure, kids/teens with viral illness for Reye syndrome!).",
+      "rule_ar": "(1) حقائق bismuth subsalicylate: مضاد بكتيري ومقلل للإفراز، بيسود اللسان والبراز (غير ضار)، يحتوي على ساليسيلات (يُمنع في حساسية ASA والوارفارين وضعف الكلى والأطفال/المراهقين مع فيروس خوفاً من Reye).",
+      "trap_en": "Exam trap: missing FALSE or picking 'causes black stools' (which is TRUE and harmless)."
     },
     {
       "id": "RQ-GI-013",
@@ -1539,17 +1551,21 @@
         "E": "Levofloxacin first"
       },
       "ans": "D",
-      "why_ar": "PBMT.",
+      "why_ar": "في علاج جرثومة المعدة (H. pylori) لمريض عنده حساسية بنسلين، نستبعد كل الأنظمة اللي فيها amoxicillin. حسب التوجيه الكندي (Toronto Consensus)، الخيار الأول هو العلاج الرباعي بالبزموت (PBMT: PPI مع bismuth مع metronidazole مع tetracycline) لمدة 14 يوم.",
       "wrong": {
-        "A": "فيه amoxicillin والمريض عنده حساسية بنسلين.",
-        "B": "فيه amoxicillin، وكمان نظام ناقص.",
-        "C": "علاج بمضاد حيوي واحد بيفشل ويعمل مقاومة؛ لازم نظام رباعي.",
-        "E": "levofloxacin نظام إنقاذ مش أول خط."
+        "A": "Contains amoxicillin, contraindicated in penicillin allergy (and triple therapy is outdated first-line in Canada).\nفيه amoxicillin وممنوع مع حساسية البنسلين.",
+        "B": "Contains amoxicillin and omits needed eradication agents.\nفيه amoxicillin وغير كافي.",
+        "C": "Monotherapy fails and rapidly generates resistance.\nدواء واحد بيفشل ويعمل مقاومة.",
+        "E": "Levofloxacin is reserved for salvage therapy after failed first-line quadruple regimens.\nدواء levofloxacin للعلاج الإنقاذي فقط مش خط أول."
       },
-      "trap_ar": "PAC.",
+      "trap_ar": "فخ الامتحان: اختيار نظام فيه amoxicillin رغم حساسية البنسلين.",
       "source": "Toronto Consensus",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For H. pylori eradication in a patient with PENICILLIN allergy, amoxicillin regimens (PAMC/PAC) are excluded. Per Canadian Toronto Consensus guidelines, use BISMUTH QUADRUPLE therapy (PBMT: PPI + bismuth + metronidazole + tetracycline) for 14 days.",
+      "rule_en": "(1) H. pylori penicillin allergy first-line: PBMT × 14 days. (2) Note Canadian 14-day duration (NOT 7 days!) and avoid levofloxacin first-line.",
+      "rule_ar": "(1) علاج H. pylori مع حساسية البنسلين: PBMT لمدة 14 يوم. (2) المدة في كندا 14 يوم مش 7 أيام.",
+      "trap_en": "Exam trap: picking amoxicillin regimens despite penicillin allergy (A or B) or levofloxacin first-line (E)."
     },
     {
       "id": "RQ-GI-015",
@@ -1563,17 +1579,21 @@
         "E": "Amoxicillin alone"
       },
       "ans": "B",
-      "why_ar": "CAG Toronto: quadruple 14 يوم. triple قديم (clarithro resistance).",
+      "why_ar": "حسب التوجيه الكندي (CAG Toronto Consensus)، الخط الأول لعلاج جرثومة المعدة في كندا هو علاج رباعي لمدة 14 يوم: إما PBMT (PPI مع bismuth مع tetracycline مع metronidazole) أو PAMC (PPI مع amoxicillin مع metronidazole مع clarithromycin). النظام الثلاثي القديم 7 أيام مبقاش خط أول بسبب مقاومة clarithromycin.",
       "wrong": {
-        "A": "levofloxacin للإنقاذ بعد الفشل.",
-        "C": "الثلاثي القديم ومدته قصيرة؛ مقاومة clarithromycin عالية.",
-        "D": "مش eradication.",
-        "E": "مضاد حيوي واحد مش كفاية أبداً؛ الدليل الكندي (Toronto) = نظام رباعي 14 يوم."
+        "A": "Levofloxacin triple therapy is reserved for salvage therapy, not first-line.\nالـ levofloxacin للعلاج التاني مش الأول.",
+        "C": "Seven-day triple therapy (PPI + clarithromycin + amoxicillin) is outdated in Canada due to high clarithromycin resistance.\nالنظام الثلاثي 7 أيام قديم ومقاومته عالية.",
+        "D": "PPI monotherapy suppresses acid only and does not eradicate H. pylori.\nالـ PPI لوحده مش بيقتل الجرثومة.",
+        "E": "Amoxicillin alone cannot eradicate H. pylori reliably.\nدواء amoxicillin لوحده مش كافي."
       },
-      "trap_ar": "triple 7 أيام (US قديم).",
+      "trap_ar": "فخ الامتحان: اختيار النظام الثلاثي القديم 7 أيام.",
       "source": "CAG Toronto consensus 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per the Canadian Association of Gastroenterology (CAG Toronto Consensus), FIRST-LINE H. pylori eradication in Canada is 14 days of quadruple therapy: either PBMT (PPI + bismuth + metronidazole + tetracycline) OR PAMC concomitant therapy (PPI + amoxicillin + metronidazole + clarithromycin). Old 7-day triple therapy (PAC) is discouraged due to high clarithromycin resistance.",
+      "rule_en": "(1) CAG Toronto Consensus H. pylori: 14-day PBMT or PAMC first-line. (2) Test-of-cure timing: urea breath test (or stool antigen) at least 4 weeks after finishing antibiotics AND 2 weeks off PPI!",
+      "rule_ar": "(1) علاج H. pylori في كندا: 14 يوم PBMT أو PAMC. (2) توقيت تحليل الشفاء (UBT): بعد 4 أسابيع من انتهاء المضادات وأسبوعين من إيقاف PPI!",
+      "trap_en": "Exam trap: picking outdated 7-day triple therapy (C) from older textbooks."
     },
     {
       "id": "RQ-GI-026",
@@ -1587,17 +1607,21 @@
         "E": "Psyllium"
       },
       "ans": "A",
-      "why_ar": "resin.",
+      "why_ar": "دواء cholestyramine راتينج بيربط أحماض الصفراء في الأمعاء فبيُستخدم لعلاج الإسهال الناتج عن سوء امتصاص أحماض الصفراء (مثلاً بعد استئصال المرارة أو جزء من الأمعاء الدقيقة).",
       "wrong": {
-        "B": "بيمنع امتصاص الكوليسترول في الأمعاء، مش بيربط أحماض الصفراء.",
-        "C": "loperamide بيقلل حركة الأمعاء بس، مش بيربط الأملاح الصفراوية.",
-        "D": "بيقلل الإسهال بآلية تانية، مش resin.",
-        "E": "ألياف بتزود حجم البراز؛ مش bile-acid sequestrant."
+        "B": "Ezetimibe blocks NPC1L1 cholesterol absorption and does not bind bile acids.\nدواء ezetimibe مش رابط لأحماض الصفراء.",
+        "C": "Loperamide slows gut motility (mu-opioid) without binding bile acids.\nدواء loperamide بيبطّأ الحركة فقط.",
+        "D": "Bismuth is antisecretory/antimicrobial, not a bile-acid-binding resin.\nدواء bismuth مش رابط أحماض صفراء.",
+        "E": "Psyllium is a soluble fiber bulk-forming agent, not a prescription bile-acid sequestrant.\nالألياف psyllium مش راتينج رابط للصفراء."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: اختيار ezetimibe (بيمنع امتصاص الكوليسترول بس مش رابط أحماض صفراء).",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Cholestyramine is a bile-acid sequestrant resin that binds intestinal bile acids and treats bile-acid malabsorption diarrhea (e.g., post-cholecystectomy or ileal resection/Crohn's).",
+      "rule_en": "(1) Cholestyramine counseling: separate ALL other oral medications by 1 hour before or 4 to 6 hours after (binds warfarin, levothyroxine, digoxin, fat-soluble vitamins!).",
+      "rule_ar": "(1) نصيحة cholestyramine: افصله عن باقي الأدوية بساعة قبله أو 4 إلى 6 ساعات بعده لأنه بيمسكها في الأمعاء.",
+      "trap_en": "Exam trap: picking ezetimibe (B, blocks cholesterol absorption, NOT a bile-acid binder)."
     },
     {
       "id": "RQ-GI-029",
@@ -1611,17 +1635,21 @@
         "E": "Misoprostol"
       },
       "ans": "C",
-      "why_ar": "clonidine.",
+      "why_ar": "دواء clonidine (محفز alpha-2 مركزي) بيبطئ حركة الأمعاء وبيعمل إمساك (وكمان جفاف فم ونعاس وارتفاع ضغط ارتدادي لو وقف فجأة). بينما metformin وnelfinavir وlinaclotide وmisoprostol كلهم مشهورين بالإسهال.",
       "wrong": {
-        "A": "metformin بيعمل إسهال.",
-        "B": "nelfinavir بيعمل إسهال.",
-        "D": "linaclotide علاج إمساك = بيعمل إسهال.",
-        "E": "misoprostol بيعمل إسهال."
+        "A": "Metformin classically causes osmotic/GI diarrhea.\nدواء metformin مشهور بالإسهال.",
+        "B": "Nelfinavir (HIV protease inhibitor) commonly causes diarrhea.\nدواء nelfinavir مشهور بالإسهال.",
+        "D": "Linaclotide treats IBS-C/chronic constipation and frequently causes diarrhea.\nدواء linaclotide بيعمل إسهال كعرض شائع.",
+        "E": "Misoprostol (PGE1 analogue) notoriously causes diarrhea and cramping.\nدواء misoprostol مشهور بالإسهال والمغص."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: اختيار linaclotide لارتباطه بالإمساك رغم إن عرضه الجانبي إسهال.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clonidine (central alpha-2 agonist) slows GI transit/secretions and commonly causes constipation (also dry mouth, sedation, rebound hypertension if stopped abruptly). Metformin, nelfinavir, linaclotide, and misoprostol all classically cause DIARRHEA.",
+      "rule_en": "(1) Classic diarrhea drugs: metformin, misoprostol, nelfinavir/PIs, linaclotide (constipation drug causing diarrhea!), colchicine, Mg antacids, antibiotics. (2) Classic constipating drugs: opioids, verapamil, iron, anticholinergics, clonidine.",
+      "rule_ar": "(1) أدوية الإسهال: metformin وmisoprostol وnelfinavir وlinaclotide وcolchicine والمغنيسيوم. (2) أدوية الإمساك: الأفيونات وverapamil والحديد ومضادات الكولين وclonidine.",
+      "trap_en": "Exam trap: picking linaclotide (D) thinking 'constipation drug' without reading it CAUSES diarrhea."
     },
     {
       "id": "RQ-GI-030",
@@ -1635,17 +1663,21 @@
         "E": "Senna in infants"
       },
       "ans": "B",
-      "why_ar": "PEG first-line أطفال.",
+      "why_ar": "حسب توصيات الجمعية الكندية لطب الأطفال (CPS)، دواء PEG 3350 هو الخط الأول بدون روشتة لإمساك الأطفال الوظيفي (مع السوائل والألياف وتنظيم التبرز). وتجنب زيت البرافين والملينات المنشطة زي senna في الرضع.",
       "wrong": {
-        "A": "خطر استنشاق في الرضع.",
-        "C": "المنبهات مش أول خط في الأطفال؛ PEG الأول.",
-        "D": "loperamide مضاد إسهال، هيسوّء الإمساك.",
-        "E": "المليّنات المنبهة مش أول اختيار للرضّع؛ PEG 3350 هو المفضّل للأطفال."
+        "A": "Mineral oil carries severe aspiration pneumonia risk in infants and young children.\nزيت البرافين خطر الشفط الرئوي في الرضع.",
+        "C": "Stimulant laxatives like bisacodyl are not first-line pediatric OTC therapy.\nدواء bisacodyl مش خط أول للأطفال.",
+        "D": "Loperamide treats diarrhea and would worsen constipation dangerously.\nدواء loperamide للإسهال مش للإمساك.",
+        "E": "Senna is avoided as routine first-line therapy in infants.\nدواء senna مش خط أول للرضع."
       },
-      "trap_ar": "milk of magnesia.",
+      "trap_ar": "فخ الامتحان: اختيار زيت البرافين للرضع أو bisacodyl كخط أول.",
       "source": "CPS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Canadian Paediatric Society (CPS) guidelines, PEG 3350 is the first-line OTC pharmacologic therapy for childhood functional constipation (alongside fluids, fiber, and toilet habits). Avoid mineral oil and stimulant laxatives like senna in infants.",
+      "rule_en": "(1) Pediatric constipation first-line: PEG 3350 (safe, tasteless, adjustable, non-habit-forming; lactulose is an alternative in young infants). (2) NEVER give loperamide (constipation worsens!) or oral mineral oil to infants (aspiration risk!).",
+      "rule_ar": "(1) خط أول إمساك الأطفال: PEG 3350 (آمن وفعّال ومش بيسبب تعود). (2) ممنوع زيت البرافين للرضع (خطر شفط رئوي).",
+      "trap_en": "Exam trap: picking mineral oil in infants (A, aspiration risk!) or bisacodyl first (C)."
     },
     {
       "id": "RQ-GI-031",
@@ -1713,17 +1745,21 @@
         "E": "Inflammatory bowel disease"
       },
       "ans": "C",
-      "why_ar": "acid suppression يزود.",
+      "why_ar": "مثبطات الحموضة (PPI) وضعف المناعة والسكر وأمراض الأمعاء الالتهابية (IBD) بتزود خطر إسهال المسافرين. أما التدخين فمش عامل خطر كلاسيكي معروف لإسهال المسافرين.",
       "wrong": {
-        "A": "السكر عامل خطر فعلًا.",
-        "B": "قلة الحمض بتزوّد الخطر فعلًا، فمش هو الاستثناء.",
-        "D": "ضعف المناعة عامل خطر فعلًا.",
-        "E": "IBD عامل خطر فعلًا."
+        "A": "Diabetes increases risk of enteric infections and dehydration.\nالسكر بيزود خطر العدوى والجفاف.",
+        "B": "PPI use lowers gastric acid defense and raises travellers' diarrhea risk.\nالـ PPI بيزود الخطر بوضوح.",
+        "D": "Immunocompromise markedly elevates infection risk and severity.\nضعف المناعة بيزود الخطر.",
+        "E": "IBD increases susceptibility and risk of severe travellers' diarrhea flare.\nمرض IBD بيزود الخطر."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: اختيار PPI أو السكر بدل التدخين غير المرتبط.",
       "source": "CATMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Conditions that lower gastric acid barrier (PPI/H2RA use) or impair host immunity/GI mucosal barriers (diabetes, immunocompromise, inflammatory bowel disease) increase susceptibility to travellers' diarrhea. SMOKING is NOT an established classic risk factor for travellers' diarrhea.",
+      "rule_en": "(1) Travellers' diarrhea host risk factors: PPI/acid suppression, IBD, diabetes, immunocompromise, young age/elderly. (2) Prevention: safe food/water ('boil it, cook it, peel it, or forget it') and hand hygiene.",
+      "rule_ar": "(1) عوامل خطر إسهال المسافرين: PPI، أمراض الأمعاء الالتهابية، السكر، وضعف المناعة. (2) الوقاية بالأكل والشرب الآمن والنظافة.",
+      "trap_en": "Exam trap: choosing PPI use (B) or diabetes (A) instead of unrelated smoking (C)."
     },
     {
       "id": "RQ-GI-037",
@@ -1764,17 +1800,21 @@
         "E": "Milk"
       },
       "ans": "A",
-      "why_ar": "السكر بيساعد امتصاص الصوديوم (co-transport).",
+      "why_ar": "محلول الجفاف الفموي (ORS) بيعتمد على الامتصاص المشترك للصوديوم مع الجلوكوز في الأمعاء — عشان كده السكر ضروري مع الملح والماء النظيف (حوالي 6 ملاعق صغيرة ممسوحة سكر مع نصف ملعقة صغيرة ملح لكل لتر ماء). وممنوع العسل للرضع أقل من سنة (خطر botulism).",
       "wrong": {
-        "B": "لازم سكر+ملح بنسبة صحيحة؛ الصودا لوحدها مش ORS.",
-        "C": "العصير تركيزه عالي (osmolar) ممكن يزوّد الإسهال.",
-        "D": "العسل تحت سنة خطر botulism.",
-        "E": "اللبن مش محلول إرواء ومش بيعوّض الأملاح صح."
+        "B": "Baking soda alone lacks glucose required for intestinal sodium-glucose co-transport.\nالبيكربونات لوحدها ناقصها الجلوكوز اللازم للامتصاص.",
+        "C": "Fruit juice is too high in sugar/low in sodium and can worsen osmotic diarrhea.\nالعصير بيزود الإسهال الأسموزي.",
+        "D": "Honey carries infant botulism risk under age 1 year and lacks sodium.\nالعسل خطر botulism تحت عمر سنة.",
+        "E": "Plain milk does not serve as emergency oral rehydration solution composition.\nاللبن مش محلول جفاف."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: اختيار العصير لوحده (بيزود الإسهال) أو العسل للرضع (خطر botulism).",
       "source": "WHO/CPS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Oral rehydration solution (ORS) relies on sodium-glucose co-transport across the small intestine—so SUGAR is essential alongside salt and clean water (home recipe: roughly 6 level teaspoons sugar plus half a teaspoon salt per 1 litre clean water). Never use honey in infants under 1 year (botulism risk).",
+      "rule_en": "(1) Prefer commercial standardized WHO/Pedialyte ORS when available; homemade stopgap is 1 L water + 6 tsp sugar + 1/2 tsp salt. (2) Never give juice/soda alone (high osmolarity worsens diarrhea) or honey < 1 yr.",
+      "rule_ar": "(1) الأفضل محلول جفاف جاهز (Pedialyte/WHO)؛ والبديل المنزلي 1 لتر ماء مع 6 ملاعق صغيرة سكر ونصف ملعقة صغيرة ملح. (2) ممنوع العصائر المركزة لوحدها أو العسل تحت سنة.",
+      "trap_en": "Exam trap: picking juice only (C, hyperosmolar worsens diarrhea) or honey for infants (D, botulism)."
     },
     {
       "id": "RQ-GI-053",
@@ -1788,17 +1828,21 @@
         "E": "Reassure"
       },
       "ans": "D",
-      "why_ar": "Self-care: الإسهال/القيء > 48 ساعة في الكبار → referral.",
+      "why_ar": "في قواعد العلاج الذاتي في كندا، القيء (أو الإسهال) المستمر أكثر من 48 ساعة في الكبار (وأبكر من كده في الرضع وكبار السن أو مع جفاف/دم) لازم تحويل للطبيب لاستبعاد الأسباب الخطيرة ومنع الجفاف.",
       "wrong": {
-        "A": "قيء >48 ساعة محتاج تقييم طبي (جفاف/سبب خطير).",
-        "B": "بيأخر تقييم حالة خطر جفاف؛ لازم تحويل.",
-        "C": "loperamide للإسهال مش القيء.",
-        "E": "التطمين يأخر التشخيص؛ أكتر من 48 ساعة = تحويل."
+        "A": "Bismuth does not replace medical evaluation for vomiting persisting past 48 hours.\nدواء bismuth مش بديل للتقييم الطبي.",
+        "B": "Continuing dimenhydrinate for 3 more days risks masking serious pathology and dehydration.\nتأخير التقييم خطر.",
+        "C": "Loperamide treats diarrhea, not prolonged vomiting.\nدواء loperamide للإسهال مش للقيء.",
+        "E": "Reassurance alone after 3 days of vomiting risks dehydration and missed diagnoses.\nالتطمين لوحده خطر هنا."
       },
-      "trap_ar": "OTC antiemetic.",
+      "trap_ar": "فخ الامتحان: صرف مضاد قيء منزلي لأيام إضافية رغم تخطي الـ 48 ساعة.",
       "source": "Patient Self-Care · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In Canadian self-care guidelines, vomiting (or diarrhea) persisting MORE than 48 hours in adults (sooner in infants, elderly, or with dehydration/bloody vomit) requires physician referral to rule out serious causes and prevent severe dehydration.",
+      "rule_en": "(1) Adult GI self-care referral cutoff: vomiting or acute diarrhea > 48 hours, high fever, bloody stool/vomit, severe abdominal pain, or signs of dehydration (dizziness, low urine output).",
+      "rule_ar": "(1) حد التحويل في الجهاز الهضمي للكبار: قيء أو إسهال أكثر من 48 ساعة، حرارة عالية، دم، ألم شديد، أو علامات جفاف.",
+      "trap_en": "Exam trap: recommending OTC dimenhydrinate for 3 more days (B) or loperamide (C) past the 48-hour cutoff."
     },
     {
       "id": "RQ-GI-075",
@@ -1812,17 +1856,21 @@
         "E": "Lactulose"
       },
       "ans": "E",
-      "why_ar": "الاستسقاء: تقليل الملح مع spironolactone (أساس) ± furosemide، وparacentesis للكبير. lactulose لـ hepatic encephalopathy مش للاستسقاء.",
+      "why_ar": "الاستسقاء الناتج عن تليف الكبد بيتعالج بتقليل الملح، وspironolactone (مع أو بدون furosemide بنسبة 100 إلى 40)، وبزل السائل لو الاستسقاء شديد. أما lactulose فلعلاج الاعتلال الدماغي الكبدي (تقليل الأمونيا) مش للاستسقاء!",
       "wrong": {
-        "A": "غلط: تقليل الملح (2 g/يوم) جزء أساسي.",
-        "B": "غلط: paracentesis علاج الاستسقاء الكبير أو المقاوم.",
-        "C": "غلط: furosemide بيتضاف لـ spironolactone (نسبة 100:40).",
-        "D": "غلط: spironolactone هو أساس علاج الاستسقاء (hyperaldosteronism)."
+        "A": "Dietary sodium restriction is a cornerstone of ascites control.\nتقليل الملح أساس علاج الاستسقاء.",
+        "B": "Large-volume paracentesis relieves tense/refractory ascites.\nالبزل مهم للاستسقاء الشديد.",
+        "C": "Furosemide is routinely paired with spironolactone for ascites diuresis.\nدواء furosemide بيُستخدم فعلاً مع spironolactone.",
+        "D": "Spironolactone is the primary first-line diuretic for cirrhotic ascites.\nدواء spironolactone هو المدر الأساسي للاستسقاء."
       },
-      "trap_ar": "lactulose بيتسأل في نفس حالة التليف بس لهدف تاني (الأمونيا).",
+      "trap_ar": "فخ الامتحان: ربط lactulose بالاستسقاء لمجرد إن الاتنين في مريض تليف كبد.",
       "source": "AASLD 2021 ascites guidance · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Cirrhotic ascites is managed with dietary sodium restriction, spironolactone (with or without furosemide at a 100:40 ratio), and large-volume paracentesis for tense ascites. LACTULOSE treats hepatic encephalopathy (by trapping ammonia), NOT ascites.",
+      "rule_en": "(1) Cirrhosis complications cheat sheet: Ascites = sodium restriction + spironolactone ± furosemide (100:40); Hepatic encephalopathy = lactulose (2 to 3 soft stools/day) + rifaximin; Variceal bleed prophylaxis = non-selective BB (nadolol/propranolol/carvedilol).",
+      "rule_ar": "(1) مضاعفات التليف: الاستسقاء = تقليل ملح مع spironolactone (مع furosemide)؛ الاعتلال الدماغي = lactulose (2 إلى 3 براز لين يومياً) مع rifaximin؛ الدوالي = حاصرات بيتا غير انتقائية.",
+      "trap_en": "Exam trap: picking lactulose as an ascites drug simply because both belong to cirrhosis."
     },
     {
       "id": "RQ-GI-083",
@@ -1836,17 +1884,21 @@
         "E": "Mild hepatic steatosis"
       },
       "ans": "C",
-      "why_ar": "bismuth subsalicylate فيه salicylate: بيتجنب في الفشل الكلوي (تراكم)، حساسية ASA، مع warfarin، والأطفال والمراهقين (Reye). وكمان بيسوّد اللسان والبراز.",
+      "why_ar": "لأن bismuth subsalicylate يحتوي على ساليسيلات، لازم يُتجنب في الفشل الكلوي (خطر التراكم والسمية)، وحساسية الأسبرين، ومع مميعات الدم زي warfarin، وفي الأطفال والمراهقين مع عدوى فيروسية (خطر متلازمة Reye).",
       "wrong": {
-        "A": "غلط: الـ GERD مش مانع؛ بالعكس ممكن يستخدم لأعراض المعدة.",
-        "B": "غلط: السكر المتحكم فيه مش مانع لاستخدام bismuth subsalicylate.",
-        "D": "غلط: السن 40 مفيهوش أي مشكلة؛ المشكلة في الأطفال والمراهقين.",
-        "E": "غلط: الكبد الدهني البسيط مش مانع معروف."
+        "A": "GERD/dyspepsia is an actual indication, not a contraindication.\nالاستخدام في عسر الهضم مسموح أصلاً.",
+        "B": "Controlled type 2 diabetes does not contraindicate bismuth subsalicylate.\nالسكر المنتظم مش مانع.",
+        "D": "Age 40 alone is not a contraindication.\nالسن 40 مش مانع.",
+        "E": "Mild fatty liver is not a classic contraindication compared with renal failure.\nدهون الكبد البسيطة مش المانع الكلاسيكي."
       },
-      "trap_ar": "نسيان إن فيه salicylate.",
+      "trap_ar": "فخ الامتحان: نسيان إن Pepto-Bismol يحتوي على ساليسيلات.",
       "source": "Patient Self-Care – diarrhea; product monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because bismuth subsalicylate contains salicylate, avoid it in renal failure (risk of salicylate and bismuth toxicity/accumulation), salicylate/ASA allergy, concurrent anticoagulants/warfarin (bleeding risk), and children/teens with viral illness (Reye syndrome).",
+      "rule_en": "(1) Hidden salicylate alert: bismuth subsalicylate (Pepto-Bismol) = salicylate! Avoid in ASA allergy, CKD, warfarin/DOACs, pregnancy (3rd trimester), and viral illness in kids/teens.",
+      "rule_ar": "(1) تنبيه الساليسيلات الخفي: Pepto-Bismol فيه ساليسيلات! يُتجنب مع حساسية الأسبرين وضعف الكلى والوارفارين والأطفال مع فيروس.",
+      "trap_en": "Exam trap: forgetting Pepto-Bismol contains salicylate and affects renal failure patients."
     },
     {
       "id": "RQ-GI-088",
@@ -1860,17 +1912,21 @@
         "E": "Give a phosphate enema daily"
       },
       "ans": "B",
-      "why_ar": "إمساك الأفيون: stimulant (senna) مع osmotic (PEG/lactulose). docusate لوحده تأثيره ضعيف. الألياف ممكن تعمل انسداد لو السوائل قليلة. لو فشل: methylnaltrexone/naloxegol.",
+      "why_ar": "إمساك الأفيونات (OIC) بيتعالج بمزيج من ملين منشّط (senna) مع ملين أسموزي (PEG 3350 أو lactulose). دواء docusate تأثيره ضعيف جداً ومش بيضيف فايدة حقيقية. أما الألياف (psyllium) فممكن تعمل انسداد معوي لو السوائل قليلة.",
       "wrong": {
-        "A": "غلط: docusate ضعيف ومش مفيد في إمساك الأفيون.",
-        "C": "غلط: الـ psyllium ممكن يزوّد الانسداد مع الأفيون وقلة الحركة.",
-        "D": "غلط: المريض محتاج المسكن؛ بنعالج الإمساك.",
-        "E": "غلط: الحقن الشرجية اليومية مش علاج مستمر، والفوسفات خطر على كبار السن."
+        "A": "Increasing docusate adds minimal clinical efficacy (poorly supported by trials).\nزيادة docusate ملهاش فايدة حقيقية.",
+        "C": "Bulk fiber like psyllium worsens stool volume without restoring opioid-slowed motility, risking impaction.\nالألياف خطر تعمل انسداد في إمساك الأفيون.",
+        "D": "Manage OIC proactively rather than abruptly stopping necessary analgesia.\nعالج الإمساك بدل ما توقف تسكين الألم.",
+        "E": "Daily phosphate enemas risk severe electrolyte toxicity in older adults.\nحقن الفوسفات اليومية خطيرة جداً في كبار السن."
       },
-      "trap_ar": "الألياف كحل لكل إمساك.",
+      "trap_ar": "فخ الامتحان: اختيار الألياف كحل لكل إمساك أو زيادة docusate.",
       "source": "Canadian opioid-induced constipation guidance · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Opioid-induced constipation (OIC) is best treated with a STIMULANT laxative (senna) plus an OSMOTIC laxative (PEG 3350 or lactulose). Docusate adds minimal benefit (Choosing Wisely Canada). Bulk fiber (psyllium) is ineffective and risks bowel impaction in OIC with low fluid intake.",
+      "rule_en": "(1) OIC prophylaxis/treatment: ALWAYS prescribe stimulant (senna/bisacodyl) ± osmotic (PEG 3350) when starting chronic opioids — avoid docusate alone and avoid bulk fiber!",
+      "rule_ar": "(1) علاج والوقاية من إمساك الأفيونات: منشّط (senna) مع أسموزي (PEG 3350) — تجنب docusate والألياف!",
+      "trap_en": "Exam trap: picking psyllium (C) thinking fiber helps every constipation, or increasing docusate (A)."
     },
     {
       "id": "RQ-GI-089",
@@ -1884,17 +1940,21 @@
         "E": "Codeine"
       },
       "ans": "A",
-      "why_ar": "misoprostol (prostaglandin E1) بيعمل إسهال ومغص كتير (خصوصاً أول أسبوعين) ومع الأكل بيقل. والحمل مانع.",
+      "why_ar": "دواء misoprostol (نظير بروستاجلاندين E1) مشهور جداً بالإسهال المائي والمغص (أقوى أول أسبوعين وبيقل مع الأكل). وممنوع تماماً في الحمل (بيعمل انقباضات رحم وإجهاض).",
       "wrong": {
-        "B": "غلط: amlodipine أشهر حاجة تورم الرجلين.",
-        "C": "غلط: atorvastatin ممكن يعمل GI بسيط بس مش إسهال مشهور.",
-        "D": "غلط: verapamil مشهور بالإمساك مش الإسهال.",
-        "E": "غلط: codeine أفيون بيعمل إمساك مش إسهال."
+        "B": "Amlodipine commonly causes peripheral edema/flushing, not classic diarrhea.\nدواء amlodipine مشهور بتورم الكاحل مش الإسهال.",
+        "C": "Atorvastatin is linked to myalgias/LFT changes rather than classic diarrhea.\nدواء atorvastatin مش مشهور بالإسهال.",
+        "D": "Verapamil classically causes constipation, not diarrhea.\nدواء verapamil بيعمل إمساك مش إسهال.",
+        "E": "Codeine classically causes constipation, not diarrhea.\nدواء codeine بيعمل إمساك مش إسهال."
       },
-      "trap_ar": "نسيان misoprostol.",
+      "trap_ar": "فخ الامتحان: اختيار codeine أو verapamil (الاثنين بيعملوا إمساك!).",
       "source": "Misoprostol monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Misoprostol (a prostaglandin E1 analogue) notoriously causes dose-dependent watery diarrhea and abdominal cramping (usually worst in the first 2 weeks; taking with food helps). It is strictly contraindicated in pregnancy (uterotonic/abortifacient).",
+      "rule_en": "(1) Misoprostol major counseling: take with food to reduce diarrhea/cramping; strictly contraindicated in pregnancy!",
+      "rule_ar": "(1) نصائح misoprostol: خده مع الأكل لتقليل الإسهال والمغص؛ وممنوع تماماً في الحمل!",
+      "trap_en": "Exam trap: picking codeine (E) or verapamil (D), both of which cause CONSTIPATION."
     },
     {
       "id": "RQ-GI-090",
@@ -1908,17 +1968,21 @@
         "E": "Hypertension"
       },
       "ans": "A",
-      "why_ar": "ondansetron: صداع، إمساك، دوخة، وQT prolongation بجرعات IV عالية.",
+      "why_ar": "أشهر الأعراض الجانبية لدواء ondansetron (مثبط 5-HT3) هي الصداع والإمساك (وكمان الدوخة؛ والجرعات الوريدية العالية عليها تحذير QT).",
       "wrong": {
-        "B": "غلط: بيعمل إمساك أكتر من الإسهال.",
-        "C": "غلط: الحمى مش عرض جانبي معروف.",
-        "D": "غلط: التشوش مش شائع مع ondansetron.",
-        "E": "غلط: ondansetron مش مشهور بارتفاع الضغط."
+        "B": "Ondansetron classically causes CONSTIPATION, not diarrhea.\nدواء ondansetron بيعمل إمساك مش إسهال.",
+        "C": "Fever is not a common adverse effect of ondansetron.\nالحرارة مش عرض شائع.",
+        "D": "Confusion is not the most common side effect of ondansetron.\nالتشوش مش العرض الأشهر.",
+        "E": "Hypertension is not a hallmark side effect of ondansetron.\nارتفاع الضغط مش أثر مميز."
       },
-      "trap_ar": "الخلط مع metoclopramide.",
+      "trap_ar": "فخ الامتحان: اختيار الإسهال بدل الإمساك والصداع.",
       "source": "Ondansetron monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The most common adverse effects of ondansetron (5-HT3 antagonist) are HEADACHE and CONSTIPATION (also dizziness; high IV doses carry QT-prolongation warning).",
+      "rule_en": "(1) Ondansetron key profile: headache, constipation, QT prolongation at high doses (IV max generally 16 mg single dose!). (2) Contrast with metoclopramide: EPS, tardive dyskinesia, QT, diarrhea.",
+      "rule_ar": "(1) أعراض ondansetron: صداع وإمساك وإطالة QT بالجرعات العالية. (2) قارن مع metoclopramide: أعراض EPS وخلل حركة وإسهال.",
+      "trap_en": "Exam trap: picking diarrhea (B) or confusing ondansetron with metoclopramide."
     },
     {
       "id": "RQ-GI-094",
@@ -1932,17 +1996,21 @@
         "E": "Control of GI bleeding"
       },
       "ans": "B",
-      "why_ar": "هدف lactulose: 2–3 براز لين يومياً وتحسن الوعي والتركيز. قياس الأمونيا مش مطلوب للمتابعة (AASLD/EASL).",
+      "why_ar": "فعالية lactulose في الاعتلال الدماغي الكبدي بتتقاس سريرياً بتحسن الوعي والإدراك وتحقيق 2 إلى 3 مرات براز لين يومياً. ومش بنعتمد على تحليل الأمونيا الروتيني لتعديل الجرعة.",
       "wrong": {
-        "A": "غلط: lactulose مش بيعالج الكبد نفسه فالإنزيمات مش مقياس.",
-        "C": "غلط: مستوى الأمونيا ما بيرتبطش كويس بالأعراض ومش بيتابع روتينياً.",
-        "D": "غلط: الوزن مش مقياس لتحسن الـ encephalopathy.",
-        "E": "غلط: النزيف مسبب ممكن للـ HE بس مش مقياس لتأثير lactulose."
+        "A": "Lactulose does not lower AST/ALT liver enzymes.\nدواء lactulose مش بيخفض إنزيمات الكبد.",
+        "C": "Routine ammonia monitoring does not correlate reliably with HE response; titrate to mental status and stool frequency.\nقياس الأمونيا مش المطلوب للمتابعة.",
+        "D": "Weight loss is not the indicator of HE resolution.\nفقدان الوزن مش مؤشر تحسن.",
+        "E": "Lactulose does not directly control GI bleeding.\nمش لعلاج النزيف الهضمي."
       },
-      "trap_ar": "اختيار الأمونيا لأنها \"سبب\" المرض.",
+      "trap_ar": "فخ الامتحان: اختيار تحليل الأمونيا فقط لأنها سبب المرض.",
       "source": "AASLD/EASL HE guideline · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Lactulose efficacy in hepatic encephalopathy (HE) is judged CLINICALLY by improved mental status/consciousness and achieving 2 to 3 soft bowel movements per day. Routine serial serum ammonia monitoring is NOT recommended to titrate therapy (AASLD/EASL).",
+      "rule_en": "(1) Lactulose HE target: 2 to 3 soft stools daily + improved mental status (do NOT chase serum ammonia numbers!). (2) Over-diarrhea causes dehydration/hypokalemia and can paradoxically WORSEN encephalopathy!",
+      "rule_ar": "(1) هدف lactulose: 2 إلى 3 براز لين يومياً وتحسن الوعي (ماتطاردش رقم الأمونيا!). (2) الإسهال الشديد بيعمل جفاف ونقص بوتاسيوم ويسوّء الحالة.",
+      "trap_en": "Exam trap: picking lower serum ammonia only (C) because ammonia causes HE."
     },
     {
       "id": "RQ-GI-101",
@@ -1956,17 +2024,21 @@
         "E": "Weight loss of 5 kg"
       },
       "ans": "A",
-      "why_ar": "lactulose بنظبط جرعته لحد 2–3 مرات إخراج لينة يومياً، والهدف تحسن الوعي والتركيز. الإسهال الكتير بيعمل جفاف ونقص بوتاسيوم ويزود الـ encephalopathy.",
+      "why_ar": "اضبط جرعة lactulose للوصول إلى 2 إلى 3 مرات براز لين يومياً مع تحسن الوعي والتركيز. أما الإسهال المائي الشديد (8 مرات) فبيعمل جفاف ونقص بوتاسيوم ويزود الاعتلال الدماغي سوءاً.",
       "wrong": {
-        "B": "غلط: الهدف تقليل الأمونيا مش زيادتها.",
-        "C": "غلط: الإمساك معناه الجرعة قليلة وبيزود الأمونيا.",
-        "D": "غلط: الإسهال الشديد جرعة زايدة؛ بيعمل جفاف وأملاح.",
-        "E": "غلط: نقص الوزن مش هدف علاج الـ encephalopathy."
+        "B": "Rising ammonia would indicate worsening, not effectiveness.\nارتفاع الأمونيا يعني تدهور.",
+        "C": "Constipation worsens hepatic encephalopathy by increasing ammonia absorption.\nالإمساك بيزود الاعتلال الدماغي.",
+        "D": "Watery diarrhea 8 times/day causes dehydration and electrolyte imbalance that worsen HE.\nالإسهال الشديد بيسوّء الحالة بسبب الجفاف.",
+        "E": "Weight loss is not the clinical goal of lactulose therapy.\nفقدان الوزن مش الهدف."
       },
-      "trap_ar": "كتر الإسهال ≠ فعالية أحسن.",
+      "trap_ar": "فخ الامتحان: افتكار إن كتر الإسهال يعني فاعلية أحسن.",
       "source": "CPS lactulose; CASL · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Titrate lactulose specifically to achieve 2 to 3 soft bowel movements daily alongside improved mental status. Excessive watery diarrhea (e.g., 8/day) causes dehydration, hypernatremia, and hypokalemia—which can paradoxically WORSEN hepatic encephalopathy.",
+      "rule_en": "(1) Optimal HE endpoint: 2 to 3 soft stools/day + clearer mentation. (2) Rifaximin is added to prevent recurrent HE episodes.",
+      "rule_ar": "(1) الهدف الأمثل: 2 إلى 3 براز لين يومياً وتحسن الوعي. (2) يُضاف rifaximin للوقاية من التكرار.",
+      "trap_en": "Exam trap: thinking more diarrhea equals better ammonia removal (D)."
     },
     {
       "id": "RQ-GI-104",
@@ -1980,17 +2052,21 @@
         "E": "Avoid it in children and teens with viral illness (Reye syndrome risk)"
       },
       "ans": "C",
-      "why_ar": "Bismuth subsalicylate: لسان وبراز أسود (غير مؤذي)، فيه salicylate (حساسية ASA، warfarin، Reye)، بيقلل امتصاص tetracyclines/FQ. آلية وآثار مختلفة عن loperamide (اللي بيبطّأ الحركة ويعمل إمساك ونادراً QT بجرعات عالية).",
+      "why_ar": "دواء bismuth subsalicylate ليه آلية عمل وأعراض جانبية مختلفة تماماً عن loperamide (اللي بيبطئ حركة الأمعاء ويعمل إمساك وتحذير QT بالجرعات العالية). فالقول إن آثارهم الجانبية متشابهة غلط!",
       "wrong": {
-        "A": "مش ده: البزموت بيرتبط بالـ tetracyclines والـ FQ ويقلل امتصاصهم.",
-        "B": "مش ده: الـ salicylate حقيقي وتحذير مهم.",
-        "D": "مش ده: الاسوداد معروف ومش مؤذي، لازم المريض يعرفه.",
-        "E": "مش ده: خطر Reye syndrome حقيقي في الأطفال والمراهقين."
+        "A": "Correct counselling: bismuth chelates/reduces absorption of doxycycline and fluoroquinolones.\nعبارة صحيحة.",
+        "B": "Correct counselling: contains salicylate, avoid in ASA allergy or anticoagulants.\nعبارة صحيحة.",
+        "D": "Correct counselling: harmless black tongue and stools occur.\nعبارة صحيحة.",
+        "E": "Correct counselling: avoid in children/teens with viral illness (Reye risk).\nعبارة صحيحة."
       },
-      "trap_ar": "black stool من البزموت ≠ melena، لكن اسأل عن الأعراض.",
+      "trap_ar": "فخ الامتحان: تفويت كلمة EXCEPT.",
       "source": "Travellers diarrhea OTC · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Bismuth subsalicylate (antisecretory/antimicrobial containing salicylate) has a COMPLETELY different mechanism and side-effect profile from loperamide (mu-opioid antimotility causing constipation and high-dose QT/cardiac arrhythmia warning). Claiming their adverse effects are the same is FALSE.",
+      "rule_en": "(1) Travellers' diarrhea OTC key facts: bismuth = salicylate (black stool/tongue, Reye warning, reduces doxy/FQ absorption); loperamide = avoid if bloody stool or high fever!",
+      "rule_ar": "(1) حقائق إسهال المسافرين: bismuth = ساليسيلات وبراز أسود ويفصل عن doxy/FQ؛ loperamide = يُمنع مع دم أو حرارة عالية!",
+      "trap_en": "Exam trap: missing EXCEPT and forgetting bismuth reduces absorption of doxycycline/FQs (A)."
     },
     {
       "id": "RQ-GI-106",
@@ -2004,17 +2080,21 @@
         "E": "Explain that diarrhea lasting over 2 weeks may have a serious cause that needs medical assessment, and ask about her reasons for avoiding the doctor"
       },
       "ans": "E",
-      "why_ar": "الإقناع بيكون بربط سبب التحويل بحالتها هي (مدة أكتر من أسبوعين = ممكن سبب خطير) مع فهم سبب رفضها. الإسهال المزمن من الـ red flags اللي محتاجة تحويل، مش علاج ذاتي.",
+      "why_ar": "أفضل أسلوب للتواصل وإقناع المريضة بالتحويل هو ربط سبب التحويل بحالتها هي (إسهال أكثر من أسبوعين ممكن وراه سبب خطير محتاج فحص)، مع سؤالها بتعاطف عن سبب تخوفها أو رفضها لزيارة الطبيب.",
       "wrong": {
-        "A": "الـ loperamide في إسهال مزمن ممكن يخبي سبب خطير.",
-        "B": "\"الطبيب بيوازن المخاطر\" عبارة عامة ما بتوضحش الخطر عليها.",
-        "C": "كلام عام عن أهمية الطبيب مش مقنع ومش مرتبط بحالتها.",
-        "D": "التركيز على الروشتة مش هو سبب التحويل الحقيقي هنا."
+        "A": "Selling loperamide ignores a chronic >2-week diarrhea red flag.\nبيع loperamide لحالة أكثر من أسبوعين خطر.",
+        "B": "Generic risk-benefit statement misses exploring her personal barrier.\nعبارة عامة بدون فهم سبب رفضها.",
+        "C": "Authoritative claim fails to personalize risk or invite dialogue.\nأسلوب غير تعاطفي.",
+        "D": "Focuses on prescribing authority rather than her clinical safety and barriers.\nمش بيخاطب مخاوفها أو سلامتها."
       },
-      "trap_ar": "كل العبارات صح؛ الأقوى اللي بتربط بحالتها مع تسمع رفضها.",
+      "trap_ar": "فخ الامتحان: اختيار عبارات آمرة أو بيع loperamide لحالة مزمنة.",
       "source": "Communication · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Patient-centered motivational communication encourages referral best by clearly explaining the personalized clinical reason (diarrhea > 2 weeks may signal a serious underlying condition needing assessment) AND empathetically asking about her barriers/reasons for avoiding the doctor.",
+      "rule_en": "(1) Communication/PEBC rule when a patient resists referral: explain risk clearly in patient-specific terms + explore their barrier/fears with empathy.",
+      "rule_ar": "(1) قاعدة التواصل عند رفض التحويل: وضح الخطر بوضوح لحالتها مع فهم مخاوفها بتعاطف.",
+      "trap_en": "Exam trap: picking authoritarian doctor-worship statements (C or D) or enabling unsafe self-care (A)."
     },
     {
       "id": "RQ-GI-115",
@@ -2028,17 +2108,21 @@
         "E": "The patient is too young for treatment"
       },
       "ans": "D",
-      "why_ar": "Toronto Consensus 2016: مقاومة الكلاريثرومايسين عالية → الـ triple therapy مش خيار أول. الخيارات: PBMT (PPI + bismuth + metronidazole + tetracycline) أو PAMC (concomitant) لمدة 14 يوم. بعد العلاج: تأكيد الشفاء بـ UBT بعد 4 أسابيع من غير مضاد حيوي و2 أسابيع من غير PPI.",
+      "why_ar": "النظام الثلاثي لمدة 7 أيام (PPI مع clarithromycin وamoxicillin) بقى قديم في كندا بسبب ارتفاع مقاومة clarithromycin. حسب توجيه Toronto Consensus، الصحيح علاج رباعي لمدة 14 يوم (PBMT أو PAMC).",
       "wrong": {
-        "A": "الـ PPI جزء أساسي من كل أنظمة العلاج.",
-        "B": "جرعة الأموكسيسيلين 1 جم مرتين صحيحة.",
-        "C": "المنظار مش لازم لكل مريض؛ مطلوب لو فيه alarm features أو سن أكبر.",
-        "E": "السن مش مانع للعلاج وما فيش مشكلة هنا."
+        "A": "A PPI is an essential component of all H. pylori eradication regimens.\nالـ PPI مكون أساسي.",
+        "B": "Standard amoxicillin dose is appropriate; the outdated triple regimen/duration is the problem.\nالمشكلة في النظام والمدة مش جرعة amoxicillin.",
+        "C": "Endoscopy is NOT required before H. pylori treatment when alarm features are absent.\nالمنظار مش إلزامي بدون علامات خطر.",
+        "E": "Confirmed H. pylori infection warrants eradication regardless of young adult age.\nالعمر الصغير مش مانع للعلاج."
       },
-      "trap_ar": "التركيز على جرعة الكلاريثرومايسين بدل إن النظام كله قديم.",
+      "trap_ar": "فخ الامتحان: لوم lansoprazole بدل كشف إن النظام الثلاثي 7 أيام قديم.",
       "source": "Toronto Consensus 2016 (CAG) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Seven-day triple therapy (PPI + clarithromycin + amoxicillin) is OUTDATED in Canada due to high clarithromycin resistance. Per the CAG Toronto Consensus, prescribe 14-day quadruple therapy: PBMT (bismuth quadruple) OR PAMC (concomitant therapy).",
+      "rule_en": "(1) Always verify 14-day duration AND quadruple therapy for H. pylori in Canada. (2) Test-of-cure via urea breath test >= 4 wk post-antibiotic and >= 2 wk off PPI.",
+      "rule_ar": "(1) تأكد دايماً من نظام رباعي لمدة 14 يوم لـ H. pylori في كندا. (2) فحص الشفاء بعد 4 أسابيع من المضاد وأسبوعين من وقف PPI.",
+      "trap_en": "Exam trap: blaming lansoprazole (A) or requiring endoscopy first (C) instead of spotting the outdated 7-day triple regimen."
     },
     {
       "id": "RQ-GI-118",
@@ -2052,17 +2136,21 @@
         "E": "Types 6–7 are normal stools"
       },
       "ans": "C",
-      "why_ar": "Bristol: 1–2 = كتل صلبة = إمساك (fiber/psyllium، osmotic laxative)؛ 3–4 = طبيعي؛ 5–7 = لين/مائي = إسهال (loperamide لو مناسب).",
+      "why_ar": "في مقياس Bristol لشكل البراز، الأنواع 1 و2 (كتل صلبة) تدل على إمساك؛ والأنواع 3 و4 طبيعية؛ والأنواع 6 و7 (لينة جداً أو مائية) تدل على إسهال.",
       "wrong": {
-        "A": "المقياس بيقيس الشكل والقوام مش اللون.",
-        "B": "النوع 4 هو البراز الطبيعي المثالي.",
-        "D": "الأنواع 1–2 كتل صلبة يعني إمساك مش إسهال.",
-        "E": "الأنواع 6–7 مائية يعني إسهال مش طبيعي."
+        "A": "The Bristol scale assesses stool form/consistency, not colour.\nالمقياس للشكل والقوام مش اللون.",
+        "B": "Type 4 is the ideal smooth, soft normal stool.\nالنوع 4 هو الطبيعي المثالي.",
+        "D": "Types 1 and 2 reflect hard constipated stools, not diarrhea.\nالنوع 1 و2 إمساك.",
+        "E": "Types 6 and 7 represent mushy/watery diarrhea, not normal stools.\nالنوع 6 و7 إسهال."
       },
-      "trap_ar": "عكس الأرقام بين الإمساك والإسهال.",
+      "trap_ar": "فخ الامتحان: عكس الأرقام بين الإمساك والإسهال.",
       "source": "Bristol Stool Form Scale · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "On the Bristol Stool Form Scale, Types 1 and 2 (hard separate lumps/lumpy sausage) indicate CONSTIPATION; Types 3 and 4 are ideal/normal; Types 6 and 7 (mushy/watery) indicate DIARRHEA.",
+      "rule_en": "(1) Bristol quick key: 1 to 2 = hard/constipated; 3 to 4 = normal; 5 to 7 = loose/diarrhea (form, NOT colour!).",
+      "rule_ar": "(1) مقياس Bristol: 1 إلى 2 إمساك؛ 3 إلى 4 طبيعي؛ 5 إلى 7 إسهال (يقيس القوام والشكل مش اللون!).",
+      "trap_en": "Exam trap: reversing constipation and diarrhea ends (D or E)."
     },
     {
       "id": "RQ-GI-120",
@@ -2076,17 +2164,21 @@
         "E": "Normal liver enzymes within 48 hours"
       },
       "ans": "B",
-      "why_ar": "اللاكتيولوز بيحمض القولون → يحول NH3 لـ NH4+ (trapping) ويطرده. الهدف: 2–3 براز لين يوميًا وتحسن الوعي/التوهان. إسهال شديد = جفاف واختلال أملاح ممكن يسوء الحالة. Rifaximin يضاف للوقاية من التكرار.",
+      "why_ar": "دواء lactulose بيحمّض القولون ويحول الأمونيا لصورة غير قابلة للامتصاص بتخرج مع البراز. الهدف العلاجي في الاعتلال الدماغي الكبدي هو 2 إلى 3 مرات براز لين يومياً مع تحسن الوعي والتركيز.",
       "wrong": {
-        "A": "براز واحد صلب معناه جرعة قليلة وما فيش تخلص كافي من الأمونيا.",
-        "C": "نقص الوزن مش هدف لعلاج الـ encephalopathy.",
-        "D": "الإسهال الشديد بيسبب جفاف ويسوء الحالة.",
-        "E": "إنزيمات الكبد مش مقياس لعلاج الـ encephalopathy."
+        "A": "One hard stool daily is inadequate to clear ammonia in HE.\nبراز واحد صلب مش كافي.",
+        "C": "Weight loss is not the target of lactulose.\nفقدان الوزن مش الهدف.",
+        "D": "Excessive diarrhea causes dehydration/hypokalemia that worsen HE.\nالإسهال الشديد بيسوّء الحالة.",
+        "E": "Lactulose does not normalize AST/ALT liver enzymes.\nدواء lactulose مش بيصلّح إنزيمات الكبد."
       },
-      "trap_ar": "افتكار إن اللاكتيولوز هنا ملين عادي.",
+      "trap_ar": "فخ الامتحان: اعتبار lactulose ملين عادي أو السعي لإسهال شديد.",
       "source": "AASLD/EASL HE guideline · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Lactulose acidifies the colon to trap ammonia (converting NH3 to non-absorbable NH4+ excreted in stool). The clinical goal in hepatic encephalopathy is 2 to 3 soft bowel movements daily with improved mental status.",
+      "rule_en": "(1) Titrate lactulose to 2 to 3 soft stools/day + improved mentation (avoid excessive diarrhea causing dehydration/hypokalemia). (2) Add rifaximin to prevent recurrent HE.",
+      "rule_ar": "(1) هدف lactulose: 2 إلى 3 براز لين يومياً وتحسن الوعي (وتجنب الإسهال المفرط). (2) يُضاف rifaximin لمنع التكرار.",
+      "trap_en": "Exam trap: treating lactulose like a routine constipation laxative (1 stool/day) or seeking heavy watery diarrhea (D)."
     },
     {
       "id": "RQ-GI-126",
@@ -2100,17 +2192,21 @@
         "E": "Loperamide alone"
       },
       "ans": "C",
-      "why_ar": "AMMI Canada 2018 / IDSA 2021: الأفضل oral vancomycin 125 mg QID لمدة 10 أيام أو fidaxomicin. Metronidazole بقى بديل بس لو مش متاحين. Vancomycin IV مش بيوصل للقولون. نوقف المضاد الحيوي المسبب لو ينفع ونراجع الـ PPI. ⚠ الإجابة القديمة metronidazole.",
+      "why_ar": "حسب توصيات AMMI Canada وIDSA الحديثة، العلاج المفضل لأول نوبة C. difficile غير شديدة في البالغين هو vancomycin فموي 125 مجم 4 مرات يومياً لمدة 10 أيام أو fidaxomicin فموي. دواء metronidazole مبقاش خط أول إلا لو الاتنين مش متاحين.",
       "wrong": {
-        "A": "Cipro نفسه من عوامل خطر الـ C. diff.",
-        "B": "Vancomycin بالوريد مش بيوصل للأمعاء فمش فعال للـ C. diff.",
-        "D": "Metronidazole بقى بديل مش أول خيار في الـ guidelines الحديثة.",
-        "E": "مضادات الإسهال ممكن تزود خطر toxic megacolon."
+        "A": "Ciprofloxacin does not treat CDI and can provoke it.\nدواء ciprofloxacin مش بيعالج CDI.",
+        "B": "IV vancomycin fails to enter the colonic lumen.\nالوريدي مش بيوصل للأمعاء.",
+        "D": "Oral metronidazole is no longer preferred first-line therapy.\nدواء metronidazole مبقاش خط أول مفضل.",
+        "E": "Loperamide risks toxic megacolon in CDI.\nدواء loperamide خطير في CDI."
       },
-      "trap_ar": "اختيار metronidazole لأنه الإجابة في المراجع القديمة.",
+      "trap_ar": "فخ الامتحان: اختيار metronidazole من المراجع القديمة أو vancomycin الوريدي.",
       "source": "AMMI Canada C. difficile 2018; IDSA/SHEA 2021 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per AMMI Canada (2018) and IDSA/SHEA (2021) guidelines, preferred initial therapy for an adult's first non-severe CDI episode is ORAL vancomycin 125 mg QID for 10 days OR oral fidaxomicin 200 mg BID for 10 days. Oral metronidazole is no longer first-line unless neither is available.",
+      "rule_en": "(1) CDI first-line: oral vancomycin or fidaxomicin × 10 days (STOP offending antibiotic if able + reassess unnecessary PPIs). (2) IV vancomycin does NOT reach the colon.",
+      "rule_ar": "(1) خط أول CDI: vancomycin فموي أو fidaxomicin لمدة 10 أيام (مع وقف المضاد المسبب ومراجعة PPI). (2) الوريدي مش بيوصل للقولون.",
+      "trap_en": "Exam trap: choosing oral metronidazole (D) from outdated textbooks or IV vancomycin (B)."
     },
     {
       "id": "RQ-GI-129",
@@ -2124,17 +2220,21 @@
         "E": "Taking the PPI twice daily"
       },
       "ans": "B",
-      "why_ar": "Tetracycline بيتراكم في الفشل الكلوي الشديد وبيزود الـ BUN (anti-anabolic) وممكن يزود السمّية → مش مُفضّل. (Bismuth كمان ممكن يتراكم، فلازم مراجعة الطبيب للنظام كله.)",
+      "why_ar": "في ضعف الكلى الشديد، دواء tetracycline بيتراكم وبيزود اليوريا في الدم (azotemia) عكس doxycycline. وكمان راجع مع الطبيب تراكم bismuth subsalicylate في الكلى.",
       "wrong": {
-        "A": "14 يوم هي المدة المُوصى بيها في الإرشاد الكندي.",
-        "C": "Metronidazole غالبًا مش محتاج تعديل كبير في الكلى.",
-        "D": "الـ PPI مش محتاج تعديل في الكلى ومش مشكلة هنا.",
-        "E": "PPI مرتين يوميًا هو الجرعة الصح للـ eradication."
+        "A": "Fourteen days is the recommended Canadian H. pylori duration.\nمدة 14 يوم هي المعتمدة في كندا.",
+        "C": "Metronidazole is generally usable without major acute uremia exacerbation (adjust only in very severe CKD if needed).\nدواء metronidazole مش المشكلة الرئيسية هنا.",
+        "D": "Lansoprazole requires no renal dose adjustment.\nدواء lansoprazole مش محتاج تعديل كلى.",
+        "E": "Twice-daily PPI dosing is standard inside H. pylori eradication therapy.\nجرعة PPI مرتين يومياً قياسية في H. pylori."
       },
-      "trap_ar": "اختيار metronidazole لأنه \"مشهور بالتفاعلات\".",
+      "trap_ar": "فخ الامتحان: لوم metronidazole ونسيان سمية tetracycline في الفشل الكلوي.",
       "source": "Toronto Consensus H. pylori 2016; tetracycline monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In severe renal impairment, TETRACYCLINE accumulates and exerts an anti-anabolic effect that worsens azotemia/uremia (unlike doxycycline, which does not require renal adjustment). Also review bismuth subsalicylate accumulation risk with the prescriber.",
+      "rule_en": "(1) Tetracycline renal rule: AVOID plain tetracycline in severe CKD (use doxycycline when clinically suitable, noting bismuth salicylate caution too!).",
+      "rule_ar": "(1) قاعدة التتراسيكلين في الكلى: تجنب tetracycline العادي في الفشل الكلوي الشديد (مع الانتباه أيضاً لـ bismuth في الكلى).",
+      "trap_en": "Exam trap: blaming metronidazole (C) simply because it is famous for interactions."
     },
     {
       "id": "RQ-MA06-001",
@@ -13530,5 +13630,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 352
+  "goldEnrichedCount": 377
 }
