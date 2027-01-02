@@ -2930,17 +2930,22 @@
         "E": "Hypoglycemia; avoid in diabetes"
       },
       "ans": "A",
-      "why_ar": "G-CSF بيوسع النخاع → bone pain؛ sickle cell = vaso-occlusive crisis.",
+      "why_ar": "(1) دواء Filgrastim (G-CSF) بيحفز تكاثر خلايا الدم البيضاء وتمدد نخاع العظم، فعشان كده ألم العظام هو أشهر عرض جانبي ليه (بيتعالج بأسيتامينوفين و/أو لوراتادين). (2) تجنبه تماماً أو بحذر شديد في أنيميا الخلايا المنجلية (Sickle cell) لأنه ممكن يطلق أزمة انسداد أوعية خطيرة (وتضخم أو تمزق بالطحال).",
       "wrong": {
-        "B": "ده من ondansetron.",
-        "C": "ده من chemo مش filgrastim.",
-        "D": "مش من آثار filgrastim المعروفة.",
-        "E": "filgrastim مالوش تأثير على السكر؛ أشهر عرض = ألم العظام، والحذر في sickle cell (أزمات) وتضخم/تمزق الطحال."
+        "B": "Constipation is typical of opioids/ondansetron, not filgrastim.\nالإمساك يخص الأفيونات والأوندانسيترون مش فيلجراستيم.",
+        "C": "Alopecia is caused by cytotoxic chemotherapy, not G-CSF.\nتساقط الشعر من الكيماوي مش من فيلجراستيم.",
+        "D": "QT prolongation is not the signature toxicity of filgrastim.\nإطالة QT ليس العرض المميز لفيلجراستيم.",
+        "E": "Hypoglycemia is not a classic filgrastim adverse effect.\nهبوط السكر ليس من آثار فيلجراستيم."
       },
-      "trap_ar": "يفتكر hair loss.",
+      "trap_ar": "استخدام اللوراتادين (مضاد هيستامين) لألم العظام مع G-CSF معلومة امتحانية عالية القيمة!",
       "source": "Neupogen PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Filgrastim (G-CSF) stimulates neutrophil proliferation and bone marrow expansion, so BONE PAIN is its most common adverse effect—manage with acetaminophen and/or loratadine (histamine-mediated bone pain pathway). (2) Avoid/use extreme caution in SICKLE CELL disease because G-CSF can precipitate severe vaso-occlusive crises (acute chest syndrome, splenic rupture).",
+      "rule_en": "Filgrastim (G-CSF) = Bone pain (acetaminophen/loratadine) + AVOID in sickle cell disease (vaso-occlusive crisis).",
+      "rule_ar": "دواء Filgrastim = ألم عظام (أسيتامينوفين أو لوراتادين) وتجنبه في الأنيميا المنجلية (خطر أزمة انسداد أوعية).",
+      "trap_en": "Loratadine (antihistamine) is a well-tested PEBC clinical pearl for G-CSF-induced bone pain refractory to acetaminophen!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-012",
@@ -2954,17 +2959,22 @@
         "E": "Thrombocytopenia"
       },
       "ans": "B",
-      "why_ar": "الـ WBC عالي بس ANC واطي → neutropenia، والمتابعة بالـ ANC.",
+      "why_ar": "(1) رغم إن إجمالي كرات الدم البيضاء (WBC) عالي (12)، فإن عدد الخلايا المتعادلة المطلق (ANC = 1.7) أقل من الطبيعي (2.8 إلى 7.7)، وده معناه نقص الخلايا المتعادلة (Neutropenia). (2) في متابعة الكلوزابين، بنعتمد دايماً على ANC مش WBC لوحده لأن الكلوزابين ممكن يسبب نقصاً خطيراً في النيتروفيل (Agranulocytosis).",
       "wrong": {
-        "A": "ANC 1.7 أقل من الطبيعي = neutropenia.",
-        "C": "WBC مش هو الأساس.",
-        "D": "الأرقام مش عن الهيموجلوبين؛ المشكلة ANC قليل.",
-        "E": "مفيش رقم صفائح؛ المشكلة نقص العدلات."
+        "A": "An ANC of 1.7 × 10^9/L is clearly below the normal range despite high total WBC.\nقيمة ANC = 1.7 أقل بوضوح من الطبيعي رغم ارتفاع WBC.",
+        "C": "Ignoring a low ANC on clozapine risks missing evolving life-threatening agranulocytosis.\nتجاهل انخفاض ANC مع الكلوزابين خطر قاتل.",
+        "D": "No hemoglobin or hematocrit values were given to diagnose anemia.\nلا توجد قيم هيموجلوبين لتشخيص أنيميا.",
+        "E": "No platelet count was provided to diagnose thrombocytopenia.\nلا توجد قيم صفائح دموية لتشخيص نقص الصفائح."
       },
-      "trap_ar": "WBC 12 = طبيعي/عالي فيطمن.",
+      "trap_ar": "الممتحن حط WBC عالي (12) جنب ANC واطي (1.7) عشان يخدع اللي بيبص على WBC فقط ويقول طبيعي!",
       "source": "Clozapine monitoring (Canada)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Despite an elevated total WBC count (12 × 10^9/L), the ABSOLUTE NEUTROPHIL COUNT (ANC = 1.7 × 10^9/L) is below the reference range (2.8 to 7.7 × 10^9/L), indicating NEUTROPENIA. (2) For clozapine monitoring, ALWAYS act on the ANC (NOT total WBC alone!), because clozapine can cause life-threatening agranulocytosis (severe neutropenia).",
+      "rule_en": "Clozapine hematologic monitoring = track ANC (not total WBC alone). Low ANC despite normal/high WBC = neutropenia!",
+      "rule_ar": "متابعة الكلوزابين = تابع ANC (مش WBC لوحده). انخفاض ANC يعني neutropenia حتى لو WBC عالي!",
+      "trap_en": "Examiners deliberately put \"WBC 12\" (high!) right next to low \"ANC 1.7\" to catch students who glance only at total WBC and pick \"leukocytosis — no action.\"",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-013",
@@ -2978,17 +2988,22 @@
         "E": "Hemolytic anemia"
       },
       "ans": "B",
-      "why_ar": "LNG-IUS بيقلل النزيف → السبب malabsorption.",
+      "why_ar": "(1) انخفاض الهيموجلوبين مع انخفاض الفيريتين يؤكد أنيميا نقص الحديد (عادة ميكروسيتيك، MCV قليل). (2) وبما إن اللولب الهرموني (LNG-IUS) أصلاً بيقلل دم الدورة الشهرية، فالسبب الحقيقي لنقص الحديد هنا هو سوء الامتصاص بسبب مرض السيلياك (Celiac disease).",
       "wrong": {
-        "A": "IUS مش بيعمل B12.",
-        "C": "مفيش نزيف كبير.",
-        "D": "الفيريتين واطي = نقص حديد؛ في anemia of chronic disease الفيريتين طبيعي/عالي، واللولب الهرموني بيقلل النزيف.",
-        "E": "ferritin واطي = iron deficiency."
+        "A": "Low ferritin confirms iron deficiency (microcytic), not macrocytic B12 deficiency, and LNG-IUS does not cause B12 loss.\nانخفاض الفيريتين يؤكد نقص حديد ميكروسيتيك مش B12.",
+        "C": "LNG-IUS markedly reduces menstrual bleeding rather than causing heavy blood loss.\nاللولب الهرموني بيقلل النزيف مش بيزوده.",
+        "D": "Anemia of chronic disease features normal or high ferritin, not low ferritin.\nأنيميا الأمراض المزمنة الفيريتين فيها طبيعي أو عالي مش قليل.",
+        "E": "Hemolytic anemia is typically normocytic/macrocytic with elevated reticulocytes/LDH/bilirubin and low haptoglobin, not low ferritin.\nالأنيميا التكسرية مش بتسبب انخفاض الفيريتين."
       },
-      "trap_ar": "يلوم الـ IUS.",
+      "trap_ar": "فرّق دايماً: اللولب الهرموني بيقلل نزيف الدورة؛ اللولب النحاسي بيزود نزيف الدورة!",
       "source": "CAG celiac",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Low hemoglobin plus low ferritin defines IRON-DEFICIENCY ANEMIA (classically microcytic, low MCV). (2) Because her levonorgestrel IUS (LNG-IUS) actually REDUCES menstrual blood loss, the underlying cause of iron deficiency is impaired duodenal/jejunal absorption from CELIAC disease (malabsorption).",
+      "rule_en": "Low Hb + low ferritin = microcytic iron deficiency anemia. LNG-IUS = less bleeding (copper IUD = MORE bleeding!). Celiac = malabsorption.",
+      "rule_ar": "انخفاض الهيموجلوبين والفيريتين = أنيميا نقص حديد (ميكروسيتيك). اللولب الهرموني بيقلل النزيف، والنحاسي بيزوده؛ والسيلياك يسبب سوء امتصاص.",
+      "trap_en": "Always contrast the two IUDs: LNG-IUS (Mirena/Kyleena) reduces menstrual bleeding, whereas COPPER IUD increases menstrual bleeding!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-014",
@@ -3002,17 +3017,22 @@
         "E": "Hemolysis"
       },
       "ans": "C",
-      "why_ar": "copper IUD = نزيف أكتر؛ LNG-IUS = أقل.",
+      "why_ar": "(1) عكس اللولب الهرموني (اللي بيقلل دم الدورة)، اللولب النحاسي (Copper IUD) بيزود غزارة ومدة الدورة الشهرية والمغص، وده أشهر سبب للأنيميا ونقص الحديد هنا.",
       "wrong": {
-        "A": "مش بيعمل أنيميا.",
-        "B": "كمية النحاس من اللولب ضئيلة ومش بتعمل تسمم؛ السبب زيادة الدورة.",
-        "D": "مالوش علاقة باللولب.",
-        "E": "اللولب النحاس مش بيكسر كرات الدم؛ هو بيزوّد كمية ومدة الدورة → نقص حديد من النزيف."
+        "A": "Folate excess does not cause anemia.\nزيادة الفوليك لا تسبب أنيميا.",
+        "B": "Copper IUDs act locally and do not cause systemic copper-toxicity anemia.\nاللولب النحاسي موضعي ولا يسبب تسمم نحاس عام.",
+        "D": "Copper IUDs are not associated with vitamin B12 deficiency.\nاللولب النحاسي لا يسبب نقص B12.",
+        "E": "Hemolysis is not the classic cause of anemia with a copper IUD.\nتكسر الدم مش هو السبب المعتاد مع اللولب النحاسي."
       },
-      "trap_ar": "يخلط بين النوعين.",
+      "trap_ar": "خيار \"تسمم النحاس\" فخ لفظي؛ اللولب النحاسي لا يسبب تسمماً بالنحاس بالدم.",
       "source": "SOGC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Unlike levonorgestrel IUS (which thins endometrium and reduces bleeding), a COPPER IUD causes heavier, longer, and more cramping menstrual periods—making heavy menstrual bleeding the most likely cause of her anemia (iron deficiency).",
+      "rule_en": "Copper IUD + anemia = Heavy menstrual bleeding (iron deficiency). LNG-IUS = decreased bleeding.",
+      "rule_ar": "لولب نحاسي مع أنيميا = نزيف دورة غزير (نقص حديد). اللولب الهرموني = بيقلل النزيف.",
+      "trap_en": "Option B (\"copper toxicity\") is a clever distractor—copper IUDs do not cause systemic copper toxicity anemia.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-015",
@@ -3026,17 +3046,22 @@
         "E": "1 week after starting"
       },
       "ans": "C",
-      "why_ar": "replete ferritin.",
+      "why_ar": "(1) الهيموجلوبين بيرجع طبيعي الأول، لكن مخزون الحديد في الجسم (الفيريتين) بيفضل فاضي. عشان كده لازم نكمل حبوب الحديد لمدة حوالي 3 شهور بعد ما الهيموجلوبين يبقى طبيعي عشان نملى المخزون ونمنع رجوع الأنيميا.",
       "wrong": {
-        "A": "قليل؛ الـHb محتاج أسابيع يتصلح وبعدين 3 شهور لملء المخزون.",
-        "B": "مش مدى الحياة؛ بنكمل ~3 شهور بعد ما الـHb يرجع طبيعي لملء المخزون، وبعدها نعالج سبب النزيف.",
-        "D": "stores لسه فاضية.",
-        "E": "قليل جدًا؛ لسه المخزون فاضي."
+        "A": "Two weeks barely starts reticulocytosis and leaves severe anemia/depleted stores.\nأسبوعين مدة قصيرة جداً لا تكفي لملء المخزون.",
+        "B": "Lifelong iron is unnecessary unless chronic ongoing loss/malabsorption cannot be corrected.\nالحديد مدى الحياة غير مطلوب إلا مع فقدان دم مزمن أو سوء امتصاص دائم.",
+        "D": "Stopping immediately once Hb normalizes leaves ferritin depleted, leading to rapid relapse.\nالتوقف فور طبيعية الهيموجلوبين بيسيب الفيريتين فاضي والأنيميا بترجع.",
+        "E": "One week is far too short for either Hb recovery or store repletion.\nأسبوع واحد غير كافٍ إطلاقاً."
       },
-      "trap_ar": "يوقف أول ما Hb يتظبط.",
+      "trap_ar": "التوقف أول ما الهيموجلوبين يبقى طبيعي أشهر غلطة؛ لازم 3 شهور زيادة لملء المخزون.",
       "source": "CBS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Hemoglobin normalizes first, while bone marrow iron stores (ferritin) remain depleted. Therefore, continue oral iron for approximately 3 MONTHS AFTER hemoglobin normalizes (usually ~6 months total) to fully replenish iron stores and prevent relapse.",
+      "rule_en": "Oral iron duration = continue ~3 months AFTER Hb normalizes to replete ferritin stores.",
+      "rule_ar": "مدة حبوب الحديد = استمر حوالي 3 شهور بعد رجوع الهيموجلوبين طبيعياً لملء مخزون الفيريتين.",
+      "trap_en": "Option D (\"stop once Hb is normal\") is the classic relapse mistake—ferritin is still empty when Hb first normalizes!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-016",
@@ -3050,17 +3075,22 @@
         "E": "Platelets"
       },
       "ans": "D",
-      "why_ar": "ferritin.",
+      "why_ar": "(1) تحليل الفيريتين (Ferritin) هو أدق وأفضل تحليل لقياس مخزون الحديد الكلي في الجسم. انخفاضه يؤكد نقص الحديد.",
       "wrong": {
-        "A": "MCV بيصغر متأخر.",
-        "B": "الهيموجلوبين بيقل متأخر بعد ما المخزون يخلص.",
-        "C": "حديد الدم بيتغير يوميًا ومع الأكل؛ مش بيعكس المخزون.",
-        "E": "مش مقياس للحديد."
+        "A": "MCV reflects RBC size and drops late in iron deficiency (also low in thalassemia).\nحجم الكرات MCV بيتأثر متأخر وكمان بيقل في الثلاسيميا.",
+        "B": "Hemoglobin drops only after iron stores are exhausted and is nonspecific for iron deficiency.\nالهيموجلوبين بينزل متأخر ومش خاص بنقص الحديد فقط.",
+        "C": "Serum iron fluctuates markedly diurnally and after meals, making it unreliable alone.\nالحديد الحر في الدم بيتذبذب جداً ومش موثوق لوحده.",
+        "E": "Platelets are not a direct measure of iron stores (may reactively rise in iron deficiency).\nالصفائح الدموية ليست مقياساً لمخزون الحديد."
       },
-      "trap_ar": "serum iron.",
+      "trap_ar": "معلومة مهمة: مع الالتهابات المزمنة ممكن الفيريتين يبان طبيعي كذباً، فبنبص كمان على TSAT.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Serum FERRITIN is the single BEST and most specific blood test reflecting total body iron STORES. Low ferritin (<30 mcg/L, or higher cutoff in inflammation) confirms iron deficiency.",
+      "rule_en": "Best lab for iron stores = FERRITIN (note: ferritin is an acute-phase reactant, so inflammation/infection can falsely elevate it).",
+      "rule_ar": "أفضل تحليل لمخزون الحديد = الفيريتين (انتبه: قد يعلى كذباً مع الالتهابات لأنه بروتين طور حاد).",
+      "trap_en": "Clinical exam pearl: if a patient has chronic inflammation/CKD, ferritin may look falsely normal—check TSAT (transferrin saturation) alongside it!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-017",
@@ -3074,17 +3104,22 @@
         "E": "Polysaccharide iron (100% but per mg labelled)"
       },
       "ans": "A",
-      "why_ar": "fumarate 33 > sulfate 20 > gluconate 12.",
+      "why_ar": "(1) نسبة الحديد العنصري في الأملاح الفموية: فيومارات الحديدوز (Ferrous fumarate) ~33% (الـ 300 مجم فيه ~100 مجم عنصري) أعلى من كبريتات الحديدوز (Sulfate) ~20% (~60 مجم) أعلى من جلوكونات الحديدوز (Gluconate) ~12% (~35 مجم). (2) لاحظ إن Iron sucrose وريدي فقط.",
       "wrong": {
-        "B": "20% أقل من الفيومارات (33%).",
-        "C": "ده حديد وريدي، مش ملح بالفم.",
-        "D": "12% أقل نسبة.",
-        "E": "labelled as elemental."
+        "B": "Ferrous sulfate contains ~20% elemental iron (lower than fumarate's ~33%).\nكبريتات الحديدوز فيها ~20% فقط (أقل من فيومارات 33%).",
+        "C": "Iron sucrose is an intravenous (IV) iron preparation, not an oral iron salt.\nIron sucrose حديد وريدي وليس أقراص.",
+        "D": "Ferrous gluconate contains ~12% elemental iron (lowest among the 3 common ferrous salts).\nجلوكونات الحديدوز فيها ~12% فقط (الأقل بينهم).",
+        "E": "Polysaccharide iron complex labels reflect elemental mg directly; ferrous fumarate is the highest-% standard ferrous salt.\nمركب السكريد متعدد الحديد يُحسب بالمجم العنصري مباشرة ومش هو أعلى نسبة ملح حديدوز."
       },
-      "trap_ar": "sulfate.",
+      "trap_ar": "احفظ الترتيب 33 و20 و12 — بيتكرر كتير جداً في حسابات البيبك!",
       "source": "CPS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Comparing oral ferrous salt percentage by weight: FERROUS FUMARATE ~33% elemental iron (300 mg gives ~100 mg elemental) > ferrous sulfate ~20% (300 mg gives ~60 mg) > ferrous gluconate ~12% (300 mg gives ~35 mg). (2) Note: iron sucrose is IV only, and polysaccharide iron is labelled directly by elemental mg rather than being a higher-% ferrous salt.",
+      "rule_en": "Oral iron % elemental: Fumarate 33% > Sulfate 20% > Gluconate 12% (F > S > G!).",
+      "rule_ar": "نسبة الحديد العنصري: فيومارات 33% أكبر من سلفيت 20% أكبر من جلوكونات 12% (F ثم S ثم G).",
+      "trap_en": "Memorize the mnemonic F > S > G (33 > 20 > 12)—super frequent PEBC calculation/salt-conversion test!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-018",
@@ -3125,17 +3160,22 @@
         "E": "Switch to folate"
       },
       "ans": "B",
-      "why_ar": "B12 = macrocytic.",
+      "why_ar": "(1) لما أنيميا نقص الحديد ما تتحسنش على الحبوب، أول خطوة هي البحث عن السبب: الالتزام (بسبب تعب المعدة؟)، عوائق الامتصاص (مع PPI أو كالسيوم أو لبن أو شاي/قهوة أو مضاد حموضة؟)، واستبعاد نزيف مستمر خفي أو سوء امتصاص (سيلياك).",
       "wrong": {
-        "A": "مش iron deficiency treatment.",
-        "C": "قبل ما نعرف السبب.",
-        "D": "نقص B12 بيعمل أنيميا كبيرة الخلايا (macrocytic)، مش صغيرة.",
-        "E": "الفولات للأنيميا كبيرة الخلايا؛ الأول نشوف الالتزام والامتصاص والنزيف."
+        "A": "EPO is for CKD/select oncology anemia, not initial workup of unresponsive oral iron.\nإريثروبويتين ليس الخطوة الأولى هنا.",
+        "C": "Stopping iron leaves the underlying iron deficiency untreated.\nإيقاف الحديد بيترك الأنيميا بدون علاج.",
+        "D": "Vitamin B12 deficiency causes macrocytic anemia, not microcytic anemia.\nنقص B12 يسبب أنيميا كبيرة الكرات مش صغيرة.",
+        "E": "Folate deficiency causes macrocytic anemia, not microcytic anemia.\nنقص الفوليك يسبب أنيميا كبيرة الكرات مش صغيرة."
       },
-      "trap_ar": "B12.",
+      "trap_ar": "أوعى تضيف B12 أو فوليك؛ الاتنين بيعملوا أنيميا كبيرة الكرات (Macrocytic) مش ميكروسيتيك!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When microcytic iron-deficiency anemia fails to improve on oral iron, the FIRST step is to investigate reversible causes: check adherence (GI upset?), absorption barriers (taking with PPI, calcium, dairy, tea/coffee, antacids?), and rule out ongoing occult blood loss (e.g., GI bleed/heavy menses) or malabsorption (celiac disease) — also consider non-iron causes like thalassemia.",
+      "rule_en": "Oral iron failure = Check (1) adherence, (2) absorption inhibitors (PPI/Ca/tea/antacids), (3) ongoing blood loss / malabsorption (celiac).",
+      "rule_ar": "فشل حبوب الحديد = راجع (1) الالتزام، (2) عوائق الامتصاص (PPI وكالسيوم وشاي ومضاد حموضة)، (3) نزيف مستمر أو سوء امتصاص.",
+      "trap_en": "Don't jump to B12 or folate—both cause MACROCYTIC (high MCV) anemia, not microcytic!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-020",
@@ -3203,17 +3243,22 @@
         "E": "Liver failure"
       },
       "ans": "B",
-      "why_ar": "IF.",
+      "why_ar": "(1) جراحة تكميم أو تحويل مسار المعدة بتقلل حمض المعدة (اللازم لفصل B12 من الأكل) وبتقلل العامل الداخلي (Intrinsic factor - IF) اللازم لامتصاص B12. (2) العلاج والوقاية: جرعة عالية بالفم (1,000 إلى 2,000 ميكروجرام يومياً — بتمتص سلبياً ~1% بدون IF) أو حقن IM/SC.",
       "wrong": {
-        "A": "الفولات بتقل بعد العملية مش بتزيد؛ وزيادتها تخبّي نقص B12 مش تسببه.",
-        "C": "العكس: الحمض بيقل بعد العملية.",
-        "D": "بعد التحويل بيحصل نقص حديد مش زيادة؛ ومالوش علاقة بامتصاص B12.",
-        "E": "الكبد مش السبب؛ السبب قلة الحمض والـintrinsic factor بعد تصغير المعدة."
+        "A": "Folate excess does not cause B12 deficiency (it can only mask B12 anemia hematologically while neuropathy progresses).\nزيادة الفوليك مش بتسبب نقص B12.",
+        "C": "Gastric bypass reduces, not increases, gastric acid exposure.\nالجراحة بتقلل الحمض مش بتزوده.",
+        "D": "Iron excess does not cause B12 deficiency (bypass patients actually risk iron deficiency too).\nزيادة الحديد مش بتحصل؛ بالعكس ممكن يقل هو كمان.",
+        "E": "Liver failure is not the mechanism of post-bypass B12 deficiency.\nفشل الكبد مش هو السبب هنا."
       },
-      "trap_ar": "none.",
+      "trap_ar": "السر إن ~1% من جرعة 1,000 إلى 2,000 ميكروجرام بالفم بيمتص بالانتشار السلبي ويكفي الاحتياج اليومي تماماً.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Gastric bypass surgery bypasses much of the stomach and proximal small intestine, reducing both gastric acid (needed to cleave B12 from food proteins) and INTRINSIC FACTOR (IF, needed for active ileal B12 absorption). (2) Treat/prevent with high-dose ORAL B12 (1,000 to 2,000 mcg/day, absorbed passively ~1% without IF!) OR parenteral IM/deep SC B12.",
+      "rule_en": "Gastric bypass = less gastric acid + less intrinsic factor, causing B12 deficiency. Replace with high-dose oral (1 to 2 mg/d) or IM/SC B12.",
+      "rule_ar": "جراحة تحويل مسار المعدة = نقص الحمض والعامل الداخلي، فيسبب نقص B12. يعوض بـ B12 فموي جرعة عالية (1 إلى 2 مجم يومياً) أو حقن.",
+      "trap_en": "Remember why oral works even without IF: ~1% passive diffusion of 1,000 to 2,000 mcg equals 10 to 20 mcg/day (exceeding the ~2.4 mcg/day RDA)!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-023",
@@ -3227,17 +3272,22 @@
         "E": "Vitamin K"
       },
       "ans": "C",
-      "why_ar": "B12 حيواني.",
+      "why_ar": "(1) فيتامين B12 موجود طبيعياً تقريباً في المصادر الحيوانية فقط (لحوم، أسماك، بيض، ألبان). النظام النباتي الصرف (Vegan) بيحتاج مكمل فيتامين B12 (أو أطعمة مدعمة) لمنع الأنيميا وتلف الأعصاب.",
       "wrong": {
-        "A": "موجود في الحبوب.",
-        "B": "موجود في النبات.",
-        "D": "beta-carotene نباتي.",
-        "E": "موجود في الخضار."
+        "A": "Niacin is abundant in plant foods (grains, legumes, nuts).\nالنياسين متوفر بكثرة في النباتات.",
+        "B": "Vitamin C is abundant in fruits and vegetables.\nفيتامين C متوفر بكثرة في الفواكه والخضروات.",
+        "D": "Plant-derived beta-carotene provides ample vitamin A precursors in vegan diets.\nالبيتا كاروتين النباتي يغطي احتياج فيتامين A.",
+        "E": "Vitamin K1 is abundant in leafy green vegetables.\nفيتامين K موجود بكثرة في الخضروات الورقية."
       },
-      "trap_ar": "none.",
+      "trap_ar": "افتكر كمان أشهر أدوية تنقص B12: الميتفورمين والاستخدام المزمن لـ PPI.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Natural dietary vitamin B12 is found almost exclusively in ANIMAL-derived foods (meat, fish, eggs, dairy). A strict vegan diet requires reliable VITAMIN B12 supplementation (or fortified foods) to prevent macrocytic anemia and irreversible neurologic damage.",
+      "rule_en": "Strict vegan diet = MUST supplement Vitamin B12 (animal-sourced vitamin).",
+      "rule_ar": "النظام النباتي الصرف (Vegan) = يجب تعويض فيتامين B12 (مصدر حيواني فقط).",
+      "trap_en": "Easy high-yield nutrition item—also watch metformin and long-term PPIs as classic drug causes of B12 deficiency!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-029",
@@ -3251,17 +3301,22 @@
         "E": "Start ropinirole high dose"
       },
       "ans": "A",
-      "why_ar": "augmentation مع dopamine agonists.",
+      "why_ar": "(1) في متلازمة تململ الساقين (RLS)، افحص الفيريتين الأول — وادي حديد لو الفيريتين 75 ميكروجرام/لتر أو أقل (حتى لو مفيش أنيميا!). (2) الإرشادات الحديثة بتفضل الجابابينتينويد (gabapentin أو pregabalin) كخط أول بدل محفزات الدوبامين (ropinirole) بسبب خطر التفاقم (Augmentation). وتجنب مضادات الهيستامين (diphenhydramine) ومضادات الدوبامين (haloperidol) والكافيين.",
       "wrong": {
-        "B": "مضادات الهيستامين بتسوّء RLS.",
-        "C": "مضادات الدوبامين بتسوّء RLS.",
-        "D": "الكافيين بيسوّء الأعراض.",
-        "E": "الجرعة العالية من dopamine agonists بتعمل augmentation (الأعراض تسوء)."
+        "B": "First-generation antihistamines (diphenhydramine) dramatically WORSEN RLS symptoms!\nمضادات الهيستامين المهدئة (diphenhydramine) بتسوء أعراض RLS جداً!",
+        "C": "Antidopaminergics (haloperidol) block dopamine and trigger/worsen RLS.\nمضادات الدوبامين (haloperidol) بتزود RLS بشدة.",
+        "D": "Caffeine worsens RLS symptoms and disrupts sleep.\nالكافيين بيسوء أعراض RLS ويقطع النوم.",
+        "E": "High-dose ropinirole risks severe augmentation and impulse-control disorders; gabapentinoids are now preferred first-line.\nالجرعة العالية من ropinirole بتعمل تفاقم للمرض ومشاكل تحكم بالدوافع."
       },
-      "trap_ar": "dopamine agonist first.",
+      "trap_ar": "تحديث مهم: محفزات الدوبامين تراجعت بسبب ظاهرة Augmentation؛ الجابابينتينويد دلوقتي هي الخط الأول!",
       "source": "AASM 2024",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For Restless Legs Syndrome (RLS), check serum FERRITIN first—give iron supplementation if ferritin is <=75 mcg/L (even without overt anemia!). (2) Current guidelines (AASM 2024/2025) favor GABAPENTINOIDS (gabapentin, pregabalin, gabapentin enacarbil) as FIRST-LINE pharmacotherapy over dopamine agonists (ropinirole, pramipexole) due to high augmentation risk. Avoid offending triggers: antihistamines (diphenhydramine), antidopaminergics (haloperidol, metoclopramide), SSRIs/SNRIs, and caffeine/alcohol.",
+      "rule_en": "RLS stepwise: check ferritin (iron if <=75 mcg/L); 1st-line = gabapentinoids (avoid dopamine-agonist augmentation); avoid diphenhydramine/antidopaminergics/caffeine.",
+      "rule_ar": "متلازمة RLS: افحص الفيريتين (حديد لو 75 أو أقل)؛ خط أول = gabapentin أو pregabalin؛ تجنب diphenhydramine وhaloperidol والكافيين.",
+      "trap_en": "Big 2024/2025 RLS guideline update: dopamine agonists (ropinirole/pramipexole) were downgraded due to augmentation—gabapentinoids now lead first-line!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-030",
@@ -3275,17 +3330,22 @@
         "E": "For cataract"
       },
       "ans": "B",
-      "why_ar": "zinc → copper deficiency.",
+      "why_ar": "(1) مكمل العين AREDS2 فيه جرعة عالية من الزنك (80 مجم/يوم)، والزنك بيمنع امتصاص النحاس في الأمعاء فممكن يسبب أنيميا نقص النحاس ونقص كرات الدم البيضاء. (2) عشان كده بيضيفوا 2 مجم نحاس لمنع نقص النحاس الناتج عن الزنك.",
       "wrong": {
-        "A": "النحاس في AREDS2 مالوش دور في الكوليسترول؛ اتضاف عشان جرعة الزنك العالية بتعمل نقص نحاس وأنيميا.",
-        "C": "الهدف منع نقص النحاس من الزنك.",
-        "D": "النحاس مش للصبغة؛ لمنع نقص النحاس من الزنك.",
-        "E": "AMD مش cataract."
+        "A": "Copper is not added to AREDS2 for cholesterol lowering.\nالنحاس مش بيتضاف لخفض الكوليسترول.",
+        "C": "Antioxidant vitamins C/E and lutein/zeaxanthin serve the antioxidant role; copper specifically offsets zinc.\nمضادات الأكسدة هي فيتامين C وE ولوتين؛ النحاس موجود لتعويض الزنك.",
+        "D": "Copper is not added primarily as an eye pigment (lutein/zeaxanthin serve macular pigment).\nالصبغة هي لوتين وزياكسانثين مش النحاس.",
+        "E": "AREDS2 is for intermediate/advanced age-related macular degeneration (AMD), not cataract prevention.\nAREDS2 للضمور البقعي مش المياه البيضاء."
       },
-      "trap_ar": "none.",
+      "trap_ar": "معلومة إضافية مهمة: AREDS2 شال البيتا كاروتين (خطر سرطان الرئة بالمدخنين) وحط lutein مع zeaxanthin.",
       "source": "AREDS2",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The AREDS2 eye supplement contains a high dose of ZINC (80 mg/day, or sometimes 25 mg in alternate formulations), which induces intestinal metallothionein and blocks copper absorption—potentially causing copper-deficiency ANEMIA and leukopenia. (2) Therefore, 2 mg of COPPER is added strictly to prevent zinc-induced copper deficiency.",
+      "rule_en": "AREDS2 copper (2 mg) = prevents ZINC-induced copper-deficiency anemia.",
+      "rule_ar": "النحاس في مكمل AREDS2 (2 مجم) = لمنع أنيميا نقص النحاس الناتجة عن الجرعة العالية من الزنك.",
+      "trap_en": "Also remember AREDS2 replaced beta-carotene (lung cancer risk in smokers!) with lutein + zeaxanthin.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-034",
@@ -3299,17 +3359,22 @@
         "E": "Heme iron polypeptide"
       },
       "ans": "A",
-      "why_ar": "رخيص وفعال.",
+      "why_ar": "(1) لمريض أنيميا نقص حديد بدون تأمين دوائي، أملاح الحديدوز بالفم (sulfate أو fumarate) مرة يومياً أو يوم بعد يوم هي الأرخص والأكثر فعالية (الجرعة يوم بعد يوم بتحسن الامتصاص وبتقلل تعب المعدة).",
       "wrong": {
-        "B": "الوريدي غالي ومحتاج عيادة؛ مش أول خط.",
-        "C": "أقل elemental وأغلى.",
-        "D": "أغلى بدون فايدة مثبتة.",
-        "E": "أغلى بدون ميزة واضحة."
+        "B": "IV iron sucrose is very expensive and reserved for intolerance, severe malabsorption, or urgent need.\nالحديد الوريدي غالي جداً ومخصص لحالات عدم التحمل أو سوء الامتصاص.",
+        "C": "Ferrous gluconate liquid is pricier per elemental mg and stains teeth.\nالشراب أغلى لكل مجم عنصري وبيصبغ الأسنان.",
+        "D": "Polysaccharide-iron complex costs substantially more without better efficacy than ferrous salts.\nمركب السكريد أغلى من غير ميزة فعالية واضحة.",
+        "E": "Heme iron polypeptide is expensive with limited added benefit over generic ferrous sulfate/fumarate.\nحديد الهيم غالي ومش أحسن بوضوح من الأملاح العادية."
       },
-      "trap_ar": "أحدث = أحسن.",
+      "trap_ar": "حديد الهيم ومركبات السكريد أغلى بكتير من غير ما تدّي فعالية أعلى.",
       "source": "CBS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For a patient with iron-deficiency anemia and NO drug insurance, oral FERROUS SALTS (sulfate or fumarate) taken once daily or on ALTERNATE DAYS are the most cost-effective, well-proven first-line option (alternate-day dosing improves fractional absorption and reduces GI upset!).",
+      "rule_en": "Most cost-effective iron therapy = Oral ferrous sulfate or fumarate (once daily or alternate-day dosing).",
+      "rule_ar": "أوفر وأفضل علاج للحديد = كبريتات أو فيومارات الحديدوز بالفم (يومياً أو يوم بعد يوم).",
+      "trap_en": "Heme iron polypeptide and polysaccharide-iron complex are MUCH more expensive without superior efficacy over standard ferrous salts.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-041",
@@ -3323,17 +3388,22 @@
         "E": "Oral folate"
       },
       "ans": "B",
-      "why_ar": "بديل الأقراص: 1000 mcg IM/SC شهري (بعد loading لو فيه نقص).",
+      "why_ar": "(1) عند التحويل من أقراص B12 إلى حقن، البروتوكول الكندي المعتاد للمداومة هو 1,000 ميكروجرام IM (أو تحت الجلد العميق) مرة واحدة شهرياً (بعد جرعات تحميل لو فيه نقص حديث).",
       "wrong": {
-        "A": "جرعة قليلة جدًا.",
-        "C": "يومي للتحميل بس؛ الصيانة شهرية.",
-        "D": "قليل جدًا.",
-        "E": "بيخفي الأنيميا ويسيب الضرر العصبي."
+        "A": "10 mcg weekly is grossly subtherapeutic compared with 1,000 mcg monthly.\n10 ميكروجرام أسبوعياً جرعة قليلة جداً.",
+        "C": "Daily IM 1,000 mcg forever is excessive (only used briefly during initial loading if severely deficient).\nالحقن اليومي للأبد مبالغ فيه ومش مطلوب.",
+        "D": "100 mcg yearly is far too low and too infrequent.\n100 ميكروجرام سنوياً غير كافٍ إطلاقاً.",
+        "E": "Oral folate does NOT treat vitamin B12 deficiency and risks masking anemia while permanent neuropathy progresses!\nالفوليك لا يعالج نقص B12 وممكن يخفي الأنيميا ويسيب تلف الأعصاب يزيد!"
       },
-      "trap_ar": "none.",
+      "trap_ar": "متخلطش بين التحميل اليومي (للبداية) والجرعة الشهرية للمداومة.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When switching from oral cyanocobalamin tablets to injections, the standard Canadian parenteral regimen is cyanocobalamin 1,000 mcg IM (or deep SC) MONTHLY for maintenance (after an initial daily/weekly loading series if newly deficient).",
+      "rule_en": "Injectable B12 maintenance = 1,000 mcg IM (or deep SC) MONTHLY.",
+      "rule_ar": "حقن B12 للمداومة = 1,000 ميكروجرام بالعضل أو تحت الجلد العميق شهرياً.",
+      "trap_en": "Don't confuse daily loading (for acute/severe deficiency) with monthly lifelong maintenance.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-042",
@@ -3347,17 +3417,22 @@
         "E": "Microcytic anemia"
       },
       "ans": "A",
-      "why_ar": "MCV عالي = macrocytic؛ اللون عادة normochromic. نبحث عن B12/folate/كحول/كبد/أدوية.",
+      "why_ar": "(1) فيريتين طبيعي مع هيموجلوبين طبيعي مع MCV عالي = كبر حجم الكرات المعزول (Macrocytosis normochromic). (2) دور على الأسباب: نقص B12 أو فوليك، الكحول، أمراض الكبد، قصور الغدة الدرقية، أو أدوية (ميثوتريكسات، هيدروكسي يوريا، TMP-SMX).",
       "wrong": {
-        "B": "مش تشخيص من MCV.",
-        "C": "ferritin طبيعي.",
-        "D": "hypochromic = iron.",
-        "E": "MCV عالي = macrocytosis، مش صغيرة."
+        "B": "Hemolytic anemia is not confirmed with normal Hb and isolated high MCV.\nالهيموجلوبين الطبيعي لا يؤكد أنيميا تكسرية.",
+        "C": "Iron deficiency presents with LOW ferritin and LOW (microcytic) MCV.\nنقص الحديد بيكون مع فيريتين وMCV قليلين.",
+        "D": "Normal hemoglobin rules out calling this \"anemia,\" and macrocytosis is typically normochromic.\nالهيموجلوبين الطبيعي ينفي تسميتها أنيميا.",
+        "E": "Microcytic anemia means LOW MCV (<80 fL), not high MCV.\nالميكروسيتيك معناها MCV قليل مش عالي."
       },
-      "trap_ar": "\"hypochromic\" بيتلخبط مع macrocytic.",
+      "trap_ar": "متسميهاش \"أنيميا\" طالما السؤال قايل إن الهيموجلوبين طبيعي!",
       "source": "TC anemia · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Normal ferritin + normal hemoglobin + elevated MCV = isolated MACROCYTOSIS (normochromic). (2) Always investigate common causes: vitamin B12 or folate deficiency, excessive alcohol use, liver disease, hypothyroidism, and drugs (methotrexate, hydroxyurea, zidovudine, TMP-SMX, phenytoin).",
+      "rule_en": "High MCV + normal Hb = Macrocytosis (check B12, folate, alcohol, liver, TSH, drugs like MTX/hydroxyurea).",
+      "rule_ar": "ارتفاع MCV مع هيموجلوبين طبيعي = Macrocytosis (راجع B12 وفوليك وكحول وكبد وغدة درقية وأدوية زي MTX).",
+      "trap_en": "Do not call it \"anemia\" when hemoglobin is explicitly stated as NORMAL!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-043",
@@ -3371,17 +3446,22 @@
         "E": "IV bolus only"
       },
       "ans": "B",
-      "why_ar": "pernicious = مفيش intrinsic factor → امتصاص ضعيف؛ IM شهري للمداومة. oral 1000–2000 mcg يومي ممكن (امتصاص passive ~1%).",
+      "why_ar": "(1) الأنيميا الخبيثة (Pernicious anemia) هي تدمير مناعي لخلايا المعدة وفقدان العامل الداخلي (IF). (2) العلاج المعتمد: حقن 1,000 ميكروجرام بالعضل أو تحت الجلد العميق (تحميل ثم شهرياً)، أو أقراص جرعة عالية 1,000 إلى 2,000 ميكروجرام يومياً (تمتص سلبياً ~1% بدون الحاجة لـ IF).",
       "wrong": {
-        "A": "folate لوحده يخبي الـ anemia ويسيب الأعصاب تبوظ.",
-        "C": "المشكلة نقص B12 من غياب intrinsic factor؛ الحديد والفوليك مش علاج.",
-        "D": "جرعة RDA مش هتمتص.",
-        "E": "B12 مش بيتدّى IV bolus روتينيًا (بيطلع في البول بسرعة)؛ المعتاد IM/SC، أو oral جرعة عالية 1000–2000 mcg كبديل."
+        "A": "Folic acid alone corrects anemia temporarily while irreversible B12 neuropathy progresses silently!\nالفوليك لوحده خطر لأنه بيخفي الأنيميا ويسيب تلف الأعصاب الدائم يزيد.",
+        "C": "Iron and folic acid do not replace missing vitamin B12.\nالحديد والفوليك لا يعوضان B12.",
+        "D": "Low RDA oral dosing (2.4 mcg/d) cannot be absorbed without intrinsic factor.\nالجرعة اليومية الصغيرة 2.4 ميكروجرام مش بتمتص بدون IF.",
+        "E": "IV bolus cyanocobalamin is rapidly cleared renally and is not standard therapy.\nالحقن الوريدي بيخرج بسرعة من الكلى ومش معتمد."
       },
-      "trap_ar": "folic acid يصلح الدم بس يسيب neuropathy.",
+      "trap_ar": "ممنوع علاج نقص B12 بالفوليك لوحده، وجرعة RDA (2.4 ميكروجرام) بتفشل مع فقدان IF.",
       "source": "TC · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Pernicious anemia involves autoimmune destruction of parietal cells, causing loss of intrinsic factor (IF). (2) Standard replacement is IM (or deep SC) cyanocobalamin 1,000 mcg (daily/weekly loading then monthly), OR high-dose ORAL cyanocobalamin 1,000 to 2,000 mcg DAILY (relies on ~1% passive diffusion independent of IF—proven equally effective for maintenance!).",
+      "rule_en": "Pernicious anemia B12 replacement = IM/deep SC 1,000 mcg (loading then monthly) OR high-dose oral 1 to 2 mg daily (~1% passive absorption).",
+      "rule_ar": "علاج الأنيميا الخبيثة = حقن 1,000 ميكروجرام (تحميل ثم شهري) أو أقراص جرعة عالية 1 إلى 2 مجم يومياً (امتصاص سلبي ~1%).",
+      "trap_en": "NEVER treat B12 deficiency with folic acid alone (masks anemia while neurologic damage becomes irreversible!), and RDA oral 2.4 mcg fails without IF.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-050",
@@ -3395,17 +3475,22 @@
         "E": "Weight loss"
       },
       "ans": "C",
-      "why_ar": "AIs: arthralgia، osteoporosis، hot flashes. tamoxifen: VTE وendometrial cancer.",
+      "why_ar": "(1) الأناستروزول (Anastrozole) مثبط للأروماتاز (AI) لسرطان الثدي الإيجابي للهرمونات بعد انقطاع الطمث. لأنه بيقفل تصنيع الإستروجين، أشهر أعراضه الجانبية: آلام وتيبس المفاصل (Arthralgia)، الهبات الساخنة، وفقدان كثافة العظام والهشاشة (نراقب BMD). (2) فرّقه عن tamoxifen (SERM): سرطان بطانة الرحم وخطر الجلطات (VTE) أعلى.",
       "wrong": {
-        "A": "ده خطر tamoxifen، مش AIs.",
-        "B": "tamoxifen هو اللي خطر الجلطة فيه أعلى.",
-        "D": "الأنيميا مش عرض مميز للـAIs؛ المميز ألم/تيبّس المفاصل وهشاشة العظام.",
-        "E": "مش عرض مميز؛ AIs بتعمل arthralgia وفقد عظم وهبّات سخونة، وممكن زيادة كوليسترول."
+        "A": "Endometrial cancer risk is elevated with tamoxifen, NOT aromatase inhibitors.\nسرطان الرحم يخص tamoxifen مش أناستروزول.",
+        "B": "VTE/DVT risk is higher with tamoxifen than with aromatase inhibitors.\nخطر الجلطات أعلى مع tamoxifen مقارنة بمثبطات الأروماتاز.",
+        "D": "Anemia is not a hallmark adverse effect of anastrozole.\nالأنيميا ليست العرض المميز لأناستروزول.",
+        "E": "Weight loss is not a classic toxicity of aromatase inhibitors.\nخسارة الوزن ليست عرضاً كلاسيكياً لمثبطات الأروماتاز."
       },
-      "trap_ar": "endometrial cancer.",
+      "trap_ar": "المقارنة الذهبية: مثبطات الأروماتاز بتتعب المفاصل والعظم؛ تاموكسيفين بيرفع خطر الجلطات وسرطان الرحم.",
       "source": "CPS · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Anastrozole is an aromatase inhibitor (AI) used in postmenopausal ER-positive breast cancer. Because it profoundly suppresses residual estrogen, its hallmark adverse effects are ARTHRALGIA/JOINT STIFFNESS (often a major adherence barrier!), hot flashes, and accelerated BONE LOSS/OSTEOPOROSIS (monitor BMD; optimize Ca/Vit D; consider bisphosphonate/denosumab). (2) Contrast with tamoxifen (SERM): endometrial cancer and HIGHER VTE/DVT risk!",
+      "rule_en": "Aromatase inhibitors (anastrozole, letrozole, exemestane) = Arthralgia + Osteoporosis/bone loss (monitor BMD). Tamoxifen = Endometrial cancer + VTE.",
+      "rule_ar": "مثبطات الأروماتاز (anastrozole وletrozole وexemestane) = ألم مفاصل وهشاشة عظام (تابع BMD). تاموكسيفين = سرطان رحم وجلطات.",
+      "trap_en": "Classic oncology comparison pair: AIs hurt joints & bones; Tamoxifen raises VTE & endometrial cancer (and protects bone in postmenopausal women!).",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-065",
@@ -3419,17 +3504,22 @@
         "E": "Normal saline minibag"
       },
       "ans": "A",
-      "why_ar": "الأدوية الخطرة (cytotoxic زي docetaxel) بتتحضر في Class II biological safety cabinet (vertical flow) لحماية المحضّر والبيئة. التانيين non-hazardous في horizontal LAF.",
+      "why_ar": "(1) الدوسيتاكسيل (Docetaxel) علاج كيماوي خطر (Cytotoxic). حسب معايير NAPRA للتحضير المعقم للأدوية الخطرة، لازم يتحضر داخل خزانة أمان بيولوجي Class II (ضغط سلبي وتدفق هواء رأسي) لحماية الصيدلي والبيئة.",
       "wrong": {
-        "B": "غلط: pamidronate مش من الأدوية الخطرة اللي محتاجة BSC.",
-        "C": "غلط: الـ TPN معقم بس مش خطر؛ horizontal LAF.",
-        "D": "غلط: الحديد مش cytotoxic ومش من قائمة الأدوية الخطرة، فمش محتاج BSC.",
-        "E": "غلط: محلول الملح مش دوا خطر، فبيتحضر في horizontal LAF عادي."
+        "B": "Pamidronate is a bisphosphonate, not a classic cytotoxic chemotherapy agent requiring hazardous-drug BSC containment like docetaxel.\nباميدرونات مش كيماوي سام للخلايا زي دوسيتاكسيل.",
+        "C": "TPN is a non-hazardous sterile preparation compounded in a standard LAFW/PEC.\nالتغذية الوريدية غير خطرة وتُحضر في كابينة معقمة عادية.",
+        "D": "Iron sucrose is a non-hazardous parenteral product.\nالحديد الوريدي منتج غير خطر.",
+        "E": "Normal saline minibags are non-hazardous sterile fluids.\nمحلول الملح غير خطر."
       },
-      "trap_ar": "افتكار إن الـ TPN محتاج BSC لأنه معقد.",
+      "trap_ar": "المحاليل غير الخطرة (TPN والملح والحديد الوريدي) بتتحضر في كابينة تدفق هواء عادية مش خزانة الأدوية الخطرة.",
       "source": "NAPRA Model Standards – hazardous sterile preparations · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) DOCETAXEL is a hazardous cytotoxic chemotherapy agent (taxane). Per NAPRA/USP <800> sterile hazardous-drug compounding standards, it MUST be prepared in a negative-pressure Class II BIOLOGICAL SAFETY CABINET (vertical airflow) to protect compounding staff and the environment from cytotoxic exposure.",
+      "rule_en": "Hazardous sterile drug (e.g., docetaxel) = Class II Biological Safety Cabinet (BSC, vertical airflow, negative pressure).",
+      "rule_ar": "دواء معقم خطر (مثل docetaxel) = خزانة أمان بيولوجي Class II (ضغط سلبي وتدفق رأسي).",
+      "trap_en": "Non-hazardous sterile products (TPN, saline minibag, iron sucrose, most supportive infusions) use regular laminar airflow hoods (LAFW), NOT hazardous BSCs.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-075",
@@ -3443,17 +3533,22 @@
         "E": "Levoleucovorin is a different salt and cannot be used"
       },
       "ans": "A",
-      "why_ar": "folinic acid = leucovorin (5-formyl THF) = rescue بعد high-dose methotrexate، ومع 5-FU لتقوية مفعوله. مش زي folic acid لأنه ما بيحتاجش dihydrofolate reductase.",
+      "why_ar": "(1) حمض الفولينيك (Folinic acid) هو الاسم المرادف بالظبط لـ Leucovorin (calcium folinate). (2) بيُستخدم كـ إنقاذ/ترياق بعد الميثوتريكسات (بجرعات عالية أو خطأ جرعة يومية)، وكمان لتقوية مفعول 5-FU في أورام الجهاز الهضمي. ممنوع الخلط بينه وبين حمض الفوليك العادي!",
       "wrong": {
-        "B": "غلط: cyanocobalamin ده فيتامين B12 مش فولات.",
-        "C": "غلط: folic acid محتاج DHFR عشان يتحول للشكل النشط، فمش بيعمل rescue من methotrexate.",
-        "D": "غلط: methylfolate شكل تاني من الفولات ومش هو folinic acid.",
-        "E": "غلط: levoleucovorin هو الـ isomer النشط من نفس الدوا، والجملة دي مش اسم الدوا المطلوب."
+        "B": "Cyanocobalamin is vitamin B12, unrelated to folinic acid.\nسيانوكوبالامين هو فيتامين B12.",
+        "C": "Folic acid is NOT interchangeable with folinic acid (leucovorin), as folic acid requires DHFR activation.\nحمض الفوليك ليس بديلاً للفولينيك لأنه يحتاج إنزيم DHFR.",
+        "D": "Methylfolate is L-5-MTHF, not the standard leucovorin (calcium folinate) drug product.\nميثيل فولات مش هو نفسه دواء Leucovorin.",
+        "E": "Levoleucovorin is the active L-isomer (half dose), NOT an unusable salt—and racemic leucovorin IS standard folinic acid.\nليفولوكوفورين هو الأيزومر النشط مش ملح ممنوع، وLeucovorin هو الاسم الصح."
       },
-      "trap_ar": "افتكار إن folinic = folic acid.",
+      "trap_ar": "تحذير تشابه أسماء عالي الخطورة: Folinic acid (Leucovorin) مختلف تماماً عن Folic acid العادي!",
       "source": "Leucovorin calcium product monograph (Health Canada) · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) FOLINIC ACID is the exact synonym for LEUCOVORIN (calcium folinate, 5-formyl tetrahydrofolate). (2) It is used both as rescue therapy after high-dose/accidental-overdose methotrexate (bypasses DHFR blockade) and to potentiate fluorouracil (5-FU) in GI oncology. Do NOT confuse it with plain FOLIC ACID!",
+      "rule_en": "Folinic acid = LEUCOVORIN (calcium folinate). NEVER substitute plain folic acid!",
+      "rule_ar": "حمض الفولينيك (Folinic acid) = Leucovorin. لا يُستبدل بحمض الفوليك العادي أبداً!",
+      "trap_en": "High-alert look-alike/sound-alike warning: Folinic acid (leucovorin) vs Folic acid — completely different emergency rescue activity!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-081",
@@ -3467,17 +3562,22 @@
         "E": "Low serum ferritin"
       },
       "ans": "E",
-      "why_ar": "الـ ferritin أدق تحليل لمخزون الحديد (أقل من 30 µg/L = نقص). في نقص الحديد: MCV قليل، TIBC عالي، ferritin قليل.",
+      "why_ar": "(1) انخفاض الفيريتين في الدم (أقل من 30 ميكروجرام/لتر) هو أدق وأفضل فحص مسحي لنقص الحديد أثناء الحمل (الصورة الكاملة: فيريتين قليل، MCV قليل، TIBC عالي، TSAT قليل).",
       "wrong": {
-        "A": "غلط: الهيموجلوبين بيقل متأخر وفي أنيميات كتير.",
-        "B": "غلط: الـ reticulocytes بتقل أو بتبقى طبيعية في نقص الحديد.",
-        "C": "غلط: نقص الحديد بيعمل MCV قليل (microcytic) مش عالي.",
-        "D": "غلط: TIBC بيعلى في نقص الحديد مش بيقل."
+        "A": "Low hemoglobin alone is nonspecific and drops late (normal mild hemodilution also occurs in pregnancy).\nالهيموجلوبين لوحده غير نوعي وينزل متأخر.",
+        "B": "Reticulocytes are typically low/inappropriately normal in untreated iron deficiency (not high).\nالخلايا الشبكية لا ترتفع في نقص الحديد قبل العلاج.",
+        "C": "High MCV suggests macrocytic anemia (B12/folate), not iron deficiency.\nارتفاع MCV يشير لـ B12 أو فوليك مش نقص حديد.",
+        "D": "Iron deficiency produces HIGH TIBC (not low TIBC).\nنقص الحديد بيرفع TIBC مش بيخفضه."
       },
-      "trap_ar": "TIBC بيتحرك عكس الـ ferritin.",
+      "trap_ar": "احذر الخيار D (انخفاض TIBC): في نقص الحديد TIBC بيعلى؛ انخفاضه يخص أنيميا الأمراض المزمنة.",
       "source": "CPS/Therapeutic Choices iron deficiency · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Low SERUM FERRITIN (<30 mcg/L) is the single best, most specific screening test for iron deficiency in pregnancy (classic full panel: low ferritin, low MCV, high TIBC, low TSAT).",
+      "rule_en": "Iron deficiency screening in pregnancy = Serum FERRITIN (<30 mcg/L). Also TIBC rises in iron deficiency!",
+      "rule_ar": "فحص نقص الحديد في الحمل = الفيريتين في الدم (أقل من 30). وافتكر إن TIBC بيرتفع في نقص الحديد!",
+      "trap_en": "Watch option D (\"low TIBC\")—TIBC is HIGH (elevated transferrin trying to grab any available iron) in iron deficiency, whereas low TIBC suggests anemia of chronic disease!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-082",
@@ -3491,17 +3591,22 @@
         "E": "Take it with an antacid"
       },
       "ans": "B",
-      "why_ar": "لو الحديد بيتعب المعدة: نقلل الجرعة أو نديه يوم بعد يوم، ونأخده مع الأكل (الامتصاص بيقل شوية بس الالتزام أهم). نتجنب اللبن والـ antacids.",
+      "why_ar": "(1) لو حبوب الحديد بتتعب المعدة أثناء الحمل، الحل إننا نقلل الجرعة أو ناخدها يوم بعد يوم، وناخدها مع الأكل أو بعده. صحيح الأكل بيقلل الامتصاص شوية بس الالتزام بالعلاج أهم بكتير من إيقافه.",
       "wrong": {
-        "A": "غلط: الكالسيوم في اللبن بيقلل امتصاص الحديد.",
-        "C": "غلط: الحديد ضروري في الحمل؛ نظبط طريقة الأخذ مش نوقف.",
-        "D": "غلط: مضاعفة الجرعة هتزود أعراض المعدة.",
-        "E": "غلط: الـ antacids بتقلل الامتصاص بشكل كبير."
+        "A": "Milk contains calcium that chelates iron and strongly inhibits absorption.\nاللبن فيه كالسيوم بيرتبط بالحديد ويمنع امتصاصه.",
+        "C": "Stopping iron leaves maternal and fetal iron deficiency untreated.\nإيقاف الحديد بيترك الأم والجنين بدون علاج.",
+        "D": "Doubling the dose worsens nausea, constipation, and GI intolerance.\nمضاعفة الجرعة بتزود الغثيان والإمساك جداً.",
+        "E": "Antacids raise gastric pH and bind iron, drastically reducing absorption.\nمضادات الحموضة بتقلل امتصاص الحديد جداً."
       },
-      "trap_ar": "\"على معدة فاضية\" هو الأمثل للامتصاص، لكن مع عدم التحمل الأكل أفضل.",
+      "trap_ar": "فرّق بين الأكل العادي (مقبول لتحسين التحمل) وبين اللبن والكالسيوم ومضادات الحموضة (لازم نتجنبهم تماماً).",
       "source": "SOGC; Therapeutic Choices iron · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When nausea/GI upset threatens adherence to oral iron during pregnancy, use a LOWER dose (or ALTERNATE-day dosing) and take it WITH or after meals. Although food modestly reduces absorption, consistent adherence beats abandoning iron entirely!",
+      "rule_en": "Oral iron GI intolerance = Lower dose / alternate-day dosing + take with/after food (avoid milk/antacids/tea/calcium!).",
+      "rule_ar": "عدم تحمل حبوب الحديد بالمعدة = قلل الجرعة أو خدها يوم بعد يوم مع الأكل (تجنب اللبن ومضادات الحموضة والشاي والكالسيوم!).",
+      "trap_en": "Always separate general food (acceptable fallback for adherence) from MILK, CALCIUM, and ANTACIDS (strong chelators—still avoid!).",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-083",
@@ -3515,17 +3620,22 @@
         "E": "About 180 mg"
       },
       "ans": "A",
-      "why_ar": "ferrous gluconate ≈ 12% حديد = 35 mg لكل 300 mg × 3 = 105 mg. (sulfate 300 mg ≈ 60 mg، fumarate 300 mg ≈ 100 mg).",
+      "why_ar": "(1) جلوكونات الحديدوز فيها حوالي 12% حديد عنصري (يعني القرص 300 مجم فيه ~35 مجم حديد عنصري). (2) اضرب في 3 مرات يومياً: 35 × 3 = 105 مجم حديد عنصري يومياً! (3) للمقارنة: 300 مجم sulfate = ~60 مجم عنصري (20%)؛ 300 مجم fumarate = ~100 مجم عنصري (33%).",
       "wrong": {
-        "B": "غلط: 900 mg وزن الملح الكلي مش الحديد.",
-        "C": "غلط: 300 mg ده لو كان fumarate (100 × 3).",
-        "D": "غلط: 60 mg ده sulfate لقرص واحد بس.",
-        "E": "غلط: 180 mg ده لو كان sulfate (60 × 3)."
+        "B": "900 mg is the total salt weight (300 mg × 3), NOT elemental iron.\n900 مجم ده وزن الملح الكلي مش الحديد العنصري.",
+        "C": "300 mg/day matches ferrous fumarate 300 mg TID (3 × ~100 mg), not gluconate.\n300 مجم دي جرعة فيومارات 3 مرات يومياً مش جلوكونات.",
+        "D": "60 mg equals a single 300 mg ferrous sulfate tablet, not TID gluconate.\n60 مجم تعادل قرص واحد من كبريتات الحديدوز.",
+        "E": "180 mg matches ferrous sulfate 300 mg TID (3 × ~60 mg), not gluconate.\n180 مجم دي جرعة كبريتات الحديدوز 3 مرات يومياً مش جلوكونات."
       },
-      "trap_ar": "كل ملح حديد ليه نسبة مختلفة؛ fumarate أعلى، gluconate أقل.",
+      "trap_ar": "الخيار B (900 مجم) فخ حساب وزن الملح (300×3) بدل الحديد العنصري!",
       "source": "CPS iron products · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Ferrous gluconate contains ~12% elemental iron (~35 mg elemental iron per 300 mg tablet). (2) Multiply by 3 doses per day: 35 mg × 3 = 105 mg elemental iron per day! (3) Quick comparison: 300 mg ferrous sulfate ≈ 60 mg elemental (20%); 300 mg ferrous fumarate ≈ 100 mg elemental (33%).",
+      "rule_en": "Elemental iron math per 300 mg tab: Gluconate ~35 mg (12%), Sulfate ~60 mg (20%), Fumarate ~100 mg (33%).",
+      "rule_ar": "حساب الحديد العنصري لكل قرص 300 مجم: جلوكونات ~35 مجم (12%)، سلفيت ~60 مجم (20%)، فيومارات ~100 مجم (33%).",
+      "trap_en": "Option B (900 mg) is the classic trap of multiplying salt weight (300 × 3) instead of elemental iron!",
+      "gold": true
     },
     {
       "id": "RQ-CNS-029",
@@ -13195,5 +13305,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 277
+  "goldEnrichedCount": 299
 }
