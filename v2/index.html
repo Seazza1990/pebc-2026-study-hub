@@ -1717,8 +1717,25 @@
     return null;
   }
 
+  let famExcOnly = false;
+
   function renderFamCardsHtml(list) {
     if (!list.length) return `<div class="empty">لا توجد عائلات أو حزم مطابقة للبحث.</div>`;
+    if (famExcOnly) {
+      return list.map(f => `
+        <article class="rule-card" style="border-color:rgba(245,158,11,0.45)">
+          <div class="rule-badges" style="margin-bottom:5px;flex-wrap:wrap">
+            <span class="chip teal">${esc(f.cat)}</span>
+            <span class="chip t1">${esc(f.suffix)}</span>
+            <span class="chip" style="background:var(--gold-soft);border-color:rgba(245,158,11,0.45);color:var(--gold)">👑 الاستثناء الذهبي</span>
+          </div>
+          <h3 class="rule-title-en" style="margin-bottom:6px">${esc(f.name)}</h3>
+          ${(f.exc_en || f.exc_ar) ? `<div style="background:var(--gold-soft);border:1px solid rgba(245,158,11,0.40);border-radius:10px;padding:8px 10px">
+            ${f.exc_en ? `<div style="direction:ltr;text-align:left;font-size:12.6px;font-weight:700;line-height:1.5;color:var(--text);margin-bottom:4px">👑 ${esc(f.exc_en)}</div>` : ""}
+            ${f.exc_ar ? `<div style="direction:rtl;text-align:right;font-size:12.8px;line-height:1.65;color:var(--text);padding-top:4px;border-top:1px dashed rgba(245,158,11,0.35)">${esc(f.exc_ar)}</div>` : ""}
+          </div>` : ""}
+        </article>`).join("");
+    }
     return list.map(f => {
       const eqRaw = String(f.examQ || "");
       const eqIdx = eqRaw.indexOf("Answer:");
@@ -1733,6 +1750,13 @@
                </div>`
             : `<div style="direction:ltr;text-align:left;font-size:12px;background:rgba(56,189,248,0.11);border:1px solid rgba(56,189,248,0.36);border-radius:8px;padding:7px 9px;margin-bottom:${(f.trap || f.canada) ? "6px" : "0"}"><strong>🎯 How PEBC Asks It:</strong> ${esc(eqRaw)}</div>`)
         : "";
+      const excHtml = (f.exc_en || f.exc_ar)
+        ? `<div style="background:var(--gold-soft);border:1px solid rgba(245,158,11,0.45);border-radius:10px;padding:8px 10px;margin-bottom:6px">
+             <div style="font-size:11.5px;font-weight:800;color:var(--gold);margin-bottom:3px">👑 الاستثناء الذهبي · Golden Exception</div>
+             ${f.exc_en ? `<div style="direction:ltr;text-align:left;font-size:12.4px;font-weight:700;line-height:1.5;color:var(--text);margin-bottom:4px">${esc(f.exc_en)}</div>` : ""}
+             ${f.exc_ar ? `<div style="direction:rtl;text-align:right;font-size:12.5px;line-height:1.65;color:var(--text);padding-top:4px;border-top:1px dashed rgba(245,158,11,0.32)">${esc(f.exc_ar)}</div>` : ""}
+           </div>`
+        : "";
       return `
         <article class="rule-card">
           <div class="rule-badges" style="margin-bottom:6px;flex-wrap:wrap">
@@ -1742,6 +1766,7 @@
           </div>
           <h3 class="rule-title-en">${esc(f.name)}</h3>
           ${f.signature ? `<div style="direction:ltr;text-align:left;font-size:11.5px;font-weight:700;color:var(--accent-strong);background:rgba(20,184,166,0.09);border:1px solid rgba(20,184,166,0.28);border-radius:8px;padding:5px 8px;margin-bottom:6px">★ ${esc(f.signature)}</div>` : ""}
+          ${excHtml}
           <div class="en-box" style="margin-bottom:6px"><strong>Examples:</strong> ${esc(f.examples)}<br>${esc(f.en)}</div>
           <div class="ar-box" style="margin-bottom:${(eqHtml || f.trap || f.canada) ? "6px" : "0"};line-height:1.75">${formatFamAr(f.ar)}</div>
           ${eqHtml}
@@ -1779,7 +1804,7 @@
         if (!q) return true;
         const hay = [
           f.cat, f.suffix, f.name, f.examples, f.signature || "",
-          f.en, f.ar, f.examQ || "", f.trap || "", f.canada || "",
+          f.en, f.ar, f.exc_en || "", f.exc_ar || "", f.examQ || "", f.trap || "", f.canada || "",
           (f.keywords || []).join(" "), (f.topics || []).join(" ")
         ].join(" ").toLowerCase();
         return hay.includes(q);
@@ -1835,10 +1860,13 @@
       </details>
       <div class="hero" style="margin-bottom:10px">
         <h1>💊 عائلات الأدوية وحزم الأمراض (${fams.length})</h1>
-        <p>محدّثة طبقًا للبروتوكول الكندي 2025–2027 • تغطي كل مواضيع المراحل 0–12 (${famOnlyCount} عائلة دوائية • ${kitCount} حزمة مرضية • ${fams.length} سؤال تدريب تفاعلي «🎯 How PEBC Asks It»).</p>
+        <p>محدّثة طبقًا للبروتوكول الكندي 2025–2027 • تغطي كل مواضيع المراحل 0–12 (${famOnlyCount} عائلة دوائية • ${kitCount} حزمة مرضية • ${fams.length} استثناء ذهبي 👑 • ${fams.length} سؤال تفاعلي).</p>
+      </div>
+      <div style="margin-bottom:8px;display:flex;gap:8px;align-items:center">
+        <button id="famExcToggle" type="button" class="fbtn ${famExcOnly ? "active" : ""}" style="flex:1;padding:9px 12px;font-weight:800;border-color:rgba(245,158,11,0.55);background:${famExcOnly ? "rgba(245,158,11,0.22)" : "var(--gold-soft)"};color:var(--gold)">👑 ${famExcOnly ? "إظهار الكروت الكاملة" : "وضع القراءة السريعة: الاستثناءات الذهبية فقط (" + fams.length + ")"}</button>
       </div>
       <div style="position:relative;margin-bottom:8px">
-        <input class="search-input" id="famSearch" type="text" inputmode="search" style="margin-bottom:0;padding-left:38px" placeholder="ابحث: pril, neffy, CSR 2026, zopiclone, NNT, SOR/2026-96..." value="${esc(famQuery)}">
+        <input class="search-input" id="famSearch" type="text" inputmode="search" style="margin-bottom:0;padding-left:38px" placeholder="ابحث: steride, FGA, MAOI, tamoxifen, mycin, neffy, zopiclone..." value="${esc(famQuery)}">
         <button id="famClear" type="button" aria-label="مسح البحث" style="position:absolute;left:8px;top:50%;transform:translateY(-50%);border:none;background:rgba(255,255,255,0.12);color:var(--text);border-radius:999px;width:24px;height:24px;font-size:13px;cursor:pointer;display:${famQuery ? "inline-flex" : "none"};align-items:center;justify-content:center">✕</button>
       </div>
       <div class="filter-bar">
@@ -1851,6 +1879,7 @@
     const famCountEl = $("famCount");
     const finp = $("famSearch");
     const fclr = $("famClear");
+    const fexc = $("famExcToggle");
     const refreshFamList = () => {
       const filtered = getFiltered();
       famCountEl.textContent = `يعرض ${filtered.length} من ${fams.length} عائلة / حزمة مرضية`;
@@ -1858,6 +1887,13 @@
       fclr.style.display = famQuery ? "inline-flex" : "none";
       bindTopicChips(famListEl);
     };
+    fexc.addEventListener("click", () => {
+      famExcOnly = !famExcOnly;
+      fexc.classList.toggle("active", famExcOnly);
+      fexc.style.background = famExcOnly ? "rgba(251,191,36,0.24)" : "rgba(251,191,36,0.09)";
+      fexc.textContent = famExcOnly ? "👑 إظهار الكروت الكاملة" : `👑 وضع القراءة السريعة: الاستثناءات الذهبية فقط (${fams.length})`;
+      refreshFamList();
+    });
     finp.addEventListener("input", (e) => {
       famQuery = e.target.value;
       refreshFamList();
@@ -2765,6 +2801,17 @@
         </div>
       </div>
       <div class="phases-grid">
+        <a class="phase-tile audited" href="https://pebc.ca/wp-content/uploads/pdfs/Sample%20Question%20PDFs/Pharmacist%20Qual%20Exam%20Sample%20Questions%20-%20EN.pdf" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;border-color:rgba(239,68,68,0.45)">
+          <div class="pt-top">
+            <div class="pt-icon">🇨🇦</div>
+            <span class="pt-code">OFFICIAL PDF</span>
+          </div>
+          <div class="pt-title-ar">أسئلة PEBC الرسمية (سبتمبر 2026)</div>
+          <div class="pt-title-en" style="direction:rtl;text-align:right">رابط مباشر للموقع الرسمي pebc.ca — احفظ نسخة PDF شخصية على جهازك</div>
+          <div class="pt-stats">
+            <span class="chip" style="border-color:rgba(239,68,68,0.4)">رابط رسمي خارجي ↗</span>
+          </div>
+        </a>
         <button class="phase-tile audited" id="goLabQuizFromMocks" style="border-color:rgba(56,189,248,0.5)">
           <div class="pt-top">
             <div class="pt-icon">🎯</div>
