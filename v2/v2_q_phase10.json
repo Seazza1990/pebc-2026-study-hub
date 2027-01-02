@@ -1511,17 +1511,21 @@
         "E": "Dehydration only"
       },
       "ans": "A",
-      "why_ar": "anticholinergics بتمنع العرق → heat stroke؛ طوارئ.",
+      "why_ar": "مريض كبير سن بياخد مضادات كولين (anticholinergics) في يوم حر، وجاي بجلد سخن وناشف (مفيش عرق!) وارتباك ذهنى—ده ضربة شمس حرجة (heat stroke — طوارئ 911 وتبريد سريع!) لأن مضادات الكولين بتمنع التعرق وتحبس الحرارة جوه الجسم!",
       "wrong": {
-        "B": "الجلطة الدماغية مش بتعمل جلد سخن ناشف وحرارة عالية؛ الصورة = ضربة شمس (anticholinergic بيمنع العرق).",
-        "C": "محتاج serotonergic.",
-        "D": "مفيش جلد سخن ناشف.",
-        "E": "الجفاف أخف وبيبقى فيه عرق؛ الجلد السخن الناشف مع لخبطة = heat stroke."
+        "B": "Focal deficits mark stroke; hot dry skin plus confusion on anticholinergics in heat defines heat stroke.\nالسكتة بتعمل أعراض عصبية بؤرية مش جلد سخن ناشف في الحر.",
+        "C": "Serotonin syndrome causes clonus, hyperreflexia, and diaphoresis—NOT hot dry skin.\nمتلازمة السيروتونين بيكون معاها عرق غزير ورجفة مش جلد ناشف.",
+        "D": "Hypoglycemia causes cool clammy diaphoretic skin, not hot dry skin.\nهبوط السكر بيعمل عرق بارد مش جلد سخن ناشف.",
+        "E": "Confusion plus hot dry skin in heat represents heat stroke (a life-threatening emergency), not mild dehydration.\nضربة شمس طارئة مش مجرد جفاف بسيط."
       },
-      "trap_ar": "dehydration.",
+      "trap_ar": "تفسيرها كجفاف بسيط فقط بيأخر إسعاف ضربة الشمس القاتلة!",
       "source": "Heat illness",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "An elderly patient taking ANTICHOLINERGICS on a hot day presenting with HOT, DRY skin (impaired sweating!) and CONFUSION has life-threatening HEAT STROKE (medical emergency — call 911 and cool rapidly!). (1) Anticholinergic drugs block muscarinic sweat glands, preventing evaporative cooling and driving severe hyperthermia!",
+      "rule_en": "Anticholinergics + Hot Day + Hot Dry Skin + Confusion = HEAT STROKE (call 911 & cool immediately!).",
+      "rule_ar": "مضادات كولين في الحر مع جلد سخن ناشف وارتباك = ضربة شمس (heat stroke — طوارئ فورًا!).",
+      "trap_en": "Calling it \"dehydration only\" (option E) dangerously delays emergency rapid cooling for fatal heat stroke!"
     },
     {
       "id": "RQ-OTHER-030",
@@ -1535,17 +1539,21 @@
         "E": "Rosiglitazone (or amlodipine) → peripheral edema → furosemide added"
       },
       "ans": "E",
-      "why_ar": "cascade = آثار جانبية تتفسر كمرض جديد ويتعالج بدواء جديد. (donepezil الكلاسيكي = incontinence → oxybutynin، مش إمساك).",
+      "why_ar": "الـ prescribing cascade بيحصل لما أثر جانبي لدواء أول يتفسر غلط على إنه مرض جديد، فيتكتب له دواء تاني! (1) المثال الأشهر: amlodipine (أو rosiglitazone) يعمل تورم في الرجلين، فالدكتور يفتكره فشل قلب ويضيف furosemide! (2) أما إيقاف الستاتين أو تقليل metformin أو تحويل ACEi لـ ARB فده تصحيح سليم ومش cascade.",
       "wrong": {
-        "A": "إيقاف الدوا المسبب تعامل صح، مش cascade.",
-        "B": "ده تعامل صح مع العرض (تقليل الجرعة)، مش إضافة دوا لعلاج عرض دوا تاني.",
-        "C": "غلط؛ donepezil بيعمل إسهال مش إمساك.",
-        "D": "ده تعامل صح (تغيير الدوا)، مش cascade."
+        "A": "Stopping the offending statin appropriately resolves myalgia—NOT a prescribing cascade.\nوقف الستاتين تصحيح سليم مش cascade.",
+        "B": "Reducing metformin dose manages diarrhea—NOT adding a second drug.\nتقليل الجرعة مش cascade.",
+        "C": "Donepezil is a cholinergic drug that typically causes diarrhea and urinary incontinence (not constipation).\nدواء donepezil بيعمل إسهال وسلس بول مش إمساك.",
+        "D": "Switching ACE inhibitor to ARB appropriately eliminates the cough—NOT a cascade.\nالتحويل لـ ARB تصحيح سليم مش cascade."
       },
-      "trap_ar": "أي حاجة فيها 3 خطوات = cascade.",
+      "trap_ar": "الاختيار C فخ ذكي: التفاعل المشهور لـ donepezil هو سلس البول مع oxybutynin مش الإمساك!",
       "source": "Prescribing cascade concept · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A PRESCRIBING CASCADE occurs when an unrecognized ADVERSE EFFECT of Drug 1 is misinterpreted as a NEW medical condition and treated by adding Drug 2! (1) Textbook example: amlodipine (or rosiglitazone) causes peripheral edema, which is mistakenly treated with FUROSEMIDE! (2) Properly addressing Drug 1's side effect (stopping statin, lowering metformin, switching ACEi to ARB) is appropriate management—NOT a cascade!",
+      "rule_en": "Classic Prescribing Cascades (High-Yield PEBC): (1) Amlodipine edema treated with furosemide. (2) Donepezil urinary incontinence treated with oxybutynin. (3) Metoclopramide EPS treated with levodopa/benztropine. (4) NSAID hypertension treated with antihypertensive.",
+      "rule_ar": "أشهر أمثلة prescribing cascade في الامتحان: (1) تورم رجلين من amlodipine بيؤدي إلى إضافة furosemide. (2) سلس بول من donepezil بيؤدي إلى إضافة oxybutynin. (3) رعشة EPS من metoclopramide بتؤدي إلى إضافة levodopa. (4) ارتفاع ضغط من NSAID بيؤدي إلى إضافة دواء ضغط.",
+      "trap_en": "Watch out: option C says \"donepezil causing constipation\"—the classic donepezil cascade is cholinesterase-induced URINARY INCONTINENCE treated with oxybutynin (not constipation!)."
     },
     {
       "id": "RQ-OTHER-041",
@@ -1559,17 +1567,21 @@
         "E": "Metformin started for diabetes, then atorvastatin for LDL"
       },
       "ans": "B",
-      "why_ar": "prescribing cascade = عرض جانبي لدواء بيتفسّر كمرض جديد فيتكتب له دواء تاني. edema من amlodipine مش بيتعالج بـ diuretic؛ الحل تقليل الجرعة أو التغيير.",
+      "why_ar": "دواء amlodipine بيعمل تورم في الكاحل بسبب توسيع الشرايين، وإضافة furosemide لعلاج العرض الجانبي ده هو أشهر مثال لـ prescribing cascade! (1) الحل الصح: قلل جرعة amlodipine، أو غير العيلة، أو أضف ACEi/ARB (مش تضيف مدر بول!).",
       "wrong": {
-        "A": "غلط: علاج مرض حقيقي.",
-        "C": "غلط: ده titration طبيعي، مش cascade.",
-        "D": "غلط: ده علاج ربو منطقي، مش علاج عرض جانبي.",
-        "E": "غلط: دواءين لمرضين مختلفين، مش عرض جانبي."
+        "A": "Standard single-drug initiation—not a cascade.\nعلاج عادي مش cascade.",
+        "C": "Titrating the same medication—not a cascade.\nرفع جرعة نفس الدواء مش cascade.",
+        "D": "Stepwise asthma regimen—not treating an adverse drug effect.\nخطة علاج ربو عادية.",
+        "E": "Treating two separate cardiometabolic conditions (diabetes and dyslipidemia)—not a cascade.\nعلاج مرضين منفصلين."
       },
-      "trap_ar": "أي \"دواء بعد دواء\" مش cascade؛ لازم الثاني يعالج عرض جانبي للأول.",
+      "trap_ar": "مش أي دوايين ورا بعض يبقوا cascade—لازم التاني يكون بيعالج عرض جانبي للأول!",
       "source": "Beers / prescribing cascade literature · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Amlodipine (DHP CCB) causes vasodilatory ankle edema, and adding FUROSEMIDE to treat that unrecognized drug side effect is the #1 textbook PRESCRIBING CASCADE! (1) Correct fix: lower amlodipine dose, switch class, or add an ACEi/ARB (venodilation reduces CCB edema)—do NOT treat CCB edema with a loop diuretic!",
+      "rule_en": "Amlodipine Edema Fix: Lower dose, switch class, OR add ACEi/ARB — NEVER add furosemide (prescribing cascade!).",
+      "rule_ar": "حل تورم رجلين amlodipine: قلل الجرعة أو غير الدواء أو أضف ACEi/ARB — ممنوع furosemide!",
+      "trap_en": "Not every two-drug sequence is a prescribing cascade—Drug 2 must specifically treat an unrecognized adverse effect of Drug 1!"
     },
     {
       "id": "RQ-OTHER-058",
@@ -1583,17 +1595,21 @@
         "E": "Dispense in easy-open vials"
       },
       "ans": "A",
-      "why_ar": "الـ blister/compliance packs (بالتاريخ والوقت) أشهر حل لكبار السن مع أدوية كتير. ونعمل medication review لتقليل العدد.",
+      "why_ar": "لمسنة عايشة لوحدها وبتاخد أدوية كتير وبتنسى الجرعات، أفضل حل عملي لتحسين الالتزام هو تحضير الأدوية في عبوات تنظيم الجرعات (blister / compliance packs) مرتبة باليوم والوقت (مع مراجعة الأدوية لتبسيطها لو أمكن!).",
       "wrong": {
-        "B": "غلط: غير عملي ومش بيحل المشكلة.",
-        "C": "غلط: إيقاف الأدوية من غير الطبيب غير مسموح.",
-        "D": "غلط: ابنها ممكن يساعد، بس الحل الأول تغليف يسهّل عليها.",
-        "E": "غلط: الـ easy-open vial بيحل مشكلة الفتح (التهاب المفاصل) مش النسيان."
+        "B": "Coming to the pharmacy for every dose is impractical and restricts independence unnecessarily.\nغير عملي ويقيد استقلاليتها.",
+        "C": "Never stop prescribed medications without prescriber collaboration.\nممنوع وقف الأدوية من غير الطبيب.",
+        "D": "Removing her autonomy when compliance packaging supports independent adherence is inappropriate.\nلازم نحافظ على استقلاليتها طالما قادرة.",
+        "E": "Easy-open vials help manual dexterity/arthritis, NOT forgetting doses.\nمش بتحل مشكلة النسيان."
       },
-      "trap_ar": "easy-open vials مع إن المشكلة نسيان.",
+      "trap_ar": "الأغطية سهلة الفتح بتحل مشكلة المفاصل، مش مشكلة النسيان!",
       "source": "Canadian geriatric pharmacy practice · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For an elderly patient living independently who takes multiple drugs and FORGETS doses, the BEST practical adherence aid is dispensing medications in COMPLIANCE (BLISTER) PACKAGING organized by day and time (combined with a MedsCheck / medication review to simplify the regimen!).",
+      "rule_en": "Match Adherence Barrier to Aid: (1) Forgetfulness / polypharmacy = blister (compliance) pack + med review. (2) Arthritis / weak grip = easy-open caps.",
+      "rule_ar": "اختر الحل حسب السبب: (1) النسيان وتعدد الأدوية = blister pack مع مراجعة الأدوية. (2) صعوبة فتح العلب (التهاب مفاصل) = أغطية سهلة الفتح.",
+      "trap_en": "Option E (easy-open vials) solves hand arthritis, NOT forgetfulness!"
     },
     {
       "id": "RQ-OTHER-073",
@@ -1607,17 +1623,21 @@
         "E": "Hyperthermia"
       },
       "ans": "B",
-      "why_ar": "anticholinergic: \"hot as a hare, dry as a bone, red as a beet, blind as a bat (mydriasis), mad as a hatter, full as a flask\". الحدقة بتوسع مش بتضيق.",
+      "why_ar": "سؤال استثناء (EXCEPT) عن تسمم مضادات الكولين (anticholinergic toxidrome): (1) الأعراض الكلاسيكية: سخونية وجلد ناشف واحمرار وجفاف فم وزغللة مع اتساع حدقة العين (mydriasis) وهذيان واحتباس بول! (2) ضيق حدقة العين (miosis / pinpoint pupils) بيحصل مع الأفيونات ومُحفزات الكولين (cholinergics)—مش مضادات الكولين!",
       "wrong": {
-        "A": "مش ده: احتباس البول عرض أساسي.",
-        "C": "مش ده: جفاف الفم عرض أساسي في التسمم بمضادات الكولين (dry as a bone)، فهو موجود فعلاً ومش الاستثناء.",
-        "D": "مش ده: زغللة من توسع الحدقة وشلل التكيف.",
-        "E": "مش ده: ارتفاع الحرارة لأن العرق بيقل."
+        "A": "Urinary retention IS classic anticholinergic toxicity (wrong for EXCEPT).\nاحتباس البول من أعراضها.",
+        "C": "Dry mouth IS classic anticholinergic toxicity (wrong for EXCEPT).\nجفاف الفم من أعراضها.",
+        "D": "Blurred vision/mydriasis IS classic anticholinergic toxicity (wrong for EXCEPT).\nالزغللة من أعراضها.",
+        "E": "Hyperthermia IS classic anticholinergic toxicity (wrong for EXCEPT).\nارتفاع الحرارة من أعراضها."
       },
-      "trap_ar": "الخلط مع تسمم الأوبيويدز أو cholinergic (miosis).",
+      "trap_ar": "متعكسش ضيق الحدقة (أفيونات) مع اتساع الحدقة (مضادات كولين)!",
       "source": "Toxicology basics · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "This EXCEPT question tests the classic ANTICHOLINERGIC toxidrome: (1) \"Hot as a hare (hyperthermia), dry as a bone (dry mouth/dry skin), red as a beet (flushing), blind as a bat (MYDRIASIS — DILATED pupils!), mad as a hatter (delirium), full as a flask (urinary retention).\" (2) MIOSIS (pinpoint pupils) belongs to OPIOIDS and CHOLINERGICS—NOT anticholinergics!",
+      "rule_en": "Pupil Size Toxidrome Check: (1) MYDRIASIS (dilated) = anticholinergics, stimulants/sympathomimetics. (2) MIOSIS (pinpoint) = opioids, cholinergics (organophosphates).",
+      "rule_ar": "حجم حدقة العين في التسمم: (1) واسعة (mydriasis) = مضادات كولين ومنشطات. (2) ضيقة جدًا (miosis) = أفيونات ومحفزات كولين.",
+      "trap_en": "Don't flip miosis (opioids/cholinergics) and mydriasis (anticholinergics)!"
     },
     {
       "id": "RQ-OTHER-166",
@@ -1631,17 +1651,21 @@
         "E": "Review the blood glucose meter log at the next visit in 2 weeks"
       },
       "ans": "E",
-      "why_ar": "SOAP: S = اللي المريض قاله (أعراض، عادات)، O = قياسات ونتائج معمل، A = تقييم الصيدلي/المشكلة وسببها، P = اللي هيتعمل: تعديل دوا، تعليم، متابعة ومواعيدها.",
+      "why_ar": "توزيع أجزاء توثيق SOAP الطبي: (1) S (Subjective) = كلام المريض وأعراضه وعاداته. (2) O (Objective) = أرقام وتحاليل (A1C يساوي 8.2 في المية). (3) A (Assessment) = تقييم الصيدلي وتحديد المشكلة وسببها. (4) P (Plan) = خطة العمل والمتابعة (\"مراجعة قراءات السكر في الزيارة القادمة بعد أسبوعين\")!",
       "wrong": {
-        "A": "تاريخ الكحول اللي المريض حكاه مكانه Subjective.",
-        "B": "نتيجة المعمل بيانات موضوعية مكانها Objective.",
-        "C": "تفسير سبب المشكلة ده تقييم مكانه Assessment.",
-        "D": "ده كلام المريض عن أعراضه، فمكانه Subjective."
+        "A": "Self-reported alcohol habit belongs in Subjective (S).\nده في قسم S.",
+        "B": "Laboratory result (A1C 8.2 percent) belongs in Objective (O).\nده في قسم O.",
+        "C": "Causal interpretation (\"likely due to skipped meal\") belongs in Assessment (A).\nده في قسم A.",
+        "D": "Patient-reported shakiness symptom belongs in Subjective (S).\nده في قسم S."
       },
-      "trap_ar": "خلط الـ Assessment بالـ Plan.",
+      "trap_ar": "الاختيار C بيقول سبب المشكلة فده Assessment (A)—مراجعة القراءات بعد أسبوعين هي Plan (P)!",
       "source": "Pharmacy documentation (SOAP) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In SOAP clinical documentation: (1) S (Subjective) = patient-reported symptoms/habits (\"2 beers on weekends\", \"shakiness before lunch\"). (2) O (Objective) = measured data/labs (\"A1C is 8.2 percent\"). (3) A (Assessment) = clinical interpretation/cause (\"hypoglycemia likely due to skipped meal\"). (4) P (Plan) = action items, therapy changes, education, and follow-up (\"review blood glucose meter log at next visit in 2 weeks\")!",
+      "rule_en": "SOAP Note Quick Map: S = patient says; O = measured/labs; A = clinical judgment/cause; P = actions, drug changes, monitoring, follow-up!",
+      "rule_ar": "خريطة SOAP السريعة: S كلام المريض؛ O القياسات والتحاليل؛ A التقييم والسبب؛ P الإجراء والمتابعة!",
+      "trap_en": "Option C sounds actionable, yet stating the likely cause (\"due to a skipped meal\") is ASSESSMENT (A)—monitoring/follow-up (\"review meter log in 2 weeks\") is PLAN (P)!"
     },
     {
       "id": "RQ-ID-004",
@@ -5496,5 +5520,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 90
+  "goldEnrichedCount": 96
 }
