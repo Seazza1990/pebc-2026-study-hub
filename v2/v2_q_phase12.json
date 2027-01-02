@@ -23992,17 +23992,22 @@
         "E": "Submit as depression"
       },
       "ans": "C",
-      "why_ar": "veracity + fraud.",
+      "why_ar": "(1) إدخال bupropion في التأمين كأنه للاكتئاب مع إنه مكتوب لوقف التدخين ده احتيال تأميني (fraud) وخرق لمبدأ الصدق (veracity)، حتى لو الطبيب نفسه كتب كده! (2) ارفض الفوترة الخاطئة، اتكلم مع الطبيب بوضوح، وابحث عن تغطية شرعية أو بدائل مغطاة أو دفع خاص.",
       "wrong": {
-        "A": "تزوير للسجلات.",
-        "B": "تجاهل طلب الاحتيال مش كفاية؛ لازم نرفض ونتكلم مع الطبيب.",
-        "D": "احتيال تأميني (fraud): تغيير الدلالة أو بيانات الفاتورة جريمة ومخالفة مهنية.",
-        "E": "احتيال تأميني (fraud): تغيير الدلالة أو بيانات الفاتورة جريمة ومخالفة مهنية."
+        "A": "Altering the drug name falsifies prescription records and is illegal.\nتغيير اسم الدواء تزوير للسجلات.",
+        "B": "Ignoring a request to commit insurance fraud fails professional responsibility.\nتجاهل طلب الاحتيال مش كفاية؛ لازم الرفض والتوضيح للطبيب.",
+        "D": "Billing another patient profile is explicit insurance fraud.\nالفوترة على حساب مريض تاني احتيال صريح.",
+        "E": "Submitting as depression knowingly submits a false insurance claim.\nالفوترة كاكتئاب احتيال تأميني صريح."
       },
-      "trap_ar": "'المريض مستفيد'.",
+      "trap_ar": "مبرر \"المريض مستفيد\" عمره ما يبيح الاحتيال التأميني!",
       "source": "Ethics",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Submitting bupropion falsely under \"depression\" when prescribed for smoking cessation is insurance FRAUD and breaches veracity—even when the prescriber suggests it. (2) Refuse to submit a false indication, discuss with the prescriber honestly, and explore legitimate coverage options (cash pay, special authorization, or covered smoking-cessation therapy).",
+      "rule_en": "Never bill a false indication to secure insurance reimbursement—even if the prescriber asks; that is fraud.",
+      "rule_ar": "ممنوع تماماً فوترة تشخيص مزيف للتأمين حتى لو الطبيب طلب — ده احتيال تأميني (fraud).",
+      "trap_en": "Saying \"the patient benefits\" never excuses falsifying insurance claims.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-013",
@@ -24016,17 +24021,22 @@
         "E": "Manufacturer website"
       },
       "ans": "A",
-      "why_ar": "في كندا، CDA-AMC (المعروفة سابقاً بـ CADTH) هي الجهة الفيدرالية اللي بتصدر تقييمات الأدلة الصحية والتقنية (زي أجهزة قياس INR المنزلية) لخطط الأدوية العامة.",
+      "why_ar": "(1) في كندا، وكالة الأدوية الكندية CDA-AMC (المعروفة سابقاً باسم CADTH) هي الجهة الرسمية اللي بتقيّم الأدلة الطبية والاقتصادية للأدوية والتقنيات الصحية (زي أجهزة قياس INR المنزلية). (2) أما FDA فأمريكية، وNICE بريطانية، وموقع الشركة متحيز تجارياً.",
       "wrong": {
-        "B": "جهة أمريكية مش كندية.",
-        "C": "مش مصدر موثوق.",
-        "D": "جهة بريطانية.",
-        "E": "متحيز تجاريًا."
+        "B": "FDA is the US drug regulator, not the Canadian evidence agency.\nجهة أمريكية مش كندية.",
+        "C": "Wikipedia is not a reliable peer-reviewed evidence evaluation source.\nمش مصدر علمي موثوق.",
+        "D": "NICE serves the United Kingdom, not Canada.\nجهة بريطانية مش كندية.",
+        "E": "Manufacturer websites carry commercial bias.\nموقع الشركة متحيز تجارياً."
       },
-      "trap_ar": "FDA.",
+      "trap_ar": "متختارش FDA في أسئلة كندا؛ احفظ التحديث: CADTH اتغير اسمها سنة 2024 إلى CDA-AMC!",
       "source": "Drug information",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In Canada, Canada Drug Agency (CDA-AMC, formerly CADTH) evaluates clinical and cost-effectiveness evidence on drugs and health technologies (such as home INR testing devices) to guide public healthcare decision-making. (2) FDA is American, NICE is British, and manufacturer sites are commercially biased.",
+      "rule_en": "Canadian health technology assessment and evidence evaluation: CDA-AMC (formerly CADTH).",
+      "rule_ar": "تقييم التقنيات الصحية والأدلة الاقتصادية في كندا: CDA-AMC (CADTH سابقاً).",
+      "trap_en": "Do not pick FDA for Canadian evidence assessments—memorize the 2024 rebrand: CADTH became CDA-AMC!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-066",
@@ -24040,17 +24050,22 @@
         "E": "Tell the patient to pay or skip"
       },
       "ans": "D",
-      "why_ar": "وصول عادل للعلاج.",
+      "why_ar": "(1) لما المريض ميتحملش أقراص هشاشة العظام ومش قادر يتحمل تكلفة zoledronic acid الوريدي غير المغطى، مساعدته في الوصول العادل للعلاج بتجسّد مبدأ العدالة (justice). (2) الصح تطلب من الطبيب يقدم طلب تغطية استثنائية (special authorization / exception coverage) بشكل قانوني وسليم.",
       "wrong": {
-        "A": "احتيال تأميني (fraud): تغيير الدلالة أو بيانات الفاتورة جريمة ومخالفة مهنية.",
-        "B": "مش مستدام.",
-        "C": "غير كافي لهشاشة العظام.",
-        "E": "مش عادل قبل ما نجرب التغطية الاستثنائية."
+        "A": "Billing an uncovered drug falsely as covered constitutes insurance fraud.\nاحتيال تأميني صريح.",
+        "B": "Samples are temporary and unsustainable for long-term osteoporosis management.\nالعينات مش حل مستدام.",
+        "C": "Calcium alone is inadequate treatment for osteoporosis fracture prevention.\nالكالسيوم لوحده مش علاج كافي لهشاشة العظام.",
+        "E": "Dismissing the patient before pursuing exception coverage neglects fair access.\nمش عادل قبل تجربة التغطية الاستثنائية."
       },
-      "trap_ar": "none.",
+      "trap_ar": "ابعد عن \"فوتره كأنه مغطى\" (احتيال) أو \"اكتفي بالكالسيوم\" (غير كافي لهشاشة العظام).",
       "source": "Ethics",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a patient cannot tolerate oral bisphosphonates and IV zoledronic acid is not routinely listed, advocating for fair equitable access to needed therapy exemplifies JUSTICE. (2) Asking the prescriber to apply for special authorization or exception coverage pursues legitimate coverage fairly without committing fraud.",
+      "rule_en": "Fair access when first-line fails and second-line is unlisted: request prescriber-submitted special authorization (exception coverage).",
+      "rule_ar": "لتحقيق وصول عادل عند عدم تحمل الخط الأول: اطلب من الطبيب تقديم تغطية استثنائية (special authorization).",
+      "trap_en": "Never choose \"bill as covered\" (fraud) or \"switch to calcium only\" (inadequate osteoporosis protection).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-096",
@@ -24091,17 +24106,22 @@
         "E": "Health Canada Drug Product Database (DPD)"
       },
       "ans": "E",
-      "why_ar": "DPD فيه كل منتج متسوّق أو موقوف في كندا مع الـ DIN وحالته.",
+      "why_ar": "(1) قاعدة بيانات المنتجات الدوائية لـ Health Canada (DPD) هي المصدر الرسمي للتحقق هل دواء مسوّق حالياً أو اتوقف أو اتلغى في كندا (مع رقم DIN وحالته). (2) أما الـ CPS فممكن يتأخر عن التحديثات الرسمية لحالة التسويق.",
       "wrong": {
-        "A": "تقييم تقنيات وتغطية.",
-        "B": "مرجع أمريكي.",
-        "C": "لجداول الصرف.",
-        "D": "CPS مش بيحدّث حالة التسويق رسمياً؛ DPD هو المصدر الرسمي."
+        "A": "CDA-AMC handles reimbursement reviews, not marketing-status registries.\nلتقييم التغطية الاقتصادية مش التسويق.",
+        "B": "Micromedex is a clinical drug-information database, not Health Canada DIN registry.\nمرجع معلومات إكلينيكية مش قاعدة بيانات تسويق كندية.",
+        "C": "NAPRA manages national drug scheduling, not marketed-status updates.\nلجداول الصرف مش التسويق.",
+        "D": "CPS monographs may not reflect real-time discontinuations as DPD does.\nالـ CPS مش بيحدث حالة التسويق رسمياً زي DPD."
       },
-      "trap_ar": "CPS.",
+      "trap_ar": "متختارش CPS لحالة التسويق الرسمية؛ المصدر الرسمي هو DPD!",
       "source": "Health Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Health Canada Drug Product Database (DPD) is the official registry to check whether a drug is approved, currently marketed, dormant, cancelled, or discontinued in Canada (including DIN and active status). (2) CPS monographs may lag behind recent marketing status changes.",
+      "rule_en": "Check marketed/discontinued status and DIN in Canada via Health Canada Drug Product Database (DPD).",
+      "rule_ar": "للتحقق من تسويق أو إيقاف دواء في كندا وDIN: راجع Health Canada DPD.",
+      "trap_en": "Do not pick CPS or Micromedex for official Canadian DIN marketing status—always use DPD.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-105",
@@ -24115,17 +24135,22 @@
         "E": "PMPRB"
       },
       "ans": "A",
-      "why_ar": "Health Canada = approval؛ CDA = reimbursement recs؛ PMPRB = prices.",
+      "why_ar": "(1) وكالة الأدوية الكندية (CDA-AMC، سابقاً CADTH / CDR) هي اللي بتعمل تقييم التقنيات الصحية (HTA) وتوصيات التغطية لخطط الأدوية العامة (عدا كيبيك اللي عندها INESSS). (2) احفظ الثلاثي الكندي: Health Canada للموافقة (NOC)؛ وCDA-AMC لتوصيات التغطية؛ وPMPRB لمراقبة أسعار الأدوية ذات البراءة.",
       "wrong": {
-        "B": "للأخطاء الدوائية.",
-        "C": "للموافقة على التسويق.",
-        "D": "لجداول الصرف.",
-        "E": "price ceilings."
+        "B": "ISMP Canada focuses on medication-error prevention, not HTA.\nلأخطاء الأدوية مش التغطية.",
+        "C": "Health Canada approves drugs for sale (NOC) rather than issuing reimbursement HTA advice.\nHealth Canada للترخيص مش توصيات التغطية.",
+        "D": "NAPRA drafts pharmacy practice standards and drug schedules.\nNAPRA لجداول الصرف والمعايير.",
+        "E": "PMPRB monitors excessive prices of patented medicines.\nPMPRB للأسعار مش التغطية."
       },
-      "trap_ar": "Health Canada.",
+      "trap_ar": "اوعى تلخبط بين أدوار Health Canada وCDA-AMC وPMPRB!",
       "source": "CDA-AMC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Canada Drug Agency (CDA-AMC, formerly CADTH / Common Drug Review) conducts health technology assessments (HTA) and provides public drug-plan reimbursement recommendations (outside Quebec, which uses INESSS). (2) Compare Canada 3 federal pillars: Health Canada = safety/efficacy approval (NOC); CDA-AMC = cost-effectiveness/reimbursement recommendations; PMPRB = excessive patented-price oversight.",
+      "rule_en": "Three Canadian pillars: Health Canada (NOC approval), CDA-AMC (reimbursement/HTA), PMPRB (patented drug price ceilings).",
+      "rule_ar": "الثلاثي الكندي: Health Canada (الترخيص NOC)؛ CDA-AMC (توصيات التغطية وHTA)؛ PMPRB (مراقبة أسعار الأدوية المحمية ببراءة).",
+      "trap_en": "Never swap Health Canada (approval), CDA-AMC (reimbursement), and PMPRB (patented price caps).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-116",
@@ -24139,17 +24164,22 @@
         "E": "Pharmacy inspection"
       },
       "ans": "A",
-      "why_ar": "DUR = مراجعة منهجية لاستخدام الأدوية لتحسين الوصف (تداخلات، ازدواج، ملاءمة).",
+      "why_ar": "(1) مراجعة استخدام الأدوية (DUR) هي تقييم منهجي لاستخدام الدواء (فحص التكرار العلاجي، التداخلات، الجرعة، المدة، والملاءمة) بهدف تحسين جودة الوصف وسلامة المريض. (2) ممكن تكون قبل الصرف (prospective)، أو أثناء العلاج (concurrent)، أو بعده (retrospective).",
       "wrong": {
-        "B": "جرد مش DUR.",
-        "C": "سحب منتجات.",
-        "D": "تسعير.",
-        "E": "تفتيش."
+        "B": "Counting stock is inventory management, not DUR.\nالجرد مش DUR.",
+        "C": "Pulling defective lots is a drug recall, not DUR.\nده سحب منتجات.",
+        "D": "Setting prices is reimbursement/pricing, not DUR.\nده تسعير.",
+        "E": "Checking pharmacy compliance is regulatory inspection, not DUR.\nده تفتيش."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الـ DUR مراجعة إكلينيكية لجودة العلاج مش جرد مخزون ولا تفتيش.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A Drug Utilization Review (DUR) is a structured, systematic evaluation of prescribing, dispensing, and medication use (checking therapeutic duplications, drug interactions, dosing, duration, and appropriateness) to optimize therapy quality. (2) It can be prospective (before dispensing), concurrent (during therapy), or retrospective (after dispensing).",
+      "rule_en": "DUR equals systematic review of medication use (duplications, interactions, appropriateness) to improve prescribing and outcomes.",
+      "rule_ar": "الـ DUR هو مراجعة منهجية لاستخدام الأدوية لتحسين الوصف ومنع التكرار والتداخلات.",
+      "trap_en": "Do not mistake DUR for pharmacy stock counting, inspections, or recalls.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-137",
@@ -24163,17 +24193,22 @@
         "E": "To set drug prices"
       },
       "ans": "A",
-      "why_ar": "5 مبادئ: public administration, comprehensiveness, universality, portability, accessibility.",
+      "why_ar": "(1) بموجب قانون الصحة الكندي (Canada Health Act)، المقاطعات لازم تطبق المعايير الخمسة (الإدارة العامة، الشمولية، العمومية، قابلية النقل، وسهولة الوصول) عشان تاخد التمويل الفيدرالي الكامل للخدمات الصحية. (2) والأدوية خارج المستشفى مش مشمولة بشكل إلزامي في معايير CHA.",
       "wrong": {
-        "B": "NAPRA بتنظم الصيدلة مش المستشفيات.",
-        "C": "ده Accreditation Canada.",
-        "D": "الـ CHA قانون فدرالي مرتبط بتمويل المقاطعات (transfers)، مش بالتأمين الخاص.",
-        "E": "تسعير الأدوية PMPRB."
+        "B": "NAPRA coordinates pharmacy standards, not Canada Health Act funding.\nNAPRA للصيدلة مش تمويل المستشفيات.",
+        "C": "Hospital accreditation is administered by Accreditation Canada.\nده دور Accreditation Canada.",
+        "D": "CHA governs public provincial health insurance transfers, not private insurers.\nملوش علاقة بشركات التأمين الخاص.",
+        "E": "PMPRB oversees patented drug price ceilings.\nتسعير الأدوية من PMPRB."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الاعتماد من Accreditation Canada والأسعار من PMPRB؛ لكن CHA مرتبط بالتمويل الفيدرالي.",
       "source": "Canada Health Act",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under the Canada Health Act (CHA), provinces and territories must satisfy five federal criteria—public administration, comprehensiveness, universality, portability, and accessibility—to receive FULL federal Canada Health Transfer (CHT) payments. (2) Outpatient prescription drugs are NOT directly mandated under CHA criteria.",
+      "rule_en": "Canada Health Act criteria tie directly to receiving FULL federal health transfer payments (5 criteria: PUPA + C).",
+      "rule_ar": "معايير Canada Health Act الخمسة شرط للحصول على كامل التمويل الفيدرالي للمقاطعات.",
+      "trap_en": "Accreditation comes from Accreditation Canada; pricing comes from PMPRB—CHA governs federal transfer funding.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-179",
@@ -24187,17 +24222,22 @@
         "E": "ISMP Canada"
       },
       "ans": "E",
-      "why_ar": "ISMP Canada: تحليل الأخطاء وتوصيات السلامة؛ جزء من CMIRPS.",
+      "why_ar": "(1) منظمة ISMP Canada هي الهيئة الكندية المستقلة المكرسة لتحسين سلامة نظام استخدام الدواء وتحليل الأخطاء وإصدار نشرات السلامة (جزء من CMIRPS). (2) فرّقها عن Health Canada (منظّم) وNAPRA (معايير ممارسة) وCIHI (بيانات صحية) وCADTH/CDA-AMC (تقييم اقتصادي).",
       "wrong": {
-        "A": "تنظيم المهنة.",
-        "B": "بيانات صحية.",
-        "C": "تقييم تقنيات.",
-        "D": "قاعدة بيانات منتجات."
+        "A": "NAPRA aligns regulatory standards across provincial pharmacy colleges.\nلتنظيم ومعايير المهنة.",
+        "B": "CIHI collects broad national healthcare analytics.\nلجمع البيانات والإحصاءات الصحية.",
+        "C": "CDA-AMC (CADTH) evaluates cost-effectiveness and reimbursement.\nلتقييم التقنيات الصحية والتغطية.",
+        "D": "DPD is Health Canada registry of marketed DINs.\nقاعدة بيانات منتجات مسوقة."
       },
-      "trap_ar": "Health Canada (تنظيمي).",
+      "trap_ar": "كلمة \"independent\" مع \"safety of the medication-use system\" ده تعريف ISMP Canada حرفياً!",
       "source": "ISMP Canada · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) ISMP Canada (Institute for Safe Medication Practices Canada) is the independent national organization dedicated solely to advancing medication-use system safety by analyzing errors and publishing safety bulletins (part of CMIRPS). (2) Distinguish from Health Canada (regulator), NAPRA (practice standards), CIHI (health data/NSIR), and CDA-AMC (HTA).",
+      "rule_en": "Independent Canadian medication-system safety organization equals ISMP Canada.",
+      "rule_ar": "الهيئة الكندية المستقلة لسلامة نظام الأدوية هي ISMP Canada.",
+      "trap_en": "Look for the word \"independent\" plus \"safety of the medication-use system\"—that is ISMP Canada verbatim.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-198",
@@ -24211,17 +24251,22 @@
         "E": "It is identical to the reference product, like a generic"
       },
       "ans": "A",
-      "why_ar": "Health Canada: biosimilar = \"highly similar\" مش identical؛ الموافقة مش معناها interchangeability (ده قرار المقاطعات وبرامجها للتحويل). ينفع extrapolation للـ indications.",
+      "why_ar": "(1) بتعرّف Health Canada الدواء البيولوجي المماثل (biosimilar) إنه \"مشابه جداً\" (highly similar ومش identical زي الـ generic) للمرجع البيولوجي بدون فروق إكلينيكية مؤثرة في الأمان أو الفعالية. (2) نقطة امتحان مهمة جداً: موافقة Health Canada مش معناها تبديل تلقائي (automatic interchangeability) — سياسة التحويل بتتحدد على مستوى المقاطعة! ويجوز مد الاستخدام (extrapolation) بدليل علمي.",
       "wrong": {
-        "B": "غلط: Health Canada بيسمح بالـ extrapolation للـ indications بدليل علمي من غير تجارب كاملة لكل واحدة.",
-        "C": "غلط: نفس المادة الفعالة تقريباً ونفس طريقة الإعطاء.",
-        "D": "غلط: Health Canada ما بيقررش التبديل؛ ده سياسة المقاطعة.",
-        "E": "غلط: البيولوجي معقد ومش بيتعمل نسخة مطابقة 100% زي الـ generic؛ \"highly similar\"."
+        "B": "Health Canada permits scientific extrapolation across indications without repeating full trials for each.\nمسموح الـ extrapolation بدليل علمي بدون إعادة تجارب كاملة لكل مرض.",
+        "C": "Biosimilars share the same target mechanism, route, and highly similar biologic active substance.\nنفس المادة البيولوجية تقريباً ونفس طريق الإعطاء.",
+        "D": "Health Canada does not mandate automatic pharmacist substitution; provinces set switching policies.\nالتبديل قرار المقاطعة مش Health Canada.",
+        "E": "Biologics are complex living-cell proteins and cannot be chemically identical like generics.\nالبيولوجي مش identical زي الـ generic؛ هو highly similar فقط."
       },
-      "trap_ar": "معاملة الـ biosimilar زي الـ generic.",
+      "trap_ar": "ممنوع تعامل الـ biosimilar كأنه generic عادي!",
       "source": "Health Canada Biosimilar biologic drugs fact sheet · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Health Canada defines a biosimilar biologic drug as \"highly similar\" (NOT identical!) to a previously authorized reference biologic, with no clinically meaningful differences in safety or efficacy. (2) Crucial Canadian exam point: Health Canada authorization does NOT mean automatic pharmacy interchangeability—switching policies are determined at the PROVINCIAL/territorial level! Extrapolation to approved indications is allowed when scientifically justified.",
+      "rule_en": "Canadian biosimilars: \"highly similar\" (not identical), extrapolation permitted with justification, NOT automatically interchangeable (provincial policy governs switching).",
+      "rule_ar": "الـ biosimilar في كندا: \"مشابه جداً\" (مش مطابق 100%)، مسموح extrapolation، ومش قابل للاستبدال التلقائي في الصيدلية (قرار المقاطعة).",
+      "trap_en": "Never treat a biosimilar identically to a small-molecule generic drug!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-205",
@@ -24235,17 +24280,22 @@
         "E": "Start phase II trials"
       },
       "ans": "B",
-      "why_ar": "الـ NOC = موافقة Health Canada على التسويق بعد مراجعة السلامة والفعالية والجودة. التجارب السريرية محتاجة Clinical Trial Application، والتغطية قرار تاني (CDA/provinces).",
+      "why_ar": "(1) لما Health Canada تصدر Notice of Compliance (NOC) بعد مراجعة السلامة والفعالية والجودة، الشركة بتاخد الإذن القانوني بتسويق الدواء في كندا للاستخدام المعتمد. (2) أما التغطية التأمينية العامة فقضية منفصلة تيجي بعدين (عبر CDA-AMC والمقاطعات)، والتجارب السريرية بتحتاج CTA قبلها.",
       "wrong": {
-        "A": "غلط: براءة الاختراع من مكتب البراءات، مش Health Canada.",
-        "C": "غلط: التغطية منفصلة وبتيجي بعد مراجعة تانية.",
-        "D": "غلط: الدراسات على الحيوانات قبل أي موافقة، مش محتاجة NOC.",
-        "E": "غلط: التجارب على البشر محتاجة CTA، مش NOC."
+        "A": "Patents are handled by the Canadian Intellectual Property Office, not Health Canada NOC.\nبراءة الاختراع من مكتب البراءات مش Health Canada.",
+        "C": "Provincial formulary listing requires separate HTA/reimbursement reviews.\nالتغطية التأمينية خطوة منفصلة لاحقاً.",
+        "D": "Preclinical animal studies happen years before an NOC submission.\nالدراسات الحيوانية قبل الموافقة بكتير.",
+        "E": "Phase II human trials require a Clinical Trial Application (CTA), not an NOC.\nالتجارب البشرية محتاجة CTA مش NOC."
       },
-      "trap_ar": "افتكار إن الموافقة = تغطية تأمينية تلقائية.",
+      "trap_ar": "إصدار NOC معناه إذن بالبيع والتسويق، مش تغطية تأمينية تلقائية!",
       "source": "Food and Drug Regulations, Part C Div. 8 · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When Health Canada issues a Notice of Compliance (NOC) after reviewing safety, efficacy, and quality, the sponsor may legally MARKET the drug in Canada for the approved indication. (2) Public formulary coverage is a separate later decision (CDA-AMC review plus provincial plans), and clinical trials require a CTA before NOC.",
+      "rule_en": "Health Canada approval sequence: CTA (human trials), then NOC plus DIN (legal marketing), then CDA-AMC review and provincial formulary decision.",
+      "rule_ar": "تسلسل الموافقة الكندي: CTA (للتجارب السريرية)، ثم NOC زائد DIN (تصريح التسويق)، ثم CDA-AMC والتغطية الإقليمية.",
+      "trap_en": "An NOC grants permission to SELL—it does NOT automatically place a drug onto provincial drug formularies!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-207",
@@ -24259,17 +24309,22 @@
         "E": "Set dispensing fees"
       },
       "ans": "A",
-      "why_ar": "الـ PMPRB هيئة فيدرالية مستقلة بتراقب أسعار الأدوية اللي ليها براءة اختراع علشان ما تكونش مبالغ فيها. الموافقة = Health Canada، والتغطية = المقاطعات بعد CDA.",
+      "why_ar": "(1) مجلس مراجعة أسعار الأدوية المحمية ببراءة اختراع (PMPRB) هو هيئة فيدرالية مستقلة مهمتها التأكد إن أسعار الأدوية اللي ليها براءة اختراع في كندا مش مبالغ فيها. (2) فرّق بينهم: Health Canada للترخيص؛ CDA-AMC لتوصيات التغطية؛ PMPRB للأسعار.",
       "wrong": {
-        "B": "غلط: البراءات من مكتب الملكية الفكرية الكندي.",
-        "C": "غلط: الموافقة على الـ generics من Health Canada.",
-        "D": "غلط: التغطية قرار المقاطعات (بعد توصية CDA-AMC).",
-        "E": "غلط: رسوم الصرف بتتحدد في المقاطعات والتأمين."
+        "B": "Patents are granted by the Canadian Intellectual Property Office.\nالبراءات من مكتب الملكية الفكرية.",
+        "C": "Health Canada approves generic drugs via ANDS.\nموافقة الجنيس من Health Canada.",
+        "D": "Provincial formularies decide listing after CDA-AMC reimbursement reviews.\nالتغطية قرار المقاطعات.",
+        "E": "Dispensing fees are set provincially and with insurers.\nرسوم الصرف بتتحدد محلياً."
       },
-      "trap_ar": "الخلط بين PMPRB وCDA (CDR).",
+      "trap_ar": "الـ PMPRB خاص بالأدوية ذات براءة الاختراع فقط، مش إصدار البراءات ولا رسوم الصرف.",
       "source": "Patent Act; PMPRB · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The Patented Medicine Prices Review Board (PMPRB) is an independent quasi-judicial federal body protecting Canadians by ensuring prices of PATENTED medicines sold in Canada are not excessive. (2) Remember: Health Canada approves drugs; CDA-AMC advises reimbursement; PMPRB polices patented prices.",
+      "rule_en": "PMPRB mandate: ensure prices of PATENTED medicines in Canada are not excessive.",
+      "rule_ar": "دور PMPRB: مراقبة أسعار الأدوية ذات براءة الاختراع للتأكد إنها مش مبالغ فيها.",
+      "trap_en": "PMPRB covers PATENTED drugs only—not generics, patents issuance, or dispensing fees.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-208",
@@ -24283,17 +24338,22 @@
         "E": "Give practitioners access to non-marketed drugs"
       },
       "ans": "A",
-      "why_ar": "الـ CDR (دلوقتي Reimbursement Review في CDA-AMC) بيقيّم الفعالية والتكلفة وبيدي توصية للخطط العامة (ماعدا Quebec) تغطي الدوا ولا لأ.",
+      "why_ar": "(1) المراجعة الدوائية المشتركة CDR (واسمها حالياً Reimbursement Review تحت وكالة CDA-AMC) بتقيّم الفعالية الإكلينيكية والتكلفة وبتوصي خطط الأدوية العامة (عدا كيبيك) بتغطية الدواء أو لأ. (2) هي مش بترخص الدواء للبيع (Health Canada)، ومش بتراقب ADRs (Canada Vigilance)، ومش بتحدد سقف أسعار (PMPRB).",
       "wrong": {
-        "B": "غلط: الموافقة على البيع = Health Canada (NOC).",
-        "C": "غلط: مراقبة السلامة بعد التسويق مسؤولية Health Canada (Canada Vigilance).",
-        "D": "غلط: أسعار الأدوية ذات البراءة مسؤولية PMPRB.",
-        "E": "غلط: الأدوية غير المسوقة عن طريق Special Access Program من Health Canada."
+        "B": "Health Canada approves drugs for sale via NOC.\nالترخيص للبيع اختصاص Health Canada.",
+        "C": "Canada Vigilance conducts post-marketing ADR surveillance.\nمراقبة الأعراض الجانبية اختصاص Canada Vigilance.",
+        "D": "PMPRB oversees excessive patented drug prices.\nمراقبة الأسعار اختصاص PMPRB.",
+        "E": "Unmarketed drug access goes through Health Canada SAP.\nالأدوية غير المسوقة عبر برنامج SAP."
       },
-      "trap_ar": "الخلط بين CDR وPMPRB وHealth Canada.",
+      "trap_ar": "ابحث دايماً عن \"توصية تغطية تأمينية (reimbursement)\" ومش ترخيص البيع أو الأسعار.",
       "source": "CDA-AMC Reimbursement Review · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The Common Drug Review (now called Reimbursement Review under Canada Drug Agency, CDA-AMC) evaluates clinical effectiveness and cost-effectiveness to provide evidence-based formulary listing recommendations to public drug plans (outside Quebec, which has INESSS). (2) It does NOT approve drugs for sale (Health Canada), monitor ADRs (Canada Vigilance), or cap prices (PMPRB).",
+      "rule_en": "CDR / CDA-AMC Reimbursement Review: evidence-based formulary listing recommendations for Canadian public drug plans (except Quebec/INESSS).",
+      "rule_ar": "مراجعة CDR / CDA-AMC: توصيات علمية واقتصادية لتغطية الأدوية في الخطط العامة (عدا كيبيك التي تتبع INESSS).",
+      "trap_en": "Look for \"reimbursement/formulary recommendation\"—do not pick marketing approval or price control.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-227",
@@ -24307,17 +24367,22 @@
         "E": "Give it now and let him pay later"
       },
       "ans": "A",
-      "why_ar": "الحل: التأمين العام في المقاطعة (أو special authority) مع برامج المساعدة من الشركة المصنعة. الـ SAP لأدوية مش مسوقة في كندا، مش لمساعدة مالية.",
+      "why_ar": "(1) لما مريض مش قادر يتحمل تكلفة دواء غالي ومسوق لمرض خطير، ساعده بالتأكد من خطط الأدوية العامة في المقاطعة (أو special authority) وبرامج مساعدة المرضى من الشركة المصنعة. (2) أما برنامج SAP في Health Canada فده للأدوية غير المسوّقة في كندا فقط، مش لمشكلة الفلوس!",
       "wrong": {
-        "B": "غلط: SAP (Special Access Programme) لأدوية مش معتمدة في كندا لحالات خطيرة، مش حل لغلو السعر.",
-        "C": "غلط: تقليل الجرعة بيضر المريض ومخالف للروشتة.",
-        "D": "غلط: إعادة صرف أدوية متبرع بيها مش مقبول؛ مش مضمون التخزين والجودة.",
-        "E": "غلط: الصرف بالآجل قرار تجاري مش حل مستدام وما بيحلش المشكلة."
+        "B": "SAP grants access only to drugs NOT marketed in Canada, not financial help for expensive marketed drugs.\nبرنامج SAP للأدوية غير المعتمدة في كندا فقط مش لمشكلة التكلفة.",
+        "C": "Cutting the dose unilaterally risks treatment failure and violates the prescription.\nتقليل الجرعة بيضر المريض ومخالفة.",
+        "D": "Redispensing donated medications is unsafe and prohibited.\nإعادة صرف أدوية متبرع بيها غير مسموح.",
+        "E": "Extending informal credit is unsustainable and does not resolve long-term affordability.\nالصرف بالآجل مش حل مستدام."
       },
-      "trap_ar": "الخلط بين SAP وبرامج مساعدة المرضى.",
+      "trap_ar": "أشهر فخ: جملة \"مرض خطير\" بتغريك تختار SAP! لكن SAP للأدوية غير المسوقة فقط مش لغلو السعر!",
       "source": "Health Canada SAP; provincial drug plans · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a patient cannot afford an expensive marketed drug for a serious illness, check provincial public drug-plan coverage (or special authority) AND manufacturer patient-assistance programs. (2) Health Canada Special Access Programme (SAP) applies strictly to UNMARKETED drugs—never to affordability gaps for marketed drugs!",
+      "rule_en": "Expensive marketed drug affordability: check provincial drug plans and manufacturer patient-assistance programs—NOT SAP (SAP is for unmarketed drugs only!).",
+      "rule_ar": "مشكلة تكلفة دواء غالي مسوّق: راجع خطط المقاطعة وبرامج مساعدة الشركة — ومش برنامج SAP (لغير المسوق فقط!).",
+      "trap_en": "Classic PEBC trap: candidates see \"serious illness\" and jump straight to SAP! Check whether the drug is ALREADY marketed in Canada.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-240",
@@ -24331,17 +24396,22 @@
         "E": "It reviews clinical and cost-effectiveness evidence"
       },
       "ans": "B",
-      "why_ar": "الـ CDR (دلوقتي اسمه reimbursement review في Canada's Drug Agency، وCADTH اتغير اسمها 2024) بيراجع الدليل الإكلينيكي والتكلفة وبيدي توصية لخطط الأدوية الحكومية (ماعدا Quebec اللي عندها INESSS). مش وظيفته يساعد الشركات تسوق.",
+      "why_ar": "(1) ده سؤال EXCEPT: وكالة CDA-AMC (الاسم الجديد لـ CADTH منذ 2024) بتدير مراجعة التغطية (CDR سابقاً) وتقيّم الفعالية والتكلفة لتوحيد قرارات الخطط العامة (عدا كيبيك). (2) الجملة الوحيدة الغلط هي إن مهمتها تساعد شركات الأدوية في التسويق وزيادة المبيعات.",
       "wrong": {
-        "A": "مش ده: هدفه توحيد قرارات الـ formulary بين المقاطعات، فدي صح.",
-        "C": "مش ده: فعلاً تابع لـ CADTH اللي بقت Canada's Drug Agency، فدي صح.",
-        "D": "مش ده: فعلاً بيوصي الخطط العامة تغطي الدوا ولا لأ، فدي صح.",
-        "E": "مش ده: بيقيم الفعالية والتكلفة مع بعض، فدي صح."
+        "A": "Supporting consistent cross-provincial formulary recommendations IS true.\nمش المطلوب؛ دي فعلاً من أهدافها.",
+        "C": "It IS operated by CADTH (rebranded Canada Drug Agency, CDA-AMC).\nمش المطلوب؛ المعلومة دي صحيحة.",
+        "D": "It DOES issue listing recommendations to public drug plans.\nمش المطلوب؛ المعلومة دي صحيحة.",
+        "E": "It DOES evaluate clinical and cost-effectiveness evidence.\nمش المطلوب؛ المعلومة دي صحيحة."
       },
-      "trap_ar": "الاسم القديم CDR/CADTH؛ في الامتحان الجديد ممكن يكتب CDA-AMC. التسويق مش دور أي جهة حكومية.",
+      "trap_ar": "الامتحان ممكن يستخدم الاسم القديم CADTH/CDR أو الاسم الجديد CDA-AMC.",
       "source": "CDA-AMC (CADTH) reimbursement review · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this is an EXCEPT question: CDA-AMC (formerly CADTH, rebranded 2024) runs the Reimbursement Review (formerly CDR), reviewing clinical and cost-effectiveness evidence to support consistent public-plan formulary decisions (except Quebec INESSS). (2) Helping pharmaceutical companies market products for higher sales is COMPLETELY false and opposite to its independent mandate.",
+      "rule_en": "CDA-AMC (formerly CADTH) is an independent HTA reviewer—never a marketing agency for drug manufacturers.",
+      "rule_ar": "وكالة CDA-AMC (CADTH سابقاً) جهة تقييم مستقلة، مش جهة لتسويق أدوية الشركات.",
+      "trap_en": "Exam updates may display either the legacy name CADTH/CDR or the current name CDA-AMC Reimbursement Review.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-249",
@@ -24355,17 +24425,22 @@
         "E": "The federal Minister of Finance"
       },
       "ans": "C",
-      "why_ar": "تحت Canada Health Act: المقاطعات بتدير وبتقدم الخدمات الصحية. الفيدرالي (Health Canada) بيحدد المعايير، بيمول جزء، وبيقدم خدمات لفئات محددة (First Nations، العسكريين...) وبيعتمد الأدوية.",
+      "why_ar": "(1) طبقاً للدستور الكندي وقانون Canada Health Act، حكومات المقاطعات والأقاليم هي المسؤولة بشكل أساسي عن إدارة وتقديم معظم الخدمات الصحية للسكان. (2) أما الحكومة الفيدرالية (Health Canada) فدورها ترخيص الأدوية، وضع المعايير، تقديم التمويل التحويلي، وتغطية فئات فيدرالية محددة بس.",
       "wrong": {
-        "A": "غلط: البلديات ليها دور محدود في الصحة العامة.",
-        "B": "غلط: Health Canada بتنظم الأدوية وتحدد مبادئ، مش بتقدم معظم الخدمات.",
-        "D": "غلط: التأمين الخاص بيغطي أدوية وخدمات إضافية، مش الأساسية.",
-        "E": "غلط: وزير المالية مالوش دور في تقديم الخدمة."
+        "A": "Municipalities have limited local public-health roles only.\nالبلديات دورها محدود جداً.",
+        "B": "Health Canada regulates drugs and national standards rather than delivering most care.\nHealth Canada منظّم مش مقدّم معظم الخدمات.",
+        "D": "Private insurers cover supplemental benefits rather than primary healthcare delivery.\nالتأمين الخاص للخدمات التكميلية فقط.",
+        "E": "The Minister of Finance does not deliver clinical health services.\nوزير المالية ملوش دور في تقديم الخدمة الصحية."
       },
-      "trap_ar": "Health Canada اسمها كبير لكن التقديم مسؤولية المقاطعة.",
+      "trap_ar": "متتخدعش باسم Health Canada؛ التشغيل الفعلي للخدمات الصحية مسؤولية المقاطعة!",
       "source": "Canada Health Act · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under Canada Constitution and the Canada Health Act, PROVINCIAL and TERRITORIAL governments are primarily responsible for managing, funding, and delivering most healthcare services to residents. (2) Federal Health Canada approves drugs, sets CHA criteria, contributes transfer funding, and provides direct drug benefits only to designated federal groups (for example, First Nations/Inuit, CAF, veterans).",
+      "rule_en": "Canadian healthcare delivery is primarily PROVINCIAL/TERRITORIAL; drug approvals and national standards are federal.",
+      "rule_ar": "تقديم الخدمات الصحية في كندا مسؤولية المقاطعات والأقاليم أساساً؛ بينما ترخيص الأدوية فيدرالي.",
+      "trap_en": "Do not pick Health Canada simply because its name sounds overarching—provinces run hospitals, doctors, and public plans!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-261",
@@ -24379,17 +24454,22 @@
         "E": "Drug manufacturers"
       },
       "ans": "B",
-      "why_ar": "الـ CDSA قانون فدرالي (ولوايحه، منها Controlled Substances Regulations الجديدة من 1 Oct 2026) هو اللي بيحكم المواد الـ controlled. الكليات الإقليمية بتنظم الممارسة المهنية.",
+      "why_ar": "(1) قانون المواد الخاضعة للرقابة الفيدرالي (CDSA) ولوائحه (بما فيها لوائح Controlled Substances Regulations الموحدة المعمول بيها منذ 1 أكتوبر 2026) هو اللي بينظم استيراد وإنتاج وتوزيع وحيازة المواد الخاضعة للرقابة في كندا. (2) أما كليات الصيدلة الإقليمية فبتنظم ممارسة المهنة فقط.",
       "wrong": {
-        "A": "الكليات بتنظم ممارسة الصيدلة مش استيراد وإنتاج المواد.",
-        "C": "Canada Health Act خاص بتمويل الخدمات الصحية مش الأدوية الـ controlled.",
-        "D": "سياسات المستشفى داخلية وأقل من القانون الفدرالي.",
-        "E": "المصنعين بيلتزموا بالقانون مش بيعملوه."
+        "A": "Provincial colleges regulate pharmacist practice, not federal drug production/import.\nالكليات بتنظم الممارسة مش الاستيراد والإنتاج.",
+        "C": "Canada Health Act governs federal health transfers, not controlled substances.\nخاص بالتمويل الصحي مش المخدرات.",
+        "D": "Hospital policies are subordinate internal rules.\nسياسات المستشفى داخلية وأدنى من القانون الفيدرالي.",
+        "E": "Manufacturers comply with the CDSA rather than governing it.\nالمصنعون بيلتزموا بالقانون مش بيضعوه."
       },
-      "trap_ar": "Canada Health Act ≠ CDSA ≠ Food and Drugs Act.",
+      "trap_ar": "فرّق بين القوانين التلاتة: CDSA (المخدرات)، Food and Drugs Act (سلامة الأدوية)، وCanada Health Act (التمويل الصحي).",
       "source": "Federal law · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The federal Controlled Drugs and Substances Act (CDSA) and its regulations (including the consolidated Controlled Substances Regulations effective October 1, 2026) govern import, production, distribution, possession, and security of controlled substances across Canada. (2) Provincial pharmacy colleges regulate professional practice rather than federal import/production law.",
+      "rule_en": "Controlled substances import, production, distribution, and possession = federal CDSA and its regulations.",
+      "rule_ar": "استيراد وإنتاج وتوزيع وحيازة المخدرات والمواد الخاضعة للرقابة = قانون CDSA الفيدرالي ولوائحه.",
+      "trap_en": "Keep Canada three flagship health laws straight: CDSA (controlled substances), FDA (drugs/safety/labels), CHA (hospital/physician funding transfers).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-265",
@@ -24403,17 +24483,22 @@
         "E": "Using automated dispensing technology"
       },
       "ans": "B",
-      "why_ar": "تقليل ساعات الخدمة في المستشفى من غير تغطية بيعرض المرضى للخطر، فده مش حل مقبول. الباقي حلول إدارية معقولة.",
+      "why_ar": "(1) ده سؤال EXCEPT: عند نقص الموظفين في المستشفى، المدير يقدر يرتب الأولويات للأنشطة الخطرة، يعيد توزيع الجداول، يستعين بطلاب/متدربين حسب القانون، أو يستخدم الأتمتة. (2) لكن تقليل ساعات العمل في الويك إند من غير خطة تغطية للمرضى ده بيعرض حياة المرضى للخطر ومرفوض تماماً.",
       "wrong": {
-        "A": "مش ده: ترتيب الأولويات للأنشطة عالية الخطورة تصرف إداري سليم.",
-        "C": "مش ده: إعادة تنظيم الشغل والجداول من أساسيات الإدارة الصح.",
-        "D": "مش ده: تعيين طلاب أو interns في حدود اللوايح حل مقبول لنقص العمالة.",
-        "E": "مش ده: الـ automation بيوفر وقت الصيادلة للشغل الإكلينيكي."
+        "A": "Prioritizing high-risk clinical activities IS sound triage management.\nمش المطلوب؛ ترتيب الأولويات تصرف سليم.",
+        "C": "Reorganizing workloads and scheduling IS standard management.\nمش المطلوب؛ إعادة تنظيم الجداول تصرف صح.",
+        "D": "Hiring students/interns where regulations allow IS helpful support.\nمش المطلوب؛ الاستعانة بالطلاب في حدود القانون مقبولة.",
+        "E": "Using automation frees pharmacists for high-risk clinical duties.\nمش المطلوب؛ الأتمتة بتحسّن الكفاءة."
       },
-      "trap_ar": "EXCEPT؛ دور على الحل اللي بيقلل رعاية المرضى.",
+      "trap_ar": "اختار الإجراء الوحيد اللي بيضيّع رعاية وأمان المرضى.",
       "source": "Management · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this is an EXCEPT question: during short-staffing, managers can prioritize high-risk clinical tasks, adjust schedules, hire students/interns as permitted, or adopt automation. (2) Cutting weekend hospital pharmacy hours WITHOUT any patient-coverage plan dangerously abandons acutely ill inpatients.",
+      "rule_en": "Hospital pharmacy staffing shortages: prioritize high-risk care and ensure continuous coverage—never cut hours without a backup plan.",
+      "rule_ar": "عند نقص العمالة في المستشفى: رتّب الأولويات ووفّر تغطية بديلة — ممنوع تقليص الساعات بدون خطة للمرضى.",
+      "trap_en": "Spot the single choice that compromises patient safety coverage.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-267",
@@ -24427,17 +24512,22 @@
         "E": "The number of sick days the pharmacist took last year"
       },
       "ans": "E",
-      "why_ar": "توزيع المهام يكون على أساس الكفاءة والاهتمام والتدريب واحتياج الأقسام. الإجازات المرضية حق ومش معيار عادل لتوزيع المسؤوليات الإكلينيكية.",
+      "why_ar": "(1) ده سؤال NOT appropriate: عدد الإجازات المرضية اللي أخدها الصيدلي السنة اللي فاتت ده حق وظيفي ومش معيار عادل أو مهني لتوزيع الأقسام الإكلينيكية! (2) المعايير الصح هي: حجم العمل واحتياج القسم، الشهادات والتدريب، اهتمام الصيدلي الإكلينيكي، ومهارات التواصل.",
       "wrong": {
-        "A": "مش ده: احتياج كل قسم وحجم الشغل لازم يتحسب في التوزيع.",
-        "B": "مش ده: التدريب المتقدم والشهادات معيار منطقي لتوزيع الأقسام الصعبة.",
-        "C": "مش ده: اهتمام الصيدلي بمجال معين بيحسن الأداء والاستمرارية.",
-        "D": "مش ده: مهارات التواصل مهمة جداً في الشغل الإكلينيكي مع الفريق."
+        "A": "Unit workload and coverage needs ARE valid assignment factors.\nمش المطلوب؛ احتياج القسم معيار أساسي.",
+        "B": "Advanced training and credentials ARE strong assignment criteria.\nمش المطلوب؛ التدريب المتقدم معيار عادل.",
+        "C": "Clinical area interest supports engagement and quality care.\nمش المطلوب؛ الاهتمام المهني معيار إيجابي.",
+        "D": "Communication skills ARE essential for multidisciplinary unit rounds.\nمش المطلوب؛ مهارات التواصل مهمة جداً."
       },
-      "trap_ar": "سؤال NOT؛ اختار العامل الشخصي اللي مالوش علاقة بالكفاءة.",
+      "trap_ar": "اختار العامل الشخصي اللي مالوش علاقة بالكفاءة المهنية (الإجازات المرضية).",
       "source": "Management · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this asks which factor is NOT appropriate when assigning clinical hospital units: the number of legitimate sick days a pharmacist took last year is NOT a fair or valid competence criterion. (2) Appropriate criteria include unit workload/coverage needs, advanced credentials, clinical interests, and communication skills.",
+      "rule_en": "Fair clinical staffing assignments weigh workload, credentials, interest, and communication—NEVER prior legitimate sick days.",
+      "rule_ar": "توزيع الأقسام الإكلينيكية يعتمد على الاحتياج والكفاءة والاهتمام ومهارات التواصل — ومش عدد الإجازات المرضية السابقة.",
+      "trap_en": "Avoid discriminatory or punitive personal criteria unrelated to current clinical competence.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-274",
@@ -24451,17 +24541,22 @@
         "E": "Provincial formulary listing"
       },
       "ans": "A",
-      "why_ar": "الترتيب: Health Canada تراجع وتدي NOC + DIN (تقدر تسوّق). بعدها PMPRB تراجع إن السعر مش مبالغ، وCDA-AMC (CADTH سابقاً) تعمل توصية التغطية، والمقاطعات تقرر الـ formulary. الـ post-marketing surveillance مستمرة بعد التسويق.",
+      "why_ar": "(1) أول ما Health Canada تخلّص مراجعة الدواء الجديد وتوافق عليه، أول حاجة بتصدرها هي Notice of Compliance (NOC) مع رقم Drug Identification Number (DIN) عشان يُسمح بتسويقه في كندا! (2) بعد كده بالترتيب بتيجي مراجعة الأسعار (PMPRB)، وتوصية التغطية (CDA-AMC)، وإدراج المقاطعة، والمراقبة بعد التسويق.",
       "wrong": {
-        "B": "توصية CDA-AMC للتغطية بتيجي بعد الـ NOC، مش قبلها.",
-        "C": "الـ post-marketing surveillance بتبدأ بعد التسويق، مش أول خطوة.",
-        "D": "الـ PMPRB بيراقب الأسعار بعد ما الدوا يبقى عنده DIN، مش قبل.",
-        "E": "الـ formulary الإقليمي بييجي بعد الموافقة وتوصيات التغطية."
+        "B": "CDA-AMC reimbursement recommendations occur after (or close around) NOC, not as market authorization.\nتوصية CDA-AMC للتغطية مش تصريح بيع.",
+        "C": "Post-marketing surveillance begins only after marketing authorization.\nدي بتبدأ بعد التسويق.",
+        "D": "PMPRB reviews prices of patented drugs once assigned a DIN/NOC.\nمراجعة السعر بتيجي بعد الـ DIN.",
+        "E": "Provincial formulary listing occurs downstream after federal approval and HTA.\nالإدراج في المقاطعات بعد الموافقة الفيدرالية."
       },
-      "trap_ar": "PMPRB بيتلخبط مع الموافقة؛ هو للسعر بس.",
+      "trap_ar": "كل خطوات التغطية والأسعار بتيجي بعد NOC وDIN مش قبلهم!",
       "source": "Drug approval pathway · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Immediately after Health Canada completes drug review and approves safety, efficacy, and quality, it issues a Notice of Compliance (NOC) AND a Drug Identification Number (DIN)—legally authorizing Canadian marketing! (2) Only AFTER NOC/DIN do PMPRB pricing review, CDA-AMC reimbursement review, provincial formulary listing, and post-marketing surveillance occur.",
+      "rule_en": "First milestone allowing Canadian marketing: Health Canada NOC plus DIN.",
+      "rule_ar": "أول خطوة تسمح بالتسويق في كندا: صدور NOC مع DIN من Health Canada.",
+      "trap_en": "Do not put CDA-AMC, PMPRB, or formulary listing ahead of NOC/DIN—a drug cannot be legally marketed before NOC/DIN.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-277",
@@ -27377,5 +27472,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 829
+  "goldEnrichedCount": 848
 }
