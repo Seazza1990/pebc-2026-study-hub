@@ -7486,17 +7486,22 @@
         "E": "Vaccines"
       },
       "ans": "D",
-      "why_ar": "brimonidine room temp.",
+      "why_ar": "(1) قطرة بريمونيدين للعين (Brimonidine) تُحفظ في حرارة الغرفة ولا تحتاج ثلاجة! (2) باقي المنتجات كلها تحتاج ثلاجة (2 إلى 8 درجات): الإنسولين قبل الفتح، فيلجراستيم، لاتانوبروست قبل الفتح، واللقاحات.",
       "wrong": {
-        "A": "الإنسولين المقفول في التلاجة.",
-        "B": "filgrastim بروتين لازم تلاجة.",
-        "C": "تلاجة قبل الفتح.",
-        "E": "اللقاحات لازم سلسلة تبريد 2–8."
+        "A": "Unopened insulin vials/pens MUST be refrigerated at 2 to 8 degrees C.\nالإنسولين قبل الفتح لازم ثلاجة.",
+        "B": "Filgrastim is a biologic requiring cold-chain refrigeration (2 to 8 degrees C).\nفيلجراستيم دواء بيولوجي يحتاج ثلاجة.",
+        "C": "Unopened latanoprost MUST be refrigerated at 2 to 8 degrees C.\nلاتانوبروست قبل الفتح يحتاج ثلاجة.",
+        "E": "Vaccines require strict 2 to 8 degrees C cold-chain storage.\nاللقاحات تحتاج سلسلة تبريد صارمة."
       },
-      "trap_ar": "latanoprost.",
+      "trap_ar": "سؤال فرز تخزين سريع: كل الخيارات ثلاجة ما عدا بريمونيدين.",
       "source": "CPS · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) BRIMONIDINE eye drops are stored at ROOM temperature (no cold-chain refrigeration required). (2) All other items require refrigeration before opening: unopened insulin, filgrastim, unopened latanoprost, and vaccines (2 to 8 degrees C).",
+      "rule_en": "Cold-chain eye exception = LATANOPROST (fridge unopened). Brimonidine, timolol, travoprost, Restasis = room temp.",
+      "rule_ar": "استثناء الثلاجة في قطرات العين = لاتانوبروست (مقفولة). بريمونيدين وتيمولول وترافوبروست وRestasis = حرارة الغرفة.",
+      "trap_en": "Classic fridge vs room-temp sorting question—spot brimonidine immediately!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-089",
@@ -7510,17 +7515,22 @@
         "E": "Clarithromycin suspension"
       },
       "ans": "C",
-      "why_ar": "Benzamycin بعد التحضير في التلاجة (3 شهور). clarithromycin suspension ماتدخلش التلاجة (بتتجمد). Travatan Z 2–25°C.",
+      "why_ar": "(1) جل الإريثرومايسين مع البنزويل بيروكسيد (Benzamycin) لازم يتحفظ في الثلاجة بعد التحضير والخلط في الصيدلية (صلاحية حوالي 3 شهور). (2) وافتكر: معلق كلاريثرومايسين ممنوع يدخل الثلاجة (بيتكثف وبيمرّر!)؛ وأقراص أموكسيسيلين وتيمولول وTravatan Z بحرارة الغرفة.",
       "wrong": {
-        "A": "غلط؛ room temp.",
-        "B": "Travatan Z بيتخزن 2–25 درجة، مش محتاج تلاجة.",
-        "D": "غلط؛ room temp.",
-        "E": "غلط؛ room temp (يتجمد في التلاجة)."
+        "A": "Timolol eye drops are stored at room temperature.\nقطرة تيمولول بحرارة الغرفة.",
+        "B": "Travoprost (Travatan Z) is stored at room temperature (2 to 25 degrees C), unlike latanoprost.\nترافوبروست بحرارة الغرفة عكس لاتانوبروست.",
+        "D": "Amoxicillin capsules are stored at room temperature (amoxicillin suspension is refrigerated).\nكبسولات أموكسيسيلين بحرارة الغرفة (الشراب هو اللي بالثلاجة).",
+        "E": "Clarithromycin suspension must NOT be refrigerated (thickens/degrades palatability).\nشراب كلاريثرومايسين ممنوع يتحط في الثلاجة."
       },
-      "trap_ar": "كل suspensions مضاد حيوي في التلاجة — clarithro استثناء.",
+      "trap_ar": "فخين تخزين معاً: Benzamycin في الثلاجة بعد التحضير؛ وشراب كلاريثرومايسين ممنوع الثلاجة!",
       "source": "Product monographs · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) ERYTHROMYCIN/BENZOYL PEROXIDE gel (Benzamycin) MUST be refrigerated (2 to 8 degrees C) AFTER reconstitution/mixing by the pharmacist (typically 3-month expiry). (2) Clarithromycin suspension is a famous DO-NOT-REFRIGERATE drug (thickens/bitter/precipitates!), and amoxicillin capsules, timolol, and Travatan Z are all room temperature.",
+      "rule_en": "Refrigerate AFTER mixing = Benzamycin (erythromycin/BPO) gel (3 mo). DO NOT refrigerate = clarithromycin suspension!",
+      "rule_ar": "يُبرد بعد التحضير = جل Benzamycin (إريثرومايسين مع BPO). ممنوع يدخل الثلاجة = شراب كلاريثرومايسين!",
+      "trap_en": "Two famous Canadian pharmacy dispensing traps tested together here: Benzamycin = FRIDGE after mixing; Clarithromycin liquid = ROOM TEMP only!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-092",
@@ -7534,17 +7544,22 @@
         "E": "Apply thin layer to whole face once daily; onset ~30 min; may cause rebound flushing"
       },
       "ans": "E",
-      "why_ar": "brimonidine vasoconstriction على الاحمرار.",
+      "why_ar": "(1) جل بريمونيدين 0.33% (Onreltea) قابض للأوعية مخصص لاحمرار الوجه المستمر في الوردية (مش بيعالج الحبوب والبثور). (2) ادهن طبقة رقيقة مرة واحدة يومياً على كامل الوجه؛ بيبدأ خلال ~30 دقيقة ويستمر ~12 ساعة، ونبّه المريض من احتمال احمرار ارتدادي.",
       "wrong": {
-        "A": "غلط؛ ماله تأثير على papules/pustules.",
-        "B": "غلط؛ مش معروف إنه بيبقّع الهدوم (ده BPO).",
-        "C": "غلط؛ مرة واحدة يومياً.",
-        "D": "غلط؛ بيتحط على الوش كله (للاحمرار) مش على الحبوب."
+        "A": "Brimonidine treats background erythema ONLY, not inflammatory papules or pustules.\nبيعالج الاحمرار فقط مش الحبوب.",
+        "B": "Clothes staining is a counselling pearl for benzoyl peroxide (bleaching) or anthralin, not brimonidine.\nمش بيصبغ الملابس.",
+        "C": "Brimonidine gel is applied ONCE daily, not twice daily.\nمرة واحدة يومياً مش مرتين.",
+        "D": "Apply a thin layer across the affected facial areas/whole face, not spot-treating papules.\nيُدهن على كامل الوجه/مناطق الاحمرار مش على الحبوب فقط."
       },
-      "trap_ar": "pustules.",
+      "trap_ar": "فرّق بين جل بريمونيدين للوردية (مرة يومياً) وقطرة بريمونيدين للعين.",
       "source": "Onreltea monograph · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Brimonidine 0.33% gel (Onreltea) is an alpha-2 adrenergic vasoconstrictor approved for persistent facial ERYTHEMA of rosacea (does NOT treat papules/pustules). (2) Apply a thin pea-sized layer across the whole face ONCE daily; onset ~30 minutes (lasts ~12 hours); warn about potential rebound flushing/erythema as effect wears off.",
+      "rule_en": "Brimonidine 0.33% gel (rosacea erythema): thin layer whole face ONCE daily; onset ~30 min; rebound flushing possible; NO effect on papules/pustules.",
+      "rule_ar": "جل بريمونيدين 0.33% (احمرار الوردية): طبقة رقيقة مرة يومياً؛ مفعول خلال 30 دقيقة؛ ممكن احمرار ارتدادي؛ لا يعالج الحبوب.",
+      "trap_en": "Do not confuse brimonidine gel (rosacea erythema, topical QD) with brimonidine eye drops (glaucoma, BID to TID).",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-093",
@@ -7558,17 +7573,22 @@
         "E": "Unopened insulin vial"
       },
       "ans": "C",
-      "why_ar": "Restasis بيتخزن في درجة الغرفة. trifluridine في التلاجة دايماً؛ latanoprost مقفول في التلاجة وبعد الفتح 6 أسابيع في الغرفة؛ الأنسولين المقفول والـ epoetin في التلاجة.",
+      "why_ar": "(1) قطرة سيكلوسبورين (Restasis) تُحفظ في حرارة الغرفة ولا تحتاج ثلاجة. (2) باقي الخيارات تحتاج ثلاجة: تريفلوريدين (ثلاجة دايماً)، إيبويتين ألفا، لاتانوبروست مقفولة، والإنسولين مقفول.",
       "wrong": {
-        "A": "غلط: trifluridine (Viroptic) لازم 2–8°C.",
-        "B": "غلط: epoetin بروتين لازم تلاجة ومينفعش يتجمد.",
-        "D": "غلط: latanoprost المقفول بيتحفظ في التلاجة؛ بعد الفتح بس في الغرفة.",
-        "E": "غلط: الأنسولين المقفول في التلاجة لحد تاريخ الصلاحية."
+        "A": "Trifluridine ophthalmic solution must be kept refrigerated at 2 to 8 degrees C always.\nتريفلوريدين لازم ثلاجة دايماً.",
+        "B": "Epoetin alfa is a biologic requiring refrigeration.\nإيبويتين ألفا يحتاج ثلاجة.",
+        "D": "Unopened latanoprost requires refrigeration (2 to 8 degrees C).\nلاتانوبروست قبل الفتح يحتاج ثلاجة.",
+        "E": "Unopened insulin vials require refrigeration (2 to 8 degrees C).\nالإنسولين قبل الفتح يحتاج ثلاجة."
       },
-      "trap_ar": "افتكار إن كل قطرة عين للمناعة (cyclosporine) محتاجة تلاجة.",
+      "trap_ar": "قطرة تريفلوريدين (هربس العين) بتفضل في الثلاجة قبل وبعد الفتح!",
       "source": "Product monographs (Restasis, Viroptic, Xalatan) · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) CYCLOSPORINE ophthalmic emulsion (Restasis) is stored at ROOM temperature (no refrigeration required). (2) Trifluridine eye drops (ALWAYS fridge), epoetin alfa (biologic, fridge), unopened latanoprost (fridge), and unopened insulin vials (fridge) all require 2 to 8 degrees C.",
+      "rule_en": "No fridge needed = Restasis (cyclosporine eye emulsion). Fridge required = trifluridine (always), unopened latanoprost, insulin, epoetin.",
+      "rule_ar": "بدون ثلاجة = Restasis. تحتاج ثلاجة = trifluridine دايماً، لاتانوبروست مقفولة، إنسولين، إيبويتين.",
+      "trap_en": "Remember trifluridine (herpes keratitis) is one of the very few eye drops that stays refrigerated BOTH before AND after opening!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-097",
@@ -7609,17 +7629,22 @@
         "E": "Urgent referral (ophthalmology) and start an oral antiviral even if >72 hours"
       },
       "ans": "E",
-      "why_ar": "HZO طارئ ممكن يضر النظر؛ antiviral بالفم (valacyclovir/famciclovir) حتى بعد 72 ساعة مع تحويل عاجل لطبيب العيون.",
+      "why_ar": "(1) الحزام الناري في منطقة العين (Herpes zoster ophthalmicus - HZO) طوارئ تهدد النظر! (2) حوّله فوراً لطبيب العيون وابدأ مضاداً فيروسياً بالفم (valacyclovir أو famciclovir) حتى لو عدى أكتر من 72 ساعة من الطفح (إصابة العين استثناء من قاعدة الـ 72 ساعة!).",
       "wrong": {
-        "A": "غلط: الكريم مش فعال لـ zoster.",
-        "B": "غلط: trifluridine لـ herpes simplex keratitis، مش علاج HZO.",
-        "C": "غلط: الكورتيزون الوريدي مش العلاج الأساسي.",
-        "D": "غلط: المسكّن لوحده بيسيب العين تتأذى."
+        "A": "Topical acyclovir cream is completely inadequate for shingles, especially ocular HZO.\nكريم أسيكلوفير غير فعال تماماً هنا.",
+        "B": "Trifluridine is for herpes simplex keratitis, NOT VZV ophthalmicus.\nتريفلوريدين لهربس العين البسيط مش للحزام الناري.",
+        "C": "Emergency IV methylprednisolone alone risks uncontrolled viral eye damage.\nالكورتيزون وحده خطر ويزود الفيروس.",
+        "D": "Analgesics only risk permanent corneal scarring and vision loss.\nالمسكنات لوحدها بتسيب العين تتدمر."
       },
-      "trap_ar": "قاعدة الـ 72 ساعة؛ مع العين بتعالج حتى بعدها.",
+      "trap_ar": "استثناءان لقاعدة الـ 72 ساعة في الحزام الناري: إصابة العين (HZO) وضعف المناعة أو استمرار ظهور فقاعات جديدة!",
       "source": "CPS; Canadian Ophthalmological Society · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Herpes zoster ophthalmicus (HZO — shingles affecting the V1 ophthalmic branch/eye or tip of nose) is a sight-threatening emergency! (2) Refer URGENTLY to ophthalmology AND start oral antiviral therapy (valacyclovir or famciclovir) EVEN IF >72 hours have passed since rash onset (because ocular involvement overrides the usual 72-hour cutoff!).",
+      "rule_en": "Herpes zoster ophthalmicus (eye shingles, even >72 h!) = URGENT ophthalmology referral + oral antiviral (valacyclovir/famciclovir).",
+      "rule_ar": "الحزام الناري بالعين (حتى لو بعد 72 ساعة!) = تحويل عاجل لطبيب العيون مع مضاد فيروسي بالفم.",
+      "trap_en": "Remember the TWO shingles exceptions where antivirals start even >72 hours: (1) ocular/HZO involvement and (2) immunocompromised/ongoing new lesions!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-100",
@@ -7633,17 +7658,22 @@
         "E": "Use an antibiotic drop (e.g., gramicidin/polymyxin) as directed; refer if no improvement in 48 h"
       },
       "ans": "A",
-      "why_ar": "الرقعة المقفولة بتسخن وبتزود نمو البكتيريا، وممنوعة في التهاب الملتحمة.",
+      "why_ar": "(1) تغطية العين المصابة برقعة مقفولة (Patch) بيحبس السخونة والرطوبة والإفرازات، وده بيسرّع نمو البكتيريا جداً وبيأذي القرنية! ممنوع تغطية عين فيها التهاب ملتحمة أو عدوى.",
       "wrong": {
-        "B": "غلط: العدسات ممنوعة لحد الشفاء.",
-        "C": "غلط: الكمادات بتريح الأعراض.",
-        "D": "غلط: النظافة بتقلل العدوى.",
-        "E": "غلط: علاج مناسب وتحويل لو مافيش تحسن."
+        "B": "Avoiding contact lenses until completely resolved IS strongly recommended.\nتجنب العدسات حتى الشفاء نصيحة صحيحة.",
+        "C": "Warm (bacterial) or cool (viral/allergic) compresses relieve discomfort safely.\nالكمادات الدافئة أو الباردة آمنة ومريحة.",
+        "D": "Frequent handwashing and separate towels prevent spread.\nغسل اليدين وفصل الفوط يمنع العدوى.",
+        "E": "Uncomplicated adult bacterial conjunctivitis (no contacts/red flags) may use OTC polymyxin B-gramicidin with 48 h referral if unimproved.\nقطرة Polysporin مع متابعة بعد 48 ساعة مقبولة للبالغين بدون علامات خطر."
       },
-      "trap_ar": "افتكار إن تغطية العين بتحميها.",
+      "trap_ar": "اقرأ كلمة MOST inappropriate — باقي الخيارات كلها صح.",
       "source": "Patient Self-Care – red eye · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Covering an infected/inflamed red eye with an OCCLUSIVE EYE PATCH (option A) traps warmth, moisture, and secretions—dramatically accelerating bacterial growth and corneal damage! NEVER patch an eye with conjunctivitis or suspected infection.",
+      "rule_en": "Red eye / conjunctivitis NEVER = occlusive eye patch (traps heat/moisture, accelerates infection!).",
+      "rule_ar": "التهاب العين / الملتحمة: ممنوع تماماً الرقعة المقفولة (بتحبس الحرارة والرطوبة وبتزود العدوى).",
+      "trap_en": "Spot \"MOST inappropriate\"—all other options (no contacts, compresses, handwashing, OTC drop with 48 h follow-up if bacterial) are reasonable.",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-104",
@@ -7657,17 +7687,22 @@
         "E": "Use the AREDS2 formula without beta-carotene (lutein/zeaxanthin instead), because beta-carotene increases lung cancer risk in smokers"
       },
       "ans": "E",
-      "why_ar": "beta-carotene بيزود خطر سرطان الرئة في المدخنين. AREDS2 شالته وحطت lutein/zeaxanthin، وده المناسب للمدخن.",
+      "why_ar": "(1) تركيبة AREDS القديمة فيها بيتا كاروتين، وده بيزود خطر سرطان الرئة في المدخنين الحاليين والسابقين. الصح هو تركيبة AREDS2 اللي استبدلت البيتا كاروتين بـ lutein وzeaxanthin.",
       "wrong": {
-        "A": "غلط: المكملات مفيدة في الـ AMD المتوسط علشان تقلل التقدم.",
-        "B": "غلط: التركيبة القديمة فيها beta-carotene الخطر على المدخن.",
-        "C": "غلط: beta-carotene لوحده هو الجزء الخطر.",
-        "D": "غلط: الـ vitamin A الزيادة مش مفيدة وممكن تضر."
+        "A": "AREDS2 is safe for smokers and reduces AMD progression ~25%.\nAREDS2 آمن للمدخنين ويقلل تطور المرض.",
+        "B": "Taking original AREDS with beta-carotene exposes the smoker to elevated lung cancer risk.\nالتركيبة الأصلية خطر على المدخنين.",
+        "C": "Beta-carotene alone harms smokers without providing complete AREDS2 benefit.\nالبيتا كاروتين خطر على المدخنين.",
+        "D": "High-dose vitamin A is unsafe and not recommended for AMD.\nفيتامين A بجرعة عالية غير مناسب."
       },
-      "trap_ar": "التركيز على فايدة المكمل ونسيان إن المريض مدخن.",
+      "trap_ar": "قاعدة ثابتة: بيتا كاروتين مع التدخين = زيادة خطر سرطان الرئة.",
       "source": "AREDS2; Canadian Ophthalmological Society · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Original AREDS contained beta-carotene, which significantly raises LUNG CANCER risk in current and former smokers. Always recommend the AREDS2 formula (lutein + zeaxanthin replacing beta-carotene, plus vitamins C & E, zinc, copper).",
+      "rule_en": "Smoker + intermediate AMD = AREDS2 (lutein/zeaxanthin, NO beta-carotene!).",
+      "rule_ar": "مدخن مع ضمور بقعي متوسط = AREDS2 (لوتين وزياكسانثين، بدون بيتا كاروتين).",
+      "trap_en": "High-yield repeat—beta-carotene + smoking = lung cancer risk.",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-106",
@@ -7681,17 +7716,22 @@
         "E": "Close the eye and press on the inner corner (nasolacrimal occlusion) for 1–2 minutes"
       },
       "ans": "E",
-      "why_ar": "الضغط على زاوية العين الداخلية وقفلها 1–2 دقيقة بيمنع النقطة تنزل للأنف والبلعوم وتتمتص في الدم (مهم مع timolol). بين القطرات المختلفة نستنى 5 دقايق.",
+      "why_ar": "(1) اقفل العين واضغط بلطف على الزاوية الداخلية (Nasolacrimal occlusion) لمدة 1 إلى 2 دقيقة؛ ده بيمنع نزول القطرة للأنف وامتصاصها في الدم (مهم جداً مع timolol!).",
       "wrong": {
-        "A": "غلط: العين بتشيل نقطة واحدة بس؛ التانية بتنزل على الخد أو للأنف.",
-        "B": "غلط: لازم 5 دقايق بين القطرات علشان الأولى ما تتغسلش.",
-        "C": "غلط: الرج للمعلّقات (suspensions) بس، مش لكل القطرات.",
-        "D": "غلط: الرمش بيطرد النقطة وبيزود نزولها للأنف."
+        "A": "Two drops overflow and raise systemic absorption/waste.\nنقطتين بتفيض وتزود الامتصاص الجهازي.",
+        "B": "Zero wait washes out the first drop; wait >=5 min.\nلازم انتظار 5 دقايق بين القطرات.",
+        "C": "Only suspensions (e.g., Tobradex, prednisolone acetate) need shaking—not clear solutions.\nالمعلقات فقط اللي بتترج.",
+        "D": "Rapid blinking pumps drug into the tear duct and increases systemic absorption.\nالرمش السريع بيزود امتصاصها للدم."
       },
-      "trap_ar": "اختيار \"رج كل القطرات\" لأنها نصيحة شائعة.",
+      "trap_ar": "رج المعلقات فقط، نقطة واحدة بس، انتظر 5 دقايق بين القطرات، ولا ترمش بسرعة.",
       "source": "Patient Self-Care; CPhA counselling · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Closing the eye gently and applying light pressure over the inner corner (nasolacrimal/punctal occlusion) for 1 to 2 minutes prevents tear-duct drainage into the nose/throat—markedly reducing SYSTEMIC absorption (critical for beta-blockers like timolol!) and extending eye contact.",
+      "rule_en": "Reduce systemic eye-drop absorption = close eye + nasolacrimal occlusion (1 to 2 min).",
+      "rule_ar": "تقليل امتصاص القطرة للدم = غلق العين والضغط على الزاوية الداخلية لمدة 1 إلى 2 دقيقة.",
+      "trap_en": "Only shake suspensions (not solutions!), put 1 drop (not 2!), wait >=5 min between drops, never blink rapidly.",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-107",
@@ -7705,17 +7745,22 @@
         "E": "Prevent infection and control postoperative inflammation"
       },
       "ans": "E",
-      "why_ar": "بعد عملية المياه البيضا: مضاد حيوي لمنع العدوى (endophthalmitis) وكورتيزون أو NSAID للالتهاب (والـ NSAID كمان بيمنع cystoid macular edema).",
+      "why_ar": "(1) قطرة المضاد الحيوي بعد عملية المياه البيضاء لمنع العدوى الخطيرة (Endophthalmitis)، وقطرة الكورتيزون أو NSAID للسيطرة على الالتهاب بعد العملية (والـ NSAID بيمنع وذمة البقعة الصفراء كمان).",
       "wrong": {
-        "A": "غلط: القطرات دي مش لعلاج الجفاف؛ الجفاف بيتعالج بدموع صناعية.",
-        "B": "غلط: الهدف طبي (عدوى والتهاب)، مش شكل.",
-        "C": "غلط: توسيع الحدقة بيتعمل قبل العملية بس، ومش هدف القطرات دي.",
-        "D": "غلط: دي مش قطرات جلوكوما، ومش هدفها تقليل ضغط العين."
+        "A": "Artificial tears treat dry eye, not postoperative infection/inflammation prophylaxis.\nمش لعلاج الجفاف.",
+        "B": "These drops protect sight from endophthalmitis and inflammation, not cosmetic redness.\nمش لأغراض تجميلية.",
+        "C": "They do not permanently dilate the pupil.\nمش لتوسيع الحدقة.",
+        "D": "Lowering IOP is the role of glaucoma drops, not antibiotics/steroids (steroids can even RAISE IOP!).\nمش لخفض ضغط العين؛ الكورتيزون ممكن يرفعه أصلاً."
       },
-      "trap_ar": "اختيار \"decrease IOP\" لأنه سؤال عيون.",
+      "trap_ar": "نبّه المريض يلتزم بجدول التقليل التدريجي لقطرة الكورتيزون.",
       "source": "Canadian Ophthalmological Society · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Post-cataract-surgery antibiotic drops prevent serious bacterial ENDOPHTHALMITIS, while corticosteroid (or NSAID) drops control postoperative INFLAMMATION (and NSAIDs also prevent cystoid macular edema).",
+      "rule_en": "Post-cataract drops: Antibiotic = prevent endophthalmitis; Steroid/NSAID = control inflammation (+ NSAID prevents CME).",
+      "rule_ar": "بعد المياه البيضاء: مضاد حيوي لمنع العدوى؛ كورتيزون أو NSAID للالتهاب (والـ NSAID لمنع وذمة البقعة).",
+      "trap_en": "Remind patients to complete exact tapering schedule prescribed for steroid drops!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-110",
@@ -7729,17 +7774,22 @@
         "E": "Timolol with sulfa allergy"
       },
       "ans": "A",
-      "why_ar": "timolol beta-blocker غير انتقائي؛ القطرة بتتمتص وممكن تعمل bronchospasm في الربو، فممنوع/حذر شديد. dorzolamide sulfonamide والحساسية التبادلية مع المضادات الحيوية السلفا نادرة (بس نسأل عن نوع الحساسية).",
+      "why_ar": "(1) أهم تفاعل دواء-مع-مرض هنا هو قطرة Timolol (حاصر بيتا غير انتقائي بيمتص للدم عبر القناة الدمعية!) مع الربو، وممكن يعمل انقباضاً شديداً بالشعب الهوائية! (2) دورزولاميد فيه مجموعة سلفوناميد غير مضادة للبكتيريا وخطر حساسيته التبادلية ضئيل جداً مقارنة بخطر الربو الحقيقي مع تيمولول.",
       "wrong": {
-        "B": "غلط: dorzolamide ما بيعملش ضيق شعب.",
-        "C": "غلط: dorzolamide علاج للجلوكوما نفسه.",
-        "D": "غلط: فيه تداخل مهم بين timolol والربو.",
-        "E": "غلط: timolol مش sulfonamide؛ dorzolamide هو اللي فيه sulfonamide."
+        "B": "Dorzolamide (CAI) does not trigger bronchospasm like timolol does.\nدورزولاميد مش بيعمل ضيق شعب هوائية.",
+        "C": "Dorzolamide treats glaucoma; there is no adverse interaction there.\nدورزولاميد أصلاً علاج للجلوكوما.",
+        "D": "Timolol in asthma is a classic serious contraindication/precaution.\nيوجد تفاعل مهم وخطير مع الربو.",
+        "E": "Timolol is a beta-blocker, NOT a sulfonamide.\nتيمولول ليس سلفوناميد."
       },
-      "trap_ar": "التركيز على حساسية السلفا ونسيان الربو.",
+      "trap_ar": "ترتيب الأولويات في البيبك: خطر ضيق الشعب الهوائية مع تيمولول أخطر بكتير من الحساسية النظرية لدورزولاميد.",
       "source": "Timolol ophthalmic monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The MOST important drug-disease interaction here is TIMOLOL (non-selective beta-blocker absorbed systemically via the nasolacrimal duct!) in ASTHMA—potentially triggering severe BRONCHOSPASM! (2) Dorzolamide is a non-antibiotic sulfonamide (theoretical/very low cross-reactivity with sulfa antibiotics), far secondary to the real bronchospasm hazard of timolol in asthma.",
+      "rule_en": "Timolol eye drops + Asthma = MAJOR drug-disease hazard (systemic beta-blockade triggers bronchospasm!).",
+      "rule_ar": "قطرة تيمولول مع ربو = تفاعل دواء-مرض خطير (ضيق شعب هوائية بسبب الامتصاص الجهازي).",
+      "trap_en": "Classic PEBC prioritization question: systemic beta-blocker bronchospasm (option A) ALWAYS outranks theoretical non-antibiotic sulfonamide cross-reactivity!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-111",
@@ -7753,17 +7803,22 @@
         "E": "Timolol eye drop solution"
       },
       "ans": "B",
-      "why_ar": "أي suspension لازم يترج قبل الاستخدام علشان الجرعة تبقى متساوية. Tobradex معلّق (dexamethasone مش ذائب).",
+      "why_ar": "(1) أي دواء معلق (Suspension) لازم يترج كويس قبل الاستخدام لتوزيع الجرعة بالتساوي! قطرة Tobradex (توبراميسين مع ديكساميثازون) عبارة عن معلق لأن الديكساميثازون غير ذائب. (2) أما المحاليل الصافية (الدموع الصناعية، تيمولول، وبخاخ النيتروجلسرين!) فمش بتترج.",
       "wrong": {
-        "A": "غلط: الدموع الصناعية العادية محلول مش معلّق.",
-        "C": "غلط: بخاخ النيتروجليسرين محلول وما بيحتاجش رج.",
-        "D": "غلط: الـ EpiPen جاهز وما بيترجّش.",
-        "E": "غلط: قطرة timolol العادية محلول شفاف وما بتحتاجش رج."
+        "A": "Artificial tears solutions are homogeneous and do not need shaking.\nمحلول الدموع الصناعية مش محتاج رج.",
+        "C": "Nitroglycerin SL spray is a SOLUTION—do NOT shake (causes bubbles/inaccurate spray dose).\nبخاخ النيتروجلسرين محلول وممنوع رجّه.",
+        "D": "Never shake an epinephrine auto-injector.\nممنوع رج قلم الإبينفرين.",
+        "E": "Timolol ophthalmic solution is clear and does not need shaking.\nتيمولول محلول صافي لا يُرج."
       },
-      "trap_ar": "افتكار إن كل القطرات بتترج.",
+      "trap_ar": "معلومة ذهبية في الخيار C: بخاخ النيتروجلسرين محلول وممنوع ترجه عشان ميطلعش فقاعات وتقل الجرعة!",
       "source": "Tobradex product monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) EVERY SUSPENSION must be shaken well before use so active drug particles distribute evenly for accurate dosing! TOBRAMYCIN/DEXAMETHASONE (Tobradex) eye drops is a SUSPENSION (dexamethasone is insoluble). (2) Clear solutions (artificial tears, timolol, nitroglycerin SL spray!) do NOT need shaking.",
+      "rule_en": "MUST shake well = suspensions (Tobradex, prednisolone acetate). Do NOT shake = NTG SL spray (it's a solution!).",
+      "rule_ar": "لازم يترج كويس = المعلقات (Tobradex وprednisolone acetate). لا يترج = بخاخ النيتروجلسرين (محلول!).",
+      "trap_en": "Bonus PEBC trap right in option C: Nitroglycerin sublingual spray is a SOLUTION — never shake it (can introduce bubbles/inaccurate dose)!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-112",
@@ -7777,17 +7832,22 @@
         "E": "Recommend a steroid eye drop"
       },
       "ans": "A",
-      "why_ar": "ألم العين مع إحساس جسم غريب مع بعد صدمة = علامات إنذار (corneal abrasion). لازم فحص بالـ fluorescein. أي ألم حقيقي، رؤية ضعيفة، أو حساسية للضوء = تحويل.",
+      "why_ar": "(1) ألم العين والدموع وإحساس جسم غريب لمدة يومين بعد خبطة/إصابة بإصبع علامات إنذار لاحتمال خدش أو قرحة بالقرنية (Corneal abrasion) — حوّلها فوراً لفحص طبيب العيون بالصبغة (Fluorescein)! ممنوع قطرات OTC أو كورتيزون.",
       "wrong": {
-        "B": "غلط: المضاد الحيوي OTC مش بديل عن الفحص في وجود ألم بعد صدمة.",
-        "C": "غلط: الانتظار أسبوع مع ألم بعد صدمة خطر على القرنية.",
-        "D": "غلط: decongestants بتخفي الاحمرار وما بتعالجش الإصابة.",
-        "E": "غلط: الكورتيزون من غير فحص ممكن يزوّد العدوى."
+        "B": "OTC Polysporin drops cannot diagnose or safely manage traumatic corneal abrasion/ulcer.\nقطرات OTC مش مناسبة لإصابة أو خدش القرنية.",
+        "C": "Waiting a week risks progressive corneal infection/ulceration and scarring.\nالانتظار أسبوع بيعرض القرنية لعدوى وتندب.",
+        "D": "Naphazoline masks redness without treating traumatic corneal injury.\nنافازولين يخفي الاحمرار ويأخر التشخيص.",
+        "E": "Steroid eye drops can catastrophically worsen corneal ulcers/abrasions and fungal/viral keratitis!\nقطرة الكورتيزون كارثة في خدش أو قرحة القرنية."
       },
-      "trap_ar": "علاج ذاتي لأي عين حمرا.",
+      "trap_ar": "قائمة إحالة العين الفورية: ألم، حساسية للضوء، تغير نظر، إصابة/خبطة، عدسات لاصقة، عدم تحسن خلال 48 ساعة!",
       "source": "Patient Self-Care – eye referral criteria · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Eye PAIN, tearing, and foreign-body sensation persisting 2 days AFTER trauma (finger poke) are urgent red flags for CORNEAL ABRASION or corneal ulcer/infection—refer promptly for slit-lamp / fluorescein eye examination! Never self-treat eye trauma with OTC drops or steroids.",
+      "rule_en": "Eye trauma + pain + foreign-body sensation = RED FLAG (corneal abrasion/ulcer), therefore refer for fluorescein eye exam.",
+      "rule_ar": "إصابة عين مع ألم وإحساس جسم غريب = علامة خطر (خدش/قرحة قرنية) لذلك حوّل فوراً لفحص العين.",
+      "trap_en": "Golden OTC eye red-flag checklist: PAIN, photophobia, vision change, trauma, contact lenses, NO improvement in 48 h means REFER!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-115",
@@ -7801,17 +7861,22 @@
         "E": "Brimonidine"
       },
       "ans": "D",
-      "why_ar": "الـ prostaglandin analogues (latanoprost، bimatoprost، travoprost): تغميق القزحية (دائم)، تطويل الرموش، تغميق جلد الجفن. خصوصاً لو عين واحدة.",
+      "why_ar": "(1) لاتانوبروست (ونظائر البروستاجلاندين) مميز بأنه بيسبب تغميقاً دائماً للقزحية للون البني، وتطويلاً للرموش، وتغميق جلد حول العين.",
       "wrong": {
-        "A": "غلط: timolol مشهور بالـ bradycardia والربو.",
-        "B": "غلط: dorzolamide مشهور بالطعم المر والحرقان.",
-        "C": "غلط: pilocarpine بيضيّق الحدقة وبيعمل صداع وضعف رؤية ليلية.",
-        "E": "غلط: brimonidine مشهور بالحساسية والنعاس."
+        "A": "Timolol causes systemic bradycardia/bronchospasm, not iris darkening.\nتيمولول لا يغمق القزحية.",
+        "B": "Dorzolamide causes stinging/bitter taste, not iris darkening.\nدورزولاميد يسبب لسعة وطعماً مراً مش تغميق قزحية.",
+        "C": "Pilocarpine causes miosis/brow ache, not iris darkening.\nبيلوكاربين يضيق الحدقة مش بيغمق القزحية.",
+        "E": "Brimonidine causes allergic conjunctivitis/dry mouth/fatigue, not permanent iris darkening.\nبريمونيدين يسبب حساسية وجفاف فم."
       },
-      "trap_ar": "الخلط بين آثار قطرات الجلوكوما.",
+      "trap_ar": "تأثير مميز وحصري لنظائر البروستاجلاندين!",
       "source": "Latanoprost monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) LATANOPROST (and other prostaglandin analogues: travoprost, bimatoprost) uniquely causes PERMANENT brown darkening of the iris, reversible eyelash growth/darkening, and reversible periorbital skin pigmentation.",
+      "rule_en": "Permanent brown iris + longer lashes = LATANOPROST (prostaglandin analogue).",
+      "rule_ar": "تغميق دائم للقزحية وطول الرموش = لاتانوبروست.",
+      "trap_en": "Instant pattern recognition on PEBC—unique class effect of prostaglandin analogues!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-118",
@@ -7825,17 +7890,22 @@
         "E": "Beta-blockers"
       },
       "ans": "B",
-      "why_ar": "الـ CAIs فيها مجموعة sulfonamide؛ الحساسية التبادلية مع السلفا المضادة للبكتيريا نادرة، بس بنسأل عن نوع الحساسية وشدتها وبنختار بديل لو كانت شديدة (SJS).",
+      "why_ar": "(1) مثبطات الكربونيك أنهيدراز (dorzolamide وbrinzolamide وacetazolamide) تحتوي على مجموعة سلفوناميد، وعشان كده بنسأل عن نوع وشدة حساسية السلفا رغم إن الحساسية المتصالبة مع مضادات السلفا نادرة.",
       "wrong": {
-        "A": "غلط: latanoprost وأخواته مش sulfonamides.",
-        "C": "غلط: pilocarpine مش sulfonamide.",
-        "D": "غلط: brimonidine مش sulfonamide.",
-        "E": "غلط: timolol مش sulfonamide؛ مشكلته الربو والقلب."
+        "A": "Prostaglandin analogues (latanoprost) are NOT sulfonamides.\nنظائر البروستاجلاندين مش سلفا.",
+        "C": "Pilocarpine is a cholinergic agonist, NOT a sulfonamide.\nبيلوكاربين مش سلفا.",
+        "D": "Alpha-2 agonists (brimonidine) are NOT sulfonamides.\nبريمونيدين مش سلفا.",
+        "E": "Beta-blockers (timolol) are NOT sulfonamides.\nتيمولول مش سلفا."
       },
-      "trap_ar": "اختيار beta-blocker بسبب الربو مع إن السؤال عن السلفا.",
+      "trap_ar": "الحساسية المتصالبة مع السلفا غير المضادة للبكتيريا نادرة، لكن لو فيه تاريخ حساسية قاتلة زي SJS/TEN بنتجنبها بحذر.",
       "source": "Dorzolamide monograph · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) CARBONIC ANHYDRASE INHIBITORS (dorzolamide, brinzolamide, acetazolamide) contain a non-antibiotic SULFONAMIDE moiety—always ask about the nature/severity of a patient's sulfa allergy, though true cross-reactivity with sulfonamide antibiotics is rare.",
+      "rule_en": "Glaucoma class with sulfonamide group = Carbonic anhydrase inhibitors (dorzolamide, brinzolamide, acetazolamide).",
+      "rule_ar": "فئة قطرات الجلوكوما التي تحتوي على السلفا = مثبطات الكربونيك أنهيدراز (dorzolamide وbrinzolamide وacetazolamide).",
+      "trap_en": "Note the modern clinical nuance: non-antibiotic sulfonamides (furosemide, HCTZ, celecoxib, dorzolamide) rarely cross-react with antibiotic sulfas (TMP-SMX), yet severe prior SJS/TEN still calls for caution/avoidance.",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-127",
@@ -7849,17 +7919,22 @@
         "E": "Latanoprost"
       },
       "ans": "A",
-      "why_ar": "dorzolamide وbrinzolamide = carbonic anhydrase inhibitors فيهم مجموعة sulfonamide → حذر مع حساسية السلفا. (ولو عنده ربو، timolol هو المشكلة.)",
+      "why_ar": "(1) دورزولاميد (Dorzolamide) هو مثبط الكربونيك أنهيدراز المحتوي على مجموعة سلفوناميد بين الخيارات؛ اسأل عن نوع وشدة حساسية السلفا قبل استخدامه.",
       "wrong": {
-        "B": "غلط: brimonidine alpha-2 agonist مش sulfonamide.",
-        "C": "غلط: pilocarpine cholinergic مش sulfonamide.",
-        "D": "غلط: timolol beta-blocker مش sulfonamide؛ مشكلته الربو والقلب.",
-        "E": "غلط: latanoprost prostaglandin analogue مش sulfonamide؛ أعراضه تغير لون القزحية."
+        "B": "Brimonidine does not contain a sulfonamide group.\nبريمونيدين ليس سلفا.",
+        "C": "Pilocarpine does not contain a sulfonamide group.\nبيلوكاربين ليس سلفا.",
+        "D": "Timolol is a beta-blocker, not a sulfonamide.\nتيمولول ليس سلفا.",
+        "E": "Latanoprost is a prostaglandin analogue, not a sulfonamide.\nلاتانوبروست ليس سلفا."
       },
-      "trap_ar": "اختيار timolol لأنه الأشهر في الجلوكوما.",
+      "trap_ar": "احفظ الربط: سلفا مع مثبط كربونيك أنهيدراز؛ ربو مع تيمولول!",
       "source": "Dorzolamide (Trusopt) product monograph · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) DORZOLAMIDE (carbonic anhydrase inhibitor) is the sulfonamide-containing glaucoma drop listed—ask about severity/type of sulfonamide allergy before use.",
+      "rule_en": "Sulfa-containing glaucoma drop = DORZOLAMIDE (and brinzolamide / oral acetazolamide).",
+      "rule_ar": "قطرة جلوكوما تحتوي على سلفا = دورزولاميد (وبرينزولاميد وأسيتازولاميد).",
+      "trap_en": "Clean recall: check sulfa allergy for CAIs; check asthma/COPD for timolol!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-128",
@@ -7873,17 +7948,22 @@
         "E": "Rebound hyperemia (rebound redness)"
       },
       "ans": "E",
-      "why_ar": "مضادات الاحتقان في العين (tetrahydrozoline، naphazoline) لو استُخدمت أكتر من 72 ساعة = rebound redness. للجفاف: artificial tears.",
+      "why_ar": "(1) الاستخدام المتكرر والطويل (أكتر من 72 ساعة) لقطرات إزالة الاحمرار (tetrahydrozoline وnaphazoline) بيسبب احمراراً ارتدادياً (Rebound redness)! البديل للجفاف والتهيج هو الدموع الصناعية.",
       "wrong": {
-        "A": "غلط: قرحة القرنية مش من مضاعفات الاستخدام الطويل لمضادات الاحتقان دي.",
-        "B": "غلط: المياه البيضا مرتبطة بالكورتيزون مش مضادات الاحتقان.",
-        "C": "غلط: اعتلال الشبكية مش من آثار قطرات مضادات الاحتقان.",
-        "D": "غلط: التهاب القزحية مش مرتبط بـ tetrahydrozoline."
+        "A": "Rebound hyperemia, not corneal ulcer, is the classic consequence of prolonged vasoconstrictor use.\nالاحمرار الارتدادي هو النتيجة الكلاسيكية.",
+        "B": "Cataracts are associated with corticosteroids, not tetrahydrozoline.\nالمياه البيضاء تخص الكورتيزون.",
+        "C": "Retinopathy is associated with hydroxychloroquine/diabetes, not tetrahydrozoline.\nاعتلال الشبكية يخص HCQ أو السكري.",
+        "D": "Iritis is intraocular inflammation, not typical OTC decongestant rebound.\nالتهاب القزحية مش نتيجة القطرة."
       },
-      "trap_ar": "افتكار إن القطرة اللي بتشيل الاحمرار آمنة طول الوقت.",
+      "trap_ar": "نسخة طبق الأصل من احتقان الأنف الارتدادي (أقصى مدة 3 أيام).",
       "source": "CPhA Compendium of Self-Care: ophthalmic decongestants · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Frequent prolonged use (>72 hours / 3 days) of topical ocular vasoconstrictor/decongestant drops (tetrahydrozoline, naphazoline, oxymetazoline) causes REBOUND HYPEREMIA (rebound redness / conjunctivitis medicamentosa). Switch to preservative-free artificial tears for dry/irritated eyes.",
+      "rule_en": "Tetrahydrozoline / naphazoline (>3 days) = REBOUND HYPEREMIA (redness). Use artificial tears instead!",
+      "rule_ar": "تيتراهيدروزولين ونافازولين (أكتر من 3 أيام) = احمرار ارتدادي. استخدم دموعاً صناعية بدلها!",
+      "trap_en": "Direct mirror of nasal decongestant rhinitis medicamentosa (max 3 days!).",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-131",
@@ -7897,17 +7977,22 @@
         "E": "Drug–disease: timolol (non-selective beta-blocker) can cause bronchospasm in asthma"
       },
       "ans": "E",
-      "why_ar": "timolol بيتمتص للدورة الدموية من العين ويعمل bronchospasm في الربو → ممنوع. حساسية السلفا مع dorzolamide (sulfonamide non-antibiotic) cross-reactivity ضعيفة، لكن نسأل عن نوع التفاعل.",
+      "why_ar": "(1) في قطرة Cosopt (دورزولاميد مع تيمولول)، أخطر مشكلة في مريض الربو هي التيمولول (حاصر بيتا غير انتقائي بيمتص للدم وممكن يعمل انقباضاً خطيراً في الشعب الهوائية!).",
       "wrong": {
-        "A": "غلط: timolol بيعالج glaucoma مش بيسببه.",
-        "B": "غلط: قطرات العين بتمتص جهازياً، وده سبب خطر timolol في الربو.",
-        "C": "غلط: dorzolamide مش بيعمل hypoglycemia؛ ممكن طعم مر وحرقة.",
-        "D": "غلط: مفيش \"تفاعل دوائي\" بين السلفا وdorzolamide؛ القلق ضعيف وبيبقى حساسية مش interaction."
+        "A": "Timolol TREATS glaucoma; the danger is bronchospasm in asthma.\nتيمولول يعالج الجلوكوما مش بيسببها.",
+        "B": "Ophthalmic drops drain into nasal mucosa and enter systemic circulation bypassing first-pass metabolism!\nالقطرات بتمتص للدم فعلاً بدون مرور أول بالكبد.",
+        "C": "Dorzolamide does not cause severe hypoglycemia.\nدورزولاميد مش بيسبب هبوط سكر.",
+        "D": "The concern is drug-disease (timolol + asthma, plus sulfa allergy caution), not a sulfa-dorzolamide blood interaction.\nالمشكلة تفاعل دواء مع مرض مش تفاعل في الدم."
       },
-      "trap_ar": "التركيز على السلفا وإهمال timolol والربو؛ ده أخطر.",
+      "trap_ar": "أخطر وهم في البيبك: \"القطرات مش بتعمل أعراض جهازية\"! القطرة بتمتص مباشرة للدم بدون مرور بالكبد!",
       "source": "CPS timolol; Canadian Ophthalmological Society glaucoma · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In Cosopt (dorzolamide/timolol), the critical safety issue in an asthmatic patient is TIMOLOL—a non-selective beta-blocker that absorbs systemically through the nasolacrimal duct and can precipitate dangerous BRONCHOSPASM in asthma!",
+      "rule_en": "Cosopt (dorzolamide/timolol) + asthma = TIMOLOL bronchospasm risk (drug-disease contraindication).",
+      "rule_ar": "قطرة Cosopt مع ربو = خطر ضيق الشعب الهوائية من التيمولول (مانع مرضي).",
+      "trap_en": "Option B (\"no concern with eye drops\") is a classic fatal misconception—eye drops absorb directly into systemic veins bypassing first-pass liver metabolism!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-139",
@@ -7921,17 +8006,22 @@
         "E": "OTC vasoconstrictor drops"
       },
       "ans": "A",
-      "why_ar": "ألم العين بعد إصابة = احتمال corneal abrasion → تحويل للدكتور. أي ألم في العين، تغير نظر، أو حساسية ضوء = إحالة.",
+      "why_ar": "(1) ألم واحمرار وتهيج العين بعد إصابة مباشرة (إصبع طفل) احتمال كبير لخدش القرنية (Corneal abrasion) — حوّلها فوراً للطبيب للفحص بالصبغة! ممنوع قطرات بواقي قديمة أو مزيلة للاحمرار.",
       "wrong": {
-        "B": "غلط: الكمادات مش علاج للإصابة والانتظار ممكن يعمل عدوى.",
-        "C": "غلط: القطرة القديمة ممكن تكون ملوثة أو غير مناسبة.",
-        "D": "غلط: الغسيل خطوة أولى بس مش كفاية مع الألم.",
-        "E": "غلط: الـ vasoconstrictor بيخفي الاحمرار بس."
+        "B": "Waiting a week risks missed corneal abrasion progressing to infection/ulcer.\nالانتظار أسبوع خطر جداً على القرنية.",
+        "C": "Never use leftover opened eye drops or treat trauma without examination.\nممنوع استخدام بواقي قطرات قديمة.",
+        "D": "Water rinsing does not diagnose or heal a corneal abrasion.\nالغسيل بالماء مش بيغني عن فحص الخدش.",
+        "E": "OTC vasoconstrictors mask symptoms without treating injury.\nمضادات الاحتقان تخفي الأعراض وتأخر العلاج."
       },
-      "trap_ar": "الأعراض تبان بسيطة، لكن \"pain\" في العين = refer.",
+      "trap_ar": "استخدام قطرة قديمة مفتوحة غلط مزدوج: إصابة بدون فحص مع تلوث القطرة!",
       "source": "Patient Self-Care (eye) · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Eye pain, redness, and irritation following direct physical trauma (child's finger poke) signal possible CORNEAL ABRASION—refer promptly to a physician/optometrist for fluorescein exam! Do NOT use leftover drops or OTC vasoconstrictors.",
+      "rule_en": "Eye trauma + pain + redness = REFER to physician/optometrist (rule out corneal abrasion).",
+      "rule_ar": "إصابة عين مع ألم واحمرار = تحويل للطبيب (استبعاد خدش القرنية).",
+      "trap_en": "Option C (\"leftover antibiotic drops\") is doubly wrong: unassessed trauma + contaminated expired/opened bottle!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-143",
@@ -7945,17 +8035,22 @@
         "E": "Use leftover corticosteroid eye drops"
       },
       "ans": "B",
-      "why_ar": "الـ bacterial conjunctivitis البسيط عند بالغ من غير علامات خطر: Polysporin eye drops (OTC) ومراجعة الطبيب لو ما اتحسنش في 48 ساعة. علامات الخطر (ألم، رؤية، photophobia، عدسات لاصقة) = تحويل.",
+      "why_ar": "(1) لبالغ لا يرتدي عدسات لاصقة عنده احمرار وإفرازات صديدية (التهاب ملتحمة بكتيري بسيط) بدون ألم أو زغللة أو حساسية للضوء: ينفع علاج ذاتي OTC بقطرة Polymyxin B-gramicidin (Polysporin)، مع التوجه للطبيب لو مفيش تحسن خلال 48 ساعة أو ظهرت أي علامة خطر.",
       "wrong": {
-        "A": "الانتظار أسبوعين بيأخر علاج عدوى ممكن تتعالج بسهولة.",
-        "C": "الطوارئ للحالات الخطيرة بس، والحالة هنا بسيطة من غير علامات خطر.",
-        "D": "مضاد الاحتقان بيخفي الاحمرار ومش بيعالج العدوى البكتيرية.",
-        "E": "الكورتيزون في عدوى ممكن يزودها خاصة لو herpes، ممنوع بدون طبيب."
+        "A": "Waiting 2 weeks with purulent discharge delays effective treatment.\nالانتظار أسبوعين مع صديد غير مناسب.",
+        "C": "Without red flags or contact lens use, emergency referral is unnecessary.\nبدون علامات خطر أو عدسات لا حاجة للطوارئ.",
+        "D": "Oxymetazoline is a vasoconstrictor that does not treat bacterial infection.\nأوكسيميتازولين مش مضاد للبكتيريا.",
+        "E": "Never use leftover steroid eye drops for suspected eye infection (severe worsening risk!).\nقطرة الكورتيزون خطر جداً في العدوى."
       },
-      "trap_ar": "تحويل كل عين حمرا، أو استخدام مضاد احتقان.",
+      "trap_ar": "احفظ شروط صرف Polysporin للعين بكندا: بالغ، بدون عدسات، بدون ألم، بدون تغير نظر، ومراجعة لو مفيش تحسن بعد 48 ساعة.",
       "source": "CTMA – conjunctivitis · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For an adult WITHOUT contact lenses presenting with mild acute bacterial conjunctivitis (red eye + purulent discharge, NO pain, NO photophobia, NO vision change), OTC POLYMYXIN B-GRAMICIDIN (Polysporin) eye drops are appropriate self-care—with clear referral advice if NO improvement within 48 hours or if ANY red flags emerge!",
+      "rule_en": "Adult mild bacterial conjunctivitis (NO contacts, NO pain/vision change) = OTC polymyxin B-gramicidin drops; see MD if no improvement in 48 h.",
+      "rule_ar": "التهاب ملتحمة بكتيري بسيط لبالغ (بدون عدسات أو ألم أو تغير نظر) = قطرة Polysporin للعين OTC ومراجعة الطبيب لو مفيش تحسن خلال 48 ساعة.",
+      "trap_en": "Notice the strict Canadian OTC checklist: adult + NO contact lenses + NO pain + NO vision change + NO photophobia = OK for Polysporin drops with 48 h safety net!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-144",
@@ -7996,17 +8091,22 @@
         "E": "Omega-3 fatty acids added to a multivitamin"
       },
       "ans": "C",
-      "why_ar": "AREDS2: بدّلوا الـ beta-carotene بالـ lutein وzeaxanthin، لأن الـ beta-carotene بيزود خطر سرطان الرئة في المدخنين. الإجابة القديمة في الكتاب \"free of lutein\" غلط.",
+      "why_ar": "(1) لمدخن 60 سنة عنده ضمور بقعي متوسط: أنصح بـ AREDS2 (فيها لوتين وزياكسانثين وبدون بيتا كاروتين) لتجنب زيادة خطر سرطان الرئة من البيتا كاروتين في المدخنين.",
       "wrong": {
-        "A": "الـ lutein/zeaxanthin هي المكون المفيد في AREDS2، فشيلها غلط.",
-        "B": "فيتامين A بجرعة عالية مش من التركيبة وسام.",
-        "D": "الـ beta-carotene بيزود سرطان الرئة في المدخنين، فهو ممنوع هنا.",
-        "E": "إضافة omega-3 ما أضافتش فايدة في AREDS2."
+        "A": "A multivitamin lacking lutein/zeaxanthin does not deliver AREDS2 protection.\nالفيتامينات بدون لوتين وزياكسانثين مش بديل.",
+        "B": "High-dose vitamin A is unsafe and ineffective for AMD.\nفيتامين A عالي غير آمن.",
+        "D": "Original AREDS contains beta-carotene (lung cancer risk in smokers!).\nالتركيبة الأصلية خطر على المدخنين.",
+        "E": "Omega-3 fatty acids showed no added AMD progression benefit in the AREDS2 trial.\nأوميجا 3 لم تضف فائدة في تجربة AREDS2."
       },
-      "trap_ar": "اختيار تركيبة AREDS الأصلية للمدخن.",
+      "trap_ar": "معلومة بحثية دقيقة: تجربة AREDS2 أثبتت إن إضافة أوميجا 3 مش بتضيف فائدة على التركيبة.",
       "source": "AREDS2 / Canadian Ophthalmological Society · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For a 60-year-old smoker with intermediate AMD, recommend AREDS2 (lutein + zeaxanthin, vitamins C & E, zinc, copper — NO beta-carotene!), avoiding original beta-carotene AREDS because of lung cancer risk in smokers.",
+      "rule_en": "Smoker + intermediate AMD = AREDS2 (lutein/zeaxanthin, NO beta-carotene).",
+      "rule_ar": "مدخن مع AMD متوسط = AREDS2 (بدون بيتا كاروتين).",
+      "trap_en": "Adding omega-3 (option E) showed NO extra benefit in the AREDS2 trial!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-146",
@@ -8020,17 +8120,22 @@
         "E": "Latanoprost"
       },
       "ans": "E",
-      "why_ar": "الـ prostaglandin analogues (latanoprost, travoprost, bimatoprost) مرة واحدة بالليل، وهي الأقوى في خفض الـ IOP (حوالي 25–30%). الجرعة الأكتر من مرة بتقلل الفعالية.",
+      "why_ar": "(1) نظائر البروستاجلاندين (زي لاتانوبروست) بتتاخد مرة واحدة يومياً بالليل (أقوى خفض لضغط العين ~25 إلى 30%، وبيقلل ملاحظة الاحمرار بالنهار).",
       "wrong": {
-        "A": "البيلوكاربين محتاج 3–4 مرات يوميًا، ومش مستخدم كتير.",
-        "B": "الدورزولاميد بيتاخد 3 مرات يوميًا لوحده (أو مرتين مع تيمولول).",
-        "C": "البريمونيدين بيتاخد 2–3 مرات يوميًا.",
-        "D": "التيمولول المحلول بيتاخد غالبًا مرتين يوميًا (الـ gel ممكن مرة)."
+        "A": "Pilocarpine requires dosing up to 4 times daily (QID).\nبيلوكاربين حتى 4 مرات يومياً.",
+        "B": "Dorzolamide is dosed 2 to 3 times daily.\nدورزولاميد 2 إلى 3 مرات يومياً.",
+        "C": "Brimonidine is dosed 2 to 3 times daily.\nبريمونيدين 2 إلى 3 مرات يومياً.",
+        "D": "Timolol standard solution is dosed twice daily (gel-forming once AM).\nتيمولول المحلول مرتين يومياً."
       },
-      "trap_ar": "الخلط بين مواعيد التيمولول والـ PGA.",
+      "trap_ar": "مقارنة التكرار: لاتانوبروست = مرة بالليل؛ تيمولول = مرتين؛ بريمونيدين/دورزولاميد = 2 لـ 3 مرات؛ بيلوكاربين = 4 مرات.",
       "source": "Canadian Ophthalmological Society · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Prostaglandin analogues—LATANOPROST (plus travoprost, bimatoprost)—are dosed ONCE daily in the EVENING (strongest IOP drop ~25% to 30%, reduces noticeable daytime redness).",
+      "rule_en": "Once daily EVENING glaucoma drop = Prostaglandin analogue (latanoprost, travoprost, bimatoprost).",
+      "rule_ar": "قطرة الجلوكوما مرة واحدة بالليل = لاتانوبروست (ونظائر البروستاجلاندين).",
+      "trap_en": "Contrast frequencies: Latanoprost = QHS (1x/d); Timolol = BID (or once AM gel); Brimonidine/Dorzolamide = BID to TID; Pilocarpine = QID!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-147",
@@ -8044,17 +8149,22 @@
         "E": "Recommend carboxymethylcellulose and keep wearing the lenses"
       },
       "ans": "C",
-      "why_ar": "العين الحمرا مع العدسات اللاصقة red flag: خطر keratitis (Pseudomonas، Acanthamoeba) ممكن تعمل قرحة وفقد إبصار. يشيل العدسات ويتحول فورًا.",
+      "why_ar": "(1) العين الحمراء في لابس العدسات اللاصقة علامة إنذار فورية! خطر التهاب القرنية المعدي الخطير (وخصوصاً Pseudomonas أو Acanthamoeba) اللي ممكن يعمل قرحة وفقدان بصر دائم. انزع العدسات فوراً وحوّله لطبيب العيون!",
       "wrong": {
-        "A": "مضاد الاحتقان بيخفي العرض ومش بيعالج السبب.",
-        "B": "افتراض حساسية بيأخر تشخيص عدوى ممكن تكون خطيرة.",
-        "D": "العلاج الذاتي ممنوع مع العدسات بسبب خطر الـ keratitis.",
-        "E": "الاستمرار في لبس العدسات بيزود العدوى والضرر."
+        "A": "Naphazoline masks redness and delays urgent keratitis diagnosis.\nنافازولين يخفي الاحمرار ويأخر التشخيص.",
+        "B": "Assuming allergy without ruling out infectious keratitis in a lens wearer is unsafe.\nافتراض الحساسية بدون استبعاد عدوى القرنية خطر.",
+        "D": "Contact lens wearers are NEVER eligible for 48 h OTC bacterial conjunctivitis self-treatment.\nلابسو العدسات غير مؤهلين للعلاج الذاتي OTC.",
+        "E": "Keeping contact lenses in worsens corneal infection and hypoxia.\nترك العدسات في العين بيسوء العدوى جداً."
       },
-      "trap_ar": "تطبيق قاعدة الـ 48 ساعة على مستخدم العدسات.",
+      "trap_ar": "ممنوع تماماً صرف Polysporin للعين كعلاج ذاتي لأي شخص يرتدي عدسات لاصقة!",
       "source": "CTMA – red eye · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A RED, irritated eye in a CONTACT LENS WEARER is an automatic RED FLAG! Risk of sight-threatening infectious keratitis (especially Pseudomonas aeruginosa or Acanthamoeba) leading to corneal ulcer and permanent blindness. Instruct to REMOVE lenses immediately and REFER to an eye-care professional!",
+      "rule_en": "Contact lens wearer + red eye = AUTOMATIC REFERRAL (remove lenses immediately; NEVER self-treat as simple conjunctivitis!).",
+      "rule_ar": "لابس عدسات مع عين حمراء = تحويل فوري (انزع العدسات فوراً وممنوع العلاج الذاتي).",
+      "trap_en": "Option D (\"self-treat for 48 hours\") kills corneas in contact lens wearers—never recommend OTC Polysporin drops for a contact lens wearer!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-151",
@@ -8068,17 +8178,22 @@
         "E": "Sulfa allergy and age"
       },
       "ans": "C",
-      "why_ar": "عوامل خطر الـ open-angle glaucoma: السن >40، تاريخ عائلي، أصل أفريقي، myopia، diabetes، استخدام corticosteroids (موضعي/استنشاقي/فموي). الربو نفسه مش عامل خطر، الخطر من الكورتيزون.",
+      "why_ar": "(1) عوامل الخطر الكلاسيكية للجلوكوما مفتوحة الزاوية تشمل: التقدم في العمر (أكبر من 40)، السكري، واستخدام الكورتيزون (موضعي أو مستنشق أو أنف أو بالفم)، مع التاريخ العائلي وقصر النظر والأصل الأفريقي.",
       "wrong": {
-        "A": "الربو كمرض مش عامل خطر؛ الكورتيزون هو السبب.",
-        "B": "الهارت فيلير مش عامل خطر، والجنس مش عامل أساسي.",
-        "D": "الهارت فيلير والربو نفسهم مش عوامل خطر للجلوكوما.",
-        "E": "حساسية السلفا بتأثر على اختيار العلاج مش على خطر المرض."
+        "A": "Asthma itself is not a glaucoma risk factor (the inhaled STEROID used to treat it IS!).\nالربو نفسه مش عامل خطر؛ بخاخ الكورتيزون هو العامل!",
+        "B": "Heart failure and male sex are not classic primary risk factors.\nفشل القلب والجنس مش عوامل أساسية.",
+        "D": "Heart failure and asthma itself are not classic glaucoma risk factors.\nفشل القلب والربو ليسا عوامل خطر للجلوكوما.",
+        "E": "Sulfa allergy affects glaucoma drug choice (CAIs), not glaucoma development risk.\nحساسية السلفا بتأثر على اختيار الدواء مش سبب المرض."
       },
-      "trap_ar": "اختيار \"asthma\" بدل الدوا اللي بيستخدمه.",
+      "trap_ar": "فشل القلب والربو وحساسية السلفا ليست عوامل خطر مباشرة للجلوكوما.",
       "source": "Canadian Ophthalmological Society glaucoma · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Classic risk factors for OPEN-ANGLE GLAUCOMA include increasing AGE (>40 yr), DIABETES, and CORTICOSTEROID use (topical, inhaled, nasal, oral!), along with family history, African descent, myopia, and elevated IOP.",
+      "rule_en": "Open-angle glaucoma risk combo = Age + Diabetes + Corticosteroids (plus family history, African descent, myopia).",
+      "rule_ar": "ثلاثية خطر الجلوكوما هنا = العمر مع السكري مع الكورتيزون (مع التاريخ العائلي وقصر النظر).",
+      "trap_en": "Notice heart failure, asthma alone, and sulfa allergy are NOT direct primary risk factors for glaucoma.",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-152",
@@ -8119,17 +8234,22 @@
         "E": "Look up for several seconds before releasing the lower lid"
       },
       "ans": "A",
-      "why_ar": "Nasolacrimal occlusion مع قفل العين بهدوء 1–2 دقيقة = امتصاص جهازي أقل (مهم مع timolol) ووقت تلامس أطول. أكتر من قطرة: استنى 5 دقايق بينهم، والـ ointment في الآخر.",
+      "why_ar": "(1) قفل العين والضغط بلطف على الزاوية الداخلية (Nasolacrimal occlusion) لمدة 1 إلى 2 دقيقة بيمنع نزول القطرة للأنف، فبيقلل الامتصاص الجهازي للدم ويزود وقت التلامس مع العين.",
       "wrong": {
-        "B": "الكمادة السخنة مش جزء من طريقة تقطير القطرة.",
-        "C": "حط القطرات مع بعض بيغسل الأولى وما بتتمصش.",
-        "D": "الرمش السريع بيطرد القطرة للقناة الدمعية ويزود الامتصاص الجهازي.",
-        "E": "الصح إن المريض يبص لتحت وهو بيقفل، مش لفوق لفترة."
+        "B": "Hot compresses right after drops can dilate vessels and increase washout/absorption.\nالكمادات السخنة فوراً مش صح.",
+        "C": "Instilling all drops simultaneously washes them right out of the eye.\nوضع كل القطرات مع بعض بيغسلها.",
+        "D": "Rapid blinking pumps drug straight into the nasolacrimal duct.\nالرمش السريع بيضخ الدواء للأنف والدم.",
+        "E": "Looking up releases the drop into the pocket, yet does not replace punctal occlusion to block systemic drainage.\nالنظر لفوق فقط لا يمنع التصريف للأنف."
       },
-      "trap_ar": "اختيار الرمش لأنه \"يوزع القطرة\".",
+      "trap_ar": "انتظر 5 دقايق بين القطرات ولا ترمش بسرعة.",
       "source": "Patient Self-Care eye drop technique · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Gently closing the eye and pressing on the inner corner (nasolacrimal/punctal occlusion) for 1 to 2 minutes stops tear-duct drainage, reducing SYSTEMIC absorption and increasing corneal contact time!",
+      "rule_en": "Nasolacrimal occlusion (1 to 2 min) = ↓ systemic absorption + ↑ eye contact time.",
+      "rule_ar": "الضغط على الزاوية الداخلية (1 إلى 2 دقيقة) = امتصاص أقل للدم ومفعول أطول بالعين.",
+      "trap_en": "Keep drops spaced by >=5 minutes; never instill together or blink rapidly.",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-157",
@@ -8143,17 +8263,22 @@
         "E": "Dryness on the hands from frequent washing"
       },
       "ans": "B",
-      "why_ar": "الإحالة: >20% من الجسم، وش/عين/أعضاء تناسلية مع تورم شديد، علامات عدوى، فشل self-care بعد أسبوع. الخفيف: تجنب المسبب مع hydrocortisone 0.5–1%، وكمادات مع حمام الشوفان (oatmeal baths)، وantihistamine فموي للحكة بالليل.",
+      "why_ar": "(1) التهاب الجلد التماسي (Contact dermatitis) يستدعي التحويل للطبيب لما يكون واسع الانتشار (أكتر من 20% من الجسم)، أو يصيب الوجه أو العين أو الأعضاء التناسلية (خاصة مع تورم شديد)، أو فيه علامات عدوى، أو فشل العلاج الذاتي بعد أسبوع.",
       "wrong": {
-        "A": "الاحمرار البسيط من صابون جديد يتعالج بتجنب المسبب.",
-        "C": "الخطوط الخطية المحدودة حالة خفيفة تتعالج OTC.",
-        "D": "التحسن مع الهيدروكورتيزون معناه self-care ناجح.",
-        "E": "جفاف الإيد من الغسيل يتعالج بالمرطبات."
+        "A": "A small localized redness from soap is mild self-care (remove trigger + moisturizer/hydrocortisone).\nاحمرار بسيط ومحدود بيتعالج ذاتياً.",
+        "C": "Localized linear streaks on one forearm (mild poison ivy) without face/eye/infection involvement can be self-treated OTC.\nطفح موضعي بسيط على الذراع ينفع علاج ذاتي.",
+        "D": "Mild itching improving on hydrocortisone 0.5% shows appropriate self-care response.\nتحسن الحالة بـ hydrocortisone لا يحتاج طبيباً.",
+        "E": "Simple hand dryness responds to frequent fragrance-free emollients.\nجفاف اليدين علاجه ترطيب متكرر."
       },
-      "trap_ar": "الإحالة لأي فقاقيع.",
+      "trap_ar": "خطوط الحبوب على ساعد واحد (زي نبات اللبلاب السام الموضعي) تتعالج OTC طالما خفيفة وبعيدة عن الوجه والعين.",
       "source": "Patient Self-Care contact dermatitis · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Contact dermatitis requires PHYSICIAN REFERRAL when it is widespread (>20% BSA), involves the FACE, EYES, or genitals (especially marked facial/periorbital swelling!), shows signs of secondary infection, involves blistering/severe weeping, or fails 1 week of OTC self-care.",
+      "rule_en": "Contact dermatitis red flags (refer) = >20% BSA, FACE/EYES/genitals with marked swelling, infection signs, or fails 1 wk self-care.",
+      "rule_ar": "إحالة التهاب الجلد التماسي = أكتر من 20% من الجسم، الوجه أو العين أو التناسلية مع تورم شديد، عدوى، أو فشل أسبوع علاج ذاتي.",
+      "trap_en": "Option C (\"linear streaks of itchy papules on one forearm\" — classic localized poison ivy!) can be managed OTC with cool compresses, calamine/oatmeal, and hydrocortisone 1% if mild/localized!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-165",
@@ -8167,17 +8292,22 @@
         "E": "Vitamin A high dose cures dry AMD"
       },
       "ans": "D",
-      "why_ar": "AREDS2: لمرضى AMD المتوسطة/المتقدمة في عين واحدة بيقلل التقدم ~25%. Beta-carotene اتشال واتحط مكانه lutein/zeaxanthin لأنه بيزود خطر سرطان الرئة في المدخنين. مش للوقاية في الناس السليمة.",
+      "why_ar": "(1) لمدخن مع ضمور بقعي متوسط: استخدم تركيبة AREDS2 (لوتين وزياكسانثين وفيتامين C وE وزنك ونحاس) وتجنب البيتا كاروتين لأنه بيرفع خطر سرطان الرئة في المدخنين.",
       "wrong": {
-        "A": "المكملات مش مثبتة للوقاية في الناس اللي مفيش عندهم AMD.",
-        "B": "Beta-carotene بيزود سرطان الرئة في المدخنين.",
-        "C": "AREDS2 أثبت فايدة في AMD المتوسطة.",
-        "E": "فيتامين A جرعة عالية مش علاج وممكن يكون سام."
+        "A": "AREDS2 is indicated for intermediate/advanced AMD, NOT universal prevention.\nمش للوقاية عند الأشخاص الأصحاء.",
+        "B": "Beta-carotene raises lung cancer risk in smokers and must be avoided.\nالبيتا كاروتين خطر على المدخنين.",
+        "C": "AREDS2 slows progression of intermediate/advanced AMD by ~25%.\nالمكمل فعلاً بيبطئ تدهور المرض ~25%.",
+        "E": "High-dose vitamin A does not cure dry AMD and causes toxicity.\nفيتامين A لا يشفي الضمور البقعي وسام."
       },
-      "trap_ar": "اختيار beta-carotene لأنه في التركيبة القديمة.",
+      "trap_ar": "النحاس موجود في AREDS2 تحديداً لمنع أنيميا نقص النحاس اللي بيعملها الزنك العالي.",
       "source": "AREDS2; CPS · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For a smoker with intermediate AMD, recommend AREDS2 (lutein/zeaxanthin, vitamins C & E, zinc, copper — NO beta-carotene!) to reduce progression by ~25% while avoiding the lung cancer risk associated with beta-carotene in smokers.",
+      "rule_en": "AREDS2 composition = Lutein + Zeaxanthin + Vit C + Vit E + Zinc + Copper (NO beta-carotene!).",
+      "rule_ar": "مكونات AREDS2 = لوتين مع زياكسانثين مع فيتامين C وE وزنك ونحاس (بدون بيتا كاروتين).",
+      "trap_en": "Notice copper is inside AREDS2 specifically to prevent zinc-induced copper-deficiency anemia!",
+      "gold": true
     },
     {
       "id": "RQ-ID-012",
@@ -13920,5 +14050,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 422
+  "goldEnrichedCount": 448
 }
