@@ -15374,17 +15374,22 @@
         "E": "A / (A + B)"
       },
       "ans": "E",
-      "why_ar": "الـ PPV = من اللي الاختبار قال إنهم إيجابي، كام منهم فعلاً مرضى = A/(A+B). الـ PPV بيتأثر بانتشار المرض (prevalence): كل ما المرض أشيع، الـ PPV أعلى.",
+      "why_ar": "(1) في جدول 2 في 2 (A = TP وB = FP وC = FN وD = TN)، القيمة التنبؤية الإيجابية (PPV) بتحسب من بين كل اللي نتيجتهم إيجابية كام فعلاً مرضى: TP / (TP زائد FP) يعني A على (A زائد B). (2) نقطة امتحان مهمة: PPV وNPV بيتغيروا مع مدى انتشار المرض (prevalence)، بينما الحساسية والنوعية ثابتين!",
       "wrong": {
-        "A": "D/(C+D) = negative predictive value.",
-        "B": "B/(A+B) = نسبة الإيجابي الكاذب بين الإيجابيين.",
-        "C": "A/(A+C) هي الـ sensitivity، مش الـ PPV أو القيمة المطلوبة.",
-        "D": "D/(B+D) هي الـ specificity، مش القيمة المطلوبة في السؤال ده."
+        "A": "D / (C + D) is Negative Predictive Value (NPV).\nده الـ NPV.",
+        "B": "B / (A + B) is the false discovery rate (fraction of positives that are false).\nدي نسبة الإيجابي الكاذب.",
+        "C": "A / (A + C) is Sensitivity, not PPV.\nده الحساسية (Sensitivity).",
+        "D": "D / (B + D) is Specificity.\nده النوعية (Specificity)."
       },
-      "trap_ar": "PPV/NPV بيتغيروا مع الـ prevalence؛ sensitivity/specificity لأ.",
+      "trap_ar": "متخلطش بين PPV (بتتأثر بالانتشار) وSensitivity (ثابتة مع الانتشار)!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In a 2-by-2 table (A = TP, B = FP, C = FN, D = TN), Positive Predictive Value (PPV) calculates the fraction of patients who tested POSITIVE who truly HAVE the disease: TP / (TP + FP) = A / (A + B). (2) Crucially, PPV and NPV change with disease PREVALENCE (higher prevalence raises PPV), whereas sensitivity and specificity do not.",
+      "rule_en": "PPV = A / (A + B) [positive test row]; higher prevalence raises PPV and lowers NPV.",
+      "rule_ar": "الـ PPV = A على (A زائد B) [صف الإيجابي]؛ كل ما انتشار المرض يزيد الـ PPV تزيد والـ NPV تقل.",
+      "trap_en": "Do not confuse PPV (A/(A+B), depends on prevalence) with Sensitivity (A/(A+C), independent of prevalence).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-146",
@@ -15398,17 +15403,22 @@
         "E": "Sensitivity"
       },
       "ans": "A",
-      "why_ar": "الـ cohort بيتابع ناس من غير المرض لقدام، فبيحسب الـ incidence (حالات جديدة) والـ relative risk. الـ cross-sectional بيقيس الـ prevalence، والـ case-control بيحسب odds ratio.",
+      "why_ar": "(1) دراسة الـ cohort بتتابع ناس أصحاء (معرّضين وغير معرّضين) لقدام مع الزمن، عشان كده بتقيس مباشرة الحالات الجديدة (incidence) والخطر النسبي (RR). (2) قارن: المقطعية للانتشار (prevalence)، والـ case-control لـ odds ratio (OR).",
       "wrong": {
-        "B": "الـ prevalence بتتقاس في الـ cross-sectional.",
-        "C": "الـ specificity برضو لاختبار تشخيصي.",
-        "D": "الـ odds ratio هو مقياس الـ case-control.",
-        "E": "الـ sensitivity مقياس لاختبار تشخيصي، مش لتصميم الـ cohort."
+        "B": "Prevalence is measured by cross-sectional snapshots.\nالـ prevalence من الدراسة المقطعية.",
+        "C": "Specificity evaluates a diagnostic test, not a cohort study.\nالـ specificity لاختبار تشخيصي.",
+        "D": "Odds ratio from cases/controls belongs to case-control designs.\nالـ OR من الـ case-control.",
+        "E": "Sensitivity evaluates a diagnostic test, not a cohort design.\nالـ sensitivity لاختبار تشخيصي."
       },
-      "trap_ar": "cohort = incidence/RR؛ case-control = OR؛ cross-sectional = prevalence.",
+      "trap_ar": "أول ما تشوف \"متابعة للأمام\" اربطها بـ incidence وRR!",
       "source": "Study designs · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A cohort study identifies exposed and unexposed people free of disease and follows them FORWARD over time, directly measuring NEW cases (INCIDENCE) and Relative Risk (RR). (2) Contrast: cross-sectional measures prevalence; case-control yields odds ratio (OR).",
+      "rule_en": "Cohort = Incidence and Relative Risk (RR); Case-control = Odds Ratio (OR); Cross-sectional = Prevalence.",
+      "rule_ar": "Cohort = Incidence وRR؛ Case-control = OR؛ Cross-sectional = Prevalence.",
+      "trap_en": "Always connect \"followed forward\" to incidence and relative risk.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-147",
@@ -15422,17 +15432,22 @@
         "E": "4% of treated patients will die"
       },
       "ans": "D",
-      "why_ar": "الـ NNT دايمًا مرتبط بمدة الدراسة: 25 مريض لازم يتعالجوا لمدة سنتين عشان نمنع وفاة واحدة. NNT = 1/ARR = 1/0.04 = 25.",
+      "why_ar": "(1) NNT = 1 على 0.04 = 25. والأهم إن أي NNT لازم يتقال معاه مدة الدراسة بالظبط! (2) لأن التجربة مدتها سنتين، التفسير الصح الوحيد هو: لكل 25 مريض يتعالجوا لمدة سنتين، نمنع وفاة واحدة إضافية.",
       "wrong": {
-        "A": "المدة غلط: الدراسة سنتين، والـ NNT لازم يتقال بنفس مدة الدراسة مش سنة.",
-        "B": "4 هو الـ ARR كنسبة مئوية، الـ NNT هو 1 على 0.04 يعني 25 مش 4.",
-        "C": "20% ده الـ RRR النسبي، مش معناه إن 20 من 25 بيستفيدوا.",
-        "E": "4% هو الفرق المطلق في الوفيات بين المجموعتين، مش نسبة الوفاة في المعالَجين."
+        "A": "Wrong timeframe: the RCT lasted 2 years, NOT 1 year!\nالمدة غلط: الدراسة سنتين مش سنة!",
+        "B": "4 is the ARR percentage, not NNT (1 / 0.04 = 25).\n4 ده الـ ARR مش الـ NNT.",
+        "C": "20% is RRR, not 20 out of 25 patients benefiting.\n20% ده RRR مش عدد مستفيدين.",
+        "E": "4% is the absolute difference in mortality, not overall treated death rate.\n4% ده الفرق المطلق مش نسبة الوفاة."
       },
-      "trap_ar": "نسيان مدة الدراسة في تفسير الـ NNT، أو الخلط بين ARR وRRR.",
+      "trap_ar": "فخ قاتل في الخيار A: كاتب \"لمدة سنة\" بدل \"لمدة سنتين\" — راجع المدة دايماً!",
       "source": "Evidence-based medicine basics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) NNT = 1 / ARR = 1 / 0.04 = 25. Crucially, EVERY NNT must be reported WITH the exact trial follow-up duration! (2) Because this was a 2-year RCT, the correct interpretation is: for every 25 patients treated for 2 YEARS, one additional death is prevented.",
+      "rule_en": "Always tie NNT directly to the exact trial duration (2-year RCT means treat 25 patients for 2 years to prevent 1 event).",
+      "rule_ar": "لازم تربط الـ NNT بنفس مدة الدراسة بالظبط (سنتين مش سنة)!",
+      "trap_en": "Option A reads almost identically except it swaps \"1 year\" for \"2 years\"—read every number closely!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-148",
@@ -15446,17 +15461,22 @@
         "E": "ARI 2.25, NNH 0.4"
       },
       "ans": "C",
-      "why_ar": "ARI = 45% − 20% = 25%. NNH = 1/0.25 = 4 (كل 4 مرضى يتعالجوا، واحد زيادة يجيله أرق). قرّب الـ NNH لأعلى رقم صحيح.",
+      "why_ar": "(1) الزيادة المطلقة في خطر الأرق ARI = 45 ناقص 20 = 25 بالمئة (0.25). (2) العدد اللازم لإحداث ضرر NNH = 1 مقسومة على 0.25 = 4 مرضى! (كل 4 مرضى يتعالجوا، واحد زيادة يجيله أرق.)",
       "wrong": {
-        "A": "25 هو الـ ARI كنسبة مئوية، والـ NNH هو 1 على 0.25 يعني 4 مش 25.",
-        "B": "65% ناتج جمع النسبتين، والصح هو طرحهم مش جمعهم.",
-        "D": "56% دي الزيادة النسبية (25/45)، مش الفرق المطلق المطلوب.",
-        "E": "2.25 دي نسبة الخطر (relative risk) مش الفرق المطلق، فالحساب كله غلط."
+        "A": "NNH equals 1 / 0.25 = 4, not 25.\nالـ NNH = 4 مش 25.",
+        "B": "65% erroneously adds the two rates instead of subtracting.\n65% جمعهم بدل ما يطرحهم.",
+        "D": "56% divides 25 by 45 instead of computing absolute difference 45 minus 20.\n56% ده فرق نسبي مش مطلق.",
+        "E": "2.25 is relative risk (45 / 20), not ARI.\n2.25 ده الـ RR مش ARI."
       },
-      "trap_ar": "استخدام الـ relative risk أو جمع النسب بدل الطرح.",
+      "trap_ar": "الخيار A خلط بين 25% وNNH؛ والخيار D حسب الزيادة النسبية (56%) بدل المطلقة!",
       "source": "EBM · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Absolute Risk Increase (ARI) for insomnia = EER minus CER = 45% minus 20% = 25% (0.25). (2) Number Needed to Harm (NNH) = 1 / ARI = 1 / 0.25 = 4 patients! (For every 4 patients treated with drug X, 1 extra patient experiences insomnia.)",
+      "rule_en": "ARI = EER minus CER (decimal); NNH = 1 / ARI (round up to whole patient).",
+      "rule_ar": "الـ ARI = EER ناقص CER؛ والـ NNH = 1 مقسومة على ARI.",
+      "trap_en": "Option A gives NNH = 25 (confusing % ARI with NNH); Option D gives 56% (relative increase 25 / 45)!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-149",
@@ -15470,17 +15490,22 @@
         "E": "0.67"
       },
       "ans": "D",
-      "why_ar": "OR = (a×d)/(b×c) = (12×36)/(48×24) = 432/1152 = 0.375. OR أقل من 1 يعني الـ ligation مرتبط بأودز وفاة أقل. الـ OR هو المقياس المستخدم في الـ case-control.",
+      "why_ar": "(1) جدول 2 في 2: مجموعة ligation = 12 وفاة (a) و48 نجاة (b)؛ مجموعة sclerotherapy = 24 وفاة (c) و36 نجاة (d). (2) نسبة الأرجحية OR = (12 في 36) مقسومة على (48 في 24) = 432 على 1,152 = 0.375!",
       "wrong": {
-        "A": "0.50 ده الـ relative risk تقريبًا (12/60 على 24/60)، مش الـ odds ratio.",
-        "B": "1.33 نسبة العائشين لبعض (48/36) مش الأودز المطلوبة للوفاة.",
-        "C": "2.67 هو المقلوب (bc/ad)، يعني عكست المجموعتين في الحساب.",
-        "E": "0.67 مش ناتج أي معادلة صح من الجدول، وغالبًا خلط بين الخانات."
+        "A": "0.50 is the Relative Risk (RR), not the Odds Ratio (OR).\n0.50 ده الـ RR مش الـ OR.",
+        "B": "1.33 divides survivors only (48 / 36).\n1.33 نسبة الناجين فقط.",
+        "C": "2.67 inverts the ratio (sclerotherapy versus ligation).\n2.67 مقلوب النسبة الصح.",
+        "E": "0.67 results from mixing table cells erroneously.\n0.67 حسبة غلط."
       },
-      "trap_ar": "حساب RR بدل OR، أو قلب البسط والمقام.",
+      "trap_ar": "الخيار A (0.50) هو الـ RR مش الـ OR (0.375)!",
       "source": "EBM · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Set up the 2-by-2 table: Ligation = 12 deaths (a), 48 survivors (b). Sclerotherapy = 24 deaths (c), 36 survivors (d). (2) Odds ratio of death = (a times d) / (b times c) = (12 times 36) / (48 times 24) = 432 / 1,152 = 0.375!",
+      "rule_en": "OR = (a times d) / (b times c); OR < 1 means lower odds of death with ligation vs sclerotherapy.",
+      "rule_ar": "معادلة OR = (a في d) مقسومة على (b في c)؛ أقل من 1 يعني أرجحية وفاة أقل.",
+      "trap_en": "Option A (0.50) is the Relative Risk (12/60 divided by 24/60)—NOT the Odds Ratio (0.375)!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-150",
@@ -15494,17 +15519,22 @@
         "E": "Type I error"
       },
       "ans": "A",
-      "why_ar": "Type II error (β) = بنقول مفيش فرق وهو في فرق فعلًا (false negative). أهم سبب: العينة صغيرة → power ضعيف.",
+      "why_ar": "(1) قلة عدد المرضى (ضعف القوة الإحصائية power) وعدم اكتشاف فرق حقيقي موجود فعلاً ده تعريف الخطأ من النوع التاني (Type II error / false negative). (2) أما Type I فهو العكس: ادعاء فرق مش موجود أصلاً.",
       "wrong": {
-        "B": "Selection bias مشكلة في اختيار المرضى، مش نتيجة مباشرة لقلة العدد.",
-        "C": "الـ ITT طريقة تحليل مش نوع خطأ إحصائي ناتج عن صغر العينة.",
-        "D": "العينة الصغيرة بتعلّي الـ p value مش بتقللها، فمش ده التفسير.",
-        "E": "Type I = false positive، يعني نقول في فرق وهو مفيش، وده عكس المطلوب هنا."
+        "B": "Selection bias concerns improper participant recruitment, not underpowered sample size.\nمشكلة اختيار مرضى مش قلة عدد.",
+        "C": "ITT is an analysis principle, not an underpowered error type.\nطريقة تحليل مش خطأ قلة عدد.",
+        "D": "Small samples tend to inflate p-values rather than lowering them falsely.\nالعينة الصغيرة بتعلي p مش بتقللها.",
+        "E": "Type I error is a false positive—opposite to missing a real difference.\nType I إيجابية كاذبة مش سلبية."
       },
-      "trap_ar": "الخلط بين Type I (false positive) وType II (false negative).",
+      "trap_ar": "العينة الصغيرة بترفع قيمة p مش بتقللها!",
       "source": "EBM · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Enrolling too few patients (low statistical power) and failing to detect a difference that TRULY exists is the textbook definition of a TYPE II error (beta error / false negative). (2) Type I error (alpha) is claiming a difference that does NOT exist (false positive).",
+      "rule_en": "Small sample misses a true effect = Type II error (beta / false negative).",
+      "rule_ar": "عينة صغيرة تفوّت فرق حقيقي = Type II error (سلبية كاذبة).",
+      "trap_en": "Small sample size increases p-value (making it harder to reach significance)—it does NOT create a falsely low p-value.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-151",
@@ -15518,17 +15548,22 @@
         "E": "Low sensitivity"
       },
       "ans": "A",
-      "why_ar": "نتيجة إيجابية في شخص سليم = false positive = Type I error (α). ده بيقلل الـ specificity.",
+      "why_ar": "(1) نتيجة إيجابية في 3 أشخاص سليمين فعلاً يعني إيجابية كاذبة (false positive)، ودي تماثل خطأ النوع الأول (Type I error / alpha) وبتقلل الـ specificity. (2) أما النوع التاني (Type II / false negative) فهو نتيجة سلبية في شخص مريض فعلاً.",
       "wrong": {
-        "B": "الـ power مرتبط بـ Type II وحجم العينة، مش بالـ false positive.",
-        "C": "Type II يعني نتيجة سلبية في شخص مريض فعلًا، وده عكس اللي حصل.",
-        "D": "الـ surrogate end point مقياس بديل للنتيجة الإكلينيكية، ملوش علاقة بخطأ التشخيص.",
-        "E": "الـ sensitivity بتقيس اكتشاف المرضى الحقيقيين، والـ false positive بيأثر على الـ specificity."
+        "B": "Power links to Type II error and sample size, not false positives.\nالـ power مرتبط بـ Type II.",
+        "C": "Type II error represents false negatives (missing true disease).\nType II سلبية كاذبة.",
+        "D": "Surrogate endpoints are lab biomarkers, unrelated to false positive tests.\nمؤشر بديل مش خطأ اختبار.",
+        "E": "Sensitivity relates to false negatives; false positives lower specificity.\nالإيجابيات الكاذبة بتقلل Specificity مش Sensitivity."
       },
-      "trap_ar": "false positive = Type I؛ false negative = Type II.",
+      "trap_ar": "الإيجابية الكاذبة بتضرب Specificity؛ والسلبية الكاذبة بتضرب Sensitivity!",
       "source": "EBM · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Giving a POSITIVE test result in 3 healthy patients who do NOT have the disease represents a FALSE POSITIVE—analogous to a Type I error (alpha) and reducing test specificity! (2) Type II error (false negative) misses truly diseased patients.",
+      "rule_en": "False positive (positive in healthy) = Type I error (alpha); False negative (negative in diseased) = Type II error (beta).",
+      "rule_ar": "إيجابية كاذبة = Type I (alpha)؛ سلبية كاذبة = Type II (beta).",
+      "trap_en": "Remember false positives hurt SPECIFICITY, while false negatives hurt SENSITIVITY.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-153",
@@ -15542,17 +15577,22 @@
         "E": "Single-blind crossover"
       },
       "ans": "E",
-      "why_ar": "كل مجموعة جربت العلاجين → crossover. المريض بس هو اللي مش عارف والباحث عارف → single-blind.",
+      "why_ar": "(1) كل مجموعة جربت العلاجين بالتبادل (دواء ثم بلاسيبو أو العكس) — فده تصميم crossover. (2) المريض مش عارف لكن الباحث عارف — فده single-blind (مش double-blind)! اجمعهم: single-blind crossover.",
       "wrong": {
-        "A": "Double-blind يعني المريض والباحث الاتنين مش عارفين، وهنا الباحث عارف.",
-        "B": "غلط في الحاجتين: الباحث عارف، والمجموعات اتبدلت فمش parallel.",
-        "C": "الدراسة randomized وفيها تعمية للمريض، فمش open-label ولا cohort.",
-        "D": "Parallel يعني كل مجموعة تاخد علاج واحد طول الدراسة، وهنا اتبدلوا."
+        "A": "Double-blind hides assignment from both patients and investigators—here investigators know.\nالباحث عارف فمش double-blind.",
+        "B": "Neither double-blind nor parallel matches the stem.\nغلط في الاتنين.",
+        "C": "Patients are blinded and randomized, not an open-label cohort.\nمش open-label ولا cohort.",
+        "D": "Parallel keeps groups separate with no switching.\nده مش parallel لأنهم اتبدلوا."
       },
-      "trap_ar": "ملاحظة إن الباحث عارف = single blind.",
+      "trap_ar": "خد بالك من جملة \"but the investigator does\" — دي اللي بتحولها من double إلى single-blind!",
       "source": "Study design · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Each group switches to receive BOTH treatments sequentially (drug then placebo, or placebo then drug) — defining a CROSSOVER design. (2) Patients are blinded while the investigator KNOWS who gets which treatment — defining SINGLE-BLIND (NOT double-blind). Combine them: SINGLE-BLIND CROSSOVER!",
+      "rule_en": "Check both axes separately: blinding (patients only = single-blind; both = double-blind) AND structure (switch = crossover; separate = parallel).",
+      "rule_ar": "حدد المحورين لوحدهم: التعمية (المريض بس = single-blind؛ الاتنين = double-blind) والتصميم (تبديل = crossover؛ منفصل = parallel).",
+      "trap_en": "Catch \"but the investigator does\"—that single clause turns double-blind into single-blind!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-154",
@@ -15566,17 +15606,22 @@
         "E": "Dropouts remain in their original group"
       },
       "ans": "D",
-      "why_ar": "الـ ITT بيحلل كل مريض في المجموعة اللي اتعمله randomization ليها مهما حصل (مش ملتزم، ساب الدراسة، خالف البروتوكول). استبعاد غير الملتزمين ده per-protocol مش ITT.",
+      "why_ar": "(1) ده سؤال INCORRECT: تحليل ITT بيحلل كل مريض في مجموعته العشوائية الأصلية مهما حصل — شامل اللي مالتزمش أو انسحب! (2) أما استبعاد غير الملتزمين فده تعريف تحليل per-protocol مش ITT!",
       "wrong": {
-        "A": "مش ده: دي جملة صحيحة، ده تعريف الـ ITT بالظبط.",
-        "B": "مش ده: صح، الهدف الأساسي إنه يحافظ على توازن الـ randomization.",
-        "C": "مش ده: صح، لأنه بيعكس اللي بيحصل فعلًا لما المرضى مش بيلتزموا.",
-        "E": "مش ده: صح، المنسحبين بيفضلوا في مجموعتهم الأصلية في التحليل."
+        "A": "Analyzing as originally randomized IS the definition of ITT—true.\nمش المطلوب؛ ده تعريف ITT.",
+        "B": "Preserving randomization benefits IS the core goal—true.\nمش المطلوب؛ صح.",
+        "C": "Reflecting real-world effectiveness IS a key advantage—true.\nمش المطلوب؛ صح.",
+        "E": "Dropouts remain inside their original group—true.\nمش المطلوب؛ صح."
       },
-      "trap_ar": "الخلط بين ITT وper-protocol analysis.",
+      "trap_ar": "أول ما تشوف كلمة \"excluded\" اعرف فوراً إنها per-protocol مش ITT!",
       "source": "EBM · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this is an INCORRECT statement question: Intention-to-treat (ITT) analyzes EVERY randomized participant inside their original assigned group—INCLUDING dropouts and non-adherent patients! (2) Excluding non-adherent patients describes PER-PROTOCOL analysis, NOT ITT.",
+      "rule_en": "ITT keeps ALL randomized subjects (including non-adherent and dropouts) in their original group.",
+      "rule_ar": "تحليل ITT بيحتفظ بكل المرضى (شامل غير الملتزمين والمنسحبين) في مجموعتهم الأصلية.",
+      "trap_en": "Every time you see \"excluded\", check whether it describes per-protocol rather than ITT!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-155",
@@ -15590,17 +15635,22 @@
         "E": "A tertiary textbook such as Therapeutic Choices"
       },
       "ans": "B",
-      "why_ar": "الـ MEDLINE/PubMed قاعدة بيانات ثانوية (secondary) بتفهرس المقالات الجديدة بسرعة، فهي الأنسب لأحدث الأبحاث.",
+      "why_ar": "(1) للبحث عن أحدث المقالات العلمية المنشورة خلال الأسابيع القليلة الماضية، استخدم MEDLINE (PubMed) لأنه فهرس ثانوي بيتحدث بسرعة فائقة يومياً. (2) أما Cochrane وCPS والكتب المرجعية فبتاخد شهور وسنين عشان تتحدث.",
       "wrong": {
-        "A": "المونوجراف معلومات الشركة الرسمية، ومش بيحتوي على مقالات منشورة حديثًا.",
-        "C": "الـ Cochrane بيعمل systematic reviews وبتاخد وقت، فمش أحدث مقالات الأسابيع اللي فاتت.",
-        "D": "الـ DPD فيه بيانات المنتجات المرخصة في كندا (DIN، الشركة)، مش مقالات علمية.",
-        "E": "المراجع الـ tertiary بتتحدث كل فترة طويلة، فهي أبطأ مصدر للأحدث."
+        "A": "Product monographs do not index newly published journal articles.\nالمونوجراف مفيهوش أحدث مقالات.",
+        "C": "Cochrane systematic reviews take months/years to compile and lag behind brand-new articles.\nCochrane بتاخد وقت فمش أحدث الأسابيع.",
+        "D": "DPD lists marketed Canadian DINs, not journal research.\nDPD للمنتجات المسوقة فقط.",
+        "E": "Tertiary textbooks update infrequently and lag furthest behind.\nالكتب أبطأ مصدر للتحديث."
       },
-      "trap_ar": "اختيار Cochrane لأنه أعلى دليل، مع إن السؤال عن الأحدث.",
+      "trap_ar": "مكتبة Cochrane أعلى دليل مجمّع، لكن PubMed/MEDLINE أسرع وأحدث مقالات!",
       "source": "Drug information resources · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) To locate the MOST recently published journal articles (past few weeks), use MEDLINE (PubMed)—a rapidly updated secondary indexing database of primary biomedical literature. (2) Cochrane reviews, monographs, and textbooks take months to years to update.",
+      "rule_en": "Most recent journal articles (days/weeks old) = MEDLINE / PubMed (secondary indexing database).",
+      "rule_ar": "أحدث الأبحاث والمقالات المنشورة = MEDLINE / PubMed (قاعدة بيانات ثانوية).",
+      "trap_en": "Cochrane gives the highest SYNTHESIZED evidence, yet PubMed/MEDLINE wins for the most RECENT primary articles!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-160",
@@ -15614,17 +15664,22 @@
         "E": "Compendium of Therapeutics for Minor Ailments"
       },
       "ans": "D",
-      "why_ar": "محتوى اللاتكس في السدادة أو العبوة معلومة خاصة بالمنتج نفسه، فالمصدر الصح هو الشركة المصنعة أو الـ product monograph (قسم التخزين/التعبئة).",
+      "why_ar": "(1) وجود اللاتكس في سدادة الفيال أو السرنجة معلومة خاصة بتغليف منتج معين، وأدق مصدر ليها هو الـ product monograph أو الشركة المصنعة مباشرة. (2) ممنوع تفترض خلو العبوة من اللاتكس من غير تأكيد مباشر.",
       "wrong": {
-        "A": "الـ DPD فيه المكونات الفعالة وبيانات الترخيص، مش تفاصيل السدادة أو اللاتكس.",
-        "B": "الكتاب العام مش بيذكر مكونات عبوة منتج تجاري معين.",
-        "C": "الـ Cochrane للمراجعات المنهجية للعلاج، مش لمكونات العبوات.",
-        "E": "الـ CTMA مرجع للأمراض البسيطة والعلاج الذاتي، مش بيانات تعبئة المنتجات."
+        "A": "DPD lists DIN/ingredients, not stopper rubber latex details.\nDPD مفيهوش تفاصيل السدادة.",
+        "B": "Pharmacology textbooks omit brand-specific syringe/vial latex data.\nالكتب العامة مش بتذكر تفاصيل العبوات.",
+        "C": "Cochrane reviews efficacy/safety, not commercial vial stoppers.\nCochrane للمراجعات المنهجية مش العبوات.",
+        "E": "CTMA addresses minor ailments/OTC care.\nCTMA للعلاج الذاتي."
       },
-      "trap_ar": "اختيار مرجع عام بدل الشركة المصنعة لمعلومة خاصة بالمنتج.",
+      "trap_ar": "الـ DPD مش بيوضح مكونات سدادة الفيال أو اللاتكس!",
       "source": "Drug information resources · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Natural rubber latex content inside a specific vial stopper or prefilled syringe is product-specific packaging data—best verified via the official product monograph (packaging/storage section) OR directly from the manufacturer. (2) Never guess latex-free status without direct confirmation.",
+      "rule_en": "Natural rubber latex in stoppers/syringes = product monograph or direct manufacturer contact.",
+      "rule_ar": "وجود اللاتكس في السدادة أو السرنجة = المونوجراف أو الشركة المصنعة مباشرة.",
+      "trap_en": "DPD tracks active drugs/DINs, NOT specific vial-stopper latex composition.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-161",
@@ -15638,17 +15693,22 @@
         "E": "The result is significant because the point estimate is negative"
       },
       "ans": "B",
-      "why_ar": "لو الـ CI لفرق (difference) بيعدّي على الصفر → مش statistically significant. (لو كان ratio زي RR أو OR يبقى الرقم المهم هو 1.)",
+      "why_ar": "(1) فرق الوفيات (-3%) مع فترة ثقة 95% من (-9% إلى +4%) بيشمل الصفر — عشان كده الفرق مش ذو دلالة إحصائية (not statistically significant)! (2) ممنوع تحكم من الرقم الأوسط (-3%) لوحده، ومش معنى عدم الدلالة إن الدواءين متكافئين.",
       "wrong": {
-        "A": "عدم الفرق مش معناه تكافؤ، التكافؤ محتاج تصميم equivalence بحدود محددة.",
-        "C": "عشان نقول بيزود لازم الـ CI كله فوق الصفر، وده مش حاصل.",
-        "D": "عشان نقول بيقلل لازم الـ CI كله يكون أقل من الصفر، وهنا بيوصل لـ +4%.",
-        "E": "الـ point estimate لوحده مش كفاية، المهم هل الـ CI بيعدّي على الصفر."
+        "A": "Non-significance does not prove equivalence (requires a dedicated equivalence trial).\nعدم الفرق مش إثبات تكافؤ.",
+        "C": "To show increased mortality, the entire CI must lie above zero.\nلازم الفترة كلها فوق الصفر.",
+        "D": "To show reduced mortality, the entire CI must lie below zero.\nلازم الفترة كلها تحت الصفر.",
+        "E": "A point estimate alone never determines significance—check the CI bounds.\nالـ point estimate لوحده مش كفاية."
       },
-      "trap_ar": "الحكم من الـ point estimate بدل حدود الـ CI؛ والخلط بين صفر (difference) و1 (ratio).",
+      "trap_ar": "الخيار E بيغريك تحكم من الـ point estimate (-3%) وتتجاهل حدود الـ CI!",
       "source": "EBM · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A mortality DIFFERENCE of -3% with a 95% CI spanning -9% to +4% INCLUDES ZERO (0%)—therefore the difference is NOT statistically significant! (2) Never judge significance solely from the negative point estimate (-3%), and never equate \"non-significant\" with proven equivalence.",
+      "rule_en": "CI crossing 0 for any difference (-9% to +4%) equals NOT statistically significant (for ratios RR/OR/HR, check 1.0).",
+      "rule_ar": "فترة ثقة بتشمل صفر لأي فرق = غير دالة إحصائياً (وللنسب RR/OR/HR نراجع الرقم 1).",
+      "trap_en": "Option E lures students to judge by point estimate (-3%) rather than the CI boundaries!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-168",
@@ -15662,17 +15722,22 @@
         "E": "Randomized controlled trial"
       },
       "ans": "C",
-      "why_ar": "Cohort: تبدأ بالتعرض (stress عالي/منخفض) وتتابع لقدام لحد ظهور المرض → incidence وrelative risk. Case-control: تبدأ بالمرض وترجع لورا تدور على التعرض (odds ratio). RCT: الباحث بيوزع التدخل عشوائيًا.",
+      "why_ar": "(1) متابعة 2,000 عامل لمدة 10 سنين مقسمين حسب التعرض (ضغط عمل عالي مقابل منخفض) لرصد الإصابة بالسكر دي دراسة prospective cohort. (2) وبتقيس الحدوث الجديد (incidence) والخطر النسبي (RR).",
       "wrong": {
-        "A": "الـ case-control بيبدأ من المرضى ويرجع لورا.",
-        "B": "تقرير الحالة عن مريض أو اتنين مش مجموعة كبيرة.",
-        "D": "الـ cross-sectional لقطة في وقت واحد من غير متابعة.",
-        "E": "مفيش تدخل اتوزع عشوائي فمش RCT."
+        "A": "Case-control starts from diseased cases and looks backward.\nالـ case-control بتبدأ من المرض.",
+        "B": "Case reports cover one or a few patients.\nتقرير الحالة لمريض أو اتنين فقط.",
+        "D": "Cross-sectional captures a single time snapshot.\nالمقطعية لقطة لحظية.",
+        "E": "No random assignment of job stress occurs, so it is not an RCT.\nمفيش توزيع عشوائي."
       },
-      "trap_ar": "خلط الـ cohort بالـ case-control.",
+      "trap_ar": "مفيش عشوائية يعني مش RCT؛ والبدء من التعرض يعني مش case-control!",
       "source": "Epidemiology basics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Following 2,000 workers grouped by exposure (high versus low job stress) forward for 10 years to detect new diabetes cases is a PROSPECTIVE COHORT study. (2) Cohort studies measure incidence and relative risk (RR).",
+      "rule_en": "Grouped by exposure and followed forward without randomization = Prospective Cohort study.",
+      "rule_ar": "تقسيم حسب التعرض ومتابعة للأمام بدون عشوائية = Prospective Cohort study.",
+      "trap_en": "No randomization means NOT an RCT; starting from exposure (not disease) means NOT case-control.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-169",
@@ -15686,17 +15751,22 @@
         "E": "The result is statistically significant; the probability of a type I error is below the accepted 5%"
       },
       "ans": "E",
-      "why_ar": "p < alpha → نرفض الـ null hypothesis = statistically significant. الـ p-value = احتمال الحصول على النتيجة دي لو مفيش فرق حقيقي (type I/alpha error). الدلالة الإحصائية مش معناها أهمية إكلينيكية.",
+      "why_ar": "(1) طالما قيمة p (0.03) أقل من alpha (0.05)، نرفض الفرض الصفري وتكون النتيجة ذات دلالة إحصائية — يعني احتمال خطأ النوع الأول (Type I error) أقل من الحد المقبول 5 بالمئة. (2) ده مش معناه إن النتيجة مهمة إكلينيكياً بالضرورة ولا إن فيه 3 بالمئة احتمال إن الدواء شغال!",
       "wrong": {
-        "A": "الدلالة الإحصائية مش بتضمن أهمية إكلينيكية.",
-        "B": "لما p أقل من alpha بنرفض الفرض الصفري مش بنقبله.",
-        "C": "الـ p-value مش احتمال إن الدوا شغال.",
-        "D": "الـ type II error بيحصل لما نفشل نرفض فرض صفري غلط."
+        "A": "Statistical significance never guarantees clinical importance.\nالدلالة الإحصائية مش بتضمن أهمية إكلينيكية.",
+        "B": "When p < alpha, the null hypothesis is REJECTED, not accepted.\nبنرفض الفرض الصفري مش بنقبله.",
+        "C": "p-value does not express the probability that a drug works.\nمش احتمال إن الدواء شغال.",
+        "D": "Type II error occurs when failing to reject a false null hypothesis.\nالـ Type II لما نفشل نرفض الفرض الصفري."
       },
-      "trap_ar": "خلط الدلالة الإحصائية بالإكلينيكية.",
+      "trap_ar": "إياك تترجم p = 0.03 إنها \"3% احتمال الدواء شغال\" أو \"أهمية إكلينيكية أكيدة\"!",
       "source": "Biostatistics basics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Because p (0.03) is LESS than preset alpha (0.05), we reject the null hypothesis and conclude the result IS statistically significant—meaning the probability of a Type I error (false positive under the null) is below the accepted 5% threshold. (2) It does NOT guarantee clinical importance or mean \"3% chance the drug works.\"",
+      "rule_en": "p < alpha (0.03 < 0.05): reject null hypothesis = statistically significant (Type I risk below 5%), NOT guaranteed clinical significance.",
+      "rule_ar": "لو p أقل من alpha: ارفض الفرض الصفري = دلالة إحصائية (خطر Type I أقل من 5%)، ومش ضمان للأهمية الإكلينيكية.",
+      "trap_en": "Never translate p = 0.03 as \"3% chance the drug works\" or \"surely clinically important.\"",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-170",
@@ -15710,17 +15780,22 @@
         "E": "2.0"
       },
       "ans": "D",
-      "why_ar": "OR = (a×d)/(b×c): cases exposed a=40، unexposed 160؛ controls exposed 20، unexposed 180 → (40×180)/(160×20) = 7200/3200 = 2.25. الـ OR هو مقياس الـ case-control.",
+      "why_ar": "(1) جدول 2 في 2: الحالات (200) = 40 نقص فيتامين د (a) و160 طبيعي (b). الكنترول (200) = 20 نقص (c) و180 طبيعي (d). (2) نسبة الأرجحية OR = (40 في 180) مقسومة على (160 في 20) = 7,200 على 3,200 = 2.25!",
       "wrong": {
-        "A": "4.0 ناتج استخدام أرقام غلط في الخانات.",
-        "B": "1.5 ناتج حسابي غلط في الضرب التبادلي.",
-        "C": "0.44 مقلوب الـ odds ratio الصحيح.",
-        "E": "2.0 دي نسبة النسب المئوية (risk ratio تقريبي) مش odds ratio."
+        "A": "4.0 places numbers into incorrect cells.\n4.0 خطأ في ترتيب الخانات.",
+        "B": "1.5 is a cross-multiplication error.\n1.5 حسبة غلط.",
+        "C": "0.44 inverts the odds ratio (1 / 2.25).\n0.44 مقلوب الـ OR.",
+        "E": "2.0 approximates RR (40/200 divided by 20/200), not OR (2.25).\n2.0 ده RR تقريبي مش OR."
       },
-      "trap_ar": "حساب risk ratio بدل odds ratio.",
+      "trap_ar": "الخيار E (2.0) قسم 40 على 20 بس (زي RR)؛ الـ OR الدقيق هو 2.25!",
       "source": "Biostatistics basics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Case-control 2-by-2 table: Cases (200) = 40 low vit D (a), 160 normal (b). Controls (200) = 20 low vit D (c), 180 normal (d). (2) Odds ratio = (a times d) / (b times c) = (40 times 180) / (160 times 20) = 7,200 / 3,200 = 2.25!",
+      "rule_en": "Case-control OR = (a times d) / (b times c) = 2.25.",
+      "rule_ar": "حساب OR في case-control = (a في d) مقسومة على (b في c) = 2.25.",
+      "trap_en": "Trap E (2.0) divides 40 / 20 (simple exposed ratio / approximate RR)—exact OR is 2.25!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-171",
@@ -15734,17 +15809,22 @@
         "E": "Incidence"
       },
       "ans": "E",
-      "why_ar": "Incidence = الحالات الجديدة في فترة معينة (rate). Prevalence = كل الحالات الموجودة (جديدة مع قديمة) في وقت معين، وبتعتمد على الـ incidence × المدة.",
+      "why_ar": "(1) معدل الحدوث (Incidence) بيعد فقط الحالات الجديدة اللي ظهرت خلال فترة زمنية محددة. (2) أما الانتشار (Prevalence) فبيعد كل الحالات الموجودة (القديمة والجديدة) في لحظة زمنية معينة.",
       "wrong": {
-        "A": "الـ prevalence بيعد كل الحالات الموجودة مش الجديدة بس.",
-        "B": "المتوسط مقياس نزعة مركزية مش معدل حدوث.",
-        "C": "الوسيط مقياس نزعة مركزية مش معدل حالات جديدة.",
-        "D": "الـ odds ratio مقياس ارتباط في الـ case-control."
+        "A": "Prevalence counts all existing cases (old plus new), not only new ones.\nالـ prevalence بيعد كل الحالات الموجودة.",
+        "B": "Mean is a measure of central tendency.\nالمتوسط مقياس نزعة مركزية.",
+        "C": "Median is a measure of central tendency.\nالوسيط مقياس نزعة مركزية.",
+        "D": "Odds ratio measures association in case-control studies.\nالـ OR مقياس ارتباط مش معدل حالات جديدة."
       },
-      "trap_ar": "خلط incidence بـ prevalence.",
+      "trap_ar": "كلمة \"NEW cases\" دايماً معناها Incidence!",
       "source": "Epidemiology basics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) INCIDENCE counts ONLY NEW cases developing among at-risk exposed people during a defined time period. (2) Prevalence counts ALL existing cases (both old and new) at a given moment.",
+      "rule_en": "NEW cases over time = Incidence; ALL existing cases (old + new) at one time = Prevalence.",
+      "rule_ar": "حالات جديدة خلال مدة = Incidence؛ كل الحالات الموجودة (جديدة وقديمة) = Prevalence.",
+      "trap_en": "Spot the capitalized clue \"NEW cases\"—that always means Incidence!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-172",
@@ -15758,17 +15838,22 @@
         "E": "60"
       },
       "ans": "B",
-      "why_ar": "RR = risk في المعرضين / risk في غير المعرضين = (60/1000)/(10/1000) = 6% / 1% = 6. يعني المدخن خطره 6 أضعاف. الـ RR رقم بدون نسبة مئوية.",
+      "why_ar": "(1) خطر المدخنين = 60 على 1,000 = 6 بالمئة. خطر غير المدخنين = 10 على 1,000 = 1 بالمئة. (2) الخطر النسبي RR = 6 بالمئة مقسومة على 1 بالمئة = 6 (يعني المدخن خطره 6 أضعاف!).",
       "wrong": {
-        "A": "5% هو الـ absolute risk increase (6% − 1%) مش الـ RR.",
-        "C": "0.17 هو مقلوب الـ RR (غير المدخنين/المدخنين).",
-        "D": "1.05 ممكن يطلع لو حسب نسبة غير المصابين، وده مش الـ RR.",
-        "E": "60 هو عدد الحالات مش نسبة، وده مش الجواب الصحيح."
+        "A": "5% is the ARI (6% minus 1%), not RR.\n5% ده الـ ARI مش RR.",
+        "C": "0.17 inverts RR (non-smokers over smokers).\n0.17 مقلوب الـ RR.",
+        "D": "1.05 compares non-cases rather than cancer risk.\n1.05 مش RR.",
+        "E": "60 is the raw case count, not a ratio.\n60 عدد الحالات مش نسبة."
       },
-      "trap_ar": "الخلط بين RR وARR.",
+      "trap_ar": "الخيار A (5%) ده الفرق المطلق (ARI) مش الخطر النسبي (RR = 6)!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Risk in smokers = 60 / 1,000 = 0.06 (6%). Risk in non-smokers = 10 / 1,000 = 0.01 (1%). (2) Relative Risk (RR) = 0.06 / 0.01 = 6 (unitless ratio: smokers have 6 times the lung-cancer risk!).",
+      "rule_en": "RR = (risk in exposed) / (risk in unexposed); RR is a unitless ratio, not a percentage.",
+      "rule_ar": "الـ RR = (خطر المعرضين) مقسومة على (خطر غير المعرضين)، وبيطلع رقم بدون علامة مئوية.",
+      "trap_en": "Option A (5%) is the Absolute Risk Increase (6% minus 1%), NOT the Relative Risk (6)!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-173",
@@ -15782,17 +15867,22 @@
         "E": "20"
       },
       "ans": "E",
-      "why_ar": "ARI = 6% − 1% = 5% = 0.05. NNH = 1/ARI = 1/0.05 = 20. يعني كل 20 مدخن هيظهر حالة سرطان زيادة واحدة.",
+      "why_ar": "(1) الزيادة المطلقة في الخطر ARI = 6 ناقص 1 = 5 بالمئة (0.05). (2) الـ NNH = 1 مقسومة على 0.05 = 20! (كل 20 مدخن بتحصل حالة سرطان زيادة.)",
       "wrong": {
-        "A": "100 = 1/1% (risk غير المدخنين بس).",
-        "B": "17 ≈ 1/6% (risk المدخنين بس) مش الفرق.",
-        "C": "6 هو الـ RR مش الـ NNH، وده مش الجواب الصحيح.",
-        "D": "5 هو الـ ARI بالنسبة المئوية مش مقلوبه."
+        "A": "100 equals 1 / 0.01 (non-smoker risk alone).\n100 ده مقلوب خطر غير المدخنين.",
+        "B": "17 equals 1 / 0.06 (smoker risk alone, ignoring baseline 1%).\n17 مقلوب خطر المدخنين فقط بدون طرح الكنترول.",
+        "C": "6 is the Relative Risk (RR), not NNH.\n6 ده الـ RR مش NNH.",
+        "D": "5 is the ARI percentage rather than 1 / ARI.\n5 ده الـ ARI مش NNH."
       },
-      "trap_ar": "نسيان إن NNT/NNH = 1/الفرق المطلق مش 1/الخطر.",
+      "trap_ar": "الخيار B (17) قسم 1 على 0.06 ونسي يطرح خطر غير المدخنين (الفرق 0.05)!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Absolute Risk Increase (ARI) = 6% minus 1% = 5% (0.05). (2) Number Needed to Harm (NNH) = 1 / ARI = 1 / 0.05 = 20! (One extra lung-cancer case occurs for every 20 smokers.)",
+      "rule_en": "NNH = 1 / ARI = 1 / (EER minus CER) = 1 / 0.05 = 20.",
+      "rule_ar": "معادلة NNH = 1 مقسومة على ARI (1 على 0.05 = 20).",
+      "trap_en": "Trap B (17) calculates 1 / 0.06 (smoker risk alone) instead of dividing by the absolute DIFFERENCE 0.05!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-174",
@@ -15806,17 +15896,22 @@
         "E": "About 6.0"
       },
       "ans": "D",
-      "why_ar": "OR = (a/b)/(c/d) = (60/940)/(10/990) = 0.0638/0.0101 ≈ 6.3. الـ OR قريب من RR لما المرض نادر، وأعلى منه شوية.",
+      "why_ar": "(1) أودز المدخنين = 60 على 940 = 0.0638. أودز غير المدخنين = 10 على 990 = 0.0101. (2) نسبة الأرجحية OR = 0.0638 مقسومة على 0.0101 = 6.32 يعني حوالي 6.3! (أعلى قليلاً من الـ RR اللي كان 6.0.)",
       "wrong": {
-        "A": "0.16 هو مقلوب الـ OR، وده مش الجواب الصحيح.",
-        "B": "50 هو الفرق في عدد الحالات مش نسبة odds.",
-        "C": "1.06 نسبة غير المصابين لبعض، مش OR.",
-        "E": "6.0 هو الـ RR مش الـ OR (الـ OR بيستخدم عدد غير المصابين في المقام)."
+        "A": "0.16 inverts the odds ratio (1 / 6.3).\n0.16 مقلوب الـ OR.",
+        "B": "50 is simply the case-count difference (60 minus 10).\n50 فرق عدد الحالات مش OR.",
+        "C": "1.06 compares non-cases rather than cancer odds.\n1.06 نسبة غير المصابين فقط.",
+        "E": "6.0 is RR (uses total 1,000), not OR (uses non-cases 940 and 990).\n6.0 ده RR مش OR."
       },
-      "trap_ar": "حساب RR وتسميته OR.",
+      "trap_ar": "الخيار E (6.0) هو الـ RR؛ أما الـ OR الدقيق فهو 6.3!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Smokers odds = 60 / 940 = 0.06383. Non-smokers odds = 10 / 990 = 0.01010. (2) Odds ratio (OR) = 0.06383 / 0.01010 = 6.32, approximately 6.3! (Notice OR slightly exceeds RR = 6.0 for a relatively rare outcome.)",
+      "rule_en": "OR = (a / b) / (c / d) uses non-cases in the denominator (slightly further from 1.0 than RR).",
+      "rule_ar": "الـ OR يستخدم غير المصابين في المقام، ودايماً أبعد قليلاً عن 1 من الـ RR (6.3 مقابل 6.0).",
+      "trap_en": "Option E (6.0) is the Relative Risk—exact Odds Ratio is 6.3!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-177",
@@ -15830,17 +15925,22 @@
         "E": "Lack of investigator blinding"
       },
       "ans": "C",
-      "why_ar": "Type II error (β) = قبلنا الـ null رغم إن فيه فرق → أشهر سبب عينة صغيرة = power قليل (power = 1 − β). Type I (α) = لقينا فرق مش موجود.",
+      "why_ar": "(1) خطأ النوع التاني (Type II / beta) معناه الفشل في اكتشاف فرق حقيقي موجود فعلاً (false negative). (2) أشهر سبب ليه على الإطلاق هو صغر حجم العينة (sample size too small = ضعف القوة الإحصائية power).",
       "wrong": {
-        "A": "تقليل حد الـ alpha بيزود الـ type II شوية بس السبب الأشهر والمقصود هو حجم العينة.",
-        "B": "عدم تعمية المرضى بيعمل bias، مش هو السبب الأساسي للـ type II error.",
-        "D": "غياب مجموعة المقارنة مشكلة تصميم تانية، مش سبب الـ type II.",
-        "E": "عدم تعمية الباحثين بيعمل observer bias، مش type II error."
+        "A": "A stricter alpha contributes slightly, yet inadequate sample size is the primary cause.\nالسبب الأشهر والأهم هو حجم العينة.",
+        "B": "Unblinded patients introduce performance bias rather than Type II error.\nعدم التعمية بيعمل bias.",
+        "D": "Missing a control arm is a structural design flaw, not Type II error.\nمشكلة تصميم تانية.",
+        "E": "Unblinded investigators introduce observer/detection bias, not Type II error.\nعدم التعمية بيعمل observer bias."
       },
-      "trap_ar": "الخلط بين type I وtype II.",
+      "trap_ar": "غياب التعمية بيعمل bias مش Type II error!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Type II error (beta error) means failing to reject a false null hypothesis—missing a difference that genuinely exists. (2) The most common cause is an inadequate SAMPLE SIZE (low statistical power, where Power = 1 minus beta).",
+      "rule_en": "Type II error (missed real difference) most commonly results from too small a sample size (low power).",
+      "rule_ar": "أشهر سبب لـ Type II error (تفويت فرق حقيقي) = صغر حجم العينة وضعف الـ power.",
+      "trap_en": "Lack of blinding causes bias, NOT low statistical power (Type II error).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-178",
@@ -15854,17 +15954,22 @@
         "E": "40%"
       },
       "ans": "D",
-      "why_ar": "Accuracy = (TP + TN)/الكل = (40 + 35)/100 = 75%. (Sensitivity = 40/55 = 73%، Specificity = 35/45 = 78%، PPV = 40/50 = 80%.)",
+      "why_ar": "(1) الدقة الكلية (Accuracy) = كل النتائج الصحيحة مقسومة على الكل: (TP زائد TN) على الكل = (40 زائد 35) على 100 = 75 بالمئة! (2) راجع الباقي: الحساسية = 40/55 (73%)؛ النوعية = 35/45 (78%)؛ PPV = 40/50 (80%).",
       "wrong": {
-        "A": "73% هي الـ sensitivity مش الـ accuracy.",
-        "B": "80% هو الـ PPV مش الـ accuracy.",
-        "C": "50% = (TP + FP)/100، وده غلط (المعادلة الغلط بتاعة الكتاب).",
-        "E": "40% هي نسبة الـ TP بس من الكل."
+        "A": "73% is Sensitivity (40 / 55), not accuracy.\n73% ده الحساسية مش الدقة.",
+        "B": "80% is PPV (40 / 50), not accuracy.\n80% ده PPV مش الدقة.",
+        "C": "50% incorrectly adds TP plus FP instead of TP plus TN.\n50% جمع TP مع FP غلط.",
+        "E": "40% represents TP divided by total alone.\n40% ده TP فقط من الكل."
       },
-      "trap_ar": "الخلط بين accuracy وsensitivity وPPV.",
+      "trap_ar": "الفخ في الخيار C (50%) إنه جمع TP مع FP؛ الصح دايماً TP زائد TN في البسط!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Accuracy equals all CORRECT classifications divided by total tested: (TP + TN) / Total = (40 + 35) / 100 = 75%! (2) Compare all four on this exact table: Sensitivity = 40/55 = 73%; Specificity = 35/45 = 78%; PPV = 40/50 = 80%; Accuracy = 75/100 = 75%.",
+      "rule_en": "Diagnostic accuracy = (TP + TN) / Total population tested.",
+      "rule_ar": "الدقة الكلية (Accuracy) = (TP زائد TN) مقسومة على إجمالي المفحوصين.",
+      "trap_en": "Trap C (50%) computes (TP + FP) / 100—always put TRUE positives PLUS TRUE negatives in the numerator!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-182",
@@ -15878,17 +15983,22 @@
         "E": "33%"
       },
       "ans": "A",
-      "why_ar": "CER = 4%، EER = 3%. ARR = 1%. RRR = ARR/CER = 1/4 = 25%. NNT = 1/0.01 = 100.",
+      "why_ar": "(1) نسبة الوفاة في الكنترول = 4%؛ وفي العلاج = 3%. (2) الـ ARR = 1%. والـ RRR = ARR مقسومة على CER = 1 على 4 = 25 بالمئة! (والـ NNT = 100 وRR = 75%.)",
       "wrong": {
-        "B": "100 هو الـ NNT، وده مش الجواب الصحيح.",
-        "C": "1% هو الـ ARR مش الـ RRR، وده مش الجواب الصحيح.",
-        "D": "75% هو الـ RR (3/4) مش الـ RRR.",
-        "E": "33% = 1/3 (قسم على EER بدل CER)."
+        "B": "100 is the NNT (1 / 0.01), not RRR.\n100 ده الـ NNT.",
+        "C": "1% is the ARR, not RRR.\n1% ده الـ ARR.",
+        "D": "75% is Relative Risk (RR), not RRR.\n75% ده الـ RR.",
+        "E": "33% wrongly divides ARR by EER (3%) instead of CER (4%).\n33% قسم على EER بدل CER."
       },
-      "trap_ar": "القسمة على مجموعة العلاج بدل الكنترول.",
+      "trap_ar": "الخيار E (33%) قسم على EER (3%) بدل CER (4%)!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Control death rate (CER) = 400 / 10,000 = 4%. Treated death rate (EER) = 300 / 10,000 = 3%. (2) ARR = 4% minus 3% = 1%. RRR = ARR / CER = 1% / 4% = 25%! (NNT = 100; RR = 75%.)",
+      "rule_en": "RRR = ARR / CER (1% / 4% = 25%); always divide by control rate CER.",
+      "rule_ar": "الـ RRR = ARR مقسومة على نسبة الكنترول CER (25%).",
+      "trap_en": "Option E (33%) divides by EER (3%) instead of CER (4%)!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-183",
@@ -15902,17 +16012,22 @@
         "E": "It is an interim analysis performed partway through the trial"
       },
       "ans": "E",
-      "why_ar": "ITT = كل مريض اتعمله randomization بيتحسب في مجموعته حتى لو ما أخدش العلاج أو انسحب → بيحافظ على العشوائية ونتيجته محافظة. الـ interim analysis حاجة تانية خالص (تحليل في نص التجربة).",
+      "why_ar": "(1) ده سؤال NOT: تحليل ITT بيحلل كل المرضى الموزعين عشوائياً في مجموعتهم الأصلية حتى المنسحبين، عشان يحافظ على العشوائية ويدي تقدير واقعي ومحافظ. (2) أما الـ interim analysis فده تحليل نصفي بيتعمل في منتصف التجربة ومالوش علاقة بتعريف ITT.",
       "wrong": {
-        "A": "مش ده: الـ ITT فعلًا بيدي تقدير محافظ.",
-        "B": "مش ده: الـ ITT بيحافظ على مزايا الـ randomization.",
-        "C": "مش ده: ده تعريف الـ ITT بالظبط.",
-        "D": "مش ده: الـ ITT بيحتفظ بالمنسحبين والبيانات الناقصة."
+        "A": "ITT gives a conservative real-world estimate—true.\nمش المطلوب؛ فعلاً تقدير محافظ.",
+        "B": "ITT preserves randomization balance—true.\nمش المطلوب؛ صح.",
+        "C": "Analyzing all patients as randomized IS ITT—true.\nمش المطلوب؛ ده تعريفه.",
+        "D": "Keeping withdrawals in analysis IS part of ITT—true.\nمش المطلوب؛ صح."
       },
-      "trap_ar": "الخلط بين ITT وper-protocol.",
+      "trap_ar": "متخلطش بين وقت التحليل (interim) وبين طريقة توزيع المرضى بالتحليل (ITT)!",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this is a NOT question: Intention-to-treat (ITT) analyzes ALL randomized patients in their assigned group—including withdrawals and missing data—preserving randomization and producing a conservative real-world estimate. (2) An interim analysis performed partway through a trial is completely unrelated to ITT.",
+      "rule_en": "ITT = everyone randomized stays analyzed in original group; interim analysis = planned mid-trial look (unrelated).",
+      "rule_ar": "الـ ITT = الكل يتحلل في مجموعته الأصلية؛ الـ interim analysis = تحليل مؤقت في نص التجربة.",
+      "trap_en": "Do not mistake interim analysis (timing) with ITT (who gets analyzed).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-187",
@@ -15926,17 +16041,22 @@
         "E": "MEDLINE/PubMed"
       },
       "ans": "D",
-      "why_ar": "Primary = الدراسة الأصلية (RCT، cohort، case report). Secondary = فهارس وملخصات (MEDLINE, PubMed, Embase)؛ ومراجعات منهجية غالبًا بتتحسب secondary. Tertiary = كتب ومراجع (CPS, TC, textbooks).",
+      "why_ar": "(1) التجربة السريرية العشوائية (RCT) المنشورة في مجلة محكّمة هي بحث أصلي ببيانات جديدة مباشرة، فهي مصدر أولي (primary literature). (2) أما MEDLINE/PubMed ففهرس ثانوي، والكتب وCPS مراجع ثالثية، والمراجعات المنهجية بتلخص دراسات أصلية.",
       "wrong": {
-        "A": "الـ systematic review بيلخص دراسات تانية، مش دراسة أصلية.",
-        "B": "الكتب الدراسية مراجع tertiary.",
-        "C": "CPS مرجع tertiary، وده مش الجواب الصحيح.",
-        "E": "MEDLINE/PubMed فهرس (secondary) بيدلك على المقالات."
+        "A": "Systematic reviews synthesize existing primary studies rather than generating new raw trial data.\nالمراجعة المنهجية بتلخص دراسات سابقة.",
+        "B": "Clinical textbooks are tertiary reference compilations.\nالكتب ثالثية (tertiary).",
+        "C": "CPS monographs are tertiary summaries.\nCPS مرجع ثالثي.",
+        "E": "MEDLINE/PubMed is a secondary indexing database, not primary literature.\nPubMed فهرس ثانوي مش مصدر أولي."
       },
-      "trap_ar": "افتكار إن PubMed مصدر primary لأنه فيه المقالات.",
+      "trap_ar": "فخ شهير: PubMed/MEDLINE مش مصدر أولي، هو فهرس ثانوي (secondary) بيدلك على المقالات!",
       "source": "Drug information resources · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A randomized controlled trial (RCT) published in a peer-reviewed journal reports original firsthand clinical data and IS a PRIMARY literature source. (2) MEDLINE/PubMed is a secondary indexing database; textbooks and CPS are tertiary syntheses; systematic reviews synthesize primary studies.",
+      "rule_en": "Primary literature = original RCT, cohort, case-control, or case report published in a peer-reviewed journal.",
+      "rule_ar": "الأدبيات الأولية = الأبحاث الأصلية (RCT وcohort وcase-control وcase report) المنشورة في مجلة علمية.",
+      "trap_en": "Many learners mistakenly pick MEDLINE/PubMed—it is a SECONDARY search index, NOT primary literature!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-188",
@@ -15950,17 +16070,22 @@
         "E": "Handbook on Injectable Drugs (Trissel's)"
       },
       "ans": "E",
-      "why_ar": "Trissel's Handbook on Injectable Drugs هو المرجع الأساسي للتوافق (compatibility) والثبات للحقن، بجانب الـ product monograph.",
+      "why_ar": "(1) فحص توافق دواء وريدي زي nitroprusside مع محلول الملح العادي (NS) بيتراجع في المرجع المتخصص Trissel Handbook on Injectable Drugs (بجانب المونوجراف). (2) باقي المراجع كل واحد لتخصص مختلف تماماً.",
       "wrong": {
-        "A": "Patient Self-Care للأدوية الـ OTC والعناية الذاتية.",
-        "B": "Martindale مرجع أدوية دولي ومش متخصص في التوافق.",
-        "C": "دليل التطعيم للقاحات، وده مش الجواب الصحيح.",
-        "D": "Briggs للحمل والرضاعة، وده مش الجواب الصحيح."
+        "A": "Patient Self-Care covers OTC minor ailments.\nمرجع OTC وعلاج ذاتي.",
+        "B": "Martindale covers international drugs rather than dedicated IV compatibility tables.\nمرجع دولي عام مش متخصص بالتوافق.",
+        "C": "Canadian Immunization Guide covers vaccines only.\nدليل التطعيم للقاحات فقط.",
+        "D": "Briggs covers drugs in pregnancy and lactation, not IV compatibility.\nBriggs للحمل والرضاعة."
       },
-      "trap_ar": "اختيار مرجع عام بدل المتخصص.",
+      "trap_ar": "اربط كل سؤال بمرجعه المتخصص بالاسم!",
       "source": "Drug information resources · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Checking whether nitroprusside is compatible with normal saline (NS) calls for Trissel Handbook on Injectable Drugs—the classic specialized IV compatibility and stability reference (alongside the product monograph). (2) Patient Self-Care (OTC), Martindale (international drugs), Immunization Guide (vaccines), and Briggs (pregnancy/lactation) serve completely different domains.",
+      "rule_en": "Gold-standard reference map: IV compatibility = Trissel; Pregnancy/lactation = Briggs; Vaccines = CIG; OTC = Patient Self-Care; Foreign drugs = Martindale.",
+      "rule_ar": "خريطة المراجع الذهبية: توافق الوريد = Trissel؛ الحمل والرضاعة = Briggs؛ اللقاحات = CIG؛ OTC = Patient Self-Care؛ الأجنبي = Martindale.",
+      "trap_en": "Match every drug-information question directly to its dedicated specialist reference!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-189",
@@ -15974,17 +16099,22 @@
         "E": "Factorial design"
       },
       "ans": "E",
-      "why_ar": "Factorial (2x2): بيختبر تدخلين أو أكتر في نفس التجربة بكل التركيبات، وبيقدر يقيس أثر كل واحد والتفاعل بينهم.",
+      "why_ar": "(1) توزيع المرضى عشوائياً على تدخلين مختلفين بكل التركيبات الأربعة (A مع B، وA فقط، وB فقط، ولا شيء) ده تعريف التصميم العاملي (factorial 2x2 design)! (2) الميزة الكبيرة إنه بيقيس أثر كل دواء لوحده وكمان التفاعل بينهم في تجربة واحدة.",
       "wrong": {
-        "A": "Cohort: دراسة ملاحظة مفيهاش randomization.",
-        "B": "Case-control: بنبدأ من المرض ونرجع ندوّر على التعرّض.",
-        "C": "Crossover: كل مريض بياخد العلاجين بالترتيب مع washout.",
-        "D": "N-of-1: مريض واحد بيتبادل بين العلاجات."
+        "A": "Cohort studies are observational with no randomization.\nدراسة ملاحظة بدون عشوائية.",
+        "B": "Case-control starts from disease outcomes and looks backward.\nتبدأ من المرض وترجع لورا.",
+        "C": "Crossover switches the same participant sequentially between treatments.\nتبديل متتالي لنفس المريض.",
+        "D": "N-of-1 studies test alternating treatments in a single patient.\nتجربة على مريض واحد فقط."
       },
-      "trap_ar": "الخلط بين factorial وcrossover.",
+      "trap_ar": "متخلطش بين factorial (تركيبات متزامنة) وcrossover (نفس المريض يتبادل بين علاجين بالترتيب)!",
       "source": "Research design basics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Randomizing patients simultaneously to two interventions in all four combinations (A+B, A only, B only, or neither) defines a 2-by-2 FACTORIAL design! (2) This clever design tests both main effects AND any interaction between drug A and drug B inside a single efficient trial.",
+      "rule_en": "Factorial (2x2) design = tests two interventions simultaneously across all 4 combinations (A+B, A, B, neither).",
+      "rule_ar": "التصميم العاملي (factorial 2x2) = اختبار تدخلين معاً في نفس التجربة بكل التركيبات الأربعة.",
+      "trap_en": "Do not confuse factorial (simultaneous combinations in parallel groups) with crossover (same subject switches drugs sequentially).",
+      "gold": true
     },
     {
       "id": "QB-NC-08-O01",
@@ -27967,5 +28097,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 947
+  "goldEnrichedCount": 973
 }
