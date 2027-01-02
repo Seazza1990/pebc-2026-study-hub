@@ -5775,17 +5775,21 @@
         "E": "Amoxicillin oral"
       },
       "ans": "C",
-      "why_ar": "> 1 شهر: S. pneumoniae (ممكن resistant) مع N. meningitidis → ceftriaxone + vancomycin. < 1 شهر: ampicillin + cefotaxime (Listeria/GBS/E. coli).",
+      "why_ar": "في الأطفال أكبر من شهر المصابين بالتهاب السحايا البكتيري، البكتيريا الأشهر هي S. pneumoniae (وممكن مقاومة للبنسلين) وN. meningitidis، عشان كده العلاج التجريبي هو ceftriaxone (أو cefotaxime) مع vancomycin وريدي. أما ampicillin مع cefotaxime أو gentamicin فلحديثي الولادة أقل من شهر (GBS وE. coli وListeria).",
       "wrong": {
-        "A": "ناقص gram-negative/meningococcus.",
-        "B": "ده لحديث الولادة.",
-        "D": "ناقص تغطية pneumococcus المقاوم.",
-        "E": "oral ممنوع في meningitis."
+        "A": "Vancomycin alone misses Gram-negative pathogens including N. meningitidis and H. influenzae.\nدواء vancomycin لوحده مش بيغطي سالبة الجرام زي N. meningitidis.",
+        "B": "Ampicillin plus gentamicin is the neonatal regimen (under 1 month), not for older infants/children.\nنظام ampicillin مع gentamicin لحديثي الولادة أقل من شهر مش الأكبر.",
+        "D": "Ceftriaxone alone misses potentially resistant S. pneumoniae until culture susceptibilities return.\nدواء ceftriaxone لوحده ممكن يفوت S. pneumoniae المقاوم.",
+        "E": "Oral amoxicillin is completely inadequate for life-threatening bacterial meningitis.\nدواء amoxicillin الفموي غير كافي إطلاقاً لالتهاب السحايا."
       },
-      "trap_ar": "يخلط نظام الـ neonate (ampicillin) مع الأكبر.",
+      "trap_ar": "فخ الامتحان: استخدام نظام حديثي الولادة (ampicillin مع gentamicin) لطفل أكبر من شهر، أو الاستغناء عن vancomycin.",
       "source": "CPS meningitis statement",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In children older than 1 month with bacterial meningitis, the leading pathogens are S. pneumoniae (possibly penicillin-resistant) and N. meningitidis, so empiric therapy is IV ceftriaxone (or cefotaxime) plus IV vancomycin. Ampicillin plus cefotaxime/gentamicin is reserved for neonates under 1 month (GBS, E. coli, Listeria).",
+      "rule_en": "(1) Pediatric bacterial meningitis empiric split: under 1 month (neonate) = ampicillin plus cefotaxime (or gentamicin); over 1 month = ceftriaxone (or cefotaxime) plus vancomycin. (2) Remember IV ceftriaxone is avoided with IV calcium in neonates.",
+      "rule_ar": "(1) تقسيم السحايا البكتيرية في الأطفال: أقل من شهر = ampicillin مع cefotaxime (أو gentamicin)؛ أكبر من شهر = ceftriaxone مع vancomycin. (2) تذكر منع ceftriaxone مع الكالسيوم الوريدي في حديثي الولادة.",
+      "trap_en": "Exam trap: applying the neonatal regimen (ampicillin plus gentamicin, B) to a child older than 1 month, or dropping vancomycin (D)."
     },
     {
       "id": "RQ-ID-046",
@@ -5799,17 +5803,21 @@
         "E": "Ceftriaxone + azithromycin, or a respiratory fluoroquinolone alone"
       },
       "ans": "E",
-      "why_ar": "ward: beta-lactam + macrolide أو resp FQ monotherapy. ICU: beta-lactam + (macrolide أو FQ).",
+      "why_ar": "لمريض التهاب رئوي (CAP) داخل المستشفى في قسم عادي (مش عناية مركزة وبدون خطر MRSA أو Pseudomonas)، العلاج التجريبي هو بيتا لاكتام وريدي (ceftriaxone) مع ماكرولايد (azithromycin)، أو فلوروكينولون تنفسي لوحده (levofloxacin أو moxifloxacin).",
       "wrong": {
-        "A": "ضعيف.",
-        "B": "لو risk لـ Pseudomonas/MRSA بس.",
-        "C": "MRSA بس.",
-        "D": "للعيادة الخارجية."
+        "A": "Cephalexin has inadequate activity for inpatient CAP.\nدواء cephalexin غير مناسب لـ CAP في المستشفى.",
+        "B": "Routine pip-tazo plus vancomycin overtreats non-ICU CAP without MRSA or Pseudomonas risk factors.\nالجمع بين pip-tazo وvancomycin مبالغ فيه بدون عوامل خطر.",
+        "C": "Vancomycin alone misses Gram-negatives and atypicals.\nدواء vancomycin لوحده مش بيغطي سالبة الجرام ولا غير النمطية.",
+        "D": "Oral amoxicillin alone is for healthy mild outpatient CAP, not hospitalized patients.\nدواء amoxicillin الفموي لحالات الخارج البسيطة فقط."
       },
-      "trap_ar": "يوسّع بدون risk factors.",
+      "trap_ar": "فخ الامتحان: توسيع المضاد بدون داعي (pip-tazo مع vancomycin) من غير عوامل خطر.",
       "source": "AMMI; ATS-IDSA 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a hospitalized CAP patient admitted to a general medical WARD (non-ICU, no MRSA/Pseudomonas risk factors), standard empiric therapy is an IV beta-lactam (ceftriaxone or cefotaxime) plus a macrolide (azithromycin), OR a respiratory fluoroquinolone alone (levofloxacin or moxifloxacin).",
+      "rule_en": "(1) Inpatient non-ICU CAP: ceftriaxone plus azithromycin OR respiratory FQ monotherapy. (2) Add anti-Pseudomonas (pip-tazo/cefepime/meropenem) or MRSA (vancomycin/linezolid) only if documented specific risk factors exist.",
+      "rule_ar": "(1) مريض CAP بالقسم العادي: ceftriaxone مع azithromycin، أو فلوروكينولون تنفسي لوحده. (2) لا تضف pip-tazo أو vancomycin إلا لو فيه عوامل خطر واضحة.",
+      "trap_en": "Exam trap: picking broad hospital regimens (pip-tazo plus vancomycin, B) without MRSA or Pseudomonas risk factors."
     },
     {
       "id": "RQ-ID-047",
@@ -5823,17 +5831,21 @@
         "E": "Metronidazole 500 mg TID as first choice for all"
       },
       "ans": "C",
-      "why_ar": "AMMI 2018: oral vanco أو fidaxomicin؛ metronidazole بس لو مش متاحين وحالة خفيفة.",
+      "why_ar": "حسب توصيات AMMI Canada وIDSA، الخط الأول لأول نوبة C. difficile غير شديدة هو vancomycin فموي 125 مجم أربع مرات يومياً لمدة 10 أيام، أو fidaxomicin 200 مجم مرتين يومياً لمدة 10 أيام. أما metronidazole فبديل فقط لو الاتنين مش متاحين في الحالات غير الشديدة.",
       "wrong": {
-        "A": "IV مايوصلش للقولون.",
-        "B": "ممنوع (toxic megacolon).",
-        "D": "بيسبب C. diff.",
-        "E": "إجابة قديمة؛ دلوقتي vancomycin بالفم أو fidaxomicin."
+        "A": "IV vancomycin does NOT reach the colonic lumen in effective concentrations and cannot treat CDI.\nدواء vancomycin الوريدي مش بيوصل للأمعاء ومش بيعالج C. difficile.",
+        "B": "Antimotility agents like loperamide are avoided in CDI because they trap toxin and worsen toxic megacolon risk.\nدواء loperamide يُتجنب لأنه بيحبس السموم في القولون.",
+        "D": "Ciprofloxacin does not treat CDI and can actually trigger it.\nدواء ciprofloxacin مش بيعالج CDI وممكن يسببه.",
+        "E": "Oral metronidazole is no longer first-line for CDI under AMMI Canada/IDSA guidelines.\nدواء metronidazole مبقاش خط أول في كندا."
       },
-      "trap_ar": "metronidazole (القديم) أو IV vanco.",
+      "trap_ar": "فخ الامتحان: اختيار vancomycin الوريدي (مش بيوصل للأمعاء) أو metronidazole (الخط الأول القديم).",
       "source": "AMMI Canada 2018; IDSA 2021",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per AMMI Canada and IDSA/SHEA guidelines, first-line treatment for an initial non-severe Clostridioides difficile infection (CDI) is ORAL VANCOMYCIN 125 mg four times daily for 10 days OR oral FIDAXOMICIN 200 mg twice daily for 10 days. Metronidazole is only an alternate if neither is available for non-severe cases.",
+      "rule_en": "(1) CDI first-line: oral vancomycin 125 mg QID × 10 d or oral fidaxomicin 200 mg BID × 10 d (fidaxomicin lowers recurrence!). (2) NEVER use IV vancomycin (does not reach colonic lumen!) or loperamide/antimotility agents in CDI.",
+      "rule_ar": "(1) خط أول C. difficile: vancomycin فموي 125 مجم 4 مرات 10 أيام أو fidaxomicin 200 مجم مرتين 10 أيام (أقل انتكاس). (2) ممنوع vancomycin وريدي أو loperamide.",
+      "trap_en": "Exam trap: picking IV vancomycin (A, zero colonic penetration!) or outdated first-line metronidazole (E)."
     },
     {
       "id": "RQ-ID-049",
@@ -5847,17 +5859,21 @@
         "E": "Not CDI"
       },
       "ans": "A",
-      "why_ar": "الحد: WBC 15 والكرياتينين. fulminant = hypotension/shock/ileus/megacolon.",
+      "why_ar": "حسب معايير الشدة لـ C. difficile، الحالة تُعد شديدة (severe) لو WBC يساوي أو أكبر من 15، أو الكرياتينين أعلى من 1.5 ضعف الأساسي (أو فوق 133 ميكرومول/لتر). هنا WBC يساوي 14 والكرياتينين طبيعي — فالحالة غير شديدة (non-severe) بغض النظر عن عدد مرات الإسهال.",
       "wrong": {
-        "B": "WBC أقل من 15 والكرياتينين طبيعي.",
-        "C": "مفيش حلقة سابقة.",
-        "D": "مفيش صدمة أو ileus.",
-        "E": "الأعراض مع WBC بتأيد CDI؛ الشدة non-severe لأن WBC <15."
+        "B": "WBC is below 15 and creatinine is normal, so severe criteria are NOT met.\nكرات الدم البيضاء أقل من 15 والكرياتينين طبيعي، فمش شديدة.",
+        "C": "No prior episode is described, so it is not recurrent CDI.\nمفيش نوبة سابقة مذكورة.",
+        "D": "Fulminant CDI requires hypotension/shock, ileus, or toxic megacolon.\nالحالة الخاطفة بتحتاج صدمة أو تضخم قولون.",
+        "E": "The scenario explicitly evaluates CDI severity criteria.\nالسؤال بيقيم درجة شدة CDI."
       },
-      "trap_ar": "8 مرات إسهال = severe.",
+      "trap_ar": "فخ الامتحان: افتكار إن 8 مرات إسهال في يومين بتخلي الحالة severe تلقائياً.",
       "source": "IDSA/SHEA; AMMI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under IDSA/SHEA and AMMI Canada CDI criteria, severe CDI is defined by WBC of 15 × 10^9/L or higher OR serum creatinine > 1.5 times baseline (or > 133 µmol/L). Here WBC is 14 (below 15) and creatinine is normal—so this is NON-SEVERE CDI regardless of having 8 stools.",
+      "rule_en": "(1) CDI severity cutoffs: Non-severe = WBC < 15 and SCr normal/≤1.5× baseline; Severe = WBC ≥ 15 or SCr > 1.5× baseline (>133 µmol/L); Fulminant = hypotension/shock, ileus, or toxic megacolon. (2) Stool count alone does NOT define severe CDI.",
+      "rule_ar": "(1) معايير شدة CDI: غير شديدة = WBC أقل من 15 والكرياتينين طبيعي؛ شديدة = WBC يساوي أو أكبر من 15 أو الكرياتينين أعلى من 1.5 ضعف الأساسي؛ خاطفة (fulminant) = هبوط ضغط/صدمة أو انسداد معوي أو تضخم قولون سام. (2) عدد مرات الإسهال لوحده مش معيار.",
+      "trap_en": "Exam trap: assuming 8 stools in 2 days automatically makes CDI severe (B)."
     },
     {
       "id": "RQ-ID-050",
@@ -5871,17 +5887,21 @@
         "E": "Loperamide"
       },
       "ans": "B",
-      "why_ar": "210/130 = 1.6× baseline → severe حتى لو WBC <15.",
+      "why_ar": "احسب نسبة الكرياتينين: 210 ÷ 130 = 1.62 ضعف الأساسي (أكثر من 1.5!). رغم إن WBC يساوي 13.5 (أقل من 15)، تحقق أي معيار واحد بيخليها حالة شديدة (SEVERE) — علاجها vancomycin فموي 125 مجم 4 مرات يومياً (أو fidaxomicin).",
       "wrong": {
-        "A": "مفيش hypotension/ileus.",
-        "C": "SCr >1.5× baseline = severe ومحتاج علاج فوري.",
-        "D": "الكرياتينين بيقول severe.",
-        "E": "ممنوع."
+        "A": "Fulminant regimen (PO vancomycin 500 mg QID plus IV metronidazole) is for hypotension/shock, ileus, or megacolon.\nنظام fulminant للصدمة أو تضخم القولون مش لمجرد ارتفاع الكرياتينين.",
+        "C": "Severe CDI requires prompt oral antibiotic treatment.\nالحالة الشديدة لازم تتعالج فوراً.",
+        "D": "Because SCr rose to 1.62 times baseline, this is severe CDI—NOT non-severe metronidazole territory.\nنسبة الكرياتينين 1.62 ضعف الأساسي، يعني حالة شديدة مش بسيطة.",
+        "E": "Loperamide is harmful in CDI and increases toxic megacolon risk.\nدواء loperamide خطير في CDI."
       },
-      "trap_ar": "يبص للـ WBC بس.",
+      "trap_ar": "فخ الامتحان: النظر لـ WBC فقط ونسيان حساب نسبة ارتفاع الكرياتينين.",
       "source": "IDSA/SHEA; AMMI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Calculate the creatinine ratio: 210 / 130 = 1.62 times baseline (exceeds 1.5 times baseline!). Even though WBC is 13.5 (below 15), meeting EITHER cutoff defines SEVERE CDI—treat with oral vancomycin 125 mg QID (or fidaxomicin).",
+      "rule_en": "(1) Remember OR (not AND!): WBC 15 or higher OR SCr > 1.5× baseline = SEVERE CDI. (2) Reserve high-dose oral vancomycin 500 mg QID plus IV metronidazole strictly for FULMINANT CDI (shock, ileus, megacolon).",
+      "rule_ar": "(1) افتكر كلمة 'أو' مش 'و': WBC يساوي 15 أو أكثر أو الكرياتينين أكثر من 1.5 ضعف الأساسي = حالة شديدة. (2) جرعة vancomycin العالية 500 مجم مع metronidazole وريدي للحالة الخاطفة (fulminant) فقط.",
+      "trap_en": "Exam trap: looking only at WBC (13.5 < 15) and misclassifying as non-severe metronidazole (D)."
     },
     {
       "id": "RQ-ID-051",
@@ -5922,17 +5942,21 @@
         "E": "Streptococcus pyogenes"
       },
       "ans": "A",
-      "why_ar": "Pseudomonas = GNB non-fermenter.",
+      "why_ar": "بكتيريا Pseudomonas aeruginosa هي عصية سالبة الجرام (Gram-negative bacillus) غير مخمرة للاكتوز. بينما C. difficile وS. aureus وEnterococcus وS. pyogenes كلهم موجبي الجرام.",
       "wrong": {
-        "B": "gram-positive bacillus.",
-        "C": "gram-positive cocci، مش gram-negative bacillus.",
-        "D": "gram-positive cocci، مش gram-negative bacillus.",
-        "E": "gram-positive cocci، مش gram-negative bacillus."
+        "B": "Clostridioides difficile is a Gram-POSITIVE spore-forming anaerobic rod.\nبكتيريا C. difficile عصوية موجبة الجرام.",
+        "C": "Staphylococcus aureus is a Gram-positive coccus in clusters.\nبكتيريا S. aureus موجبة الجرام.",
+        "D": "Enterococcus faecalis is a Gram-positive coccus in chains.\nبكتيريا Enterococcus موجبة الجرام.",
+        "E": "Streptococcus pyogenes is a Gram-positive coccus in chains.\nبكتيريا S. pyogenes موجبة الجرام."
       },
-      "trap_ar": "C. diff.",
+      "trap_ar": "فخ الامتحان: اختيار C. difficile ظناً إن كل بكتيريا الأمعاء سالبة الجرام.",
       "source": "Microbiology",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Pseudomonas aeruginosa is a classic aerobic, non-lactose-fermenting Gram-NEGATIVE bacillus (rod). By contrast, C. difficile, S. aureus, Enterococcus, and S. pyogenes are all Gram-POSITIVE bacteria.",
+      "rule_en": "(1) Key Gram-positive organisms: Staph, Strep, Enterococcus (cocci); C. difficile, Listeria, Bacillus (rods). (2) Key Gram-negative rods: E. coli, Klebsiella, Enterobacter, Proteus, Pseudomonas.",
+      "rule_ar": "(1) موجبة الجرام: الستاف والستريب وEnterococcus (كروية)، وC. difficile وListeria (عصوية). (2) سالبة الجرام عصوية: E. coli وKlebsiella وProteus وPseudomonas.",
+      "trap_en": "Exam trap: picking C. difficile (B) thinking all gut/diarrhea bacteria are Gram-negative."
     },
     {
       "id": "RQ-ID-165",
@@ -5946,17 +5970,21 @@
         "E": "Amoxicillin oral"
       },
       "ans": "C",
-      "why_ar": "H. influenzae ممكن يكون beta-lactamase positive، فالـ 3rd-generation cephalosporin هو الصح لحد ما الحساسية تيجي.",
+      "why_ar": "لأن H. influenzae ممكن تفرز إنزيم beta-lactamase، العلاج التجريبي للسحايا بها قبل ظهور نتيجة الحساسية هو سيفالوسبورين جيل تالت وريدي (cefotaxime أو ceftriaxone).",
       "wrong": {
-        "A": "لـ resistant pneumococcus مش Hib.",
-        "B": "ممكن مقاومة (beta-lactamase).",
-        "D": "مش بيدخل CSF كويس ومش علاج لوحده.",
-        "E": "مش للـ meningitis."
+        "A": "Vancomycin has zero activity against Gram-negative H. influenzae.\nدواء vancomycin مش بيغطي H. influenzae.",
+        "B": "Ampicillin risks failure against beta-lactamase-producing H. influenzae pending susceptibilities.\nدواء ampicillin غير آمن قبل التأكد من الحساسية.",
+        "D": "Gentamicin penetrates CSF poorly and is not meningitis monotherapy.\nدواء gentamicin مش بيعبر CSF كويس.",
+        "E": "Oral amoxicillin is completely inadequate for bacterial meningitis.\nدواء amoxicillin الفموي غير مناسب لالتهاب السحايا."
       },
-      "trap_ar": "ampicillin علشان كان العلاج القديم للـ Hib.",
+      "trap_ar": "فخ الامتحان: اختيار ampicillin قبل ظهور نتيجة الحساسية.",
       "source": "CPS Paediatric meningitis · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because Haemophilus influenzae strains may produce beta-lactamase, empiric treatment for H. influenzae meningitis pending susceptibilities is an IV third-generation cephalosporin (cefotaxime or ceftriaxone).",
+      "rule_en": "(1) Switch from cefotaxime/ceftriaxone to ampicillin ONLY after susceptibility confirms beta-lactamase negative.",
+      "rule_ar": "(1) التحويل إلى ampicillin يكون فقط بعد التأكد بالمزرعة إن البكتيريا مش بتفرز beta-lactamase.",
+      "trap_en": "Exam trap: choosing ampicillin (B) before beta-lactamase susceptibility returns."
     },
     {
       "id": "RQ-ID-193",
@@ -5970,17 +5998,21 @@
         "E": "Renal function"
       },
       "ans": "C",
-      "why_ar": "antibiotics أكبر عامل (خصوصًا clindamycin، FQ، cephalosporins، penicillins). PPI كمان.",
+      "why_ar": "التعرض الحديث للمضادات الحيوية هو أقوى عامل خطر قابل للتعديل (modifiable) لعدوى C. difficile لأنه بيقتل البكتيريا النافعة في الأمعاء. أما السن فوق 65 ففعلاً عامل خطر كبير لكنه غير قابل للتعديل.",
       "wrong": {
-        "A": "مش قابل للتعديل.",
-        "B": "النوع مش عامل خطر معتبر؛ الأهم مضاد حيوي حديث مع السن مع المستشفى مع PPI.",
-        "D": "مش عامل خطر لـ CDI.",
-        "E": "أقل."
+        "A": "Age 78 is a strong risk factor but is NOT modifiable.\nالسن عامل خطر قوي بس مش قابل للتعديل.",
+        "B": "Gender is neither the biggest nor a modifiable risk factor for CDI.\nالجنس مش عامل خطر أساسي.",
+        "D": "Hypothyroidism is not a major CDI risk factor.\nخمول الغدة الدرقية مش عامل خطر رئيسي.",
+        "E": "Recent antibiotic exposure is the strongest modifiable CDI driver here.\nالمضاد الحيوي الحديث هو أقوى عامل قابل للتعديل."
       },
-      "trap_ar": "age.",
+      "trap_ar": "فخ الامتحان: اختيار السن وتفويت كلمة 'قابل للتعديل' (modifiable).",
       "source": "AMMI C. diff · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Recent antibiotic exposure is the SINGLE strongest MODIFIABLE risk factor for Clostridioides difficile infection (disrupting normal colonic flora). While age 65 or older is a major risk factor, age is NOT modifiable.",
+      "rule_en": "(1) Modifiable CDI risk factors: unnecessary/prolonged/broad-spectrum antibiotics (antimicrobial stewardship!) and unnecessary PPIs. (2) Non-modifiable: older age (65 or older).",
+      "rule_ar": "(1) عوامل خطر CDI القابلة للتعديل: المضادات الحيوية غير الضرورية أو الطويلة، ومثبطات الحموضة PPIs غير الضرورية. (2) غير قابل للتعديل: كبر السن.",
+      "trap_en": "Exam trap: picking age (A) and overlooking the word 'MODIFIABLE'."
     },
     {
       "id": "RQ-ID-198",
@@ -5994,17 +6026,21 @@
         "E": "Oral metronidazole again"
       },
       "ans": "B",
-      "why_ar": "AMMI 2018/IDSA 2021: fidaxomicin أو vanco taper؛ IV vanco مش بيوصل للأمعاء.",
+      "why_ar": "في أول انتكاس لعدوى C. difficile، توصيات AMMI Canada وIDSA بتوصي بـ fidaxomicin فموي (يفضل لو متاح) أو vancomycin فموي متدرج (tapered/pulsed). ممنوع vancomycin وريدي أو تكرار metronidazole.",
       "wrong": {
-        "A": "مش علاج لـ CDI.",
-        "C": "يسوء.",
-        "D": "مش بيوصل للقولون.",
-        "E": "مش موصى."
+        "A": "Bismuth subsalicylate does not eradicate recurrent C. difficile.\nدواء bismuth مش بيعالج انتكاس CDI.",
+        "C": "Ciprofloxacin does not treat CDI and worsens dysbiosis.\nدواء ciprofloxacin مش بيعالج CDI.",
+        "D": "IV vancomycin does not achieve active levels inside the colon.\nدواء vancomycin الوريدي مش بيوصل للأمعاء.",
+        "E": "Repeating oral metronidazole is discouraged due to lower cure, higher recurrence, and neurotoxicity risk.\nتكرار metronidazole غير موصى بيه."
       },
-      "trap_ar": "IV vancomycin.",
+      "trap_ar": "فخ الامتحان: اختيار vancomycin الوريدي أو تكرار metronidazole.",
       "source": "AMMI / IDSA 2021 · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a FIRST recurrence of C. difficile infection (after initial vancomycin), AMMI Canada/IDSA guidelines recommend oral FIDAXOMICIN (preferred if available) OR a TAPERED/PULSED oral vancomycin regimen. Never use IV vancomycin (does not reach gut lumen) or repeat metronidazole.",
+      "rule_en": "(1) CDI recurrence options: oral fidaxomicin OR tapered/pulsed oral vancomycin (and consider fecal microbiota transplant for multiple recurrences). (2) IV vancomycin has ZERO luminal effect.",
+      "rule_ar": "(1) علاج انتكاس CDI: fidaxomicin فموي أو vancomycin فموي بنظام التدرج (tapered/pulsed). (2) ممنوع vancomycin الوريدي.",
+      "trap_en": "Exam trap: choosing IV vancomycin (D) or oral metronidazole again (E)."
     },
     {
       "id": "RQ-ID-229",
@@ -6018,17 +6054,21 @@
         "E": "Probiotic alone"
       },
       "ans": "A",
-      "why_ar": "AMMI Canada: أول نوبة CDI → vancomycin بالفم 125 mg QID لمدة 10 أيام أو fidaxomicin. metronidazole بالفم بقى بديل بس لو مافيش غيرهم في الحالات غير الشديدة.",
+      "why_ar": "العلاج الأول لأول نوبة C. difficile غير شديدة (حسب AMMI Canada) هو vancomycin فموي 125 مجم 4 مرات يومياً لمدة 10 أيام أو fidaxomicin فموي. وممنوع loperamide أو الاستمرار على المضاد المسبب لو ممكن إيقافه.",
       "wrong": {
-        "B": "غلط: vancomycin الوريدي ما بيوصلش للقولون، فمش بيعالج CDI.",
-        "C": "غلط: loperamide بيحبس الـ toxin جوه القولون وممكن يعمل toxic megacolon.",
-        "D": "غلط: لازم نوقف المضاد الحيوي المسبب لو ينفع؛ والـ probiotic مش علاج.",
-        "E": "غلط: الـ probiotic لوحده مش علاج مثبت للنوبة."
+        "B": "IV vancomycin does not penetrate the gut lumen and fails to treat CDI.\nدواء vancomycin الوريدي مش بيوصل للأمعاء.",
+        "C": "Loperamide risks toxic megacolon by slowing toxin clearance.\nدواء loperamide بيزود خطر تضخم القولون السام.",
+        "D": "Stop the inciting antibiotic when possible; continuing it plus probiotic fails to cure active CDI.\nلازم إيقاف المضاد المسبب إن أمكن.",
+        "E": "Probiotics alone are insufficient to treat active C. difficile infection.\nالبروبيوتيك لوحده مش بيعالج العدوى النشطة."
       },
-      "trap_ar": "metronidazole كان الأول زمان؛ وIV vancomycin ما يوصلش للأمعاء.",
+      "trap_ar": "فخ الامتحان: اختيار vancomycin الوريدي أو الاستمرار على المضاد المسبب مع بروبيوتيك.",
       "source": "AMMI Canada CDI practice point 2018 · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Initial treatment for a first episode of non-severe CDI (AMMI Canada/IDSA) is ORAL vancomycin 125 mg QID for 10 days OR oral fidaxomicin 200 mg BID for 10 days. Oral metronidazole is reserved only if neither is accessible for mild disease.",
+      "rule_en": "(1) Always STOP the offending inciting antibiotic whenever clinically possible. (2) Avoid probiotics alone and avoid loperamide/antimotility drugs in CDI.",
+      "rule_ar": "(1) أوقف المضاد الحيوي المسبب للعدوى كل ما أمكن. (2) ممنوع الاعتماد على البروبيوتيك لوحده أو إعطاء loperamide.",
+      "trap_en": "Exam trap: picking IV vancomycin (B) or continuing the offending antibiotic with a probiotic (D)."
     },
     {
       "id": "RQ-ID-246",
@@ -6042,17 +6082,21 @@
         "E": "Screen the stool of every patient on the ward"
       },
       "ans": "C",
-      "why_ar": "C. difficile بيعمل spores والكحول ما بيقتلهاش. الصح: غسيل بالمية والصابون (بيشيلها ميكانيكياً) مع contact precautions مع تنضيف البيئة بمادة sporicidal زي الكلور.",
+      "why_ar": "جراثيم C. difficile (spores) بتقاوم الكحول المطهر. عشان كده السيطرة بتحتاج غسيل اليدين بالماء والصابون (بيشيل الجراثيم ميكانيكياً)، واحتياطات تلامس (قفازات ورداء)، وتنظيف الأسطح بمادة قاتلة للجراثيم زي الكلور.",
       "wrong": {
-        "A": "غلط: منع الزيارة 24 ساعة مش إجراء معتمد ومش بيوقف الانتشار.",
-        "B": "غلط: الزوار ممكن ينقلوا الـ spores، ولازم يغسلوا إيديهم.",
-        "D": "غلط: الكحول مش بيقتل الـ spores، فما يكفيش في C. difficile.",
-        "E": "غلط: ما بنعملش تحليل براز للي ما عندهمش إسهال؛ الفحص للمرضى اللي عندهم أعراض."
+        "A": "Stopping visits briefly does not replace spore-focused hand hygiene and contact precautions.\nمنع الزيارة 24 ساعة مش بديل للنظافة الصحيحة.",
+        "B": "Visitors must perform proper soap-and-water hand hygiene and contact precautions to prevent spread.\nالزوار لازم يغسلوا إيديهم بالماء والصابون.",
+        "D": "Alcohol hand rub does NOT kill C. difficile spores.\nالكحول مش بيقتل جراثيم C. difficile.",
+        "E": "Asymptomatic routine stool screening of every patient on a ward is not recommended.\nفحص براز كل المرضى بدون أعراض غير مطلوب."
       },
-      "trap_ar": "افتكار إن الكحول بيقتل كل الميكروبات.",
+      "trap_ar": "فخ الامتحان: اختيار مطهر الكحول لوحده.",
       "source": "PHAC/IPAC Canada C. difficile guidance · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clostridioides difficile spores survive alcohol-based hand rubs. Control outbreaks with handwashing strictly using SOAP AND WATER (mechanical spore removal), contact precautions (gloves and gown), and sporicidal (e.g., bleach-based) environmental cleaning.",
+      "rule_en": "(1) C. diff ward outbreak protocol: soap-and-water handwashing (staff AND visitors!), gloves + gown, dedicated equipment, sporicidal cleaning.",
+      "rule_ar": "(1) بروتوكول تفشي C. difficile: ماء وصابون (للطاقم والزوار!) مع قفازات ورداء وتنظيف بمطهر قاتل للجراثيم.",
+      "trap_en": "Exam trap: choosing alcohol-based hand rub alone (D)."
     },
     {
       "id": "RQ-ID-328",
@@ -6093,17 +6137,21 @@
         "E": "Continue IV vancomycin at home for 4 weeks"
       },
       "ans": "A",
-      "why_ar": "بعد التحسن على IV والمريض afebrile، نعمل step-down لدوا oral الجرثومة حساسة له. MRSA حساس لـ TMP-SMX والدوكسي → نكمل بيهم (مجموع 5–10 أيام حسب الاستجابة). Clindamycin مقاوم في الكيس ده، وcephalexin مالوش تأثير على MRSA.",
+      "why_ar": "بعد ما حالة التهاب الجلد بـ MRSA تتحسن والحرارة تنزل على vancomycin وريدي، بنحوّل لمضاد فموي حساس له حسب المزرعة — هنا TMP-SMX أو doxycycline (بإجمالي 5 إلى 10 أيام). دواء clindamycin مقاوم في المزرعة دي، وcephalexin مش بيغطي MRSA.",
       "wrong": {
-        "B": "الجرثومة مقاومة لـ clindamycin حسب الـ culture، فمش هيشتغل.",
-        "C": "Cephalexin (beta-lactam) مالوش أي نشاط على MRSA.",
-        "D": "لازم نكمل الكورس؛ 3 أيام بس مش كفاية للعلاج.",
-        "E": "مفيش داعي لـ IV شهر في cellulitis اتحسنت؛ الـ oral step-down أأمن وأرخص."
+        "B": "Culture explicitly reports this MRSA isolate is RESISTANT to clindamycin.\nالمزرعة كاتبة بوضوح إن البكتيريا مقاومة لـ clindamycin.",
+        "C": "Cephalexin is a beta-lactam with NO activity against MRSA.\nدواء cephalexin مش بيغطي MRSA.",
+        "D": "Stopping antibiotics after only 3 days risks incomplete eradication and relapse.\nوقف المضاد بعد 3 أيام فقط بيزود الانتكاس.",
+        "E": "Four weeks of home IV vancomycin is excessive for uncomplicated cellulitis responding nicely at day 3.\n4 أسابيع وريدي مبالغ فيها جداً لحالة بتتحسن."
       },
-      "trap_ar": "اختيار clindamycin لأنه \"دوا MRSA\" ونسيان إن الـ culture قال مقاوم.",
+      "trap_ar": "فخ الامتحان: اختيار clindamycin من الحفظ ونسيان إن المزرعة كاتبة إنه مقاوم!",
       "source": "AMMI Canada / Bugs & Drugs SSTI · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Once hospitalized purulent MRSA cellulitis improves and becomes afebrile on IV vancomycin, step down to a SUSCEPTIBLE oral MRSA-active agent—here TMP-SMX or doxycycline (completing roughly 5 to 10 days total). Clindamycin is explicitly RESISTANT on this culture, and cephalexin misses MRSA.",
+      "rule_en": "(1) Always verify culture susceptibility BEFORE oral step-down! (2) Oral MRSA SSTI options (if susceptible): TMP-SMX, doxycycline, clindamycin (only if susceptible and D-test negative).",
+      "rule_ar": "(1) راجع نتيجة المزرعة دايماً قبل التحويل الفموي! (2) خيارات MRSA الفموية: TMP-SMX أو doxycycline أو clindamycin (فقط لو حساس!).",
+      "trap_en": "Exam trap: picking clindamycin (B) from memory as an 'MRSA drug' while overlooking that THIS culture says RESISTANT to clindamycin."
     },
     {
       "id": "RQ-ID-009",
@@ -12660,5 +12708,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 384
+  "goldEnrichedCount": 396
 }
