@@ -12973,17 +12973,22 @@
         "E": "Placebo used"
       },
       "ans": "A",
-      "why_ar": "المرض مزمن والدراسة <12 أسبوع → مانقدرش نعمّم على الاستخدام الطويل.",
+      "why_ar": "(1) الألم المزمن غير السرطاني محتاج علاج طويل المدى، عشان كده دراسة مدتها 8 أسابيع بس (أقل من 12 أسبوع) قصيرة جداً ومينفعش نعمّم منها على الفعالية أو الأمان على المدى الطويل. (2) أما العدد الكبير والتعمية المزدوجة ومقياس الألم المعتمد والـ placebo فدي كلها مميزات قوية مش عيوب.",
       "wrong": {
-        "B": "عدد كبير ميزة بتزوّد قوة الدراسة، مش عيب.",
-        "C": "التعمية المزدوجة ميزة بتقلل التحيز.",
-        "D": "قياس الألم بمقياس معتمد طبيعي، مش عيب.",
-        "E": "وجود placebo ميزة في التصميم."
+        "B": "A large sample size increases statistical power and precision—a strength, not a weakness.\nالعدد الكبير ميزة بتزود قوة الدراسة مش عيب.",
+        "C": "Double-blinding reduces performance and detection bias—a major strength.\nالتعمية المزدوجة ميزة بتقلل التحيز.",
+        "D": "Using a validated pain scale provides standardized outcome measurement.\nقياس الألم بمقياس معتمد أمر طبيعي مش عيب.",
+        "E": "Placebo control strengthens internal validity for pain trials.\nوجود البلاسيبو ميزة مش عيب."
       },
-      "trap_ar": "تنتقد حاجة هي أصلًا ميزة.",
+      "trap_ar": "ابعد عن انتقاد حاجات هي أصلاً مميزات في تصميم الدراسة!",
       "source": "Critical appraisal",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Chronic non-cancer pain requires long-term therapy, so an 8-week trial (less than 12 weeks) is too short to evaluate sustained efficacy, tolerance, physical dependence, or opioid-use-disorder risks. (2) Large sample size, double-blinding, validated pain scales, and placebo control are methodological strengths rather than limitations.",
+      "rule_en": "Match trial duration to disease chronicity: short trials (<12 weeks) in chronic pain cannot prove long-term opioid efficacy or safety.",
+      "rule_ar": "طابق مدة الدراسة مع طبيعة المرض: دراسة قصيرة (أقل من 12 أسبوع) في ألم مزمن لا تثبت أمان أو فعالية الاستخدام الطويل.",
+      "trap_en": "Do not criticize trial strengths (large n, double-blind, placebo-controlled) when looking for the main limitation.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-008",
@@ -12997,17 +13002,22 @@
         "E": "A surrogate endpoint does not guarantee benefit on clinical outcomes"
       },
       "ans": "E",
-      "why_ar": "لازم clinical outcomes.",
+      "why_ar": "(1) النتيجة البديلة (surrogate endpoint) زي خفض الكوليسترول LDL أو رقم السكر التراكمي HbA1c هي مجرد مؤشر معملي بديل عن النتيجة السريرية الصلبة (زي منع الجلطة أو السكتة أو الوفاة). (2) تحسن الرقم المعملي مش ضمان أبداً لتحسن النتائج السريرية الحقيقية (أدوية كتير خفّضت LDL من غير ما تقلل الوفيات).",
       "wrong": {
-        "A": "العكس؛ النتائج الصلبة (وفاة/جلطة) هي الأهم.",
-        "B": "مش بديل مضمون؛ ممكن الرقم يتحسن والنتيجة لا.",
-        "C": "مش دايمًا؛ أدوية نزّلت LDL من غير ما تقلل الوفيات (مثلًا بعض CETP inhibitors).",
-        "D": "بتُستخدم كتير، بس مش ضمان لفايدة سريرية."
+        "A": "Hard clinical outcomes (survival, MI, stroke) outrank surrogate markers.\nالعكس؛ النتائج الصلبة أهم من البديلة.",
+        "B": "Surrogates cannot reliably replace mortality or morbidity trial data.\nمش بديل مضمون لبيانات الوفاة.",
+        "C": "Lowering LDL does not universally reduce mortality across every drug class (for example, certain CETP inhibitors).\nمش دايماً خفض LDL بيقلل الوفيات.",
+        "D": "Surrogate endpoints are frequently used in early-phase trials and regulatory screening.\nبتستخدم فعلاً كتير بس مش ضمان نهائي."
       },
-      "trap_ar": "مبالغة.",
+      "trap_ar": "خد بالك من كلمات المبالغة زي \"always\" أو \"never\"؛ الـ surrogate مفيد بس مش ضمان نهائي.",
       "source": "Critical appraisal",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A surrogate endpoint (such as LDL cholesterol, HbA1c, or blood pressure) is a laboratory biomarker that substitutes for a clinically meaningful hard endpoint (such as MI, stroke, or death). (2) Improving a surrogate does NOT guarantee benefit on hard clinical outcomes (for example, some drugs lowered LDL without lowering mortality).",
+      "rule_en": "Surrogate endpoints (LDL, HbA1c, BMD) do not guarantee hard clinical outcome benefits (MI, stroke, fractures, mortality).",
+      "rule_ar": "النتائج البديلة (surrogate endpoints) لا تضمن أبداً فائدة على النتائج السريرية الصلبة (الجلطة أو الوفاة).",
+      "trap_en": "Watch absolute words like \"always\" or \"never\"—surrogates are useful early markers yet cannot replace hard outcomes.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-016",
@@ -13021,17 +13031,22 @@
         "E": "a/(a+b)"
       },
       "ans": "B",
-      "why_ar": "specificity = TN/(TN+FP).",
+      "why_ar": "(1) في جدول 2 في 2 (a = TP وb = FP وc = FN وd = TN)، النوعية (Specificity) بتقيس قدرة الاختبار على استبعاد السليم صح: TN / (TN زائد FP) يعني d مقسومة على (b زائد d). (2) احفظ الأربع معادلات مع بعض: الحساسية Sensitivity = a على (a زائد c)؛ النوعية Specificity = d على (b زائد d)؛ PPV = a على (a زائد b)؛ NPV = d على (c زائد d).",
       "wrong": {
-        "A": "ده NPV.",
-        "C": "ده الحساسية (sensitivity).",
-        "D": "ده الدقة الكلية (accuracy).",
-        "E": "ده PPV."
+        "A": "d/(c+d) is the Negative Predictive Value (NPV), not specificity.\nده الـ NPV مش النوعية.",
+        "C": "a/(a+c) is Sensitivity (true positive rate).\nده الحساسية (Sensitivity).",
+        "D": "(a+d)/total is overall Accuracy.\nده الدقة الكلية (Accuracy).",
+        "E": "a/(a+b) is Positive Predictive Value (PPV).\nده الـ PPV."
       },
-      "trap_ar": "يخلط مع NPV.",
+      "trap_ar": "أوعى تخلط بين Specificity اللي هي عمود السليمين (d/(b+d)) وبين NPV اللي هي صف السلبيين (d/(c+d))!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In a 2-by-2 diagnostic table (a = TP, b = FP, c = FN, d = TN), SPECIFICITY measures how well a test correctly identifies people WITHOUT the disease: TN / (TN + FP) = d / (b + d). (2) Contrast all four core formulas: Sensitivity = a / (a + c); Specificity = d / (b + d); PPV = a / (a + b); NPV = d / (c + d).",
+      "rule_en": "2-by-2 diagnostic formulas: Sensitivity = a/(a+c); Specificity = d/(b+d); PPV = a/(a+b); NPV = d/(c+d).",
+      "rule_ar": "معادلات جدول 2 في 2: الحساسية = a/(a+c)؛ النوعية = d/(b+d)؛ PPV = a/(a+b)؛ NPV = d/(c+d).",
+      "trap_en": "Columns measure disease status (Sensitivity, Specificity — independent of prevalence); rows measure test results (PPV, NPV — depend on prevalence!).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-022",
@@ -13045,17 +13060,22 @@
         "E": "NNT = RRR ÷ ARR"
       },
       "ans": "C",
-      "why_ar": "حول % لعشري.",
+      "why_ar": "(1) معادلة NNT هي: 1 مقسومة على ARR بالصيغة العشرية (أو ببساطة 100 مقسومة على ARR كنسبة مئوية). (2) لو ARR = 4 بالمئة (0.04): NNT = 1 على 0.04 = 100 على 4 = 25 مريض (ودايماً نقرب لأعلى رقم صحيح لو فيه كسر).",
       "wrong": {
-        "A": "نسي يحوّل النسبة لكسر (0.04)؛ NNT = 1/0.04 = 25.",
-        "B": "ده الـARR نفسه مش NNT.",
-        "D": "المعادلة مقلوبة.",
-        "E": "معادلة غير صحيحة؛ NNT = 1/ARR."
+        "A": "1 divided by 4 forgets to convert 4% to decimal 0.04.\nنسي يحوّل النسبة المئوية لكسر عشري (0.04).",
+        "B": "4 is the ARR percentage itself, not NNT.\n4 ده الـ ARR نفسه.",
+        "D": "Multiplying ARR by 100 reverses the equation.\nالمعادلة مقلوبة.",
+        "E": "RRR divided by ARR does not calculate NNT.\nمعادلة غير صحيحة."
       },
-      "trap_ar": "1/4.",
+      "trap_ar": "الخيار A (0.25) نسي يحوّل 4 بالمئة إلى 0.04!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) NNT equals 1 divided by ARR expressed as a DECIMAL (or equivalently 100 divided by ARR expressed as a percentage). (2) For ARR = 4% (0.04): NNT = 1 / 0.04 = 100 / 4 = 25 (always round UP to the next whole patient when fractional).",
+      "rule_en": "NNT = 1 / ARR (decimal) = 100 / ARR (percentage); always round UP to the next whole number.",
+      "rule_ar": "معادلة NNT = 1 على ARR (عشري) أو 100 على ARR (نسبة مئوية)، وقرّب دايماً لأعلى رقم صحيح.",
+      "trap_en": "Option A (1 / 4 = 0.25) forgets to convert 4% into 0.04!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-023",
@@ -13069,17 +13089,22 @@
         "E": "RRR = EER − CER"
       },
       "ans": "B",
-      "why_ar": "ARR = الفرق؛ RRR = الفرق ÷ control.",
+      "why_ar": "(1) تقليل الخطر النسبي (RRR) هو نسبة التخفيض مقارنة بخطر مجموعة الكنترول: RRR = (CER ناقص EER) مقسومة على CER (أو ARR على CER، أو 1 ناقص RR). (2) فرّق بينهم: ARR = CER ناقص EER؛ وRR = EER على CER؛ وARI للضرر = EER ناقص CER.",
       "wrong": {
-        "A": "ده NNT.",
-        "C": "ده ARR (الفرق المطلق).",
-        "D": "ده RR.",
-        "E": "ده زيادة الخطر المطلقة (ARI) للضرر."
+        "A": "1 divided by ARR equals NNT, not RRR.\nده معادلة NNT.",
+        "C": "CER minus EER equals ARR (absolute difference), not RRR.\nده الـ ARR (الفرق المطلق).",
+        "D": "EER divided by CER equals Relative Risk (RR).\nده الـ RR.",
+        "E": "EER minus CER equals Absolute Risk Increase (ARI) for harm.\nده زيادة الخطر المطلقة للضرر (ARI)."
       },
-      "trap_ar": "ARR.",
+      "trap_ar": "دايماً اقسم الفرق على نسبة الكنترول (CER) مش نسبة العلاج!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Relative Risk Reduction (RRR) measures the proportional reduction in event rate relative to the control event rate: RRR = (CER minus EER) / CER = ARR / CER (also equals 1 minus RR). (2) Contrast carefully: ARR = CER minus EER; RR = EER / CER; ARI = EER minus CER.",
+      "rule_en": "RRR = (CER minus EER) / CER = ARR / CER = 1 minus RR.",
+      "rule_ar": "معادلة RRR = (CER ناقص EER) مقسومة على CER = ARR على CER.",
+      "trap_en": "Always divide ARR by the CONTROL event rate (CER)—never by the experimental event rate (EER).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-024",
@@ -13093,17 +13118,22 @@
         "E": "NNH = CER − EER"
       },
       "ans": "D",
-      "why_ar": "harm = treatment أعلى.",
+      "why_ar": "(1) العدد اللازم لإحداث ضرر (NNH) = 1 مقسومة على الزيادة المطلقة في الخطر (ARI = EER ناقص CER بالصيغة العشرية). (2) نفس فكرة الفائدة بالظبط: للفائدة NNT = 1 على ARR؛ وللضرر NNH = 1 على ARI.",
       "wrong": {
-        "A": "الـRR نسبة؛ لازم الفرق المطلق ARI.",
-        "B": "معادلة غير صحيحة.",
-        "C": "الـRR نسبة؛ لازم الفرق المطلق ARI.",
-        "E": "ده ARR؛ NNH = 1 ÷ ARI."
+        "A": "RRR is relative, not an absolute harm difference.\nالـ RRR نسبي؛ لازم الفرق المطلق ARI.",
+        "B": "100 times RR is meaningless mathematically.\nمعادلة غير صحيحة.",
+        "C": "RR is a ratio rather than the absolute risk increase ARI.\nالـ RR نسبة؛ لازم ARI.",
+        "E": "CER minus EER equals ARR (benefit), and NNH requires taking the reciprocal 1 / ARI.\nده ARR مش NNH."
       },
-      "trap_ar": "none.",
+      "trap_ar": "ممنوع تحسب NNH أو NNT باستخدام RR أو RRR؛ لازم دايماً الفرق المطلق (ARR أو ARI)!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Number Needed to Harm (NNH) calculates how many patients must receive a treatment before one additional patient suffers an adverse event: NNH = 1 / ARI, where ARI = EER minus CER (decimal). (2) Notice the exact parallel with benefit: NNT = 1 / ARR (where CER exceeds EER), NNH = 1 / ARI (where EER exceeds CER).",
+      "rule_en": "NNH = 1 / ARI (where ARI = EER minus CER as a decimal; round UP or per convention).",
+      "rule_ar": "معادلة NNH = 1 مقسومة على ARI (حيث ARI = EER ناقص CER).",
+      "trap_en": "Never plug relative risk (RR) or RRR directly into 1 / x—NNT and NNH strictly require ABSOLUTE risk differences!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-025",
@@ -13117,17 +13147,22 @@
         "E": "p-value increases"
       },
       "ans": "B",
-      "why_ar": "n أكبر → SE أقل.",
+      "why_ar": "(1) زيادة حجم العينة (n) بتقلل الخطأ المعياري (standard error)، وده بيخلي فترة الثقة 95 بالمئة (CI) أضيق وأكثر دقة! (2) لكن ضيق الـ CI مش لازم يخلي النتيجة لها دلالة إحصائية لو مفيش فرق حقيقي أصلاً.",
       "wrong": {
-        "A": "العرض بيضيق بس النتيجة مش لازم تبقى significant.",
-        "C": "العينة الأكبر = خطأ معياري أقل = CI أضيق.",
-        "D": "العكس: العينة الأكبر بتضيّق الفترة (دقة أعلى).",
-        "E": "العكس: العينة الأكبر بتقلل p لنفس الفرق."
+        "A": "Greater precision narrows the CI without guaranteeing significance when no true difference exists.\nالدقة بتضيق الفترة بس مش لازم تبقى significant.",
+        "C": "Standard error drops as sample size rises, narrowing the CI.\nالعينة الأكبر بتضيق الـ CI مش بتسيبه ثابت.",
+        "D": "Larger sample size narrows—never widens—the confidence interval.\nالعكس تماماً؛ العينة الأكبر بتضيق الفترة.",
+        "E": "For the same observed effect size, a larger sample decreases rather than increases p-value.\nالعكس؛ بتقلل قيمة p لنفس الفرق."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فترة ثقة أضيق معناها دقة أعلى، مش بالضرورة دلالة إحصائية دايماً.",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Increasing sample size (n) lowers standard error (SE decreases proportionally to 1 / sqrt(n)), which directly makes the 95% confidence interval (CI) NARROWER and more precise! (2) A narrower CI does not automatically force statistical significance if the true effect is truly zero.",
+      "rule_en": "Larger sample size leads to smaller standard error, narrower (more precise) 95% CI, and higher statistical power.",
+      "rule_ar": "حجم عينة أكبر يؤدي إلى خطأ معياري أقل وفترة ثقة (95% CI) أضيق وأدق وقوة إحصائية أعلى.",
+      "trap_en": "Do not confuse \"narrower CI\" with \"always statistically significant.\"",
+      "gold": true
     },
     {
       "id": "RQ-CALC-026",
@@ -13141,17 +13176,22 @@
         "E": "Type I error in the small study"
       },
       "ans": "B",
-      "why_ar": "عينة صغيرة → power قليل.",
+      "why_ar": "(1) لما دراسة صغيرة تقول مفيش فرق وبعدها دراسة كبيرة تثبت إن فيه فرق حقيقي، أشهر تفسير هو إن الدراسة الصغيرة وقعت في خطأ النوع التاني (Type II error / false negative) بسبب صغر حجم العينة وضعف القوة الإحصائية (low power). (2) أما خطأ النوع الأول (Type I / alpha) فهو العكس: ادعاء فرق مش موجود أصلاً.",
       "wrong": {
-        "A": "العشوائية بتقلل الـconfounding؛ المشكلة عدد العينة.",
-        "C": "غير مرجح؛ التفسير الأوضح إن الصغيرة كانت ضعيفة القوة (Type II).",
-        "D": "بيأثر على المنشور، مش بيفسر نتيجة دراسة صغيرة سلبية.",
-        "E": "type I = false positive."
+        "A": "Confounding does not typically explain a small underpowered negative RCT.\nالمشكلة الأساسية هي قلة حجم العينة.",
+        "C": "Selection bias in a large positive trial is less likely than low power in a small trial.\nالتفسير الأرجح هو ضعف قوة الدراسة الصغيرة.",
+        "D": "Publication bias suppresses negative studies rather than causing one to be negative.\nتحيز النشر مش سبب إن الدراسة الصغيرة طلعت سلبية.",
+        "E": "Type I error is a false positive, opposite to the negative small trial.\nالـ Type I إيجابية كاذبة مش سلبية."
       },
-      "trap_ar": "type I.",
+      "trap_ar": "احفظها: Type I = إيجابية كاذبة؛ Type II = سلبية كاذبة (فوّت فرق حقيقي بسبب عينة صغيرة)!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a small trial finds NO significant difference (false negative) while a subsequent large trial detects a real significant benefit, the small trial most likely suffered a TYPE II error (beta error) from insufficient sample size (low statistical power). (2) Type I error (alpha) is the opposite: falsely claiming a difference that does not exist.",
+      "rule_en": "Small negative trial followed by large positive trial equals Type II error (false negative / underpowered).",
+      "rule_ar": "دراسة صغيرة سلبية تلتها دراسة كبيرة إيجابية = Type II error (سلبية كاذبة بسبب ضعف القوة الإحصائية).",
+      "trap_en": "Remember: Type I = false POSITIVE; Type II = false NEGATIVE (missed real effect due to small n).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-027",
@@ -13192,17 +13232,22 @@
         "E": "Case-control"
       },
       "ans": "C",
-      "why_ar": "prevalence = snapshot.",
+      "why_ar": "(1) الدراسة المقطعية (cross-sectional) بتاخد لقطة واحدة في لحظة زمنية معينة، عشان كده هي التصميم المثالي لقياس مدى الانتشار (prevalence: كل الحالات الموجودة حالياً). (2) بينما دراسة الـ cohort بتتابع الناس للأمام عشان تقيس الحدوث الجديد (incidence).",
       "wrong": {
-        "A": "وصفي بدون قياس انتشار.",
-        "B": "الـcohort بيقيس الحدوث الجديد (incidence) مش الانتشار.",
-        "D": "للتدخلات العلاجية.",
-        "E": "للنتايج النادرة وعوامل الخطر، مش الانتشار."
+        "A": "Case series describes selected patients without a denominator for prevalence.\nوصفي من غير قياس انتشار.",
+        "B": "Cohort studies track new cases (incidence) longitudinally over time.\nالـ cohort بيقيس الحدوث الجديد (incidence) مش الانتشار.",
+        "D": "RCTs evaluate therapeutic interventions rather than disease prevalence.\nالتجربة العشوائية للتدخلات العلاجية.",
+        "E": "Case-control studies investigate rare outcomes and past exposures (odds ratio).\nالـ case-control للأمراض النادرة وعوامل الخطر."
       },
-      "trap_ar": "cohort.",
+      "trap_ar": "أول ما تشوف كلمة prevalence اختار فوراً cross-sectional مش cohort!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A cross-sectional study measures exposure and disease status simultaneously at a single point in time (\"snapshot\"), making it the ideal design for estimating PREVALENCE (existing cases). (2) Cohort studies follow subjects forward to measure INCIDENCE (new cases).",
+      "rule_en": "Match study to measure: Cross-sectional = Prevalence (snapshot); Cohort = Incidence and Relative Risk; Case-control = Odds Ratio.",
+      "rule_ar": "ربط التصميم بالمقياس: Cross-sectional للانتشار (prevalence)؛ Cohort للحدوث الجديد (incidence) وRR؛ Case-control لـ OR.",
+      "trap_en": "Whenever you see \"prevalence\", immediately choose cross-sectional—not cohort!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-029",
@@ -13216,17 +13261,22 @@
         "E": "RCT"
       },
       "ans": "C",
-      "why_ar": "exposure → متابعة.",
+      "why_ar": "(1) تقسيم الناس حسب التعرض (استخدام عشبة black cohosh مقابل عدم الاستخدام) ومتابعتهم من 1985 لـ 2002 لرصد النتائج ده تعريف دراسة الـ cohort (دراسة ملاحظة بدون توزيع عشوائي من الباحث). (2) بينما الـ case-control بتبدأ من المرض وترجع لورا تبحث عن التعرض.",
       "wrong": {
-        "A": "بيبدأ من outcome.",
-        "B": "تجميع دراسات؛ هنا متابعة مجموعتين حسب التعرض = cohort.",
-        "D": "المقطعية لحظة واحدة؛ هنا متابعة سنين = cohort.",
-        "E": "مفيش randomization."
+        "A": "Case-control starts from diseased versus non-diseased outcomes and looks backward.\nالـ case-control بتبدأ من النتيجة (المرض).",
+        "B": "Meta-analysis statistically pools multiple completed studies.\nده تجميع دراسات مش متابعة مجموعتين.",
+        "D": "Cross-sectional captures one point in time rather than 17-year follow-up.\nالمقطعية لقطة واحدة مش متابعة سنين.",
+        "E": "RCTs require investigator randomization, absent here.\nمفيش توزيع عشوائي هنا."
       },
-      "trap_ar": "case-control.",
+      "trap_ar": "حتى لو التواريخ في الماضي (1985 إلى 2002)، طالما بدأت من التعرض ومشيت لقدام تبقى cohort مش case-control!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Identifying two groups by EXPOSURE status (black cohosh users versus non-users) and following them over time (1985 to 2002) for outcomes is a classic COHORT study (observational, no researcher randomization). (2) By contrast, case-control starts from the OUTCOME and looks backward for exposure.",
+      "rule_en": "Exposure tracked forward to outcome (no randomization) equals Cohort study.",
+      "rule_ar": "تعرض يتبعه متابعة للأمام لرصد النتيجة (بدون توزيع عشوائي) = Cohort study.",
+      "trap_en": "Even using past dates (1985 to 2002), starting from exposure and moving forward in time is a (retrospective) cohort—NOT case-control!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-030",
@@ -13240,17 +13290,22 @@
         "E": "Meta-analysis never"
       },
       "ans": "D",
-      "why_ar": "case-control مش بتعرف incidence.",
+      "why_ar": "(1) في دراسات case-control الباحث بيختار عدد معين من الحالات والكنترول، فمش بنعرف معدل الحدوث الحقيقي (incidence)، عشان كده نسبة الأرجحية (odds ratio - OR) هي المقياس الطبيعي ليها. (2) أما الـ RCT ودراسات الـ cohort فبتحسب الحدوث مباشرة وتفضّل Relative Risk (RR).",
       "wrong": {
-        "A": "الـRCT بيحسب RR.",
-        "B": "ممكن prevalence OR بس مش الأساس.",
-        "C": "الـcohort بيحسب RR؛ OR طبيعي في case-control.",
-        "E": "بيستخدم OR أحياناً."
+        "A": "RCTs measure true incidence and report Relative Risk (RR).\nالـ RCT بتحسب RR.",
+        "B": "Odds ratios are not restricted solely to cross-sectional designs.\nمش الأساس الوحيد للمقطعية.",
+        "C": "Cohort studies measure incidence directly and prefer RR.\nالـ cohort بتحسب RR.",
+        "E": "Meta-analyses frequently pool odds ratios when combining case-control studies.\nالـ meta-analysis ممكن تستخدم OR عادي."
       },
-      "trap_ar": "RCT.",
+      "trap_ar": "الـ OR بيقرب جداً من الـ RR بس لما يكون المرض نادر (أقل من 10 بالمئة).",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In case-control studies, researchers select a fixed number of cases and controls, so true incidence (and therefore relative risk, RR) cannot be calculated—making the ODDS RATIO (OR) the natural effect measure. (2) RCTs and cohort studies track true incidence directly and therefore prefer Relative Risk (RR).",
+      "rule_en": "Case-control = Odds Ratio (OR); Cohort and RCT = Relative Risk (RR) preferred.",
+      "rule_ar": "دراسة case-control = نسبة الأرجحية (OR)؛ بينما cohort وRCT = الخطر النسبي (RR).",
+      "trap_en": "OR closely approximates RR ONLY when the outcome is rare (less than 10%).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-031",
@@ -13264,17 +13319,22 @@
         "E": "Publication bias (small negative studies missing) ± heterogeneity"
       },
       "ans": "E",
-      "why_ar": "funnel plot = publication bias.",
+      "why_ar": "(1) في الـ meta-analysis، رسمة القمع (funnel plot) بترسم حجم الأثر مقابل دقة وحجم الدراسة، والمتوقع شكل قمع متماثل لو كل الدراسات اتنشرت. (2) عدم التماثل (asymmetric funnel plot) — غالباً بنقص الدراسات الصغيرة السلبية — بيدل على تحيز النشر (publication bias) أو أحياناً عدم تجانس (heterogeneity).",
       "wrong": {
-        "A": "عدم التماثل علامة bias مش جودة.",
-        "B": "مش هو المعنى المباشر للـfunnel plot.",
-        "C": "مش اللي بيقيسه الـfunnel plot.",
-        "D": "خاص بالـcase-control، مش meta-analysis."
+        "A": "Asymmetry flags potential bias rather than high study quality.\nعدم التماثل علامة تحيز مش جودة.",
+        "B": "Low power refers to insufficient sample size, not funnel-plot asymmetry.\nمش المعنى المباشر لـ funnel plot.",
+        "C": "Type I error represents false positive significance, not missing small studies.\nمش اللي بتقيسه رسمة القمع.",
+        "D": "Recall bias affects retrospective case-control interviews.\nده خاص بـ case-control مش meta-analysis."
       },
-      "trap_ar": "heterogeneity only.",
+      "trap_ar": "احفظ الفرق: Forest plot بتعرض النتيجة المجمعة؛ وFunnel plot بتكشف publication bias!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In a meta-analysis, a funnel plot graphs effect size against study precision (sample size). A symmetric inverted funnel is expected when all studies are published. (2) An ASYMMETRIC funnel plot (often missing small negative studies in the bottom corner) suggests PUBLICATION BIAS (and possibly heterogeneity or small-study effects).",
+      "rule_en": "Asymmetric funnel plot signals PUBLICATION BIAS (small negative studies unpublished); heterogeneity is quantified by I-squared/Cochran Q.",
+      "rule_ar": "عدم تماثل الـ funnel plot = تحيز النشر (publication bias)؛ عدم التجانس يتقاس بـ I-squared.",
+      "trap_en": "Remember the pair: Forest plot shows pooled estimate and CI; Funnel plot detects publication bias!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-034",
@@ -13315,17 +13375,22 @@
         "E": "Higher prevalence"
       },
       "ans": "A",
-      "why_ar": "FP قليل = specificity عالية.",
+      "why_ar": "(1) النوعية Specificity = TN / (TN زائد FP). لما الإيجابيات الكاذبة (FP) تقل، يبقى قدرة الاختبار على استبعاد السليمين بتعلى، يعني Specificity أعلى! (2) (وكمان الـ PPV بتزيد، بينما الحساسية Sensitivity مرتبطة بالسلبيات الكاذبة FN.)",
       "wrong": {
-        "B": "العكس: إيجابيات كاذبة أقل = PPV أعلى.",
-        "C": "الحساسية مرتبطة بالسلبيات الكاذبة مش الإيجابيات.",
-        "D": "الـNPV بيعتمد على السلبيات الكاذبة والانتشار؛ إيجابيات كاذبة أقل = specificity أعلى.",
-        "E": "الانتشار خاصية المجتمع مش الاختبار."
+        "B": "Fewer false positives INCREASES rather than lowers PPV.\nالعكس؛ الـ PPV بتزيد.",
+        "C": "Sensitivity is determined by false negatives (FN), not false positives.\nالحساسية مرتبطة بالسلبيات الكاذبة مش الإيجابيات.",
+        "D": "NPV relates to false negatives and prevalence rather than directly reflecting fewer false positives.\nالـ NPV مرتبطة بالسلبيات الكاذبة والانتشار.",
+        "E": "Prevalence is a population characteristic, not a property of the test.\nالانتشار خاصية المجتمع مش الاختبار."
       },
-      "trap_ar": "sensitivity.",
+      "trap_ar": "اربط FP بالـ Specificity (الاتنين في السليمين) وFN بالـ Sensitivity (الاتنين في المرضى)!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Specificity = TN / (TN + FP). Fewer false positives (FP) means a larger fraction of disease-free people test correctly negative—so HIGHER SPECIFICITY! (2) (Lower false positives also tends to increase PPV, while sensitivity relates to false negatives.)",
+      "rule_en": "Fewer False Positives equals HIGHER Specificity (and higher PPV); fewer False Negatives equals HIGHER Sensitivity.",
+      "rule_ar": "إيجابيات كاذبة أقل (FP) = Specificity أعلى (وPPV أعلى)؛ سلبيات كاذبة أقل (FN) = Sensitivity أعلى.",
+      "trap_en": "Link FP to Specificity (both involve truly healthy people) and FN to Sensitivity (both involve truly diseased people).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-047",
@@ -13339,17 +13404,22 @@
         "E": "≈4"
       },
       "ans": "E",
-      "why_ar": "(28/5237)/(7/4993) ≈ 3.8.",
+      "why_ar": "(1) كوّن جدول 2 في 2: مجموعة الدواء = 28 حدث و5,237 بدون حدث؛ البلاسيبو = 7 أحداث و4,993 بدون حدث. (2) نسبة الأرجحية OR = (28 على 5,237) مقسومة على (7 على 4,993) = 3.81 يعني تقريباً 4!",
       "wrong": {
-        "A": "ده فرق عدد الأحداث مش OR.",
-        "B": "مقلوب (placebo على الدوا).",
-        "C": "الفرق واضح (28 مقابل 7) فالـOR مش 1.",
-        "D": "حساب غلط؛ (28/5237)/(7/4993) ≈ 3.8."
+        "A": "21 is simply the difference in event counts (28 minus 7), not OR.\n21 ده فرق عدد الأحداث مش OR.",
+        "B": "0.25 inverts the ratio (placebo over drug).\n0.25 مقلوب النسبة الصح.",
+        "C": "OR of 1 indicates no difference, whereas 28 versus 7 events is nearly 4-fold higher.\nالفرق واضح فمستحيل يكون 1.",
+        "D": "40 is a 10-fold arithmetic error.\n40 خطأ حسابي بعامل عشرة."
       },
-      "trap_ar": "يقلب.",
+      "trap_ar": "الخيار B (0.25) قلب البسط والمقام (البلاسيبو على الدواء)!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Build the 2-by-2 counts: Drug events = 28, non-events = 5,265 minus 28 = 5,237. Placebo events = 7, non-events = 5,000 minus 7 = 4,993. (2) Odds ratio = (28 / 5,237) divided by (7 / 4,993) = 0.005347 / 0.001402 = 3.81, approximately 4!",
+      "rule_en": "OR = (a / b) / (c / d) = (a times d) / (b times c). Sanity check for rare events: OR approximates RR (28/5265 vs 7/5000 ≈ 3.8).",
+      "rule_ar": "معادلة OR = (a في d) مقسومة على (b في c). وللأحداث النادرة الـ OR قريب جداً من RR (حوالي 3.8 يعني 4).",
+      "trap_en": "Option B (0.25) flips the ratio upside down (placebo divided by drug)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-064",
@@ -13363,17 +13433,22 @@
         "E": "95% of patients improved"
       },
       "ans": "C",
-      "why_ar": "p-value = احتمال إن الفرق ده يطلع بالصدفة لو مفيش فرق حقيقي؛ مش بيقول الفرق مهم إكلينيكياً.",
+      "why_ar": "(1) معنى p أقل من 0.05: لو مفيش فرق حقيقي أصلاً (فرض صفري)، فاحتمال ظهور الفرق ده بمحض الصدفة أقل من 5 بالمئة، عشان كده النتيجة ليها دلالة إحصائية (statistically significant). (2) مهم جداً: الدلالة الإحصائية مش معناها أهمية إكلينيكية، ومش معناها 95 بالمئة من المرضى اتحسنوا!",
       "wrong": {
-        "A": "تفسير غلط شائع.",
-        "B": "ده فشل في اكتشاف فرق موجود.",
-        "D": "significance ≠ clinical.",
-        "E": "الـp مالوش علاقة بنسبة المتحسنين."
+        "A": "p-value never measures the percentage of patients responding to therapy.\nتفسير غلط شائع تماماً.",
+        "B": "Type II error is failing to detect a true difference.\nده خطأ عدم اكتشاف فرق حقيقي.",
+        "D": "Statistical significance never guarantees clinical meaningfulness.\nالدلالة الإحصائية مش معناها أهمية إكلينيكية.",
+        "E": "p-value bears no relation to the fraction of improved patients.\nملوش علاقة بنسبة المتحسنين."
       },
-      "trap_ar": "clinical.",
+      "trap_ar": "إياك تختار \"مهم إكلينيكياً\" أو \"95 بالمئة اتحسنوا\" — دي أشهر تفسيرات خاطئة في الامتحان!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A p-value less than 0.05 means that IF the null hypothesis were true (no real difference), there is less than a 5% probability of observing a difference this large or larger purely by chance—defined as statistically significant. (2) Crucially, statistical significance does NOT prove clinical importance or tell you what percentage of patients improved.",
+      "rule_en": "p < 0.05 equals statistically significant (<5% chance under null hypothesis)—NOT clinical importance or % responders.",
+      "rule_ar": "قيمة p أقل من 0.05 معناها دلالة إحصائية (أقل من 5% احتمال صدفة) — ومش أهمية إكلينيكية ولا نسبة تحسن المرضى.",
+      "trap_en": "Never fall for \"clinically important\" or \"95% of patients improved\"—both are classic PEBC myths!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-065",
@@ -13387,17 +13462,22 @@
         "E": "ITT excludes dropouts"
       },
       "ans": "C",
-      "why_ar": "ITT بيحافظ على الـ randomization ويدي تقدير واقعي؛ per-protocol بيبالغ في الفايدة.",
+      "why_ar": "(1) تحليل Intention-to-treat (ITT) بيحلل كل مريض في المجموعة اللي اتوزع عليها عشوائياً من الأول حتى لو انسحب أو مالتزمش؛ وده بيحافظ على العشوائية ويدي تقدير واقعي ومحافظ للفعالية. (2) أما تحليل Per-protocol (PP) فبيحلل بس اللي كمّلوا الدراسة بالظبط حسب البروتوكول (ممكن يبالغ في الفائدة، لكنه مهم بجانب ITT في دراسات non-inferiority).",
       "wrong": {
-        "A": "ITT للتجارب العشوائية.",
-        "B": "لأ (non-inferiority بيبص للاتنين).",
-        "D": "ITT بيحلل الكل حسب التوزيع؛ PP بس اللي كمّلوا.",
-        "E": "العكس: ITT بيحلل كل اللي اتوزعوا حتى المنسحبين."
+        "A": "ITT applies to randomized controlled trials, not case-control studies.\nالـ ITT للتجارب العشوائية.",
+        "B": "ITT is preferred in superiority RCTs (non-inferiority examines both ITT and PP).\nلأ؛ ITT هو الأساسي في تجارب التفوق.",
+        "D": "ITT and per-protocol differ fundamentally in how dropouts/non-adherence are handled.\nمش متطابقين أبداً.",
+        "E": "ITT INCLUDES dropouts in their original randomized group—excluding them is per-protocol.\nالعكس؛ ITT بيحتفظ بالمنسحبين."
       },
-      "trap_ar": "عكس.",
+      "trap_ar": "الخيار E عكس التعريف: استبعاد المنسحبين ده per-protocol مش ITT!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Intention-to-treat (ITT) analyzes EVERY randomized patient in the exact group they were originally assigned—even dropouts or non-adherent subjects—preserving randomization balance and reflecting conservative real-world effectiveness. (2) Per-protocol (PP) analyzes ONLY patients who completed the study strictly as planned (risks attrition bias and exaggerating efficacy; both ITT and PP are checked in non-inferiority trials).",
+      "rule_en": "ITT = analyze as randomized (preserves randomization, conservative real-world); Per-protocol = completers only.",
+      "rule_ar": "ITT = تحليل الكل حسب التوزيع العشوائي (يحافظ على العشوائية، واقعي ومحافظ)؛ Per-protocol = اللي كمّلوا فقط.",
+      "trap_en": "Option E reverses ITT—excluding dropouts defines per-protocol, NOT ITT!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-066",
@@ -13411,17 +13491,22 @@
         "E": "Case series"
       },
       "ans": "D",
-      "why_ar": "هرم الأدلة: SR/MA للـ RCTs فوق، بعدها RCT، cohort، case-control، case series، expert opinion.",
+      "why_ar": "(1) قمة هرم الأدلة العلمية هي المراجعة المنهجية والتحليل التلوي للتجارب العشوائية (Systematic review / meta-analysis of RCTs). (2) تحتها بالترتيب: تجربة RCT واحدة، ثم cohort، ثم case-control، ثم case series، وأخيراً رأي الخبراء في القاع.",
       "wrong": {
-        "A": "أقل مستوى.",
-        "B": "RCT واحدة أقل من مراجعة منهجية لكذا RCT.",
-        "C": "رصدية، أقل من RCTs.",
-        "E": "وصفي ضعيف."
+        "A": "Expert opinion sits at the lowest tier of the evidence hierarchy.\nرأي الخبراء أقل مستوى.",
+        "B": "A single RCT ranks below a systematic review/meta-analysis of multiple RCTs.\nRCT واحدة أقل من تجميع عدة RCTs.",
+        "C": "Observational cohort studies rank below randomized trials.\nدراسة ملاحظة أقل من RCTs.",
+        "E": "Descriptive case series lack a control group and rank low.\nوصفي ضعيف من غير مجموعة مقارنة."
       },
-      "trap_ar": "none.",
+      "trap_ar": "تجربة RCT واحدة قوية لكن المراجعة المنهجية لعدة RCTs أقوى وأعلى في الهرم.",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) At the top of the Evidence-Based Medicine hierarchy sits a well-conducted systematic review and meta-analysis of randomized controlled trials (RCTs). (2) Below it in descending strength: single RCT, cohort study, case-control study, case series/reports, and expert opinion at the base.",
+      "rule_en": "Evidence hierarchy (top to bottom): SR/MA of RCTs, single RCT, cohort, case-control, case series, expert opinion.",
+      "rule_ar": "هرم الأدلة من الأعلى للأسفل: مراجعة منهجية وmeta-analysis للـ RCTs، ثم RCT، ثم cohort، ثم case-control، ثم case series، ثم رأي الخبراء.",
+      "trap_en": "A single well-done RCT is strong, yet pooling multiple high-quality RCTs in a systematic review/meta-analysis ranks higher.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-067",
@@ -13462,17 +13547,22 @@
         "E": "120 mg"
       },
       "ans": "E",
-      "why_ar": "MWQ = SR ÷ acceptable error = 6 ÷ 0.05 = 120 mg.",
+      "why_ar": "(1) أقل كمية يمكن وزنها بدقة مقبولة (MWQ) = حساسية الميزان (SR) مقسومة على نسبة الخطأ المسموح بها (ككسر عشري). (2) MWQ = 6 مجم مقسومة على 0.05 = 120 مجم! (أي وزن أقل من 120 مجم يحتاج طريقة aliquot.)",
       "wrong": {
-        "A": "غلط؛ ده 6 ÷ 0.2 (خطأ 20%)؛ المسموح 5% → 6 ÷ 0.05 = 120.",
-        "B": "غلط؛ ده 6 ÷ 0.5.",
-        "C": "MWQ = 6 ÷ 0.05 = 120.",
-        "D": "غلط؛ 6/0.1 (10%)."
+        "A": "30 mg corresponds to a 20% error tolerance (6 / 0.20).\n30 دي خطأ 20 بالمئة مش 5.",
+        "B": "12 mg corresponds to a 50% error tolerance (6 / 0.50).\n12 دي خطأ 50 بالمئة.",
+        "C": "6.3 mg adds 5% to 6 instead of dividing by 0.05.\nحسبة غلط.",
+        "D": "60 mg corresponds to a 10% error tolerance (6 / 0.10).\n60 دي خطأ 10 بالمئة."
       },
-      "trap_ar": "الضرب بدل القسمة (6×0.05).",
+      "trap_ar": "متضربش في 0.05 ولا تقسم على 0.10 (60 مجم)!",
       "source": "Pharmaceutical calculations · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Minimum Weighable Quantity (MWQ) = Sensitivity Requirement (SR) divided by maximum acceptable error (as a decimal). (2) MWQ = 6 mg divided by 0.05 = 120 mg! (For anything lighter than 120 mg, use the aliquot method.)",
+      "rule_en": "MWQ formula: MWQ = SR / acceptable % error (decimal) = 6 / 0.05 = 120 mg (multiply SR by 20 for 5% error).",
+      "rule_ar": "معادلة MWQ = SR مقسومة على نسبة الخطأ (عشري)؛ يعني للخطأ 5% اضرب SR في 20 (6 في 20 = 120 مجم).",
+      "trap_en": "Never multiply 6 times 0.05 (wrong) or use 10% error (60 mg).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-076",
@@ -13486,17 +13576,22 @@
         "E": "A cohort study inside a case-control study"
       },
       "ans": "C",
-      "why_ar": "من cohort معروف، بناخد اللي جالهم المرض (cases) ونختار controls من نفس الـ cohort؛ أوفر وبيقلل recall bias.",
+      "why_ar": "(1) دراسة الـ nested case-control معناها إنك بتعمل case-control جوه دراسة cohort موجودة بالفعل (تختار الحالات الجديدة والكنترول من نفس الـ cohort). (2) مميزاتها إنها أوفر في التحاليل الغالية وبتقلل تحيز التذكر (recall bias) لأن بيانات التعرض متجمعة مسبقاً.",
       "wrong": {
-        "A": "غلط: الـ RCT فيه randomization وتدخل.",
-        "B": "غلط: meta-analysis بيجمع دراسات.",
-        "D": "غلط: cross-sectional بيقيس نقطة زمنية واحدة.",
-        "E": "غلط: ده العكس؛ في الـ nested case-control الـ case-control هو اللي جوه الـ cohort، مش الـ cohort جوه الـ case-control."
+        "A": "RCTs involve investigator randomization and intervention.\nالـ RCT فيها عشوائية وتدخل.",
+        "B": "Meta-analysis statistically pools multiple published studies.\nالـ meta-analysis بيجمع دراسات.",
+        "D": "Cross-sectional surveys capture one time snapshot.\nالمقطعية نقطة زمنية واحدة.",
+        "E": "This reverses the structure; case-control sits inside the cohort, not vice versa.\nده العكس تماماً."
       },
-      "trap_ar": "ترتيب الكلمات؛ \"nested in\" = جوه الـ cohort.",
+      "trap_ar": "انتبه لترتيب الكلمات: nested case-control = الـ case-control هي اللي جوه الـ cohort!",
       "source": "Epidemiology basics · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A nested case-control study selects newly occurring cases and matched controls from WITHIN an already established cohort study. (2) It is more cost-efficient than analyzing the entire cohort (especially for expensive lab assays) and reduces recall bias because baseline exposure data were collected prospectively.",
+      "rule_en": "Nested case-control = a case-control design embedded INSIDE an existing cohort (efficient, lowers recall bias).",
+      "rule_ar": "دراسة nested case-control = دراسة case-control معمولة جوه دراسة cohort قائمة بالفعل.",
+      "trap_en": "Check word order carefully—Option E reverses it (\"cohort inside a case-control\").",
+      "gold": true
     },
     {
       "id": "RQ-CALC-079",
@@ -13510,17 +13605,22 @@
         "E": "Placebo is significantly more effective"
       },
       "ans": "C",
-      "why_ar": "لو الـ CI لنسبة (RR أو OR أو HR) فيه الرقم 1 → مفيش فرق له دلالة إحصائية. لو فرق (difference) فالمقياس هو الصفر.",
+      "why_ar": "(1) لما فترة الثقة 95% لمقياس نسبة (RR أو OR أو HR) تحتوي على الرقم 1 (هنا من 0.7 إلى 1.5)، النتيجة ملهاش دلالة إحصائية (p أكبر من 0.05). (2) لكن عدم وجود دلالة إحصائية مش معناه إن الدواء ضار أو إن البلاسيبو أحسن!",
       "wrong": {
-        "A": "غلط: لما الـ CI فيه 1 يبقى p أكبر من 0.05.",
-        "B": "غلط: الـ CI بيعدي على 1 فمفيش دليل إن الدوا أحسن.",
-        "D": "غلط: \"مفيش فرق معنوي\" مش معناه إن الدوا ضار.",
-        "E": "غلط: برضه مفيش دليل إن الـ placebo أحسن."
+        "A": "Crossing 1.0 means p exceeds 0.05 (not statistically significant).\nلما تشمل 1 يبقى p أكبر من 0.05.",
+        "B": "The CI spans below and above 1.0, so no significant benefit is shown.\nالفترة بتعدي على 1 فمفيش دليل تفوق.",
+        "D": "Non-significance does not establish harm.\nعدم الدلالة مش معناه إن الدواء ضار.",
+        "E": "Nor does it show placebo is significantly superior.\nولا معناه إن البلاسيبو أحسن."
       },
-      "trap_ar": "الخلط بين 1 (للنسب) و0 (للفروق).",
+      "trap_ar": "متخلطش بين 1 (للنسب) وبين صفر (للفروق)!",
       "source": "EBM (PEBC biostatistics) · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a 95% confidence interval for a RATIO measure (relative risk RR, odds ratio OR, or hazard ratio HR) INCLUDES 1.0 (here 0.7 to 1.5), there is NO statistically significant difference (p is greater than 0.05). (2) Remember: \"not statistically significant\" does NOT prove the drug is harmful or identical—only that chance could explain the observed difference.",
+      "rule_en": "95% CI null value: Ratios (RR, OR, HR) cross 1.0 = not significant; Differences (ARR, mean diff) cross 0 = not significant.",
+      "rule_ar": "قيمة عدم الفرق في الـ 95% CI: للنسب (RR, OR, HR) لو شملت 1 = غير دال؛ للفروق (ARR) لو شملت صفر = غير دال.",
+      "trap_en": "Never confuse 1 (for ratios) with 0 (for differences)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-081",
@@ -13534,17 +13634,22 @@
         "E": "The relative risk reduction is 18%"
       },
       "ans": "B",
-      "why_ar": "NNT = 1/ARR. يعني لازم نعالج 18 مريض علشان واحد زيادة يستفيد مقارنة بالكنترول. اللي بيتكلم عن الضرر اسمه NNH.",
+      "why_ar": "(1) العدد اللازم للعلاج (NNT = 1 / ARR) معناه: محتاجين نعالج 18 مريض طوال مدة الدراسة عشان مريض واحد إضافي يستفيد (يتجنب الحدث) مقارنة بمجموعة الكنترول. (2) ده مش نسبة مئوية (18%) ومش خاص بالضرر (الضرر اسمه NNH).",
       "wrong": {
-        "A": "غلط: مش معناه إن الدوا بيفشل في 18.",
-        "C": "غلط: الـ NNT عدد مرضى مش نسبة مئوية؛ 18% غلط في الوحدة.",
-        "D": "غلط: ده تعريف NNH (number needed to harm)، مش NNT.",
-        "E": "غلط: الـ RRR نسبة؛ الـ NNT عدد مرضى."
+        "A": "NNT does not mean therapy fails in 18 patients.\nمش معناه فشل في 18 مريض.",
+        "C": "NNT is a count of patients, not a percentage.\nالـ NNT عدد مرضى مش نسبة مئوية.",
+        "D": "Treating patients until one experiences harm describes NNH, not NNT.\nده تعريف NNH مش NNT.",
+        "E": "RRR is a relative percentage, not NNT.\nالـ RRR نسبة مش عدد مرضى."
       },
-      "trap_ar": "الخلط بين NNT وNNH.",
+      "trap_ar": "متخلطش بين NNT (فائدة) وNNH (ضرر) ولا بين عدد المرضى والنسبة المئوية!",
       "source": "EBM (PEBC biostatistics) · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Number Needed to Treat (NNT = 1 / ARR) tells you how many patients must receive the therapy OVER THE STUDY DURATION for ONE additional patient to benefit (avoid the negative outcome) compared with the control group. (2) NNT = 18 does NOT mean 18% benefit or 18 patients suffer harm (harm is NNH).",
+      "rule_en": "NNT interpretation: treat N patients for [study duration] for 1 additional patient to benefit (versus control).",
+      "rule_ar": "تفسير NNT: عالج N مريض طول مدة الدراسة عشان مريض واحد زيادة يستفيد مقارنة بالكنترول.",
+      "trap_en": "Do not confuse NNT (benefit) with NNH (adverse effect) or mix up patient count with percentage!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-082",
@@ -13558,17 +13663,22 @@
         "E": "Randomized controlled trial (RCT)"
       },
       "ans": "E",
-      "why_ar": "العشوائية بيد الباحث (randomized) مع متابعة للأمام = RCT. في الـ cohort الباحث ما بيختارش العلاج؛ بيتابع ناس مختارة طبيعياً.",
+      "why_ar": "(1) طالما الباحث وزّع المرضى عشوائياً (randomly assigned) على amlodipine أو metoprolol وتابعهم 5 سنين، فده تعريف تجربة سريرية عشوائية (RCT). (2) في دراسة الـ cohort الباحث مش بيتدخل ومفيش توزيع عشوائي.",
       "wrong": {
-        "A": "غلط: الـ case-control بيبدأ من النتيجة ويرجع للخلف.",
-        "B": "غلط: الـ cross-sectional صورة في لحظة واحدة من غير متابعة.",
-        "C": "غلط: في الـ cohort التعرّض بيحصل طبيعي، مش بتوزيع عشوائي.",
-        "D": "غلط: الـ case series وصف حالات من غير مقارنة أو عشوائية."
+        "A": "Case-control starts from outcomes and looks backward.\nالـ case-control بتبدأ من المرض وترجع لورا.",
+        "B": "Cross-sectional measures one time snapshot without follow-up.\nالمقطعية لقطة لحظية.",
+        "C": "Cohort studies observe naturally occurring exposures without randomization.\nالـ cohort بدون توزيع عشوائي.",
+        "D": "Case series describes patients without randomization or a comparator group.\nوصفي من غير مقارنة أو عشوائية."
       },
-      "trap_ar": "كلمة \"followed for 5 years\" بتشد لـ cohort، بس \"by chance\" = randomized.",
+      "trap_ar": "جملة \"followed for 5 years\" بتشدك لـ cohort؛ بس كلمة \"randomly assigned\" بتحسمها فوراً إنها RCT!",
       "source": "Biostatistics basics · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Because patients are RANDOMLY ASSIGNED by the investigator to amlodipine or metoprolol and followed forward for 5 years, this is a classic Randomized Controlled Trial (RCT). (2) In a cohort study, exposures occur naturally rather than via investigator random assignment.",
+      "rule_en": "Investigator randomization PLUS prospective follow-up equals RCT (no randomization equals observational cohort).",
+      "rule_ar": "توزيع عشوائي بيد الباحث زائد متابعة = RCT؛ بدون توزيع عشوائي = cohort.",
+      "trap_en": "The phrase \"followed for 5 years\" tempts learners toward cohort, yet \"randomly assigned\" instantly defines an RCT!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-089",
@@ -13582,17 +13692,22 @@
         "E": "A systematic review and meta-analysis of well-designed RCTs"
       },
       "ans": "E",
-      "why_ar": "هرم الدليل: systematic review/meta-analysis للـ RCTs فوق، بعدين RCT، بعدين cohort، case-control، case series، ورأي الخبراء تحت.",
+      "why_ar": "(1) المراجعة المنهجية والتحليل التلوي للتجارب العشوائية المصممة جيداً (systematic review / meta-analysis of RCTs) هي أعلى مستوى دليل في الطب المبني على البراهين. (2) تحتها على الترتيب: RCT واحدة، ثم cohort، ثم case series، ثم رأي الخبراء.",
       "wrong": {
-        "A": "غلط: case series من أضعف أنواع الدليل.",
-        "B": "غلط: cohort دراسة ملاحظة أقل من RCT.",
-        "C": "غلط: RCT واحدة قوية بس أقل من تجميع RCTs كتير.",
-        "D": "غلط: رأي الخبراء في أسفل الهرم."
+        "A": "Case series sit near the bottom of the evidence hierarchy.\nمن أضعف الأدلة.",
+        "B": "Cohort studies are observational and rank below RCTs.\nدراسة ملاحظة أقل من RCT.",
+        "C": "A single RCT ranks below a meta-analysis pooling many RCTs.\nRCT واحدة أقل من تجميع عدة RCTs.",
+        "D": "Expert opinion ranks lowest in the evidence pyramid.\nرأي الخبراء في القاع."
       },
-      "trap_ar": "اختيار \"Cochrane library\" أو \"Medline\" وهي مصادر بحث مش مستوى دليل.",
+      "trap_ar": "انتبه: Cochrane وMEDLINE دول منصات بحث؛ أما مستوى الدليل فهو Systematic review / meta-analysis of RCTs.",
       "source": "EBM hierarchy · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A systematic review and meta-analysis of well-designed RCTs occupies the highest level of evidence in EBM, minimizing random error and bias by transparently synthesizing multiple randomized trials. (2) Single RCTs, cohort studies, case series, and expert opinion rank progressively lower.",
+      "rule_en": "Highest level of evidence = Systematic review / meta-analysis of well-designed RCTs.",
+      "rule_ar": "أعلى مستوى دليل = Systematic review / meta-analysis لتجارب RCTs جيدة التصميم.",
+      "trap_en": "Cochrane and MEDLINE are search databases/libraries, whereas \"systematic review/meta-analysis of RCTs\" is the evidence LEVEL.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-090",
@@ -13606,17 +13721,22 @@
         "E": "Including any study regardless of quality"
       },
       "ans": "B",
-      "why_ar": "الـ meta-analysis الكويسة: سؤال واضح، protocol محدد مسبقاً، بحث شامل، دراسات متشابهة (homogeneous) وجودتها عالية.",
+      "why_ar": "(1) جودة الـ meta-analysis بتزيد لما تعتمد على بروتوكول محدد مسبقاً، وبحث شامل، ودمج دراسات متجانسة (homogeneous) وجيدة التصميم. (2) دمج دراسات ضعيفة أو مختلفة جداً بيعمل عدم تجانس (heterogeneity) ويضعّف النتيجة.",
       "wrong": {
-        "A": "غلط: معايير مفتوحة بتدخّل دراسات مش مناسبة.",
-        "C": "غلط: دمج نتائج مختلفة جداً بيعمل heterogeneity ويقلّل الثقة.",
-        "D": "غلط: من غير protocol مسبق يزيد التحيز في اختيار الدراسات.",
-        "E": "غلط: الدراسات الضعيفة بتضعّف النتيجة (garbage in, garbage out)."
+        "A": "Unspecified open criteria introduce selection bias.\nالمعايير المفتوحة بتدخل دراسات غير مناسبة.",
+        "C": "Pooling incompatible outcomes creates severe heterogeneity.\nدمج نتائج مختلفة جداً بيقلل الثقة.",
+        "D": "Lacking an a priori protocol enables cherry-picking bias.\nغياب البروتوكول المسبق بيزود التحيز.",
+        "E": "Pooling low-quality studies degrades reliability.\nالدراسات الضعيفة بتفسد النتيجة."
       },
-      "trap_ar": "افتكار إن \"عدد دراسات أكتر\" دايماً أحسن.",
+      "trap_ar": "عدد الدراسات الأكتر مش دايماً أحسن لو جودتها ضعيفة أو غير متجانسة!",
       "source": "Cochrane Handbook · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A high-quality meta-analysis follows a predefined protocol (limiting selective bias), uses a comprehensive search, and pools homogeneous, rigorously designed studies. (2) Including weak or wildly heterogeneous studies degrades validity (\"garbage in, garbage out\").",
+      "rule_en": "Strong meta-analysis: predefined protocol, strict inclusion criteria, high-quality homogeneous studies.",
+      "rule_ar": "قوة الـ meta-analysis: بروتوكول مسبق، معايير إدراج واضحة، ودراسات عالية الجودة ومتجانسة.",
+      "trap_en": "More studies does NOT automatically mean better evidence if poor-quality or mismatched studies are pooled blindly.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-092",
@@ -13630,17 +13750,22 @@
         "E": "40"
       },
       "ans": "D",
-      "why_ar": "NNT = 1 ÷ ARR = 1 ÷ 0.08 = 12.5 ≈ 13. الـ RRR مش بتستخدم في حساب الـ NNT.",
+      "why_ar": "(1) معادلة NNT بتستخدم دايماً الفرق المطلق (ARR = 8% = 0.08) ومش النسبي (RRR = 40%)! (2) NNT = 1 مقسومة على 0.08 = 12.5 يعني حوالي 13 مريض (نقرب لفوق).",
       "wrong": {
-        "A": "غلط: 5 جاية من قسمة 40 على 8، ودي مش معادلة الـ NNT؛ الـ NNT = 1 ÷ ARR = 1 ÷ 0.08 = 12.5.",
-        "B": "غلط: رقم مالوش علاقة بالمعادلة.",
-        "C": "غلط: ده 1 ÷ 0.40 (استخدام الـ RRR غلط).",
-        "E": "غلط: 40% هي الـ RRR (تقليل الخطر النسبي)، مش عدد المرضى اللي محتاج نعالجهم؛ الـ NNT بيتحسب من الـ ARR بس."
+        "A": "5 comes from dividing RRR by ARR (40 / 8), which is invalid.\n5 ناتج قسمة 40 على 8 وده غلط.",
+        "B": "1.25 has no basis in the NNT formula.\nرقم ملوش علاقة بالمعادلة.",
+        "C": "2.5 mistakenly uses 1 / RRR (1 / 0.40) instead of 1 / ARR.\nاستخدم RRR بالغلط بدل ARR.",
+        "E": "40 is the RRR percentage, not NNT.\n40 ده الـ RRR مش الـ NNT."
       },
-      "trap_ar": "استخدام الـ relative risk reduction بدل الـ absolute.",
+      "trap_ar": "الخيار C (2.5) قسم 1 على RRR (0.40)؛ والخيار A (5) قسم 40 على 8!",
       "source": "EBM formulas · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) NNT depends strictly on ABSOLUTE risk reduction (ARR = 8% = 0.08)—NEVER relative risk reduction (RRR = 40%). (2) NNT = 1 / 0.08 = 12.5, rounded UP to approximately 13 patients!",
+      "rule_en": "NNT = 1 / ARR (decimal) — ignore RRR distractors when ARR is already given!",
+      "rule_ar": "الـ NNT = 1 على ARR (عشري) — تجاهل الـ RRR لو الـ ARR موجودة!",
+      "trap_en": "Trap C (2.5) divides 1 by 0.40 (RRR); Trap A (5) divides 40 by 8!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-093",
@@ -13654,17 +13779,22 @@
         "E": "Different groups get different drugs with no switching"
       },
       "ans": "B",
-      "why_ar": "crossover = كل مشترك بياخد العلاجين بالتتابع (غالباً مع washout)، فهو control لنفسه. double-blind = المريض والباحث مش عارفين.",
+      "why_ar": "(1) في تجربة الـ crossover، كل مشارك بياخد العلاجين بالتتابع (غالباً مع فترة غسيل washout بينهم) فبيكون مقياس لنفسه. (2) ومعنى double-blind إن لا المريض ولا الباحث عارفين مين بياخد الدواء الفعّال ومين البلاسيبو.",
       "wrong": {
-        "A": "غلط: لو الباحث عارف والمريض مش عارف يبقى ده single-blind، مش double-blind اللي فيه الاتنين مش عارفين.",
-        "C": "غلط: ده مش تعريف double-blind.",
-        "D": "غلط: ده مش تجربة مقارنة أصلاً.",
-        "E": "غلط: ده parallel design مش crossover."
+        "A": "Only subject blinded while investigator knows is single-blind, not double-blind.\nده single-blind مش double-blind.",
+        "C": "Blinding only the statistician does not define a double-blind trial.\nمش تعريف double-blind.",
+        "D": "Giving the same drug to everyone lacks a comparison control.\nدي مش تجربة مقارنة أصلاً.",
+        "E": "Separate groups with no switching defines a parallel design, not crossover.\nده parallel مش crossover."
       },
-      "trap_ar": "الخلط بين crossover و parallel.",
+      "trap_ar": "متخلطش بين parallel (مجموعات منفصلة) وcrossover (نفس المرضى يتبادلوا).",
       "source": "Study design · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In a crossover trial, EVERY participant receives BOTH treatments sequentially (usually separated by a washout period), serving as their own control to reduce inter-patient variability. (2) Double-blind means NEITHER the subjects NOR the investigators know which treatment is active during each phase.",
+      "rule_en": "Crossover = each subject gets both treatments sequentially (own control); Double-blind = neither subject nor investigator knows.",
+      "rule_ar": "الـ crossover = كل مريض يجرب العلاجين بالتتابع؛ double-blind = المريض والباحث الاتنين مش عارفين.",
+      "trap_en": "Do not confuse parallel (separate groups) with crossover (same subjects switch treatments).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-097",
@@ -13678,17 +13808,22 @@
         "E": "RRR about 13%"
       },
       "ans": "C",
-      "why_ar": "الدوا: 284/841 = 33.8%. البلاسيبو: 386/822 = 47.0%. ARR = 47.0 − 33.8 = 13.2%. NNT = 1 ÷ 0.132 = 7.6 → 8 (نقرب لفوق). RRR = 13.2 ÷ 47 = 28%.",
+      "why_ar": "(1) معدل الحدث في الدواء = 284 على 841 = 33.8 بالمئة. وفي البلاسيبو = 386 على 822 = 47.0 بالمئة. (2) الـ ARR = 47.0 ناقص 33.8 = 13.2 بالمئة (حوالي 13 بالمئة). والـ NNT = 1 على 0.132 = 7.58 نقرّبها لفوق = 8! (3) للتأكد: الـ RRR = 13.2 على 47.0 = حوالي 28 بالمئة.",
       "wrong": {
-        "A": "غلط: NNT = 1 ÷ 0.132 = 7.6 ≈ 8، مش 11.",
-        "B": "غلط: 28% هي الـ RRR مش الـ ARR.",
-        "D": "غلط: 3 جاية من 1 ÷ 0.28 (استخدام RRR بدل ARR)، وده غلط.",
-        "E": "غلط: 13% هي الـ ARR مش الـ RRR؛ الـ RRR = ARR ÷ خطر البلاسيبو = 28%."
+        "A": "NNT equals 1 / 0.132 = 7.6 (rounded up to 8), not 11.\nالـ NNT = 8 مش 11.",
+        "B": "28% is RRR, not ARR (ARR is 13%).\n28 بالمئة ده RRR مش ARR.",
+        "D": "3 comes from 1 / 0.28 (wrongly using RRR instead of ARR).\n3 ناتج استخدام RRR بالغلط بدل ARR.",
+        "E": "13% is ARR, not RRR (RRR is 28%).\n13 بالمئة ده ARR مش RRR."
       },
-      "trap_ar": "الخلط بين ARR وRRR في حساب الـ NNT.",
+      "trap_ar": "الخياران B وE عكسوا الـ ARR مع الـ RRR؛ والخيار D قسم 1 على الـ RRR!",
       "source": "Evidence-based medicine: ARR, RRR, NNT · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Drug event rate (EER) = 284 / 841 = 0.3377 (33.8%). Placebo event rate (CER) = 386 / 822 = 0.4696 (47.0%). (2) ARR = 47.0% minus 33.8% = 13.2% (about 13%). NNT = 1 / 0.1319 = 7.58, rounded UP to 8! (3) Check RRR = 13.2 / 47.0 = 28.1% (about 28%).",
+      "rule_en": "Calculate in order: CER, EER, then ARR = CER minus EER, then NNT = 1 / ARR (round UP), and RRR = ARR / CER.",
+      "rule_ar": "احسب بالترتيب: CER وEER، وبعدين ARR = الفرق بينهم، ثم NNT = 1 على ARR (قرّب لفوق)، وRRR = ARR على CER.",
+      "trap_en": "Options B (ARR 28%) and E (RRR 13%) swap ARR and RRR; Option D (NNT 3) divides 1 by 0.28 (RRR)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-167",
@@ -27567,5 +27702,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 867
+  "goldEnrichedCount": 894
 }
