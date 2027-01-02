@@ -1163,17 +1163,21 @@
         "E": "Double dose"
       },
       "ans": "D",
-      "why_ar": "no prostate = no BPH.",
+      "why_ar": "بعد استئصال البروستاتا الجذري (radical prostatectomy)، مفيش غدة بروستاتا أصلًا—يعني مفيش أي داعي لاستخدام tamsulosin! (1) الاستمرار عليه بدون سبب بيزود هبوط الضغط الانتصابي والدوخة والسقوط عند كبار السن. الصح نوقفه فورًا.",
       "wrong": {
-        "A": "مفيش بروستاتا يتعالج.",
-        "B": "أسوأ في هبوط الضغط.",
-        "C": "مفيش بروستاتا = مفيش indication، وبيعمل وقعات.",
-        "E": "هيزود هبوط الضغط والوقعات."
+        "A": "Finasteride shrinks prostate tissue—useless after prostatectomy.\nالـ finasteride بيصغر البروستاتا ومالوش داعي بعد استئصالها.",
+        "B": "Terazosin causes EVEN MORE orthostatic hypotension and falls than tamsulosin.\nدواء terazosin بيزود هبوط الضغط والسقوط أكتر.",
+        "C": "Continuing an unnecessary fall-risk medication violates deprescribing safety.\nالاستمرار على دواء بدون داعي خطر.",
+        "E": "Doubling tamsulosin would sharply worsen orthostatic hypotension and falls.\nمضاعفة الجرعة بتزود السقوط بخطورة."
       },
-      "trap_ar": "none.",
+      "trap_ar": "متضيفش finasteride ومتحولش لـ terazosin لمريض شايل البروستاتا أصلًا!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "After a radical prostatectomy, the prostate gland has been completely removed—so there is NO remaining BPH indication for tamsulosin! (1) Continuing an unnecessary alpha-1 blocker directly contributes to orthostatic hypotension, dizziness, and FALLS in older men. STOP tamsulosin.",
+      "rule_en": "Indication Deprescribing Rule: No prostate = no BPH drug! Stop unnecessary tamsulosin (falls/orthostasis risk).",
+      "rule_ar": "قاعدة إيقاف الدواء بدون داعي: مفيش بروستاتا = مفيش علاج BPH! وقف tamsulosin لمنع السقوط وهبوط الضغط.",
+      "trap_en": "Never add finasteride or switch to terazosin (worsens orthostasis!) after the prostate has already been removed!"
     },
     {
       "id": "RQ-RENAL-029",
@@ -1187,17 +1191,21 @@
         "E": "Recurrent UTI"
       },
       "ans": "B",
-      "why_ar": "LUTS.",
+      "why_ar": "صعوبة بدء التبول (hesitancy) عرض كلاسيكي من أعراض تضخم البروستاتا الحميد (LUTS)! (1) أما حصوات المثانة، والفشل الكلوي، واحتباس البول الحاد، والتهابات البول المتكررة فكلها مضاعفات (complications) تستدعي التحويل والتقييم الطبي!",
       "wrong": {
-        "A": "ده مضاعفة من ركود البول.",
-        "C": "ده مضاعفة متأخرة من الانسداد.",
-        "D": "ده مضاعفة لتضخم البروستاتا مش عرض عادي.",
-        "E": "ده مضاعفة (من البول المتبقي)."
+        "A": "Bladder stones are a complication of chronic incomplete emptying in BPH.\nحصوات المثانة مضاعفة مش مجرد عرض.",
+        "C": "Renal failure (obstructive uropathy) is a serious BPH complication.\nالفشل الكلوي مضاعفة خطيرة.",
+        "D": "Acute urinary retention is an urgent BPH complication.\nاحتباس البول الحاد مضاعفة.",
+        "E": "Recurrent UTIs are a complication of residual urine stasis in BPH.\nالتهابات البول المتكررة مضاعفة."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فرق بين الأعراض البولية والمضاعفات الخطيرة!",
       "source": "CUA BPH",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "HESITANCY (difficulty initiating urination) is a classic lower urinary tract SYMPTOM (LUTS) of benign prostatic hyperplasia (BPH)—along with weak stream, straining, intermittency, urgency, frequency, and nocturia. (1) Bladder stones, renal failure, acute urinary retention, and recurrent UTIs are all COMPLICATIONS of untreated/severe BPH (referral indications!).",
+      "rule_en": "BPH Symptoms (LUTS) vs Complications: (1) Symptoms: hesitancy, weak stream, intermittency, straining, frequency, urgency, nocturia. (2) Complications: acute retention, recurrent UTI, bladder stones, renal failure, hematuria.",
+      "rule_ar": "أعراض BPH مقابل مضاعفاتها: (1) أعراض: تردد/صعوبة بدء التبول، ضعف التيار، إلحاح، تكرار، تبول ليلي. (2) مضاعفات: احتباس بول حاد، حصوات، التهاب بول متكرر، فشل كلوي.",
+      "trap_en": "Distinguish annoying LUTS symptoms from structural/organ complications!"
     },
     {
       "id": "RQ-RENAL-030",
@@ -1211,17 +1219,21 @@
         "E": "Metoprolol"
       },
       "ans": "D",
-      "why_ar": "anticholinergic.",
+      "why_ar": "دواء disopyramide (من مضادات اضطراب النبض الفئة IA) ليه تأثير قوي كمضاد للكولين (anticholinergic)، فبيضعف انقباض المثانة وبيعمل احتباس بول حاد عند مرضى تضخم البروستاتا (BPH)!",
       "wrong": {
-        "A": "مش antimuscarinic.",
-        "B": "beta-blocker؛ مش بيعمل احتباس بول.",
-        "C": "مش بيعمل احتباس بول.",
-        "E": "مش antimuscarinic."
+        "A": "Amiodarone causes thyroid, lung, liver, corneal, and skin toxicity—not classic urinary retention.\nمش سبب كلاسيكي لاحتباس البول.",
+        "B": "Sotalol causes beta-blockade and QT prolongation/TdP—not anticholinergic retention.\nمش بيعمل احتباس بول.",
+        "C": "Digoxin causes GI/visual/arrhythmia toxicity—not urinary retention.\nمش بيعمل احتباس بول.",
+        "E": "Metoprolol causes bradycardia/fatigue—not urinary retention.\nمش بيعمل احتباس بول."
       },
-      "trap_ar": "none.",
+      "trap_ar": "احفظها دايمًا: disopyramide هو مضاد اضطراب النبض المسبب لاحتباس البول!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "DISOPYRAMIDE (Class IA antiarrhythmic) possesses potent ANTICHOLINERGIC activity—it inhibits detrusor contraction and precipitates ACUTE URINARY RETENTION in men with BPH (plus dry mouth, constipation, glaucoma worsening, and negative inotropy in HF!).",
+      "rule_en": "Hidden Anticholinergic Antiarrhythmic = DISOPYRAMIDE (avoid in BPH/urinary retention, glaucoma, and HFrEF!).",
+      "rule_ar": "مضاد اضطراب النبض ذو التأثير القوي المضاد للكولين = disopyramide (تجنبه مع BPH والمياه الزرقاء وفشل القلب!).",
+      "trap_en": "Remember: disopyramide is the textbook anticholinergic antiarrhythmic tested on pharmacy exams!"
     },
     {
       "id": "RQ-RENAL-036",
@@ -1235,17 +1247,21 @@
         "E": "Not more effective than placebo"
       },
       "ans": "E",
-      "why_ar": "Cochrane.",
+      "why_ar": "المراجعات العلمية القوية (Cochrane وCUA) بتؤكد إن عشبة saw palmetto مش أفعل من الدواء الوهمي (placebo) في علاج تضخم البروستاتا، ومش بتقلل الـ PSA ولا بتصغّر البروستاتا زي finasteride!",
       "wrong": {
-        "A": "مش بيقلل PSA بشكل مهم.",
-        "B": "مراجعة Cochrane: مش أحسن من البلاسيبو، فمش بيساوي finasteride.",
-        "C": "الدراسات: زي البلاسيبو.",
-        "D": "مفيش علاج بيشفي BPH."
+        "A": "Unlike finasteride/dutasteride (~50 percent PSA drop), saw palmetto does NOT lower PSA.\nمش بتقلل PSA زي finasteride.",
+        "B": "Saw palmetto is clearly inferior to finasteride.\nأضعف بكتير ومش مساوية لـ finasteride.",
+        "C": "Saw palmetto is far inferior to alpha-blockers like tamsulosin.\nأضعف بكتير من tamsulosin.",
+        "D": "Saw palmetto does not cure BPH.\nمش بتشفي تضخم البروستاتا."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الدعاية الشعبية بتبالغ فيها—الدليل العلمي بيقول إنها مش أفعل من الـ placebo!",
       "source": "Cochrane 2012",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "High-quality systematic reviews (Cochrane / CUA guidelines) conclude that SAW PALMETTO is NO more effective than PLACEBO for relieving BPH lower urinary tract symptoms (and does NOT lower PSA or shrink prostate volume like finasteride!).",
+      "rule_en": "Saw Palmetto (BPH): Not more effective than placebo (Cochrane); does NOT shrink prostate or reduce PSA.",
+      "rule_ar": "عشبة saw palmetto للـ BPH: ليست أفعل من الـ placebo ولا تقلل PSA ولا تصغر البروستاتا.",
+      "trap_en": "Popular herbal marketing claims equal efficacy to finasteride—clinical evidence says placebo-equivalent!"
     },
     {
       "id": "RQ-RENAL-038",
@@ -1286,17 +1302,21 @@
         "E": "Norfloxacin"
       },
       "ans": "C",
-      "why_ar": "MET بـ alpha-blocker.",
+      "why_ar": "للمساعدة في طرد حصوة الحالب السفلي (أقل من 10 مم، عادةً 5 إلى 10 مم)، بنستخدم حاصر ألفا-1 زي tamsulosin (بيرخي عضلات الحالب السفلي فيسهل نزول الحصوة!).",
       "wrong": {
-        "A": "غلط؛ مش علاج للحصوة.",
-        "B": "غلط؛ للوقاية من calcium stones مش لطردها.",
-        "D": "غلط؛ للوقاية من uric acid stones مش لطرد الحصوة.",
-        "E": "غلط؛ antibiotic لو فيه عدوى بس."
+        "A": "Furosemide is not recommended for acute stone expulsion.\nدواء furosemide مش لطرد الحصوة.",
+        "B": "Hydrochlorothiazide is used long-term to PREVENT recurrent calcium stones (lowers hypercalciuria)—not acute passage.\nالـ HCTZ للوقاية من تكرار حصوات الكالسيوم مش لطرد حصوة حالية.",
+        "D": "Allopurinol prevents recurrent uric acid stones—not acute expulsion.\nالـ allopurinol للوقاية من حصوات اليوريك مش لنزول الحصوة.",
+        "E": "Norfloxacin is only indicated if concurrent urinary infection/sepsis is suspected.\nالمضاد الحيوي فقط لو فيه عدوى."
       },
-      "trap_ar": "antibiotic.",
+      "trap_ar": "مدرات البول مش بتنزل الحصوة، والمضاد الحيوي فقط لو فيه عدوى مصاحبة!",
       "source": "CUA · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Medical expulsive therapy (MET) for facilitating spontaneous passage of a distal ureteral stone (typically 5 to 10 mm, under 10 mm) uses a selective alpha-1 blocker such as TAMSULOSIN (relaxes distal ureteral smooth muscle!).",
+      "rule_en": "Medical Expulsive Therapy (Distal Ureteral Stone <10 mm) = Tamsulosin (alpha-1 blocker) + analgesia/hydration.",
+      "rule_ar": "تسهيل خروج حصوة الحالب السفلي (<10 مم) = tamsulosin مع مسكنات وسوائل.",
+      "trap_en": "Diuretics (furosemide/HCTZ) do NOT expel acute stones, and antibiotics are only for concurrent infection/urosepsis!"
     },
     {
       "id": "RQ-RENAL-046",
@@ -1418,17 +1438,21 @@
         "E": "Steam inhalation"
       },
       "ans": "B",
-      "why_ar": "pseudoephedrine (alpha agonist) بيقفل عنق المثانة وبيعاكس terazosin → احتباس بول. الـ 1st-gen antihistamines (anticholinergic) نفس المشكلة.",
+      "why_ar": "في مريض تضخم البروستاتا (BPH)، مزيلات الاحتقان (زي pseudoephedrine) بتحفز مستقبلات alpha-1 في عنق المثانة وتعاكس terazosin وبتعمل احتباس بول حاد! ومضادات الهيستامين الجيل الأول بتعمل نفس المشكلة بتأثير مضاد للكولين! (1) البدائل الآمنة للبرد: بخاخ محلول ملحي، باراسيتامول، عسل، وبخار دافي.",
       "wrong": {
-        "A": "غلط: المحلول الملحي للأنف آمن تماماً في BPH.",
-        "C": "غلط: العسل للكحة آمن للكبار ومالوش تأثير على البروستاتا.",
-        "D": "غلط: acetaminophen آمن للحرارة والألم في BPH.",
-        "E": "غلط: البخار علاج آمن من غير أدوية."
+        "A": "Saline nasal spray is safe and does not affect the prostate.\nبخاخ المحلول الملحي آمن تمامًا.",
+        "C": "Honey for cough has no adverse effect on BPH/urination.\nالعسل آمن تمامًا مع BPH.",
+        "D": "Acetaminophen does not cause urinary retention.\nالباراسيتامول آمن مع BPH.",
+        "E": "Steam inhalation is safe and drug-free.\nاستنشاق البخار آمن تمامًا."
       },
-      "trap_ar": "saw palmetto في الاختيارات القديمة؛ دليله ضعيف لكنه مش خطر زي pseudoephedrine.",
+      "trap_ar": "اقرأ علب أدوية البرد كويس—غالبًا فيها pseudoephedrine وchlorpheniramine!",
       "source": "CUA BPH guideline; Patient Self-Care · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In a man with BPH, oral decongestants (PSEUDOEPHEDRINE / phenylephrine) stimulate alpha-1 receptors at the bladder neck and prostate—triggering ACUTE URINARY RETENTION and directly opposing terazosin! First-generation antihistamines (diphenhydramine/chlorpheniramine) also cause urinary retention via anticholinergic detrusor relaxation. (1) Safe cold options: saline nasal spray, acetaminophen, honey (adults/kids >1 yr), steam.",
+      "rule_en": "BPH Cold-Remedy Avoid List: (1) Oral/topical sympathomimetic decongestants (pseudoephedrine, phenylephrine). (2) First-gen sedating antihistamines (diphenhydramine, chlorpheniramine). (3) Safe: saline spray, acetaminophen, steam, honey.",
+      "rule_ar": "قائمة أدوية البرد الممنوعة مع BPH: (1) مزيلات الاحتقان (pseudoephedrine وphenylephrine). (2) مضادات الهيستامين الجيل الأول (diphenhydramine). (3) الآمن: محلول ملحي، باراسيتامول، بخار، عسل.",
+      "trap_en": "Check combo \"Cold and Sinus\" labels carefully—they routinely hide pseudoephedrine and chlorpheniramine!"
     },
     {
       "id": "RQ-RENAL-068",
@@ -1442,17 +1466,21 @@
         "E": "Drink plenty of fluids at bedtime, especially cranberry juice"
       },
       "ans": "B",
-      "why_ar": "الـ BPH الخفيف اللي مش مضايق: watchful waiting + lifestyle (تقليل السوائل بالليل، الكافيين والكحول، وتجنب decongestants وanticholinergics اللي بتعمل احتباس).",
+      "why_ar": "في تضخم البروستاتا الخفيف اللي مش مضايق المريض ومفيهوش مضاعفات، المتابعة بدون أدوية (watchful waiting) مع نصائح نمط الحياة (تقليل السوائل والكحول والكافيين بالليل، وتجنب أدوية الاحتقان ومضادات الكولين) مناسبة جدًا!",
       "wrong": {
-        "A": "مزيلات الاحتقان بتزود احتباس البول مع الـ BPH.",
-        "C": "العلاج الدوائي للأعراض المزعجة، مش لازم للخفيفة.",
-        "D": "النشاط الجنسي ملوش تأثير على أعراض الـ BPH.",
-        "E": "السوائل بالليل بتزود التبول الليلي."
+        "A": "Pseudoephedrine triggers acute urinary retention in BPH—avoid!\nدواء pseudoephedrine بيعمل احتباس بول وممنوع.",
+        "C": "5-alpha-reductase inhibitors are for enlarged prostates with bothersome/progressive symptoms, not mild minimally bothersome BPH.\nمش إلزامي للحالة الخفيفة غير المزعجة.",
+        "D": "Limiting sexual activity does not improve BPH.\nملوش علاقة بتحسن BPH.",
+        "E": "Drinking lots of fluids at bedtime worsens nocturia severely.\nشرب سوائل كتير قبل النوم بيزود التبول الليلي."
       },
-      "trap_ar": "افتكار إن كل BPH لازم دواء.",
+      "trap_ar": "مش كل مريض BPH محتاج دواء فورًا—الحالات الخفيفة غير المزعجة يكفيها المتابعة!",
       "source": "CUA BPH guideline · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For MILD, minimally bothersome BPH symptoms without complications (no retention, UTI, stones, or renal impairment), WATCHFUL WAITING plus lifestyle changes is completely appropriate: limit fluids, alcohol, and caffeine in the evening, avoid decongestants/anticholinergics, and follow up periodically.",
+      "rule_en": "Mild BPH Management: Watchful waiting + lifestyle (reduce evening fluids/caffeine/alcohol; avoid decongestants/anticholinergics).",
+      "rule_ar": "علاج BPH الخفيف غير المزعج: watchful waiting مع تقليل سوائل وكافيين وكحول الليل.",
+      "trap_en": "Not every BPH patient requires immediate medication—reserve 5-ARIs (finasteride) for enlarged prostate (>30 to 40 g) with bothersome symptoms or progression risk!"
     },
     {
       "id": "RQ-RENAL-069",
@@ -3863,5 +3891,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 116
+  "goldEnrichedCount": 123
 }
