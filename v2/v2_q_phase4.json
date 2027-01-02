@@ -5423,18 +5423,19 @@
       "ans": "D",
       "why_ar": "PHAC: ceftriaxone 500 mg IM monotherapy. cipro مقاومة عالية.",
       "wrong": {
-        "A": "مقاومة عالية؛ مش علاج كافي لوحده.",
-        "B": "مقاومة عالية.",
-        "C": "مقاومة عالية.",
-        "E": "oral لو IM مش ممكن بس."
+        "A": "Azithromycin 1 g monotherapy is inadequate because of high gonococcal resistance.\nمقاومة عالية جداً؛ غير كافي كعلاج وحيد للسيلان.",
+        "B": "Ciprofloxacin is NOT recommended because of widespread fluoroquinolone resistance in Canada.\nمقاومة عالية للكينولون في كندا؛ ممنوع كعلاج تجريبي.",
+        "C": "Penicillin fails due to widespread beta-lactamase and chromosomal resistance.\nمقاومة عالية للبنسلين؛ غير فعّال ضد السيلان.",
+        "E": "Cefixime oral is only an alternative when IM ceftriaxone is unavailable or refused (plus azithromycin 1 g).\nسيفيكسيم الفموي بديل فقط لو الحقنة العضلية متعذرة أو مرفوضة، وليس الخيار الأول."
       },
-      "trap_ar": "الإجابة القديمة ceftriaxone 250 + azithro.",
+      "trap_ar": "الفخ إنك تختار جرعة ceftriaxone 250 مجم مع azithromycin القديمة أو ciprofloxacin؛ التحديث الكندي الحالي هو ceftriaxone 500 مجم عضل كعلاج وحيد.",
       "source": "PHAC gonorrhea guide",
       "flag2026": true,
       "auditNote": "Verified PHAC Canada: uncomplicated gonorrhea 1st-line = ceftriaxone 500 mg IM single dose!",
       "why_en": "Current Canadian PHAC STI guidelines recommend ceftriaxone 500 mg IM single dose as preferred monotherapy for uncomplicated gonorrhea (with doxycycline 100 mg PO BID × 7 d added only if chlamydia has not been excluded).",
       "rule_en": "PHAC uncomplicated gonorrhea (2025/2026): ceftriaxone 500 mg IM × 1 (NOT legacy 250 mg IM, and NOT ciprofloxacin due to high resistance!).",
-      "trap_en": "Watch outdated 250 mg IM ceftriaxone or fluoroquinolone choices — Canada uses 500 mg IM ceftriaxone."
+      "trap_en": "Watch outdated 250 mg IM ceftriaxone or fluoroquinolone choices — Canada uses 500 mg IM ceftriaxone.",
+      "rule_ar": "علاج السيلان غير المعقد (PHAC يونيو 2026):\nالخط الأول المفضل هو حقنة واحدة ceftriaxone 500 مجم عضل لجميع المواقع غير المعقدة والحمل (جرعة 250 مجم القديمة اتلغت).\nلا تُضاف doxycycline إلا لو الكلاميديا لم تُستبعد.\nالسيبروفلوكساسين والأزيثرومايسين كعلاج وحيد غير مقبولين بسبب المقاومة العالية."
     },
     {
       "id": "RQ-ID-085",
@@ -5644,20 +5645,21 @@
         "E": "Dispense half the dose as a test"
       },
       "ans": "B",
-      "why_ar": "تاريخ anaphylaxis للبنسلين مع cephalosporin = لازم تتواصل مع الطبيب قبل الصرف. كمان الإرشادات الكندية الحالية (PHAC) بقت تفضّل ceftriaxone IM على cefixime الفموي بسبب المقاومة، وفي حساسية خطيرة يتم اختيار بديل مع اختبار الشفاء (test of cure) ⚑.",
+      "why_ar": "وجود تاريخ صدمة تحسسية (anaphylaxis) للبنسلين (تورم الوجه وضيق التنفس) يوجب التواصل مع الطبيب قبل صرف cefixime لضمان اختيار نظام آمن.\nكمان الإرشادات الكندية الحديثة (PHAC يونيو 2026) تفضّل حقنة ceftriaxone 500 مجم عضل على cefixime الفموي، وفي حالة حساسية السيفالوسبورين الشديدة لغير الحامل يُستخدم بديل غير بيتا-لاكتام (azithromycin 2 جم فموي مع gentamicin 240 مجم عضل) مع فحص شفاء إجباري.",
       "wrong": {
-        "A": "الصرف بدون معالجة تاريخ الـ anaphylaxis خطر، والأولوية للأمان قبل السرعة.",
-        "C": "نصيحة الكوندوم مهمة لكن مش أول خطوة قبل ما نحل مشكلة الحساسية.",
-        "D": "مضاد الهستامين مش بيمنع الـ anaphylaxis، والتصرف ده خطير.",
-        "E": "نص الجرعة كاختبار مش ممارسة صحيحة وبيعرض المريض لفشل العلاج وللحساسية."
+        "A": "Dispensing before evaluating a history of severe IgE anaphylaxis puts the patient at life-threatening risk.\nالصرف قبل تقييم تاريخ الـ anaphylaxis خطر جداً؛ الأمان قبل السرعة.",
+        "C": "Condom counseling is important, but resolving the severe drug allergy risk comes first.\nنصيحة الواقي مهمة، لكنها مش أول خطوة قبل حل مشكلة الحساسية الخطيرة.",
+        "D": "Antihistamines do NOT prevent anaphylaxis, making this action dangerous.\nمضاد الهستامين لا يمنع الـ anaphylaxis والتصرف ده خطير.",
+        "E": "Giving half a dose as a test is unsafe and risks both anaphylaxis and treatment failure.\nإعطاء نص الجرعة كاختبار ممارسة خاطئة بتعرّض المريض لفشل العلاج والصدمة التحسسية."
       },
-      "trap_ar": "اختيار السرعة في العلاج وتجاهل تاريخ الحساسية الخطيرة.",
+      "trap_ar": "الفخ إنك تستعجل بصرف دواء فموي وتتجاهل تاريخ الحساسية الخطيرة أو تدي مضاد هيستامين كحماية وهمية؛ الأمان أولاً بالتواصل مع الطبيب قبل الصرف.",
       "source": "PHAC Canadian Guidelines on STI – Gonorrhea ⚑ · PharmacyPrep mock (paraphrased)",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "A history of severe IgE-mediated penicillin anaphylaxis (facial swelling, dyspnea) requires contacting the prescriber BEFORE dispensing cefixime — and PHAC currently prefers IM ceftriaxone 500 mg (or non-beta-lactam alternatives such as azithromycin 2 g PO + gentamicin 240 mg IM per PHAC when anaphylaxis prohibits cephalosporins!).",
       "rule_en": "Severe penicillin anaphylaxis + cephalosporin Rx for gonorrhea: hold and contact prescriber to verify allergy history and select a safe PHAC-recommended regimen.",
-      "trap_en": "Do NOT dispense an oral cephalosporin blindly without verifying anaphylaxis history and checking PHAC's preferred regimen."
+      "trap_en": "Do NOT dispense an oral cephalosporin blindly without verifying anaphylaxis history and checking PHAC's preferred regimen.",
+      "rule_ar": "تاريخ anaphylaxis للبنسلين مع روشتة سيفالوسبورين للسيلان:\nامسك الصرف وتواصل مع الطبيب أولاً لتأكيد تفاصيل الحساسية واختيار نظام آمن معتمد من PHAC مع فحص شفاء إجباري."
     },
     {
       "id": "RQ-ID-318",
@@ -8565,19 +8567,19 @@
       "ans": "B",
       "why_ar": "طبقاً لدليل السيلان الكندي الحديث (PHAC — يونيو 2026): فحص الشفاء (TOC) موصى به لكل الحالات والمواقع الإيجابية! لكن التوقيت هو المفتاح: قبل 3 أسابيع من نهاية العلاج (هنا اليوم 10!) لازم مزرعة (culture) فقط (تتعمل ≥3 أيام بعد العلاج!). ممنوع تحليل NAAT قبل 3–4 أسابيع لأنه بيلقط بقايا DNA البكتيريا الميتة ويدي إيجابي كاذب!",
       "wrong": {
-        "A": "NAAT at Day 10 detects residual nucleic acid from DEAD bacteria → false-positive! Wait ≥3–4 weeks for NAAT!\nتحليل NAAT عند اليوم 10 يلتقط DNA بكتيريا ميتة ويدي إيجابي كاذب!",
+        "A": "NAAT at Day 10 detects residual nucleic acid from dead bacteria, causing a false-positive result; wait ≥ 3–4 weeks for NAAT.\nتحليل NAAT عند اليوم 10 يلتقط DNA بكتيريا ميتة ويدي إيجابي كاذب؛ لازم تستنى 3–4 أسابيع.",
         "C": "Serology is for syphilis/HIV/hepatitis — NOT gonorrhea!\nالسيرولوجي ليس لفحص السيلان.",
         "D": "FALSE — culture IS valid as early as ≥3 days post-treatment (Day 10 is ideal for culture!).\nغلط — المزرعة صالحة تماماً من اليوم الثالث بعد العلاج!",
         "E": "Urine dipstick cannot diagnose or confirm cure of gonorrhea.\nشريط البول لا يشخص السيلان."
       },
-      "trap_ar": "احفظ ساعتي فحص شفاء السيلان: مزرعة ≥3 أيام | NAAT ≥3–4 أسابيع!",
+      "trap_ar": "احفظ ساعتي فحص شفاء السيلان: المزرعة ≥ 3 أيام، بينما NAAT لازم يستنى ≥ 3–4 أسابيع (عند اليوم 10 المزرعة بس هي الصحيحة).",
       "source": "PEBC 2026 Original QB (ID-05, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Per the PHAC Canadian Gonorrhea Guide (canada.ca, June 4, 2026): a Test of Cure (TOC) is recommended for ALL positive Neisseria gonorrhoeae (NG) sites in ALL cases! Crucially, choose the test by TIMING: within 3 WEEKS after completing treatment (here Day 10!), use CULTURE ONLY (can be collected ≥3 DAYS after completing treatment!). Do NOT use NAAT before 3–4 weeks because residual DNA from DEAD bacteria produces FALSE-POSITIVE results!",
-      "rule_en": "PHAC Gonorrhea Treatment & TOC Update (canada.ca, Jun 4, 2026): Preferred Rx = CEFTRIAXONE 500 mg IM single dose monotherapy for ALL uncomplicated sites (urethral, cervical, vaginal, rectal, pharyngeal, & pregnancy! Old 250 mg IM + doxy REMOVED!). TOC (ALL positive sites!): CULTURE ≥3 DAYS post-treatment | NAAT ≥3–4 WEEKS post-treatment! (Suspected failure <3 wk → culture; >3 wk → both!).",
-      "rule_ar": "تحديث السيلان الكندي (PHAC يونيو 2026): العلاج الأول ← ceftriaxone 500 مجم عضل جرعة واحدة لكل المواقع والحمل (250 مجم اتلغى!). فحص الشفاء (TOC): مزرعة ≥3 أيام بعد العلاج | NAAT ≥3–4 أسابيع بعد العلاج (منعاً للإيجابي الكاذب!).",
-      "trap_en": "Remember the two NG TOC clocks: CULTURE = ≥3 DAYS | NAAT = ≥3–4 WEEKS! (At Day 10, ONLY culture is valid!).",
+      "rule_en": "PHAC Gonorrhea Treatment & TOC Update (canada.ca, Jun 4, 2026):\nPreferred regimen: ceftriaxone 500 mg IM single-dose monotherapy for ALL uncomplicated sites (urethral, cervical, vaginal, rectal, pharyngeal, and pregnancy; old 250 mg IM with doxycycline was removed).\nTest of cure (ALL positive sites): CULTURE ≥ 3 days post-treatment; NAAT ≥ 3–4 weeks post-treatment (to avoid false positives from dead bacterial DNA).\nSuspected treatment failure: < 3 wk perform culture; > 3 wk perform BOTH culture and NAAT.",
+      "rule_ar": "تحديث السيلان الكندي (PHAC 4 يونيو 2026):\nالعلاج الأول: ceftriaxone 500 مجم عضل جرعة واحدة لجميع المواقع والحمل (جرعة 250 مجم القديمة اتلغت).\nفحص الشفاء (TOC) لكل المواقع الإيجابية: مزرعة ≥ 3 أيام بعد العلاج؛ تحليل NAAT ≥ 3–4 أسابيع بعد العلاج منعاً للإيجابي الكاذب.",
+      "trap_en": "Remember the two gonorrhea TOC clocks: CULTURE is valid at ≥ 3 DAYS, whereas NAAT must wait ≥ 3–4 WEEKS (so at Day 10, ONLY culture is valid).",
       "gold": true
     },
     {
@@ -8604,8 +8606,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Per PHAC Canadian Syphilis Guidelines, syphilis is staged by duration: EARLY (<1 year: primary, secondary, or early latent) = benzathine penicillin G 2.4 MU IM ONCE! LATE latent (>1 year) OR LATENT OF UNKNOWN DURATION (no symptoms, duration unclear!) MUST be treated as late latent = BENZATHINE PENICILLIN G 2.4 MU IM WEEKLY × 3 DOSES (7.2 MU total — strictly spaced ~7 days apart!).",
-      "rule_en": "Canadian Syphilis Staging & Treatment (PHAC): Early (<1 yr: primary, secondary, early latent) → Benzathine PCN G 2.4 MU IM × 1! Late latent (>1 yr) OR UNKNOWN duration → Benzathine PCN G 2.4 MU IM WEEKLY × 3 doses! (Neuro/ocular/otic syphilis → IV aqueous PCN G × 10–14 d!). Pregnancy + penicillin allergy → DESENSITIZE & give penicillin G (doxycycline CI!).",
-      "rule_ar": "علاج الزهري الكندي (PHAC): مبكر (<سنة) ← حقنة واحدة benzathine PCN G 2.4 MU عضل! متأخر (>سنة) أو مجهول المدة ← 3 حقن أسبوعية! زهري المخ/العين ← IV penicillin G 10–14 يوماً! الحامل مع حساسية بنسلين ← إزالة حساسية وإعطاء بنسلين!",
+      "rule_en": "Canadian Syphilis Staging & Treatment (PHAC):\nEarly (< 1 yr: primary, secondary, early latent): benzathine penicillin G 2.4 MU IM × 1 dose.\nLate latent (> 1 yr) OR UNKNOWN duration: benzathine penicillin G 2.4 MU IM WEEKLY × 3 doses.\nNeurosyphilis, ocular, or otic syphilis (any stage): IV aqueous penicillin G × 10–14 days.\nPregnancy with penicillin allergy: hospital desensitization followed by penicillin G (doxycycline is contraindicated).",
+      "rule_ar": "علاج الزهري الكندي (PHAC):\nمبكر (< سنة): حقنة واحدة benzathine PCN G 2.4 MU عضل.\nمتأخر (> سنة) أو مجهول المدة: 3 حقن أسبوعية عضل.\nزهري المخ أو العين أو الأذن: IV aqueous penicillin G لمدة 10–14 يوماً.\nالحامل مع حساسية بنسلين: إزالة تحسس بالمستشفى ثم بنسلين G (دوكسيسيكلين ممنوع).",
       "trap_en": "Golden rule: 'Unknown duration' = ALWAYS treat as LATE latent (3 weekly doses of benzathine penicillin G 2.4 MU IM)!",
       "gold": true
     },
@@ -8633,9 +8635,9 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Blurred vision and eye pain in a patient with secondary syphilis = OCULAR SYPHILIS (can cause permanent blindness — treated EXACTLY like NEUROSYPHILIS at ANY stage!). IM benzathine penicillin G does NOT cross the blood-brain/blood-ocular barrier reliably and FAILS! Urgent specialist care + IV AQUEOUS (crystalline) PENICILLIN G 3–4 MU IV q4h (18–24 MU/day!) for 10–14 DAYS is mandatory!",
-      "rule_en": "Neurosyphilis / Ocular / Otic Syphilis (ANY Stage!): Symptoms = vision loss/blur/uveitis, hearing loss/tinnitus, headache/meningitis/cranial nerves → IM benzathine PCN G FAILS (poor CNS penetration!)! Treat urgently with IV AQUEOUS PENICILLIN G 3–4 MU IV q4h (18–24 MU/d) × 10–14 DAYS (+ specialist referral!).",
-      "rule_ar": "زهري المخ والعين والأذن (في أي مرحلة!): حقن العضل benzathine لا تصل للمخ والعين وتفشل! العلاج الإلزامي ← IV aqueous penicillin G 3–4 MU كل 4 ساعات لمدة 10–14 يوماً!",
-      "trap_en": "Any visual, hearing, or neurologic symptom at ANY stage of syphilis = treat as NEUROSYPHILIS → IV aqueous penicillin G × 10–14 days!",
+      "rule_en": "Neurosyphilis, Ocular, or Otic Syphilis (ANY Stage):\nSymptoms: vision loss/blur/uveitis, hearing loss/tinnitus, headache, meningitis, or cranial nerve deficits.\nIM benzathine penicillin G FAILS because of poor CNS penetration.\nTreat urgently with IV aqueous penicillin G 3–4 MU q4h (18–24 MU/day) × 10–14 days with specialist referral.",
+      "rule_ar": "زهري المخ والعين والأذن (في أي مرحلة):\nحقن العضل benzathine لا تصل للمخ والعين وتفشل.\nالعلاج الإلزامي هو IV aqueous penicillin G بجرعة 3–4 MU كل 4 ساعات لمدة 10–14 يوماً مع تحويل لمتخصص.",
+      "trap_en": "Any visual, hearing, or neurologic symptom at ANY stage of syphilis must be treated as neurosyphilis with IV aqueous penicillin G × 10–14 days.",
       "gold": true
     },
     {
@@ -8662,8 +8664,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Early infectious syphilis has a serological WINDOW PERIOD (can take weeks to turn reactive!). Per PHAC Canadian Syphilis Guidelines, sexual contacts exposed within the PAST 90 DAYS (here 3 weeks ago!) to a partner with primary, secondary, or early latent syphilis MUST be treated EMPIRICALLY right away with BENZATHINE PENICILLIN G 2.4 MU IM ONCE — PLUS baseline testing (even if initial serology is negative!)!",
-      "rule_en": "Syphilis Contact Management (PHAC 90-Day Rule!): Sexual partners exposed within 90 DAYS of primary, secondary, or early latent syphilis → TREAT EMPIRICALLY NOW (Benzathine PCN G 2.4 MU IM × 1!) + test! Do NOT wait for positive serology (window period!).",
-      "rule_ar": "التعامل مع شريك الزهري (قاعدة 90 يوماً — PHAC): أي مخالط خلال آخر 90 يوماً لزهري معدي ← علاج تجريبي فوري (حقنة benzathine PCN G 2.4 MU عضل) مع التحليل حتى لو السيرولوجي سلبي!",
+      "rule_en": "Syphilis Contact Management (PHAC 90-Day Rule):\nSexual partners exposed within 90 DAYS of primary, secondary, or early latent syphilis must be treated EMPIRICALLY NOW (benzathine PCN G 2.4 MU IM × 1) alongside serology testing.\nDo NOT wait for positive serology because of the window period.",
+      "rule_ar": "التعامل مع شريك الزهري (قاعدة 90 يوماً — PHAC):\nأي مخالط خلال آخر 90 يوماً لزهري معدي يُعالج تجريبياً فوراً (حقنة benzathine PCN G 2.4 MU عضل) مع إجراء التحليل حتى لو السيرولوجي سلبي بسبب فترة النافذة.",
       "trap_en": "Classic window-period trap! Negative serology at 3 weeks ≠ uninfected — treat contacts within 90 DAYS empirically!",
       "gold": true
     },
@@ -8686,12 +8688,12 @@
         "D": "Oral penicillin V is completely inadequate for syphilis treatment.\nالبنسلين V بالفم لا يعالج الزهري.",
         "E": "Giving ANY fraction IV is potentially fatal!\nأي جزء بالوريد قاتل!"
       },
-      "trap_ar": "فرّق بين الاتنين: aqueous PCN G = وريدي (زهري مخ/عين) | benzathine PCN G = عضل عميق فقط!",
+      "trap_ar": "فرّق بين الاتنين: aqueous PCN G للوريد (زهري مخ وعين)، بينما benzathine PCN G للعضل العميق فقط والوريد قاتل.",
       "source": "PEBC 2026 Original QB (ID-05, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "NEVER-EVER FATAL MEDICATION-ERROR CATCH! Benzathine penicillin G (Bicillin® L-A) is a milky white, viscous crystalline depot suspension intended for DEEP INTRAMUSCULAR (IM) injection ONLY! Giving it INTRAVENOUSLY (IV) — even diluted or 'half IV' — causes fatal micro-embolization, pulmonary embolism, cardiopulmonary arrest, and instant death! Pharmacist action: STOP immediately and verify deep IM administration only!",
-      "rule_en": "Benzathine Penicillin G — DEEP IM ONLY (ISMP High-Alert Fatal Route Error!): Viscous depot suspension → IV administration causes cardiopulmonary arrest, embolization & DEATH! NEVER dilute for IV push, NEVER give 'half IV'! (Same fatal IV-route warning applies to benzathine/procaine penicillins, depot antipsychotics, & SC apomorphine!).",
+      "rule_en": "Benzathine Penicillin G — DEEP IM ONLY (ISMP High-Alert Fatal Route Error):\nViscous depot suspension: IV administration causes cardiopulmonary arrest, embolization, and DEATH.\nNEVER dilute for IV push and NEVER give \"half IV\".\nSame fatal IV-route warning applies to procaine penicillin, depot antipsychotics, and SC apomorphine.",
       "rule_ar": "تحذير قاتل: benzathine penicillin G عضل عميق فقط (Deep IM)! إعطاؤها بالوريد يسبب جلطة وتوقف قلب ووفاة فورية!",
       "trap_en": "Note: IV aqueous (crystalline) penicillin G = neurosyphilis; IM benzathine penicillin G = early/late syphilis! Never mix up the two formulations!",
       "gold": true
@@ -8715,14 +8717,14 @@
         "D": "10 days is inadequate for LGV.\n10 أيام غير كافية.",
         "E": "Single-dose azithromycin does NOT eradicate LGV!\nجرعة واحدة لا تعالج الـ LGV!"
       },
-      "trap_ar": "احفظ سلّم الـ doxycycline: كلاميديا = 7 أيام | زهري مبكر = 14 يوم | LGV = 21 يوم | زهري متأخر = 28 يوم!",
+      "trap_ar": "احفظ سلّم الـ doxycycline: كلاميديا 7 أيام، زهري مبكر 14 يوماً، LGV 21 يوماً، وزهري متأخر 28 يوماً.",
       "source": "PEBC 2026 Original QB (ID-05, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Lymphogranuloma venereum (LGV — Chlamydia trachomatis genotypes L1, L2, L3, presenting with proctitis/painful inguinal buboes!) requires THREE TIMES the usual chlamydia duration! Per PHAC Chlamydia & LGV Guide (Nov 27, 2025): doxycycline 100 mg PO BID for 21 DAYS (plus TOC at 3 weeks post-treatment + repeat screening at 3 months!).",
-      "rule_en": "PHAC Chlamydia vs LGV Durations (canada.ca, Nov 27, 2025): Routine anogenital CT → Doxycycline 100 mg BID × 7 DAYS (preferred for rectal CT!) OR Azithromycin 1 g PO × 1. LGV (L1/L2/L3 proctitis/buboes!) → Doxycycline 100 mg BID × 21 DAYS! TOC at 3 WEEKS for ALL LGV (+ pregnant/suboptimal adherence/alt regimen/prepubertal CT); repeat screen at 3 MONTHS for all CT!",
-      "rule_ar": "مدد الكلاميديا مقابل LGV (PHAC نوفمبر 2025): كلاميديا عادية ← doxycycline 7 أيام (مفضّل للمستقيم) أو azithromycin 1 جم مرة! LGV ← doxycycline 21 يوماً! فحص شفاء بعد 3 أسابيع للـ LGV والحامل، وإعادة فحص لكل الكلاميديا بعد 3 شهور!",
-      "trap_en": "Memorize the exact triad of doxycycline durations: Non-LGV CT = 7 d | Early syphilis alt = 14 d | LGV = 21 d (Late syphilis alt = 28 d)!",
+      "rule_en": "PHAC Chlamydia vs LGV Durations (canada.ca, Nov 27, 2025):\nRoutine anogenital chlamydia: doxycycline 100 mg BID × 7 DAYS (preferred for rectal chlamydia) OR azithromycin 1 g PO × 1.\nLGV (L1/L2/L3 proctitis or buboes): doxycycline 100 mg BID × 21 DAYS.\nTOC at 3 weeks for ALL LGV (plus pregnant, suboptimal adherence, alternative regimen, or prepubertal CT); repeat screen at 3 months for all CT.",
+      "rule_ar": "مدد الكلاميديا مقابل LGV (PHAC نوفمبر 2025):\nكلاميديا عادية: doxycycline لمدة 7 أيام (مفضّل للمستقيم) أو azithromycin 1 جم مرة واحدة.\nLGV: doxycycline لمدة 21 يوماً.\nفحص الشفاء بعد 3 أسابيع لكل LGV والحامل، وإعادة فحص لكل الكلاميديا بعد 3 شهور.",
+      "trap_en": "Memorize the doxycycline ladder: non-LGV chlamydia is 7 days, early syphilis alternative is 14 days, LGV is 21 days, and late syphilis alternative is 28 days.",
       "gold": true
     },
     {
@@ -8744,14 +8746,14 @@
         "C": "Mild pain and low-grade temperature 37.8 °C meet criteria for outpatient IM ceftriaxone + PO doxycycline + metronidazole!\nالحالة البسيطة تُعالج بالخارج.",
         "E": "Positive Chlamydia alone does not mandate inpatient admission.\nإيجابية الكلاميديا وحدها لا تستلزم المستشفى."
       },
-      "trap_ar": "المقارنة الشهيرة: حامل بـ PID = مستشفى | لولب بـ PID = يفضل مكانه ونعالج!",
+      "trap_ar": "المقارنة الشهيرة: حامل بـ PID تحتاج مستشفى فوراً، بينما اللولب بـ PID يفضل مكانه ونعالج ونقيّم بعد 48–72 ساعة.",
       "source": "PEBC 2026 Original QB (ID-05, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Per PHAC / SOGC Pelvic Inflammatory Disease (PID) guidelines, HOSPITAL ADMISSION for IV antibiotics (e.g., IV cefoxitin/ceftriaxone + doxycycline ± metronidazole) IS indicated for: PREGNANCY (here 10 weeks! — severe risk of fetal loss, sepsis, ectopic complications!), tubo-ovarian abscess, severe illness/high fever/vomiting, inability to tolerate PO, failed outpatient therapy, or surgical emergencies (appendicitis)! IMPORTANT PEBC TRAP: having an IUD in place is NOT a reason to admit (and do NOT routinely remove the IUD immediately — reassess after 48–72 h of antibiotics!).",
-      "rule_en": "PID Hospital Admission Criteria (PHAC / Canada): ADMIT for IV therapy if → PREGNANCY, tubo-ovarian abscess, severe illness/high fever/vomiting/unable to tolerate PO, failed outpatient Rx, or cannot rule out surgical emergency! NOT an admission criterion: age 19, uncomplicated Chlamydia, mild fever 37.8 °C, OR IUD in place (leave IUD in & re-evaluate at 48–72 h!)!",
+      "rule_en": "PID Hospital Admission Criteria (PHAC / Canada):\nADMIT for IV therapy if: PREGNANCY, tubo-ovarian abscess, severe illness/high fever/vomiting or unable to tolerate PO, failed outpatient therapy, or unable to rule out surgical emergency.\nNOT admission criteria: age 19, uncomplicated chlamydia, mild fever 37.8 °C, OR an IUD in place (leave IUD in and reassess in 48–72 h).",
       "rule_ar": "معايير دخول المستشفى في التهاب الحوض (PID): الحمل، خراج، حالة شديدة/قيء، فشل العلاج بالبيت! أما وجود اللولب (IUD) فليس سبباً للدخول ولا يُزال فوراً!",
-      "trap_en": "Every exam swaps 'IUD in place' vs 'pregnant' — PREGNANCY = ADMIT | IUD = leave in & reassess at 48–72 h!",
+      "trap_en": "Classic exam swap: PREGNANCY with PID requires hospital admission, whereas an IUD in place stays in while treating and reassessing at 48–72 h.",
       "gold": true
     },
     {
@@ -8766,21 +8768,21 @@
         "E": "Penicillin V × 10 days"
       },
       "ans": "A",
-      "why_ar": "بكتيريا Mycoplasma genitalium ملهاش جدار خلوي (فكل الـ beta-lactams بتفشل!)، وكمان مقاومتها للـ azithromycin عالية جداً! لو التهاب مجرى البول فضِل بعد azithromycin 1 جم ← الخط التاني المعتمد في كندا هو moxifloxacin 400 مجم مرة يومياً لمدة 7 أيام!",
+      "why_ar": "بكتيريا Mycoplasma genitalium ملهاش جدار خلوي (فكل الـ beta-lactams بتفشل ضدها)، وكمان مقاومتها للـ azithromycin عالية جداً.\nلو التهاب مجرى البول فضِل بعد azithromycin 1 جم، الخط التاني المعتمد في كندا هو moxifloxacin 400 مجم مرة يومياً لمدة 7 أيام.",
       "wrong": {
         "B": "Repeating azithromycin 1 g fails again against macrolide-resistant M. genitalium!\nتكرار azithromycin يفشل مرة تانية بسبب المقاومة!",
         "C": "Ceftriaxone treats gonorrhea — M. genitalium has NO cell wall, so ceftriaxone is 0% effective!\nالـ ceftriaxone لا يعمل لعدم وجود جدار خلوي!",
         "D": "Metronidazole treats Trichomonas vaginalis and BV, NOT M. genitalium!\nالـ metronidazole للترايكوموناس وليس الميكوبلازما!",
         "E": "Penicillin V is a beta-lactam with zero activity against M. genitalium.\nالبنسلين V غير فعّال تماماً."
       },
-      "trap_ar": "التهاب مجرى بول مستمر بعد azithromycin + M. genitalium = moxifloxacin 7 أيام!",
+      "trap_ar": "التهاب مجرى بول مستمر بعد azithromycin مع M. genitalium: اختر moxifloxacin لمدة 7 أيام.",
       "source": "PEBC 2026 Original QB (ID-05, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Mycoplasma genitalium has NO cell wall (so ALL beta-lactams like ceftriaxone & penicillin FAIL!) AND exhibits VERY high macrolide resistance! When urethritis persists after azithromycin 1 g (confirmed M. genitalium — macrolide failure/resistance!), the Canadian/PHAC recommended next-line therapy is MOXIFLOXACIN 400 mg PO once daily × 7 DAYS (14 d if complicated/PID; note pre-treatment with doxycycline 100 mg BID × 7 d helps lower bacterial load in resistance-guided therapy!).",
-      "rule_en": "Mycoplasma genitalium (Persistent NGU — PHAC Canada): No cell wall → ceftriaxone/penicillins FAIL! High macrolide resistance → after azithromycin failure/resistance, switch to MOXIFLOXACIN 400 mg PO OD × 7 DAYS (14 d if PID/complicated)! (Metronidazole treats Trichomonas/BV, NOT M. genitalium!).",
-      "rule_ar": "علاج Mycoplasma genitalium: لا جدار خلوي (فشل ceftriaxone والبنسلين)! بعد فشل azithromycin ← moxifloxacin 400 مجم يومياً لمدة 7 أيام!",
-      "trap_en": "Remember the persistent-urethritis pivot: failed azithromycin + M. genitalium → MOXIFLOXACIN 400 mg OD × 7 days!",
+      "rule_en": "Mycoplasma genitalium (Persistent NGU — PHAC Canada):\nLacks a cell wall, so ceftriaxone and penicillins FAIL.\nHigh macrolide resistance: after azithromycin failure or resistance, switch to moxifloxacin 400 mg PO OD × 7 days (14 days if PID or complicated).\nMetronidazole treats Trichomonas and BV, NOT M. genitalium.",
+      "rule_ar": "علاج Mycoplasma genitalium:\nلا يوجد جدار خلوي (فشل ceftriaxone والبنسلين).\nبعد فشل azithromycin، انتقل إلى moxifloxacin 400 مجم يومياً لمدة 7 أيام.",
+      "trap_en": "Remember the persistent-urethritis pivot: failed azithromycin with confirmed M. genitalium switches to moxifloxacin 400 mg OD × 7 days.",
       "gold": true
     },
     {
@@ -8807,7 +8809,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Read 'INCORRECT'! Taking doxycycline at bedtime lying down is the #1 WRONG instruction because it lodges in the esophagus and causes painful, ulcerating PILL ESOPHAGITIS! All the other four counseling points (full glass of water, stay upright ≥30 minutes, sunscreen for photosensitivity, separate from iron/antacids!) are 100% CORRECT!",
-      "rule_en": "Doxycycline Safety Verification: CORRECT = Full glass of water | Upright ≥30 min | Sunscreen/shade | Separate 2–3 h from Ca2+/Fe2+/Mg2+/antacids! INCORRECT = 'Take at bedtime lying down!' (pill esophagitis!).",
+      "rule_en": "Doxycycline Safety Verification:\nCorrect counseling: take with a full glass of water, stay upright ≥ 30 min, use sunscreen/shade, and separate 2–3 h from calcium, iron, magnesium, and antacids.\nIncorrect advice: taking it at bedtime lying down (causes pill esophagitis).",
       "rule_ar": "أخطر خطأ في نصائح doxycycline: أخذه قبل النوم وأنت نايم (يسبب تقرح المريء!). الصح: كوب ماء كامل، وضع رأسي 30 دقيقة، واقي شمس، فصل عن الحديد ومضادات الحموضة!",
       "trap_en": "Spot the negative word 'INCORRECT' — lying down at bedtime with doxycycline = instant ulceration!",
       "gold": true
@@ -8838,7 +8840,7 @@
       "why_en": "Metronidazole (used for trichomoniasis, BV, giardia, C. diff, intra-abdominal/anaerobic infections!) classically carries Canadian Health Canada PM labeling to AVOID ALCOHOL during therapy AND for 24–72 hours after finishing (disulfiram-like reaction: severe nausea, vomiting, flushing, headache, cramps, palpitations — note recent reviews debate its exact frequency, BUT on the Canadian PEBC always advise avoiding alcohol during and after therapy!).",
       "rule_en": "Metronidazole Counseling Checklist (Health Canada PM / PEBC): (1) AVOID ALCOHOL during therapy AND for 24–72 h after finishing (disulfiram-like reaction!). (2) Metallic taste & harmless dark/reddish-brown urine. (3) Trichomoniasis = treat ALL current sexual partners concurrently (2 g PO × 1 OR 500 mg BID × 7 d — note 7 d preferred in females/HIV!). (4) Raises warfarin INR (CYP2C9)!",
       "rule_ar": "نصائح metronidazole: (1) ممنوع الكحول أثناء العلاج ولمدة 24–72 ساعة بعده (تفاعل disulfiram!). (2) طعم معدني وتغير لون البول للغامق. (3) في الترايكوموناس: عالج الشريك أيضاً! (4) يرفع INR مع الوارفارين!",
-      "trap_en": "Classic Canadian exam pairing: Metronidazole + Alcohol = disulfiram-like reaction → avoid during AND 24–72 h after finishing!",
+      "trap_en": "Classic Canadian exam pairing: metronidazole with alcohol causes a disulfiram-like reaction, so avoid alcohol during treatment and for 24–72 h after finishing.",
       "gold": true
     },
     {
@@ -8860,14 +8862,14 @@
         "D": "Oral antivirals significantly shorten lesion healing, viral shedding, and pain in a first episode — treat!\nالمضاد الفيروسي يقلل الألم ومدة الشفاء بوضوح.",
         "E": "Famciclovir 125 mg BID × 5 days is a recurrent-episode regimen (first episode = 250 mg TID × 7–10 d!).\n125 مجم × 5 أيام للمتكررة وليس الأولى!"
       },
-      "trap_ar": "علّم على 'First episode'! أول نوبة = 1 جم مرتين × 10 أيام | متكررة = 500 مجم مرتين × 3 أيام!",
+      "trap_ar": "علّم على كلمة أول نوبة: أول نوبة 1 جم مرتين لمدة 10 أيام، بينما المتكررة 500 مجم مرتين لمدة 3 أيام.",
       "source": "PEBC 2026 Original QB (ID-05, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "Distinguish FIRST clinical episode vs RECURRENT episode of genital herpes (HSV)! FIRST episode (longer, more severe, systemic symptoms!) → VALACYCLOVIR 1 g PO BID × 10 DAYS (or acyclovir 400 mg TID × 7–10 d, or famciclovir 250 mg TID × 7–10 d)! Look at options C and E: valacyclovir 500 mg BID × 3 d and famciclovir 125 mg BID × 5 d are shorter RECURRENT episodic regimens — inadequate for a first episode! Topical acyclovir 5% cream is ineffective!",
-      "rule_en": "Genital Herpes (HSV) Valacyclovir Dosing (PHAC Canada): FIRST episode → 1 g PO BID × 7–10 DAYS! RECURRENT episode → 500 mg PO BID × 3 DAYS (start at prodrome!)! SUPPRESSIVE (≥6 outbreaks/yr or serodiscordant!) → 500 mg OD (1 g OD if ≥10/yr or HIV)! Topical acyclovir cream = INEFFECTIVE (do NOT recommend!)!",
-      "rule_ar": "جرعات valacyclovir للهربس التناسلي (كندا): أول نوبة ← 1 جم مرتين يومياً لمدة 7–10 أيام! نوبة متكررة ← 500 مجم مرتين لمدة 3 أيام! وقائي يومي ← 500 مجم مرة يومياً! الكريم الموضعي غير فعّال!",
-      "trap_en": "Always circle 'FIRST episode' vs 'recurrent'! First = 1 g BID × 10 d | Recurrent = 500 mg BID × 3 d!",
+      "why_en": "Distinguish FIRST clinical episode vs RECURRENT episode of genital herpes (HSV).\nFIRST episode (longer, more severe, systemic symptoms): choose valacyclovir 1 g PO BID × 10 days (or acyclovir 400 mg TID × 7–10 d, or famciclovir 250 mg TID × 7–10 d).\nOptions C and E (valacyclovir 500 mg BID × 3 d and famciclovir 125 mg BID × 5 d) are shorter RECURRENT episodic regimens and inadequate for a first episode. Topical acyclovir 5% cream is ineffective.",
+      "rule_en": "Genital Herpes (HSV) Valacyclovir Dosing (PHAC Canada):\nFirst episode: 1 g PO BID × 7–10 days.\nRecurrent episode: 500 mg PO BID × 3 days (start at prodrome).\nSuppressive (≥ 6 outbreaks/yr or serodiscordant): 500 mg OD (1 g OD if ≥ 10/yr or HIV).\nTopical acyclovir cream is ineffective and should NOT be recommended.",
+      "rule_ar": "جرعات valacyclovir للهربس التناسلي (كندا):\nأول نوبة: 1 جم مرتين يومياً لمدة 7–10 أيام.\nنوبة متكررة: 500 مجم مرتين يومياً لمدة 3 أيام.\nوقائي يومي: 500 مجم مرة يومياً. الكريم الموضعي غير فعّال.",
+      "trap_en": "Always check whether the stem says FIRST episode (1 g BID × 10 d) or recurrent episode (500 mg BID × 3 d).",
       "gold": true
     },
     {
@@ -8894,8 +8896,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "In PREGNANCY, most patient-applied topical wart medications are AVOIDED/CONTRAINDICATED: podophyllin resin and podofilox (teratogenic/fetal toxicity!), AND imiquimod 5% cream (avoid due to limited pregnancy safety data — also avoid sinecatechins!). Safe provider-administered options in pregnancy = CRYOTHERAPY (liquid nitrogen) or trichloroacetic acid (TCA)! (And remember: HPV vaccination is also deferred until postpartum!).",
-      "rule_en": "Anogenital Warts in Pregnancy (PHAC Canada): SAFE (provider-applied!) → CRYOTHERAPY (liquid nitrogen) or TCA/BCA! AVOID/CI → Podophyllin resin, Podofilox (teratogenic/embryotoxic!), Imiquimod 5% cream (avoid!), Sinecatechins! (Doxycycline does NOT treat viral HPV warts!).",
-      "rule_ar": "الثآليل التناسلية في الحمل (كندا): الآمن ← الكي بالتبريد (cryotherapy) أو TCA! الممنوع ← podophyllin، podofilox، imiquimod، sinecatechins!",
+      "rule_en": "Anogenital Warts in Pregnancy (PHAC Canada):\nSafe (provider-applied): cryotherapy (liquid nitrogen) or TCA/BCA.\nAvoid/contraindicated: podophyllin resin, podofilox (teratogenic/embryotoxic), imiquimod 5% cream, and sinecatechins.\nDoxycycline does NOT treat viral HPV warts.",
+      "rule_ar": "الثآليل التناسلية في الحمل (كندا):\nالآمن: الكي بالتبريد (cryotherapy) أو TCA.\nالممنوع: podophyllin، podofilox، imiquimod، وsinecatechins.",
       "trap_en": "Pregnant + genital warts = CRYOTHERAPY (or TCA) — cross out ALL topical prescription creams/resins (imiquimod, podofilox, podophyllin)!",
       "gold": true
     },
@@ -8925,7 +8927,7 @@
       "why_en": "Doxycycline post-exposure prophylaxis (doxy-PEP) — studied mainly in MSM and transgender women to slash chlamydia (~78%), syphilis (~77%), and modestly gonorrhea (~22%)! Standard regimen: take DOXYCYCLINE 200 mg PO as a SINGLE dose within 72 hours (ideally within 24 h!) after condomless sex — and NEVER exceed a maximum of 200 mg in any 24-hour period! (Always pair with HIV PrEP/testing, STI screening q3–6 mo, and pill-esophagitis/sunscreen/cation counseling!).",
       "rule_en": "Doxy-PEP Standard Dosing & Safety (2024–2026 Canadian Context): 200 mg PO SINGLE dose within 72 h after condomless sex (ideally ≤24 h); HARD MAX = 200 mg per 24 HOURS! Highest benefit for chlamydia & syphilis (modest for gonorrhea — check antimicrobial resistance!). Counsel: full glass of water, upright ≥30 min, sunscreen, separate from Ca2+/Fe2+/Mg2+!",
       "rule_ar": "جرعة doxy-PEP: 200 مجم جرعة واحدة خلال 72 ساعة! الحد الأقصى 200 مجم خلال 24 ساعة! (مع نصائح الماء والوقوف وواقي الشمس والفصل عن الكالسيوم!).",
-      "trap_en": "Easy modern STI number: Doxy-PEP = 200 mg within 72 h | MAX = 200 mg in 24 h!",
+      "trap_en": "Easy modern STI number: doxy-PEP is 200 mg PO once within 72 h, with a HARD MAX of 200 mg in 24 h.",
       "gold": true
     },
     {
@@ -8947,14 +8949,14 @@
         "C": "Oil-based lubricants (petroleum jelly, baby oil) rapidly degrade LATEX condoms causing breakage!\nالمزلقات الزيتية تذوّب اللاتكس وتقطعه!",
         "D": "Double-condom use creates friction that dramatically INCREASES tearing/slippage!\nاستخدام واقيين معاً يزيد احتمال القطع بسبب الاحتكاك!"
       },
-      "trap_ar": "ثلاث قواعد أساسية: lambskin لا يحمي | الزيتي يقطع اللاتكس | واقيان معاً يقطعان!",
+      "trap_ar": "ثلاث قواعد أساسية: lambskin لا يحمي، المزلق الزيتي يقطع اللاتكس، وواقيان معاً يقطعان.",
       "source": "PEBC 2026 Original QB (ID-05, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "LATEX or POLYURETHANE (and polyisoprene!) condoms protect reliably against HIV and most STIs when used consistently and correctly! By contrast, natural-membrane (LAMBSKIN) condoms have microscopic pores large enough for viruses (HIV, HBV, HSV, HPV!) to pass straight through — they prevent pregnancy ONLY, NOT STIs! Bonus condom rules: NEVER use oil-based lubricants (Vaseline®, baby oil!) with latex (degrades latex → breakage! Use water- or silicone-based!), and NEVER double-bag two condoms (friction causes tearing!)!",
-      "rule_en": "Condom Safety Rules (PEBC Classic!): Protect against HIV/STIs → LATEX, POLYURETHANE, or polyisoprene! Do NOT protect against HIV/STIs → LAMBSKIN (natural membrane — viral pores!). Lubricant w/ latex → WATER- or SILICONE-based ONLY (oil/Vaseline breaks latex!). NEVER use 2 condoms together (friction tears them!)!",
-      "rule_ar": "قواعد الواقي الذكري: يحمي من العدوى ← لاتكس أو بولي يوريثان! لا يحمي ← lambskin (مسام تعدّي الفيروسات!). المزلق مع اللاتكس ← مائي أو سيليكون فقط (الزيتي يقطعه!). ممنوع اتنين فوق بعض!",
-      "trap_en": "Classic counseling trio: Lambskin ≠ HIV protection | Oil lube breaks latex | Two condoms tear!",
+      "why_en": "Latex, polyurethane, and polyisoprene condoms protect reliably against HIV and most STIs when used consistently and correctly.\nNatural-membrane (lambskin) condoms have microscopic pores large enough for viruses (HIV, HBV, HSV, HPV) to pass through — they prevent pregnancy ONLY, NOT STIs.\nAlso: NEVER use oil-based lubricants (Vaseline®, baby oil) with latex (degrades latex; use water- or silicone-based), and NEVER wear two condoms together (friction causes tearing).",
+      "rule_en": "Condom Safety Rules (PEBC Classic):\nProtect against HIV/STIs: latex, polyurethane, or polyisoprene.\nDo NOT protect against HIV/STIs: lambskin (natural membrane with viral-sized pores).\nLubricant with latex: water- or silicone-based ONLY (oil/Vaseline breaks latex).\nNEVER use two condoms together because friction tears them.",
+      "rule_ar": "قواعد الواقي الذكري:\nيحمي من العدوى: لاتكس أو بولي يوريثان أو بولي أيزوبرين.\nلا يحمي: lambskin لأن مسامه تعدّي الفيروسات.\nالمزلق مع اللاتكس: مائي أو سيليكون فقط (الزيتي يقطعه). وممنوع واقيين فوق بعض.",
+      "trap_en": "Classic counseling trio: lambskin does NOT block HIV, oil-based lube breaks latex, and wearing two condoms together tears them.",
       "gold": true
     },
     {
@@ -8998,10 +9000,10 @@
         "E": "Lab error"
       },
       "ans": "B",
-      "why_ar": "متابعة نجاح علاج الزهري بتكون بتحليل RPR (مش التحاليل الدائمة زي EIA/TP-PA اللي بتفضل إيجابية مدى الحياة!)! معيار النجاح الكندي هو نزول 4 أضعاف (تخفيفين)! هنا نزل من 1:64 إلى 1:16 (64 → 32 → 16 = 4 أضعاف!) خلال 6 شهور ← يعني استجابة ممتازة وناجحة! ونكمّل المتابعة عند 12 شهراً.",
+      "why_ar": "متابعة نجاح علاج الزهري بتكون بتحليل RPR (مش التحاليل الدائمة زي EIA وTP-PA اللي بتفضل إيجابية مدى الحياة).\nمعيار النجاح الكندي هو نزول 4 أضعاف (تخفيفين). هنا نزل من 1:64 إلى 1:32 ثم 1:16 (4 أضعاف) خلال 6 شهور، يعني استجابة ممتازة وناجحة، ونكمّل المتابعة عند 12 شهراً.",
       "wrong": {
-        "A": "1:64 → 1:16 IS a 4-fold (two-dilution) decrease — that means SUCCESS, NOT failure!\nالنزول من 1:64 لـ 1:16 يعني 4 أضعاف (نجاح مش فشل!).",
-        "C": "Reinfection shows a 4-fold RISE in titre (e.g., 1:16 → 1:64!), not a 4-fold fall!\nالعدوى الجديدة بتظهر بصعود 4 أضعاف وليس نزول!",
+        "A": "1:64 down to 1:16 IS a 4-fold (two-dilution) decrease, which means SUCCESS, NOT failure.\nالنزول من 1:64 إلى 1:16 يعني 4 أضعاف (نجاح مش فشل).",
+        "C": "Reinfection appears as a 4-fold RISE in titre (e.g., 1:16 up to 1:64), not a 4-fold fall.\nالعدوى الجديدة بتظهر بصعود 4 أضعاف وليس نزول.",
         "D": "Neurosyphilis workup is indicated for neurologic/ocular symptoms or treatment failure — not an adequate 4-fold drop!\nلا حاجة لفحص زهري المخ مع هذه الاستجابة الجيدة.",
         "E": "A clean 4-fold drop at 6 months is classic expected biological response, not a lab error.\nالنتيجة منطقية وطبيعية تماماً."
       },
@@ -9009,10 +9011,10 @@
       "source": "PEBC 2026 Original QB (ID-05, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "Non-treponemal syphilis titres (RPR / VDRL!) track treatment response using a TWO-DILUTION (FOURFOLD!) rule! Going from 1:64 → 1:32 (2-fold) → 1:16 (4-fold!) at 6 months is an ADEQUATE treatment response! (Remember: treponemal tests like EIA/TP-PA stay positive for LIFE — NEVER use them to monitor cure! Continue RPR monitoring at 3, 6, 12 months per PHAC!).",
-      "rule_en": "Syphilis Serology Follow-Up (PHAC Canada): Non-treponemal (RPR/VDRL) = monitor response! ADEQUATE = ≥4-FOLD (2-dilution!) DROP (e.g., 1:64 → 1:16, or 1:32 → 1:8!). FAILURE / REINFECTION = ≥4-fold RISE (e.g., 1:16 → 1:64!) or failure to drop ≥4-fold within 6–12 mo (early) / 12–24 mo (late)! Treponemal tests (EIA/TP-PA/FTA-ABS) stay POSITIVE FOR LIFE!",
-      "rule_ar": "تفسير متابعة الزهري (RPR): نجاح = نزول ≥4 أضعاف (تخفيفين! مثل 1:64 ← 1:16)! فشل أو عدوى جديدة = صعود ≥4 أضعاف! تحاليل TP-PA/EIA تفضل إيجابية مدى الحياة!",
-      "trap_en": "Dilution math check! 1:64 → 1:32 = 2-fold | 1:64 → 1:16 = 4-fold (ADEQUATE!)! (Always check SAME test type, RPR vs RPR!).",
+      "why_en": "Non-treponemal syphilis titres (RPR/VDRL) track treatment response using a two-dilution (fourfold) rule.\nGoing from 1:64 down to 1:32 (2-fold) and then 1:16 (4-fold) at 6 months is an ADEQUATE treatment response.\nTreponemal tests (EIA/TP-PA) stay positive for LIFE, so NEVER use them to monitor cure. Continue RPR monitoring at 3, 6, and 12 months per PHAC.",
+      "rule_en": "Syphilis Serology Follow-Up (PHAC Canada):\nMonitor response with non-treponemal tests (RPR/VDRL).\nAdequate response: ≥ 4-fold (2-dilution) drop (e.g., 1:64 down to 1:16, or 1:32 down to 1:8).\nFailure or reinfection: ≥ 4-fold rise (e.g., 1:16 up to 1:64) or failure to drop ≥ 4-fold within 6–12 mo (early) or 12–24 mo (late).\nTreponemal tests (EIA/TP-PA/FTA-ABS) remain POSITIVE FOR LIFE.",
+      "rule_ar": "تفسير متابعة الزهري (RPR):\nنجاح العلاج: نزول ≥ 4 أضعاف (تخفيفين، مثل 1:64 إلى 1:16).\nفشل أو عدوى جديدة: صعود ≥ 4 أضعاف.\nتحاليل TP-PA وEIA تفضل إيجابية مدى الحياة فلا تُستخدم للشفاء.",
+      "trap_en": "Check dilution math carefully: 1:64 down to 1:32 is only 2-fold, whereas 1:64 down to 1:16 is 4-fold (ADEQUATE). Always compare the same test type (RPR vs RPR).",
       "gold": true
     },
     {
@@ -9034,13 +9036,13 @@
         "C": "Erythromycin strongly prolongs QT (AND inhibits CYP3A4, spiking methadone levels!).\nالـ erythromycin يطيل QT ويرفع مستوى الميثادون!",
         "E": "Moxifloxacin carries the HIGHEST QT-prolongation risk among fluoroquinolones!\nالـ moxifloxacin أخطر كينولون على QT!"
       },
-      "trap_ar": "سؤال عبقري يربط الميثادون (CNS-12) بالكلاميديا (ID-05) ← doxycycline آمن على القلب!",
+      "trap_ar": "سؤال ممتاز يربط الميثادون (CNS-12) بالكلاميديا (ID-05): اختر doxycycline لأنه آمن على القلب.",
       "source": "PEBC 2026 Original QB (ID-05, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-05 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "All THREE macrolides/fluoroquinolones in the distractors — azithromycin, erythromycin, levofloxacin, AND moxifloxacin — PROLONG the QTc interval! On top of METHADONE (a classic strong QT-prolonging drug!), adding any of them compounds Torsades de Pointes risk! DOXYCYCLINE 100 mg PO BID × 7 DAYS is BOTH first-line for chlamydia (PHAC Nov 2025!) AND completely free of QT prolongation — the clear BEST choice!",
       "rule_en": "Chlamydia + Prolonged QTc / Methadone: FIRST-LINE = DOXYCYCLINE 100 mg PO BID × 7 DAYS (ZERO QT prolongation!). AVOID QT-prolonging alternatives: Azithromycin, Erythromycin, Levofloxacin, Moxifloxacin! (Also recall methadone + clarithromycin/fluconazole = double hit: ↑CYP3A4 levels + ↑QT!).",
-      "rule_ar": "الكلاميديا مع إطالة QT أو methadone: الاختيار الأول ← doxycycline 100 مجم مرتين × 7 أيام (صفر تأثير على QT!). تجنب: azithromycin، erythromycin، levofloxacin، moxifloxacin!",
+      "rule_ar": "الكلاميديا مع إطالة QT أو methadone:\nالاختيار الأول هو doxycycline 100 مجم مرتين يومياً لمدة 7 أيام (صفر تأثير على QT).\nتجنب azithromycin، erythromycin، levofloxacin، وmoxifloxacin.",
       "trap_en": "Cross-topic gem combining CNS-12 (methadone QT!) + ID-05 (chlamydia 1st-line!). Doxycycline = ZERO QT risk!",
       "gold": true
     },
