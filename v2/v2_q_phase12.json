@@ -510,17 +510,22 @@
         "E": "Answering phone"
       },
       "ans": "D",
-      "why_ar": "دم = PPE.",
+      "why_ar": "(1) إجراءات مكافحة العدوى الأساسية بتلزم لبس قفازات (Gloves) عند أي احتمال للتعرض للدم أو سوائل الجسم — زي فحص السيولة (INR) بالوخز في الإصبع.",
       "wrong": {
-        "A": "مفيش تعرض لدم أو سوائل.",
-        "B": "مفيش تعرض لدم أو hazardous drug.",
-        "C": "مش لازم إلا للأدوية الخطرة.",
-        "E": "مفيش تعرض لدم أو مواد خطرة."
+        "A": "Checking intact-skin blood pressure does not involve blood exposure.\nقياس الضغط على جلد سليم لا يتضمن دماً.",
+        "B": "Labeling prescription vials does not require gloves.\nطباعة ولصق التذاكر لا تحتاج قفازات.",
+        "C": "Counting routine non-hazardous tablets uses a spatula/tray rather than mandatory gloves.\nعد الحبوب العادية بالملعقة والصينية لا يلزم قفازات.",
+        "E": "Answering the telephone involves no blood/body fluid exposure.\nالرد على الهاتف لا يحتاج قفازات."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "وبالطبع الأدوية الخطرة الكيماوية (زي هيدروكسي يوريا) بتحتاج قفازات كيماوي أيضاً.",
       "source": "Infection control",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Routine universal precautions require disposable GLOVES whenever there is potential contact with BLOOD or body fluids—such as performing point-of-care INR finger-stick testing (and immunizations when blood exposure is likely, per workplace/OSHA standards).",
+      "rule_en": "Gloves required = potential blood/body fluid exposure (e.g., POC INR testing), NOT routine tablet counting or BP checks.",
+      "rule_ar": "لبس القفازات واجب = عند احتمال ملامسة دم أو سوائل جسم (مثل فحص INR بالوخز).",
+      "trap_en": "Note: for hazardous cytotoxic drugs (hydroxyurea, cyclophosphamide), chemotherapy-rated gloves are ALSO required.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-018",
@@ -561,17 +566,22 @@
         "E": "A biological defect; treatment fixes the affected part"
       },
       "ans": "E",
-      "why_ar": "biomedical vs biopsychosocial.",
+      "why_ar": "(1) النموذج الطبي الحيوي (Biomedical model) بينظر للمرض كخلل بيولوجي/عضوي محض، والعلاج هدفه تصليح الجزء المصاب (بدواء أو جراحة). (2) أما النموذج النفسي الاجتماعي الحيوي (Biopsychosocial) فبيدمج العوامل البيولوجية والنفسية والاجتماعية معاً.",
       "wrong": {
-        "A": "ده نموذج تقليدي.",
-        "B": "biopsychosocial.",
-        "C": "مش النموذج البيوطبي.",
-        "D": "ده منظور الصحة العامة."
+        "A": "Spiritual imbalance describes holistic/traditional frameworks, not the biomedical model.\nالخلل الروحي مش النموذج الحيوي.",
+        "B": "Interaction of social and psychological factors describes the BIOPSYCHOSOCIAL model.\nده تعريف النموذج البيونفسي الاجتماعي.",
+        "C": "Focusing only on lifestyle ignores the biomedical focus on cellular/organ pathology.\nمش مجرد نمط حياة.",
+        "D": "Community responsibility reflects social/public-health models rather than biomedical reductionism.\nده منظور الصحة العامة."
       },
-      "trap_ar": "biopsychosocial.",
+      "trap_ar": "الخيار B ده تعريف النموذج النفسي الاجتماعي (Biopsychosocial) مش الحيوي!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The BIOMEDICAL model views disease strictly as a biological/pathophysiological defect in organs or molecules—treatment aims to fix the affected body part (drugs/surgery). (2) By contrast, the BIOPSYCHOSOCIAL model integrates biological, psychological, and social determinants of health.",
+      "rule_en": "Biomedical model = biological defect (fix the part). Biopsychosocial model = biological + psychological + social interaction.",
+      "rule_ar": "النموذج الحيوي (Biomedical) = خلل عضوي وعلاج الجزء المصاب. النموذج الشامل (Biopsychosocial) = تفاعل بيولوجي ونفسي واجتماعي.",
+      "trap_en": "Option B literally defines the BIOPSYCHOSOCIAL model—classic exam swap trap!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-083",
@@ -612,17 +622,22 @@
         "E": "Speech-language pathologist"
       },
       "ans": "E",
-      "why_ar": "speech = SLP.",
+      "why_ar": "(1) طفل عمره 3 سنوات عنده صعوبة في الكلام يُحوّل إلى أخصائي تخاطب ونطق ولغة (Speech-language pathologist - SLP). (أخصائي السمعيات ممكن يقيم السمع كسبب محتمل).",
       "wrong": {
-        "A": "للسمع.",
-        "B": "للسلوك.",
-        "C": "للحركة.",
-        "D": "للمهارات اليومية."
+        "A": "Audiologists evaluate hearing and balance, not direct speech-language therapy.\nأخصائي السمعيات للسمع والتوازن.",
+        "B": "Psychologists address mental/behavioural health rather than primary speech therapy.\nالأخصائي النفسي مش لعلاج النطق.",
+        "C": "Physiotherapists treat gross motor mobility, strength, and gait.\nالعلاج الطبيعي للحركة والعضلات.",
+        "D": "Occupational therapists address fine motor skills and daily living activities.\nالعلاج الوظيفي للأنشطة اليومية."
       },
-      "trap_ar": "audiologist.",
+      "trap_ar": "أسئلة التحويل بين التخصصات سهلة ومضمونة لو عرفت دور كل تخصص!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A 3-year-old with speech or language difficulty should be referred to a SPEECH-LANGUAGE PATHOLOGIST (SLP), who evaluates and treats articulation, language, fluency, voice, and swallowing disorders. (An audiologist screens hearing loss as a contributing cause.)",
+      "rule_en": "Speech/language/swallowing difficulty = Speech-language pathologist (SLP). Hearing = Audiologist. ADLs = OT. Mobility/gait = PT.",
+      "rule_ar": "صعوبات النطق والكلام والبلع = أخصائي تخاطب (SLP). السمع = سمعيات. الأنشطة اليومية = OT. الحركة والقوة = PT.",
+      "trap_en": "PEBC loves interprofessional referral matching—lock in SLP vs audiologist vs OT vs PT!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-100",
@@ -636,17 +651,22 @@
         "E": "CredibleMeds"
       },
       "ans": "D",
-      "why_ar": "Natural Medicines (Comprehensive Database) = المرجع الأساسي للأعشاب والمكملات.",
+      "why_ar": "(1) للأعشاب والمكملات والمنتجات الطبيعية (زي بذور الجريب فروت والأدلة والتفاعلات الدوائية)، قاعدة بيانات Natural Medicines هي المرجع الأساسي المعتمد!",
       "wrong": {
-        "A": "مش مرجع أعشاب.",
-        "B": "أدوية كبار السن.",
-        "C": "لتوافق الحقن.",
-        "E": "لـ QT."
+        "A": "RxFiles provides Canadian drug-comparison charts for conventional therapeutics.\nRxFiles لمقارنة الأدوية العلاجية.",
+        "B": "AGS Beers Criteria identifies potentially inappropriate drugs in older adults.\nBeers لكبار السن.",
+        "C": "Trissel's specializes in IV compatibility and stability.\nTrissel's لتوافق المحاليل الوريدية.",
+        "E": "CredibleMeds specializes in QT-prolonging / torsades drug risk lists.\nCredibleMeds لقائمة أدوية إطالة QT."
       },
-      "trap_ar": "RxFiles.",
+      "trap_ar": "احفظ كل مرجع: RxFiles للمقارنات العلاجية؛ Beers لكبار السن؛ Trissel's لتوافق الوريدي؛ CredibleMeds لأدوية QT!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For natural health products, herbal remedies, and dietary supplements (e.g., grapefruit seed extract evidence, efficacy, and drug interactions), NATURAL MEDICINES database (formerly Natural Medicines Comprehensive Database) is the premier evidence-based reference!",
+      "rule_en": "Herbal / natural product evidence & interactions = Natural Medicines database.",
+      "rule_ar": "مرجع الأعشاب والمنتجات الطبيعية وتفاعلاتها = Natural Medicines database.",
+      "trap_en": "Match each niche reference cleanly: RxFiles = comparative therapeutics; Beers = older adults; Trissel's = IV compatibility; CredibleMeds = QT drugs!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-132",
@@ -660,17 +680,22 @@
         "E": "Ignore"
       },
       "ans": "C",
-      "why_ar": "مشكلة سلوك = كلام مباشر وخاص مع الشخص المعني.",
+      "why_ar": "(1) في إدارة الصيدلية وحل النزاعات، لما فني يشتكي إن صيدلي بيعامله بعدم احترام، أول خطوة للمدير هي التكلم مع الصيدلي مباشرة وبشكل خاص لسماع وجهة نظره وتوضيح السلوك المتوقع والحفاظ على السرية.",
       "wrong": {
-        "A": "عقاب للشاكي.",
-        "B": "إحراج علني.",
-        "D": "ظلم للشاكي.",
-        "E": "المشكلة هتكبر."
+        "A": "Disciplining the technician who raised a legitimate concern discourages psychological safety.\nمعاقبة الفني المشتكي خطأ إداري جسيم.",
+        "B": "Publicly announcing a conflict shames staff and violates privacy/professionalism.\nإعلان الخلاف في اجتماع عام غير مهني.",
+        "D": "Transferring the complainant punishes the wrong party without resolving the conduct.\nنقل الفني يعاقبه بدل حل المشكلة.",
+        "E": "Ignoring workplace disrespect harms morale, teamwork, and patient safety.\nالتجاهل يدمر روح الفريق وسلامة المرضى."
       },
-      "trap_ar": "none.",
+      "trap_ar": "معاقبة الشاكي أو الفضح في اجتماع عام أو التجاهل كلها غلط إدارياً.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In pharmacy management and conflict resolution, when a technician reports disrespectful behaviour by a pharmacist, the manager's FIRST step is to speak DIRECTLY and PRIVATELY with the pharmacist involved to gather both perspectives calmly, address expectations, and preserve confidentiality and workplace respect.",
+      "rule_en": "Interpersonal workplace conflict = speak directly and PRIVATELY with the involved person first (never public meeting or immediate punishment).",
+      "rule_ar": "خلاف سلوكي بالعمل = تكلم مباشرة وبخصوصية مع الشخص المعني أولاً (مش قدام الموظفين ولا عقاب فوري).",
+      "trap_en": "Punishing the complainant (A/D), shaming publicly (B), or ignoring (E) all violate constructive HR management!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-133",
@@ -684,17 +709,22 @@
         "E": "Find reasons to fire"
       },
       "ans": "C",
-      "why_ar": "تقييم الأداء أداة تطوير مش عقاب.",
+      "why_ar": "(1) الهدف الأساسي من تقييم أداء الموظف هو مساعدته يتطور ويتحسن من خلال تغذية راجعة بناءة وتحديد أهداف واضحة — مش العقاب أو البحث عن سبب للفصل.",
       "wrong": {
-        "A": "مش الهدف.",
-        "B": "مش الهدف.",
-        "D": "الهدف التحسين مش العقاب.",
-        "E": "مش الهدف."
+        "A": "Paperwork is just documentation, not the core purpose of performance reviews.\nالورقيات مجرد وسيلة توثيق مش الهدف.",
+        "B": "Cutting salaries is not the goal of constructive performance reviews.\nمش لتخفيض الرواتب.",
+        "D": "Reviews focus on growth and coaching, not punishing mistakes.\nمش للعقاب.",
+        "E": "Reviews aim to retain and improve employees, not hunt for firing pretexts.\nمش لتدبير أسباب فصل."
       },
-      "trap_ar": "none.",
+      "trap_ar": "في أسئلة الإدارة الكندية، اختار دايماً الإجابة البناءة الداعمة للتطوير.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The primary constructive PURPOSE of an employee performance review is to help the employee IMPROVE through balanced feedback, coaching, recognizing strengths, and setting clear achievable development goals—NOT punishment or firing justification.",
+      "rule_en": "Employee performance review primary purpose = development, constructive feedback, and goal-setting to help employee improve.",
+      "rule_ar": "الهدف الأساسي لتقييم الأداء = التطوير والتوجيه ووضع أهداف للتحسن (وليس العقاب).",
+      "trap_en": "Always pick the supportive coaching/growth answer on Canadian pharmacy management MCQs.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-134",
@@ -708,17 +738,22 @@
         "E": "Skip counselling"
       },
       "ans": "B",
-      "why_ar": "التفويض للفني المرخص بيوفر وقت الصيدلي للحاجات الإكلينيكية.",
+      "why_ar": "(1) في كندا، تفويض المهام التقنية وجمع التاريخ الدوائي المبدئي (BPMH) لفني الصيدلة المرخص بيوفر وقت الصيدلي للتركيز على المراجعة الإكلينيكية والاستشارة ورعاية المرضى.",
       "wrong": {
-        "A": "عكس المطلوب.",
-        "C": "الكاشير مابياخدش مهام تقنية؛ التفويض للفنيين المنظّمين أفضل.",
-        "D": "مش حل.",
-        "E": "مخالفة لمعايير الممارسة."
+        "A": "Stopping medication reviews directly abandons core clinical pharmacy care.\nإيقاف مراجعة الأدوية يضر المرضى.",
+        "C": "Cashiers cannot take over regulated technical dispensing or BPMH duties.\nالكاشير لا يملك صلاحيات تقنية أو BPMH.",
+        "D": "Reducing hours limits patient access without fixing workflow.\nتقليل ساعات العمل مش حل تشغيلي.",
+        "E": "Skipping counselling violates professional standards and harms patient safety.\nإلغاء الاستشارة مخالفة مهنية وخطر على المرضى."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الفني المرخص يجمع BPMH ويراجع الدقة التقنية، لكنه لا يقدم استشارة دوائية ولا تقييماً علاجياً!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In Canada, delegating technical/dispensing workflow tasks AND structured BPMH collection to regulated PHARMACY TECHNICIANS frees the pharmacist to focus on clinical patient care, medication reviews, counselling, and assessing drug-therapy problems!",
+      "rule_en": "Free pharmacist clinical time = DELEGATE technical tasks & BPMH gathering to regulated pharmacy technicians (pharmacist keeps clinical judgment/counselling!).",
+      "rule_ar": "توفير وقت الصيدلي الإكلينيكي = تفويض المهام التقنية وجمع BPMH للفني المرخص (مع بقاء التقييم الإكلينيكي والاستشارة للصيدلي).",
+      "trap_en": "Remember regulated technicians CAN verify technical accuracy & gather BPMH, but CANNOT perform clinical therapy assessments or counsel patients!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-138",
@@ -732,17 +767,22 @@
         "E": "Train staff"
       },
       "ans": "C",
-      "why_ar": "العقود = التزام مالي/قانوني، والمالك احتفظ بالقرارات المالية.",
+      "why_ar": "(1) عشان المالك احتفظ بالقرارات المالية، المدير يقدر يدير الشغل اليومي (جداول، طلب بضاعة، شكاوى، تدريب)، ما عدا توقيع عقد قانوني (زي مع دار رعاية مسنين) لأنه التزام مالي وقانوني يتجاوز صلاحياته.",
       "wrong": {
-        "A": "من صلاحيات المدير المسموحة؛ الممنوع القرار المالي/القانوني اللي المالك احتفظ بيه.",
-        "B": "من صلاحيات المدير المسموحة؛ الممنوع القرار المالي/القانوني اللي المالك احتفظ بيه.",
-        "D": "من صلاحيات المدير المسموحة؛ الممنوع القرار المالي/القانوني اللي المالك احتفظ بيه.",
-        "E": "من صلاحيات المدير المسموحة؛ الممنوع القرار المالي/القانوني اللي المالك احتفظ بيه."
+        "A": "Staff scheduling is standard day-to-day manager authority.\nتنظيم الجداول صلاحية يومية للمدير.",
+        "B": "Routine stock ordering is standard operational management.\nطلب البضاعة اليومي صلاحية المدير.",
+        "D": "Handling routine customer complaints falls within daily operations.\nحل الشكاوى من مهام المدير.",
+        "E": "Staff training is a core manager responsibility.\nتدريب الموظفين من مهام المدير."
       },
-      "trap_ar": "none.",
+      "trap_ar": "اقرأ جملة \"المالك يحتفظ بالقرارات المالية\" — توقيع العقد قرار مالي وقانوني.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Because the new owner explicitly retained FINANCIAL decisions, the manager can run day-to-day operations (scheduling, ordering routine stock, handling complaints, training staff), EXCEPT signing a CONTRACT (e.g., nursing home service agreement), which creates binding FINANCIAL and LEGAL obligations!",
+      "rule_en": "Delegated manager authority excludes binding FINANCIAL/LEGAL contracts when owner retains financial decisions.",
+      "rule_ar": "صلاحيات المدير اليومية لا تشمل توقيع العقود المالية والقانونية طالما المالك احتفظ بها.",
+      "trap_en": "Read the stem boundary closely (\"owner keeps financial decisions\")—contracts = legal/financial authority.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-139",
@@ -756,17 +796,22 @@
         "E": "Hire randomly"
       },
       "ans": "C",
-      "why_ar": "تقييم الاحتياج (needs assessment) قبل تصميم أي خدمة.",
+      "why_ar": "(1) قبل تصميم أي خدمات صيدلانية مخصصة ثقافياً، أول خطوة في التخطيط هي تقييم احتياجات وثقافة المجتمع المحلي (Needs assessment) لفهم لغاتهم وأولوياتهم الصحية.",
       "wrong": {
-        "A": "خطوة جزئية؛ الأول تقييم احتياجات السكان.",
-        "B": "مش حل.",
-        "D": "مجتمع مختلف واحتياجات مختلفة.",
-        "E": "مش تقييم."
+        "A": "Translating one leaflet without assessing actual population languages/needs misses the mark.\nالترجمة بدون دراسة الاحتياج غير كافية.",
+        "B": "Ignoring cultural needs undermines equitable patient-centred care.\nتجاهل الثقافات يضر بالرعاية.",
+        "D": "Copying another pharmacy assumes identical demographics without verifying local needs.\nنسخ صيدلية تانية بيتجاهل اختلاف السكان.",
+        "E": "Random hiring does not align staff competencies with community needs.\nالتعيين العشوائي غير مبني على خطة."
       },
-      "trap_ar": "none.",
+      "trap_ar": "ترتيب الإدارة دايماً: تقييم الأول، ثم تخطيط، ثم تنفيذ، ثم متابعة النتائج.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Before designing culturally tailored pharmacy services, the FIRST step in strategic planning is conducting a NEEDS ASSESSMENT of the local population's demographics, cultures, languages, and health priorities.",
+      "rule_en": "Designing new pharmacy/public-health service = FIRST step is population NEEDS ASSESSMENT.",
+      "rule_ar": "تصميم خدمة جديدة بالصيدلية = أول خطوة تقييم احتياجات وثقافة المجتمع المحلي.",
+      "trap_en": "Classic Canadian management sequence: Assess, then Plan, then Implement, then Evaluate (Assess always comes FIRST!).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-147",
@@ -780,17 +825,22 @@
         "E": "Polymorphism"
       },
       "ans": "B",
-      "why_ar": "eutectic: خليط مادتين بنقطة انصهار أقل من كل واحدة → يسيح.",
+      "why_ar": "(1) لما مادتين صلبتين زي الكافور (Camphor) والمنثول (Menthol) يتخلطوا مع بعض، بيعملوا خليط سهل الانصهار (Eutectic mixture) نقطة انصهاره أقل من كل مادة لوحدها، فيسيح الخليط في حرارة الغرفة!",
       "wrong": {
-        "A": "مفيش تفاعل كيميائي؛ ده خفض نقطة الانصهار (eutectic).",
-        "C": "مفيش مية أو تكسير؛ ده eutectic.",
-        "D": "مش تلوث؛ ده تغير فيزيائي.",
-        "E": "مش تغيير شكل بلوري؛ ده eutectic."
+        "A": "Oxidation degrades drugs chemically (e.g., colour change), not liquefying camphor plus menthol.\nالأكسدة تغير كيميائي مش ذوبان فيزيائي.",
+        "C": "Hydrolysis is water-mediated chemical breakdown, not melting-point depression.\nالتحلل المائي مختلف تماماً.",
+        "D": "Microbial growth does not explain immediate physical liquefaction of camphor and menthol.\nنمو الميكروبات مش هو السبب.",
+        "E": "Polymorphism refers to different crystal forms of a single compound.\nتعدد الأشكال يخص مادة واحدة مش خليط مادتين."
       },
-      "trap_ar": "none.",
+      "trap_ar": "أشهر مثال في التركيبات الصيدلانية: الكافور مع المنثول (ومع الثيمول أو الفينول) = Eutectic mixture!",
       "source": "Compounding",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When two crystalline solids such as CAMPHOR and MENTHOL are mixed in a topical preparation, they form a EUTECTIC MIXTURE whose melting point is LOWER than either ingredient alone—causing the mixture to soften or liquefy at room temperature!",
+      "rule_en": "Camphor + Menthol liquefying together = EUTECTIC MIXTURE (depressed melting point below room temp).",
+      "rule_ar": "خلط الكافور مع المنثول وذوبانهما = خليط سهل الانصهار (Eutectic mixture).",
+      "trap_en": "Classic compounding pearl: to incorporate a eutectic mixture into a powder, absorb with an inert diluent (e.g., kaolin/light MgO); in creams/ointments, pre-melt together intentionally!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-156",
@@ -804,17 +854,22 @@
         "E": "Physician"
       },
       "ans": "A",
-      "why_ar": "PSW مش مدرّب يعلّم pelvic floor؛ الباقيين بيعلموا.",
+      "why_ar": "(1) تمارين تقوية الحوض (كيجل) بيعلّمها متخصصون مؤهلون (أخصائي علاج طبيعي للحوض، طبيب، ممرضة، أو مستشار سلس بول). عامل الرعاية الشخصية (PSW) بيساعد في الأنشطة الأساسية ومش مدرّب على تعليم تمارين كيجل.",
       "wrong": {
-        "B": "من المهنيين اللي بيعلموا تمارين قاع الحوض، فمش هو الاستثناء.",
-        "C": "من المهنيين اللي بيعلموا تمارين قاع الحوض، فمش هو الاستثناء.",
-        "D": "من المهنيين اللي بيعلموا تمارين قاع الحوض، فمش هو الاستثناء.",
-        "E": "من المهنيين اللي بيعلموا تمارين قاع الحوض، فمش هو الاستثناء."
+        "B": "Continence advisors routinely teach Kegel exercises.\nمستشار سلس البول يعلّمها.",
+        "C": "Trained nurses routinely instruct pelvic floor exercises.\nالممرضة المؤهلة تعلّمها.",
+        "D": "Pelvic floor physiotherapists are the premier specialists teaching Kegel exercises.\nأخصائي العلاج الطبيعي للحوض هو المختص الأول.",
+        "E": "Physicians can instruct/initiate Kegel exercises.\nالطبيب يقدر يعلّمها."
       },
-      "trap_ar": "none.",
+      "trap_ar": "ميّز بين صلاحيات الممارسين المرخصين ودور الدعم الأساسي (PSW).",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Pelvic floor (Kegel) exercises are taught by regulated clinicians trained in continence/pelvic rehabilitation (pelvic floor physiotherapist, physician, nurse, continence advisor). A personal support worker (PSW) assists with basic ADLs and does NOT normally provide specialized pelvic floor exercise training.",
+      "rule_en": "Kegel instruction = pelvic floor PT, continence advisor, nurse, physician (NOT personal support worker / PSW).",
+      "rule_ar": "تعليم تمارين كيجل = أخصائي حوض/علاج طبيعي أو ممرضة أو طبيب أو مستشار سلس بول (مش PSW).",
+      "trap_en": "Recognize scope of unregulated support roles (PSW) vs regulated clinicians.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-157",
@@ -828,17 +883,22 @@
         "E": "Faster absorption"
       },
       "ans": "D",
-      "why_ar": "تحديد deltoid صح بيمنع إصابة العصب وSIRVA (حقن عالي في الكتف).",
+      "why_ar": "(1) تحديد مكان الحقن في العضلة الدالية (2 إلى 3 أصابع تحت عظمة الكتف) بيمنع خطأين خطيرين: الحقن لتحت زيادة (إصابة العصب الإبطي أو الكعبري)، والحقن لفوق زيادة (إصابة مفصل الكتف أو SIRVA).",
       "wrong": {
-        "A": "السؤال عن IM.",
-        "B": "السبب الأساسي تجنب إصابة الأعصاب والكتف.",
-        "C": "IM مش وريدي.",
-        "E": "السبب الأمان (أعصاب/كتف) مش السرعة."
+        "A": "Deltoid landmarking is for IM injections, NOT subcutaneous (SC) injections.\nالتحديد ده للحقن العضلي مش تحت الجلد.",
+        "B": "Primary rationale is preventing serious nerve injury and SIRVA, not merely minor pain.\nالسبب الرئيسي منع إصابة الأعصاب والمفصل مش الألم البسيط فقط.",
+        "C": "IM vaccination avoids veins (never targets a vein).\nالحقن العضلي يتجنب الأوردة تماماً.",
+        "E": "Safety (avoiding nerves/bursa) is the core reason for proper landmarking.\nالهدف الأمان التشريحي مش تسريع الامتصاص."
       },
-      "trap_ar": "none.",
+      "trap_ar": "اختصار SIRVA مهم جداً في الامتحان: التهاب شديد في الكتف بسبب حقن اللقاح عالي زيادة!",
       "source": "CIG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Proper anatomical landmarking of the deltoid (~2 to 3 fingerbreadths below the acromion process, forming an inverted triangle) prevents injecting too LOW (AXILLARY/RADIAL nerve injury!) or too HIGH (shoulder joint/bursa injury = SIRVA: Shoulder Injury Related to Vaccine Administration!).",
+      "rule_en": "Deltoid IM landmarking = 2 to 3 fingerbreadths below acromion to prevent nerve injury and SIRVA.",
+      "rule_ar": "تحديد مكان حقن الكتف (Deltoid) = 2 إلى 3 أصابع تحت عظمة الكتف لمنع إصابة الأعصاب وSIRVA.",
+      "trap_en": "Remember SIRVA = Shoulder Injury Related to Vaccine Administration (severe prolonged shoulder pain + limited ROM from injecting too high into subdeltoid bursa!).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-158",
@@ -852,17 +912,22 @@
         "E": "Intradermal"
       },
       "ans": "C",
-      "why_ar": "لقاح الإنفلونزا للكبار IM deltoid 90°، إبرة 1 بوصة غالباً.",
+      "why_ar": "(1) لقاح الإنفلونزا بالحقن للبالغين بيتعطى في العضلة الدالية (Deltoid) بزاوية 90 درجة (عادة إبرة مقاس 1 بوصة حسب كتلة الذراع).",
       "wrong": {
-        "A": "لقاح الإنفلونزا IM 90 درجة.",
-        "B": "الدالية للكبار.",
-        "D": "ممنوع.",
-        "E": "IM."
+        "A": "45-degree SC is for live vaccines like MMR/varicella, NOT inactivated influenza vaccine.\nزاوية 45 تحت الجلد للقاحات الحية زي MMR وجدري الماء.",
+        "B": "Gluteal IM is avoided for vaccines (sciatic nerve risk and fat tissue reduces immune response).\nممنوع في الأرداف.",
+        "D": "Vaccines are never given IV.\nاللقاحات لا تُعطى وريدياً.",
+        "E": "Standard Canadian pharmacy flu shots are IM deltoid (intradermal products are specialized exceptions).\nاللقاح القياسي بالعضل."
       },
-      "trap_ar": "none.",
+      "trap_ar": "ممنوع تماماً حقن اللقاحات في عضلة الأرداف الخلفية!",
       "source": "CIG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Standard adult injectable influenza vaccines (IIV) are administered INTRAMUSCULARLY (IM) into the DELTOID muscle at a 90-DEGREE angle (typically 1-inch needle, 22 to 25 gauge; shorter/longer per arm muscle mass).",
+      "rule_en": "Adult flu shot (IIV) technique = IM deltoid at 90 degrees.",
+      "rule_ar": "تقنية لقاح الإنفلونزا للبالغين = بالعضل في الكتف (Deltoid) بزاوية 90 درجة.",
+      "trap_en": "Never use the dorsogluteal (buttock) site for vaccines (sciatic nerve risk + poor immunogenicity in fat!).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-159",
@@ -876,17 +941,22 @@
         "E": "Inhaling too fast – slow down"
       },
       "ans": "E",
-      "why_ar": "الصفارة = الشفط سريع → الدوا يخبط في الحلق؛ شفط بطيء وعميق.",
+      "why_ar": "(1) صفارة جهاز الـ Spacer معناها إن المريض بيشفط الهواء بسرعة زيادة — وده بيخلي الدواء يخبط في الحلق بدل ما يوصل للرئتين! النصيحة: اشفط ببطء وعمق (3 إلى 5 ثوانٍ) وبعدين احبس نفسك ~10 ثوانٍ.",
       "wrong": {
-        "A": "العكس.",
-        "B": "الصفارة تحذير سرعة.",
-        "C": "مش معناها؛ معناها بيشهق بسرعة.",
-        "D": "مش معناها."
+        "A": "A whistle signals improper (too-fast) inhalation technique, NOT good technique.\nالصفارة علامة غلط مش صح.",
+        "B": "The whistle is an intentional coaching feedback feature, not a broken valve.\nالجهاز سليم؛ الصفارة وسيلة تعليمية.",
+        "C": "Slowing down the breath—not taking an extra puff—is the fix.\nالمطلوب إبطاء الشفط مش جرعة زيادة.",
+        "D": "The whistle warns of oropharyngeal impaction, not successful lung delivery.\nالصفارة بتعني الدواء اتخزن بالحلق مش وصل الرئة."
       },
-      "trap_ar": "none.",
+      "trap_ar": "عكس بخاخات البودرة (DPI) اللي بتحتاج شفطاً سريعاً وقوياً؛ الـ MDI مع الـ spacer يحتاج شفطاً بطيئاً وعميقاً!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When using a valved holding chamber (spacer) with an MDI, hearing a WHISTLE means the patient is INHALING TOO FAST—causing turbulent airflow that deposits medication onto the throat/oropharynx instead of deep lungs! Instruct them to SLOW DOWN and take a slow, deep breath (3 to 5 seconds), then hold for ~10 seconds.",
+      "rule_en": "Spacer whistle sound = inhaling TOO FAST; coach patient to slow down (slow deep inhalation over 3 to 5 s + 10 s hold).",
+      "rule_ar": "صفارة الـ Spacer = الشفط سريع جداً؛ وجّه المريض يشفط ببطء وعمق ثم يحبس النفس 10 ثوانٍ.",
+      "trap_en": "Opposite of DPIs! DPIs (Turbuhaler/Diskus) need a FAST forceful deep inhalation; MDIs + spacer need a SLOW deep inhalation!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-160",
@@ -927,17 +997,22 @@
         "E": "Delisting by a provincial plan"
       },
       "ans": "D",
-      "why_ar": "Health Canada: أكتر سبب = مشاكل التصنيع/الجودة والمواد الخام.",
+      "why_ar": "(1) حسب تقارير Health Canada لنقص الأدوية، أشهر سبب على الإطلاق هو مشاكل التصنيع والجودة (توقف خطوط الإنتاج أو سحب دواء) ومشاكل توريد المادة الخام (API).",
       "wrong": {
-        "A": "نادر.",
-        "B": "مش سبب مباشر.",
-        "C": "مش السبب الرئيسي.",
-        "E": "مش سبب نقص قومي."
+        "A": "Guideline updates occasionally shift demand but are far less common than manufacturing issues.\nتغير الإرشادات مش السبب الأشهر.",
+        "B": "Patent expiry typically brings generic competition rather than manufacturing shortages.\nانتهاء البراءة بيجيب بدائل جنيسة.",
+        "C": "Pharmacist hoarding is not the primary root cause of national shortages.\nمش السبب الرئيسي.",
+        "E": "Plan delisting affects coverage, not national drug manufacturing supply.\nشطب التأمين مش سبب نقص التصنيع."
       },
-      "trap_ar": "price competition.",
+      "trap_ar": "الشركات ملزمة قانونياً بالإبلاغ عن أي نقص متوقع أو فعلي على موقع drugshortagescanada.ca!",
       "source": "Drug Shortages Canada · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Per Health Canada Drug Shortages tracking, the single MOST COMMON cause of national drug shortages is MANUFACTURING/QUALITY problems (production disruptions, equipment failures, recalls) and raw material (API) supply disruptions!",
+      "rule_en": "#1 cause of drug shortages in Canada = Manufacturing/quality issues & raw material (API) disruptions.",
+      "rule_ar": "السبب الأول لنقص الأدوية بكندا = مشاكل التصنيع والجودة ونقص المادة الخام (API).",
+      "trap_en": "Remember manufacturers are legally MANDATED to report actual/anticipated shortages on drugshortagescanada.ca!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-186",
@@ -951,17 +1026,22 @@
         "E": "It allows practitioners to request drugs not marketed in Canada for patients with serious/life-threatening conditions when conventional therapies failed or are unsuitable"
       },
       "ans": "E",
-      "why_ar": "SAP: الطلب من practitioner لمريض محدد في حالة طارئة/خطيرة؛ مش موافقة تسويق ومش ضمان أمان/فعالية؛ الشركة تقرر تبيع ولا لا وبكام.",
+      "why_ar": "(1) برنامج الوصول الخاص (SAP) التابع لـ Health Canada بيسمح للممارس المرخص يطلب دواء غير مسوّق في كندا لمريض محدد عنده حالة خطيرة أو مهددة للحياة لما العلاجات المتاحة تفشل أو ما تكونش مناسبة. (2) ومهم جداً: موافقة SAP مش ضمان للأمان أو الفعالية ومش ترخيص تسويق، ومش دايماً مجاني، والصيدلي لا يطلبه من نفسه كدواء OTC.",
       "wrong": {
-        "A": "غلط؛ practitioner (طبيب/ممرض/أسنان) لمريض محدد.",
-        "B": "SAP مش NOC ومش بيضمن الأمان.",
-        "C": "غلط؛ الشركة ممكن تاخد فلوس.",
-        "D": "غلط؛ مفيش حد 3 شهور ثابت."
+        "A": "Only authorized practitioners (not pharmacists independently for OTC) request SAP drugs.\nالممارس هو اللي بيطلب مش الصيدلي لـ OTC.",
+        "B": "SAP authorization does NOT certify safety, efficacy, or market approval.\nموافقة SAP لا تعتبر اعتماداً للأمان أو الفعالية.",
+        "C": "Manufacturers set terms—SAP drugs are NOT guaranteed to be free.\nالدواء مش دايماً مجاني.",
+        "D": "Authorization quantities/duration are tailored to the specific patient request (generally up to 6 months depending on drug/indication), not fixed 3 months.\nمش محددة بـ 3 شهور ثابتة."
       },
-      "trap_ar": "\"SAP certifies efficacy\".",
+      "trap_ar": "احفظ حدود SAP التلاتة: أدوية غير مرخصة فقط، بطلب ممارس لمريض محدد، والشركة مش مجبرة توفره مجاناً!",
       "source": "Health Canada SAP (FDR C.08.010) · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Health Canada's SPECIAL ACCESS PROGRAM (SAP) allows licensed PRACTITIONERS to request access to drugs NOT MARKETED in Canada for a SPECIFIC patient with a serious or life-threatening condition when conventional therapies have failed, are unsuitable, or unavailable. (2) Crucially, SAP authorization does NOT constitute Health Canada market approval or certify safety/efficacy, the manufacturer decides whether to sell/supply (not always free!), and pharmacists cannot independently request SAP drugs for OTC use.",
+      "rule_en": "Health Canada SAP = practitioner requests UNmarketed drug for specific patient with serious/life-threatening illness when conventional options fail (NOT a safety/efficacy guarantee).",
+      "rule_ar": "برنامج SAP (كندا) = طلب ممارس لدواء غير مرخص بكندا لمريض محدد في حالة خطيرة عند فشل البدائل (وليس ضمان أمان أو فعالية).",
+      "trap_en": "Know all 3 SAP limits: (1) unmarketed drugs ONLY (not marketed off-label or uninsured drugs!), (2) practitioner request for specific patient, (3) manufacturer not forced to supply or give free!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-225",
@@ -975,17 +1055,22 @@
         "E": "Call suppliers and buy all their remaining stock"
       },
       "ans": "A",
-      "why_ar": "Recall = وقف الصرف فوراً مع عزل المخزون مع رجوعه حسب تعليمات الشركة/Health Canada مع التواصل مع المرضى لو لازم. رغبة الدكتور ما تغيرش ده.",
+      "why_ar": "(1) لما دواء يتسحب من السوق (Recall) بسبب سمية أو مشكلة أمان، لازم الصيدلي يوقف صرفه فوراً، ويعزل المخزون الموجود بعيداً عن الرف، ويتبع تعليمات السحب من Health Canada أو الشركة، حتى لو طبيب طلب كمية كبيرة منه!",
       "wrong": {
-        "B": "غلط: صرف المتبقي قبل الوقف مخالف؛ الوقف لازم يكون فوري.",
-        "C": "غلط: طلب كمية كبيرة من دوا مسحوب مخالفة صريحة ويعرض المرضى للخطر.",
-        "D": "غلط: ما فيش استثناء لمرضى دكتور معين؛ الـ recall على كل الناس.",
-        "E": "غلط: شراء كل المخزون من الموردين بيخالف الـ recall اللي بيطلب رجوع المنتج مش تخزينه."
+        "B": "Dispensing recalled stock knowingly endangers patients and violates regulations.\nصرف مخزون مسحوب خطر ومخالفة قانونية.",
+        "C": "Ordering more of a recalled toxic drug is unsafe and prohibited.\nطلب كميات زيادة من دواء مسحوب ممنوع وخطير.",
+        "D": "Recalls apply universally, not exempted for one physician's patients.\nالسحب عام ومفيش استثناءات لطبيب واحد.",
+        "E": "Hoarding recalled drug stock jeopardizes patient safety.\nتجميع الدواء المسحوب تصرف خطير."
       },
-      "trap_ar": "الخضوع لطلب الدكتور على إنه هو صاحب القرار.",
+      "trap_ar": "قرار السحب الرسمي وسلامة المريض فوق رغبة أي طبيب!",
       "source": "Health Canada recall policy (POL-0016) · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a drug is RECALLED for safety/toxicity (gastric toxicity), the pharmacist MUST STOP dispensing it immediately, QUARANTINE remaining stock separately (labelled do not use/recalled), follow recall instructions from Health Canada/manufacturer, and notify affected patients/prescribers as required—regardless of a physician's request to keep ordering!",
+      "rule_en": "Drug recall = STOP dispensing immediately + QUARANTINE stock + follow official recall instructions (overrides prescriber orders!).",
+      "rule_ar": "سحب الدواء (Recall) = أوقف الصرف فوراً مع عزل المخزون واتباع تعليمات السحب (يلغي طلب أي طبيب).",
+      "trap_en": "Patient safety and regulatory recalls always supersede individual physician preference!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-234",
@@ -999,17 +1084,22 @@
         "E": "Same amount of the same active ingredient"
       },
       "ans": "D",
-      "why_ar": "الـ interchangeability: نفس المادة الفعالة بنفس الكمية، نفس الشكل والطريق، bioequivalence. السعر مش شرط علمي (بيأثر على سياسة التعويض بس).",
+      "why_ar": "(1) شروط التكافؤ الحيوي والتبادل العلمي بين الجنيس والأصلي: نفس المادة الفعالة بنفس الكمية، نفس أو شكل دوائي مشابه، نفس طريقة الإعطاء، ونفس الحركية الدوائية (التكافؤ الحيوي Bioequivalence). (2) تقارب السعر مش شرط علمي للتبادل (السعر موضوع تسعير وتأمين فقط!).",
       "wrong": {
-        "A": "مش ده: الـ bioequivalence (PK متقارب) شرط علمي أساسي.",
-        "B": "مش ده: نفس شكل الجرعة أو شبهه شرط.",
-        "C": "مش ده: نفس طريقة الإعطاء (فموي، حقن...) شرط أساسي للتبادل.",
-        "E": "مش ده: نفس كمية نفس المادة الفعالة شرط أساسي."
+        "A": "Comparable pharmacokinetics (bioequivalence) IS a mandatory requirement.\nالتكافؤ الحيوي شرط أساسي.",
+        "B": "Same or similar dosage form IS required.\nنفس أو شكل دوائي مشابه شرط.",
+        "C": "Same route of administration IS required.\nنفس طريقة الإعطاء شرط.",
+        "E": "Same amount of active ingredient IS required.\nنفس كمية المادة الفعالة شرط."
       },
-      "trap_ar": "افتكار إن السعر شرط لأن الجنريك أرخص.",
+      "trap_ar": "انتبه لكلمة EXCEPT — الجنيس أصلاً أرخص بكتير مش بنفس سعر البراند!",
       "source": "Health Canada bioequivalence guidance; provincial interchangeability acts · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Scientific bioequivalence/interchangeability between a generic and brand product requires: same AMOUNT of the same active ingredient, same or comparable DOSAGE form, same ROUTE of administration, and comparable pharmacokinetics (BIOEQUIVALENCE: Cmax and AUC 90% CI within 80% to 125%!). (2) Comparable COST is NOT a scientific requirement for bioequivalence/interchangeability (cost drives provincial formulary pricing/reimbursement, not scientific interchangeability!).",
+      "rule_en": "Generic interchangeability criteria = same API & amount + same/similar dosage form + same route + bioequivalence (80 to 125% CI). COST is NOT a scientific criterion!",
+      "rule_ar": "شروط التكافؤ الحيوي للجنيس = نفس المادة الفعالة والكمية والشكل والطريق والتكافؤ الحيوي. السعر مش شرط علمي!",
+      "trap_en": "Watch \"EXCEPT\"—remember generics are typically MUCH cheaper (not comparable in cost!).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-266",
@@ -1023,17 +1113,22 @@
         "E": "Hire another pharmacist to replace her"
       },
       "ans": "B",
-      "why_ar": "أول خطوة في الإدارة: كلام خاص وصريح، اسمع السبب (ممكن ظروف رعاية طفل)، واتفق على توقعات واضحة. لو المشكلة استمرت تبدأ الخطوات التأديبية بالترتيب: تحذير شفهي، ثم مكتوب، ثم إنهاء.",
+      "why_ar": "(1) لصيدلانية راجعة من إجازة أمومة/أبوة وبتيجي متأخرة ومشتتة، أفضل أول خطوة للمدير هي قعدة خاصة ومحترمة معاها: اسمع الأسباب (زي ظروف رعاية الطفل أو الإرهاق)، ووضّح توقعات الشغل بوضوح ودعم قبل أي إجراء رسمي.",
       "wrong": {
-        "A": "البدء بالإجراء الرسمي على طول من غير ما تسمعها بيتخطى الخطوة الأولى الصح.",
-        "C": "التجاهل بيأثر على الشغل وسلامة المرضى وعلى باقي الفريق.",
-        "D": "الاجتماع العام بيحرج الكل ومش بيعالج المشكلة مع الشخص المعني.",
-        "E": "تعيين بديل قبل ما تحاول تحل المشكلة مش تصرف إداري عادل."
+        "A": "Jumping straight to formal discipline/termination skips essential supportive fact-finding and fair process.\nالفصل أو العقاب الفوري بدون حوار غير مهني وغير عادل.",
+        "C": "Ignoring attendance problems risks workflow strain and patient safety errors from distraction.\nالتجاهل يضر بسير العمل وسلامة المرضى.",
+        "D": "A general staff meeting avoids direct accountability and embarrasses the employee indirectly.\nالاجتماع العام غير فعال ومهين.",
+        "E": "Replacing a returning parent immediately is unethical and potentially discriminatory/illegal.\nاستبدالها فوراً تصرف غير قانوني وتمييزي."
       },
-      "trap_ar": "اختيار \"تحذير تأديبي\" على طول؛ الأول كلام خاص، والتأديب بالتدريج.",
+      "trap_ar": "التدرج الإداري بيبدأ بحوار خاص داعم، مش فصل فوري أو اجتماع عام!",
       "source": "Management · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For a pharmacist returning from parental leave exhibiting lateness and distraction, the BEST FIRST management step is a PRIVATE, supportive, direct conversation—listen empathetically for underlying causes (e.g., childcare adjustment, burnout, health/wellness issue) while clearly aligning on workplace expectations and follow-up support before escalating formally.",
+      "rule_en": "Employee attendance issue (1st step) = meet PRIVATELY, listen empathetically for root cause, set clear expectations.",
+      "rule_ar": "أول خطوة لمشكلة التزام موظف = مقابلة خاصة، اسمع السبب بتعاطف، واتفق على توقعات واضحة.",
+      "trap_en": "Progressive discipline starts with private informal coaching—NEVER immediate termination or public shaming!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-293",
@@ -1047,17 +1142,22 @@
         "E": "From any community pharmacy"
       },
       "ans": "D",
-      "why_ar": "SAP (Special Access Program) بيسمح للممارس يطلب دوا مش متسوق في كندا لمريض بحالة خطيرة/مهددة للحياة لما العلاجات المتاحة فشلت أو مش مناسبة. الـ clinical trials ليها مسار تاني (CTA).",
+      "why_ar": "(1) الدواء غير المسوّق في كندا لحالة خطيرة أو مهددة للحياة بيتم طلبه قانونياً عن طريق برنامج الوصول الخاص (Special Access Program - SAP) التابع لـ Health Canada بواسطة الطبيب/الممارس لمريض محدد.",
       "wrong": {
-        "A": "فيه طريق قانوني معروف وهو SAP.",
-        "B": "الاستيراد الشخصي مش الطريقة القانونية للمستشفى.",
-        "C": "الكلية بتنظم المهنة ومش بتوفر أدوية غير مرخصة.",
-        "E": "الصيدلية المجتمعية ما تقدرش تجيب دوا مش مرخص في كندا."
+        "A": "Legal access exists specifically via Health Canada's SAP.\nيوجد مسار قانوني عبر SAP.",
+        "B": "Personal foreign importation does not fulfill legal hospital practitioner supply standards for unmarketed drugs.\nالاستيراد الشخصي غير قانوني/غير ملائم هنا.",
+        "C": "Provincial pharmacy colleges regulate practice, not unmarketed drug access.\nالكلية الإقليمية لا تصدر موافقات SAP.",
+        "E": "Community pharmacies cannot stock or sell unmarketed drugs without Health Canada SAP authorization.\nالصيدليات العادية لا تبيع دواء غير مسوّق."
       },
-      "trap_ar": "افتكار إن الدوا غير المرخص مستحيل.",
+      "trap_ar": "كلية الصيادلة الإقليمية مش بتستورد أدوية؛ Health Canada SAP هو الجهة الرسمية!",
       "source": "Health Canada SAP · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Drugs NOT marketed in Canada needed for serious/life-threatening conditions when conventional options fail can be accessed legally through Health Canada's SPECIAL ACCESS PROGRAM (SAP) upon request by a licensed practitioner for a specific patient.",
+      "rule_en": "Unmarketed drug for serious illness in Canada = Health Canada Special Access Program (SAP).",
+      "rule_ar": "دواء غير مرخص في كندا لحالة خطيرة = برنامج SAP من Health Canada.",
+      "trap_en": "Provincial colleges regulate pharmacists—they do NOT import unmarketed drugs!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-310",
@@ -1071,17 +1171,22 @@
         "E": "Physicians prescribing too many brands"
       },
       "ans": "D",
-      "why_ar": "أغلب نقص الأدوية في كندا سببه مشاكل التصنيع والجودة (توقف خط إنتاج، recall، نقص مادة خام). الشركات ملزمة قانونًا تبلّغ عن النقص على Drug Shortages Canada (منذ 2017).",
+      "why_ar": "(1) مشاكل التصنيع والجودة (توقف خطوط الإنتاج، السحب من السوق، نقص المادة الخام) هي أشهر سبب لنقص الأدوية في كندا.",
       "wrong": {
-        "A": "التخزين الزيادة ممكن يزود النقص محليًا لكن مش السبب الأساسي.",
-        "B": "Health Canada مش بترفض الجنريك كسبب للنقص.",
-        "C": "المنافسة بتقلل السعر لكن مش السبب الرئيسي للنقص.",
-        "E": "وصف الأطباء للبراند مش سبب نقص الإمدادات."
+        "A": "Pharmacy over-ordering is not the leading root cause of national shortages.\nتخزين الصيدليات مش السبب الأول.",
+        "B": "Health Canada does not systematically block safe generics to cause shortages.\nده غير صحيح.",
+        "C": "Generic competition lowers prices rather than serving as the primary root cause of production disruptions.\nالمنافسة مش السبب المباشر الرئيسي.",
+        "E": "Prescribing brands does not drive most supply disruptions.\nكتابة البراند مش السبب الرئيسي."
       },
-      "trap_ar": "اختيار سبب اقتصادي بدل سبب التصنيع.",
+      "trap_ar": "لا ترمي السبب على الصيدليات أو الشركات الجنيسة.",
       "source": "Drug Shortages Canada / FDR mandatory reporting (2017) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) MANUFACTURING AND QUALITY PROBLEMS (production line shutdowns, contamination, recalls, API shortages) are consistently the #1 cause of drug shortages in Canada!",
+      "rule_en": "MOST common cause of Canadian drug shortages = manufacturing and quality disruptions.",
+      "rule_ar": "السبب الأشهر لنقص الأدوية بكندا = مشاكل التصنيع والجودة.",
+      "trap_en": "Straightforward federal supply-chain fact—never blame pharmacies or generics.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-312",
@@ -1095,17 +1200,22 @@
         "E": "Begin animal (preclinical) studies"
       },
       "ans": "C",
-      "why_ar": "الـ NOC معناها إن Health Canada راجعت الـ NDS ووافقت إن الدوا آمن وفعال وجودته كويسة → الشركة تقدر تسوّقه في كندا (ومعاه DIN). التجارب السريرية محتاجة Clinical Trial Application مش NOC.",
+      "why_ar": "(1) إشعار المطابقة (Notice of Compliance - NOC) من Health Canada بعد مراجعة ملف الدواء الجديد (NDS) بيسمح للشركة بتسويق وبيع الدواء في كندا قانونياً (مع رقم DIN).",
       "wrong": {
-        "A": "البراءة من مكتب الملكية الفكرية، مش Health Canada.",
-        "B": "التجارب السريرية بتتسمح بـ CTA (No Objection Letter)، مش NOC.",
-        "D": "الإعلان عن \"علاج\" لأمراض Schedule A ممنوع قانونيًا.",
-        "E": "الدراسات على الحيوانات قبل أي تقديم."
+        "A": "Patents are handled by the Canadian Intellectual Property Office, not NOC.\nبراءة الاختراع منفصلة عن NOC.",
+        "B": "Phase I trials are authorized by a Clinical Trial Application (CTA), not NOC.\nالتجارب السريرية بتبدأ بـ CTA مش NOC.",
+        "D": "Public advertising of prescription drugs as \"cures\" is strictly restricted under the Food and Drugs Act.\nممنوع الدعاية للأدوية الموصوفة كعلاج شافٍ للجمهور.",
+        "E": "Preclinical animal studies precede human trials and Health Canada NDS/NOC review.\nالدراسات الحيوانية قبل مراجعة NDS أصلاً."
       },
-      "trap_ar": "الخلط بين NOC وNo Objection Letter للتجارب.",
+      "trap_ar": "فرّق: التجارب السريرية تبدأ بـ CTA (Clinical Trial Application)؛ التسويق والبيع بعد NOC!",
       "source": "Food and Drug Regulations Part C Div 8 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A NOTICE OF COMPLIANCE (NOC) issued by Health Canada after reviewing a New Drug Submission (NDS) grants legal authorization for the sponsor to MARKET (SELL) the drug in Canada (along with a Drug Identification Number, DIN) because safety, efficacy, and quality requirements were satisfied.",
+      "rule_en": "Health Canada NOC = legal approval to MARKET (sell) the drug in Canada (follows satisfactory NDS review; accompanied by DIN).",
+      "rule_ar": "شهادة NOC من Health Canada = موافقة قانونية لتسويق وبيع الدواء في كندا (مع رقم DIN).",
+      "trap_en": "Clinical trials start after a Clinical Trial Application (CTA) — NOT an NOC!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-318",
@@ -1119,17 +1229,22 @@
         "E": "Store fixtures and furniture"
       },
       "ans": "C",
-      "why_ar": "الأصول المتداولة (current assets) بتتحول لكاش خلال سنة: كاش، accounts receivable، inventory. الأصول الثابتة: مباني، أثاث، أجهزة.",
+      "why_ar": "(1) في الميزانية العمومية، الأصول المتداولة (Current assets) هي اللي بتتحول لكاش خلال سنة واحدة: الكاش، الذمم المدينة (Accounts receivable زي مطالبات التأمين)، والمخزون. (2) المبنى والكمبيوتر والأثاث أصول ثابتة، والقرض البنكي التزام (Liability).",
       "wrong": {
-        "A": "المبنى أصل ثابت (fixed asset).",
-        "B": "القرض طويل الأجل التزام (liability)، مش أصل.",
-        "D": "الأجهزة أصل ثابت بيتعمل له depreciation.",
-        "E": "الأثاث والـ fixtures أصول ثابتة."
+        "A": "Buildings are long-term FIXED assets.\nالمبنى أصل ثابت.",
+        "B": "A bank loan is a LIABILITY, not an asset!\nالقرض البنكي التزام مش أصل.",
+        "D": "Computer equipment is a long-term FIXED asset.\nأجهزة الكمبيوتر أصول ثابتة.",
+        "E": "Store fixtures and furniture are long-term FIXED assets.\nالأثاث والتجهيزات أصول ثابتة."
       },
-      "trap_ar": "اعتبار القرض أصل لأنه \"فلوس داخلة\".",
+      "trap_ar": "فلوس الصيدلية اللي لسه عند شركات التأمين = Accounts receivable = أصل متداول!",
       "source": "Pharmacy management basics · MG Tips (PharmacyPrep, paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) On a balance sheet, CURRENT ASSETS are assets reasonably expected to convert to cash within 1 YEAR: cash, ACCOUNTS RECEIVABLE (e.g., pending third-party insurance claims!), and inventory. (2) Building, computers, and store fixtures are FIXED/long-term assets; a long-term bank loan is a LIABILITY.",
+      "rule_en": "Balance sheet CURRENT assets (<1 yr to cash) = cash, accounts receivable, inventory. Fixed assets = building, fixtures, equipment. Loans = liabilities.",
+      "rule_ar": "الأصول المتداولة (أقل من سنة) = كاش، ذمم مدينة (Accounts receivable)، مخزون. المبنى والمعدات أصول ثابتة، والقروض التزامات.",
+      "trap_en": "Pharmacy management accounting classic: pending insurance reimbursements = accounts receivable = CURRENT asset!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-089",
@@ -1143,17 +1258,22 @@
         "E": "Order as much as possible right away"
       },
       "ans": "D",
-      "why_ar": "أول خطوة تقييم: عدد المرضى المحتاجين، المخزون، والبدائل؛ بعدها خطة (كميات أقل لكل مريض، بدائل مع الدكتور). مانخزنش زيادة لأن ده يزود النقص.",
+      "why_ar": "(1) لما يوصلك تحذير بنقص قادم لدواء، أول خطوة منظمة هي التقييم: احسب كام مريض عندك بيستخدمه وقد إيه المخزون الحالي! وبعدين خطط لتوزيع عادل وبدائل مع الأطباء بدون تخزين مبالغ فيه.",
       "wrong": {
-        "A": "غلط: أول واحد ييجي ياخد مش عدل؛ الأولوية للي حالته أحرج.",
-        "B": "غلط: الاستعداد بدري جزء من المسؤولية؛ الانتظار يخلي المرضى بلا دوا.",
-        "C": "غلط: الدكتور له القرار العلاجي؛ نتواصل معاه ببدائل بعد التقييم.",
-        "E": "غلط: التخزين الزايد (hoarding) بيضر صيدليات ومرضى تانيين وبيزود الأزمة."
+        "A": "Dumping all stock onto the first patients leaves others suddenly without life-saving therapy.\nصرف كل المخزون لأول مريضين يظلم الباقي.",
+        "B": "Ignoring early warnings prevents proactive patient/prescriber transitions.\nالتجاهل يسبب أزمة مفاجئة للمرضى.",
+        "C": "Blanket telling clinics to stop prescribing bypasses proper assessment and alternative planning.\nقرار متسرع بدون تقييم أو بدائل.",
+        "E": "Hoarding worsens the shortage nationally and harms patients at other pharmacies.\nالتخزين المبالغ فيه بيفاقم الأزمة."
       },
-      "trap_ar": "\"order as much as you can\" بيبان شطارة لكنه hoarding.",
+      "trap_ar": "التخزين الزائد بيفاقم الأزمة على كل الصيدليات والمرضى!",
       "source": "Health Canada / CPhA drug shortage guidance · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When warned of an upcoming drug shortage, the FIRST systematic pharmacist step is to ASSESS demand and supply: check how many of your patients use the drug and how much inventory you currently have! Only then allocate fairly, communicate alternatives with prescribers, and avoid hoarding.",
+      "rule_en": "Upcoming drug shortage FIRST step = ASSESS how many patients use it + current inventory (avoid hoarding!).",
+      "rule_ar": "أول خطوة عند تحذير نقص دواء = قيّم عدد مرضاك والمخزون الحالي (وتجنب التخزين الزائد!).",
+      "trap_en": "Option E (\"order as much as possible\") causes hoarding that worsens the national shortage for everyone!",
+      "gold": true
     },
     {
       "id": "QB-NC-02-O01",
@@ -1687,17 +1807,22 @@
         "E": "Prescriber's phone number printed on the pad"
       },
       "ans": "D",
-      "why_ar": "علامات التزوير: كميات غريبة، تعديل بالحبر، اختصارات غلط، خطين مختلفين.",
+      "why_ar": "(1) أشهر علامات تزوير وصفة الأفيون: كميات أو جرعات غريبة، اختصارات مش طبيعي طبيب يكتبها، أكتر من خط أو لون حبر مختلف، كشط وتعديلات واضحة.",
       "wrong": {
-        "A": "الدفع كاش وحده مش دليل.",
-        "B": "الطباعة طبيعية جداً حالياً.",
-        "C": "مدة قصيرة عادي جداً للـ acute pain.",
-        "E": "ده شيء طبيعي على أي روشتة."
+        "A": "Paying cash for a generic is common among uninsured patients and is NOT a strong forgery flag alone.\nالدفع كاش شائع لغير المؤمن عليهم مش دليل تزوير.",
+        "B": "Typed/EMR-printed prescriptions are standard modern practice.\nالروشتة المطبوعة طبيعية جداً.",
+        "C": "A 7-day opioid supply actually aligns with acute-pain stewardship.\nصرف 7 أيام متفق مع الإرشادات الحديثة للألم الحاد.",
+        "E": "A printed prescriber phone number is a normal legitimate Rx feature (always look up independently if verifying!).\nوجود رقم الهاتف طبيعي (وتحقق منه من دليل مستقل لو شكيت)."
       },
-      "trap_ar": "يشك في الدفع كاش.",
+      "trap_ar": "الدفع كاش أو الروشتة المطبوعة لوحدها مش دليل تزوير!",
       "source": "CS-GD-022; NAPRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Classic red flags suggesting a FORGED opioid prescription include: unusual quantities/strengths or bizarre directions, abbreviations a prescriber would NOT normally use, different inks/handwriting styles, obvious alterations/erasures, out-of-area prescriber, or seeking early refills.",
+      "rule_en": "Forged Rx red flags = unusual qty/directions, odd abbreviations, mismatched inks/handwriting, visible alterations.",
+      "rule_ar": "علامات التزوير = كميات غريبة، اختصارات شاذة، اختلاف الخط أو الحبر، وكشط أو تعديلات.",
+      "trap_en": "Paying cash or having a computer-printed Rx alone does NOT prove forgery (many uninsured patients legitimately pay cash!).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-026",
@@ -1900,17 +2025,22 @@
         "E": "Loperamide"
       },
       "ans": "A",
-      "why_ar": "diphenoxylate = مشتق meperidine → narcotic (Schedule I CDSA).",
+      "why_ar": "(1) دواء Diphenoxylate-atropine (Lomotil) مشتق من meperidine ومصنّف فيدرالياً كمخدر (Narcotic — CDSA Schedule I)! (الأتروبين مضاف بجرعة صغيرة لمنع إساءة الاستخدام). (2) في المقابل، اللوبيراميد (Loperamide) غير خاضع للرقابة (متوفر بدون وصفة).",
       "wrong": {
-        "B": "OTC مش narcotic.",
-        "C": "Rx بس مش controlled.",
-        "D": "OTC مش narcotic.",
-        "E": "loperamide OTC."
+        "B": "Lactulose is a non-controlled laxative.\nلاكتولوز ملين عادي غير خاضع.",
+        "C": "Ondansetron is a prescription non-controlled antiemetic.\nأوندانسيترون دواء عادي غير خاضع.",
+        "D": "Dimenhydrinate is a non-controlled OTC/Schedule II antiemetic.\nديمينهيدرينات غير خاضع.",
+        "E": "Loperamide is a non-controlled antidiarrheal.\nلوبيراميد غير مخدر."
       },
-      "trap_ar": "loperamide عشان نفس الاستخدام.",
+      "trap_ar": "سؤال كلاسيكي في القانون الكندي: Lomotil مخدر رغم إنه للإسهال، عكس loperamide!",
       "source": "CDSA Schedule I",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) DIPHENOXYLATE-ATROPINE (Lomotil) is chemically related to meperidine and is federally classified as a NARCOTIC (CDSA Schedule I / Narcotic Control Regulations)! (Atropine is added in subtherapeutic amount to deter abuse/injection.) (2) By contrast, loperamide is a non-controlled Schedule II/OTC antidiarrheal (does not cross BBB significantly).",
+      "rule_en": "Lomotil (diphenoxylate-atropine) = NARCOTIC (CDSA Schedule I!). Loperamide = non-controlled OTC.",
+      "rule_ar": "دواء Lomotil (diphenoxylate-atropine) = مخدر (CDSA Schedule I)! أما loperamide فغير مخدر وOTC.",
+      "trap_en": "Classic Canadian law surprise! Always contrast diphenoxylate (narcotic!) with loperamide (OTC antidiarrheal!).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-034",
@@ -1924,17 +2054,22 @@
         "E": "OTC"
       },
       "ans": "C",
-      "why_ar": "Z-drugs زي البنزو = targeted.",
+      "why_ar": "(1) الزولبيديم (Zolpidem — من أدوية Z الشبيهة بالبنزوديازيبين) مصنف فيدرالياً كمادة مستهدفة (Targeted substance — CDSA Schedule IV) زي لورازيبام وزوبيكلون!",
       "wrong": {
-        "A": "هو controlled (targeted) مش مجرد Rx.",
-        "B": "مش opioid؛ zolpidem targeted substance.",
-        "D": "مش restricted (ده LSD).",
-        "E": "محتاج روشتة."
+        "A": "Zolpidem IS a controlled/targeted substance under CDSA Schedule IV, not a regular Rx-only drug.\nزولبيديم خاضع كمادة مستهدفة مش دواء عادي.",
+        "B": "Zolpidem is a targeted substance (Schedule IV), NOT a narcotic (Schedule I).\nمش مخدر (Narcotic).",
+        "D": "Restricted drugs (e.g., LSD, psilocybin) are not sold as standard retail sleep meds.\nمش مادة محظورة (Restricted).",
+        "E": "Zolpidem is definitely NOT OTC.\nممنوع صرفه بدون وصفة."
       },
-      "trap_ar": "يفتكره Rx عادي.",
+      "trap_ar": "احفظ الفئات الفيدرالية التلاتة: مخدر (Narcotic)، خاضع للرقابة (Controlled)، ومادة مستهدفة (Targeted: بنزو وZ-drugs)!",
       "source": "CDSA Sch IV",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Zolpidem (Sublinox — benzodiazepine-like \"Z-drug\") is federally classified under the Benzodiazepines and Other Targeted Substances Regulations (CDSA Schedule IV) as a TARGETED SUBSTANCE (same category as lorazepam, zopiclone, diazepam!).",
+      "rule_en": "Zolpidem / Zopiclone / Benzodiazepines = TARGETED SUBSTANCES (CDSA Schedule IV — refills allowed, 1-year expiry from Rx date, 1 transfer allowed!).",
+      "rule_ar": "زولبيديم وزوبيكلون والبنزوديازيبين = Targeted substances (CDSA Schedule IV — مسموح refills وصلاحية سنة وتحويل واحد!).",
+      "trap_en": "Remember the 3 federal controlled classes: Narcotic (oxycodone, tramadol, ketamine, Lomotil) vs Controlled Drug (stimulants, testosterone, phenobarbital) vs Targeted Substance (benzos, zolpidem, zopiclone)!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-035",
@@ -1975,17 +2110,22 @@
         "E": "Phenelzine"
       },
       "ans": "E",
-      "why_ar": "phenelzine (MAOI) Rx عادي مش controlled.",
+      "why_ar": "(1) بين الخيارات، فقط phenelzine (مضاد اكتئاب MAOI) دواء عادي غير خاضع للرقابة الفيدرالية! (2) الباقين كلهم مواد خاضعة: testosterone (خاضع)، lorazepam (مستهدف)، tramadol (مخدر CDSA Schedule I من مارس 2022!)، وmethylphenidate (خاضع).",
       "wrong": {
-        "A": "anabolic steroid = controlled (Sch IV).",
-        "B": "targeted substance فمش بيرجع لمصنع مابياخدش controlled.",
-        "C": "narcotic من 2024.",
-        "D": "controlled drug."
+        "A": "Testosterone is an anabolic steroid controlled drug under CDSA Schedule IV.\nتستوستيرون خاضع للرقابة.",
+        "B": "Lorazepam is a targeted substance (benzodiazepine, CDSA Schedule IV).\nلورازيبام مادة مستهدفة.",
+        "C": "Tramadol IS a narcotic under CDSA Schedule I (since March 31, 2022!).\nترامادول مخدر منذ مارس 2022!",
+        "D": "Methylphenidate is a controlled drug under CDSA Schedule III.\nميثيل فينيدات دواء خاضع."
       },
-      "trap_ar": "tramadol عشان الكتب القديمة.",
+      "trap_ar": "تحديث قانوني كندي مهم جداً: الترامادول أصبح مخدراً فيدرالياً (CDSA Schedule I) منذ 31 مارس 2022!",
       "source": "CDSA schedules",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Among the choices, ONLY PHENELZINE (an MAOI antidepressant) is a regular non-controlled prescription drug (Prescription Drug List)! (2) All four others are CDSA controlled substances: testosterone (controlled drug/anabolic steroid), lorazepam (targeted substance), tramadol (CDSA Schedule I NARCOTIC since March 31, 2022!), and methylphenidate (controlled drug).",
+      "rule_en": "NON-controlled = phenelzine (MAOI). Controlled = testosterone, lorazepam, methylphenidate, AND TRAMADOL (narcotic since Mar 2022!).",
+      "rule_ar": "غير خاضع = phenelzine. خاضع = testosterone وlorazepam وmethylphenidate وtramadol (مخدر منذ مارس 2022!).",
+      "trap_en": "Critical modern Canadian law update: TRAMADOL became a federal CDSA Schedule I Narcotic on March 31, 2022!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-037",
@@ -1999,17 +2139,22 @@
         "E": "Dextroamphetamine"
       },
       "ans": "E",
-      "why_ar": "dextroamphetamine = controlled drug (مش narcotic).",
+      "why_ar": "(1) ديكستروأمفيتامين (Dextroamphetamine) مصنّف كـ دواء خاضع للرقابة (Controlled drug — Part G / Schedule III) مش مخدر (Narcotic)! عشان كده لا يجوز صرفه من طبيب مرخص للمخدرات فقط. (2) أما ketamine وhydromorphone وcodeine وpentazocine فكلهم مخدرات (Narcotics) تحت لوائح NCR!",
       "wrong": {
-        "A": "narcotic (schedule I).",
-        "B": "narcotic فمسموح له.",
-        "C": "narcotic فمسموح له.",
-        "D": "narcotic فمسموح له."
+        "A": "Ketamine IS classified under Canada's Narcotic Control Regulations.\nكيتامين مصنف كمخدر بكندا.",
+        "B": "Hydromorphone IS a Schedule I narcotic.\nهيدرومورفون مخدر.",
+        "C": "Codeine IS a Schedule I narcotic.\nكوديين مخدر.",
+        "D": "Pentazocine IS a Schedule I narcotic.\nبنتازوسين مخدر."
       },
-      "trap_ar": "يفتكر ketamine مش narcotic.",
+      "trap_ar": "مفاجأة القانون الكندي: كيتامين ونابيلون مصنفين تحت لوائح المخدرات (NCR) في كندا!",
       "source": "CDSA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) DEXTROAMPHETAMINE is classified federally as a CONTROLLED DRUG (Schedule III / Food and Drug Regulations Part G), NOT a narcotic! Therefore, a prescriber authorized for NARCOTICS only may NOT prescribe dextroamphetamine. (2) Ketamine, hydromorphone, codeine, and pentazocine are all classified as NARCOTICS under Canada's Narcotic Control Regulations (NCR)!",
+      "rule_en": "Narcotics (NCR) = opioids + ketamine + pentazocine + Lomotil + tramadol + nabilone. Controlled (Part G) = amphetamines/dextroamphetamine, methylphenidate, phenobarbital, anabolic steroids.",
+      "rule_ar": "مخدرات (NCR) = الأفيونات وketamine وpentazocine وLomotil وtramadol. خاضعة (Part G) = أمفيتامين وdextroamphetamine وميثيل فينيدات وفينوباربيتال وستيرويدات بنائية.",
+      "trap_en": "Surprising Canadian NCR nuance: KETAMINE and NABILONE are classified under the Narcotic Control Regulations (narcotics!) — NOT Part G!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-038",
@@ -2023,17 +2168,22 @@
         "E": "Testosterone"
       },
       "ans": "B",
-      "why_ar": "clozapine مش controlled.",
+      "why_ar": "(1) الكلوزابين (Clozapine) دواء بوصفة عادي (مش خاضع للرقابة الفيدرالية)، فمش محتاج شاهد عند إعدام المنتهي صلاحيته! أما oxycodone وmethylphenidate وlorazepam وtestosterone فكلهم خاضعين للرقابة وبيحتاجوا إعداماً موثقاً بحضور شاهد.",
       "wrong": {
-        "A": "narcotic؛ لازم شاهد.",
-        "C": "controlled drug.",
-        "D": "targeted؛ لازم شاهد.",
-        "E": "controlled (Sch IV)."
+        "A": "Oxycodone is a narcotic requiring witnessed destruction.\nأوكسيكودون مخدر يحتاج شاهداً.",
+        "C": "Methylphenidate is a controlled drug requiring witnessed destruction.\nميثيل فينيدات خاضع يحتاج شاهداً.",
+        "D": "Lorazepam is a targeted substance requiring witnessed destruction.\nلورازيبام مادة مستهدفة تحتاج شاهداً.",
+        "E": "Testosterone is a controlled drug (anabolic steroid) requiring witnessed destruction.\nتستوستيرون خاضع يحتاج شاهداً."
       },
-      "trap_ar": "clozapine عشان monitoring شديد.",
+      "trap_ar": "متخلطش بين برنامج متابعة الدم للكلوزابين وبين المواد المخدرة؛ الكلوزابين مش تحت CDSA!",
       "source": "CDSA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) CLOZAPINE (antipsychotic) is a regular Prescription Drug List medication—NOT a controlled substance—so expired stock does NOT require controlled-substance witnessed destruction. Oxycodone, methylphenidate, lorazepam, and testosterone are all CDSA controlled substances requiring witnessed, documented destruction rendering them unusable/unrecoverable.",
+      "rule_en": "Witnessed documented destruction required = Narcotics, Controlled drugs (methylphenidate, testosterone), Targeted substances (lorazepam). NOT clozapine!",
+      "rule_ar": "إعدام بحضور شاهد وتوثيق = المخدرات والخاضعة للرقابة والمواد المستهدفة. مش كلوزابين!",
+      "trap_en": "Clozapine has strict CBC/ANC registry monitoring—which tricks students into thinking it's a controlled substance! It is NOT under CDSA.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-039",
@@ -2047,17 +2197,22 @@
         "E": "Counting error by the wholesaler only"
       },
       "ans": "A",
-      "why_ar": "زيادة في العد = حاجة اتسجلت كأنها خرجت وما خرجتش.",
+      "why_ar": "(1) لما العد الفعلي على الرف يكون أكتر بـ 30 قرص من الرصيد في الكمبيوتر (زيادة!)، ده معناه إن في كمية اتخصمت من الكمبيوتر لكن ما خرجتش فعلياً — وأشهر سبب إن روشتة اتعملت على السيستم والمريض ما استلمهاش وما اتلغتش (Not reversed)!",
       "wrong": {
-        "B": "السرقة بتعمل نقص مش زيادة.",
-        "C": "استلام بدون تسجيل يعمل زيادة برضه، بس الأشهر في الامتحان = Rx مش متصرف.",
-        "D": "المرتجعات ما ترجعش stock أصلاً.",
-        "E": "مش أكتر احتمال."
+        "B": "Theft causes a SHORTAGE (fewer tablets on shelf), NOT a surplus.\nالسرقة بتعمل نقص مش زيادة.",
+        "C": "Unrecorded receiving could also explain surplus, yet unreversed undispensed Rx is the most common routine cause tested.\nالروشتة غير الملغاة أشهر سبب روتيني.",
+        "D": "Patient returns are NEVER placed back into active dispensing stock (must be destroyed!).\nأدوية المرضى المرتجعة ممنوع ترجع للرف!",
+        "E": "Wholesaler miscount alone is less likely than an unreversed processed prescription.\nخطأ الجرد الداخلي/عدم الإلغاء أشهر."
       },
-      "trap_ar": "يختار theft من غير ما يلاحظ إن الرقم زيادة.",
+      "trap_ar": "اقرأ الكلمة بدقة: \"30 قرص زيادة\" بتستبعد السرقة فوراً (السرقة بتعمل نقص)!",
       "source": "Narcotic reconciliation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) If the physical shelf count has 30 tablets MORE than the perpetual computer record (surplus!), something was subtracted from the computer inventory without physically leaving the pharmacy—most commonly a prescription processed/billed in software that was NEVER dispensed or picked up and NEVER reversed!",
+      "rule_en": "Perpetual inventory SURPLUS (shelf > computer) = Rx billed/processed but NOT picked up/reversed. SHORTAGE (shelf < computer) = theft/loss/missed receiving error.",
+      "rule_ar": "زيادة في العد الفعلي عن الكمبيوتر = روشتة اتسجلت وما اتسلمتش وما اتلغتش. نقص في العد = سرقة أو فقد أو خطأ صرف.",
+      "trap_en": "Check sign carefully: \"30 MORE\" (surplus) immediately rules out theft (B), which causes a SHORTAGE!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-041",
@@ -2098,17 +2253,22 @@
         "E": "Refund if sealed"
       },
       "ans": "C",
-      "why_ar": "الدوا اللي خرج من الصيدلية ما يرجعش.",
+      "why_ar": "(1) بمجرد ما الدواء يخرج برة الصيدلية (خصوصاً الأفيونات!)، مينفعش نضمن ظروف تخزينه أو سلامته — عشان كده ممنوع استرجاع فلوسه أو إعادة بيعه أو إرجاعه للرف! اقبله فقط للإعدام الآمن (مع التوثيق والشهود للمواد الخاضعة).",
       "wrong": {
-        "A": "لازم تقبل للتخلص الآمن.",
-        "B": "ممنوع.",
-        "D": "ممنوع.",
-        "E": "ممنوع حتى لو مقفول."
+        "A": "Refusing to accept unwanted opioids for destruction risks unsafe household storage or diversion.\nرفض استلامه للإعدام يعرضه للتسرب أو إساءة الاستخدام.",
+        "B": "Redispensing returned medication to another patient is dangerous and illegal.\nإعطاؤه لمريض تاني خطر وغير قانوني.",
+        "D": "Returning exited stock to inventory violates medication-integrity safety laws.\nإرجاعه للرف مخالفة لقواعد الأمان.",
+        "E": "Even sealed containers cannot be guaranteed untampered/properly stored after leaving the pharmacy.\nحتى لو مقفول مينفعش نضمن سلامته."
       },
-      "trap_ar": "'sealed = okay'.",
+      "trap_ar": "حتى لو \"مقفول\" أو \"إمبارح فقط\"، ممنوع يرجع للمخزون أبداً!",
       "source": "NAPRA; provincial standards",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Once a medication (especially an opioid/controlled substance!) leaves the pharmacy, you can NO LONGER verify its storage conditions or integrity—therefore NO refund and NO resale/return to stock! Accept it strictly for safe DESTRUCTION (with witnessed destruction documentation for controlled substances).",
+      "rule_en": "Medication returned after leaving pharmacy (unopened or not!) = NO refund, NO resale, NO restock. Accept ONLY for safe destruction.",
+      "rule_ar": "أي دواء خرج من الصيدلية (حتى لو مقفول!) = ممنوع إرجاعه للرف أو إعادة بيعه؛ يُقبل فقط للإعدام الآمن.",
+      "trap_en": "Even if \"sealed/unopened\" or \"dispensed yesterday,\" safety integrity cannot be guaranteed once it exits pharmacy custody!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-084",
@@ -2392,17 +2552,22 @@
         "E": "Refuse without talking to her"
       },
       "ans": "A",
-      "why_ar": "منتجات الكوديين قليلة التركيز في كندا behind-the-counter ومحتاجة تدخل الصيدلي. لو فيه شبهة سوء استخدام: نقيّم، نتكلم، نرفض لو لازم، ونحوّل. الشرطة مش أول خطوة.",
+      "why_ar": "(1) منتجات الكوديين قليلة التركيز بدون وصفة في كندا بتكون خلف الكاونتر (NAPRA Schedule II) ولازم تدخل وتقييم الصيدلي. (2) عند الاشتباه بسوء استخدام (اشترته إمبارح من صيدلية تانية)، الصيدلي يقيّم الكحة والاستخدام بهدوء، لو فيه شبهة سوء استخدام يرفض البيع باحترام ويناقش بدائل آمنة ويحوّل للرعاية المناسبة — بدون لوم أو اتصال بالشرطة!",
       "wrong": {
-        "B": "غلط: عكس المطلوب مع شبهة سوء استخدام.",
-        "C": "غلط: مفيش جريمة واضحة؛ دي مشكلة تقييم صحي.",
-        "D": "غلط: الصيدلي مسؤول يقيّم حتى لو المنتج من غير روشتة.",
-        "E": "غلط: لازم نقيّم ونتكلم قبل الرفض."
+        "B": "Selling a larger size enables suspected opioid misuse and patient harm.\nبيع حجم أكبر يشجع سوء الاستخدام والضرر.",
+        "C": "Calling police violates patient-centred professional care and confidentiality unless imminent violence/crime occurs.\nالاتصال بالشرطة يخالف المهنية والسرية.",
+        "D": "Nonprescription codeine is Schedule II behind-the-counter—pharmacists MUST screen appropriateness and refuse unsafe sales.\nالصيدلي ملزم بالتقييم ومنع الضرر حتى في أدوية OTC.",
+        "E": "Refusing abruptly without assessing or offering help misses clinical care and referral opportunities.\nالرفض بدون حوار يضيع فرصة التقييم والمساعدة."
       },
-      "trap_ar": "الشرطة أو البيع من غير تقييم.",
+      "trap_ar": "التعامل المهني الكندي يرفض الاتصال بالشرطة أو الرفض الجاف بدون حوار وتقييم.",
       "source": "NAPRA drug schedules – low-dose codeine (Sched II) · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Low-dose codeine OTC products (e.g., Tylenol #1: <=8 mg codeine/tab + >=2 non-narcotic ingredients) are federally behind-the-counter (NAPRA Schedule II) requiring pharmacist involvement/assessment. (2) When repeat purchases raise suspicion of misuse, the pharmacist should ASSESS her cough and use respectfully, discuss safer non-opioid alternatives, refuse the sale if misuse/harm is suspected, and refer for appropriate care—avoiding judgment, blind refusal without dialogue, or calling police!",
+      "rule_en": "Behind-the-counter codeine misuse concern = Assess respectfully FIRST; if misuse suspected, refuse sale + offer safer options + refer (never call police!).",
+      "rule_ar": "اشتباه سوء استخدام كوديين بدون وصفة = قيّم أولاً باحترام؛ لو ثبت الاشتباه ارفض البيع واعرض بدائل آمنة وحوّل للطبيب (مش الشرطة!).",
+      "trap_en": "Always pick patient-centred assessment + supportive refusal/referral over robotic silence (E) or punitive policing (C)!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-218",
@@ -2443,17 +2608,22 @@
         "E": "Olanzapine"
       },
       "ans": "E",
-      "why_ar": "olanzapine مضاد ذهان عادي (Prescription Drug List) ومش controlled. الباقي controlled: الإعدام بشهود وتوثيق (من Oct 2026 تحت Controlled Substances Regulations الجديدة).",
+      "why_ar": "(1) الأولانزابين (Olanzapine — مضاد ذهان) دواء بوصفة عادي مش خاضع للرقابة الفيدرالية! (2) باقي الخيارات (ketamine وmorphine وpentazocine وnabilone) كلها مواد خاضعة تحت CDSA/NCR وبتحتاج إعداماً بشهود وتوثيق.",
       "wrong": {
-        "A": "مش ده: ketamine controlled substance.",
-        "B": "مش ده: morphine narcotic طبعاً.",
-        "C": "مش ده: pentazocine controlled (narcotic).",
-        "D": "مش ده: nabilone (cannabinoid صناعي) controlled."
+        "A": "Ketamine IS a controlled substance (narcotic) requiring witnessed destruction.\nكيتامين خاضع للرقابة.",
+        "B": "Morphine IS a narcotic requiring witnessed destruction.\nمورفين مخدر خاضع.",
+        "C": "Pentazocine IS a narcotic requiring witnessed destruction.\nبنتازوسين مخدر خاضع.",
+        "D": "Nabilone IS regulated as a narcotic under Canada's Narcotic Control Regulations.\nنابيلون خاضع للرقابة كمخدر بكندا."
       },
-      "trap_ar": "افتكار إن nabilone مش controlled لأنه كبسولة عادية.",
+      "trap_ar": "مفاجأة امتحانية: نابيـلون (Nabilone) مصنّف كمخدر في كندا تحت لوائح NCR!",
       "source": "CDSA; SOR/2025-242 · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) OLANZAPINE (atypical antipsychotic) is a regular Prescription Drug List medication—NOT a CDSA controlled substance! (2) Ketamine, morphine, pentazocine, and nabilone are ALL federally controlled substances (NCR/CDSA) requiring witnessed, documented destruction rendering them unusable/unrecoverable.",
+      "rule_en": "Olanzapine = regular Rx (NOT controlled). Ketamine, morphine, pentazocine, nabilone = CDSA narcotics (witnessed documented destruction).",
+      "rule_ar": "أولانزابين = بوصفة عادي مش خاضع. كيتامين ومورفين وبنتازوسين ونابيلون = مخدرات خاضعة لـ CDSA.",
+      "trap_en": "Remember NABILONE (synthetic THC antiemetic) IS regulated under the Narcotic Control Regulations (NCR) in Canada!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-230",
@@ -2467,17 +2637,22 @@
         "E": "10 days of discovery"
       },
       "ans": "E",
-      "why_ar": "الفقد أو السرقة (حتى الكسر غير المبرر) لأي controlled substance يتبلغ لـ Health Canada (Office of Controlled Substances) خلال 10 أيام من الاكتشاف. القاعدة دي فضلت زي ما هي في الـ Controlled Substances Regulations الجديدة (من 1 Oct 2026).",
+      "why_ar": "(1) حسب القانون الفيدرالي الكندي (CDSA)، أي فقد أو سرقة لأي مخدر أو دواء خاضع أو مادة مستهدفة لازم يتبلغ لـ Health Canada (مكتب المواد الخاضعة للرقابة) خلال 10 أيام من الاكتشاف!",
       "wrong": {
-        "A": "غلط: 24 ساعة مش المدة القانونية الفيدرالية للإبلاغ؛ المدة 10 أيام.",
-        "B": "غلط: يومين مش المدة الفيدرالية؛ المطلوب خلال 10 أيام.",
-        "C": "غلط: 30 يوم أطول من المسموح؛ التأخير ده مخالفة.",
-        "D": "غلط: 5 أيام أقل من المدة القانونية (10 أيام) ومش هي الإجابة."
+        "A": "24 hours is NOT the federal Health Canada deadline (federal rule is 10 days of discovery).\n24 ساعة مش المدة الفيدرالية.",
+        "B": "2 days is incorrect for the federal Health Canada report.\nيومين خطأ.",
+        "C": "30 days is far too late—federal reporting limit is 10 days.\n30 يوم متأخر جداً.",
+        "D": "5 days is incorrect for the federal Health Canada report.\n5 أيام خطأ."
       },
-      "trap_ar": "الخلط بين مدة الإبلاغ (10 أيام) ومدة حفظ السجلات (2 سنة).",
+      "trap_ar": "الرقم الفيدرالي الثابت لـ Health Canada هو 10 أيام من الاكتشاف!",
       "source": "Controlled Substances Regulations SOR/2025-242 (in force 1 Oct 2026); NCR s.42 (old) · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under Canadian federal CDSA regulations (NCR, FDR Part G, BOTSR), ANY loss or theft (including unexplained breakage/missing inventory) of a narcotic, controlled drug, or targeted substance MUST be reported to Health Canada (Office of Controlled Substances) within 10 DAYS of discovery!",
+      "rule_en": "Federal CDSA loss/theft report to Health Canada = within 10 DAYS of discovery (for narcotics, controlled, AND targeted substances!).",
+      "rule_ar": "إبلاغ Health Canada عن فقد أو سرقة المواد الخاضعة = خلال 10 أيام من الاكتشاف.",
+      "trap_en": "Do NOT confuse the 10-day federal rule with shorter provincial/police notification rules (some provinces also ask to notify the college/police sooner)—10 days of discovery is the universal federal Health Canada deadline!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-245",
@@ -2599,17 +2774,22 @@
         "E": "Physicians, dentists, veterinarians and nurse practitioners"
       },
       "ans": "E",
-      "why_ar": "الـ practitioners في القانون الفدرالي: أطباء، أطباء أسنان، بيطريين، وكمان NPs (و midwives و podiatrists حسب المقاطعة) ضمن نطاق ممارستهم. الكايروبراكتور مش بيكتب controlled substances.",
+      "why_ar": "(1) حسب القانون الفيدرالي الكندي، المصرح لهم بوصف المخدرات (ضمن نطاق عملهم ومقاطعتهم): الأطباء، أطباء الأسنان، الأطباء البيطريون، الممرضون الممارسون (NPs)، القابلات (Midwives)، وأطباء القدم (Podiatrists). ليس أطباء تقويم العمود الفقري (Chiropractors) أو العلاج الطبيعي!",
       "wrong": {
-        "A": "الصيادلة مش بيكتبوا narcotics كـ prescribers أصليين (إلا ضمن exemptions ومقاطعات محددة).",
-        "B": "الكايروبراكتور مش من اللي يكتبوا مواد controlled.",
-        "C": "الكايروبراكتور مش مسموح؛ ودي ناقصها الأطباء.",
-        "D": "الكايروبراكتور مش مسموح له؛ الباقي صح."
+        "A": "Pharmacists are NOT general federal narcotic prescribers (limited emergency/temporary adaptation exemptions only).\nالصيادلة مش واصفين عامين للمخدرات.",
+        "B": "Chiropractors CANNOT prescribe controlled substances/narcotics in Canada.\nأطباء تقويم العمود الفقري مش مصرح لهم بوصف المخدرات.",
+        "C": "Chiropractors are NOT authorized prescribers.\nChiropractors غير مصرح لهم.",
+        "D": "Chiropractors are NOT authorized prescribers.\nChiropractors غير مصرح لهم."
       },
-      "trap_ar": "الكايروبراكتور اسمه \"دكتور\" لكنه مش prescriber.",
+      "trap_ar": "كل الخيارات الغلط حاشرة كلمة chiropractors!",
       "source": "Practitioners under CDSA · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under Canada's federal Controlled Drugs and Substances Act and New Classes of Practitioners Regulations (NCPR), authorized prescribers of narcotics (within their scope and provincial authorization) include: PHYSICIANS, DENTISTS, VETERINARIANS, NURSE PRACTITIONERS, MIDWIVES, and PODIATRISTS (NOT chiropractors, physiotherapists, or pharmacists generally outside temporary federal exemptions!).",
+      "rule_en": "Federal controlled-substance practitioners = MD/DO, Dentist, Veterinarian, Nurse Practitioner, Midwife, Podiatrist (within scope/provincial authority). NOT chiropractors or physiotherapists.",
+      "rule_ar": "المصرح لهم بوصف المخدرات فيدرالياً = طبيب، طبيب أسنان، بيطري، NP، قابلة، طبيب قدم (مش chiropractor ولا علاج طبيعي).",
+      "trap_en": "Notice options B, C, and D all sneak in \"chiropractors\"—instant elimination!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-258",
@@ -2650,17 +2830,22 @@
         "E": "Nurse practitioners can never prescribe methadone"
       },
       "ans": "A",
-      "why_ar": "Health Canada شالت شرط الـ section 56 exemption للميثادون في مايو 2018. دلوقتي الـ prescriber بيتبع متطلبات الكلية الإقليمية (تدريب مثلاً). الإجابة القديمة (exemption) غلط حالياً ⚠.",
+      "why_ar": "(1) منذ مايو 2018، ألغت Health Canada شرط الحصول على إعفاء فيدرالي Section 56 لوصف الميثادون! حالياً يتبع الواصف متطلبات الكلية الإقليمية الخاصة به فقط.",
       "wrong": {
-        "B": "ده النظام القديم قبل 2018 ⚠، فده مش الاختيار الأفضل هنا.",
-        "C": "الصيادلة مش prescribers للميثادون بشكل عام.",
-        "D": "الميثادون بيتوصف في المجتمع والعيادات، مش المستشفى بس.",
-        "E": "NPs ممكن يكتبوا ميثادون حسب المقاطعة."
+        "B": "Outdated pre-2018 rule: Health Canada eliminated the Section 56 exemption requirement in May 2018.\nقاعدة قديمة ملغية من مايو 2018.",
+        "C": "Pharmacists cannot independently initiate/prescribe methadone without specific authorization.\nالصيدلي لا يبدأ وصف الميثادون من نفسه.",
+        "D": "Methadone is routinely prescribed in outpatient community clinics/pharmacies.\nالميثادون يُصرف في العيادات والصيدليات الخارجية.",
+        "E": "Nurse practitioners CAN prescribe methadone where provincially authorized.\nالممرض الممارس يقدر يصفه حسب المقاطعة."
       },
-      "trap_ar": "كتب كتير بتقول exemption ⚠ قديم.",
+      "trap_ar": "تحديث قانوني مهم جداً: بنوك الأسئلة القديمة لسه بتقول Section 56 مطلوب؛ اتلغى من مايو 2018!",
       "source": "Methadone prescribing · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Effective MAY 2018, Health Canada REMOVED the federal Section 56 exemption requirement to prescribe METHADONE for opioid use disorder (OUD) or pain! Prescribers now follow their provincial/territorial regulatory college standards and training requirements.",
+      "rule_en": "Methadone prescribing in Canada (since May 2018) = NO federal Section 56 exemption required; follow provincial regulatory college requirements.",
+      "rule_ar": "وصف الميثادون بكندا (منذ مايو 2018) = لا يحتاج إعفاءً فيدرالياً Section 56؛ يتبع الكلية الإقليمية فقط.",
+      "trap_en": "High-yield recent Canadian law update—old PEBC review banks still wrongly say \"Section 56 required\"!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-282",
@@ -2701,17 +2886,22 @@
         "E": "Podiatrist (where provincially authorized)"
       },
       "ans": "D",
-      "why_ar": "الـ practitioners اللي ممكن يكتبوا controlled substances فيدراليًا: طبيب، طبيب أسنان، بيطري، nurse practitioner، midwife، podiatrist (حسب صلاحيات المقاطعة وفي حدود ممارستهم). العلاج الطبيعي مش منهم.",
+      "why_ar": "(1) حسب القانون الفيدرالي الكندي، طبيب الأسنان والقابلة والـ NP وطبيب القدم (حيثما يُسمح إقليمياً) يقدروا يصفوا مخدرات ضمن اختصاصهم. أما أخصائي العلاج الطبيعي (Physiotherapist) فلا!",
       "wrong": {
-        "A": "مش ده: طبيب الأسنان practitioner معترف بيه في الـ CDSA.",
-        "B": "مش ده: الـ midwife مسموح لها في حدود ممارستها وحسب المقاطعة.",
-        "C": "مش ده: الـ NP مسموح له فيدراليًا (من 2012) حسب صلاحيات المقاطعة.",
-        "E": "مش ده: الـ podiatrist مسموح له في المقاطعات اللي بتديله الصلاحية."
+        "A": "Dentists ARE authorized federally within dental scope.\nطبيب الأسنان مصرح له ضمن نطاق الأسنان.",
+        "B": "Midwives ARE authorized federally under NCPR within provincial scope.\nالقابلة مصرح لها فيدرالياً ضمن نطاقها.",
+        "C": "Nurse practitioners ARE authorized federally under NCPR.\nNP مصرح له فيدرالياً.",
+        "E": "Podiatrists ARE authorized federally under NCPR where provincially enabled.\nطبيب القدم مصرح له فيدرالياً حسب المقاطعة."
       },
-      "trap_ar": "افتكار إن الـ midwife أو الـ podiatrist مش مسموح لهم.",
+      "trap_ar": "افتكر إن أخصائي العلاج الطبيعي مش ضمن الواصفين الفيدراليين.",
       "source": "CDSA / New Classes of Practitioners Regulations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under Canada's federal NCPR, dentists, midwives, nurse practitioners, and podiatrists (where provincially authorized) may prescribe controlled substances within scope. PHYSIOTHERAPISTS are NOT authorized to prescribe narcotics!",
+      "rule_en": "NOT authorized to prescribe narcotics = Physiotherapists (and chiropractors, optometrists generally).",
+      "rule_ar": "غير مصرح لهم بوصف المخدرات = أخصائي العلاج الطبيعي (وchiropractors).",
+      "trap_en": "Remember optometrists and physiotherapists are excluded from federal controlled-substance prescribing.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-284",
@@ -2725,17 +2915,22 @@
         "E": "Reconcile only when a prescription is filled"
       },
       "ans": "A",
-      "why_ar": "الـ reconciliation المنتظم (perpetual inventory مع count دوري) بيكشف الفقد أو السرقة بدري. أي loss/theft لازم يتبلّغ لـ Health Canada (خلال 10 أيام حسب الـ Controlled Substances Regulations الجديدة).",
+      "why_ar": "(1) أفضل ممارسة لكشف أي نقص أو فقد أو تسريب في المخدرات مبكراً هي الجرد الفعلي الدوري المنتظم ومطابقته مع سجلات الشراء والصرف!",
       "wrong": {
-        "B": "الجرد السنوي متأخر جدًا لاكتشاف السرقة أو الفقد.",
-        "C": "السجلات لوحدها من غير جرد فعلي مش بتكشف الفرق.",
-        "D": "المورد مش مسؤول عن مخزون الصيدلية، المسؤولية على الصيدلي.",
-        "E": "المراجعة عند الصرف بس مش بتقارن بالمشتريات والمخزون."
+        "B": "Once-yearly counting detects losses far too late.\nالجرد مرة سنوياً متأخر جداً.",
+        "C": "Prescription records alone cannot catch unrecorded theft/loss without physical counts.\nالسجلات بدون جرد فعلي لا تكشف السرقة.",
+        "D": "Wholesalers cannot track internal pharmacy shelf inventory.\nالموزع ملوش علاقة بجرد الصيدلية.",
+        "E": "Only reconciling during fills leaves inactive high-risk drugs unmonitored.\nغير كافٍ للأدوية الأقل حركة."
       },
-      "trap_ar": "اختيار حفظ السجلات كأنه كفاية.",
+      "trap_ar": "الانتظار لآخر السنة بيخبي السرقة شهوراً وبيضيع موعد الإبلاغ خلال 10 أيام!",
       "source": "Controlled Substances Regulations · NAPRA · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The BEST ongoing practice to detect narcotic loss, error, or diversion early in community pharmacy is performing regular, scheduled PHYSICAL COUNTS reconciled against perpetual purchase (receiving) and dispensing records!",
+      "rule_en": "Best diversion/loss detection = Regular scheduled physical counts reconciled against purchase and dispensing records.",
+      "rule_ar": "أفضل طريقة لاكتشاف نقص أو سرقة المخدرات = جرد فعلي دوري ومطابقته مع سجلات الشراء والصرف.",
+      "trap_en": "Waiting until year-end (option B) misses ongoing diversion for months and fails Health Canada 10-day reporting readiness!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-314",
@@ -2776,17 +2971,22 @@
         "E": "Patient name"
       },
       "ans": "A",
-      "why_ar": "ملف المريض: الاسم، تاريخ الميلاد، العنوان، الحساسية، الأمراض، الأدوية الحالية. مفيش حاجة اسمها narcotic registration number للتكنيشن.",
+      "why_ar": "(1) ملف المريض الدوائي بيحتوي على: الاسم، تاريخ الميلاد، العنوان، الحساسية، الأمراض، والأدوية الحالية. مفيش حاجة أصلاً اسمها \"رقم تسجيل المخدرات للفني\"!",
       "wrong": {
-        "B": "مش ده: الحساسية من أهم بنود السلامة.",
-        "C": "مش ده: تاريخ الميلاد مهم للتعريف والجرعات.",
-        "D": "مش ده: الأدوية والأمراض ضرورية للمراجعة.",
-        "E": "مش ده: الاسم أساسي لتعريف المريض."
+        "B": "Allergies ARE mandatory for safe drug screening.\nالحساسية إلزامية.",
+        "C": "Date of birth IS mandatory for identification and age-based dosing.\nتاريخ الميلاد إلزامي.",
+        "D": "Current medications and conditions ARE mandatory for DTP screening.\nالأدوية والأمراض إلزامية.",
+        "E": "Patient name IS mandatory.\nالاسم إلزامي."
       },
-      "trap_ar": "EXCEPT = الحاجة اللي مش موجودة أصلاً.",
+      "trap_ar": "خيار مفبرك واضح جداً!",
       "source": "Patient records · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A patient profile/medication record MUST capture patient demographics (name, DOB, address/phone), ALLERGIES/ADRs, current medications, and relevant medical conditions. There is NO such thing as a \"technician narcotic registration number\"!",
+      "rule_en": "Patient profile required fields = name, DOB, address/contact, allergies, medical conditions, current meds (NOT a fabricated technician narcotic number!).",
+      "rule_ar": "بيانات ملف المريض الأساسية = الاسم، تاريخ الميلاد، الحساسية، الأمراض، الأدوية الحالية.",
+      "trap_en": "Instant elimination—always spot invented regulatory terms like \"technician narcotic registration number.\"",
+      "gold": true
     },
     {
       "id": "QB-NC-03-O01",
@@ -24907,5 +25107,5 @@
       "auditNote": ""
     }
   ],
-  "goldEnrichedCount": 272
+  "goldEnrichedCount": 375
 }
