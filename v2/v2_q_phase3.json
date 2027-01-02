@@ -7723,17 +7723,21 @@
         "E": "Fosphenytoin"
       },
       "ans": "C",
-      "why_ar": "HLA-B*1502 = خطر SJS/TEN مع carbamazepine (وoxcarbazepine/phenytoin). levetiracetam آمن.",
+      "why_ar": "حاملو جين HLA-B*1502 (أكثر شيوعاً في أصول شرق وجنوب آسيا) عندهم خطر عالي جداً للإصابة بمتلازمة ستيفنز جونسون القاتلة (SJS/TEN) مع carbamazepine وoxcarbazepine وphenytoin وfosphenytoin. عشان كده نختار levetiracetam لأنه آمن من الخطر ده وما بيعملش تحفيز إنزيمات.",
       "wrong": {
-        "A": "مرتبط برضه بـ SJS مع HLA-B*1502 فيتجنب.",
-        "B": "قريب من carbamazepine وبيزيد خطر SJS/TEN في حاملي HLA-B*1502.",
-        "D": "ممنوع.",
-        "E": "ده prodrug لـ phenytoin = نفس خطر SJS."
+        "A": "Phenytoin shares aromatic structure and SJS/TEN risk in HLA-B*1502 carriers.\nدواء phenytoin فيه خطر SJS/TEN مع الجين ده.",
+        "B": "Oxcarbazepine cross-reacts with carbamazepine and carries HLA-B*1502 SJS/TEN risk.\nدواء oxcarbazepine بيتصالب في الخطر مع carbamazepine.",
+        "D": "Carbamazepine carries the highest, classic Health Canada warning for HLA-B*1502 SJS/TEN.\nدواء carbamazepine هو الأعلى خطراً تماماً.",
+        "E": "Fosphenytoin is a prodrug of phenytoin and carries the same SJS/TEN hazard.\nدواء fosphenytoin هو prodrug لـ phenytoin فليه نفس الخطر."
       },
-      "trap_ar": "carbamazepine 'first-line للـfocal'.",
+      "trap_ar": "فخ الامتحان: إنك تختار oxcarbazepine أو phenytoin وتفتكر إن الخطر في carbamazepine فقط؛ كلهم فيهم خطر تفاعل متصالب لـ SJS/TEN.",
       "source": "Carbamazepine monograph (HLA-B*1502)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Carriers of the HLA-B*1502 allele (most common in East and South Asian ancestry) have a markedly elevated risk of fatal Stevens-Johnson syndrome and toxic epidermal necrolysis (SJS/TEN) with carbamazepine, oxcarbazepine, and phenytoin/fosphenytoin. Therefore, choose levetiracetam, which avoids this HLA-B*1502 risk and lacks enzyme induction.",
+      "rule_en": "(1) HLA-B*1502 screen before carbamazepine (and caution with oxcarbazepine/phenytoin/fosphenytoin) in at-risk Asian ancestry: if positive, AVOID them and use levetiracetam or valproate/other safe options. (2) Contrast HLA-B*5701 (abacavir) and HLA-B*5801 (allopurinol).",
+      "rule_ar": "(1) فحص HLA-B*1502 قبل carbamazepine (وحذر مع oxcarbazepine وphenytoin) في أصول آسيا المعرضة للخطر: لو إيجابي نتجنبهم ونختار levetiracetam. (2) قارن: HLA-B*5701 مع abacavir وHLA-B*5801 مع allopurinol.",
+      "trap_en": "Exam trap: picking oxcarbazepine or phenytoin thinking only carbamazepine carries HLA-B*1502 cross-reactivity. Phenytoin, fosphenytoin, and oxcarbazepine share aromatic-ring SJS/TEN risk!"
     },
     {
       "id": "RQ-CNS-015",
@@ -7747,17 +7751,21 @@
         "E": "SSRI monotherapy"
       },
       "ans": "A",
-      "why_ar": "CANMAT/ISBD 2018: quetiapine، lithium، lamotrigine، lurasidone. antidepressant لوحده ممنوع (switch لـmania).",
+      "why_ar": "حسب إرشادات CANMAT/ISBD لثنائي القطب، خيارات الخط الأول لاكتئاب ثنائي القطب النوع الأول هي: quetiapine، lithium، lamotrigine، وlurasidone. مضادات الاكتئاب لوحدها (SSRI أو venlafaxine) غير موصى بيها لأنها ممكن تحفز التحول لهوس (manic switch).",
       "wrong": {
-        "B": "للهوس الحاد، مش اكتئاب ثنائي القطب.",
-        "C": "مهدئ مش علاج للاكتئاب ثنائي القطب.",
-        "D": "ممنوع لوحده؛ أعلى خطر قلب لهوس.",
-        "E": "ممنوع لوحده في bipolar I (يقلب هوس)."
+        "B": "Haloperidol is not a first-line treatment for bipolar depression.\nدواء haloperidol مش خط أول لاكتئاب ثنائي القطب.",
+        "C": "Lorazepam treats acute agitation/anxiety briefly, not bipolar depression.\nدواء lorazepam مش علاج لاكتئاب ثنائي القطب.",
+        "D": "Venlafaxine monotherapy carries a high risk of manic switching in Bipolar I.\nدواء venlafaxine لوحده خطر جداً لتحفيز الهوس.",
+        "E": "SSRI monotherapy is avoided in Bipolar I due to manic switch and poor efficacy.\nمضاد الاكتئاب لوحده غلط في ثنائي القطب نوع 1."
       },
-      "trap_ar": "تعامله كاكتئاب عادي.",
+      "trap_ar": "فخ الامتحان: إنك تختار SSRI لوحده أو venlafaxine لوحده بالعادة؛ في ثنائي القطب ده خطر هوس!",
       "source": "CANMAT/ISBD 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under CANMAT/ISBD bipolar guidelines, first-line monotherapy options for Bipolar I DEPRESSION are quetiapine, lithium, lamotrigine, and lurasidone. Antidepressant monotherapy (SSRIs or venlafaxine alone) is NOT recommended because it can trigger manic switching and rapid cycling.",
+      "rule_en": "(1) Bipolar I depression first-line: quetiapine, lithium, lamotrigine (slow titration!), lurasidone. (2) Antidepressants (especially venlafaxine/TCAs) must NEVER be used as monotherapy in Bipolar I (only cautiously added to a mood stabilizer when needed).",
+      "rule_ar": "(1) خط أول اكتئاب ثنائي القطب نوع 1: quetiapine، lithium، lamotrigine، lurasidone. (2) ممنوع مضاد اكتئاب لوحده في ثنائي القطب نوع 1 عشان خطر الهوس.",
+      "trap_en": "Exam trap: picking SSRI monotherapy or venlafaxine monotherapy out of unipolar-depression habit!"
     },
     {
       "id": "RQ-CNS-017",
@@ -7771,17 +7779,21 @@
         "E": "No drug interactions"
       },
       "ans": "D",
-      "why_ar": "Michaelis–Menten: زيادة صغيرة = ارتفاع كبير. وprotein binding عالي (hypoalbuminemia = free أعلى).",
+      "why_ar": "دواء phenytoin تكسيره في الكبد قابل للتشبع (غير خطي / Michaelis-Menten) — يعني زيادة صغيرة في الجرعة ممكن تشبّع الإنزيمات وتعمل قفزة ضخمة جداً في مستوى الدواء والسمية — وكمان ارتباطه بالبروتين عالي جداً (حوالي 90 بالمئة بالألبومين)، فنقص الألبومين بيرفع الجزء الحر الفعال.",
       "wrong": {
-        "A": "العكس.",
-        "B": "phenytoin بيتكسر في الكبد.",
-        "C": "نصف عمره بيطول مع الجرعة؛ المشكلة الحركية غير الخطية.",
-        "E": "تداخلاته كتير جدًا."
+        "A": "Phenytoin has NON-linear (saturable) kinetics, not linear.\nحركته غير خطية مش خطية.",
+        "B": "Phenytoin is extensively metabolized hepatically, not excreted unchanged by the kidneys.\nبيتكسر في الكبد مش بيخرج سليم من الكلى.",
+        "C": "At high concentrations its apparent half-life lengthens markedly due to saturation.\nعمره النصفي بيطول مع تشبع الإنزيمات.",
+        "E": "Phenytoin is a potent enzyme inducer with numerous major drug interactions.\nمشهور بالتفاعلات الدوائية الكتيرة."
       },
-      "trap_ar": "تختار جزء واحد.",
+      "trap_ar": "فخ الامتحان: إنك تختار حركية خطية أو إخراج كلوي كما هو — ده عكس phenytoin تماماً.",
       "source": "Phenytoin monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Phenytoin exhibits saturable (non-linear / Michaelis-Menten) hepatic metabolism — meaning a tiny dose increase can saturate metabolic enzymes and produce a disproportionately huge jump in serum concentration and toxicity — PLUS very high plasma protein binding (about 90 percent to albumin), so hypoalbuminemia raises the active free fraction.",
+      "rule_en": "(1) Phenytoin pharmacokinetic pair: (a) Non-linear saturable kinetics (small dose increase causes big level jump and longer time to steady state, 2 to 4 weeks or more!). (b) ~90 percent albumin binding (measure FREE phenytoin or correct total level in hypoalbuminemia or CKD!).",
+      "rule_ar": "(1) أهم صفتين لـ phenytoin: (أ) حركية غير خطية قابلة للتشبع (زيادة صغيرة ترفع المستوى جداً وتطول الوصول للثبات 2 إلى 4 أسابيع أو أكتر!). (ب) ارتباط 90 بالمئة بالألبومين (لو الألبومين قليل قيس المستوى الحر أو صحح الكلي!).",
+      "trap_en": "Exam trap: picking linear kinetics or renal excretion unchanged — both contradict phenytoin's core exam pharmacology."
     },
     {
       "id": "RQ-CNS-018",
@@ -7795,17 +7807,21 @@
         "E": "Rash with HLA screening"
       },
       "ans": "D",
-      "why_ar": "levetiracetam: سلوك/مزاج.",
+      "why_ar": "أهم متابعة مميزة لدواء levetiracetam هي تغيرات المزاج والسلوك — زي العصبية والتهيج والعدوانية والاكتئاب وأفكار الانتحار.",
       "wrong": {
-        "A": "مش روتيني.",
-        "B": "levetiracetam بيطلع من الكلى ومش hepatotoxic.",
-        "C": "ده أثر phenytoin.",
-        "E": "ده carbamazepine (HLA-B*1502)."
+        "A": "Routine serum drug levels are not required for levetiracetam.\nمش محتاج تحليل مستوى روتيني.",
+        "B": "Monthly LFTs are not required (renal clearance, not hepatotoxic like valproate).\nبيخرج من الكلى ومش محتاج إنزيمات كبد شهرية.",
+        "C": "Gingival hyperplasia is classic for phenytoin, not levetiracetam.\nتضخم اللثة ده لـ phenytoin.",
+        "E": "HLA-B*1502 screening applies to carbamazepine, not levetiracetam.\nفحص HLA ده لـ carbamazepine."
       },
-      "trap_ar": "TDM.",
+      "trap_ar": "فخ الامتحان: تضخم اللثة ده phenytoin، وفحص HLA للطفح ده carbamazepine.",
       "source": "Levetiracetam monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Levetiracetam's signature monitoring priority is MOOD AND BEHAVIOUR changes — including irritability, agitation, aggression, depression, and suicidal ideation (vitamin B6/pyridoxine is sometimes trialled for irritability, or switch if severe).",
+      "rule_en": "(1) Levetiracetam exam profile: minimal drug interactions, safe in pregnancy/COCs, renally cleared (adjust in CKD!), NO routine serum levels or monthly LFTs. (2) Main adverse effect to monitor: psychiatric/behavioural changes (irritability, aggression, depression, suicidality) plus somnolence/dizziness.",
+      "rule_ar": "(1) بصمة levetiracetam: تفاعلات قليلة جداً، آمن نسبياً في الحمل ومع حبوب منع الحمل، بيخرج عن طريق الكلى (تعديل في CKD)، ومش محتاج تحاليل مستوى أو كبد شهرية. (2) المتابعة الأساسية: المزاج والسلوك (عصبية، اكتئاب، انتحار).",
+      "trap_en": "Exam trap: picking gingival hyperplasia (phenytoin) or HLA rash screening (carbamazepine)."
     },
     {
       "id": "RQ-CNS-028",
@@ -7819,17 +7835,21 @@
         "E": "Lithium"
       },
       "ans": "E",
-      "why_ar": "lithium الوحيد بأدلة قوية لتقليل الانتحار.",
+      "why_ar": "الليثيوم هو المعيار الذهبي لتثبيت المزاج على المدى الطويل في ثنائي القطب، وهو الدواء الوحيد اللي عنده دليل علمي قوي ومستمر في تقليل خطر الانتحار.",
       "wrong": {
-        "A": "مفيش دليل.",
-        "B": "ممكن يقلب هوس.",
-        "C": "مفيش دليل في bipolar.",
-        "D": "مالوش دليل في الوقاية ولا الانتحار."
+        "A": "Topiramate lacks strong evidence for bipolar maintenance or suicide reduction.\nمالوش دليل قوي هنا.",
+        "B": "Venlafaxine carries high manic-switch risk in bipolar disorder.\nبيزود خطر الهوس.",
+        "C": "Gabapentin is ineffective for bipolar mania/maintenance.\nغير فعال لثنائي القطب.",
+        "D": "Clonazepam treats acute agitation/anxiety briefly, not maintenance or suicide reduction.\nمش علاج صيانة ولا بيقلل الانتحار."
       },
-      "trap_ar": "تفكر في أحدث دوا.",
+      "trap_ar": "فخ الامتحان: topiramate وgabapentin مالهمش دليل قوي لتثبيت المزاج أو تقليل الانتحار.",
       "source": "CANMAT/ISBD",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Lithium is the gold-standard mood stabilizer for long-term bipolar maintenance and is the ONLY bipolar medication with strong consistent evidence for REDUCING SUICIDE risk and all-cause mortality.",
+      "rule_en": "(1) Lithium unique benefit in bipolar disorder: proven reduction in suicide attempts/completed suicide (plus mania and depression maintenance!). (2) Always monitor levels (12 h post-dose), Cr/eGFR, TSH, calcium.",
+      "rule_ar": "(1) الميزة الفريدة لليثيوم: دليل قوي في تقليل خطر الانتحار والانتكاسات. (2) تابع المستوى بعد 12 ساعة، الكلى، TSH، والكالسيوم.",
+      "trap_en": "Exam trap: picking topiramate or gabapentin (neither has strong efficacy for bipolar maintenance or suicide reduction!)."
     },
     {
       "id": "RQ-CNS-034",
@@ -7843,17 +7863,21 @@
         "E": "L-carnitine"
       },
       "ans": "C",
-      "why_ar": "folic acid لأي ست ممكن تحمل على antiepileptic (خصوصًا inducers).",
+      "why_ar": "أي سيدة في سن الإنجاب بتاخد أدوية صرع (خصوصاً محفزات الإنزيمات زي oxcarbazepine وcarbamazepine وphenytoin وكمان valproate) لازم تاخد حمض الفوليك (folic acid) يومياً لتقليل خطر تشوهات الأنبوب العصبي.",
       "wrong": {
-        "A": "دليل ضعيف.",
-        "B": "دليل ضعيف.",
-        "D": "للـ eclampsia مش للوقاية من عيوب الأنبوب العصبي.",
-        "E": "لـvalproate toxicity."
+        "A": "Vitamin E does not prevent neural tube defects.\nمش بيمنع تشوهات الأنبوب العصبي.",
+        "B": "Omega-3 is not the guideline-mandated supplement for AED pregnancy prevention.\nمش هو المكمل المطلوب.",
+        "D": "Magnesium does not prevent neural tube defects.\nمش بيمنع تشوهات الأنبوب العصبي.",
+        "E": "L-carnitine is used selectively for valproate-induced hyperammonemia/hepatotoxicity, not routine oxcarbazepine prophylaxis.\nمش روتيني مع oxcarbazepine."
       },
-      "trap_ar": "magnesium 'للتشنجات'.",
+      "trap_ar": "فخ الامتحان: الفوليك مهم لكل سيدة في سن الإنجاب على أدوية الصرع مش بعد ما تحمل فقط!",
       "source": "SOGC folic acid",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "All women of childbearing potential taking antiseizure medications (especially enzyme inducers such as oxcarbazepine, carbamazepine, or phenytoin, and valproate) should receive daily FOLIC ACID supplementation to help lower the risk of neural tube defects.",
+      "rule_en": "(1) Folic acid in women of childbearing age on antiseizure meds (Society of Obstetricians and Gynaecologists of Canada / SOGC): commonly 1 mg/day (note: higher 4 to 5 mg/day historically/if high risk, confirm with prescriber/guideline) starting preconception and continuing through pregnancy.",
+      "rule_ar": "(1) حمض الفوليك لأي سيدة في سن الإنجاب على دواء صرع: يبدأ قبل الحمل ويستمر أثناءه (غالباً 1 مج يومياً أو أعلى لو خطورة عالية حسب إرشادات SOGC الكندية).",
+      "trap_en": "Exam trap: thinking folic acid is only needed once pregnant or only with valproate — enzyme inducers deplete folate too!"
     },
     {
       "id": "RQ-CNS-043",
@@ -7867,17 +7891,21 @@
         "E": "Levetiracetam (no enzyme induction)"
       },
       "ans": "E",
-      "why_ar": "inducers بيفشلوا الحبوب. levetiracetam/lamotrigine (lamotrigine نفسها بتتأثر بالـestrogen).",
+      "why_ar": "أدوية phenytoin وcarbamazepine وoxcarbazepine وphenobarbital وtopiramate بجرعة 200 مج أو أكتر بتحفز CYP3A4 فتكسر حبوب منع الحمل بسرعة وتسبب فشلها وحمل غير مخطط. التحويل إلى levetiracetam بيتفادى المشكلة دي تماماً لأنه مش بيحفز الإنزيمات.",
       "wrong": {
-        "A": "محفّز إنزيمات بيقلل فعالية حبوب منع الحمل الهرمونية.",
-        "B": "inducer >200 mg.",
-        "C": "محفّز إنزيمات بيقلل فعالية حبوب منع الحمل الهرمونية.",
-        "D": "محفّز إنزيمات بيقلل فعالية حبوب منع الحمل الهرمونية."
+        "A": "Phenobarbital is a strong enzyme inducer that breaks down hormonal contraceptives.\nمحفز قوي جداً وبيفشل الحبوب.",
+        "B": "High-dose topiramate (200 mg/day or higher) induces CYP3A4 and reduces OC efficacy.\nبيفشل الحبوب بجرعة 200 مج أو أكتر.",
+        "C": "Carbamazepine strongly induces CYP3A4 and causes OC failure.\nمحفز قوي وبيفشل الحبوب.",
+        "D": "Oxcarbazepine induces CYP3A4/3A5 and can impair hormonal contraceptive efficacy.\nبيضعف فاعلية حبوب منع الحمل."
       },
-      "trap_ar": "oxcarbazepine 'أخف'.",
+      "trap_ar": "فخ الامتحان: إنك تختار oxcarbazepine أو topiramate بجرعة عالية؛ الاتنين لسه بيضعفوا حبوب منع الحمل!",
       "source": "SOGC/epilepsy",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Phenytoin, carbamazepine, oxcarbazepine, phenobarbital, and high-dose topiramate (200 mg/day or more) induce CYP3A4 and accelerate combined hormonal contraceptive clearance, risking contraceptive failure and unintended pregnancy. Switching to levetiracetam avoids enzyme induction completely.",
+      "rule_en": "(1) CYP3A4-inducing AEDs (REDUCE hormonal contraceptive efficacy): carbamazepine, phenytoin, phenobarbital, primidone, oxcarbazepine, topiramate (at 200 mg/day or higher). (2) Non-inducing AEDs (safe with COCs): levetiracetam, gabapentin, pregabalin, valproate (avoid valproate in childbearing age for teratogenicity!), and lamotrigine (note: COCs LOWER lamotrigine levels by ~50 percent, NOT the reverse!).",
+      "rule_ar": "(1) أدوية صرع بتفشل حبوب منع الحمل: carbamazepine، phenytoin، phenobarbital، oxcarbazepine، وtopiramate (جرعة 200 مج أو أكتر). (2) آمنة على الحبوب: levetiracetam، gabapentin، pregabalin، وlamotrigine (بس انتبه: الحبوب هي اللي بتنزل lamotrigine للنص!).",
+      "trap_en": "Exam trap: picking oxcarbazepine or high-dose topiramate — both still induce CYP3A4 enough to compromise combined oral contraceptives!"
     },
     {
       "id": "RQ-CNS-056",
@@ -7891,17 +7919,21 @@
         "E": "Seizures due to low phenytoin"
       },
       "ans": "D",
-      "why_ar": "fluconazole يثبط 2C9 → phenytoin يعلى (nystagmus, ataxia).",
+      "why_ar": "دواء phenytoin بيتكسر أساساً بإنزيم CYP2C9 وCYP2C19. ودواء fluconazole مثبط قوي للإنزيمين دول — فالجمع بينهم بيوقف تكسير phenytoin ويرفع مستواه جداً نحو التسمم (رأرأة عين، عدم اتزان، رؤية مزدوجة، ثقل كلام).",
       "wrong": {
-        "A": "العكس.",
-        "B": "فيه.",
-        "C": "الأهم إن fluconazole بيثبط CYP2C9 فـ phenytoin هو اللي يعلى.",
-        "E": "العكس."
+        "A": "Fluconazole inhibits CYP2C9/2C19, so phenytoin levels RISE rather than fall.\nالمستوى بيعلى مش بينزل.",
+        "B": "This is a serious, well-established CYP2C9/2C19 interaction.\nتفاعل قوي ومهم جداً.",
+        "C": "Phenytoin levels rise dangerously (actually phenytoin induction can lower fluconazole modestly over time, yet acute phenytoin toxicity is the priority!).\nالخطر الحاد الأساسي هو ارتفاع phenytoin للتسمم.",
+        "E": "Toxicity (high phenytoin), not breakthrough seizures from low levels, is the acute hazard.\nالمشكلة تسمم وارتفاع المستوى مش هبوطه."
       },
-      "trap_ar": "inducer/inhibitor.",
+      "trap_ar": "فخ الامتحان: fluconazole مثبط إنزيمات فبيرفع phenytoin مش بينزله!",
       "source": "Interactions",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Phenytoin is metabolized primarily by CYP2C9 (and CYP2C19). Fluconazole is a strong inhibitor of CYP2C9 and CYP2C19 — combining them blocks phenytoin clearance, causing phenytoin levels to RISE sharply toward toxicity (nystagmus, ataxia, diplopia, slurred speech).",
+      "rule_en": "(1) Major CYP2C9 inhibitors that spike phenytoin (and warfarin/sulfonylureas!): fluconazole, co-trimoxazole, metronidazole, amiodarone. (2) Monitor phenytoin levels (free/corrected if low albumin) and toxicity signs (nystagmus, ataxia, diplopia, lethargy).",
+      "rule_ar": "(1) مثبطات CYP2C9 اللي بترفع phenytoin (والوارفارين والسلفونيل يوريا): fluconazole، co-trimoxazole، metronidazole، وamiodarone. (2) تابع المستوى وعلامات السمية (رأرأة، عدم اتزان، زغللة).",
+      "trap_en": "Exam trap: picking phenytoin levels fall (confusing CYP inhibition with induction!)."
     },
     {
       "id": "RQ-CNS-064",
@@ -7915,17 +7947,21 @@
         "E": "No interaction"
       },
       "ans": "C",
-      "why_ar": "tramadol serotonergic مع يقلل عتبة التشنج، وparoxetine/fluoxetine بيمنعوا تحوله للـactive metabolite.",
+      "why_ar": "الجمع بين tramadol وparoxetine بيعمل 3 مشاكل كلاسيكية مع بعض: (1) خطر متلازمة السيروتونين (لأن tramadol سيروتونيني)، (2) تقليل عتبة التشنجات، و(3) ضعف تسكين الألم لأن paroxetine بيثبط CYP2D6 فيمنع تحول tramadol للمادة الفعالة (M1).",
       "wrong": {
-        "A": "ده SSRI + NSAID.",
-        "B": "نادر.",
-        "D": "مش التداخل.",
-        "E": "فيه."
+        "A": "Bleeding only misses serotonin syndrome, seizures, and lost CYP2D6 analgesia.\nبيفوت السيروتونين والتشنجات وضعف التسكين.",
+        "B": "Hypoglycemia is rare and misses all three major interactions.\nمش هو التفاعل الأساسي.",
+        "D": "Hyperkalemia is unrelated to this interaction.\nمالوش علاقة هنا.",
+        "E": "This is a classic multi-mechanism clinically important interaction.\nده تفاعل ثلاثي مشهور جداً."
       },
-      "trap_ar": "تنسى نقص المفعول.",
+      "trap_ar": "فخ الامتحان: لا تختار النزيف فقط أو الهبوط فقط وتفوّت الثلاثي الخطير!",
       "source": "Tramadol monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Combining tramadol with paroxetine creates THREE classic dangers: (1) additive serotonin syndrome risk (tramadol blocks serotonin reuptake!), (2) lowered seizure threshold (tramadol + SSRI), and (3) REDUCED analgesia because paroxetine strongly inhibits CYP2D6, preventing conversion of tramadol to its active opioid metabolite (M1).",
+      "rule_en": "(1) Tramadol + paroxetine/fluoxetine/bupropion: triple trap — serotonin syndrome + seizures + CYP2D6 blockade reducing active M1 analgesia! (2) Remember also in Canada: tramadol is CDSA Schedule I / NCR (effective March 31, 2022, SOR/2021-44)!",
+      "rule_ar": "(1) الفخ الثلاثي لـ tramadol مع paroxetine: سيروتونين مع تشنجات مع تقليل تسكين الألم بسبب تثبيط CYP2D6! (2) تذكير قانوني كندي: tramadol بقى CDSA Schedule I / NCR منذ 31 مارس 2022.",
+      "trap_en": "Exam trap: picking bleeding only or hypoglycemia only — missing the signature triple tramadol/paroxetine interaction!"
     },
     {
       "id": "RQ-CNS-065",
@@ -7939,17 +7975,21 @@
         "E": "No monitoring needed"
       },
       "ans": "A",
-      "why_ar": "الكبسول = sodium salt 92%، المعلق/المضغ = base 100%. مع non-linear kinetics الفرق مهم.",
+      "why_ar": "تركيبات phenytoin مش متكافئة بالمليجرام الواحد: الكبسولات والحقن فيها ملح الصوديوم (92 بالمئة phenytoin صافي)، أما الشراب/المعلق وأقراص المضغ فيها الحمض (100 بالمئة صافي). ومع الحركية غير الخطية، فرق الـ 8 بالمئة ده ممكن يعمل تسمم أو نوبات صرع — لازم إعادة قياس المستوى!",
       "wrong": {
-        "B": "الكبسولات ملح sodium (~92% base) والمعلّق base 100%؛ مش mg مقابل mg.",
-        "C": "العكس.",
-        "D": "الكبسولات phenytoin sodium ≈ 92% بس.",
-        "E": "لازم مستويات بعد التحويل."
+        "B": "An ~8 percent salt difference is clinically significant with non-linear phenytoin kinetics.\nمش متساويين بسبب فرق الملح والحركية غير الخطية.",
+        "C": "Suspension (100 percent acid) is slightly STRONGER mg-for-mg than capsules (92 percent sodium salt), not weaker.\nالمعلق أقوى شوية مش أضعف.",
+        "D": "Capsules are ~92 percent sodium salt; suspension/chewables are 100 percent free acid.\nالعكس: الكبسول 92 بالمئة والمعلق 100 بالمئة.",
+        "E": "Close monitoring and level rechecks are essential when switching phenytoin dosage forms.\nالمتابعة وإعادة التحليل ضرورية جداً."
       },
-      "trap_ar": "1:1.",
+      "trap_ar": "فخ الامتحان: إنك تعكس بين الكبسول (92 بالمئة ملح صوديوم) والمعلق (100 بالمئة حمض صافي).",
       "source": "Phenytoin monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Phenytoin formulations are NOT mg-for-mg equivalent: extended capsules/injections contain phenytoin SODIUM salt (~92 percent active phenytoin), whereas oral suspension and chewable tablets contain phenytoin ACID (~100 percent active phenytoin). Because of non-linear kinetics, even this ~8 percent difference can trigger toxicity or seizures — recheck levels!",
+      "rule_en": "(1) Salt-factor rule: capsules/IV = sodium salt (S = 0.92); suspension/chewable = free acid (S = 1.00). Example: 300 mg capsule equals ~276 mg suspension (~275 mg). (2) Always recheck phenytoin level after switching formulation or brand!",
+      "rule_ar": "(1) معامل الملح: الكبسول/الحقن = 92 بالمئة صافي؛ المعلق/المضغ = 100 بالمئة صافي (مثال: 300 مج كبسول تعادل تقريباً 276 مج معلق). (2) دايماً نعيد قياس المستوى بعد تغيير التركيبة أو الشركة!",
+      "trap_en": "Exam trap: picking exactly equivalent or capsules are 100 percent base — easy to flip salt vs acid!"
     },
     {
       "id": "RQ-CNS-066",
@@ -7963,17 +8003,21 @@
         "E": "Continue both unchanged"
       },
       "ans": "C",
-      "why_ar": "valproate teratogenic (neural tube، IQ). يتغير قبل الحمل. lamotrigine مقبول.",
+      "why_ar": "دواء valproate هو أعلى دواء صرع تشوهاً للجنين (تشوهات أنبوب عصبي وتأخر نمو عصبي وذكاء). التخطيط المسبق ضروري: نشتغل مع طبيب المخ والأعصاب لإيقاف/تبديل valproate قبل الحمل ونبدأ حمض الفوليك (أما lamotrigine فخيار مقبول في الحمل مع متابعة مستواه).",
       "wrong": {
-        "A": "خطر نوبات صرع.",
-        "B": "العكس؛ الأسوأ.",
-        "D": "لازم.",
-        "E": "valproate أخطر teratogen (neural tube، IQ)؛ لازم تخطيط وتغيير قبل الحمل."
+        "A": "Stopping all AEDs abruptly risks severe breakthrough seizures/status epilepticus harming mother and fetus.\nالوقف المفاجئ خطر جداً على الأم والجنين.",
+        "B": "Valproate is the MOST teratogenic AED, never the safest.\nدواء valproate هو الأخطر على الجنين.",
+        "D": "Folic acid IS essential preconception and throughout pregnancy.\nحمض الفوليك ضروري جداً.",
+        "E": "Continuing valproate unchanged exposes the fetus to major malformation and neurodevelopmental risks.\nالاستمرار على valproate خطر جداً."
       },
-      "trap_ar": "وقف كل حاجة.",
+      "trap_ar": "فخ الامتحان: إنك تختار وقف كل أدوية الصرع أو الاستمرار على valproate بدون تغيير.",
       "source": "Health Canada valproate PREVENT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Valproate is the MOST teratogenic antiseizure medication (up to ~10 percent major congenital malformations including neural tube defects, plus long-term IQ/neurodevelopmental impairment). Plan pregnancy proactively: work with the neurologist to switch off valproate BEFORE conception and start folic acid (while lamotrigine is a generally preferred pregnancy option — monitor levels closely as pregnancy lowers lamotrigine!).",
+      "rule_en": "(1) Preconception epilepsy rule: NEVER stop all AEDs abruptly (uncontrolled generalized tonic-clonic seizures injure mother and fetus!). (2) Avoid VALPROATE in pregnancy/childbearing age unless no alternative exists. (3) Preferred pregnancy AEDs: lamotrigine and levetiracetam + daily folic acid.",
+      "rule_ar": "(1) ممنوع أبداً وقف أدوية الصرع فجأة قبل الحمل (التشنجات خطر على الأم والجنين!). (2) تجنب valproate قدر الإمكان. (3) الأفضل في الحمل: lamotrigine وlevetiracetam مع حمض الفوليك يومياً.",
+      "trap_en": "Exam trap: picking stop all antiepileptics now (causes status epilepticus!) or continue both unchanged."
     },
     {
       "id": "RQ-CNS-073",
@@ -7987,17 +8031,21 @@
         "E": "One first-line antiepileptic (e.g., lamotrigine or levetiracetam; carbamazepine)"
       },
       "ans": "E",
-      "why_ar": "monotherapy أولًا.",
+      "why_ar": "بعد نوبتين بؤريتين بدون سبب واضح خلال 6 شهور (تشخيص صرع)، البداية الصح هي دواء واحد فقط (monotherapy) من الخط الأول — زي lamotrigine أو levetiracetam أو carbamazepine — مش دوائين مع بعض من الأول.",
       "wrong": {
-        "A": "مقبول بعد 2 seizures.",
-        "B": "نبدأ بدوا واحد.",
-        "C": "مش أول خط (تهدئة ومحفّز إنزيمات).",
-        "D": "مش علاج صيانة للصرع."
+        "A": "Two unprovoked seizures indicate high recurrence risk requiring treatment.\nالنوبتين بتدل على خطر عالي للتكرار ووجوب العلاج.",
+        "B": "Combination therapy upfront adds toxicity without better first-line outcomes than monotherapy.\nالبدء بدوائين بيزود الأعراض الجانبية من غير داعي.",
+        "C": "Phenobarbital is an older sedating enzyme inducer not preferred first-line.\nدواء قديم مش خط أول.",
+        "D": "Daily benzodiazepines cause rapid tolerance, sedation, and dependence — not first-line monotherapy.\nالبنزوديازيبينات بتعمل تعوّد واعتماد."
       },
-      "trap_ar": "combination.",
+      "trap_ar": "فخ الامتحان: إنك تبدأ بدوائين مع بعض أو بـ phenobarbital من الأول.",
       "source": "Epilepsy guidelines",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "After two unprovoked focal seizures in 6 months (confirming epilepsy), initial therapy is MONOTHERAPY with one first-line antiseizure drug — commonly lamotrigine, levetiracetam, or carbamazepine (note HLA-B*1502 screen for carbamazepine if Asian ancestry) — rather than starting two drugs upfront.",
+      "rule_en": "(1) New epilepsy management: start ONE first-line AED at a low dose and titrate slowly until seizure-free or intolerable. (2) Focal onset first-line: lamotrigine, levetiracetam, carbamazepine/oxcarbazepine. (3) Add a second agent only if monotherapy fails at max tolerated dose.",
+      "rule_ar": "(1) قاعدة الصرع الجديد: ابدأ بدواء واحد خط أول وزود ببطء. (2) خط أول للبؤري: lamotrigine أو levetiracetam أو carbamazepine. (3) الدواء التاني فقط لو الأول فشل بأقصى جرعة محتملة.",
+      "trap_en": "Exam trap: picking two antiepileptics together or phenobarbital/daily benzodiazepine upfront."
     },
     {
       "id": "RQ-CNS-076",
@@ -8011,17 +8059,21 @@
         "E": "Valproate"
       },
       "ans": "D",
-      "why_ar": "benzos tolerance.",
+      "why_ar": "دواء clobazam من عائلة البنزوديازيبينات؛ فالتعوّد (tolerance) وفقدان المفعول المضاد للتشنجات بيحصل معاه أكتر بكتير من أدوية الصرع غير البنزوديازيبينية.",
       "wrong": {
-        "A": "مفيش تحمّل مهم.",
-        "B": "autoinduction بس مش tolerance.",
-        "C": "مفيش تحمّل مهم.",
-        "E": "مفيش تحمّل مهم."
+        "A": "Levetiracetam does not classically cause rapid anticonvulsant tolerance.\nمش بيعمل تعوّد سريع.",
+        "B": "Carbamazepine causes autoinduction (levels drop early) rather than classic benzodiazepine receptor tolerance.\nبيعمل autoinduction مش تعوّد بنزوديازيبين.",
+        "C": "Lamotrigine maintains stable efficacy without benzodiazepine-like tolerance.\nمش بيعمل تعوّد.",
+        "E": "Valproate does not classically develop rapid tolerance.\nمش بيعمل تعوّد."
       },
-      "trap_ar": "carbamazepine.",
+      "trap_ar": "فخ الامتحان: افتكر إن clobazam من عائلة البنزوديازيبينات (1,5-benzo) فبيعمل تعوّد!",
       "source": "Clobazam",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clobazam is a benzodiazepine; tolerance to its anticonvulsant effect develops more readily with chronic use compared with standard non-benzodiazepine antiseizure agents (levetiracetam, carbamazepine, lamotrigine, valproate).",
+      "rule_en": "(1) Benzodiazepines (clobazam, clonazepam, lorazepam): rapid tolerance to anticonvulsant/sedative effects + withdrawal seizures if stopped abruptly. (2) Therefore used mainly as adjuncts or acute rescue, not routine first-line monotherapy.",
+      "rule_ar": "(1) البنزوديازيبينات (clobazam، clonazepam، lorazepam): بيحصل معاها تعوّد بسرعة، وكمان تشنجات انسحاب لو وقفت فجأة. (2) غالباً مساعدة أو للطوارئ.",
+      "trap_en": "Exam trap: recognizing clobazam ends in -bam (still a 1,5-benzodiazepine!)."
     },
     {
       "id": "RQ-CNS-079",
@@ -8035,17 +8087,21 @@
         "E": "Propofol first"
       },
       "ans": "D",
-      "why_ar": "benzo أولًا.",
+      "why_ar": "الحالة الصرعية المستمرة (status epilepticus) حالة طوارئ طبية. خط العلاج الأول هو بنزوديازيبين سريع بالحقن — الأفضل lorazepam بالوريد (أو midazolam بالعضل لو مفيش وريد، أو diazepam) — وبعدها دواء صرع تاني بالوريد لو التشنجات ما وقفتش.",
       "wrong": {
-        "A": "بطيء جدًا.",
-        "B": "بيقلل عتبة التشنج.",
-        "C": "مش أول خط وبالفم بطيء.",
-        "E": "للحالات المقاومة."
+        "A": "Oral drugs cannot be given safely during active status epilepticus.\nممنوع أي دواء بالفم أثناء التشنجات.",
+        "B": "Haloperidol lowers seizure threshold and has no role in status epilepticus.\nدواء haloperidol بيزود التشنجات.",
+        "C": "Oral levetiracetam is unsafe during active seizures; IV is second-line after a benzo.\nبالفم ممنوع، والوريدي خط تاني بعد البنزوديازيبين.",
+        "E": "Propofol is reserved for refractory status epilepticus after benzodiazepines and second-line IV AEDs fail.\nالـ propofol للحالات المقاومة فقط."
       },
-      "trap_ar": "phenytoin.",
+      "trap_ar": "فخ الامتحان: إنك تختار أي دواء بالفم أثناء تشنجات نشطة أو تقفز فوراً لـ propofol!",
       "source": "Status epilepticus",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Status epilepticus is a medical emergency. First-line emergent treatment is a rapid parenteral BENZODIAZEPINE — IV lorazepam preferred (or IM midazolam if no IV access, or IV diazepam / rectal diazepam in select settings) — followed by a second-line IV AED (levetiracetam, fosphenytoin/phenytoin, or valproate) if seizures persist.",
+      "rule_en": "(1) Status epilepticus sequence: Step 1 (0 to 5 min): stabilize ABCs/glucose/thiamine if needed. Step 2 (5 to 20 min): IV lorazepam (or IM midazolam / IV diazepam). Step 3 (20 to 40 min): IV levetiracetam, fosphenytoin, or valproate. Step 4 (refractory): anesthetic infusions (propofol/midazolam).",
+      "rule_ar": "(1) خطوات status epilepticus: أولاً ABCs وجلوكوز؛ ثانياً lorazepam بالوريد (أو midazolam بالعضل)؛ ثالثاً levetiracetam أو fosphenytoin أو valproate بالوريد؛ رابعاً التخدير العام (propofol) للحالات المقاومة.",
+      "trap_en": "Exam trap: picking oral drugs (impossible during active tonic-clonic convulsions!) or jumping straight to propofol."
     },
     {
       "id": "RQ-CNS-085",
@@ -8059,17 +8115,21 @@
         "E": "Limit dairy"
       },
       "ans": "A",
-      "why_ar": "alcohol بيلخبط المستوى مع seizure trigger.",
+      "why_ar": "الكحول بيتداخل مع phenytoin بطريقتين: الشرب الحاد بيثبط تكسير phenytoin (فيرفع مستواه للتسمم)، بينما الشرب المزمن بيحفز تكسيره (فينزل مستواه ويعمل تشنجات — وانسحاب الكحول نفسه محفز للتشنجات!).",
       "wrong": {
-        "B": "phenytoin مش معروف بـ photosensitivity مهمة.",
-        "C": "مش أهم نقطة (التأثير على السكر بسيط).",
-        "D": "مش التداخل الأهم.",
-        "E": "الألبان مش مشكلة مهمة مع phenytoin."
+        "B": "Avoiding sunlight is classic for tetracyclines/amiodarone/hydrochlorothiazide, not phenytoin's top rule.\nمش الأولوية الأولى مع phenytoin.",
+        "C": "Glucose monitoring is not the primary phenytoin counseling rule.\nمش الأولوية الأساسية.",
+        "D": "Grapefruit is not recommended as a pairing with phenytoin.\nمش بننصح بالجريب فروت.",
+        "E": "Limiting dairy is unnecessary with phenytoin.\nمفيش داعي لمنع الألبان."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "فخ الامتحان: الكحول هو الخطر المزدوج الأكبر مع phenytoin.",
       "source": "Phenytoin",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Alcohol interferes BOTH pharmacokinetically and clinically with phenytoin: acute alcohol intoxication inhibits phenytoin metabolism (raising levels toward toxicity), whereas chronic heavy alcohol use induces metabolism (lowering levels and triggering breakthrough seizures — plus alcohol withdrawal itself provokes seizures!).",
+      "rule_en": "(1) Phenytoin + alcohol: acute drinking raises levels; chronic drinking lowers levels; alcohol lowers seizure threshold! (2) Other key phenytoin counseling: meticulous oral hygiene (gingival hyperplasia), consistent brand/dose, folic acid, avoid pregnancy if possible.",
+      "rule_ar": "(1) الكحول مع phenytoin: الحاد بيرفع المستوى، والمزمن بينزله، وكمان الكحول محفز للتشنجات! (2) نصائح تانية: نظافة الأسنان واللثة، الثبات على نفس الشركة، وحمض الفوليك.",
+      "trap_en": "Exam trap: picking limit dairy or avoid grapefruit (calcium/grapefruit are not the top phenytoin counseling priority vs alcohol!)."
     },
     {
       "id": "RQ-CNS-086",
@@ -8083,17 +8143,21 @@
         "E": "Gabapentin"
       },
       "ans": "C",
-      "why_ar": "topiramate/zonisamide وزن أقل؛ valproate/gabapentin/pregabalin وزن أكتر.",
+      "why_ar": "دواء topiramate مشهور بتنزيل الوزن (فمناسب جداً للوقاية من الصداع النصفي مع السمنة!). بالعكس valproate وgabapentin وpregabalin وcarbamazepine بيزودوا الوزن.",
       "wrong": {
-        "A": "ممكن يزود الوزن.",
-        "B": "بيزود الوزن.",
-        "D": "بيزود الوزن.",
-        "E": "بيزود الوزن."
+        "A": "Carbamazepine is associated with weight gain or neutrality, not weight loss.\nمش مشهور بتنزيل الوزن.",
+        "B": "Valproate causes substantial weight gain.\nبيزود الوزن جداً.",
+        "D": "Pregabalin causes notable weight gain and edema.\nبيزود الوزن ويعمل تورم.",
+        "E": "Gabapentin causes weight gain and edema.\nبيزود الوزن."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "فخ الامتحان: valproate وpregabalin بيزودوا الوزن، topiramate هو اللي بينزله!",
       "source": "AED ADRs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Topiramate (and zonisamide) is classically associated with WEIGHT LOSS (used intentionally for migraine prophylaxis in obesity!). By contrast, valproate, gabapentin, pregabalin, and carbamazepine are associated with weight gain.",
+      "rule_en": "(1) Weight LOSS AEDs: topiramate (and zonisamide). (2) Weight NEUTRAL: lamotrigine, levetiracetam. (3) Weight GAIN: valproate, gabapentin, pregabalin, carbamazepine.",
+      "rule_ar": "(1) بتنزل الوزن: topiramate. (2) محايدة للوزن: lamotrigine وlevetiracetam. (3) بتزود الوزن: valproate، gabapentin، pregabalin، carbamazepine.",
+      "trap_en": "Exam trap: picking valproate or pregabalin — both cause major weight gain!"
     },
     {
       "id": "RQ-CNS-119",
@@ -8107,17 +8171,21 @@
         "E": "Phenytoin toxicity only"
       },
       "ans": "A",
-      "why_ar": "inducer.",
+      "why_ar": "دواء phenytoin محفز قوي لإنزيم CYP3A4. جمعه مع cyclosporine بيسرّع تكسير cyclosporine فينزل مستواه جداً ويحصل خطر رفض العضو المزروع!",
       "wrong": {
-        "B": "العكس.",
-        "C": "مش التداخل.",
-        "D": "فيه.",
-        "E": "الأهم إن phenytoin inducer فيقلل cyclosporine = رفض العضو."
+        "B": "Phenytoin INDUCES cyclosporine clearance, lowering (not raising) cyclosporine levels.\nبينزل المستوى مش بيعليه.",
+        "C": "Hyperkalemia is an adverse effect of cyclosporine itself, not lowered levels from phenytoin.\nمش هو نتيجة تحفيز phenytoin.",
+        "D": "This is a severe, graft-threatening CYP3A4 interaction.\nتفاعل خطير جداً على العضو المزروع.",
+        "E": "The major acute danger is subtherapeutic cyclosporine and organ rejection.\nالخطر الأكبر هو نزول cyclosporine ورفض الزرع."
       },
-      "trap_ar": "العكس.",
+      "trap_ar": "فخ الامتحان: المحفز بينزل مستوى الدواء التاني (cyclosporine) مش بيعليه!",
       "source": "Interactions",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Phenytoin is a potent CYP3A4 (and P-gp) enzyme inducer. Co-administration with cyclosporine speeds cyclosporine metabolism, sharply lowering cyclosporine levels and risking ACUTE TRANSPLANT REJECTION.",
+      "rule_en": "(1) Strong CYP3A4 inducers (phenytoin, carbamazepine, phenobarbital, rifampin, St. John's wort): slash levels of cyclosporine, tacrolimus, sirolimus, DOACs, HIV meds, COCs, warfarin! (2) Prefer non-inducing AEDs like levetiracetam in transplant patients.",
+      "rule_ar": "(1) محفزات CYP3A4 القوية (phenytoin، carbamazepine، rifampin، St. John's wort) بتنزل مستوى cyclosporine وtacrolimus وDOACs وحبوب منع الحمل! (2) في مرضى زراعة الأعضاء نفضل levetiracetam.",
+      "trap_en": "Exam trap: picking cyclosporine toxicity or phenytoin toxicity — enzyme induction lowers the substrate (cyclosporine)!"
     },
     {
       "id": "RQ-CNS-122",
@@ -8131,17 +8199,21 @@
         "E": "Lab error always"
       },
       "ans": "D",
-      "why_ar": "hypoalbuminemia → free phenytoin أعلى رغم إن الكلي طبيعي.",
+      "why_ar": "دواء phenytoin مرتبط بنسبة 90 بالمئة بالألبومين؛ والجزء الحر (~10 بالمئة) هو الفعال والسام فقط. في مريض نحيف جداً وعنده نقص ألبومين، التحليل الكلي ممكن يبان طبيعي بينما الجزء الحر عالي وخطير! عشان كده نقيس المستوى الحر (free level) أو نصحح المستوى الكلي بمعادلة الألبومين.",
       "wrong": {
-        "A": "كبدي.",
-        "B": "non-linear.",
-        "C": "الهزال مابيحفّزش الإنزيم؛ المشكلة albumin قليل = free phenytoin عالي.",
-        "E": "فيه تفسير منطقي: الألبومين."
+        "A": "Phenytoin is hepatically metabolized, not renally cleared.\nبيتكسر في الكبد مش بيخرج من الكلى.",
+        "B": "Phenytoin has non-linear (saturable) kinetics, not linear.\nحركته غير خطية.",
+        "C": "Cachexia causes hypoalbuminemia, not CYP2C9 induction.\nالسبب نقص الألبومين.",
+        "E": "This is a classic predictable albumin-binding phenomenon, not a lab error.\nظاهرة طبية كلاسيكية مش خطأ معمل."
       },
-      "trap_ar": "تصدق الكلي.",
+      "trap_ar": "فخ الامتحان: إنك تستغرب وتفتكره خطأ معمل؛ المستوى الكلي خادع جداً لما الألبومين يقل!",
       "source": "Phenytoin TDM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Phenytoin is roughly 90 percent bound to serum albumin; only the FREE (unbound) fraction (~10 percent) is pharmacologically active and toxic. In a cachectic patient with low albumin (hypoalbuminemia), a 'normal' total phenytoin level hides a dangerously elevated FREE fraction — measure a FREE phenytoin level (or calculate the Winter-Tozer albumin-adjusted total level).",
+      "rule_en": "(1) Hypoalbuminemia (malnutrition, cachexia, elderly, liver disease, burns, pregnancy) or CKD (uremic displacement): ALWAYS interpret FREE phenytoin (target 1 to 2 mcg/mL or 4 to 8 mcmol/L) or correct total level (Winter-Tozer: C_corr = C_total / [(0.2 x albumin_g/dL) + 0.1] or in g/L: [(0.02 x alb_g/L) + 0.1])!",
+      "rule_ar": "(1) نقص الألبومين (الهزال، الكبد، كبار السن، الحروق، الفشل الكلوي): قيس المستوى الحر دايماً (الطبيعي 4 إلى 8 ميكرومول/لتر) أو صحح المستوى الكلي بمعادلة Winter-Tozer!",
+      "trap_en": "Exam trap: picking lab error always — total phenytoin looks falsely reassuring in low albumin!"
     },
     {
       "id": "RQ-CNS-129",
@@ -8155,17 +8227,21 @@
         "E": "Levetiracetam"
       },
       "ans": "A",
-      "why_ar": "topiramate: clefts + inducer >200 mg.",
+      "why_ar": "دواء topiramate عنده خطر تشوهات خلقية (شفة أرنبية وشق سقف الحلق وانخفاض وزن المولود) وكمان بيحفز CYP3A4 بجرعة 200 مج يومياً أو أكتر، فبيقلل فعالية حبوب منع الحمل.",
       "wrong": {
-        "B": "مش محفّز.",
-        "C": "مش المعروف بده.",
-        "D": "العكس (OC بيقلل lamotrigine).",
-        "E": "آمن نسبيًا."
+        "B": "Gabapentin does not induce CYP3A4 or cause oral clefts like topiramate.\nمش بيضعف الحبوب ومش منشئ للشفة الأرنبية.",
+        "C": "Ethosuximide is for absence seizures without this classic oral-cleft/OC combination.\nمش مشهور بالتركيبة دي.",
+        "D": "Lamotrigine is relatively preferred in pregnancy and does NOT reduce OC efficacy (COCs lower lamotrigine!).\nدواء lamotrigine مفضل نسبياً في الحمل ومش بيفشل الحبوب.",
+        "E": "Levetiracetam has lower teratogenicity and no OC interaction.\nدواء levetiracetam آمن نسبياً في الحمل ومع الحبوب."
       },
-      "trap_ar": "lamotrigine.",
+      "trap_ar": "فخ الامتحان: إنك تختار lamotrigine (ده الحبوب هي اللي بتنزل مستواه مش العكس!).",
       "source": "Topiramate",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Topiramate carries a teratogenic risk (oral clefts, low birth weight, neurodevelopmental concerns — Health Canada strengthened warnings!) AND induces CYP3A4 at doses of 200 mg/day or higher, reducing combined hormonal contraceptive efficacy.",
+      "rule_en": "(1) Topiramate exam summary: oral clefts/teratogen (reliable non-oral or non-affected contraception!), reduces COC efficacy at 200 mg/day or higher, weight loss, word-finding/cognitive slowing, kidney stones, metabolic acidosis, paresthesias, acute angle-closure glaucoma!",
+      "rule_ar": "(1) ملخص topiramate: تشوهات (شفة أرنبية)، يضعف حبوب منع الحمل عند 200 مج أو أكتر، نزول وزن، بطء كلام وتركيز، حصوات كلى، حماض استقلابي، تنميل، وجلوكوما زاوية مغلقة!",
+      "trap_en": "Exam trap: picking lamotrigine (lower teratogenicity and does NOT reduce OC efficacy!) or gabapentin."
     },
     {
       "id": "RQ-CNS-133",
@@ -8179,17 +8255,21 @@
         "E": "SSRIs"
       },
       "ans": "D",
-      "why_ar": "CANMAT/ISBD.",
+      "why_ar": "حسب إرشادات CANMAT/ISBD، خيارات الخط الأول للهوس الحاد هي: lithium، divalproex، quetiapine، aripiprazole، risperidone، وasenapine.",
       "wrong": {
-        "A": "للوقاية من الاكتئاب في bipolar، مش للهوس الحاد.",
-        "B": "إضافي بس للهياج مش علاج لوحده.",
-        "C": "مفيش دليل.",
-        "E": "يسوء."
+        "A": "Lamotrigine is NOT effective for acute mania (titration takes weeks due to SJS risk).\nدواء lamotrigine مش للهوس الحاد.",
+        "B": "Benzodiazepines are short-term adjuncts for sleep/agitation only, not monotherapy for mania.\nالبنزوديازيبين مساعد مؤقت فقط.",
+        "C": "Gabapentin is ineffective for acute mania.\nغير فعال للهوس.",
+        "E": "SSRIs worsen acute mania dramatically.\nمضادات الاكتئاب بتزود الهوس جداً."
       },
-      "trap_ar": "lamotrigine.",
+      "trap_ar": "فخ الامتحان: إنك تختار lamotrigine للهوس الحاد؛ ده لاكتئاب ثنائي القطب مش للهوس الحاد!",
       "source": "CANMAT/ISBD",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under CANMAT/ISBD guidelines, first-line monotherapy options for ACUTE MANIA include lithium, divalproex (valproate), quetiapine, aripiprazole, risperidone, asenapine, and paliperidone.",
+      "rule_en": "(1) Acute mania first-line: lithium, divalproex, quetiapine, aripiprazole, risperidone, asenapine, paliperidone. (2) Contrast LAMOTRIGINE: great for bipolar DEPRESSION/maintenance, NOT effective for acute mania (too slow to titrate!). (3) Avoid SSRIs in mania!",
+      "rule_ar": "(1) خط أول الهوس الحاد: ليثيوم، divalproex، quetiapine، aripiprazole، risperidone، asenapine. (2) فرق مع lamotrigine: ممتاز لاكتئاب ثنائي القطب لكن مش فعال للهوس الحاد (تدرجه بطيء جداً!).",
+      "trap_en": "Exam trap: picking lamotrigine for acute mania! Lamotrigine takes 6+ weeks to titrate (SJS risk) and does NOT treat acute mania!"
     },
     {
       "id": "RQ-CNS-136",
@@ -8203,17 +8283,21 @@
         "E": "Propranolol"
       },
       "ans": "B",
-      "why_ar": "verapamil (ECG).",
+      "why_ar": "دواء verapamil (مع متابعة تخطيط القلب ECG لخطر AV block) هو خط العلاج الأول للوقاية من الصداع العنقودي (cluster headache). أما لعلاج النوبة الحادة فنستخدم أكسجين 100 بالمئة أو حقنة sumatriptan تحت الجلد.",
       "wrong": {
-        "A": "مش وقاية مزمنة.",
-        "C": "خيار تاني.",
-        "D": "للـ migraine.",
-        "E": "للـ migraine مش cluster."
+        "A": "Daily ergotamine causes severe vasoconstriction/medication-overuse toxicity and is avoided.\nالـ ergotamine اليومي خطر جداً.",
+        "C": "Topiramate is migraine first-line, not the classic drug of choice for cluster prophylaxis.\nدواء topiramate للصداع النصفي مش الخيار الأول للعنقودي.",
+        "D": "Amitriptyline is for migraine/tension headache, not cluster prophylaxis.\nمش الخيار الأول للعنقودي.",
+        "E": "Propranolol is for migraine prophylaxis, not cluster headache.\nدواء propranolol للصداع النصفي مش العنقودي."
       },
-      "trap_ar": "propranolol.",
+      "trap_ar": "فخ الامتحان: لا تخلط بين الصداع النصفي (propranolol/topiramate/amitriptyline) والصداع العنقودي (verapamil مع أكسجين 100 بالمئة!).",
       "source": "CHS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "VERAPAMIL (starting around 80 mg TID; obtain baseline ECG for PR interval/AV block!) is the drug of choice for CLUSTER HEADACHE prophylaxis. For acute cluster attacks, use 100 percent high-flow oxygen or subcutaneous sumatriptan.",
+      "rule_en": "(1) Cluster headache acute: 100 percent oxygen (non-rebreather mask) or SC/intranasal sumatriptan. (2) Cluster headache prophylaxis: VERAPAMIL (monitor ECG/PR interval and constipation!). (3) Contrast migraine prophylaxis: propranolol, topiramate, amitriptyline, candesartan, CGRP mAbs.",
+      "rule_ar": "(1) علاج النوبة الحادة للصداع العنقودي: أكسجين 100 بالمئة أو sumatriptan تحت الجلد. (2) الوقاية: verapamil (تابع ECG والإمساك!). (3) قارن بالصداع النصفي: propranolol، topiramate، amitriptyline، candesartan.",
+      "trap_en": "Exam trap: picking propranolol or amitriptyline (those are MIGRAINE prophylaxis, NOT cluster headache!)."
     },
     {
       "id": "RQ-CNS-138",
@@ -8227,17 +8311,21 @@
         "E": "Ibuprofen"
       },
       "ans": "D",
-      "why_ar": "carbamazepine.",
+      "why_ar": "دواء carbamazepine (وبديله oxcarbazepine، مع فحص HLA-B*1502 للأصول الآسيوية المعرضة للخطر) هو خط العلاج الأول لعلاج ألم العصب الخامس (trigeminal neuralgia).",
       "wrong": {
-        "A": "مش فعالة في الألم ده.",
-        "B": "للصداع النصفي.",
-        "C": "neuropathic عام.",
-        "E": "غلط: الـ NSAIDs مش فعالة في الألم العصبي زي trigeminal neuralgia؛ الأساس carbamazepine."
+        "A": "Opioids are poorly effective and inappropriate first-line for trigeminal neuralgia.\nالأفيونات ضعيفة ومش مناسبة.",
+        "B": "Sumatriptan is for acute migraine/cluster, not trigeminal neuralgia.\nمش للعصب الخامس.",
+        "C": "Amitriptyline is not first-line for trigeminal neuralgia (carbamazepine is).\nمش خط أول للعصب الخامس.",
+        "E": "Ibuprofen does not relieve paroxysmal neuropathic facial pain.\nمش فعال لألم العصب الخامس."
       },
-      "trap_ar": "gabapentin/TCA.",
+      "trap_ar": "فخ الامتحان: الدواء الأول المحدد لألم العصب الخامس هو carbamazepine مش amitriptyline!",
       "source": "Trigeminal neuralgia",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "CARBAMAZEPINE (with oxcarbazepine as a close alternative; screen HLA-B*1502 in Asian ancestry!) is the first-line drug of choice for trigeminal neuralgia.",
+      "rule_en": "(1) Trigeminal neuralgia first-line: carbamazepine (monitor Na+, CBC, LFTs, HLA-B*1502, CYP3A4 interactions) or oxcarbazepine. (2) Opioids, NSAIDs (ibuprofen), and triptans (sumatriptan) are NOT effective first-line!",
+      "rule_ar": "(1) خط أول ألم العصب الخامس: carbamazepine (أو oxcarbazepine). (2) الأفيونات وNSAIDs وsumatriptan مش فعالين كخط أول!",
+      "trap_en": "Exam trap: picking amitriptyline (general neuropathic pain) instead of the exact textbook drug of choice carbamazepine!"
     },
     {
       "id": "RQ-CNS-145",
@@ -8251,17 +8339,21 @@
         "E": "Pregnancy → topiramate"
       },
       "ans": "B",
-      "why_ar": "اختار حسب المرض المصاحب.",
+      "why_ar": "اختيار دواء الوقاية من الصداع النصفي حسب المرض المصاحب: السمنة يناسبها topiramate (بينزل الوزن)، والاكتئاب يناسبه amitriptyline أو venlafaxine (فايدة مزدوجة!).",
       "wrong": {
-        "A": "حاصر بيتا ممكن يسوء الاكتئاب.",
-        "C": "ممنوع.",
-        "D": "بيزود الوزن.",
-        "E": "مشوه للأجنة."
+        "A": "Propranolol can worsen depression/fatigue and offers no dual benefit.\nمش الخيار الأنسب مع الاكتئاب.",
+        "C": "Non-selective beta-blockers (propranolol) risk bronchospasm in asthma.\nدواء propranolol خطر مع الربو.",
+        "D": "Amitriptyline causes weight gain, worsening obesity.\nدواء amitriptyline بيزود الوزن.",
+        "E": "Topiramate is teratogenic (oral clefts) and contraindicated in pregnancy.\nدواء topiramate ممنوع في الحمل."
       },
-      "trap_ar": "propranolol + asthma.",
+      "trap_ar": "فخ الامتحان: كل الأزواج الغلط التانية تعارضات طبية واضحة جداً!",
       "source": "CHS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Matching migraine prophylaxis to comorbidity: obesity pairs best with TOPIRAMATE (weight loss!), while depression pairs best with AMITRIPTYLINE or VENLAFAXINE (dual benefit!).",
+      "rule_en": "(1) Comorbidity matching (Canadian Headache Society): HTN/angina = propranolol/metoprolol/candesartan; Obesity = topiramate; Depression/insomnia = amitriptyline or venlafaxine; Asthma/Raynaud/bradycardia = AVOID beta-blockers; Pregnancy = AVOID topiramate/valproate!",
+      "rule_ar": "(1) اختيار وقائي الصداع النصفي حسب الأمراض: ضغط عالي = propranolol أو candesartan؛ سمنة = topiramate؛ اكتئاب/أرق = amitriptyline أو venlafaxine؛ ربو أو Raynaud = ممنوع حاصرات بيتا؛ حمل = ممنوع topiramate أو valproate!",
+      "trap_en": "Exam trap: look closely at every wrong pair — asthma/depression + propranolol, obesity + amitriptyline, pregnancy + topiramate are ALL classic contraindications!"
     },
     {
       "id": "RQ-CNS-153",
@@ -8275,17 +8367,21 @@
         "E": "Metoprolol"
       },
       "ans": "D",
-      "why_ar": "BB وverapamil بيبطؤوا القلب.",
+      "why_ar": "حاصرات بيتا (propranolol، nadolol، metoprolol) ودواء verapamil كلهم بيبطّؤوا نبض القلب وبيسوءوا بطء النبض. دواء topiramate مش بيأثر على النبض، فعشان كده هو الأفضل هنا.",
       "wrong": {
-        "A": "حاصر بيتا/verapamil بيبطّئ النبض أكتر في مريض عنده bradycardia.",
-        "B": "حاصر بيتا/verapamil بيبطّئ النبض أكتر في مريض عنده bradycardia.",
-        "C": "حاصر بيتا/verapamil بيبطّئ النبض أكتر في مريض عنده bradycardia.",
-        "E": "حاصر بيتا/verapamil بيبطّئ النبض أكتر في مريض عنده bradycardia."
+        "A": "Propranolol slows heart rate and worsens bradycardia.\nبيبطّئ النبض أكتر.",
+        "B": "Nadolol slows heart rate and worsens bradycardia.\nبيبطّئ النبض أكتر.",
+        "C": "Verapamil slows AV node conduction and worsens bradycardia.\nبيبطّئ التوصيل والنبض.",
+        "E": "Metoprolol slows heart rate and worsens bradycardia.\nبيبطّئ النبض أكتر."
       },
-      "trap_ar": "propranolol 'الخط الأول'.",
+      "trap_ar": "فخ الامتحان: دواء verapamil بيبطّئ القلب زي حاصرات بيتا بالظبط!",
       "source": "CHS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Beta-blockers (propranolol, nadolol, metoprolol) and non-DHP CCBs (verapamil) ALL slow heart rate and worsen bradycardia. TOPIRAMATE does not lower heart rate, making it the best choice here.",
+      "rule_en": "(1) Bradycardia/AV block with migraine: choose topiramate, amitriptyline (watch cardiac conduction), or candesartan — AVOID propranolol, metoprolol, nadolol, and verapamil!",
+      "rule_ar": "(1) صداع نصفي مع بطء نبض: نختار topiramate أو candesartan ونتجنب كل حاصرات بيتا وverapamil!",
+      "trap_en": "Exam trap: picking verapamil forgetting it slows the SA/AV node just like beta-blockers!"
     },
     {
       "id": "RQ-CNS-156",
@@ -8299,17 +8395,21 @@
         "E": "NSAID"
       },
       "ans": "C",
-      "why_ar": "neuropathic pain first-line.",
+      "why_ar": "حرقان القدمين في مريض السكر ده التهاب أعصاب طرفية مؤلم. حسب إرشادات Diabetes Canada، خط العلاج الأول بيشمل pregabalin أو gabapentin، أو duloxetine، أو TCA بجرعة صغيرة (amitriptyline/nortriptyline).",
       "wrong": {
-        "A": "للـ trigeminal.",
-        "B": "خط تالت.",
-        "D": "ضعيف.",
-        "E": "NSAIDs مالهاش فايدة مثبتة في الألم العصبي."
+        "A": "Carbamazepine is first-line for trigeminal neuralgia, not diabetic neuropathy.\nدواء carbamazepine للعصب الخامس مش للقدم السكري.",
+        "B": "Opioids are not first-line due to poor long-term benefit and harm/dependence.\nالأفيونات مش خط أول.",
+        "D": "Acetaminophen alone is ineffective for neuropathic burning pain.\nالباراسيتامول لوحده ضعيف جداً.",
+        "E": "NSAIDs lack efficacy in neuropathic pain and risk renal injury in diabetes.\nالـ NSAIDs غير فعالة وتضر الكلى في السكر."
       },
-      "trap_ar": "NSAID.",
+      "trap_ar": "فخ الامتحان: carbamazepine للعصب الخامس مش للقدم السكري!",
       "source": "Canadian Pain Society",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Burning feet in diabetes represents painful diabetic peripheral neuropathy. Under Diabetes Canada guidelines, first-line options include gabapentinoids (pregabalin, gabapentin), SNRIs (duloxetine, venlafaxine), or low-dose TCAs (amitriptyline/nortriptyline).",
+      "rule_en": "(1) First-line painful diabetic neuropathy: pregabalin, gabapentin, duloxetine, venlafaxine, or low-dose TCA (prefer nortriptyline in older adults!). (2) NOT first-line: NSAIDs (kidney harm + ineffective!), opioids, acetaminophen alone, or carbamazepine (reserved for trigeminal neuralgia!).",
+      "rule_ar": "(1) خط أول ألم الأعصاب السكري: pregabalin، gabapentin، duloxetine، venlafaxine، أو TCA صغير. (2) مش خط أول: NSAIDs، الأفيونات، الباراسيتامول لوحده، أو carbamazepine (للعصب الخامس!).",
+      "trap_en": "Exam trap: picking carbamazepine first (trigeminal neuralgia!) or NSAID/opioid."
     },
     {
       "id": "RQ-CNS-166",
@@ -8323,17 +8423,21 @@
         "E": "First-order kinetics"
       },
       "ans": "B",
-      "why_ar": "saturation.",
+      "why_ar": "ارتفاع كبير جداً في مستوى phenytoin مع رأرأة عين (تسمم) بعد زيادة صغيرة جداً في الجرعة ده المثال الكلاسيكي على الحركية غير الخطية القابلة للتشبع (Michaelis-Menten) لدواء phenytoin.",
       "wrong": {
-        "A": "كبدي.",
-        "C": "induction يقلل المستوى مش يرفعه.",
-        "D": "الامتصاص سليم؛ المشكلة تشبّع الأيض.",
-        "E": "العكس."
+        "A": "Phenytoin is metabolized hepatically, not cleared unchanged by kidneys.\nبيتكسر في الكبد مش بيخرج من الكلى.",
+        "C": "Enzyme induction would lower concentrations, not spike them sharply.\nالتحفيز بينزل المستوى مش بيعليه.",
+        "D": "Zero absorption would produce undetectable levels, not toxicity.\nمفيش امتصاص يعني مستوى صفر.",
+        "E": "First-order kinetics yield proportional linear changes, unlike saturable phenytoin.\nالحركية الخطية مش بتعمل قفزات ضخمة بعد زيادة صغيرة."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: الحركية الخطية (first-order) بيزيد فيها المستوى بالتناسب، عكس phenytoin.",
       "source": "PK",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A disproportionately large jump in serum phenytoin level with nystagmus (toxicity) after a SMALL dose increase exemplifies phenytoin's classic NON-LINEAR (Michaelis-Menten / saturable) hepatic metabolism.",
+      "rule_en": "(1) Non-linear (Michaelis-Menten / zero-order at high levels) kinetics: once liver enzymes saturate, small dose increases cause HUGE jumps in serum concentration and toxicity (nystagmus, ataxia, diplopia, slurred speech!). (2) Therefore adjust phenytoin in small increments (e.g., 25 to 30 mg/day or 50 mg) and wait 2 to 4 weeks for steady state!",
+      "rule_ar": "(1) الحركية غير الخطية: بعد تشبع إنزيمات الكبد أي زيادة صغيرة بتعمل قفزة كبيرة جداً وتسمم (رأرأة، عدم اتزان، زغللة!). (2) عشان كده الزيادات تكون صغيرة جداً ونستنى 2 إلى 4 أسابيع للثبات.",
+      "trap_en": "Exam trap: picking first-order (linear) kinetics — linear drugs scale proportionally!"
     },
     {
       "id": "RQ-CNS-220",
@@ -8347,17 +8451,21 @@
         "E": "Valproic acid"
       },
       "ans": "D",
-      "why_ar": "في الستات في سن الإنجاب: valproate ممنوع تقريبًا (teratogen). carbamazepine/phenytoin/topiramate ≥200 mg inducers بيقللوا الـ COC. lamotrigine (لاحظ الـ COC بيقلل مستواه) أو levetiracetam.",
+      "why_ar": "لسيدة في سن الإنجاب بتاخد حبوب منع حمل ومحتاجة دواء للصرع العام، الأفضل هو levetiracetam أو lamotrigine: مش بيفشّلوا حبوب منع الحمل (مفيش تحفيز إنزيمات) وكمان خطرهم التشوهي أقل بكتير من valproate. (وافتكر: الحبوب بتنزل lamotrigine للنص فمحتاج متابعة!).",
       "wrong": {
-        "A": "محفّز إنزيمات بيقلل فعالية حبوب منع الحمل الهرمونية.",
-        "B": "inducer بجرعة عالية مع teratogenic.",
-        "C": "inducer + focal أكتر.",
-        "E": "teratogenic جدًا."
+        "A": "Phenytoin induces CYP3A4 and causes COC failure.\nبيفشل حبوب منع الحمل.",
+        "B": "High-dose topiramate reduces COC efficacy and carries oral-cleft teratogenicity.\nبيفشل الحبوب وعنده خطر تشوهات.",
+        "C": "Carbamazepine induces CYP3A4 and causes COC failure.\nبيفشل حبوب منع الحمل.",
+        "E": "Valproic acid carries the highest teratogenic and neurodevelopmental risk.\nالأعلى في تشوهات الجنين."
       },
-      "trap_ar": "valproate هو \"أفضل للـ generalized\" بس ممنوع للستات اللي ممكن تحمل.",
+      "trap_ar": "فخ الامتحان: إنك تختار valproate عشان واسع المجال؛ ممنوع تقريباً في سن الإنجاب!",
       "source": "Health Canada valproate 2023 / CLAE · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a woman of childbearing age taking a combined oral contraceptive (COC) who needs treatment for generalized tonic-clonic seizures, choose levetiracetam or lamotrigine: neither induces CYP3A4 (so the OC stays effective) and both carry far lower teratogenic risk than valproate. (Remember: COCs lower lamotrigine levels ~50 percent, so monitor/adjust lamotrigine if used!)",
+      "rule_en": "(1) Childbearing age + COC + generalized seizures: levetiracetam or lamotrigine (+ folic acid!). (2) AVOID valproate (most teratogenic!) and enzyme inducers (phenytoin, carbamazepine, high-dose topiramate: cause OC failure!).",
+      "rule_ar": "(1) سن إنجاب مع حبوب منع حمل وصرع عام: levetiracetam أو lamotrigine مع حمض فوليك! (2) تجنب valproate (الأعلى تشوهاً) والمحفزات (تفشل الحبوب!).",
+      "trap_en": "Exam trap: picking valproate (most effective broad-spectrum AED classically, YET strictly avoided in childbearing potential!)."
     },
     {
       "id": "RQ-CNS-221",
@@ -8371,17 +8479,21 @@
         "E": "Weight gain"
       },
       "ans": "D",
-      "why_ar": "topiramate: teratogen (oral clefts، low birth weight)؛ Health Canada 2024 حذّر. side effects تانية: paresthesia، metabolic ACIDOSIS، kidney stones، cognitive slowing، weight LOSS، acute angle-closure glaucoma.",
+      "why_ar": "دواء topiramate عليه تحذيرات مهمة من Health Canada بخصوص تشوهات الجنين (شفة أرنبية وشق سقف حلق وانخفاض وزن المولود) وكمان تقليل فعالية حبوب منع الحمل عند 200 مج يومياً أو أكتر — فعشان كده لازم وسيلة منع حمل موثوقة.",
       "wrong": {
-        "A": "بيعمل acidosis مش alkalosis.",
-        "B": "مش interaction مهم.",
-        "C": "نادر؛ أشهر مع lamotrigine/carbamazepine.",
-        "E": "بالعكس بيقلل الوزن."
+        "A": "Topiramate causes metabolic ACIDOSIS (carbonic anhydrase inhibition), not alkalosis.\nبيعمل حماض استقلابي مش قلاء.",
+        "B": "NSAID interaction is not the top counselling concern in a woman of childbearing age.\nمش الأولوية الأهم.",
+        "C": "SJS/TEN is the hallmark warning of lamotrigine/carbamazepine, not topiramate's #1 issue here.\nده لـ lamotrigine وcarbamazepine.",
+        "E": "Topiramate causes weight LOSS, not weight gain.\nبينزل الوزن مش بيزوده."
       },
-      "trap_ar": "\"metabolic alkalosis\" — هو acidosis (carbonic anhydrase inhibitor).",
+      "trap_ar": "فخ الامتحان: إنك تختار قلاء استقلابي (بيعمل حماض مش قلاء!) أو زيادة وزن (بينزل الوزن!).",
       "source": "Health Canada topiramate 2024 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Topiramate carries major Health Canada warnings for TERATOGENICITY (oral clefts, low birth weight, neurodevelopmental concerns) AND reduced efficacy of hormonal contraception at doses of 200 mg/day or higher — so reliable contraception is essential in any woman of childbearing potential.",
+      "rule_en": "(1) Topiramate in childbearing potential: discuss teratogenicity upfront + ensure reliable contraception (note doses of 200 mg/day or higher lower COC efficacy!) + folic acid. (2) Note topiramate causes metabolic ACIDOSIS, NOT alkalosis!",
+      "rule_ar": "(1) topiramate في سن الإنجاب: وضح خطر التشوهات وضرورة منع حمل موثوق (جرعة 200 مج أو أكتر بتضعف الحبوب!) مع حمض الفوليك. (2) بيعمل حماض استقلابي مش قلاء!",
+      "trap_en": "Exam trap: picking metabolic alkalosis (exact opposite — carbonic anhydrase inhibition causes metabolic ACIDOSIS!) or weight gain (causes weight LOSS!)."
     },
     {
       "id": "RQ-CNS-223",
@@ -8395,17 +8507,21 @@
         "E": "Serum sodium (hyponatremia/SIADH), plus CBC and LFTs"
       },
       "ans": "E",
-      "why_ar": "carbamazepine: hyponatremia (خصوصًا كبار السن)، leukopenia/aplastic anemia، LFT، HLA-B*1502 في الآسيويين قبل البدء.",
+      "why_ar": "دواء carbamazepine بيعمل نقص صوديوم (SIADH خصوصاً في كبار السن)، وكمان ممكن يقلل كرات الدم البيضاء (leukopenia) أو يأثر على الكبد. عشان كده أهم تحاليل المتابعة هي الصوديوم وCBC وإنزيمات الكبد.",
       "wrong": {
-        "A": "مش المميز؛ الأهم الصوديوم.",
-        "B": "carbamazepine مش بيرفع حمض اليوريك؛ مخاطره: هبوط صوديوم (SIADH)، نقص كرات الدم، وإنزيمات الكبد.",
-        "C": "مش من المتابعة الأساسية؛ الصوديوم هو الأهم (SIADH).",
-        "D": "carbamazepine مش بيأثر على الغدة بشكل مهم."
+        "A": "Potassium is not carbamazepine's signature electrolyte abnormality.\nمش البوتاسيوم.",
+        "B": "Uric acid is monitored for gout/thiazides, not carbamazepine.\nمش اليوريك أسيد.",
+        "C": "Calcium is monitored with lithium, not carbamazepine.\nالكالسيوم مع الليثيوم مش carbamazepine.",
+        "D": "TSH is monitored with lithium/amiodarone, not carbamazepine.\nتحليل TSH مع الليثيوم."
       },
-      "trap_ar": "الاختيارات فيها sodium وLFT: الأكثر تميزًا sodium.",
+      "trap_ar": "فخ الامتحان: دايماً اربط carbamazepine وoxcarbazepine بنقص الصوديوم (SIADH)!",
       "source": "CPS · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Carbamazepine causes SIADH / HYPONATREMIA (especially in older adults), as well as leukopenia/aplastic anemia and hepatotoxicity. Therefore, serum sodium, CBC, and LFTs are key monitoring labs.",
+      "rule_en": "(1) Carbamazepine monitoring triad: Serum SODIUM (SIADH — oxcarbazepine causes even higher hyponatremia!), CBC (rare aplastic anemia/agranulocytosis; mild transient leukopenia common), and LFTs. (2) Stop immediately for rash/SJS, fever/sore throat, or severe confusion/hyponatremia.",
+      "rule_ar": "(1) ثلاثي متابعة carbamazepine: الصوديوم (SIADH — وحتى oxcarbazepine أعلى في نقص الصوديوم!)، صورة الدم CBC، وإنزيمات الكبد. (2) أوقف فوراً لو ظهر طفح أو سخونية أو احتقان حلق.",
+      "trap_en": "Exam trap: picking TSH (lithium/amiodarone) or calcium (lithium/thiazides) instead of sodium!"
     },
     {
       "id": "RQ-CNS-230",
@@ -8419,17 +8535,21 @@
         "E": "Lamotrigine"
       },
       "ans": "E",
-      "why_ar": "lamotrigine: titration بطيء؛ مع valproate نص الجرعة. carbamazepine/phenytoin: HLA-B*1502.",
+      "why_ar": "دواء lamotrigine عليه تحذير شديد من طفح جلدي خطير (SJS/TEN)، والخطر بيعلى جداً لو بدأنا بجرعة عالية، أو رفعنا بسرعة، أو مع الأطفال، أو مع وجود valproate (لأنه بيثبط تكسير lamotrigine ويضاعف مستواه!).",
       "wrong": {
-        "A": "بيرفع مستوى lamotrigine.",
-        "B": "خطر SJS قليل جداً ومالوش علاقة بسرعة الزيادة.",
-        "C": "خطره قليل ومش مرتبط بسرعة titration.",
-        "D": "مش مرتبط بـ SJS."
+        "A": "Valproate inhibits lamotrigine clearance and triggers lamotrigine's rash risk.\nدواء lamotrigine هو صاحب خطر SJS مش valproate.",
+        "B": "Levetiracetam has minimal SJS/TEN risk.\nخطره قليل جداً.",
+        "C": "Ethosuximide is for absence seizures and not the classic slow-titration SJS drug.\nمش هو الدواء الكلاسيكي هنا.",
+        "D": "Gabapentin has minimal SJS/TEN risk.\nخطره قليل جداً."
       },
-      "trap_ar": "carbamazepine (genetic مش dose).",
+      "trap_ar": "فخ الامتحان: لا تختار valproic acid؛ دواء valproate هو اللي بيرفع مستوى lamotrigine، لكن الطفح الخطير ده بتاع lamotrigine!",
       "source": "CPS · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "LAMOTRIGINE carries a classic boxed warning for life-threatening rash (SJS/TEN), and the risk rises sharply with a high starting dose, rapid titration, pediatric age, or concomitant VALPROATE (which inhibits glucuronidation and doubles lamotrigine levels!).",
+      "rule_en": "(1) Lamotrigine SJS/TEN prevention: ultra-slow titration over 6 weeks! (2) If taking VALPROATE: cut starting/target lamotrigine dose in HALF! (3) If taking enzyme inducer (CBZ/PHT): faster/higher dose. (4) Stop lamotrigine at FIRST sign of unexplained rash (unless clearly benign) and seek urgent evaluation!",
+      "rule_ar": "(1) الوقاية من SJS/TEN مع lamotrigine: تدرج بطيء جداً على 6 أسابيع! (2) مع valproate: نقسم الجرعة للنص! (3) نوقفه فوراً لو ظهر أي طفح غير مفسر ونراجع الطبيب!",
+      "trap_en": "Exam trap: picking valproic acid (valproate is the INHIBITOR causing lamotrigine rash — lamotrigine itself causes the rash!)."
     },
     {
       "id": "RQ-CNS-232",
@@ -8443,17 +8563,21 @@
         "E": "Thyroid function"
       },
       "ans": "A",
-      "why_ar": "ethosuximide: GI، drowsiness، blood dyscrasias نادرة، SLE-like.",
+      "why_ar": "دواء ethosuximide (الخط الأول لنوبات الغياب / absence seizures) ممكن نادراً يسبب نقص خطير في خلايا الدم (CBC)، بالإضافة للغثيان والنعاس — عشان كده لازم نتابع صورة الدم CBC (وننبه على السخونية واحتقان الحلق والكدمات).",
       "wrong": {
-        "B": "مش متأثر.",
-        "C": "ده carbamazepine/oxcarbazepine.",
-        "D": "مش متأثر.",
-        "E": "مش متأثر؛ المهم CBC."
+        "B": "Blood pressure is not the classic ethosuximide safety monitor.\nمش الضغط.",
+        "C": "Serum sodium is monitored for carbamazepine/oxcarbazepine, not ethosuximide.\nالصوديوم لـ carbamazepine.",
+        "D": "Blood glucose is not ethosuximide's key monitor.\nمش السكر.",
+        "E": "Thyroid function is monitored for lithium/amiodarone.\nالغدة لليثيوم."
       },
-      "trap_ar": "sodium.",
+      "trap_ar": "فخ الامتحان: الصوديوم لـ carbamazepine، والغدة لليثيوم، وCBC لـ ethosuximide.",
       "source": "CPS · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Ethosuximide (first-line for absence seizures) can rarely cause serious blood dyscrasias (agranulocytosis, leukopenia, pancytopenia, aplastic anemia) in addition to common GI upset and drowsiness — monitor CBC (and report fever, sore throat, unusual bruising).",
+      "rule_en": "(1) Absence seizures first-line: ETHOSUXIMIDE (alternative: valproate if also GTC seizures!). (2) Avoid carbamazepine/phenytoin/gabapentin (can WORSEN absence seizures!). (3) Monitor CBC, GI upset (take with food), rare lupus-like syndrome.",
+      "rule_ar": "(1) خط أول نوبات الغياب: ethosuximide. (2) تجنب carbamazepine وphenytoin وgabapentin (بتسوء نوبات الغياب!). (3) تابع CBC وأعراض المعدة (مع الأكل).",
+      "trap_en": "Exam trap: picking serum sodium (carbamazepine) or thyroid function (lithium)."
     },
     {
       "id": "RQ-CNS-233",
@@ -8467,17 +8591,21 @@
         "E": "Decrease dose below therapeutic"
       },
       "ans": "B",
-      "why_ar": "divalproex أقل GI.",
+      "why_ar": "دواء divalproex sodium (Epival) هو الصورة المغلفة معوياً اللي بتدي نفس المادة الفعالة (valproate) لكن بتحمل أحسن بكتير للمعدة من valproic acid. عشان كده الخطوة الأولى هي التحويل لـ divalproex وأخده مع الأكل.",
       "wrong": {
-        "A": "وقفه فجأة = خطر نوبات؛ الأول divalproex مع أكل.",
-        "C": "مش أول خطوة.",
-        "D": "مش عملي.",
-        "E": "ممكن يفقد السيطرة."
+        "A": "Stopping valproate abruptly risks rebound seizures/status epilepticus.\nالوقف المفاجئ خطر تشنجات.",
+        "C": "Adding a PPI is an unnecessary prescribing cascade when divalproex solves intolerance.\nإضافة PPI مالهاش داعي.",
+        "D": "Switching to IV for outpatient mild GI upset is inappropriate.\nالوريدي مش مناسب.",
+        "E": "Dropping below therapeutic dose risks breakthrough seizures.\nتقليل الجرعة تحت العلاجي خطر تشنجات."
       },
-      "trap_ar": "decrease dose.",
+      "trap_ar": "فخ الامتحان: إنك توقف الدواء أو تضيف PPI بدل التحويل البسيط لـ divalproex!",
       "source": "CPS · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Divalproex sodium (Epival) is the enteric-coated delayed-release form delivering the exact same active valproate moiety with significantly BETTER GI tolerability than valproic acid capsules. Switch to divalproex and take with food.",
+      "rule_en": "(1) Valproic acid GI upset: switch mg-for-mg to enteric-coated divalproex sodium and take with food. (2) Do NOT stop abruptly (seizure risk!).",
+      "rule_ar": "(1) تعب المعدة من valproic acid: حوّل بنفس الجرعة إلى divalproex المغلف مع الأكل. (2) ممنوع الوقف المفاجئ!",
+      "trap_en": "Exam trap: picking stop valproate or add a PPI when simply switching to enteric-coated divalproex fixes it cleanly."
     },
     {
       "id": "RQ-CNS-247",
@@ -8518,17 +8646,21 @@
         "E": "Fluoxetine short term"
       },
       "ans": "B",
-      "why_ar": "quetiapine/olanzapine/mirtazapine weight gain.",
+      "why_ar": "من بين الاختيارات دي، دواء quetiapine هو الأكتر ارتباطاً بزيادة الوزن (مع ارتفاع الدهون والسكر). أما الميتفورمين وtopiramate وbupropion وfluoxetine القصير فمحايدين أو بينزلوا الوزن.",
       "wrong": {
-        "A": "بيقلل.",
-        "C": "بيقلل.",
-        "D": "محايد أو بيقلل.",
-        "E": "محايد."
+        "A": "Metformin is weight-neutral or causes modest weight loss.\nمحايد أو بينزل الوزن شوية.",
+        "C": "Topiramate causes weight loss.\nبينزل الوزن.",
+        "D": "Bupropion is weight-neutral or promotes modest weight loss.\nمحايد أو بينزل الوزن.",
+        "E": "Short-term fluoxetine tends to be weight-neutral or mildly reduce weight.\nغالباً محايد في الأول."
       },
-      "trap_ar": "fluoxetine.",
+      "trap_ar": "فخ الامتحان: باقي الاختيارات كلها محايدة أو بتنزل الوزن!",
       "source": "CPS · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among the choices listed, QUETIAPINE is strongly associated with substantial weight gain (and dyslipidemia/hyperglycemia). Metformin, topiramate, bupropion, and short-term fluoxetine are weight-neutral or cause weight loss.",
+      "rule_en": "(1) Weight gain: quetiapine, olanzapine, clozapine, mirtazapine, paroxetine, valproate, lithium, pioglitazone, insulin/SU. (2) Weight loss/neutral: topiramate, bupropion, metformin, GLP-1 RA, SGLT2i.",
+      "rule_ar": "(1) زيادة وزن: quetiapine، olanzapine، clozapine، mirtazapine، paroxetine، valproate، ليثيوم. (2) نزول أو ثبات وزن: topiramate، bupropion، ميتفورمين.",
+      "trap_en": "Exam trap: every other drug in this list promotes weight neutrality or loss!"
     },
     {
       "id": "RQ-CNS-256",
@@ -8542,17 +8674,21 @@
         "E": "Avoid chlorhexidine because it stains"
       },
       "ans": "D",
-      "why_ar": "phenytoin: gingival hyperplasia، hirsutism، nystagmus، folate deficiency، NTI.",
+      "why_ar": "النصائح الأساسية لـ phenytoin: نظافة الفم والأسنان (لتقليل تضخم اللثة)، الالتزام بنفس الجرعة والشركة (حركية غير خطية)، حمض الفوليك، وتجنب الكحول (بيلخبط المستوى وبيحفز التشنجات).",
       "wrong": {
-        "A": "مضاعفة الجرعات = تسمم (non-linear kinetics).",
-        "B": "مش عرض مهم لـ phenytoin.",
-        "C": "لازم مستويات.",
-        "E": "chlorhexidine مفيد لصحة اللثة."
+        "A": "Never double phenytoin doses — saturable kinetics cause severe toxicity.\nممنوع مضاعفة الجرعة أبداً.",
+        "B": "Photosensitivity is not phenytoin's top classic rule.\nمش القاعدة الأساسية.",
+        "C": "Phenytoin requires careful therapeutic drug monitoring (levels, CBC, LFTs).\nمحتاج متابعة مستويات دقيقة.",
+        "E": "Avoiding oral care worsens gingival hyperplasia.\nتجنب العناية بيزود تضخم اللثة."
       },
-      "trap_ar": "chlorhexidine.",
+      "trap_ar": "فخ الامتحان: ممنوع مضاعفة جرعة phenytoin الفائتة (خطر تسمم كبير!).",
       "source": "CPS · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Essential phenytoin counselling covers: meticulous oral hygiene (prevent/reduce gingival hyperplasia), consistent dosing and brand/formulation (non-linear kinetics!), daily folic acid (women of childbearing age/deficiency), and avoiding alcohol (swings levels and lowers seizure threshold).",
+      "rule_en": "(1) Phenytoin counseling quartet: oral hygiene/flossing, consistent brand/dose (check levels!), folic acid, avoid alcohol. (2) Also warn about rash/SJS, hirsutism, osteoporosis (long-term vitamin D/calcium!), and huge CYP interactions.",
+      "rule_ar": "(1) أربع نصائح ذهبية لـ phenytoin: نظافة اللثة، ثبات الشركة، حمض الفوليك، وتجنب الكحول. (2) راقب الطفح والهشاشة والتفاعلات.",
+      "trap_en": "Exam trap: picking double if missed for 2 days (non-linear kinetics leads to severe toxicity) or avoid chlorhexidine."
     },
     {
       "id": "RQ-CNS-257",
@@ -8566,17 +8702,21 @@
         "E": "Safe in pregnancy"
       },
       "ans": "C",
-      "why_ar": "نفس الـ active (valproate).",
+      "why_ar": "دواء divalproex sodium وvalproic acid الاتنين بيدوا نفس المادة الفعالة (valproate). دواء divalproex المغلف أحسن للمعدة؛ لازم متابعة إنزيمات الكبد خصوصاً أول 6 شهور والصفائح؛ وممنوع/يتجنب في الحمل لأنه أعلى تشوهاً.",
       "wrong": {
-        "A": "العكس.",
-        "B": "لازم.",
-        "D": "نفس الـ moiety.",
-        "E": "مشوه للأجنة."
+        "A": "Divalproex (enteric-coated), NOT valproic acid, has better GI tolerability.\nالعكس: divalproex أخف على المعدة.",
+        "B": "LFT monitoring IS required (highest hepatotoxicity risk in first 6 months).\nتحليل الكبد إجباري خصوصاً أول 6 شهور.",
+        "D": "Both deliver the same active valproate moiety.\nالاتنين نفس المادة الفعالة.",
+        "E": "Valproate is strictly avoided in pregnancy due to severe teratogenicity/IQ loss.\nخطر جداً في الحمل."
       },
-      "trap_ar": "GI.",
+      "trap_ar": "فخ الامتحان: divalproex هو الأخف على المعدة والاتنين غير آمنين في الحمل!",
       "source": "CPS · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Divalproex sodium and valproic acid deliver the exact SAME active moiety (valproate). Enteric-coated divalproex provides better GI tolerability; monitor liver enzymes especially in the first 6 months (and platelets); and avoid in pregnancy (most teratogenic AED!).",
+      "rule_en": "(1) Valproic acid = liquid/capsules (more GI upset); divalproex = enteric-coated tablets (better GI tolerability). (2) Peak hepatotoxicity risk: first 6 months (especially under age 2!). (3) Strongest AED teratogen!",
+      "rule_ar": "(1) نفس المادة الفعالة (valproate)؛ divalproex أخف على المعدة. (2) أعلى خطر سمية كبد: أول 6 شهور (خصوصاً أقل من سنتين!). (3) أعلى دواء صرع تشوهاً للجنين!",
+      "trap_en": "Exam trap: picking valproic acid has better GI tolerability or safe in pregnancy (both dead wrong!)."
     },
     {
       "id": "RQ-CNS-261",
@@ -8590,17 +8730,21 @@
         "E": "TPMT"
       },
       "ans": "A",
-      "why_ar": "HLA-B*1502 → carbamazepine (وكمان phenytoin/oxcarbazepine). 5701 → abacavir. 5801 → allopurinol.",
+      "why_ar": "الجين HLA-B*1502 مرتبط بقوة بمتلازمة SJS/TEN مع carbamazepine (وphenytoin وoxcarbazepine)، خصوصاً في أصول شرق وجنوب آسيا — وHealth Canada بتوصي بفحصه قبل البدء.",
       "wrong": {
-        "B": "غلط؛ allopurinol.",
-        "C": "ده abacavir.",
-        "D": "غلط؛ clopidogrel.",
-        "E": "غلط؛ azathioprine."
+        "B": "HLA-B*5801 is linked to allopurinol SJS/TEN/DRESS.\nده بتاع allopurinol.",
+        "C": "HLA-B*5701 is linked to abacavir hypersensitivity.\nده بتاع abacavir.",
+        "D": "CYP2C19*2 affects clopidogrel activation, not carbamazepine SJS/TEN.\nده بتاع clopidogrel.",
+        "E": "TPMT affects azathioprine/mercaptopurine toxicity.\nده بتاع azathioprine."
       },
-      "trap_ar": "5701 vs 1502 vs 5801 — اعمل جدول.",
+      "trap_ar": "فخ الامتحان: لا تخلط بين أرقام الـ HLA التلاتة!",
       "source": "Health Canada monograph · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "HLA-B*1502 is the genetic allele strongly linked to carbamazepine-induced (and phenytoin/oxcarbazepine) SJS/TEN, especially in East and South Asian ancestry — Health Canada recommends screening before initiating carbamazepine in at-risk patients.",
+      "rule_en": "(1) Big 3 PEBC HLA alleles: HLA-B*1502 = Carbamazepine (SJS/TEN); HLA-B*5701 = Abacavir (hypersensitivity); HLA-B*5801 = Allopurinol (SJS/DRESS). (2) TPMT = azathioprine/6-MP; CYP2C19*2 = clopidogrel.",
+      "rule_ar": "(1) التلات جينات الكبار في PEBC: HLA-B*1502 لـ carbamazepine؛ HLA-B*5701 لـ abacavir؛ HLA-B*5801 لـ allopurinol. (2) TPMT لـ azathioprine وCYP2C19*2 لـ clopidogrel.",
+      "trap_en": "Exam trap: mixing up 1502 (carbamazepine), 5701 (abacavir), and 5801 (allopurinol)!"
     },
     {
       "id": "RQ-CNS-266",
@@ -8614,17 +8758,21 @@
         "E": "Levetiracetam (no OC interaction, lower teratogenic risk)"
       },
       "ans": "E",
-      "why_ar": "valproate يتجنب في سن الإنجاب (teratogenic). phenytoin/CBZ/topiramate ≥200 = enzyme inducers تضعف OC. lamotrigine بديل كمان (لكن OC بيقلل مستواه).",
+      "why_ar": "دواء levetiracetam مش بيحفز الإنزيمات (فحبوب منع الحمل تفضل شغالة بكامل قوتها) وكمان خطر التشوهات معاه قليل نسبياً مقارنة بـ valproate وphenytoin وtopiramate.",
       "wrong": {
-        "A": "محفّز إنزيمات بيقلل فعالية حبوب منع الحمل الهرمونية.",
-        "B": "محفّز إنزيمات بيقلل فعالية حبوب منع الحمل الهرمونية.",
-        "C": "غلط؛ inducer في الجرعة العالية.",
-        "D": "غلط؛ teratogen."
+        "A": "Phenytoin induces CYP3A4 and causes COC failure.\nبيفشل حبوب منع الحمل.",
+        "B": "Carbamazepine induces CYP3A4 and causes COC failure.\nبيفشل حبوب منع الحمل.",
+        "C": "Topiramate 400 mg/day reduces COC efficacy and is teratogenic.\nبيفشل الحبوب وخطر تشوهات.",
+        "D": "Divalproex (valproate) carries the highest teratogenic/IQ risk.\nالأخطر على الجنين."
       },
-      "trap_ar": "valproate لأنه broad-spectrum.",
+      "trap_ar": "فخ الامتحان: دواء topiramate بجرعة 400 مج بيفشل الحبوب وعنده خطر تشوهات!",
       "source": "CLAE / TC Epilepsy · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Levetiracetam does NOT induce CYP3A4 (so combined oral contraceptives stay fully effective) AND carries relatively low teratogenic risk compared with valproate/phenytoin/topiramate.",
+      "rule_en": "(1) Childbearing age + COC: levetiracetam is cleanest (minimal interactions, low teratogenicity). (2) Avoid enzyme inducers (phenytoin, CBZ, topiramate 200 mg or more) and valproate!",
+      "rule_ar": "(1) سن الإنجاب مع حبوب منع حمل: levetiracetam هو الأنظف. (2) تجنب المحفزات وvalproate!",
+      "trap_en": "Exam trap: topiramate 400 mg/day is double the 200 mg induction cutoff (causes OC failure AND oral clefts!)."
     },
     {
       "id": "RQ-CNS-269",
@@ -8638,17 +8786,21 @@
         "E": "Alendronate"
       },
       "ans": "A",
-      "why_ar": "CBZ مع الأكل (GI). cloxacillin/ampicillin 1 ساعة قبل الأكل.",
+      "why_ar": "دواء carbamazepine لازم يتاخد مع الأكل لتقليل تعب المعدة وتحسين وثبات الامتصاص. أما ampicillin وcloxacillin وlevothyroxine وalendronate فكلهم على معدة فاضية.",
       "wrong": {
-        "B": "غلط؛ معدة فاضية.",
-        "C": "غلط؛ يتاخد على معدة فاضية.",
-        "D": "غلط؛ معدة فاضية.",
-        "E": "غلط؛ معدة فاضية مع مية كتير."
+        "B": "Ampicillin is taken on an empty stomach (1 h before or 2 h after meals).\nعلى معدة فاضية.",
+        "C": "Cloxacillin is taken on an empty stomach (food cuts absorption markedly).\nعلى معدة فاضية.",
+        "D": "Levothyroxine is taken on an empty stomach 30 to 60 min before breakfast.\nعلى معدة فاضية.",
+        "E": "Alendronate must be taken on an empty stomach with plain water only.\nعلى معدة فاضية."
       },
-      "trap_ar": "cloxacillin.",
+      "trap_ar": "فخ الامتحان: الأربع اختيارات التانية كلها أدوية معدة فاضية!",
       "source": "CPS · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Carbamazepine should be taken WITH FOOD to reduce GI irritation and improve/stabilize absorption. By contrast, ampicillin, cloxacillin, levothyroxine, and alendronate must all be taken on an EMPTY stomach.",
+      "rule_en": "(1) Take WITH food: carbamazepine, nitrofurantoin, rivaroxaban 15/20 mg, ziprasidone/lurasidone, cinacalcet, oral testosterone undecanoate, divalproex. (2) Take EMPTY stomach: levothyroxine, alendronate/risedronate IR, cloxacillin, ampicillin.",
+      "rule_ar": "(1) مع الأكل: carbamazepine، nitrofurantoin، rivaroxaban 15/20 مج، ziprasidone/lurasidone، cinacalcet. (2) على معدة فاضية: levothyroxine، alendronate، cloxacillin، ampicillin.",
+      "trap_en": "Exam trap: all four distractors are classic EMPTY-stomach drugs!"
     },
     {
       "id": "RQ-CNS-286",
@@ -8662,17 +8814,21 @@
         "E": "Mirtazapine"
       },
       "ans": "B",
-      "why_ar": "lamotrigine خطر SJS/TEN خصوصاً مع titration سريعة أو مع valproate؛ لازم titration بطيئة.",
+      "why_ar": "من بين الأدوية المذكورة، دواء lamotrigine هو الأكثر ارتباطاً بطفح جلدي خطير ومتلازمة ستيفنز جونسون (SJS/TEN)، خصوصاً مع التدرج السريع أو الأطفال أو وجود valproate.",
       "wrong": {
-        "A": "غلط: trazodone مش معروف بـ SJS؛ مشكلته النعاس والهبوط الوضعي وpriapism.",
-        "C": "غلط: fluoxetine نادراً جداً بيعمل SJS؛ أعراضه أرق وقلق ومشاكل جنسية.",
-        "D": "غلط: phenelzine (MAOI) مشكلته أزمة الضغط مع التيرامين، مش SJS.",
-        "E": "غلط: mirtazapine مشاكله النعاس وزيادة الوزن، ومش من أدوية SJS المعروفة."
+        "A": "Trazodone is noted for priapism/orthostasis/sedation, not classic SJS.\nمش مشهور بـ SJS.",
+        "C": "Fluoxetine is not a classic high-risk SJS agent.\nمش مشهور بـ SJS.",
+        "D": "Phenelzine is noted for tyramine hypertensive crisis, not SJS.\nمش مشهور بـ SJS.",
+        "E": "Mirtazapine is noted for sedation/weight gain, not classic SJS.\nمش مشهور بـ SJS."
       },
-      "trap_ar": "نسيان lamotrigine لأنه بيتسأل في bipolar مش صرع.",
+      "trap_ar": "فخ الامتحان: مضادات الاكتئاب هنا مش هي المسببة لـ SJS؛ المتهم الأول هو lamotrigine.",
       "source": "Lamotrigine monograph · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among the listed CNS drugs, LAMOTRIGINE is the one classically MOST associated with serious rash and Stevens-Johnson syndrome / TEN (risk highest with rapid titration, high starting dose, children, or concomitant valproate).",
+      "rule_en": "(1) High-yield SJS/TEN drugs on PEBC: lamotrigine, carbamazepine/oxcarbazepine/phenytoin, allopurinol, TMP-SMX (sulfonamides), nevirapine, NSAIDs (oxicams). (2) Counsel patients to stop immediately and seek urgent care if rash + fever/mucosal sores/blisters develop!",
+      "rule_ar": "(1) أشهر أدوية SJS/TEN: lamotrigine، carbamazepine/phenytoin، allopurinol، السلفا (TMP-SMX). (2) بلّغ الطبيب/الطوارئ فوراً لو ظهر طفح مع سخونية أو تقرحات فم/عين!",
+      "trap_en": "Exam trap: antidepressants listed here (trazodone, fluoxetine, phenelzine, mirtazapine) are NOT classic high-risk SJS agents compared with lamotrigine."
     },
     {
       "id": "RQ-CNS-288",
@@ -8686,17 +8842,21 @@
         "E": "Meticulous oral hygiene (brushing and flossing) and regular dental cleaning"
       },
       "ans": "E",
-      "why_ar": "تضخم اللثة من phenytoin بيقل كتير بنظافة الفم الجيدة والمتابعة مع دكتور الأسنان؛ الوقف المفاجئ خطر تشنجات.",
+      "why_ar": "تضخم اللثة الناتج عن phenytoin بيقل كتير وبتتحسن حالته بنظافة الفم الدقيقة (غسل أسنان وخيط طبي) وتنظيف دوري عند دكتور الأسنان. وممنوع أبداً وقف phenytoin فجأة!",
       "wrong": {
-        "A": "غلط: النظافة الجيدة بتقلل الحالة وممكن ترجع.",
-        "B": "غلط: الغسول لوحده مش كفاية.",
-        "C": "غلط: تغيير الجرعة لازم مع الطبيب.",
-        "D": "غلط: الوقف المفاجئ بيعمل status epilepticus."
+        "A": "Good oral hygiene and dental care markedly reduce severity; saying nothing helps is false.\nالنظافة الدورية بتحسن الحالة جداً.",
+        "B": "Mouthwash alone without brushing/flossing and dental cleaning is insufficient.\nالمضمضة لوحدها غير كافية.",
+        "C": "Never alter phenytoin dose without prescriber approval (risk of seizures).\nممنوع تعدل الجرعة من نفسك.",
+        "D": "Abruptly stopping phenytoin risks breakthrough seizures/status epilepticus.\nالوقف المفاجئ خطر تشنجات."
       },
-      "trap_ar": "وقف الدواء المفاجئ.",
+      "trap_ar": "فخ الامتحان: إنك توقف الدواء فوراً أو تقول مفيش فايدة.",
       "source": "Phenytoin monograph · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Phenytoin-induced gingival hyperplasia can be substantially minimized and managed with METICULOUS oral hygiene (brushing, flossing) and regular professional dental cleanings (and folic acid). Never stop phenytoin abruptly!",
+      "rule_en": "(1) Phenytoin gingival hyperplasia: reassure, teach daily brushing + flossing + regular dental cleanings; consider discussing alternative AED with prescriber only if severe/refractory. (2) Never stop or cut phenytoin dose unilaterally (status epilepticus risk!).",
+      "rule_ar": "(1) تضخم اللثة من phenytoin: نظافة أسنان وخيط طبي ومتابعة طبيب أسنان بانتظام. (2) ممنوع وقف الدواء أو تقليل جرعته من غير الطبيب!",
+      "trap_en": "Exam trap: picking stop immediately or saying nothing helps."
     },
     {
       "id": "RQ-CNS-290",
@@ -8710,17 +8870,21 @@
         "E": "Double the carbamazepine dose"
       },
       "ans": "B",
-      "why_ar": "clarithromycin مثبط قوي لـ CYP3A4 → مستوى carbamazepine يعلى (دوخة، ataxia، diplopia، غثيان). الأحسن مضاد ما بيتداخلش.",
+      "why_ar": "المضاد الحيوي clarithromycin مثبط قوي لـ CYP3A4 فبيوقف تكسير carbamazepine ويرفع مستواه جداً نحو التسمم (رؤية مزدوجة، عدم اتزان، دوخة، غثيان). تواصل مع الطبيب للتحويل لمضاد حيوي لا يتفاعل زي azithromycin.",
       "wrong": {
-        "A": "غلط: وقف مضاد الصرع بيعمل تشنجات.",
-        "C": "غلط: تقليل الجرعة ما بيلغيش تثبيط الإنزيم وممكن يقلل الفعالية.",
-        "D": "غلط: التداخل كبير وفي بديل سهل، فالأمان إنك تغيّر.",
-        "E": "غلط: ده يزوّد السمية أكتر."
+        "A": "Holding carbamazepine risks breakthrough seizures/status epilepticus.\nوقف carbamazepine خطر تشنجات.",
+        "C": "Reducing clarithromycin still inhibits CYP3A4 and risks toxicity.\nتقليل الجرعة مش بيلغي تثبيط CYP3A4.",
+        "D": "Simply dispensing clarithromycin invites predictable carbamazepine toxicity.\nالصرف العادي بيعرض المريض للتسمم.",
+        "E": "Doubling carbamazepine during CYP3A4 inhibition could cause severe life-threatening toxicity.\nمضاعفة carbamazepine كارثة سمية."
       },
-      "trap_ar": "\"dispense and monitor\" لما في بديل آمن.",
+      "trap_ar": "فخ الامتحان: إنك توقف دواء الصرع بدل ما تغير المضاد الحيوي إلى azithromycin!",
       "source": "Carbamazepine and clarithromycin monographs · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clarithromycin is a strong CYP3A4 inhibitor that sharply blocks carbamazepine metabolism, causing acute carbamazepine toxicity (diplopia, ataxia, dizziness, nausea). Contact the prescriber to switch to a non-interacting antibiotic such as AZITHROMYCIN.",
+      "rule_en": "(1) Clarithromycin/erythromycin + carbamazepine = severe CYP3A4 toxicity! Fix: switch antibiotic to azithromycin (does NOT inhibit CYP3A4!). (2) Do NOT hold carbamazepine during an antibiotic course (seizure risk!).",
+      "rule_ar": "(1) clarithromycin مع carbamazepine = تسمم شديد! الحل: التحويل إلى azithromycin. (2) ممنوع توقف carbamazepine أثناء كورس المضاد!",
+      "trap_en": "Exam trap: picking hold carbamazepine or double carbamazepine — never hold an AED for a routine antibiotic when switching to azithromycin is effortless!"
     },
     {
       "id": "RQ-CNS-299",
@@ -8734,17 +8898,21 @@
         "E": "Alert the prescriber; if used, monitor lithium level (within ~5–7 days), renal function and toxicity signs, and adjust dose"
       },
       "ans": "E",
-      "why_ar": "الـ ACEI بيقلل إخراج lithium من الكلى وبيرفع مستواه (خطر تسمم). لازم نبلغ الطبيب، ولو هيكمل نقيس المستوى بعد ~5–7 أيام ونراقب الكلى وعلامات التسمم.",
+      "why_ar": "مثبطات ACE بتقلل خروج الليثيوم من الكلى فبترفع مستواه نحو التسمم. بلّغ الطبيب؛ ولو لازم يكملوا مع بعض قيس مستوى الليثيوم خلال 5 إلى 7 أيام وتابع الكلى وعلامات التسمم وعدّل الجرعة.",
       "wrong": {
-        "A": "غلط: تغيير المثبت للمزاج قرار كبير ومش أول خطوة؛ المراقبة كفاية غالباً.",
-        "B": "غلط: الـ thiazide برضه بيرفع lithium (أكتر كمان)، فمش بديل آمن.",
-        "C": "غلط: في تفاعل معروف بيرفع مستوى lithium.",
-        "D": "غلط: العكس؛ المستوى هيعلى، مش هيقل."
+        "A": "Switching stable lithium immediately to lamotrigine risks bipolar mania relapse (lamotrigine does not prevent mania well!).\nتبديل ليثيوم مستقر فوراً مش مبرر.",
+        "B": "Thiazide diuretics raise lithium levels even MORE strongly than ACE inhibitors!\nمدر الثيازيد بيرفع الليثيوم أكتر كمان!",
+        "C": "ACE inhibitors clearly raise lithium levels (important interaction).\nتفاعل حقيقي ومهم جداً.",
+        "D": "Doubling lithium during ACEi addition risks fatal toxicity.\nمضاعفة الليثيوم خطر قاتل."
       },
-      "trap_ar": "اختيار thiazide كبديل وهو أسوأ مع lithium.",
+      "trap_ar": "فخ الامتحان: إنك تختار تبديل ACEi بمدر ثيازيد! مدرات الثيازيد بترفع الليثيوم أكتر كمان من مثبطات ACE!",
       "source": "Lithium monograph; CANMAT bipolar 2018 · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "ACE inhibitors reduce glomerular filtration pressure and increase proximal tubular reabsorption of lithium, raising serum lithium levels toward toxicity. Alert the prescriber; if used together, check a lithium level within ~5 to 7 days, monitor renal function and toxicity signs, and adjust dose.",
+      "rule_en": "(1) Classic drugs raising lithium: ACE inhibitors, ARBs, NSAIDs, thiazide diuretics, metronidazole. (2) Check lithium trough (12 h post-dose) 5 to 7 days after starting/changing an interacting drug!",
+      "rule_ar": "(1) أدوية بترفع الليثيوم: ACEi، ARBs، NSAIDs، الثيازيد، وmetronidazole. (2) نعيد تحليل الليثيوم بعد 5 إلى 7 أيام من إضافة أي واحد منهم!",
+      "trap_en": "Exam trap: picking stop ACEi and add a thiazide instead! Thiazides raise lithium levels even MORE dramatically than ACE inhibitors!"
     },
     {
       "id": "RQ-CNS-308",
@@ -8758,17 +8926,21 @@
         "E": "Bupropion"
       },
       "ans": "C",
-      "why_ar": "fluoxetine هو الدوا المعتمد للـ bulimia (بجرعة أعلى من الاكتئاب، 60 mg) مع CBT. bupropion ممنوع (خطر التشنجات أعلى في اضطرابات الأكل).",
+      "why_ar": "دواء fluoxetine بجرعة عالية (60 مج يومياً) مع العلاج المعرفي السلوكي (CBT) هو العلاج المعتمد من Health Canada للنهام العصبي (bulimia nervosa). وممنوع تماماً دواء bupropion لأنه بيزود جداً خطر التشنجات مع اضطرابات الأكل!",
       "wrong": {
-        "A": "غلط: topiramate مش خط أول ومش معتمد في كندا للـ bulimia.",
-        "B": "غلط: البنزوديازيبينات مش علاج للـ bulimia.",
-        "D": "غلط: mirtazapine مش معتمد وبيزود الشهية.",
-        "E": "غلط: bupropion ممنوع في الـ bulimia/anorexia لخطر التشنجات."
+        "A": "Topiramate is not first-line approved therapy ahead of fluoxetine 60 mg + CBT.\nمش خط أول قبل fluoxetine.",
+        "B": "Lorazepam does not treat bulimia nervosa.\nمش علاج لـ bulimia.",
+        "D": "Mirtazapine stimulates appetite and is not approved first-line for bulimia.\nمش معتمد كخط أول.",
+        "E": "Bupropion is STRICTLY CONTRAINDICATED in bulimia/anorexia due to elevated seizure risk!\nممنوع تماماً بسبب خطر التشنجات!"
       },
-      "trap_ar": "اختيار bupropion لأنه ما بيزودش الوزن.",
+      "trap_ar": "فخ الامتحان: bupropion ممنوع قطعاً في bulimia وanorexia بسبب التشنجات!",
       "source": "CANMAT; fluoxetine monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "FLUOXETINE at a higher dose (60 mg/day) combined with psychotherapy (CBT) is the Health Canada-approved pharmacotherapy of choice for bulimia nervosa. NEVER use bupropion (strictly contraindicated due to high seizure risk in eating disorders!).",
+      "rule_en": "(1) Bulimia nervosa first-line: CBT + FLUOXETINE 60 mg/day (note: higher than depression's 20 mg start!). (2) STRICTLY CONTRAINDICATED in bulimia/anorexia: BUPROPION (electrolyte shifts + bupropion = seizures!).",
+      "rule_ar": "(1) النهام العصبي (bulimia): CBT مع fluoxetine 60 مج/يوم (أعلى من جرعة الاكتئاب!). (2) ممنوع قطعاً: bupropion (خطر تشنجات شديد!).",
+      "trap_en": "Exam trap: picking bupropion (strictly CONTRAINDICATED!) or topiramate first-line."
     },
     {
       "id": "RQ-CNS-312",
@@ -8782,17 +8954,21 @@
         "E": "Carbamazepine"
       },
       "ans": "A",
-      "why_ar": "phenytoin مشهور بتضخم اللثة وhirsutism وcoarse facial features. نقول للمريض: نظافة أسنان كويسة وزيارة دكتور الأسنان.",
+      "why_ar": "دواء phenytoin هو أشهر دواء صرع بيعمل تضخم في اللثة (مع كثرة الشعر، خشونة الملامح، الهشاشة، نقص الفوليك، والحركية غير الخطية).",
       "wrong": {
-        "B": "غلط: lamotrigine مشهور بالطفح (SJS) لو الجرعة زادت بسرعة.",
-        "C": "غلط: levetiracetam مشهور بتغيّرات المزاج والعصبية.",
-        "D": "غلط: valproate مشهور بزيادة الوزن، تساقط الشعر، الرعشة، وسمية الكبد والبنكرياس.",
-        "E": "غلط: carbamazepine مشهور بـ hyponatremia وSJS (HLA-B*1502) ونقص الدم."
+        "B": "Lamotrigine is noted for SJS/TEN rash, not gingival hyperplasia.\nمشهور بطفح SJS مش اللثة.",
+        "C": "Levetiracetam is noted for mood/behaviour changes.\nمشهور بتغيرات المزاج.",
+        "D": "Valproate is noted for hepatotoxicity, thrombocytopenia, weight gain, and teratogenicity.\nمشهور بالكبد والوزن والتشوهات.",
+        "E": "Carbamazepine is noted for hyponatremia, rash, and autoinduction (less cosmetic effect than phenytoin).\nمش مشهور بتضخم اللثة زي phenytoin."
       },
-      "trap_ar": "كل مضادات التشنج ليها أعراض مشهورة؛ ربط phenytoin باللثة.",
+      "trap_ar": "فخ الامتحان: اربط phenytoin دايماً بتضخم اللثة.",
       "source": "Phenytoin monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Phenytoin is the antiseizure drug most famously associated with gingival hyperplasia (along with hirsutism, coarse facial features, osteoporosis, folate deficiency, and non-linear kinetics).",
+      "rule_en": "(1) Gingival hyperplasia triad on PEBC: Phenytoin, Cyclosporine, and CCBs (especially nifedipine/amlodipine). (2) Manage with meticulous oral hygiene and regular dental cleanings.",
+      "rule_ar": "(1) ثلاثي تضخم اللثة في PEBC: phenytoin، cyclosporine، وحاصرات الكالسيوم (nifedipine). (2) الحل: نظافة الأسنان والخيط الطبي والمتابعة.",
+      "trap_en": "Exam trap: classic recognition question — phenytoin equals gingival hyperplasia."
     },
     {
       "id": "RQ-CNS-319",
@@ -8806,17 +8982,21 @@
         "E": "Give a loading dose"
       },
       "ans": "A",
-      "why_ar": "carbamazepine بيبدأ بجرعة صغيرة ويزود تدريجياً علشان أعراض CNS، وبيعمل autoinduction (بيحفّز تكسيره) فالمستوى بيقل بعد 3–5 أسابيع ومحتاج زيادة.",
+      "why_ar": "بداية carbamazepine بجرعة كاملة عالية بتعمل أعراض عصبية مرتبطة بالجرعة (دوخة، رؤية مزدوجة، عدم اتزان، غثيان). قلل الجرعة وارفعها بالتدريج — كمان افتكر إن carbamazepine بيعمل autoinduction لنفسه في أول 2 إلى 4 أسابيع فبينزل مستواه!",
       "wrong": {
-        "B": "غلط: إضافة phenytoin بتعمل تداخلات معقدة.",
-        "C": "غلط: الأعراض مرتبطة بالجرعة وبتتحسن بالتدرج.",
-        "D": "غلط: تغيير التوقيت لوحده ما بيحلش جرعة عالية.",
-        "E": "غلط: الـ loading dose هيزوّد السمية."
+        "B": "Adding phenytoin compounds toxicity and enzyme induction.\nإضافة phenytoin بتزود السمية.",
+        "C": "Dose-related diplopia/dizziness does NOT permanently ban carbamazepine; slow titration fixes it.\nدي أعراض جرعة عالية بتتحل بالتدرج مش زي الطفح.",
+        "D": "Continuing a full dose at bedtime leaves toxicity ongoing.\nتثبيت الجرعة العالية غلط.",
+        "E": "A loading dose dramatically worsens acute CNS toxicity.\nجرعة التحميل بتسوء الأعراض جداً."
       },
-      "trap_ar": "نسيان الـ autoinduction.",
+      "trap_ar": "فخ الامتحان: فرّق بين أعراض الجرعة العالية (نقلل وندرج) وبين الطفح الجلدي (نوقف فوراً!).",
       "source": "Carbamazepine monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Starting carbamazepine at a full dose causes classic dose-related CNS effects (dizziness, diplopia, ataxia, nausea). Lower the dose and titrate slowly over weeks — also because carbamazepine triggers AUTOINDUCTION of its own CYP3A4 metabolism over the first 2 to 4 weeks, lowering serum levels!",
+      "rule_en": "(1) Carbamazepine CNS toxicity (dose-dependent): dizziness, diplopia, ataxia, nystagmus, nausea; therefore start low and titrate slowly. (2) Autoinduction: induces its own CYP3A4 over 2 to 4 weeks (recheck level after about 4 weeks).",
+      "rule_ar": "(1) أعراض carbamazepine المعتمدة على الجرعة: دوخة، رؤية مزدوجة، عدم اتزان، غثيان؛ عشان كده ابدأ صغير وارفع ببطء! (2) بيحفز تكسير نفسه (autoinduction) خلال 2 إلى 4 أسابيع.",
+      "trap_en": "Exam trap: picking stop it and never use again (dose-related CNS symptoms respond cleanly to slow titration — unlike rash/SJS which mandates stopping!)."
     },
     {
       "id": "RQ-CNS-320",
@@ -8830,17 +9010,21 @@
         "E": "It must be drawn exactly 2 hours after the dose"
       },
       "ans": "D",
-      "why_ar": "phenytoin Michaelis-Menten: نصف العمر بيطول مع زيادة الجرعة، فالـ steady state بياخد أسابيع. المستوى بعد 6 أيام ممكن يكون لسه بيطلع. وكمان صحّح للألبومين.",
+      "why_ar": "لأن دواء phenytoin حركيته غير خطية قابلة للتشبع، عمره النصفي بيطول جداً عند الجرعات العالية (زي 460 مج يومياً). الوصول لحالة الثبات بعد رفع الجرعة ممكن ياخد 2 إلى 4 أسابيع أو أكتر — عشان كده عينة بعد 6 أيام فقط بتبان أقل من المستوى النهائي الحقيقي!",
       "wrong": {
-        "A": "غلط: المستويات مهمة بسبب النطاق العلاجي الضيق.",
-        "B": "غلط: المستوى بيتقاس عادي مع الفم.",
-        "C": "غلط: مفيش قاعدة صباحية؛ المهم trough وsteady state.",
-        "E": "غلط: التوقيت بالنسبة للجرعة أقل أهمية من الـ steady state هنا؛ عادةً trough."
+        "A": "Phenytoin is a narrow-therapeutic-index drug requiring careful level monitoring.\nمحتاج متابعة مستويات دقيقة.",
+        "B": "Oral phenytoin serum levels are routinely measured.\nبيتقاس عادي.",
+        "C": "Timing relative to the dose matters (trough), not simply morning clock time.\nالمهم توقيته بالنسبة للجرعة مش الساعة الصبح.",
+        "E": "Phenytoin levels are drawn as troughs, not 2-hour peaks.\nبيتسحب كـ trough مش بعد ساعتين."
       },
-      "trap_ar": "نسيان الحركية غير الخطية.",
+      "trap_ar": "فخ الامتحان: إنك تفتكر إن الثبات بعد 6 أيام زي الأدوية الخطية؛ phenytoin ممكن ياخد 2 إلى 4 أسابيع!",
       "source": "Applied pharmacokinetics – phenytoin · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because phenytoin exhibits saturable (non-linear / Michaelis-Menten) metabolism, its apparent half-life stretches dramatically at higher doses (such as 460 mg/day). Reaching true steady state after a dose increase can take 2 to 4 weeks or longer — so a level drawn just 6 days later underestimates the final concentration!",
+      "rule_en": "(1) Phenytoin steady-state rule: after changing dose (especially high doses!), wait ~2 to 4 weeks before trusting a trough level (NOT 3 to 5 days!). (2) Small increments (25 to 50 mg) prevent sudden toxic overshoot.",
+      "rule_ar": "(1) قاعدة ثبات phenytoin: بعد أي تعديل جرعة استنى 2 إلى 4 أسابيع قبل ما تعتمد على التحليل (مش 6 أيام!). (2) ارفع بزيادات صغيرة جداً لمنع التسمم.",
+      "trap_en": "Exam trap: assuming 5 half-lives equals 5 days — phenytoin's apparent half-life stretches dramatically once enzymes saturate!"
     },
     {
       "id": "RQ-CNS-322",
@@ -8854,17 +9038,21 @@
         "E": "Switch to divalproex sodium (enteric-coated) and take with food"
       },
       "ans": "E",
-      "why_ar": "divalproex enteric-coated بيقلّل الغثيان وألم المعدة. مع الأكل كمان. ما نغيّرش دوا شغال كويس قبل ما نجرب ده.",
+      "why_ar": "مع سيطرة كويسة على التشنجات وتعب معدة شديد من valproic acid، التحويل بنفس الجرعة إلى divalproex sodium المغلف مع الأكل هو الخطوة الأولى الصح.",
       "wrong": {
-        "A": "غلط: على معدة فاضية الأعراض بتزيد.",
-        "B": "غلط: تقليل الجرعة ممكن يرجّع التشنجات.",
-        "C": "غلط: تغيير دوا ناجح بسبب أعراض ممكن تتحل بسهولة مش أول خطوة.",
-        "D": "غلط: الإضافة بتزوّد الأعراض والتداخلات ومش بتحل الـ GI."
+        "A": "Empty-stomach dosing worsens GI upset.\nالمعدة الفاضية بتزود تعب المعدة.",
+        "B": "Halving the dose immediately risks breakthrough seizures.\nتنصيف الجرعة خطر تشنجات.",
+        "C": "Ethosuximide treats absence seizures only, not broad seizure control.\nالـ ethosuximide لنوبات الغياب فقط.",
+        "D": "Adding ethosuximide does not fix GI upset and adds unnecessary drug exposure.\nملوش لازمة هنا."
       },
-      "trap_ar": "تغيير الدوا بدل تغيير الشكل.",
+      "trap_ar": "فخ الامتحان: ethosuximide لنوبات الغياب فقط مش بديل عام لـ valproate!",
       "source": "Valproate/divalproex monographs · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "With good seizure control on valproic acid yet intolerable GI upset, switch mg-for-mg to enteric-coated divalproex sodium (Epival) and take with food.",
+      "rule_en": "(1) Switch valproic acid to enteric-coated divalproex + take with meals to preserve seizure control while resolving GI upset.",
+      "rule_ar": "(1) حوّل إلى divalproex مع الأكل للحفاظ على ضبط الصرع وحل تعب المعدة.",
+      "trap_en": "Exam trap: picking cut dose in half or switch straight to ethosuximide (only for absence seizures!)."
     },
     {
       "id": "RQ-CNS-326",
@@ -8878,17 +9066,21 @@
         "E": "Levetiracetam"
       },
       "ans": "D",
-      "why_ar": "valproate: سمية كبد خطيرة (أعلى خطر أقل من سنتين، أمراض ميتوكوندريا POLG)، وpancreatitis. LFT قبل وأثناء.",
+      "why_ar": "حمض الفالبرويك (valproic acid) هو الأشهر بخطر سمية الكبد الخطيرة (نتابع LFTs خصوصاً أول 6 شهور، وأعلى خطر في الأطفال تحت سنتين مع أدوية تانية أو أمراض الميتوكوندريا).",
       "wrong": {
-        "A": "غلط: topiramate مشهور بحصوات الكلى وتنميل ونقص وزن.",
-        "B": "غلط: gabapentin ما بيتكسرش في الكبد.",
-        "C": "غلط: lamotrigine مشهور بالطفح الجلدي.",
-        "E": "غلط: levetiracetam بيطلع من الكلى غالباً."
+        "A": "Topiramate is classic for kidney stones/metabolic acidosis, not pediatric hepatotoxicity.\nمشهور بحصوات الكلى والحماض.",
+        "B": "Gabapentin is renally cleared with no major hepatotoxicity warning.\nبيخرج من الكلى مش الكبد.",
+        "C": "Lamotrigine is classic for SJS/TEN rash, not pediatric hepatotoxicity.\nمشهور بطفح SJS.",
+        "E": "Levetiracetam is renally cleared and notable for mood changes, not hepatotoxicity.\nبيخرج من الكلى ومشهور بتغيرات المزاج."
       },
-      "trap_ar": "phenytoin (ممكن يعمل hypersensitivity hepatitis بس valproate الأشهر).",
+      "trap_ar": "فخ الامتحان: سمية الكبد للأطفال تحت سنتين = valproic acid فوراً!",
       "source": "Valproate monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "VALPROIC ACID carries the classic severe hepatotoxicity warning (monitor LFTs, especially in the first 6 months, and highest fatal risk in children under 2 years on polytherapy or with mitochondrial disorders like POLG!).",
+      "rule_en": "(1) Valproic acid big toxicities: hepatotoxicity (LFTs, esp. under age 2), thrombocytopenia (CBC/platelets), hyperammonemia (check ammonia if lethargic!), pancreatitis (abdominal pain/lipase), weight gain/PCOS, teratogenicity (neural tube/IQ!).",
+      "rule_ar": "(1) مخاطر الفالبرويك الكبار: سمية كبد (تحت سنتين!)، نقص صفائح، ارتفاع أمونيا، التهاب بنكرياس، زيادة وزن، وتشوهات جنين!",
+      "trap_en": "Exam trap: picking topiramate (kidney stones/acidosis) or lamotrigine (SJS rash) instead of valproate for hepatotoxicity!"
     },
     {
       "id": "RQ-CNS-329",
@@ -8902,17 +9094,21 @@
         "E": "Gingival hyperplasia"
       },
       "ans": "C",
-      "why_ar": "أول علامات السمية من الجهاز العصبي: زغللة/رؤية مزدوجة، دوخة، عدم توازن، رأرأة. النزيف (petechiae) علامة نقص صفائح (idiosyncratic) مش سمية جرعة.",
+      "why_ar": "علامات التسمم المبكرة المعتمدة على الجرعة لـ carbamazepine عصبية: زغللة أو رؤية مزدوجة، دوخة، عدم اتزان، ورأرأة عين.",
       "wrong": {
-        "A": "غلط: الإسهال مش العلامة المبكرة المميزة.",
-        "B": "غلط: الـ petechiae علامة نقص دم مش علامة سمية مبكرة.",
-        "D": "غلط: نقص الوزن مش علامة سمية carbamazepine.",
-        "E": "غلط: تضخم اللثة مشهور مع phenytoin مش carbamazepine."
+        "A": "Diarrhea is not a classic early sign of carbamazepine toxicity.\nمش علامة مبكرة كلاسيكية.",
+        "B": "Petechial hemorrhage reflects severe thrombocytopenia (e.g., idiosyncratic marrow suppression), not classic early dose-related signs.\nمش العلامات المبكرة المعتادة.",
+        "D": "Weight loss is typical of topiramate, not carbamazepine toxicity.\nنزول الوزن مع topiramate.",
+        "E": "Gingival hyperplasia is classic for phenytoin, not carbamazepine.\nتضخم اللثة ده لـ phenytoin."
       },
-      "trap_ar": "اختيار الـ blood dyscrasia.",
+      "trap_ar": "فخ الامتحان: تضخم اللثة ده phenytoin مش carbamazepine.",
       "source": "Carbamazepine monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Early dose-related toxicity signs of carbamazepine are CNS/vestibular: blurred or double vision (diplopia), dizziness, ataxia, and nystagmus.",
+      "rule_en": "(1) Carbamazepine dose-related CNS toxicity: diplopia, blurred vision, dizziness, ataxia, nystagmus, drowsiness, nausea. (2) Idiosyncratic (STOP immediately): rash/SJS, aplastic anemia, hepatitis.",
+      "rule_ar": "(1) تسمم الجرعة العالية: رؤية مزدوجة، دوخة، عدم اتزان، رأرأة. (2) أثر غير معتمد على الجرعة (وقف فوراً!): طفح/SJS، فقر دم لاتنسجي، التهاب كبد.",
+      "trap_en": "Exam trap: picking gingival hyperplasia (that is PHENYTOIN!)."
     },
     {
       "id": "RQ-CNS-340",
@@ -8926,17 +9122,21 @@
         "E": "Counsel about side effects (ataxia, gingival hyperplasia)"
       },
       "ans": "C",
-      "why_ar": "phenytoin extended (Dilantin Kapseals) ممكن يتاخد مرة يومياً للبالغين. التدخل لتغيير جرعة صح مش مبرر.",
+      "why_ar": "كبسولات phenytoin ممتدة المفعول (Dilantin Kapseals) 300 مج ينفع تتاخد مرة واحدة يومياً للبالغين بعد استقرار الحالة. الاتصال بالطبيب بحجة إن الجرعة الواحدة غلط هو التصرف الأقل مناسبة.",
       "wrong": {
-        "A": "مش ده: الكحول بيأثر على مستوى phenytoin والتشنجات.",
-        "B": "مش ده: المستوى مهم بسبب الحركية غير الخطية.",
-        "D": "مش ده: phenytoin مليان تداخلات ولازم نتكلم عنها.",
-        "E": "مش ده: الكلام عن الأعراض الجانبية تدخل مناسب."
+        "A": "Cautioning about alcohol IS important counselling.\nالتحذير من الكحول مهم جداً.",
+        "B": "Checking whether a serum level is planned IS good pharmacist practice.\nالسؤال عن متابعة المستوى صح.",
+        "D": "Discussing drug interactions IS essential with phenytoin.\nمناقشة التفاعلات أساسية.",
+        "E": "Counselling on ataxia and gingival hyperplasia IS essential.\nالتوعية عن الأعراض الجانبية مهمة."
       },
-      "trap_ar": "افتكار إن phenytoin لازم TID.",
+      "trap_ar": "فخ الامتحان: كبسولات Dilantin Kapseals ينفع مرة يومياً عادي!",
       "source": "Phenytoin monograph · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Extended-release phenytoin sodium capsules (Dilantin Kapseals 300 mg) CAN be dosed ONCE DAILY in adults (after maintenance control is established). Calling the physician claiming once-daily dosing is wrong is LEAST appropriate.",
+      "rule_en": "(1) Phenytoin ER capsules (Dilantin Kapseals): once-daily adult maintenance (e.g., 300 mg PO daily) IS valid and improves adherence! (2) Suspension/immediate-release forms are usually divided BID or TID.",
+      "rule_ar": "(1) كبسولات phenytoin ممتدة المفعول: مرة واحدة يومياً للبالغين صحيحة ومعتمدة وتحسن الالتزام! (2) المعلق/الشراب يتقسم عادة مرتين أو تلات مرات.",
+      "trap_en": "Exam trap: thinking ALL antiepileptics or phenytoin must be TID — extended-release Kapseals allow once-daily maintenance!"
     },
     {
       "id": "RQ-CNS-341",
@@ -8950,17 +9150,21 @@
         "E": "It has no drug interactions"
       },
       "ans": "D",
-      "why_ar": "phenytoin مشهور بالآثار الشكلية (لثة، شعر، ملامح). carbamazepine عنده active metabolite (epoxide) وتداخلات كتير، ومش آمن في الحمل. (للست الشابة دلوقتي lamotrigine/levetiracetam غالباً أفضل.)",
+      "why_ar": "مقارنة بـ phenytoin، دواء carbamazepine بيتفادى الأعراض التجميلية المزعجة (مفيش تضخم لثة، ولا كثرة شعر، ولا خشونة ملامح) — فبيفضل أحياناً للشابات (مع التوعية بمنع الحمل والتشوهات!).",
       "wrong": {
-        "A": "غلط: عنده metabolite نشط (10,11-epoxide).",
-        "B": "غلط: phenytoin هو اللي حركيته مشبعة.",
-        "C": "غلط: carbamazepine بيعمل عيوب الأنبوب العصبي.",
-        "E": "غلط: carbamazepine محفز قوي وعنده تداخلات كتير."
+        "A": "Carbamazepine DOES have an active metabolite (10,11-epoxide).\nليه ناتج فعال.",
+        "B": "Phenytoin (not carbamazepine) follows classic saturable kinetics.\nدواء phenytoin هو اللي حركته قابلة للتشبع.",
+        "C": "Carbamazepine carries teratogenic risk (neural tube defects) and is not simply safe in pregnancy.\nمش آمن تماماً في الحمل.",
+        "E": "Carbamazepine is a potent enzyme inducer with major drug interactions.\nعنده تفاعلات دوائية كتيرة."
       },
-      "trap_ar": "اختيار \"no active metabolites\".",
+      "trap_ar": "فخ الامتحان: الاتنين (CBZ وPHT) بيعملوا تفاعلات إنزيمات ومش آمنين تماماً في الحمل.",
       "source": "Antiseizure references · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Compared with phenytoin, carbamazepine avoids prominent cosmetic adverse effects (no gingival hyperplasia, no hirsutism, no coarse facial features) — making it often preferable in young women (still counsel on contraception/teratogenicity!).",
+      "rule_en": "(1) Phenytoin vs carbamazepine: carbamazepine has NO gingival hyperplasia/hirsutism/coarse facies, yet STILL has active metabolite (carbamazepine-10,11-epoxide), massive CYP3A4 induction, teratogenicity, hyponatremia, and HLA-B*1502 SJS risk!",
+      "rule_ar": "(1) carbamazepine بيتفادى تضخم اللثة والشعر الزيادة بتاع phenytoin، لكن لسه عنده ناتج فعال وتفاعلات CYP3A4 وخطر تشوهات ونقص صوديوم وSJS.",
+      "trap_en": "Exam trap: picking safe in pregnancy or no drug interactions (both are false for carbamazepine!)."
     },
     {
       "id": "RQ-CNS-342",
@@ -8974,17 +9178,21 @@
         "E": "Dizziness"
       },
       "ans": "A",
-      "why_ar": "الطفح والـ SJS وaplastic anemia وhepatitis = idiosyncratic مش مرتبطين بالجرعة. الدوخة والرؤية المزدوجة والـ ataxia = مرتبطة بالجرعة.",
+      "why_ar": "الطفح الجلدي بما فيه SJS/TEN هو أثر غير معتمد على الجرعة (idiosyncratic) وبيحتاج وقف فوري للدواء. أما عدم الاتزان والغثيان والرؤية المزدوجة والدوخة فكلها مرتبطة بالجرعة.",
       "wrong": {
-        "B": "غلط: الـ ataxia مرتبطة بالجرعة.",
-        "C": "غلط: الغثيان مرتبط بالجرعة غالباً.",
-        "D": "غلط: الرؤية المزدوجة مرتبطة بالجرعة.",
-        "E": "غلط: الدوخة من أعراض carbamazepine المرتبطة بالجرعة، مش idiosyncratic."
+        "B": "Ataxia is classic dose-dependent CNS toxicity.\nمرتبط بالجرعة.",
+        "C": "Nausea is dose-dependent.\nمرتبط بالجرعة.",
+        "D": "Diplopia is dose-dependent CNS toxicity.\nمرتبط بالجرعة.",
+        "E": "Dizziness is dose-dependent CNS toxicity.\nمرتبط بالجرعة."
       },
-      "trap_ar": "الخلط بين النوعين.",
+      "trap_ar": "فخ الامتحان: الأعراض العصبية مرتبطة بالجرعة، الطفح الجلدي غير مرتبط بالجرعة!",
       "source": "Carbamazepine monograph · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Skin rash including SJS/TEN (HLA-B*1502 risk) is an IDIOSYNCRATIC (dose-INDEPENDENT) reaction requiring immediate cessation. By contrast, ataxia, nausea, diplopia, and dizziness are all dose-dependent.",
+      "rule_en": "(1) Idiosyncratic / dose-independent (STOP!): rash/SJS/TEN, aplastic anemia, agranulocytosis, severe hepatitis. (2) Dose-dependent (lower dose/slow titration): diplopia, ataxia, dizziness, nausea, sedation.",
+      "rule_ar": "(1) غير معتمد على الجرعة (وقف فوراً!): الطفح وSJS/TEN، فقر الدم اللاتنسجي، التهاب الكبد. (2) معتمد على الجرعة (قلل أو درج ببطء): رؤية مزدوجة، عدم اتزان، دوخة، غثيان.",
+      "trap_en": "Exam trap: confusing dose-related CNS signs with idiosyncratic immune rash."
     },
     {
       "id": "RQ-CNS-356",
@@ -8998,17 +9206,21 @@
         "E": "Stop the antidepressant and start lithium (or another antimanic agent)"
       },
       "ans": "E",
-      "why_ar": "مانيا من مضاد اكتئاب = وقف مضاد الاكتئاب مع مثبت مزاج/مضاد مانيا (lithium، quetiapine، valproate...). CANMAT: مضاد الاكتئاب لوحده ممنوع في bipolar.",
+      "why_ar": "ظهور هوس بعد بداية مضاد اكتئاب معناه ثنائي القطب. نوقف مضاد الاكتئاب ونبدأ فوراً مثبت مزاج أو مضاد ذهان للهوس (زي الليثيوم أو divalproex أو quetiapine).",
       "wrong": {
-        "A": "غلط: lamotrigine بيمنع نوبات الاكتئاب، مش فعال في المانيا الحادة وبطيء التعديل (rash).",
-        "B": "غلط: زيادة الجرعة بتزود المانيا مش بتعالجها.",
-        "C": "غلط: مضاد الاكتئاب لوحده في bipolar ممنوع لأنه بيعمل switch للمانيا.",
-        "D": "غلط: استمرار مضاد الاكتئاب بيكمل يحرض المانيا؛ لازم يتوقف أثناء النوبة."
+        "A": "Lamotrigine is NOT effective for acute mania.\nمش فعال للهوس الحاد.",
+        "B": "Increasing the antidepressant fuels dangerous mania.\nزيادة مضاد الاكتئاب بتزود الهوس.",
+        "C": "Continuing the antidepressant alone worsens mania.\nكارثة في الهوس الحاد.",
+        "D": "Continuing the offending antidepressant during acute mania is discouraged.\nلازم وقف مضاد الاكتئاب."
       },
-      "trap_ar": "lamotrigine مثبت مزاج بس للاكتئاب، مش للمانيا.",
+      "trap_ar": "فخ الامتحان: lamotrigine مش للهوس الحاد ومضاد الاكتئاب لازم يقف!",
       "source": "CANMAT/ISBD 2018 bipolar guideline · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Antidepressant-induced mania diagnoses bipolar disorder. Immediately stop the antidepressant and start an acute antimanic mood stabilizer or SGA (such as lithium, divalproex, quetiapine, risperidone, or olanzapine).",
+      "rule_en": "(1) Acute mania: STOP antidepressant + start lithium/divalproex/SGA. (2) Do NOT switch to lamotrigine for acute mania (ineffective acutely!).",
+      "rule_ar": "(1) الهوس الحاد: أوقف مضاد الاكتئاب وابدأ ليثيوم أو divalproex أو SGA. (2) لا تستخدم lamotrigine للهوس الحاد!",
+      "trap_en": "Exam trap: picking lamotrigine for acute mania or continuing the antidepressant with lithium!"
     },
     {
       "id": "RQ-CNS-359",
@@ -9022,17 +9234,21 @@
         "E": "Phenobarbital"
       },
       "ans": "A",
-      "why_ar": "المحرضات الإنزيمية (CYP3A4) بتقلل فاعلية الحبوب: carbamazepine، oxcarbazepine، phenytoin، phenobarbital، topiramate > 200 mg. gabapentin مش محرض.",
+      "why_ar": "دواء gabapentin بيخرج من الكلى كما هو من غير تحفيز إنزيمات CYP، عشان كده مش بيأثر على فعالية حبوب منع الحمل. باقي الاختيارات الأربعة كلها محفزات CYP3A4 وبتضعف الحبوب!",
       "wrong": {
-        "B": "غلط: phenytoin محرض قوي وبيفشّل منع الحمل.",
-        "C": "غلط: oxcarbazepine محرض لـ CYP3A4 وبيقلل فاعلية الحبوب.",
-        "D": "غلط: carbamazepine محرض قوي لـ CYP3A4 وبيقلل مستوى الإستروجين والبروجستين.",
-        "E": "غلط: phenobarbital محرض قوي وبيقلل فاعلية الحبوب."
+        "B": "Phenytoin induces CYP3A4 and lowers OC levels.\nبيفشل الحبوب.",
+        "C": "Oxcarbazepine induces CYP3A4 and impairs OC efficacy.\nبيضعف الحبوب.",
+        "D": "Carbamazepine strongly induces CYP3A4 and causes OC failure.\nبيفشل الحبوب.",
+        "E": "Phenobarbital strongly induces CYP3A4 and causes OC failure.\nبيفشل الحبوب."
       },
-      "trap_ar": "افتكار إن oxcarbazepine آمن لأنه أخف من carbamazepine.",
+      "trap_ar": "فخ الامتحان: حتى oxcarbazepine بيضعف الحبوب!",
       "source": "SOGC Canadian Contraception Consensus (drug interactions) · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "GABAPENTIN is excreted unchanged by the kidneys with zero CYP enzyme induction, so it does NOT reduce the effectiveness of combined oral contraceptives. All four distractors (phenytoin, oxcarbazepine, carbamazepine, phenobarbital) induce CYP3A4 and risk OC failure.",
+      "rule_en": "(1) Non-inducing AEDs safe with COCs: gabapentin, pregabalin, levetiracetam, valproate (avoid for pregnancy risk), lamotrigine (COCs lower lamotrigine!). (2) Inducers that cause OC failure: phenytoin, carbamazepine, oxcarbazepine, phenobarbital, primidone, topiramate (200 mg or more).",
+      "rule_ar": "(1) آمنة على حبوب منع الحمل: gabapentin، pregabalin، levetiracetam. (2) بتفشل الحبوب: phenytoin، carbamazepine، oxcarbazepine، phenobarbital، topiramate (200 مج فأكتر).",
+      "trap_en": "Exam trap: forgetting oxcarbazepine induces CYP3A4 enough to compromise COCs!"
     },
     {
       "id": "RQ-CNS-365",
@@ -9046,17 +9262,21 @@
         "E": "Naproxen"
       },
       "ans": "C",
-      "why_ar": "trigeminal neuralgia: carbamazepine الأول (أو oxcarbazepine). نعمل HLA-B*1502 للآسيويين قبل البدء (SJS). gabapentin بديل لو ما اتحملش.",
+      "why_ar": "دواء carbamazepine (أو بديله oxcarbazepine) هو خط العلاج الأول لألم العصب الخامس (trigeminal neuralgia).",
       "wrong": {
-        "A": "غلط: oxazepam بنزوديازيبين مالوش دور في علاج TN.",
-        "B": "غلط: gabapentin بديل مش الخط الأول في TN.",
-        "D": "غلط: الأفيونات مش علاج أساسي للـ TN.",
-        "E": "غلط: الـ NSAIDs ضعيفة جداً في الألم العصبي."
+        "A": "Oxazepam does not treat trigeminal neuralgia.\nمش علاج للعصب الخامس.",
+        "B": "Gabapentin is a secondary/alternative option, not first-line over carbamazepine.\nبديل مش خط أول زي carbamazepine.",
+        "D": "Oxycodone is poorly effective for paroxysmal trigeminal pain.\nالأفيونات ضعيفة هنا.",
+        "E": "Naproxen is ineffective for neuropathic trigeminal pain.\nمش فعال لألم الأعصاب."
       },
-      "trap_ar": "اختيار gabapentin لأنه دوا الألم العصبي المشهور.",
+      "trap_ar": "فخ الامتحان: carbamazepine الأول قبل gabapentin.",
       "source": "Canadian neuropathic pain guidance; carbamazepine monograph · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "CARBAMAZEPINE (with oxcarbazepine as an alternative) is the first-line drug of choice for trigeminal neuralgia.",
+      "rule_en": "(1) First-line trigeminal neuralgia: carbamazepine/oxcarbazepine (screen HLA-B*1502 in Asian ancestry; monitor Na+, CBC, LFTs). (2) Adjuncts/alternatives if intolerant: lamotrigine, baclofen, gabapentin.",
+      "rule_ar": "(1) خط أول ألم العصب الخامس: carbamazepine أو oxcarbazepine (فحص HLA-B*1502 ومتابعة الصوديوم وCBC والكبد).",
+      "trap_en": "Exam trap: picking gabapentin ahead of carbamazepine (gabapentin is adjunctive/alternative, NOT first-line!)."
     },
     {
       "id": "RQ-CNS-368",
@@ -9070,17 +9290,21 @@
         "E": "Fluoxetine 60 mg daily"
       },
       "ans": "E",
-      "why_ar": "fluoxetine هو الدوا المعتمد لـ bulimia nervosa في كندا، وجرعته الفعالة 60 mg/يوم (أعلى من جرعة الاكتئاب). مع CBT.",
+      "why_ar": "دواء fluoxetine 60 مج يومياً (مع CBT) هو الدواء المعتمد من Health Canada للنهام العصبي (bulimia nervosa).",
       "wrong": {
-        "A": "غلط: topiramate له بعض الدليل لكنه مش first line ولا معتمد.",
-        "B": "غلط: bupropion ممنوع في bulimia وanorexia لأنه بيرفع خطر التشنجات.",
-        "C": "غلط: lithium خطر مع القيء (الجفاف ونقص الصوديوم بيرفعوا مستواه).",
-        "D": "غلط: mirtazapine مش معتمد ومش له دليل كافي في bulimia."
+        "A": "Topiramate is not the Health Canada-approved first-line choice.\nمش الخيار الأول المعتمد.",
+        "B": "Bupropion is strictly contraindicated due to high seizure risk.\nممنوع تماماً بسبب التشنجات.",
+        "C": "Lithium is not indicated for bulimia nervosa.\nمش للنهام العصبي.",
+        "D": "Mirtazapine is not approved first-line for bulimia.\nمش معتمد كخط أول."
       },
-      "trap_ar": "bupropion = الدوا اللي ممنوع، والسؤال ممكن ييجي بالعكس \"which is contraindicated\".",
+      "trap_ar": "فخ الامتحان: ممنوع bupropion في اضطرابات الأكل!",
       "source": "CPS fluoxetine (bulimia indication) · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Fluoxetine 60 mg daily (alongside CBT) is the Health Canada-approved pharmacotherapy of choice for bulimia nervosa.",
+      "rule_en": "(1) Bulimia approved dose: fluoxetine 60 mg/day. (2) CONTRAINDICATED: bupropion (seizures!).",
+      "rule_ar": "(1) جرعة bulimia المعتمدة: fluoxetine 60 مج يومياً. (2) ممنوع تماماً: bupropion!",
+      "trap_en": "Exam trap: picking bupropion (strictly contraindicated!)."
     },
     {
       "id": "RQ-CNS-383",
@@ -9094,17 +9318,21 @@
         "E": "Amitriptyline"
       },
       "ans": "D",
-      "why_ar": "الـ beta-blockers (خصوصاً non-selective زي propranolol) بتعمل vasoconstriction طرفي وبتسوء Raynaud.",
+      "why_ar": "حاصرات بيتا — خصوصاً غير الانتقائية زي propranolol — بتعمل انقباض في الأوعية الطرفية وبتسوء ظاهرة Raynaud. تجنب propranolol واختار بديل زي candesartan أو topiramate.",
       "wrong": {
-        "A": "Candesartan خيار وقاية في كندا (Canadian Headache Society) ومش بيعمل vasoconstriction.",
-        "B": "Topiramate خيار وقاية مناسب ومش له تأثير على الأوعية الطرفية.",
-        "C": "Flunarizine (calcium channel blocker) مستخدم في كندا للوقاية ومش بيسوء الـ Raynaud.",
-        "E": "Amitriptyline خيار وقاية مناسب ومش بيسوء الـ Raynaud."
+        "A": "Candesartan does not worsen Raynaud phenomenon.\nآمن مع Raynaud.",
+        "B": "Topiramate does not worsen Raynaud vasospasm.\nآمن مع Raynaud.",
+        "C": "Flunarizine is a calcium-channel blocker and does not worsen Raynaud.\nمش بيسوء Raynaud.",
+        "E": "Amitriptyline does not classically worsen Raynaud like beta-blockers.\nمش بيسوء Raynaud زي حاصرات بيتا."
       },
-      "trap_ar": "propranolol أول خيار وقاية في الذهن، لكن الـ comorbidity بتحدد (Raynaud، ربو، اكتئاب).",
+      "trap_ar": "فخ الامتحان: propranolol بيعمل انقباض أوعية طرفية فبيسوء Raynaud!",
       "source": "Migraine prophylaxis selection · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Beta-blockers — especially non-selective agents such as PROPRANOLOL — cause peripheral vasoconstriction and worsen Raynaud phenomenon. Avoid propranolol and pick alternatives like candesartan, topiramate, or amitriptyline.",
+      "rule_en": "(1) Avoid beta-blockers (especially propranolol) in: asthma, severe bradycardia/AV block, AND Raynaud phenomenon! (2) Prefer candesartan, topiramate, or amitriptyline (CCBs like nifedipine even HELP Raynaud!).",
+      "rule_ar": "(1) تجنب propranolol في: الربو، بطء النبض، وظاهرة Raynaud! (2) اختار بديل زي candesartan أو topiramate.",
+      "trap_en": "Exam trap: picking topiramate or flunarizine forgetting propranolol worsens vasospasm in cold fingers!"
     },
     {
       "id": "RQ-CNS-386",
@@ -9118,17 +9346,21 @@
         "E": "Propranolol"
       },
       "ans": "C",
-      "why_ar": "Topiramate ممكن ينقص الوزن، فمناسب مع السمنة. (لازم منع حمل فعّال لأنه teratogenic، وبيقلل فعالية الـ COC في الجرعات العالية.)",
+      "why_ar": "لسيدة عمرها 34 سنة وعندها سمنة (BMI 42) وعايزة وقاية للصداع النصفي بدون زيادة وزن، دواء topiramate هو الأفضل لأنه بينزل الوزن (مع التوعية الصارمة بخطر التشوهات ومنع الحمل الموثوق!).",
       "wrong": {
-        "A": "Amitriptyline بيزوّد الشهية والوزن، فمش مناسب مع BMI 42.",
-        "B": "Flunarizine بيزوّد الشهية والوزن.",
-        "D": "Divalproex بيزوّد الوزن، وممنوع في سن الإنجاب غالباً (teratogen).",
-        "E": "Propranolol ممكن يزوّد الوزن شوية ويعمل تعب."
+        "A": "Amitriptyline causes significant weight gain.\nبيزود الوزن جداً.",
+        "B": "Flunarizine causes substantial weight gain and sedation/depression.\nبيزود الوزن جداً.",
+        "D": "Divalproex causes marked weight gain (and severe teratogenicity!).\nبيزود الوزن وأخطر على الحمل.",
+        "E": "Propranolol can cause mild weight gain and fatigue.\nممكن يزود الوزن شوية."
       },
-      "trap_ar": "اختار وقاية حسب الـ comorbidity: سمنة → topiramate، أرق → amitriptyline.",
+      "trap_ar": "فخ الامتحان: amitriptyline وflunarizine وdivalproex وpropranolol كلهم بيزودوا الوزن!",
       "source": "Migraine prophylaxis selection · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a 34-year-old woman with BMI 42 wanting migraine prophylaxis that will NOT cause weight gain, TOPIRAMATE is the best choice because it promotes weight loss (note: counsel strictly on teratogenicity and reliable contraception — COCs impaired at 200 mg/day or more!).",
+      "rule_en": "(1) Migraine prophylaxis + obesity = topiramate (verify pregnancy/contraception!). (2) All four distractors (amitriptyline, flunarizine, divalproex, propranolol) cause WEIGHT GAIN!",
+      "rule_ar": "(1) صداع نصفي مع سمنة = topiramate (مع منع حمل موثوق!). (2) الأربع اختيارات التانية كلها بتزود الوزن!",
+      "trap_en": "Exam trap: forgetting flunarizine and divalproex cause heavy weight gain!"
     },
     {
       "id": "RQ-CNS-389",
@@ -9142,17 +9374,21 @@
         "E": "Dizziness"
       },
       "ans": "B",
-      "why_ar": "الـ rash أثر idiosyncratic (مش معتمد على الجرعة) وممكن يكون بداية SJS/TEN، خصوصاً مع HLA-B*1502 (أصول آسيوية). الباقي dose-related ويتحسن بتقليل الجرعة أو التدريج.",
+      "why_ar": "الطفح الجلدي مع carbamazepine أثر غير معتمد على الجرعة (idiosyncratic) وممكن يكون بداية SJS/TEN أو DRESS قاتلين — لازم وقف الدواء فوراً والتواصل مع الطبيب!",
       "wrong": {
-        "A": "Ataxia dose-related ومرتبطة بالمستوى العالي.",
-        "C": "Nausea dose-related، بتقل مع الأكل أو التدريج.",
-        "D": "Diplopia علامة جرعة/مستوى عالي (dose-related).",
-        "E": "Dizziness dose-related، بيتحسن بتقليل أو تدريج الجرعة."
+        "A": "Ataxia is dose-related.\nمرتبط بالجرعة.",
+        "C": "Nausea is dose-related.\nمرتبط بالجرعة.",
+        "D": "Diplopia is dose-related.\nمرتبط بالجرعة.",
+        "E": "Dizziness is dose-related.\nمرتبط بالجرعة."
       },
-      "trap_ar": "الـ rash ممكن يتشاف بسيط، لكنه أخطر حاجة مع carbamazepine.",
+      "trap_ar": "فخ الامتحان: عدم الاتزان والرؤية المزدوجة مرتبطين بالجرعة مش زي الطفح.",
       "source": "Carbamazepine ADRs · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A SKIN RASH on carbamazepine is idiosyncratic (NOT dose-related) and could herald fatal SJS/TEN or DRESS — stop the drug immediately and contact the prescriber for urgent evaluation.",
+      "rule_en": "(1) Carbamazepine rash = STOP immediately + assess for SJS/TEN/DRESS (mucosal sores, fever, eosinophilia). (2) Ataxia, nausea, diplopia, dizziness = dose-dependent (manage via slower titration/dose cut).",
+      "rule_ar": "(1) طفح carbamazepine = وقف فوراً وتقييم طبي. (2) الباقي (عدم اتزان، غثيان، رؤية مزدوجة، دوخة) معتمد على الجرعة.",
+      "trap_en": "Exam trap: picking ataxia or diplopia — those are dose-related!"
     },
     {
       "id": "RQ-CNS-404",
@@ -9166,17 +9402,21 @@
         "E": "The contraceptive becomes ineffective because lamotrigine is a strong inducer"
       },
       "ans": "D",
-      "why_ar": "الـ estrogen بيحفّز glucuronidation للـ lamotrigine فينزل المستوى ~50% → خطر تشنجات. وفي أسبوع الـ placebo المستوى يرجع يعلى. يحتاج متابعة وتعديل جرعة.",
+      "why_ar": "الإستروجين الموجود في حبوب منع الحمل بيحفز تكسير lamotrigine (glucuronidation)، فبينزل مستواه في الدم حوالي 50 بالمئة — وده بيعمل خطر تشنجات في أيام الحبوب الفعالة (وسمية في أيام الحبوب الفاضية!).",
       "wrong": {
-        "A": "التفاعل موجود ومعروف ومهم إكلينيكياً.",
-        "B": "العكس: المستوى بينزل مش بيعلى (إلا في أسبوع الراحة).",
-        "C": "الوقف مش ضروري؛ التعديل كفاية.",
-        "E": "Lamotrigine مش inducer قوي؛ تأثيره على الـ COC بسيط (levonorgestrel يقل شوية)."
+        "A": "Estrogen-containing COCs dramatically lower lamotrigine levels (~50 percent).\nتفاعل قوي ومهم جداً.",
+        "B": "Levels FALL by ~50 percent, not rise.\nالمستوى بينزل للنص مش بيعلى.",
+        "C": "Lamotrigine does not automatically need stopping; adjust dose/contraception strategy instead.\nمش بنوقفه، بنعدل الجرعة أو وسيلة المنع.",
+        "E": "This reverses the interaction; lamotrigine does NOT induce OC breakdown (estrogen lowers lamotrigine!).\nده عكس الاتجاه الصح!"
       },
-      "trap_ar": "الاتجاه هنا عكسي: الـ COC هو اللي بيأثر على الـ AED.",
+      "trap_ar": "فخ الامتحان: عكس الاتجاه! الحبوب هي اللي بتنزل lamotrigine للنص مش العكس!",
       "source": "AED–COC interaction · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Estrogen in combined oral contraceptives INDUCES UGT glucuronidation, which speeds lamotrigine clearance and drops lamotrigine serum levels by roughly 50 percent — risking breakthrough seizures during active-pill weeks (and toxicity during the 7-day hormone-free placebo week!).",
+      "rule_en": "(1) Two-way distinction: (a) Phenytoin/CBZ/high-dose topiramate lower COCs (OC failure!). (b) COCs lower LAMOTRIGINE by ~50 percent (seizures! Lamotrigine does NOT ruin COCs!). (2) Fix: monitor seizure control/levels and consider continuous COC or dose increase (or non-estrogen contraception/IUD!).",
+      "rule_ar": "(1) فرق في اتجاه التفاعل: (أ) phenytoin وcarbamazepine بيفشّلوا الحبوب. (ب) الحبوب هي اللي بتنزل lamotrigine للنص! (2) الحل: متابعة التشنجات والمستوى، تعديل الجرعة، أو استخدام حبوب متواصلة بدون استراحة/لولب.",
+      "trap_en": "Exam trap: picking option E (reversing the direction — lamotrigine does NOT fail the pill; the pill drops lamotrigine!) or levels rise!"
     },
     {
       "id": "RQ-CNS-405",
@@ -9190,17 +9430,21 @@
         "E": "Clobazam as adjunct"
       },
       "ans": "B",
-      "why_ar": "Health Canada: valproate teratogen قوي (neural tube، تأخر نمو عصبي) ويُتجنب في البنات والستات في سن الإنجاب إلا لو مفيش بديل وبخطة منع حمل. البدائل: lamotrigine أو levetiracetam.",
+      "why_ar": "تحذير Health Canada الصارم بيقول تجنب valproate في السيدات في سن الإنجاب إلا لو مفيش أي بديل فعال تاني، لأنه الأعلى في تشوهات الأنبوب العصبي وتأخر النمو العصبي وانخفاض الذكاء.",
       "wrong": {
-        "A": "Ethosuximide للـ absence بس، مش ممنوع لكنه مش واسع المدى.",
-        "C": "Levetiracetam واسع المدى وآمن نسبياً في الحمل.",
-        "D": "Lamotrigine من أأمن الخيارات في الحمل وواسع المدى.",
-        "E": "Clobazam add-on، مش هو الممنوع الأساسي هنا."
+        "A": "Ethosuximide is narrow-spectrum for absence seizures only, not the classic valproate warning.\nلنوبات الغياب فقط.",
+        "C": "Levetiracetam is one of the PREFERRED pregnancy-safer AEDs.\nمن أأمن الخيارات.",
+        "D": "Lamotrigine is one of the PREFERRED pregnancy-safer AEDs.\nمن أأمن الخيارات.",
+        "E": "Clobazam is not the classic high-teratogenicity broad-spectrum agent to avoid like valproate.\nمش الأعلى خطراً زي valproate."
       },
-      "trap_ar": "الكتب القديمة تقول valproate للـ generalized ⚠؛ في سن الإنجاب اختار lamotrigine/levetiracetam.",
+      "trap_ar": "فخ الامتحان: دواء valproate هو الأخطر على الجنين بين كل أدوية الصرع.",
       "source": "Epilepsy in women · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Health Canada strongly warns to AVOID VALPROATE in women/girls of childbearing potential unless NO other effective alternative works, because valproate carries the highest risk of neural tube defects, major congenital malformations (~10 percent), and neurodevelopmental/IQ impairment.",
+      "rule_en": "(1) Avoid valproate in childbearing potential unless no alternative; require strict pregnancy prevention program + folic acid if unavoidable. (2) Safer broad-spectrum choices: levetiracetam or lamotrigine.",
+      "rule_ar": "(1) ممنوع/تجنب valproate في سن الإنجاب إلا لو مفيش بديل. (2) الأفضل: levetiracetam أو lamotrigine.",
+      "trap_en": "Exam trap: picking ethosuximide (for absence only) or levetiracetam/lamotrigine (preferred pregnancy-safer choices!)."
     },
     {
       "id": "RQ-CNS-407",
@@ -9214,17 +9458,21 @@
         "E": "Gabapentin"
       },
       "ans": "A",
-      "why_ar": "CANMAT/ISBD: lamotrigine first-line (monotherapy أو add-on) في الـ bipolar depression والصيانة ضد الاكتئاب، لكنه ضعيف ضد الـ mania. يتدرج ببطء لتفادي SJS.",
+      "why_ar": "حسب إرشادات CANMAT/ISBD، دواء lamotrigine خط أول (لوحده أو مضاف مع الليثيوم) لعلاج اكتئاب ثنائي القطب ومنع الانتكاسات الاكتئابية (مع تدرج بطيء جداً).",
       "wrong": {
-        "B": "Vigabatrin مش مستخدم في الـ bipolar وله خطر بصري.",
-        "C": "Phenytoin مش mood stabilizer ومفيش دليل في الـ bipolar.",
-        "D": "Topiramate مش فعّال كمثبت مزاج.",
-        "E": "Gabapentin مش فعّال في الـ bipolar."
+        "B": "Vigabatrin causes irreversible peripheral visual field defects and is not for bipolar depression.\nبيعمل تلف دائم لمجال الرؤية.",
+        "C": "Phenytoin is not first-line for bipolar depression.\nمش خط أول لاكتئاب ثنائي القطب.",
+        "D": "Topiramate lacks strong efficacy in bipolar depression.\nملوش دليل قوي.",
+        "E": "Gabapentin lacks efficacy for bipolar depression.\nغير فعال هنا."
       },
-      "trap_ar": "lamotrigine = depression pole؛ titration بطيء (rash).",
+      "trap_ar": "فخ الامتحان: ممتاز لاكتئاب ثنائي القطب، غير فعال للهوس الحاد!",
       "source": "Bipolar depression · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under CANMAT/ISBD bipolar guidelines, LAMOTRIGINE is a FIRST-line option (monotherapy or add-on to lithium) for Bipolar I DEPRESSION and maintenance against depressive relapse (slow 6-week titration for SJS safety!).",
+      "rule_en": "(1) Bipolar depression first-line: quetiapine, lithium, lamotrigine, lurasidone. (2) Contrast vigabatrin (irreversible visual field loss!), phenytoin/topiramate/gabapentin (NOT first-line bipolar depression!).",
+      "rule_ar": "(1) خط أول اكتئاب ثنائي القطب: quetiapine، lithium، lamotrigine، lurasidone.",
+      "trap_en": "Exam trap: confusing bipolar DEPRESSION (lamotrigine great!) with ACUTE MANIA (lamotrigine ineffective!)."
     },
     {
       "id": "RQ-CNS-408",
@@ -9238,17 +9486,21 @@
         "E": "Carbamazepine"
       },
       "ans": "B",
-      "why_ar": "Lamotrigine weight-neutral. Topiramate و zonisamide بينقصوا الوزن. Valproate، gabapentin، pregabalin، carbamazepine بيزوّدوه.",
+      "why_ar": "بين أدوية الصرع المذكورة، دواء lamotrigine محايد للوزن وأقل واحد احتمالاً لزيادة الوزن. أما valproate وgabapentin وpregabalin وcarbamazepine فكلهم مرتبطين بزيادة الوزن.",
       "wrong": {
-        "A": "Valproate من أكتر مضادات الصرع زيادةً للوزن.",
-        "C": "Gabapentin بيعمل زيادة وزن وتورم.",
-        "D": "Pregabalin بيعمل زيادة وزن وتورم طرفي.",
-        "E": "Carbamazepine ممكن يزوّد الوزن."
+        "A": "Valproate causes marked weight gain.\nبيزود الوزن جداً.",
+        "C": "Gabapentin causes weight gain.\nبيزود الوزن.",
+        "D": "Pregabalin causes notable weight gain.\nبيزود الوزن.",
+        "E": "Carbamazepine is more associated with weight gain than lamotrigine.\nأكتر احتمالاً لزيادة الوزن."
       },
-      "trap_ar": "topiramate بينقص، lamotrigine محايد، valproate بيزوّد.",
+      "trap_ar": "فخ الامتحان: افتكر lamotrigine محايد تماماً للوزن.",
       "source": "AED adverse effects · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Among the listed antiseizure medications, LAMOTRIGINE is weight-neutral and LEAST likely to cause weight gain. (Valproate, gabapentin, pregabalin, and carbamazepine are all linked to weight gain.)",
+      "rule_en": "(1) Weight loss: topiramate. (2) Weight neutral: lamotrigine, levetiracetam. (3) Weight gain: valproate, gabapentin, pregabalin, carbamazepine.",
+      "rule_ar": "(1) نزول وزن: topiramate. (2) محايد: lamotrigine وlevetiracetam. (3) زيادة وزن: valproate، gabapentin، pregabalin، carbamazepine.",
+      "trap_en": "Exam trap: picking carbamazepine or valproate."
     },
     {
       "id": "RQ-CNS-409",
@@ -9262,17 +9514,21 @@
         "E": "Lamotrigine"
       },
       "ans": "A",
-      "why_ar": "Topiramate معروف بالآثار المعرفية: صعوبة إيجاد الكلمات، بطء، ضعف تركيز. كمان حصوات كلى، paresthesia، metabolic acidosis، glaucoma حاد.",
+      "why_ar": "دواء topiramate مشهور جداً بالآثار المعرفية: صعوبة إيجاد الكلمات، البطء الذهني، وضعف التركيز والذاكرة.",
       "wrong": {
-        "B": "Lithium مش مضاد صرع أصلاً، ورعشته مش word-finding.",
-        "C": "Ethosuximide آثاره GI ونعاس مش cognitive أساساً.",
-        "D": "Levetiracetam أشهر مشكلة عنده عصبية ومزاج (irritability) مش word-finding.",
-        "E": "Lamotrigine معرفياً كويس نسبياً."
+        "B": "Lithium causes tremor, polyuria, hypothyroidism — not classic word-finding difficulty.\nمش عرض الليثيوم المميز.",
+        "C": "Ethosuximide causes GI upset/drowsiness.\nمش المميز ده.",
+        "D": "Levetiracetam causes mood/irritability changes rather than classic dysnomia.\nمشهور بالعصبية وتغيرات المزاج.",
+        "E": "Lamotrigine has minimal cognitive impairment.\nتأثيره ضعيف جداً على الإدراك."
       },
-      "trap_ar": "levetiracetam = irritability؛ topiramate = word-finding.",
+      "trap_ar": "فخ الامتحان: صعوبة إيجاد الكلمات = topiramate فوراً!",
       "source": "AED cognitive effects · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "TOPIRAMATE ('Dopamax' nickname!) is classically associated with cognitive adverse effects: word-finding difficulty (dysnomia), psychomotor slowing, memory trouble, and impaired concentration.",
+      "rule_en": "(1) Topiramate signature ADRs: cognitive slowing/word-finding difficulty, paresthesias, weight loss, kidney stones, metabolic acidosis, angle-closure glaucoma, teratogenicity (oral clefts).",
+      "rule_ar": "(1) بصمة topiramate: بطء التركيز وصعوبة إيجاد الكلمات، تنميل، نزول وزن، حصوات كلى، حماض استقلابي، جلوكوما، وتشوهات جنين.",
+      "trap_en": "Exam trap: quick class recognition — word-finding difficulty equals TOPIRAMATE!"
     },
     {
       "id": "RQ-CNS-423",
@@ -9286,17 +9542,21 @@
         "E": "Hepatotoxicity from lamotrigine"
       },
       "ans": "C",
-      "why_ar": "Valproate بيثبط metabolism الـ lamotrigine ويضاعف مستواه → خطر rash خطير أعلى؛ البداية 25 mg يوم بعد يوم وتدريج بطيء جداً. أي rash = تواصل فوري.",
+      "why_ar": "دواء valproate بيثبط تكسير lamotrigine فيضاعف مستواه في الدم وبيرفع جداً خطر الطفح الجلدي الخطير (SJS/TEN). عشان كده لازم بداية lamotrigine تكون بنص الجرعة وتدرج أبطأ بكتير!",
       "wrong": {
-        "A": "Lamotrigine weight-neutral، فزيادة الوزن مش القلق هنا.",
-        "B": "Hyponatremia مشكلة carbamazepine/oxcarbazepine.",
-        "D": "Lamotrigine معرفياً كويس؛ topiramate هو اللي بيبطّأ.",
-        "E": "الكبد مشكلة valproate مش lamotrigine أساساً."
+        "A": "Lamotrigine is weight-neutral (weight gain is from valproate).\nدواء lamotrigine محايد للوزن.",
+        "B": "Hyponatremia is classic for carbamazepine/oxcarbazepine, not lamotrigine.\nنقص الصوديوم مع carbamazepine.",
+        "D": "Cognitive slowing is classic for topiramate, not lamotrigine.\nالبطء المعرفي مع topiramate.",
+        "E": "Hepatotoxicity is valproate's risk, whereas serious rash (SJS/TEN) is the main lamotrigine + valproate hazard.\nسمية الكبد دي لـ valproate."
       },
-      "trap_ar": "lamotrigine + valproate = نص الجرعة وتدريج أبطأ.",
+      "trap_ar": "فخ الامتحان: الخطر الأهم هنا هو طفح SJS/TEN الخطير!",
       "source": "Lamotrigine safety · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Valproate potently inhibits UGT glucuronidation, DOUBLING lamotrigine levels and sharply elevating the risk of life-threatening skin rash (SJS/TEN). Therefore, lamotrigine MUST start at half the standard dose and titrate much more slowly!",
+      "rule_en": "(1) Lamotrigine plus valproate: valproate doubles lamotrigine levels, therefore use half the starting and maintenance doses with slow 6-week or longer titration. (2) Contrast lamotrigine plus enzyme inducers (CBZ or PHT): faster or higher titration is needed.",
+      "rule_ar": "(1) lamotrigine مع valproate: قلل الجرعة للنص ودرج ببطء شديد لتفادي SJS/TEN! (2) العكس مع محفزات الإنزيمات.",
+      "trap_en": "Exam trap: picking weight gain or hepatotoxicity from lamotrigine — the deadly interaction is serious rash (SJS/TEN)!"
     },
     {
       "id": "RQ-CNS-427",
@@ -9310,17 +9570,21 @@
         "E": "They are unrelated drugs that must never be switched"
       },
       "ans": "A",
-      "why_ar": "الاتنين بيدّوا نفس الـ active moiety (valproate) والجرعات mg-for-mg متقاربة. Divalproex enteric-coated فمشاكل المعدة أقل. لو الجرعة أو التكرار اتغيّروا، اتأكد مع الطبيب.",
+      "why_ar": "كبسولات valproic acid وأقراص divalproex الاتنين بيدوا نفس المادة الفعالة (valproate). الفرق إن divalproex مغلف معوياً فبيقلل تعب المعدة، والجرعات متكافئة بالمليجرام.",
       "wrong": {
-        "B": "مش ضعف الجرعة؛ التحويل تقريباً mg-for-mg.",
-        "C": "نفس خطر الكبد والصفايح والبنكرياس.",
-        "D": "مفيش علاقة بـ lamotrigine خالص.",
-        "E": "غلط: نفس المادة الفعالة والتحويل شائع."
+        "B": "They are mg-for-mg equivalent in valproate content, not 2-fold.\nمتكافئين بنفس الجرعة.",
+        "C": "Divalproex carries the exact same hepatotoxicity risk as valproic acid.\nليه نفس خطر سمية الكبد.",
+        "D": "Divalproex is valproate, unrelated to lamotrigine.\nمالوش علاقة بـ lamotrigine.",
+        "E": "They deliver the same active drug and can be switched safely with equivalent dosing.\nينفع التحويل بنفس الجرعة."
       },
-      "trap_ar": "اسمين مختلفين لنفس الـ valproate.",
+      "trap_ar": "فخ الامتحان: divalproex ليه نفس سمية الكبد ونفس الجرعة مش الضعف!",
       "source": "Valproate formulations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Both valproic acid capsules and divalproex sodium tablets deliver the exact same active moiety (valproate). Enteric-coated divalproex gives better GI tolerability, and doses are confirmed as mg-for-mg valproate-equivalent.",
+      "rule_en": "(1) Valproic acid = divalproex sodium (mg-for-mg active valproate equivalent; enteric-coated divalproex reduces GI upset; BOTH share hepatotoxicity, thrombocytopenia, and severe teratogenicity!).",
+      "rule_ar": "(1) الاتنين نفس المادة الفعالة بنفس الجرعة ونفس المخاطر (الكبد والصفائح وتشوهات الجنين)؛ الفرق فقط تحمل المعدة الأحسن مع divalproex.",
+      "trap_en": "Exam trap: picking divalproex requires twice the dose or has no hepatotoxicity risk — both FALSE!"
     },
     {
       "id": "RQ-CNS-452",
@@ -9334,17 +9598,21 @@
         "E": "Carbamazepine"
       },
       "ans": "A",
-      "why_ar": "في المسنين مع warfarin، الأفضل دوا بدون تحفيز إنزيمات: lamotrigine أو levetiracetam. الـ phenytoin والـ carbamazepine والـ phenobarbital محفزات قوية (بتقلل الـ warfarin والستاتين) ولهم أعراض جانبية أكتر في المسنين. الـ valproate بيتداخل مع الـ warfarin ويعمل رعشة وthrombocytopenia.",
+      "why_ar": "في مريض عمره 66 سنة ماشي على وارفارين وatorvastatin، لازم نتجنب محفزات الإنزيمات (phenytoin، phenobarbital، carbamazepine) وكمان valproate (بيأثر على الارتباط بالبروتين والصفائح). دواء lamotrigine هو الأنظف والأفضل هنا (مفيش تحفيز إنزيمات وقليل التأثير على الإدراك!).",
       "wrong": {
-        "B": "الـ valproate بيأثر على الصفائح وبيتداخل مع الـ warfarin.",
-        "C": "الـ phenytoin محفز إنزيمات وتداخله مع الـ warfarin معقد وأعراضه كتير في المسنين.",
-        "D": "الـ phenobarbital مهدئ ومحفز إنزيمات ومش مناسب للمسنين.",
-        "E": "الـ carbamazepine محفز قوي بيقلل الـ warfarin والستاتين، وبيعمل hyponatremia."
+        "B": "Valproate inhibits metabolism/displaces warfarin protein binding and lowers platelets (bleeding risk!).\nبيرفع خطر النزيف مع الوارفارين.",
+        "C": "Phenytoin induces CYP metabolism and causes chaotic INR/statin swings.\nبيلخبط INR والستاتين.",
+        "D": "Phenobarbital strongly induces CYP enzymes and causes heavy sedation/falls.\nمحفز قوي وبيعمل نعاس وسقوط.",
+        "E": "Carbamazepine strongly induces CYP3A4/2C9, sharply lowering warfarin INR and atorvastatin levels.\nبينزل الوارفارين والستاتين."
       },
-      "trap_ar": "phenytoin \"كلاسيكي\"؛ المسن على warfarin = lamotrigine/levetiracetam.",
+      "trap_ar": "فخ الامتحان: phenytoin وcarbamazepine بيلخبطوا INR مع الوارفارين جداً!",
       "source": "Epilepsy in elderly · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In a 66-year-old taking WARFARIN (and atorvastatin), avoid potent enzyme-inducing AEDs (phenytoin, phenobarbital, carbamazepine — slash warfarin/statin levels and cause wild INR swings!) and valproate (protein displacement + platelet/INR effects). LAMOTRIGINE is the cleanest choice (no CYP induction, well tolerated in seniors, low cognitive impact!).",
+      "rule_en": "(1) Elderly + warfarin/polypharmacy + post-stroke focal seizures: prefer LAMOTRIGINE or LEVETIRACETAM (minimal drug interactions, clean cognitive profile!). (2) Avoid CBZ, PHT, PB (enzyme inducers!) and valproate (interactions/cognitive/weight/falls).",
+      "rule_ar": "(1) مسن مع وارفارين وتشنجات بعد سكتة: الأفضل lamotrigine أو levetiracetam (أقل تفاعلات وإدراك نظيف!). (2) تجنب المحفزات وvalproate.",
+      "trap_en": "Exam trap: picking phenytoin or carbamazepine — both wreck warfarin INR stability!"
     },
     {
       "id": "RQ-CNS-466",
@@ -9358,17 +9626,21 @@
         "E": "Gabapentin"
       },
       "ans": "C",
-      "why_ar": "الكاربامازيبين first-line للـ trigeminal neuralgia، والأوكسكاربازيبين بديل. الجابابنتين والباكلوفين خيارات إضافية. الأفيونات مش فعالة في الألم ده.",
+      "why_ar": "دواء carbamazepine (خط أول) وoxcarbazepine وbaclofen وgabapentin كلهم بيستخدموا لألم العصب الخامس. أما المورفين (الأفيونات) فمش فعال ومش موصى بيه.",
       "wrong": {
-        "A": "مش ده: الباكلوفين بيستخدم كإضافة في الحالات العنيدة.",
-        "B": "مش ده: الأوكسكاربازيبين بديل فعال بتحمل أحسن.",
-        "D": "مش ده: الكاربامازيبين هو الـ drug of choice.",
-        "E": "مش ده: الجابابنتين بيستخدم كبديل أو إضافة."
+        "A": "Baclofen IS used as an adjunct/alternative in trigeminal neuralgia.\nبيستخدم فعلاً كمساعد أو بديل.",
+        "B": "Oxcarbazepine IS a first-line alternative to carbamazepine.\nبديل خط أول.",
+        "D": "Carbamazepine IS the first-line drug of choice.\nخط العلاج الأول.",
+        "E": "Gabapentin IS used as an alternative/adjunct.\nبيستخدم كبديل أو مساعد."
       },
-      "trap_ar": "افتكار إن الأفيون يصلح لأي ألم شديد.",
+      "trap_ar": "فخ الامتحان: دواء baclofen فعلاً مساعد معتمد للعصب الخامس، إنما المورفين لأ!",
       "source": "Trigeminal neuralgia management · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Carbamazepine (first-line), oxcarbazepine (alternative), baclofen, and gabapentin are all used for trigeminal neuralgia. MORPHINE (opioids) is NOT a recommended or effective therapy for paroxysmal neuropathic facial pain.",
+      "rule_en": "(1) Trigeminal neuralgia: carbamazepine/oxcarbazepine first-line; adjuncts/alternatives: baclofen, lamotrigine, gabapentin/pregabalin. (2) Avoid opioids (morphine) and NSAIDs.",
+      "rule_ar": "(1) العصب الخامس: carbamazepine أو oxcarbazepine الأول؛ بدائل/مساعد: baclofen، lamotrigine، gabapentin. (2) تجنب الأفيونات وNSAIDs.",
+      "trap_en": "Exam trap: note NOT used — baclofen IS actually an established adjunct for trigeminal neuralgia!"
     },
     {
       "id": "RQ-CNS-467",
@@ -9382,17 +9654,21 @@
         "E": "Gingival hyperplasia"
       },
       "ans": "B",
-      "why_ar": "التوبيرامات: حصوات كلى، metabolic acidosis، paresthesia، مشاكل إدراك/كلام، فقد وزن، angle-closure glaucoma، teratogenic، وبيقلل فعالية حبوب منع الحمل بجرعة عالية.",
+      "why_ar": "دواء topiramate بيثبط إنزيم carbonic anhydrase فبيعمل حصوات كلى (nephrolithiasis) وحماض استقلابي (metabolic acidosis). انصح المريض يشرب مياه كتير وتابع البيكربونات ووظائف الكلى.",
       "wrong": {
-        "A": "التوبيرامات ممكن يقلل البوتاسيوم مش يرفعه.",
-        "C": "التوبيرامات بيعمل فقد وزن مش زيادة.",
-        "D": "زيادة الشعر مش من آثار التوبيرامات.",
-        "E": "تضخم اللثة من الفينيتوين مش التوبيرامات."
+        "A": "Hyperkalemia is not topiramate's hallmark electrolyte effect (bicarbonate falls).\nمش ارتفاع البوتاسيوم.",
+        "C": "Topiramate causes weight loss, not weight gain.\nبينزل الوزن مش بيزوده.",
+        "D": "Hypertrichosis is classic for minoxidil/phenytoin/cyclosporine.\nمش من أعراض topiramate.",
+        "E": "Gingival hyperplasia is classic for phenytoin.\nتضخم اللثة لـ phenytoin."
       },
-      "trap_ar": "الخلط بين آثار مضادات الصرع المختلفة.",
+      "trap_ar": "فخ الامتحان: اربط topiramate بحصوات الكلى والحماض الاستقلابي!",
       "source": "Canadian Headache Society · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Topiramate inhibits carbonic anhydrase, which leads to urinary alkalinization and hypocitraturia — causing KIDNEY STONES (nephrolithiasis) and non-anion-gap METABOLIC ACIDOSIS. Encourage generous hydration and monitor serum bicarbonate and renal function.",
+      "rule_en": "(1) Topiramate carbonic-anhydrase effects: kidney stones (push fluids!), metabolic acidosis (check serum bicarbonate), paresthesias (tingling fingers/toes), flat-tasting carbonated drinks!",
+      "rule_ar": "(1) آثار topiramate: حصوات كلى (مياه كتير!)، حماض استقلابي (بيكربونات)، تنميل أطراف، وتغير طعم المشروبات الغازية!",
+      "trap_en": "Exam trap: picking weight gain (causes weight LOSS!) or gingival hyperplasia (phenytoin!)."
     },
     {
       "id": "RQ-CNS-468",
@@ -9406,17 +9682,21 @@
         "E": "Recommend more antipyretics"
       },
       "ans": "B",
-      "why_ar": "حرارة مع الكلوزابين = احتمال agranulocytosis (عدوى)، NMS، أو myocarditis، والإحساس بنوبة صرع (الكلوزابين بيقلل عتبة التشنج). كله طوارئ → CBC/ANC وتقييم فوري.",
+      "why_ar": "مريض على clozapine وعنده سخونية بقالها 5 أيام رغم المسكنات ومعاها علامات تشنج، لازم يستبعد طوارئ خطيرة جداً فوراً: نقص كرات الدم البيضاء مع عدوى، التهاب عضلة القلب، NMS، أو تسمم وتشنج. حوّله للطوارئ فوراً!",
       "wrong": {
-        "A": "وقف الدواء وانتظار أسبوع بيأخر تشخيص حالة ممكن تكون قاتلة.",
-        "C": "التشخيص مش شغل الصيدلي، والحالة محتاجة طوارئ مش موعد.",
-        "D": "الأيبوبروفين مش المشكلة، والحالة محتاجة تقييم فوري.",
-        "E": "خافض الحرارة بيخفي العرض في حالة خطيرة."
+        "A": "Waiting a week risks fatal sepsis, myocarditis, or status epilepticus.\nالانتظار أسبوع خطر وفاة.",
+        "C": "Booking an outpatient appointment dangerously delays emergency care.\nحجز عيادة عادية متأخر جداً وخطر.",
+        "D": "Simply stopping ibuprofen misses fatal clozapine emergencies.\nبيفوت الطارئ الخطير.",
+        "E": "Adding more antipyretics masks fever while life-threatening toxicity progresses.\nخوافض الحرارة بتخبي الكارثة."
       },
-      "trap_ar": "اختيار تشخيص محدد بدل التحويل الفوري.",
+      "trap_ar": "فخ الامتحان: إنك تستنى أسبوع؛ ده خطر وفاة!",
       "source": "Clozapine monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A patient on CLOZAPINE with 5 days of persistent fever AND impending seizure activity has multiple life-threatening emergencies to rule out immediately: agranulocytosis/neutropenic sepsis, clozapine-induced myocarditis, NMS, or seizure toxicity. Refer to the EMERGENCY DEPARTMENT immediately!",
+      "rule_en": "(1) Fever on clozapine = IMMEDIATE urgent evaluation (check CBC/ANC, troponin/CRP/ECG for myocarditis, CK for NMS, clozapine level!). (2) Never reassure or give more antipyretics and wait!",
+      "rule_ar": "(1) سخونية مع clozapine = تقييم طوارئ فوري (CBC/ANC، تحاليل القلب لالتهاب العضلة، CK، ومستوى الدواء!). (2) ممنوع الانتظار أو الاكتفاء بخوافض حرارة!",
+      "trap_en": "Exam trap: picking stop clozapine and recheck in a week (delayed fatal sepsis/myocarditis!)."
     },
     {
       "id": "RQ-CNS-479",
@@ -9430,17 +9710,21 @@
         "E": "Discuss with the prescriber switching to a weight-neutral agent such as lamotrigine"
       },
       "ans": "E",
-      "why_ar": "Valproate بيزود الوزن، وكمان Health Canada بتحذر بشدة من استخدامه في البنات/الستات في سن الإنجاب (teratogenic). Lamotrigine (أو levetiracetam) بدائل للصرع المعمم ومحايدة للوزن. التغيير يكون مع الطبيب وبالتدريج.",
+      "why_ar": "بنت 12 سنة زادت 4 كجم في 6 شهور على valproic acid؛ ده بيبين زيادة الوزن وكمان تحذير Health Canada الشديد من valproate للإناث في سن الإنجاب (تشوهات/PCOS). ناقش الطبيب في التحويل لدواء محايد للوزن وأأمن زي lamotrigine (وممنوع توقفه فجأة في البيت!).",
       "wrong": {
-        "A": "إيقاف دواء الصرع فجأة ممكن يعمل نوبات شديدة (status epilepticus).",
-        "B": "Orlistat مش علاج مناسب لطفلة وبيعالج العرض مش السبب.",
-        "C": "زيادة الجرعة هتزود زيادة الوزن والأعراض الجانبية.",
-        "D": "تجاهل زيادة الوزن غلط، وكمان فيه سبب تاني أهم وهو خطر الـ valproate على البنات في سن الإنجاب."
+        "A": "Abruptly stopping valproate at home risks rebound seizures/status epilepticus.\nالوقف المفاجئ خطر تشنجات.",
+        "B": "Adding orlistat is an inappropriate prescribing cascade ignoring safer AED options.\nإضافة orlistat غلط.",
+        "C": "Doubling valproate worsens weight gain and toxicity.\nمضاعفة الجرعة بتسوء الوزن والسمية.",
+        "D": "Continuing unchanged ignores both weight gain and serious future teratogenicity risks.\nتجاهل الخطر غلط."
       },
-      "trap_ar": "اختيار \"زود النشاط البدني\" بس؛ السؤال عايز تواصل مع الطبيب لتغيير الدواء.",
+      "trap_ar": "فخ الامتحان: ممنوع الوقف المفاجئ في البيت وممنوع إضافة orlistat!",
       "source": "Health Canada valproate risk communication; CPS (Paediatric) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A 12-year-old girl gaining 4 kg in 6 months on valproic acid highlights BOTH valproate's weight gain AND Health Canada's strong warning against valproate in females of childbearing potential (teratogenicity/IQ loss/PCOS). Discuss switching with the prescriber to a weight-neutral, pregnancy-safer agent such as lamotrigine (never stop abruptly at home!).",
+      "rule_en": "(1) Adolescent girl on valproate with weight gain: collaboratively propose switching to lamotrigine (or levetiracetam) — NEVER stop abruptly, and do NOT add orlistat!",
+      "rule_ar": "(1) بنت مراهقة على valproate وزادت في الوزن: ناقش الطبيب في التحويل إلى lamotrigine أو levetiracetam — وممنوع الوقف المفاجئ أو إضافة orlistat!",
+      "trap_en": "Exam trap: picking stop at home immediately (status epilepticus!) or add orlistat (prescribing cascade!)."
     },
     {
       "id": "RQ-CNS-480",
@@ -9454,17 +9738,21 @@
         "E": "Weight gain"
       },
       "ans": "A",
-      "why_ar": "Lamotrigine أخطر حاجة فيه rash خطير (SJS/TEN)، والخطر أعلى في الأطفال، ومع valproate (بيعلي مستوى lamotrigine للضعف تقريبًا)، ومع التصعيد السريع للجرعة. عشان كده التيتريشن بطيء جدًا والجرعة أقل مع valproate.",
+      "why_ar": "بدء lamotrigine بجرعة 125 مج يومياً في طفل بياخد valproic acid ده خطأ جرعة خطير جداً! الـ valproate بيضاعف مستوى lamotrigine وكمان الأطفال أعلى خطراً لمتلازمة SJS/TEN القاتلة — أوقف الصرف واتصل بالطبيب فوراً!",
       "wrong": {
-        "B": "حصوات الكلى من أعراض topiramate/zonisamide مش lamotrigine.",
-        "C": "التسمم الكبدي مرتبط أكتر بالـ valproate مش lamotrigine.",
-        "D": "تضخم اللثة من أعراض phenytoin مش lamotrigine.",
-        "E": "Lamotrigine محايد للوزن، ودي ميزته."
+        "B": "Kidney stones are classic for topiramate.\nحصوات الكلى لـ topiramate.",
+        "C": "Hepatotoxicity is valproate's main warning; SJS/TEN rash is lamotrigine's #1 hazard.\nالتحذير الأول لـ lamotrigine هو طفح SJS/TEN.",
+        "D": "Gingival hyperplasia is classic for phenytoin.\nتضخم اللثة لـ phenytoin.",
+        "E": "Lamotrigine is weight-neutral.\nمحايد للوزن."
       },
-      "trap_ar": "نسيان إن valproate بيضاعف مستوى lamotrigine فيزود خطر الـ rash.",
+      "trap_ar": "فخ الامتحان: سمية الكبد دي لـ valproate؛ خطأ بداية lamotrigine العالية معناه SJS/TEN!",
       "source": "Lamotrigine monograph (Health Canada) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Starting lamotrigine at 125 mg daily in a child previously on valproic acid is a SEVERE overdose/titration error! Valproate doubles lamotrigine levels AND pediatric patients carry higher risk of life-threatening SJS/TEN rash — hold/verify immediately with the prescriber!",
+      "rule_en": "(1) Lamotrigine + valproate starter dose is MUCH lower (e.g., 25 mg every other day in adults; weight-based tiny dose in kids!), NEVER 125 mg daily! (2) #1 life-threatening warning: serious skin rash (SJS/TEN).",
+      "rule_ar": "(1) جرعة بداية lamotrigine مع valproate صغيرة جداً (نص الجرعة وبتدرج بطيء)، ممنوع 125 مج يومياً! (2) أخطر تحذير هو SJS/TEN.",
+      "trap_en": "Exam trap: picking hepatotoxicity (valproate's risk) instead of serious skin rash (SJS/TEN)!"
     },
     {
       "id": "RQ-CNS-488",
@@ -9478,17 +9766,21 @@
         "E": "Phenobarbital"
       },
       "ans": "A",
-      "why_ar": "Lamotrigine (وlevetiracetam) أقل تأثير على الإدراك ومناسبين لكبار السن. Topiramate أكتر حاجة بتعمل بطء تفكير ومشاكل كلام. Phenytoin/phenobarbital → دوخة، سقوط، وهشاشة عظام.",
+      "why_ar": "في سيدة عمرها 70 سنة عندها ضعف إدراك وسقوط، دواء lamotrigine (مع levetiracetam) هو الأقل تأثيراً على الإدراك ومفضل بشدة على الأدوية اللي بتعمل نعاس وتشوش (phenobarbital، topiramate، phenytoin، valproate).",
       "wrong": {
-        "B": "Valproate بيعمل رعشة وتأثير إدراكي وممكن hyperammonemia.",
-        "C": "Phenytoin بيعمل ataxia ودوخة → سقوط، وكينتيكس معقدة.",
-        "D": "Topiramate أشهر دواء بيعمل cognitive slowing ومشاكل إيجاد الكلمات.",
-        "E": "Phenobarbital مهدئ قوي ومن Beers."
+        "B": "Valproate carries higher sedation, tremor, and parkinsonism/cognitive risk in older adults.\nأعلى أعراض جانبية في المسنين.",
+        "C": "Phenytoin causes ataxia, falls, cognitive slowing, and major drug interactions.\nبيعمل عدم اتزان وسقوط وتفاعلات.",
+        "D": "Topiramate causes prominent word-finding difficulty and cognitive slowing.\nبيعمل بطء ذهني شديد.",
+        "E": "Phenobarbital causes heavy sedation, cognitive impairment, and falls.\nبيعمل نعاس وسقوط شديد."
       },
-      "trap_ar": "اختيار valproate لأنه \"واسع المدى\".",
+      "trap_ar": "فخ الامتحان: topiramate وphenobarbital أسوأ اختيارين مع ضعف الإدراك!",
       "source": "CPS; seizure management in older adults · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In a 70-year-old woman with cognitive impairment and falls, LAMOTRIGINE (along with levetiracetam) has the LEAST cognitive adverse effects and is strongly preferred over sedating/cognitively impairing agents (phenobarbital, topiramate, phenytoin, valproate).",
+      "rule_en": "(1) Best elderly AEDs (clean cognition + low interactions): lamotrigine and levetiracetam. (2) Worst for cognition/falls: phenobarbital, topiramate (word-finding!), benzodiazepines, high-dose phenytoin.",
+      "rule_ar": "(1) الأفضل لكبار السن: lamotrigine وlevetiracetam. (2) الأسوأ على الذاكرة والسقوط: phenobarbital وtopiramate.",
+      "trap_en": "Exam trap: picking topiramate (famous cognitive slowing!) or phenobarbital (severe sedation/falls!)."
     },
     {
       "id": "RQ-CNS-492",
@@ -9502,17 +9794,21 @@
         "E": "Morphine"
       },
       "ans": "B",
-      "why_ar": "Trigeminal neuralgia: carbamazepine أول خط (أو oxcarbazepine). نبدأ 100–200 mg مرتين ونصعد. نراقب CBC والصوديوم، وHLA-B*1502 في أصول جنوب شرق آسيا.",
+      "why_ar": "ألم وجه خاطف زي صدمة كهربائية بيحصل مع المضغ هو الوصف الكلاسيكي لألم العصب الخامس (trigeminal neuralgia). دواء carbamazepine (أو oxcarbazepine) هو خط العلاج الأول.",
       "wrong": {
-        "A": "Sumatriptan للصداع النصفي، وده مش الجواب الصحيح.",
-        "C": "المسكنات العادية مش فعالة في الألم العصبي ده.",
-        "D": "Gabapentin بديل بس مش أول خط، وده مش الجواب الصحيح.",
-        "E": "الأفيونات مش فعالة في الـ trigeminal neuralgia."
+        "A": "Sumatriptan is for migraine/cluster headache, not trigeminal neuralgia.\nمش للعصب الخامس.",
+        "C": "Ibuprofen is ineffective for electric-shock neuropathic facial pain.\nمش فعال لألم العصب الخامس.",
+        "D": "Carbamazepine (not gabapentin alone) is the first-line gold standard.\nدواء carbamazepine هو الخط الأول.",
+        "E": "Morphine is inappropriate and poorly effective for trigeminal neuralgia.\nالمورفين مش علاج للعصب الخامس."
       },
-      "trap_ar": "اختيار مسكن قوي.",
+      "trap_ar": "فخ الامتحان: carbamazepine هو الخط الأول المعتمد مش gabapentin لوحده!",
       "source": "EAN 2019 trigeminal neuralgia; CPS · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Brief electric-shock-like facial pain triggered by chewing is classic trigeminal neuralgia. CARBAMAZEPINE (or oxcarbazepine) is the first-line drug of choice (note HLA-B*1502 screening in Asian ancestry and Na+/CBC/LFT monitoring).",
+      "rule_en": "(1) Trigeminal neuralgia drug of choice: carbamazepine (oxcarbazepine alternative). (2) Sumatriptan/ibuprofen/morphine do NOT treat trigeminal neuralgia!",
+      "rule_ar": "(1) خط أول ألم العصب الخامس: carbamazepine (أو oxcarbazepine).",
+      "trap_en": "Exam trap: picking gabapentin as the only first-line option — carbamazepine is the gold-standard first-line!"
     },
     {
       "id": "RQ-CNS-011",
@@ -19914,5 +20210,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 516
+  "goldEnrichedCount": 590
 }
