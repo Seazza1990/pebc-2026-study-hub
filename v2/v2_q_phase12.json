@@ -25424,17 +25424,22 @@
         "E": "Canada Vigilance Program only"
       },
       "ans": "A",
-      "why_ar": "medication incident = ISMP؛ ADR = Canada Vigilance.",
+      "why_ar": "(1) أخطاء الأدوية وnear misses في الصيدليات المجتمعية بتتبلّغ بشكل تطوعي ومجهول لبرنامج CPhIR التابع لـ ISMP Canada (ضمن مظلة CMIRPS)، وفي بعض المقاطعات فيه أنظمة إقليمية إلزامية زي AIMS/NIMS. (2) أما الأعراض الجانبية للأدوية (ADRs) فبتتبلّغ لبرنامج Canada Vigilance (MedEffect) التابع لـ Health Canada.",
       "wrong": {
-        "B": "تقييم تقنيات صحية.",
-        "C": "مش جريمة.",
-        "D": "ده للـ CS loss.",
-        "E": "للآثار الجانبية مش الأخطاء."
+        "B": "CDA-AMC (formerly CADTH) conducts HTA/reimbursement reviews, not incident reporting.\nجهة تقييم تقنيات صحية مش استقبال حوادث.",
+        "C": "Medication incidents are non-punitive safety events, not police matters.\nالأخطاء الدوائية مش جرائم للشرطة.",
+        "D": "Health Canada OCS receives loss/theft reports for controlled substances, not routine dispensing incidents.\nمكتب OCS لفقد وسرقة المواد الخاضعة للرقابة.",
+        "E": "Canada Vigilance collects suspected ADRs, not dispensing medication errors.\nCanada Vigilance للآثار الجانبية مش أخطاء الصرف."
       },
-      "trap_ar": "يخلط ADR مع medication error.",
+      "trap_ar": "ممنوع تلخبط بين ISMP (أخطاء)، وCanada Vigilance (آثار جانبية)، وOCS (فقد أو سرقة مخدرات خلال 10 أيام)!",
       "source": "ISMP Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Medication incidents and near misses in Canadian community pharmacies are voluntarily reported anonymously to ISMP Canada (CPhIR, part of CMIRPS); some provinces mandate reporting through provincial portals such as AIMS/NIMS. (2) By contrast, adverse drug reactions (ADRs) go to Health Canada Canada Vigilance Program (MedEffect Canada).",
+      "rule_en": "Golden Canadian reporting split: Medication error/incident goes to ISMP Canada (CPhIR/NSIR/CMIRPS); ADR goes to Canada Vigilance (MedEffect).",
+      "rule_ar": "القسمة الذهبية في كندا: خطأ صرف (incident) يروح ISMP Canada (CPhIR/NSIR)؛ عرض جانبي (ADR) يروح Canada Vigilance (MedEffect).",
+      "trap_en": "Never swap ISMP Canada (errors/near misses) with Canada Vigilance (ADRs) or OCS (controlled-drug loss/theft within 10 days)!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-062",
@@ -25448,17 +25453,22 @@
         "E": "Canada Vigilance Program (MedEffect Canada)"
       },
       "ans": "E",
-      "why_ar": "ADR = Canada Vigilance.",
+      "why_ar": "(1) التفاعلات والأعراض الجانبية الخطيرة (ADRs) في كندا بتتبلّغ لبرنامج Canada Vigilance (من خلال MedEffect Canada) التابع لـ Health Canada. (2) وتذكر قانون Vanessa Law (من 2019) اللي ألزم المستشفيات بالتبليغ عن كل الـ serious ADRs وحوادث الأجهزة الطبية.",
       "wrong": {
-        "A": "للمواد الخاضعة للرقابة (فقد/سرقة).",
-        "B": "منظمة معايير مش استقبال ADR.",
-        "C": "للأخطاء الدوائية مش الآثار الجانبية.",
-        "D": "تقييم أدوية مش ADR."
+        "A": "Office of Controlled Substances handles loss/theft of controlled drugs.\nOCS لفقد وسرقة المخدرات.",
+        "B": "NAPRA establishes model pharmacy practice standards, not ADR tracking.\nNAPRA للمعايير المهنية مش استقبال ADR.",
+        "C": "ISMP Canada analyzes medication errors/incidents rather than ADRs.\nISMP لأخطاء الصرف مش الأعراض الجانبية.",
+        "D": "CDA-AMC (formerly CADTH) reviews cost-effectiveness and reimbursement, not ADRs.\nCADTH للتقييم الاقتصادي مش بلاغات ADR."
       },
-      "trap_ar": "ISMP.",
+      "trap_ar": "متختارش ISMP Canada؛ ISMP لأخطاء الصرف وCanada Vigilance للأعراض الجانبية!",
       "source": "Health Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Serious or suspected adverse drug reactions (ADRs) in Canada are reported to Health Canada Canada Vigilance Program (via MedEffect Canada). (2) Remember: Vanessa Law (2019) requires hospitals to mandatorily report serious ADRs and medical device incidents.",
+      "rule_en": "Report suspected ADRs in Canada to Canada Vigilance Program (MedEffect Canada); mandatory for hospitals under Vanessa Law.",
+      "rule_ar": "بلّغ عن الآثار الجانبية (ADRs) إلى برنامج Canada Vigilance (MedEffect Canada)؛ إلزامي على المستشفيات بموجب Vanessa Law.",
+      "trap_en": "Do not pick ISMP Canada—ISMP handles medication ERRORS, whereas Canada Vigilance handles ADRs!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-063",
@@ -25472,17 +25482,22 @@
         "E": "Textbook"
       },
       "ans": "D",
-      "why_ar": "مش موجود في الـ tertiary → primary.",
+      "why_ar": "(1) لما يظهر عرض جانبي جديد مش موجود في المونوجراف (مرجع tertiary زي CPS)، الخطوة التالية الصح هي البحث في المراجع الأولية (primary literature زي case reports في PubMed/MEDLINE). (2) وبعدها بلّغ عنه في برنامج Canada Vigilance لتعزيز مراقبة أمان الدواء بعد التسويق.",
       "wrong": {
-        "A": "مش موجود فيه أصلًا.",
-        "B": "أقل تفصيلًا.",
-        "C": "متحيز.",
-        "E": "قديم."
+        "A": "Re-checking the same CPS monograph will not reveal an unlisted ADR.\nالمونوجراف نفسه مش مذكور فيه العرض أصلاً.",
+        "B": "Patient leaflets summarize the monograph with even less clinical detail.\nنشرة المريض تفاصيلها أقل من المونوجراف.",
+        "C": "Manufacturer advertising is promotional and biased, not comprehensive ADR evidence.\nإعلانات الشركات متحيزة ومش مصدر أمان شامل.",
+        "E": "Print textbooks lag years behind newly emerging rare adverse reactions.\nالكتب المرجعية متأخرة عن البلاغات الحديثة."
       },
-      "trap_ar": "CPS.",
+      "trap_ar": "الكتب المرجعية والمونوجراف بتتأخر في تحديث الآثار النادرة الجديدة؛ الأدبيات الأولية هي الأحدث.",
       "source": "Drug information hierarchy",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When an unexpected side effect does not appear in a tertiary drug monograph (CPS), escalate down the drug-information hierarchy to PRIMARY literature (case reports and recent studies via PubMed/MEDLINE). (2) Report the suspected new ADR to Health Canada Canada Vigilance Program to strengthen post-marketing surveillance.",
+      "rule_en": "Missing from tertiary monograph (CPS): search primary literature (PubMed/MEDLINE) AND submit an ADR report to Canada Vigilance.",
+      "rule_ar": "عرض جانبي غير موجود في CPS: ابحث في الأدبيات الأولية (PubMed/MEDLINE) وبلّغ Canada Vigilance.",
+      "trap_en": "Textbooks and CPS monographs lag behind newly emerging rare ADRs; PubMed/primary case reports are the fastest clinical source.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-122",
@@ -25496,17 +25511,22 @@
         "E": "Call all patients"
       },
       "ans": "D",
-      "why_ar": "اعزل اللوت المتأثر واتبع نوع الـ recall (Type I = خطر جدي → patient level).",
+      "why_ar": "(1) أول خطوة عند استلام إشعار سحب (recall) من Health Canada هي مراجعة رقم الـ DIN والـ lot number، وعزل المخزون المتأثر فوراً، وتنفيذ مستوى السحب المطلوب (Type I للخطر الجسيم بيحتاج تواصل مع المرضى). (2) ممنوع تتجاهل أي سحب أو تتخلص من كل التشغيلات غير المتأثرة.",
       "wrong": {
-        "A": "لازم تعمل action.",
-        "B": "لازم نعزل حسب الـlot.",
-        "C": "لازم نتصرف فوراً.",
-        "E": "الاتصال بالمرضى حسب نوع السحب (Type I مثلًا)، مش أول خطوة دايمًا."
+        "A": "Ignoring any official Health Canada recall breaches legal and safety obligations.\nتجاهل سحب رسمي مخالفة خطيرة.",
+        "B": "Destroying unaffected lots wastes good medication; quarantine only recalled lots.\nاعزل فقط الـ lot المتأثرة مش كل المخزون.",
+        "C": "Waiting for the wholesaler delays preventing dispensing of recalled stock.\nلازم العزل الفوري من غير انتظار.",
+        "E": "Calling all patients is unnecessary unless the recall specifies patient-level notification.\nالاتصال بالمرضى مش دايماً أول خطوة إلا في السحب على مستوى المريض."
       },
-      "trap_ar": "call all.",
+      "trap_ar": "مش كل سحب بيتصل فيه بكل المرضى؛ الاتصال بالمرضى حسب مستوى السحب (خصوصاً Type I).",
       "source": "Health Canada recall policy",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) On receiving a Health Canada drug recall notice, the FIRST action is checking DIN and lot numbers, immediately quarantining affected stock, and executing the required recall level (Class/Type I serious harm typically requires patient-level outreach). (2) Never ignore \"low-risk\" recalls or destroy unaffected lots blindly.",
+      "rule_en": "Recall first step: verify DIN/lot number, quarantine affected stock, and act according to recall type and depth.",
+      "rule_ar": "أول خطوة في السحب: طابق DIN والـ lot، اعزل الكمية المتأثرة، واتبع مستوى السحب المطلوب.",
+      "trap_en": "You do NOT call every patient for every recall—only when the recall extends to the patient/consumer level (especially Type I).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-123",
@@ -25520,17 +25540,22 @@
         "E": "Contact affected patients, advise not to stop abruptly without talking to prescriber, arrange alternative, return stock"
       },
       "ans": "E",
-      "why_ar": "impurity (زي nitrosamine) = risk طويل المدى؛ التوقيف المفاجئ أخطر، فلازم بديل قبل التوقف.",
+      "why_ar": "(1) في السحب على مستوى المريض بسبب شائبة مسرطنة (زي nitrosamines)، الخطر ناتج عن التعرض طويل المدى، بينما إيقاف دواء ضغط أو قلب فجأة أخطر حالياً على المريض! (2) اتصل بالمرضى المتأثرين، انصحهم ما يوقفوش الدواء فجأة من غير ما يرجعوا لطبيبهم، رتّب لهم بديل آمن أو تشغيلة سليمة، وارجع المخزون المتأثر.",
       "wrong": {
-        "A": "لازم نبلّغ المرضى.",
-        "B": "recall على مستوى المريض = لازم تتواصل مع المرضى.",
-        "C": "التوقف المفاجئ ممكن أخطر؛ يكلموا الصيدلي/الطبيب للبديل.",
-        "D": "إهمال لـ recall رسمي."
+        "A": "Destroying stock silently ignores mandatory patient-level notification.\nلازم إبلاغ المرضى المتأثرين.",
+        "B": "Returning shelf stock alone fails to notify patients holding recalled bottles at home.\nلازم تتواصل مع المرضى في سحب مستوى المريض.",
+        "C": "Abruptly stopping chronic medication risks acute MI, stroke, or relapse—worse than short-term impurity exposure.\nالتوقف المفاجئ أخطر بكتير؛ لازم بديل الأول.",
+        "D": "Ignoring an official recall violates safety standards.\nإهمال سحب رسمي غير مقبول."
       },
-      "trap_ar": "stop now.",
+      "trap_ar": "فخ شهير: \"قول للمرضى يوقفوا فوراً\" غلط! خطر إيقاف الدواء المزمن فجأة أكبر من خطر الشائبة على المدى الطويل.",
       "source": "Health Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For a patient-level recall due to a trace carcinogenic impurity (such as nitrosamines in valsartan or metformin), the impurity reflects long-term cumulative exposure risk, whereas abruptly stopping chronic therapy (for BP, heart failure, or diabetes) poses immediate acute danger. (2) Contact affected patients, advise NOT to stop abruptly without talking to their prescriber/pharmacist, arrange a safe replacement lot or alternative, and return affected stock.",
+      "rule_en": "Nitrosamine/impurity patient-level recall: contact affected patients, warn NOT to stop abruptly, arrange safe alternative, and return stock.",
+      "rule_ar": "سحب بسبب شوائب مسرطنة (nitrosamine): بلّغ المرضى، حذّرهم من التوقف المفاجئ، رتب البديل الآمن، وارجع المخزون.",
+      "trap_en": "Classic Health Canada recall rule: \"tell patients to stop immediately\" is WRONG because acute rebound/decompensation outweighs trace long-term impurity risk.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-124",
@@ -25544,17 +25569,22 @@
         "E": "Destroy patient supplies"
       },
       "ans": "A",
-      "why_ar": "مشكلة تغليف مش جودة دوا → stock بس، مفيش داعي تقلق المرضى.",
+      "why_ar": "(1) سحب منخفض الخطورة بسبب غياب رقم الـ lot أو تاريخ الصلاحية على العلبة الخارجية (مشكلة تغليف مش جودة أو أمان الدواء نفسه). (2) اعزل ورجّع المخزون اللي عندك في الصيدلية فقط، ومفيش داعي تقلق المرضى أو تسحب أدويتهم من البيت.",
       "wrong": {
-        "B": "مش جريمة.",
-        "C": "low-risk recall مش على مستوى المريض.",
-        "D": "الـ recall للـ lot المعني بس.",
-        "E": "مالوش لزوم؛ المنتج نفسه سليم."
+        "B": "Packaging errors are regulatory quality issues, not police crimes.\nمش جريمة للشرطة.",
+        "C": "Low-risk packaging recalls do not warrant alarming patients unnecessarily.\nمش سحب على مستوى المريض.",
+        "D": "Recalls apply only to affected lots, not every brand of the drug.\nالسحب للـ lot المعني فقط.",
+        "E": "Destroying usable patient supplies creates unnecessary interruption and waste.\nالمنتج سليم ومفيش داعي لإعدام أدوية المرضى."
       },
-      "trap_ar": "call patients.",
+      "trap_ar": "طابق تصرفك بمستوى السحب: لو على مستوى الصيدلية ومشكلة تغليف فقط متقلقش المرضى.",
       "source": "Health Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A recall caused by missing lot number or expiry date on outer packaging (low-risk / retail-level packaging defect) does not mean the medication inside is unsafe or ineffective. (2) Quarantine and return remaining pharmacy stock on hand—there is NO need to alarm patients or recall dispensed home supplies.",
+      "rule_en": "Low-risk packaging/labelling recall (retail/wholesale level): return stock on hand; no need to contact patients.",
+      "rule_ar": "سحب منخفض الخطورة لمشكلة تغليف فقط: رجّع المخزون الموجود بالصيدلية ومفيش داعي تتصل بالمرضى.",
+      "trap_en": "Always match action to recall depth: consumer-level Type I/II touches patients; retail/wholesale-level packaging recalls stay inside the pharmacy.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-166",
@@ -25568,17 +25598,22 @@
         "E": "Quarantine/remove the affected lot from stock and follow the recall instructions (contact patients if a patient-level recall)"
       },
       "ans": "E",
-      "why_ar": "التزام: نشيل الـ lot المتأثر ونتبع مستوى الـ recall (wholesale / retail / consumer).",
+      "why_ar": "(1) وجود جزيئات غريبة جوه تشغيلة حقن ده عيب جودة خطير وممكن يسبب انسداد وعائي لو اتحقن. (2) أول خطوة فوراً: اعزل وشيل فقط الـ lot المتأثرة من المخزون، واتبع تعليمات مستوى السحب (وتواصل مع المرضى أو الأقسام لو مطلوب).",
       "wrong": {
-        "A": "مش الهدف.",
-        "B": "إهمال.",
-        "C": "بس اللوت المتأثر.",
-        "D": "غير قانوني."
+        "A": "Waiting for refund requests neglects urgent patient safety.\nمش مسألة فلوس؛ دي سلامة مرضى.",
+        "B": "Waiting until patients complain risks severe harm.\nإهمال خطير.",
+        "C": "Unaffected lots do not need destruction; remove only the recalled lot.\nبس الـ lot المتأثرة مش كل المخزون.",
+        "D": "Selling recalled stock quickly is illegal and dangerous.\nبيع دواء مسحوب جريمة وخطر."
       },
-      "trap_ar": "refund.",
+      "trap_ar": "اعزل بس التشغيلة المتأثرة مش كل تشغيلات الدواء، ومتستناش شكاوى المرضى.",
       "source": "Health Canada recall policy · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Particulate matter inside an injectable lot is a serious quality defect risking vascular embolization. (2) First action: immediately quarantine and remove ONLY the affected lot from stock, then follow the official recall depth instructions (contacting patients/units if patient-level).",
+      "rule_en": "Injectable particulate recall: quarantine ONLY the affected lot immediately and follow Health Canada recall instructions.",
+      "rule_ar": "سحب حقن بسبب شوائب صلبة: اعزل الـ lot المتأثرة فوراً واتبع تعليمات السحب.",
+      "trap_en": "Do not destroy unaffected lots of the same drug or wait for patient complaints.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-173",
@@ -25592,17 +25627,22 @@
         "E": "MedEffect Canada"
       },
       "ans": "A",
-      "why_ar": "CADTH (Canada's Drug Agency من 2024) للتقييم الاقتصادي/HTA مش ADR reporting.",
+      "why_ar": "(1) ده سؤال EXCEPT: التفاعلات الجانبية بتتبلّغ لـ Canada Vigilance (عبر MedEffect) أو للشركة المصنعة (والشركة ملزمة تبلّغ Health Canada)، وأخطاء الأدوية لـ CMIRPS. (2) أما CDA-AMC (CADTH سابقاً) فمختصة بالتقييم الاقتصادي وتوصيات التغطية، ومش جهة استقبال بلاغات ADR.",
       "wrong": {
-        "B": "ده المكان الأساسي.",
-        "C": "لـ medication incidents.",
-        "D": "المصنع بيبلغ Health Canada.",
-        "E": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء)."
+        "B": "Canada Vigilance Program IS the official federal ADR reporting program.\nده مش المطلوب لأنه المكان الأساسي فعلاً.",
+        "C": "CMIRPS receives medication-incident safety reports (still a safety reporting network).\nبيستقبل تقارير أخطاء دوائية، فالاستثناء الواضح هو CADTH.",
+        "D": "Manufacturers receive ADR reports and must forward serious cases to Health Canada.\nالمصنّع بيستقبل وبيبلّغ Health Canada.",
+        "E": "MedEffect Canada IS the online portal for Canada Vigilance ADR reporting.\nMedEffect هو البوابة الرسمية للبلاغات."
       },
-      "trap_ar": "CMIRPS — بيستقبل أخطاء دوائية.",
+      "trap_ar": "متتخدعش وتختار CMIRPS؛ CDA-AMC (CADTH) بعيدة تماماً عن استقبال أي بلاغات أمان.",
       "source": "Health Canada · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this is an EXCEPT question: suspected ADRs in Canada can be reported to the Canada Vigilance Program (via MedEffect Canada) or to the manufacturer (who must forward to Health Canada), and medication incidents go to CMIRPS. (2) CDA-AMC (formerly CADTH) performs health technology assessment and reimbursement reviews—it does NOT receive ADR reports.",
+      "rule_en": "ADR reporting goes to Canada Vigilance/MedEffect or manufacturer—NOT CDA-AMC (CADTH).",
+      "rule_ar": "بلاغات ADR بتروح لـ Canada Vigilance/MedEffect أو الشركة — مش CADTH/CDA-AMC.",
+      "trap_en": "Do not pick CMIRPS here just because it tracks errors rather than ADRs—CADTH/CDA-AMC is the completely unrelated HTA agency.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-181",
@@ -25616,17 +25656,22 @@
         "E": "Prescription receipts only"
       },
       "ans": "A",
-      "why_ar": "BPMH من مصدرين على الأقل (مقابلة المريض مع مصدر تاني) = أساس الـ med rec.",
+      "why_ar": "(1) تسوية الأدوية (med rec) مبنية على التاريخ الدوائي الأدق (BPMH)، واللي لازم يتجمع من مصدرين على الأقل: مقابلة المريض أو عيلته زائد مصدر موثوق تاني (زي سجل الصيدلية أو الشبكة الإقليمية أو علب الأدوية). (2) مقارنة الـ BPMH مع الأوامر الجديدة بتكشف أي خطأ أو حذف.",
       "wrong": {
-        "B": "معلومات منتجات.",
-        "C": "تقييم تقنيات.",
-        "D": "للآثار الجانبية.",
-        "E": "مصدر واحد مش كفاية؛ BPMH من مصادر متعددة."
+        "B": "DPD lists marketed drugs in Canada, not an individual patient history.\nDPD قاعدة بيانات منتجات مش تاريخ دوائي لمريض.",
+        "C": "CDA-AMC reviews assess reimbursement, not personal med rec.\nمراجعات CADTH للتغطية التأمينية.",
+        "D": "MedEffect tracks suspected ADRs rather than patient medication lists.\nMedEffect للآثار الجانبية.",
+        "E": "Receipts alone provide only one incomplete source without verifying adherence or OTCs.\nمصدر واحد مش كفاية؛ لازم BPMH من مصدرين على الأقل."
       },
-      "trap_ar": "ISMP (عمل الأداة، بس الأساس BPMH).",
+      "trap_ar": "إيصالات الصيدلية لوحدها مصدر واحد ناقص (بتفوت الـ OTC والأعشاب وطريقة الاستخدام الفعلية)!",
       "source": "ISMP Canada · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Medication reconciliation (med rec) is built on a Best Possible Medication History (BPMH)—created using a systematic patient/family interview PLUS at least ONE other reliable source (such as provincial drug network, pharmacy records, or pill bottles). (2) Comparing the BPMH with current orders uncovers discrepancies accurately.",
+      "rule_en": "Medication reconciliation requires a BPMH built from at least 2 sources (patient interview PLUS 1+ objective source).",
+      "rule_ar": "تسوية الأدوية مبنية على BPMH متجمع من مصدرين على الأقل (مقابلة المريض زائد مصدر موضوعي تاني).",
+      "trap_en": "Prescription receipts alone are only ONE incomplete source (missing OTCs, NHPs, and adherence!).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-190",
@@ -25694,17 +25739,22 @@
         "E": "The provincial college"
       },
       "ans": "B",
-      "why_ar": "الـ ADR (عرض جانبي مش خطأ) بيتبلّغ لـ Canada Vigilance (MedEffect). ISMP Canada للأخطاء الدوائية (medication incidents). ونكلم الطبيب يغيّر لو لازم.",
+      "why_ar": "(1) التهاب الفم (stomatitis) بعد أسبوع من بدء nitrofurantoin ده عرض جانبي محتمل (ADR) مش خطأ صرف! (2) عشان كده يتبلّغ لبرنامج Canada Vigilance (MedEffect) التابع لـ Health Canada، مع إبلاغ الطبيب لو لازم يغيّر الدواء.",
       "wrong": {
-        "A": "غلط: الشركة ممكن تتبلّغ بس قسم التسويق مش المكان؛ القناة الرسمية Canada Vigilance.",
-        "C": "غلط: ISMP Canada للأخطاء الدوائية، مش الأعراض الجانبية.",
-        "D": "غلط: الأعراض الجديدة غير المتوقعة لازم تتبلّغ.",
-        "E": "غلط: الكلية بتنظم المهنة ومش بتستقبل تقارير ADR."
+        "A": "Marketing departments are not the official reporting channel; use Canada Vigilance.\nقسم التسويق مش القناة الرسمية.",
+        "C": "ISMP Canada handles medication errors/incidents, not ADRs.\nISMP للأخطاء مش الأعراض الجانبية.",
+        "D": "Unexpected new adverse reactions merit reporting to strengthen drug safety surveillance.\nالأعراض الجديدة تستحق التبليغ.",
+        "E": "Provincial pharmacy colleges regulate licensees, not national ADR reports.\nالكلية الإقليمية مش جهة استقبال ADR."
       },
-      "trap_ar": "الخلط بين ISMP (خطأ) وMedEffect (ADR).",
+      "trap_ar": "أشهر فخ: ISMP للأخطاء الدوائية مش الأعراض الجانبية!",
       "source": "Health Canada MedEffect · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Stomatitis starting one week after initiating nitrofurantoin is a suspected ADVERSE DRUG REACTION (ADR)—not a dispensing error. (2) Report suspected ADRs to Health Canada Canada Vigilance Program via MedEffect Canada (and contact the prescriber to evaluate therapy).",
+      "rule_en": "Unexpected/suspected ADR goes to Canada Vigilance (MedEffect); dispensing error goes to ISMP Canada.",
+      "rule_ar": "عرض جانبي مشتبه (ADR) يروح Canada Vigilance (MedEffect)؛ خطأ صرف يروح ISMP Canada.",
+      "trap_en": "Classic Canadian exam swap: ISMP Canada is for medication ERRORS, NOT adverse drug reactions!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-215",
@@ -25718,17 +25768,22 @@
         "E": "Health Canada Drug Product Database (DPD) (and NOC database)"
       },
       "ans": "E",
-      "why_ar": "DPD فيه كل المنتجات المرخصة (DIN، الحالة، الشركة). NOC database للموافقات. MedEffect للأعراض الجانبية والتحذيرات.",
+      "why_ar": "(1) قاعدة بيانات Health Canada للمنتجات الدوائية (DPD) هي المصدر الرسمي للتحقق من أي دواء مرخص أو مسوق أو متوقف في كندا (مع الـ DIN والحالة والمكونات)، وبجانبها قاعدة بيانات NOC. (2) أما MedEffect فمخصصة للآثار الجانبية والتحذيرات مش حالة الترخيص.",
       "wrong": {
-        "A": "غلط: PDR مرجع أمريكي ومش بيغطي الأدوية الدولية كويس.",
-        "B": "غلط: PubMed مقالات علمية مش حالة التسجيل.",
-        "C": "غلط: Martindale مرجع دولي مش قاعدة بيانات الترخيص الكندي.",
-        "D": "غلط: MedEffect للتبليغ عن الأعراض والتحذيرات."
+        "A": "PDR covers US-marketed drugs, not Canadian regulatory status.\nPDR مرجع أمريكي.",
+        "B": "PubMed indexes research articles, not Canadian drug DIN approvals.\nPubMed للأبحاث العلمية.",
+        "C": "Martindale is an international drug encyclopedia, not Canada official marketing registry.\nمرجع دولي مش سجل الترخيص الكندي.",
+        "D": "MedEffect handles ADR reporting and safety alerts, not marketing status.\nMedEffect للتبليغ عن الأعراض والتحذيرات."
       },
-      "trap_ar": "اختيار MedEffect لأنه من Health Canada.",
+      "trap_ar": "متختارش MedEffect لمجرد إنها تبع Health Canada؛ حالة التسويق مكانها DPD!",
       "source": "Health Canada DPD · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Health Canada Drug Product Database (DPD) lists every approved, marketed, dormant, or discontinued drug in Canada (DIN, status, ingredients, company), complemented by the Notice of Compliance (NOC) database. (2) MedEffect Canada tracks safety advisories and ADRs—not marketing authorization status.",
+      "rule_en": "Canadian database match: marketed drugs/DIN = DPD; approvals = NOC database; ADRs/alerts = MedEffect/Canada Vigilance.",
+      "rule_ar": "قواعد البيانات الكندية: تسويق وDIN = DPD؛ الموافقات = NOC؛ الآثار الجانبية والتحذيرات = MedEffect.",
+      "trap_en": "Do not pick MedEffect just because it is run by Health Canada—use DPD for marketed status!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-216",
@@ -25742,17 +25797,22 @@
         "E": "ISMP Canada newsletter only"
       },
       "ans": "A",
-      "why_ar": "CARN كانت بتصدر من Health Canada عن طريق MedEffect، ومن 2015 اتدمجت في Health Product InfoWatch. والإبلاغ عن الآثار الجانبية بيكون لـ MedEffect.",
+      "why_ar": "(1) بتنشر Health Canada التحديثات الشهرية لأمان الأدوية والأعراض الجانبية عبر نشرة Health Product InfoWatch (المرتبطة بمنصة MedEffect Canada). (2) ملحوظة مهمة: النشرة دي حلت محل النشرة القديمة CARN بداية من يناير 2015.",
       "wrong": {
-        "B": "غلط: PubMed قاعدة بيانات مقالات علمية، مش نشرة حكومية للأمان.",
-        "C": "غلط: الشركة مش هي اللي بتصدر النشرة الحكومية.",
-        "D": "غلط: CPhA بتنشر CPS، مش نشرة Health Canada.",
-        "E": "غلط: ISMP Canada بتنشر عن أخطاء الأدوية، مش النشرة الرسمية للآثار الجانبية."
+        "B": "PubMed indexes journal articles rather than Health Canada official ADR newsletter.\nPubMed فهرس مقالات علمية.",
+        "C": "Manufacturer websites do not publish Health Canada independent safety newsletter.\nموقع الشركة مش النشرة الحكومية.",
+        "D": "CPhA publishes CPS monographs, not Health Canada safety bulletin.\nCPhA بتصدر CPS مش نشرة الأمان الحكومية.",
+        "E": "ISMP Canada publishes medication-error bulletins rather than Canada official ADR newsletter.\nISMP بتصدر نشرات أخطاء الأدوية."
       },
-      "trap_ar": "اختيار ISMP لأنها مشهورة بالسلامة.",
+      "trap_ar": "متخلطش بين Health Product InfoWatch (للـ ADRs) وبين نشرات ISMP (لأخطاء الأدوية).",
       "source": "Health Canada Health Product InfoWatch · recall Nov 2014",
       "flag2026": false,
-      "auditNote": "Health Canada confirmed: Health Product InfoWatch (monthly) replaced the quarterly Canadian Adverse Reaction Newsletter (CARN) in January 2015; MedEffect e-Notice provides automatic email alerts."
+      "auditNote": "Health Canada confirmed: Health Product InfoWatch (monthly) replaced the quarterly Canadian Adverse Reaction Newsletter (CARN) in January 2015; MedEffect e-Notice provides automatic email alerts.",
+      "why_en": "(1) Health Canada publishes monthly adverse-reaction safety updates for clinicians inside Health Product InfoWatch (accessed via MedEffect Canada). (2) Note the key historical update: Health Product InfoWatch replaced the old quarterly Canadian Adverse Reaction Newsletter (CARN) in January 2015.",
+      "rule_en": "Health Product InfoWatch (monthly, via MedEffect Canada) replaced CARN in 2015 as Canada official ADR safety publication.",
+      "rule_ar": "نشرة Health Product InfoWatch الشهرية (عبر MedEffect) هي اللي حلت محل CARN منذ 2015.",
+      "trap_en": "Do not confuse Health Product InfoWatch (Health Canada ADR newsletter) with ISMP Canada Safety Bulletins (medication error bulletins).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-239",
@@ -25766,17 +25826,22 @@
         "E": "Newly approved drugs"
       },
       "ans": "D",
-      "why_ar": "Canada Vigilance = قاعدة بيانات Health Canada للأعراض الجانبية المشتبه فيها (بلاغات من المهنيين والمرضى والشركات). البلاغ عن طريق MedEffect Canada.",
+      "why_ar": "(1) قاعدة بيانات Canada Vigilance بتضم بلاغات التفاعلات والأعراض الجانبية المشتبه فيها للمنتجات الصحية المسوقة في كندا (من المهنيين والمرضى والشركات). (2) أما الأدوية الجديدة المعتمدة فمكانها NOC database، والأسعار اختصاص PMPRB.",
       "wrong": {
-        "A": "غلط: بيانات المستشفيات والعيادات مش محتواه.",
-        "B": "غلط: قواعد الإعلان عن الأدوية مش في Canada Vigilance.",
-        "C": "غلط: الأسعار مش من مهام Canada Vigilance (PMPRB للأسعار).",
-        "E": "غلط: الأدوية الجديدة في Notice of Compliance (NOC) database."
+        "A": "Hospital clinic utilization data is not stored in Canada Vigilance.\nملوش علاقة ببيانات العيادات.",
+        "B": "Advertising rules are enforced separately (PAAB / Health Canada).\nقواعد الإعلان مش في Canada Vigilance.",
+        "C": "Patented medicine price monitoring belongs to PMPRB.\nالأسعار اختصاص PMPRB.",
+        "E": "Newly approved drug decisions live in the NOC database, not Canada Vigilance.\nالأدوية الجديدة في قاعدة بيانات NOC."
       },
-      "trap_ar": "الخلط بين NOC database وCanada Vigilance.",
+      "trap_ar": "متخلطش بين NOC (أدوية جديدة معتمدة) وCanada Vigilance (أعراض جانبية بعد التسويق).",
       "source": "Health Canada Canada Vigilance Program · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The Canada Vigilance online database stores reports of suspected adverse reactions to marketed health products submitted by clinicians, consumers, and manufacturers. (2) Drug approvals live in the NOC database, and patented drug prices are overseen by PMPRB.",
+      "rule_en": "Canada Vigilance database equals suspected adverse reactions (submitted via MedEffect Canada).",
+      "rule_ar": "قاعدة بيانات Canada Vigilance = التفاعلات والأعراض الجانبية المشتبه فيها.",
+      "trap_en": "Do not confuse newly approved drugs (NOC database) with post-marketing ADR surveillance (Canada Vigilance).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-273",
@@ -25790,17 +25855,22 @@
         "E": "Running poison control centres"
       },
       "ans": "E",
-      "why_ar": "مراكز السموم (poison control centres) بتتدار على مستوى المقاطعات، مش Health Canada. Health Canada بتدي الـ NOC وتراجع الـ labels وتجمع تقارير الأعراض الجانبية (Canada Vigilance) وتعمل recalls.",
+      "why_ar": "(1) ده سؤال EXCEPT: مهام Health Canada الفيدرالية بتشمل منح NOC، مراجعة الملصقات، جمع تقارير ADR (Canada Vigilance)، وسحب الأدوية غير الآمنة. (2) أما مراكز السموم (poison control centres) فبتدار على مستوى المقاطعات، مش Health Canada.",
       "wrong": {
-        "A": "مش ده: Health Canada بتصدر وتتابع سحب الأدوية غير الآمنة.",
-        "B": "مش ده: مراجعة الـ labeling جزء من مراجعة Health Canada للأدوية.",
-        "C": "مش ده: Canada Vigilance برنامج Health Canada لتقارير الأعراض الجانبية.",
-        "D": "مش ده: الـ NOC هو موافقة Health Canada على تسويق الدوا."
+        "A": "Issuing and overseeing drug recalls IS a Health Canada responsibility.\nمش المطلوب لأن السحب فعلاً مسؤولية Health Canada.",
+        "B": "Reviewing prescription drug labelling IS a Health Canada function.\nمش المطلوب لأن مراجعة الـ labeling من مهام Health Canada.",
+        "C": "Running Canada Vigilance ADR surveillance IS a Health Canada mandate.\nمش المطلوب لأن Canada Vigilance برنامج فيدرالي.",
+        "D": "Issuing NOC approvals IS a core Health Canada duty.\nمش المطلوب لأن الـ NOC بيصدر من Health Canada."
       },
-      "trap_ar": "EXCEPT؛ اللي إقليمي = poison centres.",
+      "trap_ar": "الخدمة الإقليمية الوحيدة هنا هي مراكز السموم (poison control centres).",
       "source": "Health Canada roles · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this is an EXCEPT question: Health Canada (federal) issues NOC approvals, reviews drug labelling, runs Canada Vigilance ADR surveillance, and manages recalls. (2) Poison control centres are operated and funded at the PROVINCIAL/TERRITORIAL level—not federally by Health Canada.",
+      "rule_en": "Federal (Health Canada): NOC, labelling, recalls, Canada Vigilance. Provincial/territorial: poison control centres.",
+      "rule_ar": "فيدرالي (Health Canada): NOC والملصقات والسحب وCanada Vigilance. إقليمي: مراكز السموم.",
+      "trap_en": "Spot the regional healthcare delivery item (poison centres) hidden among federal regulatory mandates.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-290",
@@ -25841,17 +25911,22 @@
         "E": "By importing it personally from an overseas website"
       },
       "ans": "D",
-      "why_ar": "SAP بيسمح للممارس يطلب دواء غير مسوق في كندا لمرض خطير/مهدد للحياة لما البدائل المسوقة تفشل أو مش مناسبة.",
+      "why_ar": "(1) برنامج الوصول الخاص (Special Access Program - SAP) في Health Canada بيسمح للطبيب يطلب دواء أو مشتق دم غير مسوّق في كندا لحالة خطيرة أو مهددة للحياة لما البدائل المتاحة تفشل أو متناسبش المريض. (2) مش بيستخدم لأدوية مسوّقة أصلاً ولا كحل لتكلفة التأمين.",
       "wrong": {
-        "A": "الـ DPD قاعدة بيانات للأدوية المسوقة، مش طريقة للحصول.",
-        "B": "Canada Vigilance لبلاغات الأعراض الجانبية.",
-        "C": "لجنة الـ formulary بتختار من الأدوية المتاحة، مش بتسمح بغير المسوق.",
-        "E": "الاستيراد الشخصي من النت غير قانوني ومش آمن."
+        "A": "DPD lists already marketed Canadian products, not access to unmarketed drugs.\nالـ DPD للأدوية المسوقة بالفعل.",
+        "B": "Canada Vigilance collects ADR reports, not drug access requests.\nCanada Vigilance للبلاغات الجانبية.",
+        "C": "Hospital P&T committees choose among marketed products and cannot bypass federal drug approval.\nلجنة المستشفى متقدرش تتيح دواء غير مسوّق.",
+        "E": "Personal online importation is unsafe and illegal.\nالاستيراد الشخصي من النت غير قانوني ومش آمن."
       },
-      "trap_ar": "الخلط بين SAP والـ clinical trial.",
+      "trap_ar": "الاستيراد الشخصي من الإنترنت غير قانوني وخطير؛ والـ SAP مخصص للحالات الطارئة الفردية.",
       "source": "Health Canada SAP · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Health Canada Special Access Program (SAP) gives practitioners emergency/compassionate access to drugs and blood products NOT marketed in Canada for serious or life-threatening conditions when marketed alternatives have failed or are unsuitable. (2) It is NOT used for off-label access to marketed drugs or insurance-cost problems.",
+      "rule_en": "Unmarketed drug needed for serious/emergency care in Canada: request via Health Canada Special Access Program (SAP).",
+      "rule_ar": "دواء غير مسوّق في كندا لحالة خطيرة أو طارئة: يُطلب عبر برنامج Health Canada SAP.",
+      "trap_en": "Personal overseas online importation is unsafe and illegal; clinical trials are for research protocols, not single emergency access.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-303",
@@ -25865,17 +25940,22 @@
         "E": "Canadian Institute for Health Information (CIHI)"
       },
       "ans": "C",
-      "why_ar": "PHAC مسؤولة عن الأوبئة والـ outbreaks والمراقبة (زي FluWatch). Health Canada للأدوية والمنتجات (recalls/advisories).",
+      "why_ar": "(1) وكالة الصحة العامة الكندية (PHAC) هي المسؤولة عن رصد الأوبئة والتنبيه عن تفشي الأمراض (outbreaks) والمراقبة (زي FluWatch) وسياسات التطعيم (NACI). (2) فرّقها عن Health Canada المختصة بترخيص وسحب الأدوية وCanada Vigilance.",
       "wrong": {
-        "A": "PMPRB بتراقب أسعار الأدوية المسجلة ببراءة اختراع.",
-        "B": "Canada Vigilance بتجمع بلاغات الأعراض الجانبية للأدوية.",
-        "D": "NAPRA بتعمل model standards للصيادلة مش تحذيرات وبائية.",
-        "E": "CIHI بتجمع بيانات النظام الصحي والإحصاءات."
+        "A": "PMPRB monitors patented drug prices.\nPMPRB للأسعار فقط.",
+        "B": "Canada Vigilance tracks adverse drug reactions.\nCanada Vigilance للأعراض الجانبية.",
+        "D": "NAPRA drafts model pharmacy practice standards.\nNAPRA لمعايير الصيدلة.",
+        "E": "CIHI collects national health-system analytics and NSIR hospital incident stats.\nCIHI لبيانات وإحصاءات النظام الصحي."
       },
-      "trap_ar": "اختيار Health Canada لكل حاجة.",
+      "trap_ar": "متنسبش كل حاجة لـ Health Canada؛ الأوبئة وتفشي الأمراض اختصاص PHAC!",
       "source": "PHAC mandate · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The Public Health Agency of Canada (PHAC) leads national infectious-disease surveillance, outbreak alerts (for example, FluWatch), immunization policy (NACI), and public-health risk notices. (2) Distinguish from Health Canada (drug approvals, recalls, Canada Vigilance).",
+      "rule_en": "Disease outbreaks and public-health alerts = PHAC; drug approvals/recalls/ADRs = Health Canada; pricing = PMPRB.",
+      "rule_ar": "الأوبئة وتنبيهات الصحة العامة = PHAC؛ ترخيص وسحب الأدوية = Health Canada؛ الأسعار = PMPRB.",
+      "trap_en": "Do not assign everything federal to Health Canada—outbreaks and epidemics belong to PHAC!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-319",
@@ -25889,17 +25969,22 @@
         "E": "MedEffect recall list only"
       },
       "ans": "C",
-      "why_ar": "الأجهزة الطبية من class II–IV بيبقى ليها medical device licence، ونتأكد منها في MDALL بتاع Health Canada. الـ DPD للأدوية اللي ليها DIN.",
+      "why_ar": "(1) الأجهزة الطبية من الفئة التانية إلى الرابعة (زي جهاز قياس السكر) لازم يكون لها ترخيص جهاز طبي، وبنتأكد منها في قاعدة MDALL التابعة لـ Health Canada. (2) احفظ الثلاثي الذهبي: DPD للأدوية (DIN)؛ LNHPD للمنتجات الطبيعية (NPN)؛ MDALL للأجهزة الطبية.",
       "wrong": {
-        "A": "LNHPD للمنتجات الطبيعية (NPN)، مش الأجهزة.",
-        "B": "CPS مرجع أدوية، مش قائمة تراخيص أجهزة.",
-        "D": "DPD للأدوية (DIN)، والأجهزة مش فيها عادةً.",
-        "E": "MedEffect بيوضح التحذيرات والـ recalls، مش الترخيص نفسه."
+        "A": "LNHPD lists Natural Health Products (NPN), not medical devices.\nLNHPD للمنتجات الطبيعية فقط.",
+        "B": "CPS covers prescription drugs rather than medical device licences.\nCPS مرجع أدوية مش تراخيص أجهزة.",
+        "D": "DPD lists drugs assigned a DIN, not licensed medical devices.\nDPD للأدوية مش الأجهزة الطبية.",
+        "E": "MedEffect lists recalls/alerts, not active device licence registries.\nMedEffect للتحذيرات مش سجل التراخيص."
       },
-      "trap_ar": "DPD vs LNHPD vs MDALL: دواء / منتج طبيعي / جهاز.",
+      "trap_ar": "الفخ إنك تختار DPD لجهاز السكر؛ DPD للأدوية اللي ليها DIN بس، والأجهزة مكانها MDALL!",
       "source": "Health Canada MDALL · MG Tips (PharmacyPrep, paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Class II to IV medical devices sold in Canada (such as blood glucose meters, infusion pumps, and contact lenses) require a medical device licence, verifiable in Health Canada Medical Devices Active Licence Listing (MDALL). (2) Match the three core Health Canada registries: DPD (drugs/DIN), LNHPD (natural health products/NPN), and MDALL (medical devices).",
+      "rule_en": "Health Canada registries: DPD = Drugs (DIN); LNHPD = Natural Health Products (NPN); MDALL = Medical Devices.",
+      "rule_ar": "قواعد Health Canada الثلاثية: DPD للأدوية (DIN)؛ LNHPD للمنتجات الطبيعية (NPN)؛ MDALL للأجهزة الطبية.",
+      "trap_en": "Many students pick DPD for a glucose meter—DPD holds drugs with DINs, NOT licensed medical devices!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-078",
@@ -25940,17 +26025,22 @@
         "E": "It collects and analyzes medication incident reports and publishes safety recommendations"
       },
       "ans": "E",
-      "why_ar": "ISMP Canada بيجمع ويحلل medication incidents (أخطاء) وينشر Safety Bulletins. Health Canada (MedEffect / Canada Vigilance) للـ ADRs. Health Canada بيوافق على الأدوية. الكليات بترخّص. PMPRB للأسعار.",
+      "why_ar": "(1) منظمة ISMP Canada هي هيئة وطنية مستقلة غير ربحية بتجمع وتحلل تقارير أخطاء الأدوية (medication incidents) وتنشر توصيات ونشرات سلامة. (2) هي مش بترخّص صيادلة (الهيئة الإقليمية)، ومش بترخّص أدوية (Health Canada)، ومش بتدير MedEffect للـ ADR، ومش بتراقب أسعار (PMPRB).",
       "wrong": {
-        "A": "الترخيص من الكلية الإقليمية، فده مش الاختيار الأفضل هنا.",
-        "B": "MedEffect تبع Health Canada، فده مش الاختيار الأفضل هنا.",
-        "C": "الموافقة على الأدوية من Health Canada.",
-        "D": "أسعار الأدوية الـ patented يراقبها PMPRB."
+        "A": "Pharmacist licensing belongs to provincial regulatory colleges.\nالترخيص اختصاص الهيئة الإقليمية.",
+        "B": "MedEffect/Canada Vigilance is operated by Health Canada, not ISMP.\nMedEffect تبع Health Canada.",
+        "C": "Health Canada approves new drugs for Canadian sale.\nالموافقة على الأدوية من Health Canada.",
+        "D": "PMPRB oversees excessive prices of patented drugs.\nمراقبة الأسعار اختصاص PMPRB."
       },
-      "trap_ar": "error → ISMP؛ ADR → Health Canada.",
+      "trap_ar": "فرّق دايماً بين ISMP (أخطاء الصرف) وMedEffect (آثار جانبية).",
       "source": "Medication safety organizations · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) ISMP Canada is an independent national not-for-profit organization that collects and analyzes medication incident reports (errors/near misses) and publishes actionable safety recommendations and Safety Bulletins. (2) It does NOT license pharmacists (provincial colleges), approve drugs (Health Canada), run MedEffect ADRs (Health Canada), or set prices (PMPRB).",
+      "rule_en": "ISMP Canada equals medication incident collection, analysis, and system-safety bulletins.",
+      "rule_ar": "ISMP Canada = جمع وتحليل أخطاء الأدوية ونشر توصيات السلامة.",
+      "trap_en": "Always keep ISMP Canada (medication errors) distinct from Health Canada MedEffect (ADRs).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-127",
@@ -25964,17 +26054,22 @@
         "E": "A new ADR in a recently marketed product"
       },
       "ans": "C",
-      "why_ar": "Canada Vigilance بتركز على: أي ADR خطير، أي ADR مش متوقع (مش في المونوجراف)، المنتجات الجديدة، والفئات الخاصة (حوامل، أطفال). العرض الخفيف المعروف أقل أهمية. من 2019 المستشفيات ملزمة تبلّغ عن الـ serious ADRs (Vanessa Law).",
+      "why_ar": "(1) في التبليغ التطوعي لـ Canada Vigilance، الأولوية القصوى بتكون لـ: أي ADR خطير، أي ADR غير متوقع (مش في المونوجراف)، أي عرض لدواء جديد، وأي عرض في فئات خاصة (حوامل وأطفال). (2) عشان كده أقل حاجة أهمية في التبليغ هي عرض خفيف ومعروف ومذكور أصلاً في المونوجراف.",
       "wrong": {
-        "A": "التفاعلات النادرة الخطيرة زي SJS أولوية في التبليغ.",
-        "B": "الحمل من الفئات الخاصة والتبليغ فيها مهم جداً.",
-        "D": "الـ ADR الخطير وغير المتوقع أهم حاجة لازم تتبلّغ.",
-        "E": "المنتجات الجديدة بتحتاج تبليغ لأن بيانات الأمان لسه محدودة."
+        "A": "Rare serious reactions like SJS are top reporting priorities.\nالتفاعلات النادرة الخطيرة زي SJS أولوية قصوى.",
+        "B": "Pregnancy ADRs are high priority because pregnant patients are excluded from most trials.\nتفاعلات الحمل أولوية مهمة.",
+        "D": "Serious unexpected ADRs represent the highest post-marketing priority.\nالخطير وغير المتوقع أهم بلاغ على الإطلاق.",
+        "E": "New reactions in recently marketed drugs are vital early safety signals.\nالمنتجات الجديدة أولوية قصوى."
       },
-      "trap_ar": "كل الإجابات بتتبلّغ؛ الأقل = خفيف ومعروف.",
+      "trap_ar": "كون المريض كبير سن لوحده مش بيحوّل عرض خفيف ومعروف لأولوية إبلاغ!",
       "source": "Canada Vigilance · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under voluntary Canada Vigilance reporting, Health Canada prioritizes: serious ADRs (even if known), unexpected ADRs (unlisted in monograph), ANY ADR to newly marketed drugs, and ADRs in special populations (pregnant/pediatric). (2) A well-known, mild, expected side effect already documented in the monograph is the LEAST important to report.",
+      "rule_en": "Canada Vigilance priority: serious, unexpected, newly marketed drugs, and special populations (pregnancy/peds)—mild known effects are lowest priority.",
+      "rule_ar": "أولوية Canada Vigilance: الخطير، غير المتوقع، الدواء الجديد، والحوامل والأطفال؛ العرض الخفيف المعروف هو الأقل أولوية.",
+      "trap_en": "Being a \"senior\" alone does not turn a well-known mild side effect into a high-priority ADR report.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-133",
@@ -25988,17 +26083,22 @@
         "E": "ISMP Canada"
       },
       "ans": "E",
-      "why_ar": "الـ CPhIR برنامج ISMP Canada لتبليغ أخطاء الصيدليات المجتمعية مجهول الهوية، وجزء من CMIRPS. الـ CIHI بيدير NSIR للمستشفيات، وCanada Vigilance للأعراض الجانبية.",
+      "why_ar": "(1) برنامج CPhIR للإبلاغ المجهول عن أخطاء الصيدليات المجتمعية وnear misses بتديره منظمة ISMP Canada (ضمن مظلة CMIRPS). (2) أما CIHI فبيدير نظام NSIR للمستشفيات، وHealth Canada بتدير Canada Vigilance للأعراض الجانبية.",
       "wrong": {
-        "A": "PEBC للامتحانات والمؤهلات، مالهاش علاقة بالتبليغ.",
-        "B": "الـ CIHI مسؤول عن NSIR للمستشفيات، مش CPhIR.",
-        "C": "NAPRA بتحط المعايير، مش برنامج تبليغ أخطاء.",
-        "D": "Canada Vigilance للأعراض الجانبية، مش أخطاء الصرف."
+        "A": "PEBC administers pharmacy qualifying exams and certifications.\nPEBC للامتحانات فقط.",
+        "B": "CIHI operates NSIR for hospitals, not CPhIR for community pharmacies.\nCIHI لنظام NSIR بالمستشفيات.",
+        "C": "NAPRA coordinates regulatory standards, not incident reporting portals.\nNAPRA للمعايير مش بوابة البلاغات.",
+        "D": "Canada Vigilance collects ADRs, not dispensing errors.\nCanada Vigilance للأعراض الجانبية."
       },
-      "trap_ar": "ADR = Canada Vigilance؛ medication incident = ISMP.",
+      "trap_ar": "احفظ الفرق: CPhIR للصيدليات (ISMP)، وNSIR للمستشفيات (CIHI)، وCanada Vigilance للأعراض الجانبية!",
       "source": "ISMP Canada CPhIR · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) ISMP Canada operates the Community Pharmacy Incident Reporting (CPhIR) program for anonymous submission of community medication errors and near misses (under CMIRPS). (2) By contrast, CIHI runs NSIR for hospital incidents, and Health Canada operates Canada Vigilance for ADRs.",
+      "rule_en": "Program owners: CPhIR (community errors) = ISMP Canada; NSIR (hospital errors) = CIHI; Canada Vigilance (ADRs) = Health Canada.",
+      "rule_ar": "ملكية البرامج: CPhIR (أخطاء صيدلية المجتمع) = ISMP Canada؛ NSIR (أخطاء المستشفى) = CIHI؛ Canada Vigilance (ADR) = Health Canada.",
+      "trap_en": "Keep CPhIR (ISMP) and NSIR (CIHI) straight—both collect errors under CMIRPS, while ADRs go to Canada Vigilance.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-156",
@@ -26012,17 +26112,22 @@
         "E": "NAPRA"
       },
       "ans": "C",
-      "why_ar": "الـ ISMP Canada هي المرجع لقوائم الـ Tall Man lettering، الاختصارات الخطرة (Do Not Use)، والأدوية عالية الخطورة.",
+      "why_ar": "(1) منظمة ISMP Canada هي المرجع الرسمي في كندا لقوائم Tall Man lettering، وقائمة الاختصارات الممنوعة (Do Not Use)، وقائمة الأدوية عالية الخطورة (high-alert). (2) دي الأدوات الأساسية لمنع أخطاء الكتابة وتشابه الأسماء.",
       "wrong": {
-        "A": "الـ DPD قاعدة بيانات للمنتجات المرخصة، ومفيهاش قوائم Tall Man.",
-        "B": "المؤسسة دي (اندمجت في Healthcare Excellence Canada) بتهتم بسلامة المرضى عمومًا، والقائمة نفسها عند ISMP Canada.",
-        "D": "Canada Vigilance بيجمع تقارير الآثار الجانبية للأدوية، مش قوائم الكتابة.",
-        "E": "NAPRA بتعمل المعايير المهنية النموذجية، مش قوائم Tall Man."
+        "A": "DPD lists marketed drugs/DINs, not Tall Man rules.\nDPD للمنتجات المسوقة فقط.",
+        "B": "Healthcare Excellence Canada focuses on broader quality initiatives rather than Tall Man lists.\nتركز على الجودة العامة مش قوائم Tall Man.",
+        "D": "Canada Vigilance tracks ADRs, not abbreviation lists.\nCanada Vigilance للأعراض الجانبية.",
+        "E": "NAPRA sets model practice standards rather than Tall Man lists.\nNAPRA لمعايير الممارسة."
       },
-      "trap_ar": "اختيار أي جهة سلامة عامة بدل ISMP Canada المتخصصة.",
+      "trap_ar": "متختارش جهة سلامة عامة؛ القائمة المتخصصة دي مكانها ISMP Canada!",
       "source": "ISMP Canada · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) ISMP Canada maintains the Canadian recommended Tall Man lettering list, the Do-Not-Use error-prone abbreviation list, and Canadian high-alert medication lists. (2) Bookmarking ISMP Canada tools helps pharmacies prevent look-alike/sound-alike and transcription errors.",
+      "rule_en": "Find Tall Man lettering, Do-Not-Use abbreviations, and high-alert lists at ISMP Canada.",
+      "rule_ar": "قوائم Tall Man والاختصارات الممنوعة والأدوية عالية الخطورة مصدرها ISMP Canada.",
+      "trap_en": "Healthcare Excellence Canada (formerly CPSI) promotes broad patient safety, whereas ISMP Canada owns Tall Man and Do-Not-Use lists.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-157",
@@ -26036,17 +26141,22 @@
         "E": "The provincial formulary"
       },
       "ans": "A",
-      "why_ar": "التحذيرات الجديدة بتطلع من Health Canada (Recalls and Safety Alerts / MedEffect) ونشرة Health Product InfoWatch، اللي حلت محل Canadian Adverse Reaction Newsletter (CARN) من 2015. الإجابة القديمة في الكتاب \"CARN\" مبقتش موجودة.",
+      "why_ar": "(1) أحدث التحذيرات عن أعراض جانبية جديدة غير موجودة بالمونوجراف بتتنشر في تحذيرات Health Canada (Recalls and Safety Alerts / MedEffect) ونشرة Health Product InfoWatch الشهرية. (2) تذكر إن النشرة دي حلت محل نشرة CARN القديمة اللي اتوقفت في 2015.",
       "wrong": {
-        "B": "الـ DPD بيعرض ترخيص المنتج وبياناته، مش تحذيرات الأمان الحديثة.",
-        "C": "النسخة المطبوعة القديمة مش هتغطي أثر جانبي اتبلّغ عنه حديثًا.",
-        "D": "الكتب المرجعية متأخرة سنين عن التحذيرات الجديدة، فمش أحسن مصدر.",
-        "E": "الـ formulary بيقول إيه المغطى تأمينيًا، مش الآثار الجانبية الجديدة."
+        "B": "DPD shows marketing authorization status, not emerging safety advisories.\nDPD لحالة التسويق مش التحذيرات الجديدة.",
+        "C": "A 2-year-old print CPS cannot contain newly reported adverse reactions.\nالنسخة القديمة مش بتغطي التحذيرات الحديثة.",
+        "D": "Pharmacology textbooks lag years behind current safety signals.\nالكتب الدراسية متأخرة سنين.",
+        "E": "Provincial formularies list covered drugs, not safety alerts.\nالـ formulary للتغطية التأمينية فقط."
       },
-      "trap_ar": "اختيار CARN (اتوقفت) أو المرجع المطبوع.",
+      "trap_ar": "النسخ المطبوعة القديمة والكتب المرجعية متأخرة عن التحذيرات الجديدة!",
       "source": "Health Canada MedEffect · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": "Health Canada confirmed: Health Product InfoWatch (monthly) replaced the quarterly Canadian Adverse Reaction Newsletter (CARN) in January 2015; MedEffect e-Notice provides automatic email alerts."
+      "auditNote": "Health Canada confirmed: Health Product InfoWatch (monthly) replaced the quarterly Canadian Adverse Reaction Newsletter (CARN) in January 2015; MedEffect e-Notice provides automatic email alerts.",
+      "why_en": "(1) Newly emerging adverse effects of recently marketed drugs (not yet added to the monograph) appear first via Health Canada Recalls and Safety Alerts (MedEffect) and the monthly Health Product InfoWatch. (2) Remember Health Product InfoWatch replaced the former Canadian Adverse Reaction Newsletter (CARN) in 2015.",
+      "rule_en": "Current Canadian drug-safety alerts: Health Canada Recalls and Safety Alerts (MedEffect) and monthly Health Product InfoWatch (replaced CARN).",
+      "rule_ar": "أحدث تحذيرات الأمان الكندية: Recalls and Safety Alerts (MedEffect) ونشرة Health Product InfoWatch (بديلة CARN).",
+      "trap_en": "Do not rely on outdated 2-year-old print CPS books or textbooks for emerging post-marketing alerts.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-162",
@@ -26060,17 +26170,22 @@
         "E": "A reaction in a pregnant woman or a child"
       },
       "ans": "A",
-      "why_ar": "Health Canada بتطلب الإبلاغ عن: كل التفاعلات الخطيرة (حتى لو معروفة)، غير المتوقعة، اللي في منتجات جديدة، أو في فئات خاصة. التفاعل المعروف البسيط اللي في المونوجراف أقل أولوية.",
+      "why_ar": "(1) Canada Vigilance بتدي أولوية للإبلاغ عن: كل التفاعلات الخطيرة (حتى لو معروفة)، أي تفاعل لدواء جديد، التفاعلات غير المتوقعة، والتفاعلات في الحوامل والأطفال. (2) أما التفاعل البسيط والمعروف والمذكور بالفعل في المونوجراف فده أقل أولوية.",
       "wrong": {
-        "B": "التفاعلات الخطيرة لازم تتبلّغ حتى لو مذكورة في المونوجراف.",
-        "C": "المنتجات الجديدة معلوماتها محدودة، فأي تفاعل فيها مهم يتبلّغ.",
-        "D": "التفاعل غير المتوقع ده أهم نوع للـ post-marketing surveillance.",
-        "E": "الفئات الخاصة (حوامل، أطفال، كبار) مستبعدة غالبًا من التجارب، فتقاريرها مهمة."
+        "B": "Serious reactions must be reported even if already known.\nالتفاعلات الخطيرة لازم تتبلّغ حتى لو معروفة.",
+        "C": "New drugs have limited safety data, so any reaction is high priority.\nأي تفاعل لدواء جديد أولوية.",
+        "D": "Unexpected reactions are vital early warning signals.\nغير المتوقع أهم نوع للرصد.",
+        "E": "Pregnant women and children are often excluded from trials, elevating priority.\nالحوامل والأطفال فئات خاصة أولوية عالية."
       },
-      "trap_ar": "افتكار إن السن (أكبر من 65) لوحده يخلي التفاعل المعروف البسيط أولوية.",
+      "trap_ar": "حتى التفاعل المعروف يبقى أولوية قصوى لو كان خطيراً (serious)!",
       "source": "Health Canada – Canada Vigilance · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Health Canada Canada Vigilance emphasizes reporting: ALL serious reactions (even known), ANY reaction to a newly marketed product, unexpected reactions not in the monograph, and reactions in special populations (pregnancy, children). (2) A known, mild, non-serious reaction already described in the monograph holds the LOWEST voluntary reporting priority.",
+      "rule_en": "Lowest ADR reporting priority: known, mild, non-serious side effect already listed in the product monograph.",
+      "rule_ar": "أقل أولوية إبلاغ عن ADR: عرض بسيط ومعروف ومذكور بالفعل في المونوجراف.",
+      "trap_en": "Even a KNOWN reaction becomes HIGH priority if it is SERIOUS—read every adjective carefully!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-186",
@@ -26084,17 +26199,22 @@
         "E": "Cochrane Database of Systematic Reviews"
       },
       "ans": "E",
-      "why_ar": "Cochrane متخصص في الـ systematic reviews والـ meta-analyses عالية الجودة. MEDLINE قاعدة بيانات للبحث عن مقالات (primary وsecondary). CPS مرجع tertiary.",
+      "why_ar": "(1) قاعدة بيانات Cochrane Database of Systematic Reviews هي أشهر وأقوى مصدر للمراجعات المنهجية (systematic reviews) والتحليلات التلوية (meta-analyses) عالية الجودة. (2) أما MEDLINE فده فهرس بحث عن المقالات، وCPS مرجع ثانوي/ثالثي (tertiary) مش systematic reviews.",
       "wrong": {
-        "A": "الـ DPD فيه بيانات المنتجات المسوقة مش مراجعات أدلة.",
-        "B": "Canada Vigilance لبلاغات الأعراض الجانبية.",
-        "C": "CPS/RxTx مرجع tertiary مش systematic reviews.",
-        "D": "MEDLINE فهرس للبحث، مش مجموعة systematic reviews."
+        "A": "DPD lists marketed drugs in Canada rather than systematic reviews.\nDPD للمنتجات المسوقة فقط.",
+        "B": "Canada Vigilance compiles suspected ADR reports.\nCanada Vigilance لبلاغات ADR.",
+        "C": "CPS/RxTx provides tertiary drug monographs rather than Cochrane-style systematic reviews.\nCPS مرجع tertiary مش systematic reviews.",
+        "D": "MEDLINE is a bibliographic search index for primary/secondary literature.\nMEDLINE فهرس للبحث مش قاعدة مراجعات منهجية."
       },
-      "trap_ar": "الخلط بين MEDLINE (فهرس) وCochrane (مراجعات).",
+      "trap_ar": "متخلطش بين MEDLINE (فهرس للبحث عن مقالات) وCochrane (مراجعات منهجية جاهزة)!",
       "source": "Drug information resources · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The Cochrane Database of Systematic Reviews is the premier evidence-based resource dedicated to high-quality systematic reviews and meta-analyses. (2) By contrast, MEDLINE (PubMed) is a bibliographic indexing database, and CPS/RxTx monographs are tertiary summaries.",
+      "rule_en": "Match DI resources: Cochrane = systematic reviews; MEDLINE = bibliographic index; CPS = tertiary monographs; DPD = marketed DINs.",
+      "rule_ar": "طابق المراجع: Cochrane للمراجعات المنهجية؛ MEDLINE فهرس بحث؛ CPS مونوجراف (tertiary)؛ DPD للمنتجات المسوقة.",
+      "trap_en": "Do not confuse MEDLINE (where you search individual articles) with Cochrane (ready-made systematic reviews).",
+      "gold": true
     },
     {
       "id": "QB-NC-15-O01",
@@ -27227,5 +27347,5 @@
       "auditNote": ""
     }
   ],
-  "goldEnrichedCount": 799
+  "goldEnrichedCount": 823
 }
