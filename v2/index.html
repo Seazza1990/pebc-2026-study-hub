@@ -1727,7 +1727,7 @@
             ? `<div style="direction:ltr;text-align:left;font-size:12px;background:rgba(56,189,248,0.11);border:1px solid rgba(56,189,248,0.36);border-radius:8px;padding:7px 9px;margin-bottom:${(f.trap || f.canada) ? "6px" : "0"}">
                  <div><strong>🎯 How PEBC Asks It:</strong> ${esc(eqRaw.slice(0, eqIdx).trim())}</div>
                  <details style="margin-top:6px">
-                   <summary style="cursor:pointer;font-weight:700;color:var(--accent-strong);font-size:11.6px;user-select:none">👁️ Show Answer / إظهار الإجابة</summary>
+                   <summary style="cursor:pointer;font-weight:700;color:var(--accent-strong);font-size:11.6px;user-select:none">👁️ Show Answer — إظهار الإجابة</summary>
                    <div style="margin-top:5px;padding-top:5px;border-top:1px dashed rgba(56,189,248,0.32);font-weight:600;line-height:1.5">${esc(eqRaw.slice(eqIdx + 7).trim())}</div>
                  </details>
                </div>`
@@ -1838,7 +1838,7 @@
         <p>محدّثة طبقًا للبروتوكول الكندي 2025–2027 • تغطي كل مواضيع المراحل 0–12 (${famOnlyCount} عائلة دوائية • ${kitCount} حزمة مرضية • ${fams.length} سؤال تدريب تفاعلي «🎯 How PEBC Asks It»).</p>
       </div>
       <div style="position:relative;margin-bottom:8px">
-        <input class="search-input" id="famSearch" type="search" style="margin-bottom:0;padding-left:38px" placeholder="ابحث: pril, neffy, CSR 2026, zopiclone, NNT, SOR/2026-96..." value="${esc(famQuery)}">
+        <input class="search-input" id="famSearch" type="text" inputmode="search" style="margin-bottom:0;padding-left:38px" placeholder="ابحث: pril, neffy, CSR 2026, zopiclone, NNT, SOR/2026-96..." value="${esc(famQuery)}">
         <button id="famClear" type="button" aria-label="مسح البحث" style="position:absolute;left:8px;top:50%;transform:translateY(-50%);border:none;background:rgba(255,255,255,0.12);color:var(--text);border-radius:999px;width:24px;height:24px;font-size:13px;cursor:pointer;display:${famQuery ? "inline-flex" : "none"};align-items:center;justify-content:center">✕</button>
       </div>
       <div class="filter-bar">
@@ -1994,7 +1994,7 @@
             <article class="rule-card">
               <div class="rule-head"><span class="badge-tier t2">${esc(s[0])}</span></div>
               <div class="en" style="font-weight:700;font-size:13px;direction:ltr;text-align:left">${esc(s[1])}</div>
-              <div class="en" style="font-size:12.6px;color:var(--accent-strong);margin-top:3px;direction:ltr;text-align:left"><b>Switch to:</b> ${esc(s[2])}</div>
+              <div class="en" style="font-size:12.6px;color:var(--accent-strong);margin-top:3px;direction:ltr;text-align:left">${/^switch\s+to\b/i.test(String(s[2] || "").trim()) ? esc(s[2]) : `<b>Switch to:</b> ${esc(s[2])}`}</div>
               <div class="ar" style="margin-top:5px;font-size:12.8px">${esc(s[3])}</div>
             </article>`).join("") || `<div class="empty">لا توجد نتائج.</div>`}</div>`;
       }
