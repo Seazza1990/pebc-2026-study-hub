@@ -6765,20 +6765,21 @@
         "E": "Start only when CD4 is below 200 cells/mm³"
       },
       "ans": "D",
-      "why_ar": "من بعد START وTEMPRANO: ART لكل مريض HIV مؤكد بغض النظر عن CD4 أو VL، ويفضّل بسرعة (rapid start). كمان U=U.",
+      "why_ar": "بناءً على دراسات START وTEMPRANO، الإرشادات الحديثة بتوصي ببدء العلاج المضاد للفيروسات (ART) لكل مريض HIV مؤكد بأسرع وقت ممكن (rapid start)، بغض النظر عن عدد CD4 أو الحمل الفيروسي.\nده بيقلل المضاعفات والوفيات ويحقق مبدأ U=U (فيروس غير قابل للكشف يعني غير قابل للانتقال جنسياً).",
       "wrong": {
-        "A": "غلط: الانتظار لحد AIDS بيزود الوفيات والعدوى.",
-        "B": "غلط: ده معيار قديم (قبل 2015).",
-        "C": "غلط: مفيش حد أدنى للـ viral load للبدء.",
-        "E": "غلط: ده معيار قديم جداً؛ والانتظار بيزود المضاعفات."
+        "A": "Waiting until AIDS symptoms appear greatly increases mortality and opportunistic infections.\nالانتظار لظهور أعراض AIDS بيزود الوفيات والعدوى الانتهازية.",
+        "B": "A CD4 cutoff of 500 cells/mm³ is an outdated pre-2015 guideline.\nمعيار CD4 أقل من 500 قديم واتلغى من بعد 2015.",
+        "C": "There is NO minimum viral load threshold required to start ART.\nمفيش حد أدنى للحمل الفيروسي لبدء العلاج.",
+        "E": "Waiting until CD4 drops below 200 is obsolete and causes severe morbidity.\nالانتظار لأقل من 200 قديم جداً ويزوّد المضاعفات الخطيرة."
       },
-      "trap_ar": "أرقام CD4 القديمة اللي في الكتب القديمة.",
+      "trap_ar": "الفخ إنك تختار أرقام CD4 القديمة (أقل من 500 أو 350 أو 200) من مراجع قبل 2015؛ التوصية الحديثة هي العلاج الفوري للجميع.",
       "source": "DHHS/IAS-USA ART guidelines (used in Canada) ⚑ · recall May 2017",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Based on START and TEMPRANO trials, offer antiretroviral therapy (ART) to ALL people living with confirmed HIV immediately/as soon as possible — regardless of CD4 count or viral load — to reduce morbidity and achieve U=U.",
       "rule_en": "HIV ART initiation: treat ALL patients regardless of CD4 count (rapid start preferred once ready).",
-      "trap_en": "Reject outdated CD4 thresholds (< 350 or < 500 cells/µL) that are obsolete in modern Canadian HIV care."
+      "trap_en": "Reject outdated CD4 thresholds (< 350 or < 500 cells/µL) that are obsolete in modern Canadian HIV care.",
+      "rule_ar": "بدء علاج HIV (ART):\nاعرض وابدأ ART لجميع المرضى المؤكدين بغض النظر عن CD4 أو الحمل الفيروسي، ويفضّل البدء السريع بمجرد جاهزية المريض."
     },
     {
       "id": "RQ-ID-231",
@@ -6792,20 +6793,21 @@
         "E": "Only people who inject drugs"
       },
       "ans": "C",
-      "why_ar": "كل مريض HIV يتعمله HCV antibody screening عند التشخيص، ويتكرر سنوياً لو في خطر مستمر (PWID، MSM).",
+      "why_ar": "كل مريض مُشخّص بـ HIV لازم يتعمله فحص لفيروس سي (HCV antibody مع تأكيد RNA لو إيجابي) عند التشخيص الأساسي، ويتكرر الفحص بشكل دوري أو سنوي لو في عوامل خطر مستمرة (زي الحقن أو MSM).",
       "wrong": {
-        "A": "غلط: MSM عامل خطر بس الـ screening مش مقصور عليهم.",
-        "B": "غلط: الـ CD4 مالوش علاقة بقرار الـ screening.",
-        "D": "غلط: الإنزيمات ممكن تكون طبيعية مع HCV مزمن.",
-        "E": "غلط: الحقن مجرد عامل خطر واحد؛ الـ screening للكل."
+        "A": "MSM is a risk factor for repeat screening, but baseline HCV screening is NOT restricted to MSM.\nMSM عامل خطر لإعادة الفحص، لكن الفحص الأساسي للكل مش مقصور عليهم.",
+        "B": "CD4 count does NOT determine eligibility for HCV screening.\nرقم CD4 ملوش علاقة بقرار فحص فيروس سي.",
+        "D": "Chronic HCV often presents with completely normal liver enzymes.\nإنزيمات الكبد ممكن تكون طبيعية تماماً مع وجود فيروس سي مزمن.",
+        "E": "Injection drug use is only one risk factor; baseline HCV screening applies to ALL people with HIV.\nالحقن عامل خطر واحد فقط؛ الفحص الأساسي إجباري لكل مرضى HIV."
       },
-      "trap_ar": "اختيار \"عالي الخطورة بس\"؛ مع HIV الكل.",
+      "trap_ar": "الفخ إنك تحصر فحص HCV على أصحاب الإنزيمات العالية أو متعاطي الحقن بس؛ مع HIV الفحص للجميع عند التشخيص.",
       "source": "DHHS ART guidelines; PHAC HCV screening ⚑ · recall May 2017",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Screen ALL people living with HIV for hepatitis C (HCV antibody, with RNA confirmation if positive) at baseline diagnosis, and repeat periodically/annually if ongoing risk factors (e.g., PWID, MSM) exist.",
       "rule_en": "HIV baseline co-infection screening: HCV, HBV, syphilis, and STI testing for ALL patients at diagnosis (periodic repeat if ongoing exposure).",
-      "trap_en": "Do NOT restrict HCV screening only to patients with elevated LFTs or known injection drug use."
+      "trap_en": "Do NOT restrict HCV screening only to patients with elevated LFTs or known injection drug use.",
+      "rule_ar": "فحوصات العدوى المصاحبة عند تشخيص HIV:\nاعمل فحص HCV، وHBV، والزهري، وبقية الأمراض الجنسية لكل المرضى عند التشخيص الأساسي، مع إعادة الفحص دورياً عند استمرار الخطر."
     },
     {
       "id": "RQ-ID-232",
@@ -6819,20 +6821,21 @@
         "E": "Efavirenz alone"
       },
       "ans": "B",
-      "why_ar": "النظام القياسي: 2 NRTIs (backbone) مع third agent (INSTI أو boosted PI أو NNRTI). darunavir/r هو الثالث، فبيتضاف TDF أو TAF + FTC.",
+      "why_ar": "النظام القياسي الكامل لعلاج HIV بيتكون من عمود فقري من دواءين NRTIs (زي TDF/FTC أو TAF/FTC) مع عامل تالت (INSTI أو boosted PI زي darunavir/ritonavir أو NNRTI).\nدواء darunavir/ritonavir هو العامل التالت فقط، فلازم نضيف له 2 NRTIs عشان يكتمل النظام.",
       "wrong": {
-        "A": "غلط: NRTI واحد بس؛ النظام محتاج اتنين.",
-        "C": "غلط: NRTI واحد، ومحتاج HLA-B*5701 سلبي قبله.",
-        "D": "غلط: ده PI تاني مع ritonavir تاني؛ مفيش backbone، وتداخل وسمية زيادة.",
-        "E": "غلط: efavirenz ثالث تاني (NNRTI)، والنظام محتاج NRTIs مش ثالث تاني."
+        "A": "Lamivudine alone provides only one NRTI; the standard regimen needs two NRTIs.\nلاميفودين لوحده NRTI واحد فقط؛ النظام القياسي محتاج اتنين.",
+        "C": "Abacavir alone is only one NRTI and also requires negative HLA-B*57:01 before prescribing.\nأباكافير لوحده NRTI واحد، ولازم تحليل HLA-B*57:01 سلبي قبله.",
+        "D": "Atazanavir/ritonavir is a second boosted PI with no NRTI backbone, increasing toxicity and interactions.\nده مثبط بروتياز تاني مع ريتونافير تاني، بدون عمود فقري وبيزود السمية والتفاعلات.",
+        "E": "Efavirenz is a third agent (NNRTI), leaving the regimen without its 2-NRTI backbone.\nإيفافيرينز عامل تالت (NNRTI)، والنظام محتاج 2 NRTIs مش عامل تالت تاني."
       },
-      "trap_ar": "إضافة PI تاني بدل backbone؛ افتكر \"2 + 1\".",
+      "trap_ar": "الفخ إنك تضيف مثبط بروتياز تاني أو NNRTI بدل العمود الفقري؛ افتكر معادلة 2 NRTIs مع عامل أساسي واحد.",
       "source": "DHHS ART guidelines ⚑ · recall May 2017",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Standard HIV ART combines a 2-NRTI backbone (e.g., TDF/FTC or TAF/FTC) with one third agent (INSTI, boosted PI such as darunavir/ritonavir, or NNRTI). Darunavir/ritonavir alone lacks a backbone and requires adding 2 NRTIs.",
       "rule_en": "Complete HIV ART regimen = 2 NRTIs (backbone: TAF/FTC, TDF/FTC, or ABC/3TC) + 1 core agent (INSTI preferred, boosted PI, or NNRTI).",
-      "trap_en": "Remember ritonavir is a pharmacokinetic booster (CYP3A4 inhibitor), NOT counted as a second active antiretroviral drug."
+      "trap_en": "Remember ritonavir is a pharmacokinetic booster (CYP3A4 inhibitor), NOT counted as a second active antiretroviral drug.",
+      "rule_ar": "تركيب النظام القياسي الكامل لعلاج HIV:\n2 NRTIs (العمود الفقري: TAF/FTC، TDF/FTC، أو ABC/3TC) مع دواء أساسي واحد (INSTI المفضّل، أو boosted PI، أو NNRTI).\nتذكّر إن ritonavir وcobicistat مقوّيات حركية فقط ومش بيتعدوا كأدوية مضادة للفيروسات."
     },
     {
       "id": "RQ-ID-253",
@@ -6958,20 +6961,21 @@
         "E": "Use three drugs only to prevent resistance"
       },
       "ans": "C",
-      "why_ar": "الهدف: viral load undetectable بشكل دائم ← تعافي المناعة (CD4)، تقليل المضاعفات، ومنع الانتقال (Undetectable = Untransmittable). العلاج للكل بغض النظر عن CD4. ⚑ الكتاب قال الهدف منع المقاومة.",
+      "why_ar": "الهدف الأساسي لعلاج ART المركب هو كبت الحمل الفيروسي لمستوى غير قابل للكشف بشكل دائم (أقل من 50 نسخة/مل).\nده بدوره بيخلّي المناعة تتعافى (يرفع CD4)، ويقلل المضاعفات، ويمنع الانتقال الجنسي (U=U). العلاج بيتاخد لكل المرضى بغض النظر عن رقم CD4.",
       "wrong": {
-        "A": "الـ CD4 بيتحسن نتيجة كبت الفيروس، والمقياس الأساسي هو الـ viral load.",
-        "B": "العلاج يبدأ لكل المرضى بدري، مش لما تظهر أعراض.",
-        "D": "العلاج الحالي مش بيشفي، بيكبت الفيروس مدى الحياة.",
-        "E": "منع المقاومة نتيجة مهمة للكبت الكامل، مش الهدف الأساسي."
+        "A": "CD4 recovery follows viral suppression; viral load is the primary marker of therapy success.\nالـ CD4 بيتحسن كنتيجة لكبت الفيروس، والمقياس الأساسي هو الحمل الفيروسي.",
+        "B": "Modern guidelines start ART early for all confirmed patients, NOT only when symptoms appear.\nالعلاج يبدأ لكل المرضى بدري، مش لما تظهر أعراض.",
+        "D": "Current ART suppresses viral replication durably but does NOT cure or eradicate latent HIV reservoirs.\nالعلاج الحالي مش بيشفي نهائياً؛ بيكبت الفيروس مدى الحياة.",
+        "E": "Preventing resistance is an important benefit of full suppression, not the primary goal itself.\nمنع المقاومة نتيجة مهمة للكبت الكامل، لكنه مش الهدف الأساسي."
       },
-      "trap_ar": "اختيار الـ CD4 أو منع المقاومة كهدف أول.",
+      "trap_ar": "الفخ إنك تختار الشفاء الكامل أو رفع CD4 وحده أو منع المقاومة كهدف أول؛ الهدف الأساسي الأول هو الكبت الفيروسي الدائم.",
       "source": "Canadian/IAS-USA HIV guidelines ⚑ · PharmacyPrep mock (paraphrased)",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "The primary goal of combination ART is durable viral load suppression to undetectable levels (< 50 copies/mL), enabling immune reconstitution (rising CD4), lowering non-AIDS/AIDS morbidity, and preventing sexual transmission (U=U: Undetectable = Untransmittable).",
       "rule_en": "Primary ART goal: durable undetectable HIV viral load (immune recovery + U=U prevention of sexual transmission).",
-      "trap_en": "Do NOT pick 'complete cure/eradication' — ART suppresses viral replication durably but does not eradicate latent HIV reservoirs."
+      "trap_en": "Do NOT pick 'complete cure/eradication' — ART suppresses viral replication durably but does not eradicate latent HIV reservoirs.",
+      "rule_ar": "الهدف الأساسي من علاج HIV (ART):\nكبت الحمل الفيروسي لمستوى غير قابل للكشف بشكل مستدام، مما يضمن تعافي المناعة ومنع الانتقال الجنسي (U=U)."
     },
     {
       "id": "RQ-ID-331",
@@ -11503,14 +11507,14 @@
         "C": "TPMT screens for thiopurine toxicity (azathioprine, 6-MP), not abacavir.\nتحليل TPMT يخص azathioprine.",
         "E": "CYP2C19 genotyping guides clopidogrel/PPI/voriconazole, not abacavir.\nلا علاقة لـ CYP2C19 بـ abacavir."
       },
-      "trap_ar": "احفظ الأرقام بدقة: abacavir = 5701 | carbamazepine = 1502 | allopurinol = 5801!",
+      "trap_ar": "احفظ الأرقام بدقة: abacavir مع 5701، carbamazepine مع 1502، وallopurinol مع 5801.",
       "source": "PEBC 2026 Original QB (ID-08, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Before starting ANY regimen containing ABACAVIR (like Triumeq®: dolutegravir/abacavir/lamivudine!), HLA-B*57:01 genetic testing is MANDATORY! A positive HLA-B*57:01 allele predicts a potentially FATAL multisystem abacavir hypersensitivity reaction (fever, rash, GI upset, dyspnea, malaise — NEVER rechallenge!). By contrast, HLA-B*15:02 is for carbamazepine (SJS/TEN in Asian ancestry) and HLA-B*58:01 is for allopurinol!",
-      "rule_en": "PEBC Pharmacogenomic HLA Triad (Memorize Cold!): HLA-B*57:01 → ABACAVIR (fatal hypersensitivity — NEVER rechallenge!) | HLA-B*15:02 → CARBAMAZEPINE (SJS/TEN in Asian ancestry!) | HLA-B*58:01 → ALLOPURINOL (SCAR/SJS/DRESS in Asian/CKD ancestry!).",
-      "rule_ar": "مثلث تحاليل الجينات (HLA) في الامتحان: HLA-B*57:01 ← abacavir (ممنوع إعادته أبداً!) | HLA-B*15:02 ← carbamazepine | HLA-B*58:01 ← allopurinol!",
-      "trap_en": "Notice Option A (HLA-B1502) sits right there as the classic allele-swap trap! Abacavir = 57:01 | Carbamazepine = 15:02 | Allopurinol = 58:01!",
+      "rule_en": "PEBC Pharmacogenomic HLA Triad (Memorize Cold):\nHLA-B*57:01 before ABACAVIR (fatal hypersensitivity — NEVER rechallenge).\nHLA-B*15:02 before CARBAMAZEPINE (SJS/TEN in Asian ancestry).\nHLA-B*58:01 before ALLOPURINOL (SCAR/SJS/DRESS in Asian/CKD ancestry).",
+      "rule_ar": "مثلث تحاليل الجينات (HLA) في الامتحان:\nHLA-B*57:01 قبل abacavir (ممنوع إعادته أبداً).\nHLA-B*15:02 قبل carbamazepine.\nHLA-B*58:01 قبل allopurinol.",
+      "trap_en": "Notice Option A (HLA-B1502) is the classic allele-swap trap: abacavir requires 57:01, carbamazepine requires 15:02, and allopurinol requires 58:01.",
       "gold": true
     },
     {
@@ -11556,8 +11560,8 @@
       "ans": "A",
       "why_ar": "دواء rilpivirine الفموي (موجود في Edurant® وOdefsey® وJuluca®) لازم يتاخد مع وجبة أكل كاملة وكمان محتاج حموضة المعدة للامتصاص! لو اتاخد على معدة فاضية أو مع أدوية حموضة مستواه بيقع ويفشّل علاج HIV! عشان كده مثبطات الـ PPI (زي pantoprazole) ممنوعة تماماً معاه!",
       "wrong": {
-        "B": "Taking rilpivirine on an empty stomach reduces bioavailability by ~40% → treatment failure!\nأخذه على معدة فاضية يخفض امتصاصه 40%!",
-        "C": "PPIs (pantoprazole) are strictly CONTRAINDICATED with oral rilpivirine (crushes levels → viral rebound!)!\nالـ PPIs ممنوعة تماماً مع rilpivirine الفموي!",
+        "B": "Taking rilpivirine on an empty stomach reduces bioavailability by about 40%, risking treatment failure.\nأخذه على معدة فاضية يخفض امتصاصه حوالي 40% ويعرض المريض لفشل العلاج.",
+        "C": "PPIs (pantoprazole) are strictly CONTRAINDICATED with oral rilpivirine because they crush drug levels and cause viral rebound.\nالـ PPIs ممنوعة تماماً مع rilpivirine الفموي لأنها توقع مستواه.",
         "D": "Bedtime without food fails the mandatory meal requirement!\nبدون أكل = فشل امتصاص!",
         "E": "Antacids neutralize gastric acid and must be separated ≥2 h before / ≥4 h after rilpivirine!\nمضادات الحموضة تعطل امتصاصه ويجب فصلها!"
       },
@@ -11565,9 +11569,9 @@
       "source": "PEBC 2026 Original QB (ID-08, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "RILPIVIRINE (Edurant®, Odefsey®, Juluca®) requires BOTH FOOD (a real meal, ~390–500 kcal — NOT a protein shake alone!) AND GASTRIC ACID for reliable oral absorption! Taking it fasting or with acid reducers slashes rilpivirine levels → HIV virologic failure & resistance! Therefore: PPIs (pantoprazole, omeprazole, etc.) are strictly CONTRAINDICATED with oral rilpivirine (H2RAs ≥12 h before / 4 h after; antacids ≥2 h before / 4 h after)! (Note: IM long-acting Cabenuva® bypasses the gut and has zero food/PPI restriction!).",
-      "rule_en": "Oral Rilpivirine Absorption Rules (Health Canada PM): (1) MUST take WITH A MEAL (NOT fasting, NOT just a light protein drink!). (2) Needs gastric ACID → ALL PPIs (pantoprazole/omeprazole/etc.) are CONTRAINDICATED! (3) H2RA: ≥12 h before OR ≥4 h after rilpivirine. (4) Antacids: ≥2 h before OR ≥4 h after! (5) Also requires HIV RNA <100,000 & CD4 >200 to initiate!",
-      "rule_ar": "شروط امتصاص rilpivirine بالفم: (1) لازم مع وجبة أكل حقيقية! (2) يحتاج حمض المعدة ← كل أدوية الـ PPI ممنوعة تماماً! (3) H2RA: قبله ≥12 ساعة أو بعده ≥4 ساعات. (4) مضادات الحموضة: قبله ≥2 ساعة أو بعده ≥4 ساعات!",
+      "why_en": "Oral rilpivirine (Edurant®, Odefsey®, Juluca®) requires BOTH a real meal (~390–500 kcal — NOT a protein shake alone) AND gastric acid for reliable absorption.\nTaking it fasting or with acid reducers crashes rilpivirine levels, causing HIV virologic failure and resistance.\nTherefore ALL PPIs (pantoprazole, omeprazole) are strictly contraindicated with oral rilpivirine (H2RAs ≥ 12 h before or 4 h after; antacids ≥ 2 h before or 4 h after). Long-acting IM Cabenuva® bypasses the gut and has zero food/PPI restriction.",
+      "rule_en": "Oral Rilpivirine Absorption Rules (Health Canada PM):\n1) MUST take WITH A MEAL (not fasting, not just a light protein drink).\n2) Needs gastric acid, so ALL PPIs (pantoprazole/omeprazole) are CONTRAINDICATED.\n3) H2RA: ≥ 12 h before OR ≥ 4 h after rilpivirine.\n4) Antacids: ≥ 2 h before OR ≥ 4 h after.\n5) Also requires HIV RNA < 100,000 and CD4 > 200 to initiate.",
+      "rule_ar": "شروط امتصاص rilpivirine بالفم:\n1) لازم مع وجبة أكل حقيقية.\n2) يحتاج حمض المعدة، فكل أدوية PPI ممنوعة تماماً.\n3) H2RA: قبله ≥ 12 ساعة أو بعده ≥ 4 ساعات.\n4) مضادات الحموضة: قبله ≥ 2 ساعة أو بعده ≥ 4 ساعات.",
       "trap_en": "Remember the 2 HIV drugs strictly needing a meal + acid caution: RILPIVIRINE (PPI CI!) and oral ATV (watch acid reducers!); contrast with DTG/BIC (separate cations!).",
       "gold": true
     },
@@ -11590,14 +11594,14 @@
         "C": "Halving dolutegravir under-doses HIV therapy and causes resistance!\nتقليل الجرعة للنصف يسبب مقاومة!",
         "D": "An ACE inhibitor is unnecessary for a benign tubular secretion artifact with normal urinalysis!\nلا حاجة لبدء ACE inhibitor!"
       },
-      "trap_ar": "فرّق بينهم: dolutegravir (ارتفاع بسيط وبول سليم ← كمّل!) | TDF (بروتين وسكر بالبول ونقص فوسفات ← حوّل لـ TAF!).",
+      "trap_ar": "فرّق بينهم: dolutegravir (ارتفاع بسيط وبول سليم — كمّل)، أما TDF (بروتين وسكر بالبول ونقص فوسفات — حوّل لـ TAF).",
       "source": "PEBC 2026 Original QB (ID-08, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "Within the first few weeks of starting DOLUTEGRAVIR (also BICTEGRAVIR, COBICISTAT, and TRIMETHOPRIM!), serum creatinine commonly bumps up slightly (~10–20 µmol/L, here 78 → 92 µmol/L!) with a completely NORMAL urinalysis! This is a BENIGN pharmacologic effect: dolutegravir inhibits tubular OCT2/MATE1 creatinine secretion — actual GFR is NOT reduced! Action: reassure, CONTINUE dolutegravir unchanged, and do NOT stop or halve it! (Confirm with cystatin C if true kidney injury is ever doubted!).",
-      "rule_en": "Benign 'Pseudo-Rise' in Serum Creatinine (Normal GFR & Normal UA!): Drugs that inhibit tubular creatinine secretion (OCT2/MATE1) → DOLUTEGRAVIR, BICTEGRAVIR, COBICISTAT, RILPIVIRINE (slight), & TRIMETHOPRIM (TMP-SMX)! Small SCr rise (10–20 µmol/L) within 2–4 wks + normal urinalysis → REASSURE & CONTINUE (no dose cut! True nephrotoxicity = TDF → Fanconi syndrome: proteinuria, glucosuria, ↓PO4!).",
-      "rule_ar": "ارتفاع الكرياتينين الكاذب (بدون أذى للكلى!): أدوية تمنع إفراز الكرياتينين فقط (OCT2/MATE1) ← dolutegravir، bictegravir، cobicistat، trimethoprim! ارتفاع بسيط (10–20) مع تحليل بول طبيعي = استمر عادي! (بعكس TDF اللي بيعمل سمية حقيقية وFanconi!).",
-      "trap_en": "Contrast harmless INSTI/COBI SCr bump (10–20 µmol/L, normal UA → CONTINUE!) vs REAL TDF nephrotoxicity (rising SCr + proteinuria/glucosuria/↓phosphate → SWITCH to TAF!)!",
+      "why_en": "Within the first few weeks of starting dolutegravir (also bictegravir, cobicistat, and trimethoprim), serum creatinine commonly bumps up slightly (10–20 µmol/L; here 78 up to 92 µmol/L) with a completely normal urinalysis.\nThis is a benign pharmacologic effect from inhibiting tubular OCT2/MATE1 creatinine secretion — actual GFR is NOT reduced.\nAction: reassure and continue dolutegravir unchanged (do NOT stop or halve it; confirm with cystatin C if true kidney injury is ever doubted).",
+      "rule_en": "Benign Pseudo-Rise in Serum Creatinine (Normal GFR & Normal UA):\nDrugs blocking tubular OCT2/MATE1 creatinine secretion: dolutegravir, bictegravir, cobicistat, rilpivirine (slight), and trimethoprim (TMP-SMX).\nSmall SCr rise (10–20 µmol/L) within 2–4 wk with normal urinalysis: reassure and CONTINUE unchanged (no dose cut). True nephrotoxicity is TDF causing Fanconi syndrome (proteinuria, glucosuria, low phosphate).",
+      "rule_ar": "ارتفاع الكرياتينين الكاذب (بدون أذى للكلى):\nالأدوية اللي تمنع إفراز الكرياتينين فقط (OCT2/MATE1): dolutegravir، bictegravir، cobicistat، وtrimethoprim.\nارتفاع بسيط (10–20) مع تحليل بول طبيعي يعني استمر عادي (بعكس TDF اللي بيعمل سمية حقيقية ومتلازمة Fanconi).",
+      "trap_en": "Contrast harmless INSTI/COBI SCr bump (10–20 µmol/L, normal UA — CONTINUE) vs real TDF nephrotoxicity (rising SCr with proteinuria, glucosuria, low phosphate — SWITCH to TAF).",
       "gold": true
     },
     {
@@ -11612,20 +11616,20 @@
         "E": "Oxazepam"
       },
       "ans": "C",
-      "why_ar": "الـ cobicistat (زي ritonavir بالظبط) مثبط قوي جداً لـ CYP3A4! الـ midazolam الفموي (ومعاه triazolam!) بيتكسر بـ CYP3A4، فجمعه مع darunavir/cobicistat يرفع مستواه جداً ويعمل تنويم مطوّل وكتم تنفس خطير ← ممنوع تماماً! البدائل الآمنة: lorazepam أو oxazepam (قاعدة L-O-T)!",
+      "why_ar": "الـ cobicistat (زي ritonavir بالظبط) مثبط قوي جداً لـ CYP3A4.\nالـ midazolam الفموي (ومعاه triazolam) بيتكسر بـ CYP3A4، فجمعه مع darunavir/cobicistat يرفع مستواه جداً ويعمل تنويم مطوّل وكتم تنفس خطير (ممنوع تماماً).\nالبدائل الآمنة هي lorazepam أو oxazepam (قاعدة L-O-T).",
       "wrong": {
         "A": "Lorazepam is metabolized by glucuronidation (L-O-T!) — NO CYP3A4 interaction with cobicistat!\nالـ lorazepam آمن مع cobicistat!",
         "B": "Propofol is NOT a major contraindicated oral CYP3A4 sedative like midazolam.\nليس ممنوعاً مثل midazolam الفموي.",
         "D": "IV fentanyl at carefully reduced/titrated doses can be used under specialist anesthesia monitoring — NOT the classic oral CI!\nالفينتانيل بجرعة مخفضة وتحت إشراف يُستخدم بحذر، ليس الممنوع الفموي!",
         "E": "Oxazepam is glucuronidated (L-O-T!) — safe with cobicistat!\nالـ oxazepam آمن مع cobicistat!"
       },
-      "trap_ar": "نفس قاعدة CNS-02: مثبط CYP3A4 قوي (cobicistat/ritonavir) + midazolam = ممنوع تماماً!",
+      "trap_ar": "نفس قاعدة CNS-02: مثبط CYP3A4 قوي (cobicistat أو ritonavir) مع midazolam الفموي ممنوع تماماً.",
       "source": "PEBC 2026 Original QB (ID-08, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "COBICISTAT (and ritonavir!) is a potent CYP3A4 pharmacokinetic booster! Oral MIDAZOLAM (and triazolam, alprazolam!) depends heavily on CYP3A4 for clearance — combining it with darunavir/cobicistat causes massive accumulation, prolonged life-threatening sedation, and respiratory depression → strictly CONTRAINDICATED! By contrast, LORAZEPAM and OXAZEPAM undergo direct glucuronidation (L-O-T rule — zero CYP3A4!) and are much safer choices!",
-      "rule_en": "Boosted HIV Regimens (Ritonavir / Cobicistat) + Sedatives: CONTRAINDICATED → Oral MIDAZOLAM, TRIAZOLAM (massive CYP3A4 buildup → prolonged sedation/apnea!). SAFE BENZOS ('L-O-T' — glucuronidation!) → Lorazepam, Oxazepam, Temazepam! (Also avoid simvastatin/lovastatin, fluticasone/budesonide [use beclomethasone!], sildenafil high dose, & ergots!).",
-      "rule_ar": "أدوية HIV المقوّاة (ritonavir/cobicistat) مع المهدئات: ممنوع تماماً ← midazolam بالفم وtriazolam! الآمن (قاعدة L-O-T) ← lorazepam، oxazepam، temazepam! (وتجنب fluticasone وsimvastatin!).",
+      "why_en": "Cobicistat (like ritonavir) is a potent CYP3A4 pharmacokinetic booster.\nOral midazolam (and triazolam) relies heavily on CYP3A4 for clearance, so combining it with darunavir/cobicistat causes massive accumulation, prolonged life-threatening sedation, and respiratory depression — strictly contraindicated.\nBy contrast, lorazepam and oxazepam undergo direct glucuronidation (L-O-T rule, zero CYP3A4) and are safer options.",
+      "rule_en": "Boosted HIV Regimens (Ritonavir / Cobicistat) with Sedatives:\nCONTRAINDICATED: oral midazolam and triazolam (massive CYP3A4 buildup causes prolonged sedation/apnea).\nSafe benzodiazepines (L-O-T glucuronidation): lorazepam, oxazepam, temazepam.\nAlso avoid simvastatin/lovastatin, fluticasone/budesonide (use beclomethasone), high-dose sildenafil, and ergots.",
+      "rule_ar": "أدوية HIV المقوّاة (ritonavir أو cobicistat) مع المهدئات:\nممنوع تماماً: midazolam بالفم وtriazolam.\nالآمن (قاعدة L-O-T): lorazepam، oxazepam، وtemazepam. وتجنب fluticasone وsimvastatin.",
       "trap_en": "Same 'L-O-T' rule as CNS-02! Strong CYP3A4 inhibitor (cobicistat/ritonavir/ketoconazole) + oral midazolam/triazolam = CONTRAINDICATED!",
       "gold": true
     },
@@ -11652,9 +11656,9 @@
       "source": "PEBC 2026 Original QB (ID-08, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "ATAZANAVIR inhibits hepatic UGT1A1 — causing benign, reversible, cosmetic INDIRECT (unconjugated) hyperbilirubinemia (yellow eyes / scleral icterus, Gilbert-like!) with completely NORMAL ALT and AST! It does NOT indicate liver injury and is NOT a reason to stop ART unless the patient is severely distressed cosmetically! (Also recall atazanavir needs acid/food → avoid PPIs!)",
-      "rule_en": "Atazanavir Benign Jaundice Pearl: Inhibits UGT1A1 (Gilbert-like!) → elevated INDIRECT bilirubin / scleral icterus with NORMAL ALT/AST! Reassure & continue (switch only if cosmetic distress!). (Bonus: atazanavir also causes nephrolithiasis & PR prolongation + needs gastric acid!).",
-      "rule_ar": "صفار atazanavir الحميد: يثبط UGT1A1 ← ارتفاع البيليروبين غير المباشر مع ALT وAST طبيعيين! طمئن المريض واستمر (غير التهاب كبد!).",
+      "why_en": "Atazanavir inhibits hepatic UGT1A1, causing benign, reversible, cosmetic indirect (unconjugated) hyperbilirubinemia (yellow eyes / scleral icterus, Gilbert-like) with completely normal ALT and AST.\nIt does NOT indicate liver injury and is NOT a reason to stop ART unless cosmetic distress is severe (recall atazanavir also needs gastric acid/food, so avoid PPIs).",
+      "rule_en": "Atazanavir Benign Jaundice Pearl:\nInhibits UGT1A1 (Gilbert-like), raising indirect bilirubin / scleral icterus with normal ALT/AST.\nReassure and continue (switch only if cosmetic distress). Also causes nephrolithiasis and PR prolongation, and requires gastric acid.",
+      "rule_ar": "صفار atazanavir الحميد:\nيثبط UGT1A1 فيرفع البيليروبين غير المباشر مع ALT وAST طبيعيين.\nطمئن المريض واستمر (ده مش التهاب كبد).",
       "trap_en": "Check ALT & AST! Yellow eyes on atazanavir + NORMAL ALT/AST = benign UGT1A1 hyperbilirubinemia (NOT hepatitis!)!",
       "gold": true
     },
@@ -11672,7 +11676,7 @@
       "ans": "B",
       "why_ar": "مكونات Biktarvy® (bictegravir وTAF) بتتكسر بإنزيمات الكبد وP-gp، فكل محفزات الإنزيمات (carbamazepine، phenytoin، phenobarbital، ونبتة سانت جون!) بتوقّع مستوى الدواء جداً وتفشّل علاج HIV! أما levetiracetam فبيخرج من الكلى بدون أي تفاعل دوائي — وهو الاختيار الأول المثالي!",
       "wrong": {
-        "A": "Carbamazepine is a strong CYP3A4/UGT/P-gp inducer — slashes bictegravir/TAF levels → HIV failure!\nالـ carbamazepine يوقّع Biktarvy ويفشّل العلاج!",
+        "A": "Carbamazepine is a strong CYP3A4/UGT/P-gp inducer that slashes bictegravir/TAF levels, causing HIV failure.\nالـ carbamazepine يوقّع مستوى Biktarvy ويفشّل العلاج.",
         "C": "Phenytoin is a strong CYP/UGT inducer — contraindicated/avoided with Biktarvy®!\nالـ phenytoin يوقّع Biktarvy!",
         "D": "Phenobarbital strongly induces CYP/UGT — slashes bictegravir levels!\nالـ phenobarbital يوقّع Biktarvy!",
         "E": "St John's wort is a potent CYP3A4/P-gp inducer — strictly CONTRAINDICATED with ALL modern HIV ART!\nنبتة سانت جون ممنوعة تماماً مع أدوية HIV!"
@@ -11681,7 +11685,7 @@
       "source": "PEBC 2026 Original QB (ID-08, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "Bictegravir (and TAF!) in Biktarvy® are substrates of CYP3A4 / UGT1A1 / P-gp — ALL classic enzyme-inducing antiepileptics (carbamazepine, phenytoin, phenobarbital!) AND St John's wort dramatically CRASH bictegravir levels → HIV failure & resistance! LEVETIRACETAM (Keppra® — renally cleared, ZERO CYP/UGT interactions!) is the clear preferred antiepileptic alongside HIV ART (and also ideal in oncology/transplant/elderly polypharmacy!)!",
+      "why_en": "Bictegravir and TAF in Biktarvy® are substrates of CYP3A4, UGT1A1, and P-gp; all classic enzyme-inducing antiepileptics (carbamazepine, phenytoin, phenobarbital) and St John's wort dramatically crash bictegravir levels, causing HIV failure and resistance.\nLevetiracetam (Keppra®, renally cleared with zero CYP/UGT interactions) is the preferred antiepileptic alongside HIV ART.",
       "rule_en": "Preferred Antiepileptic With HIV ART (or Transplant / Warfarin / DOACs!): LEVETIRACETAM (minimal CYP/UGT induction — renally dosed!). STRICTLY AVOID w/ bictegravir/rilpivirine/TAF/PIs: Carbamazepine, Phenytoin, Phenobarbital, Rifampin, St John's Wort!",
       "rule_ar": "أفضل دواء صرع مع أدوية HIV (وزراعة الأعضاء والوارفارين): levetiracetam (صفر تفاعلات كبدية — يتعدل بالكلى فقط!). تجنب تماماً: carbamazepine، phenytoin، phenobarbital، rifampin، ونبتة سانت جون!",
       "trap_en": "Cross-topic classic (CNS-09 + ID-08)! Polypharmacy / HIV / transplant + new epilepsy = LEVETIRACETAM!",
@@ -11701,7 +11705,7 @@
       "ans": "E",
       "why_ar": "الـ efavirenz محفز قوي لـ CYP3A4، فبيكسر حبوب منع الحمل الطارئ العادية (سواء levonorgestrel 1.5 مجم أو ulipristal 30 مجم!) وبيفشّلها! حسب إرشادات SOGC الكندية: الاختيار الأقوى والأضمن (لا يتأثر بالإنزيمات!) هو اللولب النحاسي (Copper IUD خلال 7 أيام!) — أو لو مش متاح/مرفوض: جرعة مضاعفة من levonorgestrel (3 مجم جرعة واحدة)!",
       "wrong": {
-        "A": "Standard levonorgestrel 1.5 mg is significantly reduced (~50%) by efavirenz CYP3A4 induction → high failure risk!\nالجرعة العادية 1.5 مجم بتنزل النص مع efavirenz!",
+        "A": "Standard levonorgestrel 1.5 mg is cut roughly in half by efavirenz CYP3A4 induction, leading to high failure risk.\nالجرعة العادية 1.5 مجم بتنزل النص مع efavirenz.",
         "B": "Ulipristal 30 mg is heavily metabolized by CYP3A4 and fails with enzyme inducers like efavirenz!\nالـ ulipristal بيتأثر جداً ويفشل مع efavirenz!",
         "C": "FALSE — the copper IUD is 100% unaffected (and double-dose LNG 3 mg is an alternative)!\nغلط — اللولب النحاسي لا يتأثر إطلاقاً!",
         "D": "The Yuzpe combined hormonal method is ALSO degraded by efavirenz AND less effective with more nausea.\nطريقة Yuzpe أضعف وتتأثر بـ efavirenz!"
@@ -11712,8 +11716,8 @@
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "EFAVIRENZ is a strong CYP3A4 inducer — drastically lowering serum levels of standard oral emergency contraception (both levonorgestrel 1.5 mg AND ulipristal 30 mg!) and risking unintended pregnancy! Per SOGC Canadian Emergency Contraception guidelines: the #1 MOST effective, completely unaffected option is a COPPER IUD (placed within 7 days of unprotected intercourse!) — OR, if a copper IUD is unavailable/declined, DOUBLE-DOSE oral levonorgestrel (3 mg single dose)! (Do NOT double ulipristal!).",
       "rule_en": "Emergency Contraception + CYP3A4 Inducers (Efavirenz, Carbamazepine, Phenytoin, Rifampin, St John's Wort — SOGC Canada): #1 BEST = COPPER IUD (unaffected, >99% effective, up to 7 d!). Oral alternative (if IUD declined) = DOUBLE-DOSE LEVONORGESTREL 3 mg PO × 1 (NOT standard 1.5 mg!). AVOID ulipristal 30 mg (heavily reduced by inducers & lower efficacy!).",
-      "rule_ar": "منع الحمل الطارئ مع محفزات الإنزيمات (efavirenz، carbamazepine، rifampin): الأفضل #1 ← اللولب النحاسي (لا يتأثر!). البديل الفموي ← جرعة مضاعفة levonorgestrel 3 مجم مرة واحدة! وتجنب ulipristal!",
-      "trap_en": "SOGC gem: Enzyme inducer + EC → Copper IUD (or double-dose LNG 3 mg)! NEVER ulipristal!",
+      "rule_ar": "منع الحمل الطارئ مع محفزات الإنزيمات (efavirenz، carbamazepine، rifampin):\nالأفضل رقم 1 هو اللولب النحاسي (لا يتأثر).\nالبديل الفموي هو جرعة مضاعفة levonorgestrel 3 مجم مرة واحدة، وتجنب ulipristal.",
+      "trap_en": "SOGC gem: with an enzyme inducer, choose copper IUD first (or double-dose levonorgestrel 3 mg); NEVER use ulipristal.",
       "gold": true
     },
     {
@@ -11735,14 +11739,14 @@
         "D": "Azithromycin is for MAC prophylaxis historically, not adjunctive PJP hypoxia.\nالـ azithromycin ليس له دور هنا.",
         "E": "Withholding corticosteroids at PaO2 62 mmHg significantly increases respiratory failure and death!\nمنع الكورتيزون عند PaO2 62 يزيد الوفاة!"
       },
-      "trap_ar": "قارن O9 وO10: PJP (PaO2 <70) = prednisone وممنوع folic acid | Toxoplasmosis (pyrimethamine) = لازم leucovorin!",
+      "trap_ar": "قارن O9 وO10: في PJP (مع PaO2 أقل من 70) أعطِ prednisone وممنوع folic acid، أما التوكسوبلازما (مع pyrimethamine) فلازم leucovorin.",
       "source": "PEBC 2026 Original QB (ID-08, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "In moderate-to-severe HIV-associated Pneumocystis jirovecii pneumonia (PJP) — defined as PaO2 <70 mmHg on room air (here 62 mmHg!) OR A-a gradient ≥35 mmHg — ADD adjunctive systemic CORTICOSTEROIDS (PREDNISONE 40 mg PO BID × 5 d → 40 mg OD × 5 d → 20 mg OD × 11 d = 21-day taper!) ideally within 72 hours of starting TMP-SMX! This dramatically reduces respiratory failure and mortality from inflammatory lung injury! (Do NOT add folic acid — folic acid impairs TMP-SMX anti-Pneumocystis activity!).",
-      "rule_en": "HIV PJP Adjunctive Corticosteroid Cutoff: PaO2 <70 mmHg (room air) OR A-a gradient ≥35 mmHg → ADD PREDNISONE 40 mg BID × 5 d → 40 mg OD × 5 d → 20 mg OD × 11 d (21-day taper, start ≤72 h!). Primary drug = high-dose TMP-SMX (21 d). Do NOT add routine folic/folinic acid to PJP TMP-SMX (↑failure/mortality!).",
-      "rule_ar": "كورتيزون PJP مع HIV: لو PaO2 <70 أو فرق A-a ≥35 ← ضيف prednisone 40 مجم مرتين مع تدريج لمدة 21 يوماً! وممنوع إضافة folic acid مع TMP-SMX في PJP!",
-      "trap_en": "Remember the exact 70-mmHg cutoff: PJP + PaO2 <70 = ADD PREDNISONE 40 mg BID taper! (Contrast O9 vs O10: PJP = NO folic acid | Toxoplasmosis w/ pyrimethamine = YES leucovorin!).",
+      "why_en": "In moderate-to-severe HIV-associated Pneumocystis jirovecii pneumonia (PJP) — PaO2 < 70 mmHg on room air (here 62 mmHg) OR A-a gradient ≥ 35 mmHg — add adjunctive systemic corticosteroids (prednisone 40 mg PO BID × 5 d, then 40 mg OD × 5 d, then 20 mg OD × 11 d = 21-day taper), ideally within 72 h of starting TMP-SMX.\nThis markedly reduces respiratory failure and mortality. Do NOT add folic acid because it impairs TMP-SMX anti-Pneumocystis activity.",
+      "rule_en": "HIV PJP Adjunctive Corticosteroid Cutoff:\nWhen PaO2 < 70 mmHg (room air) OR A-a gradient ≥ 35 mmHg, add prednisone 40 mg BID × 5 d, then 40 mg OD × 5 d, then 20 mg OD × 11 d (21-day taper; start ≤ 72 h).\nPrimary drug is high-dose TMP-SMX (21 d). Do NOT add routine folic/folinic acid to PJP TMP-SMX (increases failure and mortality).",
+      "rule_ar": "كورتيزون PJP مع HIV:\nلو PaO2 أقل من 70 أو فرق A-a ≥ 35، أضف prednisone 40 مجم مرتين مع تدريج لمدة 21 يوماً.\nممنوع إضافة folic acid مع TMP-SMX في PJP.",
+      "trap_en": "Remember the 70-mmHg cutoff: PJP with PaO2 < 70 requires prednisone 40 mg BID taper and NO folic acid (unlike toxoplasmosis with pyrimethamine, which requires leucovorin).",
       "gold": true
     },
     {
@@ -11757,7 +11761,7 @@
         "E": "Iron"
       },
       "ans": "C",
-      "why_ar": "علاج التوكسوبلازما بالمخ باستخدام pyrimethamine + sulfadiazine يسبب تثبيطاً شديداً لنخاع العظم لأن pyrimethamine يقفل إنزيم DHFR! عشان نحمي دم المريض لازم نضيف leucovorin (folinic acid — بيتجاوز إنزيم DHFR!) مش حمض الفوليك العادي!",
+      "why_ar": "علاج التوكسوبلازما بالمخ باستخدام pyrimethamine مع sulfadiazine يسبب تثبيطاً شديداً لنخاع العظم لأن pyrimethamine يقفل إنزيم DHFR.\nعشان نحمي دم المريض لازم نضيف leucovorin (folinic acid، بيتجاوز إنزيم DHFR) مش حمض الفوليك العادي.",
       "wrong": {
         "A": "Plain folic acid still requires DHFR to convert to active folate — it fails to bypass pyrimethamine blockade!\nحمض الفوليك العادي لا يتجاوز قفل DHFR!",
         "B": "Vitamin B12 does not prevent DHFR-blockade marrow toxicity.\nفيتامين B12 لا يعالج هذا التسمم.",
@@ -11798,8 +11802,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Per the Canadian Immunization Guide (CIG — Immunocompromised / HIV!): LIVE attenuated vaccines — MMR and VARICELLA (single-antigen!) — are CONTRAINDICATED when CD4 <200 cells/µL (here 140!) because of risk of severe disseminated vaccine-strain infection! Defer live vaccines until CD4 ≥200 cells/µL (on ART!) — AND safely give ALL INACTIVATED vaccines (flu shot, COVID, Tdap, pneumococcal, Hep A/B, Shingrix®!) regardless of CD4 count! Note: MMRV, live nasal flu (LAIV), and BCG are ALWAYS contraindicated in HIV!",
-      "rule_en": "HIV Vaccine CD4 Cutoff (Canadian Immunization Guide): CD4 <200 cells/µL → DEFER live MMR & single-antigen varicella! Give ALL inactivated/recombinant vaccines anytime (flu shot, Shingrix®, Pneu-C-20/21, Hep A/B, Tdap, COVID)! CD4 ≥200 cells/µL → MMR & varicella OK! ALWAYS CONTRAINDICATED in HIV (any CD4!) → BCG, MMRV, LAIV (intranasal flu)!",
-      "rule_ar": "تطعيمات HIV وحد CD4 (كندا CIG): أقل من 200 ← أجّل MMR وvaricella الحية! الميتة (إنفلونزا حقن، Shingrix، رئوي، كبد A/B) مسموحة دائماً! ≥200 ← MMR وvaricella مسموحة! ممنوع دائماً في HIV (مهما كان CD4): BCG، MMRV، LAIV (الإنفلونزا بالأنف)!",
+      "rule_en": "HIV Vaccine CD4 Cutoff (Canadian Immunization Guide):\nCD4 < 200 cells/µL: defer live MMR and single-antigen varicella. Give ALL inactivated/recombinant vaccines anytime (flu shot, Shingrix®, Pneu-C-20/21, Hep A/B, Tdap, COVID).\nCD4 ≥ 200 cells/µL: MMR and varicella are OK.\nALWAYS contraindicated in HIV (any CD4): BCG, MMRV, and LAIV (intranasal flu).",
+      "rule_ar": "تطعيمات HIV وحد CD4 (كندا CIG):\nأقل من 200: أجّل MMR وvaricella الحية؛ الميتة (إنفلونزا حقن، Shingrix، رئوي، كبد A/B) مسموحة دائماً.\n≥ 200: MMR وvaricella مسموحة.\nممنوع دائماً في HIV (مهما كان CD4): BCG، MMRV، وLAIV (الإنفلونزا بالأنف).",
       "trap_en": "Exact cutoff = CD4 ≥200 for MMR/varicella — AND remember BCG, MMRV, & LAIV are NO at ANY CD4!",
       "gold": true
     },
@@ -11844,7 +11848,7 @@
         "E": "1 tablet Sunday 20:00 and 1 tablet Monday 20:00"
       },
       "ans": "E",
-      "why_ar": "الوقاية بالطلب (on-demand PrEP بنظام 2-1-1 بـ TDF/FTC): ساعة الـ 24 و48 ساعة بتتحسب من وقت أول جرعة (القرصين)! مش من وقت العلاقة! هنا أخد القرصين السبت الساعة 20:00 ← الجرعة الجاية قرص الأحد 20:00، وقرص الإثنين 20:00!",
+      "why_ar": "الوقاية بالطلب (on-demand PrEP بنظام 2-1-1 بـ TDF/FTC): ساعة الـ 24 و48 ساعة بتتحسب من وقت أول جرعة (القرصين) مش من وقت العلاقة.\nهنا أخد القرصين السبت الساعة 20:00، فالجرعة الجاية قرص الأحد 20:00، وقرص الإثنين 20:00.",
       "wrong": {
         "A": "Taking 2 extra tablets right after sex is NOT the 2-1-1 schedule!\nقرصان بعد العلاقة غلط!",
         "B": "Skipping the 48-hour Monday dose leaves protection incomplete!\nلا بد من جرعة 24 ساعة و48 ساعة!",
@@ -11855,10 +11859,10 @@
       "source": "PEBC 2026 Original QB (ID-08, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "Event-driven / on-demand HIV PrEP ('2-1-1' TDF/FTC dosing — approved in Canadian PrEP guidelines for cisgender MSM ONLY, NOT vaginal sex or TAF/FTC!) starts its 24 h and 48 h clock from the FIRST (loading) 2-tablet dose — NOT from the time of sex! Here he took 2 tablets Saturday at 20:00 → next doses are 1 tablet Sunday at 20:00 (24 h after first dose!) AND 1 tablet Monday at 20:00 (48 h after first dose!)!",
-      "rule_en": "HIV PrEP '2-1-1' On-Demand Timing (Canadian PrEP Guideline): 2 tabs TDF/FTC 2–24 h BEFORE sex → 1 tab 24 h AFTER FIRST DOSE → 1 tab 48 h AFTER FIRST DOSE! (NOTE: Valid ONLY with TDF/FTC for anal sex in MSM — NOT TAF/FTC & NOT vaginal/receptive frontal sex!).",
-      "rule_ar": "توقيت PrEP عند الطلب (2-1-1 بـ TDF/FTC): قرصان قبل العلاقة بـ 2–24 ساعة ← قرص بعد 24 ساعة من أول جرعة ← قرص بعد 48 ساعة من أول جرعة! (للجنس الشرجي في MSM وبـ TDF/FTC فقط!).",
-      "trap_en": "Classic clock trap! Count 24 h & 48 h from the FIRST 2-tablet dose (Saturday 20:00 → Sun 20:00 & Mon 20:00!), NOT from 22:00!",
+      "why_en": "Event-driven / on-demand HIV PrEP (\"2-1-1\" TDF/FTC dosing — Canadian PrEP guideline for cisgender MSM anal sex ONLY, NOT vaginal sex or TAF/FTC) starts its 24 h and 48 h clock from the FIRST (loading) 2-tablet dose — NOT from the time of sex.\nHere he took 2 tablets Saturday at 20:00, so the next doses are 1 tablet Sunday at 20:00 (24 h after first dose) AND 1 tablet Monday at 20:00 (48 h after first dose).",
+      "rule_en": "HIV PrEP \"2-1-1\" On-Demand Timing (Canadian PrEP Guideline):\n2 tablets TDF/FTC 2–24 h BEFORE sex, then 1 tablet 24 h AFTER FIRST DOSE, then 1 tablet 48 h AFTER FIRST DOSE.\nValid ONLY with TDF/FTC for anal sex in MSM — NOT TAF/FTC and NOT vaginal/receptive frontal sex.",
+      "rule_ar": "توقيت PrEP عند الطلب (2-1-1 بـ TDF/FTC):\nقرصان قبل العلاقة بـ 2–24 ساعة، ثم قرص بعد 24 ساعة من أول جرعة، ثم قرص بعد 48 ساعة من أول جرعة.\nللجنس الشرجي في MSM وبـ TDF/FTC فقط.",
+      "trap_en": "Classic clock trap: count 24 h and 48 h from the FIRST 2-tablet dose (Saturday 20:00 gives Sunday 20:00 and Monday 20:00), NOT from 22:00.",
       "gold": true
     },
     {
@@ -11880,14 +11884,14 @@
         "D": "On-demand 2-1-1 PrEP is for HIV-negative prevention, NEVER HIV treatment!\nنظام 2-1-1 للوقاية فقط!",
         "E": "Stopping all drugs and waiting 6 months allows unchecked HIV replication and clinical progression!\nالانتظار 6 شهور خطير جداً!"
       },
-      "trap_ar": "PrEP (سلبي) = دواءان | HIV إيجابي = أوقف PrEP، تحليل مقاومة، علاج ثلاثي كامل!",
+      "trap_ar": "PrEP (للسلبي) عبارة عن دواءين فقط؛ لما التحليل يطلع إيجابي أوقف PrEP فوراً واطلب تحليل مقاومة وابدأ علاج ثلاثي كامل.",
       "source": "PEBC 2026 Original QB (ID-08, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "A 2-drug PrEP regimen (TDF/FTC!) is ONLY for HIV-NEGATIVE prevention — it is incomplete, suboptimal therapy for established HIV infection and RAPIDLY breeds resistant virus (M184V/K65R)! Once a confirmed positive 4th-generation HIV test occurs on PrEP: (1) STOP 2-drug PrEP immediately (do NOT continue 2 drugs!), (2) order baseline HIV genotype resistance testing + viral load/CD4, and (3) link urgently to initiate a FULL 3-drug ART regimen (e.g., BIC/TAF/FTC or DTG + 2 NRTIs — pending genotype, avoid NNRTI-based or 2-drug starts!)!",
       "rule_en": "HIV Seroconversion on PrEP (Canadian PrEP Guideline): STOP 2-drug PrEP immediately + send HIV genotype resistance test, VL, & CD4 + start FULL 3-drug ART (high-barrier regimen like BIC/TAF/FTC or boosted DRV + 2 NRTIs while awaiting genotype!). NEVER continue 2-drug PrEP in confirmed HIV!",
       "rule_ar": "تحوّل تحليل HIV لإيجابي أثناء PrEP: أوقف PrEP فوراً، اطلب تحليل مقاومة (genotype)، ابدأ علاج HIV ثلاثي كامل! ممنوع الاستمرار على دواءين!",
-      "trap_en": "PrEP = 2 drugs (HIV-negative) | ART = 3 drugs (HIV-positive)! Positive test = stop PrEP + genotype + full 3-drug ART!",
+      "trap_en": "PrEP uses 2 drugs (HIV-negative), whereas ART uses 3 drugs (HIV-positive). A positive HIV test means STOP PrEP, send genotype resistance testing, and start full 3-drug ART.",
       "gold": true
     },
     {
@@ -11913,9 +11917,9 @@
       "source": "PEBC 2026 Original QB (ID-08, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "Per Canadian HIV Post-Exposure Prophylaxis (PEP) guidelines: PEP (start ideally within 72 hours × 28 days of a 3-drug regimen!) is indicated for moderate-to-high risk exposures (condomless receptive anal sex w/ detectable VL, needlestick w/ detectable VL, needle sharing, sexual assault by unknown status!). RECEIVING (insertive!) oral sex carries NEGLIGIBLE/zero HIV transmission risk → does NOT require PEP!",
-      "rule_en": "HIV PEP Eligibility (Canadian PEP Guideline): Start ≤72 HOURS × 28 DAYS (3-drug ART, e.g., TDF/FTC + DTG or RAL!). OFFER for → needle sharing, needlestick/mucous exposure w/ detectable/unknown HIV, condomless anal/vaginal sex w/ detectable/high-risk HIV, sexual assault! NO PEP needed → receiving oral sex (negligible risk!), intact skin contact, or partner with confirmed UNDETECTABLE VL (<200 copies/mL — U=U!)!",
-      "rule_ar": "دواعي PEP (خلال ≤72 ساعة لمدة 28 يوماً): وخز إبرة، مشاركة إبر، علاقة شرجية/مهبلية مع خطر مرتفع/فيروس غير مكبوت، اعتداء جنسي. لا يحتاج PEP ← استقبال جنس فموي (خطر مهمل)، جلد سليم، أو شريك فيروسه غير قابل للكشف (U=U)!",
+      "why_en": "Per Canadian HIV PEP guidelines, start PEP ideally within 72 h for 28 days (3-drug regimen) for moderate-to-high risk exposures (condomless receptive anal sex with detectable VL, needlestick with detectable VL, needle sharing, sexual assault by unknown status).\nReceiving (insertive) oral sex carries negligible/zero HIV transmission risk and does NOT require PEP.",
+      "rule_en": "HIV PEP Eligibility (Canadian PEP Guideline):\nStart ≤ 72 hours for 28 days (3-drug ART such as TDF/FTC with DTG or RAL).\nOffer for: needle sharing, needlestick/mucous exposure with detectable/unknown HIV, condomless anal/vaginal sex with detectable/high-risk HIV, or sexual assault.\nNO PEP needed for: receiving oral sex (negligible risk), intact skin contact, or partner with confirmed undetectable VL (< 200 copies/mL, U=U).",
+      "rule_ar": "دواعي PEP (خلال ≤ 72 ساعة لمدة 28 يوماً):\nوخز إبرة، مشاركة إبر، علاقة شرجية/مهبلية مع خطر مرتفع أو فيروس غير مكبوت، واعتداء جنسي.\nلا يحتاج PEP: استقبال جنس فموي (خطر مهمل)، جلد سليم، أو شريك فيروسه غير قابل للكشف (U=U).",
       "trap_en": "Notice the two 'NO PEP' exam answers: (1) receiving oral sex (negligible risk!), (2) partner confirmed undetectable (U=U!)!",
       "gold": true
     },
@@ -11972,8 +11976,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – ID-08 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Natural-membrane (LAMBSKIN) condoms have microscopic pores large enough for viruses — HIV, HBV, HSV, HPV — to pass right through! They prevent pregnancy only, providing ZERO HIV/STI protection! Latex, polyurethane (male or female/internal!), and polyisoprene condoms DO protect against HIV when paired with water- or silicone-based lubricants (and recall spermicide nonoxynol-9 causes mucosal irritation and can INCREASE HIV risk!).",
-      "rule_en": "HIV Barrier Protection Facts: PROTECTS → Latex, Polyurethane (external or internal!), Polyisoprene + water/silicone lubricant! ZERO HIV PROTECTION → Lambskin (natural membrane!) condoms & Nonoxynol-9 spermicide (causes mucosal micro-ulcers → ↑HIV risk!)!",
-      "rule_ar": "الحماية من HIV بالواقي: يحمي ← لاتكس، بولي يوريثان (رجالي/نسائي)، مزلق مائي أو سيليكون! لا يحمي ← lambskin (طبيعي) ومبيد النطاف nonoxynol-9 (يرفع خطر HIV!).",
+      "rule_en": "HIV Barrier Protection Facts:\nProtects: latex, polyurethane (external or internal), and polyisoprene condoms with water- or silicone-based lubricant.\nZero HIV protection: lambskin (natural membrane) condoms and nonoxynol-9 spermicide (causes mucosal micro-ulcers that raise HIV risk).",
+      "rule_ar": "الحماية من HIV بالواقي:\nيحمي: لاتكس، بولي يوريثان (رجالي/نسائي)، مع مزلق مائي أو سيليكون.\nلا يحمي: lambskin (طبيعي) ومبيد النطاف nonoxynol-9 (يرفع خطر HIV).",
       "trap_en": "Two PEBC HIV-prevention 'DO NOT PROTECT' favourites: (1) Lambskin condoms, (2) Nonoxynol-9 spermicide!",
       "gold": true
     },
