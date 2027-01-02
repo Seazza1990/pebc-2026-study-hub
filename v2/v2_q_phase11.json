@@ -17,17 +17,22 @@
         "E": "Febuxostat"
       },
       "ans": "A",
-      "why_ar": "HLA-B*5801 + allopurinol = SJS/TEN/DRESS.",
+      "why_ar": "(1) وجود الجين HLA-B*5801 بيرفع جداً خطر التفاعلات الجلدية الخطيرة (SCARs) زي SJS وTEN ومتلازمة DRESS عند أخذ دواء Allopurinol. (2) الجين ده أكتر انتشاراً في أصول شرق آسيا (زي الصينيين الهان والتايلانديين والكوريين) وبعض أصول أفريقية، عشان كده بنعمل فحص قبل بدء الألوبيورينول في الفئات عالية الخطورة، ولو إيجابي بنختار بديل زي febuxostat.",
       "wrong": {
-        "B": "naproxen مالوش علاقة بالجين ده.",
-        "C": "colchicine مالوش علاقة بالجين ده، آمن.",
-        "D": "probenecid آمن مع HLA-B*5801.",
-        "E": "febuxostat هو البديل الآمن لـallopurinol في HLA-B*5801."
+        "B": "Naproxen is not linked to HLA-B*5801 screening.\nنابروكسين ليس له ارتباط بفحص HLA-B*5801.",
+        "C": "Colchicine does not carry an HLA-B*5801 hypersensitivity warning.\nكولشيسين لا يحمل تحذيراً مرتبطاً بـ HLA-B*5801.",
+        "D": "Probenecid is not associated with HLA-B*5801-mediated SCARs.\nبروبينيسيد غير مرتبط بتفاعلات HLA-B*5801 الخطيرة.",
+        "E": "Febuxostat is actually the preferred alternative to allopurinol when HLA-B*5801 is positive.\nفيبوكسوستات هو أصلاً البديل المفضل للألوبيورينول عند إيجابية HLA-B*5801."
       },
-      "trap_ar": "carbamazepine (ده HLA-B*1502).",
+      "trap_ar": "متخلطش بين جينات الحساسية في الامتحان: 5801 مع allopurinol، و1502 مع carbamazepine، و5701 مع abacavir.",
       "source": "ACR/CRA gout",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The HLA-B*5801 allele strongly predicts severe cutaneous adverse reactions (SCARs)—including Stevens-Johnson syndrome (SJS), toxic epidermal necrolysis (TEN), and DRESS/allopurinol hypersensitivity syndrome—when exposed to ALLOPURINOL. (2) Prevalence is highest in Han Chinese, Thai, Korean, and some African populations, so screening is recommended before starting allopurinol in high-risk groups. Choose febuxostat or another non-allopurinol urate-lowering agent instead.",
+      "rule_en": "HLA-B*5801 positive = AVOID allopurinol (SJS/TEN/DRESS risk); pair with HLA-B*1502 = AVOID carbamazepine.",
+      "rule_ar": "تحليل HLA-B*5801 إيجابي = تجنب allopurinol (خطر SJS/TEN/DRESS)؛ اما HLA-B*1502 = تجنب carbamazepine.",
+      "trap_en": "Don't confuse HLA alleles on PEBC: HLA-B*5801 = allopurinol; HLA-B*1502 = carbamazepine (and phenytoin caution); HLA-B*5701 = abacavir.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-024",
@@ -41,17 +46,22 @@
         "E": "Oral opioid"
       },
       "ans": "A",
-      "why_ar": "topical first.",
+      "why_ar": "(1) في خشونة الركبة (Osteoarthritis) لما الأسيتامينوفين مع الإجراءات غير الدوائية (رياضة وإنقاص وزن) ما يكفوش، التوصية هي البدء بمضاد التهاب موضعي (زي diclofenac gel) الأول لأنه بيعطي تسكين موضعي فعال بأقل خطر جهازي على المعدة والقلب والكلى. (2) لو الموضعي ما جابش نتيجة، ننتقل لمضاد التهاب بالفم بحذر مع تقييم مخاطر المعدة والقلب والكلى (وإضافة حماية للمعدة عند الحاجة).",
       "wrong": {
-        "B": "الكورتيزون بالفم مش مستخدم في OA.",
-        "C": "الأدلة على glucosamine ضعيفة/متضاربة؛ الخطوة الجاية NSAID موضعي.",
-        "D": "للنقرس، مش للـOA.",
-        "E": "مش مفضّل في OA (فايدة قليلة، أضرار كتير)."
+        "B": "Systemic oral corticosteroids have no role in chronic osteoarthritis management.\nالكورتيزون بالفم ليس له دور في علاج خشونة المفاصل المزمنة.",
+        "C": "Glucosamine lacks consistent clinical benefit and is strongly discouraged for knee OA in modern guidelines.\nالجلوكوزامين غير مدعوم بأدلة قوية وغير موصى به لخشونة الركبة في الجايدلاينز الحديثة.",
+        "D": "Colchicine treats gout/pericarditis, not osteoarthritis.\nكولشيسين لعلاج النقرس والتهاب التامور وليس الخشونة.",
+        "E": "Oral opioids are avoided/last-line in chronic OA due to poor long-term efficacy and high harm/dependence risk.\nالأفيونات بالفم تُتجنب في الخشونة المزمنة لضعف الفعالية طويلة المدى ومخاطر الإدمان والأذى."
       },
-      "trap_ar": "glucosamine.",
+      "trap_ar": "كتير بيتسرعوا ويختاروا مسكن بالفم أو جلوكوزامين. دهان الديكلوفيناك دايماً قبل الأقراص في المفاصل السطحية زي الركبة واليد، والجلوكوزامين غير موصى به.",
       "source": "OARSI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For knee osteoarthritis (OA) when acetaminophen (plus core non-drug measures like exercise and weight loss) provides insufficient relief, guidelines recommend a TOPICAL NSAID (e.g., diclofenac gel) first because it delivers effective local analgesia with much lower systemic GI, cardiovascular, and renal toxicity than oral NSAIDs. (2) If topical NSAIDs fail, step up to an oral NSAID cautiously after assessing GI, CV, and renal risks (add gastroprotection if needed).",
+      "rule_en": "Knee OA stepwise analgesia: exercise/weight loss + acetaminophen, then TOPICAL NSAID (diclofenac), then oral NSAID (assess GI/CV/renal risk).",
+      "rule_ar": "علاج خشونة الركبة بالتدرج: رياضة وإنقاص وزن مع أسيتامينوفين، ثم NSAID موضعي (ديكلوفيناك)، ثم NSAID بالفم بحذر.",
+      "trap_en": "Many students jump straight to oral NSAIDs or popular supplements like glucosamine. Topical diclofenac always beats oral NSAIDs as the first step for superficial joints (knee/hand), and glucosamine is not recommended for knee OA.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-025",
@@ -65,17 +75,22 @@
         "E": "Colchicine"
       },
       "ans": "D",
-      "why_ar": "low dose.",
+      "why_ar": "(1) مرض polymyalgia rheumatica (PMR) يظهر بألم وتيبس صباحي في الكتفين والحوض عند كبار السن مع ارتفاع ESR وCRP، وبيستجيب بسرعة لجرعة منخفضة من بريدنيزون (12.5 إلى 25 مجم يومياً) يليها تقليل تدريجي بطيء على شهور. (2) فرّق بينه وبين التهاب الشريان الصدغي (GCA) اللي بيحتاج جرعة عالية (40 إلى 60 مجم يومياً أو حقن وريدي لو فيه أعراض بصرية) لحماية النظر.",
       "wrong": {
-        "A": "مش كفاية؛ PMR بيستجيب بشكل مميز لجرعة كورتيزون صغيرة.",
-        "B": "ممكن steroid-sparing بعدين، مش أول اختيار.",
-        "C": "الجرعة العالية للـgiant cell arteritis، مش PMR (12.5–25 mg يوميًا).",
-        "E": "مالوش دور في PMR."
+        "A": "NSAIDs alone do not adequately control PMR inflammation or prevent relapse.\nمضادات الالتهاب وحدها لا تسيطر على التهاب PMR.",
+        "B": "Methotrexate is a steroid-sparing adjunct for relapsing or high-risk patients, not initial monotherapy.\nالميثوتريكسات دواء مساعد لتقليل الكورتيزون في الحالات المتكررة، وليس الخط الأول.",
+        "C": "High-dose prednisone (~1 mg/kg or 40 to 60 mg/d) is for giant cell arteritis (GCA), not uncomplicated PMR.\nالجرعة العالية (1 مجم/كجم) لالتهاب الشريان الصدغي وليس PMR البسيط.",
+        "E": "Colchicine is ineffective for polymyalgia rheumatica.\nكولشيسين غير فعال في PMR."
       },
-      "trap_ar": "high dose.",
+      "trap_ar": "فخ المقارنة المشهور: PMR جرعة منخفضة (12.5 إلى 25)، أما GCA فجرعة عالية (40 إلى 60 مجم أو 1 مجم/كجم). متختارش الجرعة العالية إلا لو فيه أعراض التهاب الشريان الصدغي.",
       "source": "EULAR/ACR",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Polymyalgia rheumatica (PMR) presents with bilateral shoulder/hip aching and morning stiffness in older adults (typically 50+) with elevated ESR/CRP, and responds rapidly to LOW-dose prednisone (12.5 to 25 mg/day) followed by a slow, prolonged taper over months to years. (2) Contrast with giant cell arteritis (GCA / temporal arteritis), which requires HIGH-dose prednisone (40 to 60 mg/day, or IV methylprednisolone if visual loss) urgently to prevent blindness.",
+      "rule_en": "PMR = Low-dose prednisone (12.5 to 25 mg/d) with slow taper. GCA (temporal arteritis) = High-dose prednisone (40 to 60 mg/d or IV) urgently.",
+      "rule_ar": "PMR = بريدنيزون جرعة منخفضة (12.5 إلى 25 مجم يومياً) وتقليل بطيء. GCA (التهاب الشريان الصدغي) = جرعة عالية (40 إلى 60 مجم يومياً) فوراً.",
+      "trap_en": "Classic pair trap: PMR uses LOW-dose steroid (12.5 to 25 mg/d), whereas GCA uses HIGH-dose (40 to 60 mg/d or ~1 mg/kg). Don't pick 1 mg/kg unless GCA features (jaw claudication, headache, vision loss) are present.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-028",
@@ -89,17 +104,22 @@
         "E": "Yes, first-line"
       },
       "ans": "A",
-      "why_ar": "renal.",
+      "why_ar": "(1) البروبينيسيد (Probenecid) دواء مدر لحمض اليوريك (Uricosuric) وبيعتمد على كفاءة الكلى عشان يخرج حمض اليوريك في البول. (2) لما تصفية الكرياتينين (CrCl) تقل عن 30 مل/دقيقة، بيفقد فعاليته وبنتجنبه (وكمان بنتجنبه مع حصوات الكلى من حمض اليوريك). البديل هو مثبطات xanthine oxidase (زي allopurinol بجرعة قليلة أو febuxostat).",
       "wrong": {
-        "B": "مفيش شكل IV؛ والمشكلة الكلى.",
-        "C": "ممكن يُضاف لما الكلى كويسة بس، مش هنا.",
-        "D": "مش بيحل مشكلة عدم الفعالية في الكلى الضعيفة.",
-        "E": "البروبنسيد مش فعّال مع CrCl<30."
+        "B": "Probenecid is only available orally and remains ineffective in severe CKD regardless of route.\nالبروبينيسيد متوفر بالفم فقط وغير فعال في الفشل الكلوي الشديد.",
+        "C": "Combining with allopurinol does not overcome poor renal filtration for probenecid efficacy.\nإضافة الألوبيورينول لا تصلح عدم فعالية البروبينيسيد مع ضعف الكلى.",
+        "D": "Adding colchicine treats inflammation/flares and does not make probenecid work at CrCl < 30.\nإضافة الكولشيسين لا تجعل البروبينيسيد فعالاً مع CrCl أقل من 30.",
+        "E": "Allopurinol (started low and titrated) is first-line urate-lowering therapy, not probenecid, especially in CKD.\nالألوبيورينول بجرعة مبدئية قليلة هو الخط الأول، مش البروبينيسيد."
       },
-      "trap_ar": "none.",
+      "trap_ar": "افتكر كمان إن probenecid بيمنع إفراز البنسلين في الكلى وبيرفع سمية الميثوتريكسات.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Probenecid is a uricosuric agent that relies on adequate renal tubular function to increase urinary uric acid excretion. (2) When CrCl is less than 30 mL/min, uricosurics lose efficacy AND are avoided (and they are also contraindicated/avoided in patients with a history of uric acid kidney stones). Use xanthine oxidase inhibitors (allopurinol started low, or febuxostat) instead.",
+      "rule_en": "Probenecid (uricosuric): AVOID when CrCl < 30 mL/min or history of urate kidney stones (ineffective + stone risk).",
+      "rule_ar": "البروبينيسيد (مدر لليوريك): تجنبه لو CrCl أقل من 30 مل/دقيقة أو مع تاريخ حصوات كلى (غير فعال وبيزود الحصوات).",
+      "trap_en": "Also remember probenecid blocks tubular secretion of beta-lactams and raises methotrexate toxicity—double exam pearl!",
+      "gold": true
     },
     {
       "id": "RQ-MSK-035",
@@ -113,17 +133,22 @@
         "E": "Double allopurinol"
       },
       "ans": "A",
-      "why_ar": "الـ prophylaxis (colchicine) أول 3–6 شهور من الـ ULT. الـ ULT نفسه مدى الحياة غالبًا للوصول لـ urate < 360 µmol/L.",
+      "why_ar": "(1) عند بدء دواء خفض اليوريك زي allopurinol، نزول اليوريك ممكن يحرك البلورات ويسبب نوبات حادة؛ عشان كده بندي وقاية (كولشيسين جرعة قليلة أو NSAID) أول 3 إلى 6 شهور فقط. (2) بعد سنة من الاستقرار والوصول لهدف اليوريك (أقل من 360 micromol/L) وبدون أي نوبات، نوقف الكولشيسين الوقائي ونستمر على الألوبيورينول على المدى الطويل.",
       "wrong": {
-        "B": "هتحصل flares تاني.",
-        "C": "colchicine مش محتاج مدى الحياة.",
-        "D": "allopurinol لازم يكمل للحفاظ على الـ urate.",
-        "E": "المريض وصل للهدف ومفيش نوبات؛ مفيش داعي نزوّد."
+        "B": "Stopping allopurinol allows uric acid to rise again and flares/joint damage to recur.\nإيقاف الألوبيورينول بيخلي حمض اليوريك يعلى تاني والنوبات وتآكل المفاصل ترجع.",
+        "C": "Continuing colchicine indefinitely exposes the patient to unnecessary toxicity and drug interactions once stable at target.\nالاستمرار على الكولشيسين مدى الحياة بيعرض المريض لسمية وتفاعلات دوائية بدون داعي بعد استقرار الحالة.",
+        "D": "Stopping both removes essential long-term urate control.\nإيقاف الدواءين معاً بيضيع السيطرة طويلة المدى على النقرس.",
+        "E": "Serum urate is already at target without flares, so doubling allopurinol is unnecessary.\nاليوريك بالفعل عند الهدف وبدون نوبات، فلا داعي لمضاعفة الجرعة."
       },
-      "trap_ar": "\"keep same\" علشان كويس؛ بس colchicine لازم يتوقف.",
+      "trap_ar": "متخلطش بين وقف الوقاية (الكولشيسين) ووقف العلاج الأساسي (الألوبيورينول). إيقاف الألوبيورينول بيرجع اليوريك يعلى والنوبات ترجع.",
       "source": "ACR 2020 / TC · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When starting urate-lowering therapy (ULT) such as allopurinol, rapid drops in serum urate can mobilize joint crystals and trigger flares; therefore, flare prophylaxis (low-dose colchicine, NSAID, or low-dose prednisone) is given for the first 3 to 6 months (longer only if flares persist or urate is not yet at target). (2) Once the patient has reached target urate (<360 micromol/L) and has been flare-free for several months after 1 year, STOP colchicine prophylaxis and CONTINUE allopurinol long-term.",
+      "rule_en": "Gout ULT prophylaxis = 3 to 6 months (colchicine/NSAID) when starting allopurinol; STOP prophylaxis once at target and flare-free; CONTINUE ULT long-term.",
+      "rule_ar": "وقاية النقرس عند بدء ULT = 3 إلى 6 شهور (كولشيسين أو NSAID)؛ أوقف الوقاية بعد الوصول للهدف واستقرار النوبات، واستمر على allopurinol مدى الحياة غالباً.",
+      "trap_en": "Do not confuse \"stop prophylaxis\" with \"stop allopurinol.\" Stopping allopurinol causes serum urate to rebound and flares/tophi to return!",
+      "gold": true
     },
     {
       "id": "RQ-MSK-036",
@@ -137,17 +162,22 @@
         "E": "Fixed 300 mg for everyone"
       },
       "ans": "B",
-      "why_ar": "treat-to-target: الهدف urate < 360 µmol/L (< 300 لو tophi).",
+      "why_ar": "(1) الإرشادات الحديثة للنقرس تتبع مبدأ العلاج للوصول لهدف (Treat-to-target): نبدأ الألوبيورينول بجرعة منخفضة (100 مجم يومياً أو أقل، وأقل في أمراض الكلى زي 50 مجم) لتقليل النوبات المبكرة وخطر الحساسية الشديدة. (2) نزود الجرعة بالتدريج كل 2 إلى 5 أسابيع حسب تحليل حمض اليوريك لحد ما نوصل للهدف (أقل من 360 micromol/L، أو أقل من 300 لو فيه tophi).",
       "wrong": {
-        "A": "مش لازم الحد الأقصى.",
-        "C": "الأعراض مش الهدف.",
-        "D": "الكرياتينين مش هدف المعايرة؛ الهدف يوريك <360 µmol/L.",
-        "E": "مش جرعة ثابتة؛ بنبدأ قليل ونزوّد لحد ما اليوريك يوصل للهدف."
+        "A": "Titrating blindly to the maximum dose without checking urate exposes patients to avoidable toxicity.\nرفع الجرعة للحد الأقصى بدون متابعة اليوريك بيعرّض المريض لسمية بدون داعي.",
+        "C": "Dose titration is driven by biochemical serum urate target (<360 micromol/L), not absence of acute pain alone.\nتعديل الجرعة يعتمد على رقم اليوريك في الدم (أقل من 360) مش اختفاء الأعراض فقط.",
+        "D": "We never intentionally raise doses until kidney injury (creatinine rise) happens.\nأكيد مش بنرفع الجرعة لحد ما الكرياتينين يعلى ويحصل ضرر بالكلى.",
+        "E": "Fixed 300 mg/day is unsafe to initiate in CKD and fails to reach target urate in many patients.\nالجرعة الثابتة 300 مجم غير آمنة كبدء في الكلى وغير كافية لكثير من المرضى."
       },
-      "trap_ar": "\"max dose\".",
+      "trap_ar": "جرعة \"300 مجم ثابتة للجميع\" ممارسة قديمة غلط: عالية على مريض الكلى (ترفع خطر الحساسية الخطيرة) وقليلة على مرضى كتير محتاجين جرعة أعلى للوصول للهدف.",
       "source": "ACR 2020 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Modern gout guidelines follow a TREAT-TO-TARGET strategy: start allopurinol at a LOW dose (100 mg/day or less; lower such as 50 mg/day in moderate-to-severe CKD) to minimize both early flares and hypersensitivity risk (AHS/SCAR). (2) Increase gradually every 2 to 5 weeks guided by serum urate until achieving target (<360 micromol/L, or <300 micromol/L for severe tophaceous gout).",
+      "rule_en": "Allopurinol Treat-to-Target: start <=100 mg/d (<=50 mg/d in CKD), titrate q2 to 5 wk to serum urate <360 micromol/L (<300 if tophi).",
+      "rule_ar": "جرعة الألوبيورينول: ابدأ بـ 100 مجم يومياً أو أقل (50 مجم في الكلى)، وزود كل 2 إلى 5 أسابيع لهدف يوريك أقل من 360 micromol/L (أو أقل من 300 مع tophi).",
+      "trap_en": "Fixed \"300 mg/day for everyone\" (option E) is an outdated habit—it overdoses CKD patients (raising SCAR risk) and under-treats many patients who need 400 to 600 mg/d to hit target.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-043",
@@ -161,17 +191,22 @@
         "E": "Hydrochlorothiazide"
       },
       "ans": "B",
-      "why_ar": "ASA جرعة صغيرة، thiazide/loop، niacin، cyclosporine، كحول، fructose، obesity، CKD.",
+      "why_ar": "(1) عوامل الخطر المعروفة لارتفاع حمض اليوريك والنقرس بتشمل: الأسبرين بجرعة صغيرة، مدرات الثيازيد واللوب (زي HCTZ)، النياسين، السيكلوسبورين، البيرازيناميد، السمنة، أمراض الكلى، الكحول (خصوصاً البيرة)، اللحوم الحمراء والمأكولات البحرية، والفركتوز. (2) الخمول لوحده ليس من عوامل الخطر الدوائية أو الأيضية المباشرة المعروفة لرفع اليوريك.",
       "wrong": {
-        "A": "الأسبرين بجرعة قليلة بيرفع اليوريك فعلًا، فمش هو الاستثناء.",
-        "C": "السمنة عامل خطر قوي.",
-        "D": "niacin بيرفع اليوريك فعلًا.",
-        "E": "الثيازيد بيرفع اليوريك فعلًا."
+        "A": "Low-dose ASA reduces renal uric acid secretion and IS a recognized risk factor for hyperuricemia/gout.\nالأسبرين بجرعة صغيرة يقلل إفراز اليوريك في الكلى وهو فعلاً عامل خطر معروف.",
+        "C": "Obesity increases urate production and reduces renal urate clearance, strongly raising gout risk.\nالسمنة تزيد إنتاج اليوريك وتقلل التخلص منه فهي عامل خطر قوي.",
+        "D": "Niacin impairs renal uric acid excretion and is a well-known drug trigger of gout.\nالنياسين يقلل إخراج اليوريك وهو مسبب دوائي معروف للنقرس.",
+        "E": "Hydrochlorothiazide (thiazide diuretic) is one of the most common drug causes of hyperuricemia and gout flares.\nالهيدروكلوروثيازيد من أشهر الأدوية المسببة لارتفاع اليوريك ونوبات النقرس."
       },
-      "trap_ar": "low-dose ASA (فعلًا بيرفع).",
+      "trap_ar": "انتبه للفرق: الأسبرين بجرعة صغيرة يرفع اليوريك (يقلل إخراجه من الكلى) وده المهم في مرضى القلب والنقرس.",
       "source": "ACR 2020 · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Recognized pharmacological and metabolic risk factors for hyperuricemia and gout include low-dose ASA, thiazide and loop diuretics (HCTZ, furosemide), niacin, cyclosporine/tacrolimus, pyrazinamide, ethambutol, obesity, CKD, alcohol (especially beer), purine-rich foods, and fructose. (2) Sedentary lifestyle alone is NOT a classic independent pharmacologic/metabolic risk factor listed in the same category.",
+      "rule_en": "Drugs raising uric acid (CAN SLAP / classic list): Low-dose ASA, Thiazide/Loop diuretics, Niacin, Cyclosporine, Pyrazinamide, Ethambutol, Alcohol.",
+      "rule_ar": "الأدوية التي ترفع اليوريك: الأسبرين بجرعة صغيرة، مدرات الثيازيد واللوب، النياسين، السيكلوسبورين، البيرازيناميد، الإيثامبوتول، الكحول.",
+      "trap_en": "Pay attention to \"low-dose ASA\" (raises urate via reduced renal secretion) vs \"high-dose ASA\" (mildly lowers urate—rarely used now).",
+      "gold": true
     },
     {
       "id": "RQ-MSK-044",
@@ -185,17 +220,22 @@
         "E": "Low-dose colchicine"
       },
       "ans": "C",
-      "why_ar": "ULT مش علاج للنوبة؛ لو المريض عليه يكمله.",
+      "why_ar": "(1) الخط الأول لعلاج نوبة النقرس الحادة هي مضادات الالتهاب: NSAIDs، أو الكولشيسين بجرعة منخفضة، أو الكورتيزون (بالفم، أو حقن داخل المفصل لو مفصل أو اتنين كبار). (2) بدء دواء خفض اليوريك (allopurinol) مش علاج للنوبة الحادة؛ لأنه مش مسكن وتغيير مستوى اليوريك ممكن يسوء النوبة (لكن لو المريض بياخده بالفعل، يكمله عادي وما يوقفوش).",
       "wrong": {
-        "A": "أول خط لمفصل واحد.",
-        "B": "أول خط، خصوصًا لو NSAID/colchicine مش مناسبين.",
-        "D": "NSAID أول خط للنوبة، فمش هو الاستثناء.",
-        "E": "أول خط للنوبة لو بدأ بدري (خلال 36 ساعة)."
+        "A": "Intra-articular corticosteroid injection IS a first-line acute gout treatment (especially for 1 to 2 large joints).\nحقن الكورتيزون داخل المفصل خط أول فعلاً للنوبة الحادة في مفصل أو اتنين.",
+        "B": "Oral prednisone IS a first-line acute gout treatment (preferred in CKD or GI/CV contraindications to NSAIDs).\nالبريدنيزون بالفم خط أول فعلاً للنوبة الحادة (مفضل في مرضى الكلى).",
+        "D": "NSAIDs (e.g., naproxen, indomethacin, celecoxib) ARE first-line acute gout therapy if no contraindications.\nمضادات الالتهاب غير الستيرويدية خط أول فعلاً إذا لا توجد موانع.",
+        "E": "Low-dose colchicine (1.2 mg then 0.6 mg 1 h later, within 36 h) IS a first-line acute gout treatment.\nالكولشيسين بجرعة منخفضة (1.2 ثم 0.6 مجم بعد ساعة خلال 36 ساعة) خط أول فعلاً."
       },
-      "trap_ar": "يوقف allopurinol وقت النوبة — غلط.",
+      "trap_ar": "المهم هنا إن الألوبيورينول نفسه مش دواء لعلاج الألم والالتهاب في النوبة الحادة؛ الخط الأول هو مضادات الالتهاب فقط.",
       "source": "ACR 2020 · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) First-line treatments for an ACUTE gout flare are anti-inflammatory agents: NSAIDs, low-dose colchicine, or corticosteroids (oral, or intra-articular for 1 to 2 large joints). (2) Starting urate-lowering therapy (allopurinol) is NOT an acute flare treatment—it provides no rapid pain relief and shifting urate levels can worsen/prolong flares (though if the patient is ALREADY taking allopurinol, continue it during the flare).",
+      "rule_en": "Acute gout = NSAID, low-dose colchicine, or steroid. Allopurinol = chronic prevention (CONTINUE if already on it; NOT used to treat acute pain).",
+      "rule_ar": "النوبة الحادة = NSAID أو كولشيسين قليل أو كورتيزون. الألوبيورينول = وقاية مزمنة (يكمله لو عليه، ومش علاج للألم الحاد).",
+      "trap_en": "Notice the parenthetical nuance: modern ACR guidelines allow conditionally starting ULT during a flare WITH anti-inflammatory cover if follow-up is uncertain, yet starting allopurinol alone is NEVER a first-line acute flare treatment.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-047",
@@ -209,17 +249,22 @@
         "E": "Colchicine"
       },
       "ans": "B",
-      "why_ar": "bone marrow suppression.",
+      "why_ar": "(1) الألوبيورينول بيثبط إنزيم xanthine oxidase، وهو نفس الإنزيم اللي بيكسر ويبطل مفعول 6-MP (المادة الفعالة للـ azathioprine). (2) جمعهم مع بعض يؤدي لتراكم خطير من 6-MP وبيسبب تثبيط حاد ومميت لنخاع العظم (pancytopenia). الحل: تجنب التوليفة أو تخفيض جرعة azathioprine/6-MP إلى الربع أو الثلث (تقليل نحو 75%) مع مراقبة CBC عن قرب.",
       "wrong": {
-        "A": "مفيش تداخل مهم.",
-        "C": "التداخل بسيط (ممكن يرفع اليوريك)، مش خطير زي azathioprine.",
-        "D": "مفيش تداخل مهم.",
-        "E": "بيتستخدموا مع بعض."
+        "A": "Levothyroxine has no major metabolic interaction with allopurinol.\nليفوثيروكسين ليس له تفاعل خطير مع ألوبيورينول.",
+        "C": "Furosemide can raise uric acid (opposing gout control), not cause life-threatening xanthine oxidase toxicity.\nفيوروسيميد يرفع اليوريك لكن ملوش تفاعل خطير مع إنزيم الألوبيورينول.",
+        "D": "Acetaminophen does not undergo xanthine oxidase metabolism and is safe with allopurinol.\nالأسيتامينوفين لا يتفاعل مع الألوبيورينول.",
+        "E": "Colchicine is commonly and safely co-prescribed with allopurinol during the first 3 to 6 months for flare prophylaxis.\nالكولشيسين يُصرف بأمان مع الألوبيورينول أول 3 إلى 6 شهور للوقاية."
       },
-      "trap_ar": "colchicine.",
+      "trap_ar": "افتكر إن febuxostat كمان مثبط لـ xanthine oxidase وله نفس التفاعل القاتل وممنوع مع AZA و6-MP.",
       "source": "CPS · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Allopurinol inhibits xanthine oxidase, the exact enzyme responsible for inactivating 6-mercaptopurine (6-MP, the active metabolite of azathioprine). (2) Co-administration leads to dangerous accumulation of 6-MP, causing severe, potentially fatal bone marrow suppression (pancytopenia/agranulocytosis). Avoid the combination, or reduce the azathioprine/6-MP dose by approximately 67% to 75% (to 25% to 33% of usual dose) with close CBC monitoring.",
+      "rule_en": "Allopurinol + Azathioprine / 6-MP = severe myelosuppression via xanthine oxidase inhibition. Avoid OR cut AZA/6-MP to 25% to 33%.",
+      "rule_ar": "الألوبيورينول مع Azathioprine أو 6-MP = تثبيط خطير لنخاع العظم. تجنبهما معاً أو خفّض جرعة AZA إلى الربع أو الثلث.",
+      "trap_en": "Remember febuxostat is ALSO a xanthine oxidase inhibitor and shares this exact fatal interaction (contraindicated with azathioprine/6-MP)!",
+      "gold": true
     },
     {
       "id": "RQ-MSK-052",
@@ -233,17 +278,22 @@
         "E": "Stop allopurinol"
       },
       "ans": "D",
-      "why_ar": "كلى ضعيفة: NSAIDs ممنوعة، colchicine يتجنب/جرعة قليلة جداً → steroid. ماتوقفش allopurinol أثناء الـ flare.",
+      "why_ar": "(1) مع قصور الكلى الشديد (CrCl أقل من 25 مل/دقيقة)، بنتجنب NSAIDs تماماً لخطر الفشل الكلوي الحاد، وبنتجنب جرعة الكولشيسين العادية لخطر التسمم بسبب تراكمه في الكلى. (2) عشان كده كورس قصير من بريدنيزون بالفم (مثلاً 30 إلى 35 مجم يومياً لمدة 5 أيام) هو الأأمن والأكثر فعالية. والأهم: استمر على الألوبيورينول اللي المريض بياخده بالفعل أثناء النوبة!",
       "wrong": {
-        "A": "NSAID ممنوع مع CrCl <25 (يسوّء الكلى).",
-        "B": "غلط؛ toxicity في الكلى.",
-        "C": "غلط؛ nephrotoxic.",
-        "E": "غلط؛ وقفه بيعمل تذبذب في uric acid."
+        "A": "Indomethacin is an NSAID and can precipitate acute kidney injury in CrCl < 25 mL/min.\nالإندوميثاسين من NSAIDs وبيسبب تدهوراً حاداً بالكلى مع CrCl أقل من 25.",
+        "B": "Full-dose acute colchicine risks severe myelosuppression and neuromyotoxicity when CrCl < 30 mL/min.\nالجرعة الكاملة للكولشيسين خطر جداً في الكلى الضعيفة بسبب تراكم الدواء.",
+        "C": "Naproxen is nephrotoxic in severe CKD and should be avoided.\nنابروكسين يؤذي الكلى مع CrCl أقل من 25 ولازم نتجنبه.",
+        "E": "Never stop established allopurinol during an acute flare; urate shifts can worsen and prolong inflammation.\nممنوع وقف الألوبيورينول أثناء النوبة الحادة لأن تذبذب اليوريك بيزود الالتهاب."
       },
-      "trap_ar": "وقف allopurinol وقت الـ flare.",
+      "trap_ar": "فخ مزدوج: إما يختار مسكن مع كلى تعبانة، أو يختار وقف الألوبيورينول (خطأ كلاسيكي يطيل النوبة).",
       "source": "ACR 2020 / TC Gout · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In severe CKD (CrCl less than 25 mL/min), NSAIDs (indomethacin, naproxen) are avoided due to acute kidney injury risk, and standard-dose colchicine risks severe toxicity because of reduced renal clearance. (2) A short course of oral prednisone (e.g., 30 to 35 mg/day for 5 days) is the safest effective acute treatment. Importantly, CONTINUE his existing allopurinol during the flare so serum urate does not swing wildly.",
+      "rule_en": "Acute gout + CrCl < 25 + already on allopurinol = Short oral prednisone course AND CONTINUE allopurinol (avoid NSAIDs and full-dose colchicine).",
+      "rule_ar": "نوبة نقرس حادة مع CrCl أقل من 25 وعلى ألوبيورينول = كورس بريدنيزون قصير بالفم واستمر على الألوبيورينول (تجنب NSAIDs والكولشيسين الكامل).",
+      "trap_en": "Double PEBC trap: candidates pick naproxen/indomethacin ignoring CrCl < 25, OR pick \"stop allopurinol\" (classic error that prolongs flares via urate fluctuation).",
+      "gold": true
     },
     {
       "id": "RQ-MSK-053",
@@ -257,17 +307,22 @@
         "E": "Halve the dose"
       },
       "ans": "C",
-      "why_ar": "أي rash مع allopurinol → وقف فوراً (HLA-B*5801 = خطر SCAR). البديل بعدين: febuxostat (تحذير CV).",
+      "why_ar": "(1) ظهور أي طفح جلدي جديد مع الألوبيورينول يستوجب إيقاف الدواء فوراً والتقييم الطبي العاجل لأنه ممكن يكون بداية حساسية قاتلة زي متلازمة AHS أو DRESS أو SJS أو TEN. (2) ممنوع تكمل الدواء مع مضاد هيستامين أو تقسم الجرعة أو تبدأ إزالة حساسية فوراً؛ بعد التعافي نتحول لبديل زي febuxostat.",
       "wrong": {
-        "A": "غلط؛ مش خطوة أولى.",
-        "B": "أي طفح مع allopurinol ممكن يبقى بداية SJS/TEN/DRESS؛ لازم يتوقف فورًا.",
-        "D": "غلط؛ بيغطي تفاقم خطير.",
-        "E": "تقليل الجرعة مش بيمنع التفاعل المناعي الخطير؛ لازم إيقاف."
+        "A": "Desensitization is contraindicated/unsafe during an acute suspected SCAR or hypersensitivity reaction.\nإزالة الحساسية غير آمنة وممنوعة أثناء طفح حاد مشكوك فيه.",
+        "B": "Continuing allopurinol risks rapid progression to fatal SJS/TEN or DRESS syndrome.\nالاستمرار على الدواء يعرض المريض لتطور سريع لحساسية جلدية قاتلة.",
+        "D": "Antihistamines cannot halt immune-mediated severe cutaneous adverse reactions (SCARs).\nمضادات الهيستامين لا توقف التفاعلات الجلدية المناعية الخطيرة.",
+        "E": "Hypersensitivity reactions are not safely prevented by halving the dose; stop immediately.\nتفاعل الحساسية مش بيتعالج بنص الجرعة؛ لازم الوقف الفوري."
       },
-      "trap_ar": "\"monitor\" لأن الـ rash شكله خفيف.",
+      "trap_ar": "الطفح اللي شكله بسيط مع الألوبيورينول ممكن يتحول بسرعة لمتلازمة قاتلة، فمفيش أي مجال للانتظار أو المتابعة.",
       "source": "Product monograph / ACR 2020 · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Any NEW skin rash developing on allopurinol warrants IMMEDIATE discontinuation and prompt medical evaluation because it may herald life-threatening allopurinol hypersensitivity syndrome (AHS) / DRESS / SJS / TEN. (2) Never try to \"treat through\" the rash with antihistamines, halve the dose, or immediately desensitize; once resolved, switch to an alternative urate-lowering drug (e.g., febuxostat, mindful of CV warning).",
+      "rule_en": "Allopurinol + ANY new rash = STOP immediately and refer urgently (SJS/TEN/DRESS risk). Do NOT rechallenge.",
+      "rule_ar": "ألوبيورينول مع أي طفح جلدي جديد = أوقفه فوراً وحوّله للتقييم العاجل (خطر SJS/TEN/DRESS). لا تعيد التجربة.",
+      "trap_en": "Mild-looking rashes on allopurinol can escalate rapidly into SJS/TEN/DRESS with multi-organ failure—zero tolerance for \"watch and wait.\"",
+      "gold": true
     },
     {
       "id": "RQ-MSK-061",
@@ -281,17 +336,22 @@
         "E": "A short course of oral prednisone (e.g., 30–35 mg daily for 5 days)"
       },
       "ans": "E",
-      "why_ar": "مع CrCl أقل من 30: الـ NSAIDs ممنوعة تقريباً، والـ colchicine لازم تقليل كبير أو تجنب. الكورتيزون بالفم هو الأأمن للنوبة الحادة. الـ ULT مش علاج للنوبة.",
+      "why_ar": "(1) في نوبة نقرس حادة مع CrCl = 29 مل/دقيقة (أقل من 30)، نتجنب مضادات الالتهاب (نابروكسين) لحماية الكلى، ونتجنب جرعة الكولشيسين الكاملة أو المتكررة كل ساعة (طريقة قديمة سامة!). (2) كورس قصير من بريدنيزون بالفم (مثلاً 30 إلى 35 مجم يومياً لمدة 5 أيام) هو الأنسب والأأمن. ولا نبدأ ألوبيورينول أو فيبوكسوستات لعلاج الألم الحاد.",
       "wrong": {
-        "A": "غلط: الجرعة العالية القديمة من colchicine سامة، ومع ضعف الكلى لازم تقليل أو تجنب.",
-        "B": "غلط: febuxostat بيقلل اليوريك على المدى الطويل، ومش بيعالج النوبة الحادة.",
-        "C": "غلط: allopurinol مش لعلاج النوبة، ولو اتبدأ بيبدأ بجرعة قليلة جداً مع ضعف الكلى.",
-        "D": "غلط: الـ NSAIDs بتأذي الكلى، ومع CrCl 29 بتتجنب."
+        "A": "Repeated hourly colchicine is obsolete/toxic and especially dangerous at CrCl 29 mL/min.\nتكرار الكولشيسين كل ساعة نظام قديم وسام وخطير جداً مع CrCl = 29.",
+        "B": "Febuxostat is chronic urate-lowering therapy, not acute anti-inflammatory pain relief.\nفيبوكسوستات دواء وقاية مزمن لخفض اليوريك وليس لعلاج الألم الحاد.",
+        "C": "Starting allopurinol 300 mg in CKD and during an acute flare is doubly wrong (too high a start dose + not an acute flare drug).\nبدء ألوبيورينول 300 مجم غلط من ناحيتين: جرعة عالية على الكلى ومش علاج للنوبة الحادة.",
+        "D": "Naproxen risks acute kidney injury in severe renal impairment (CrCl < 30 mL/min).\nنابروكسين يعرض الكلى لأذى حاد مع CrCl أقل من 30."
       },
-      "trap_ar": "اختيار دوا خفض اليوريك لنوبة حادة.",
+      "trap_ar": "الخيار A حاطط النظام القديم السام (\"كل ساعة\")؛ النظام الحديث 1.2 مجم ثم 0.6 مجم مرة واحدة بعد ساعة (ونتجنبه مع CrCl أقل من 30).",
       "source": "ACR 2020 gout; colchicine monograph; RxFiles · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In an acute gout flare with CrCl 29 mL/min (<30 mL/min), NSAIDs (naproxen) are avoided for acute kidney injury risk, and full/escalating colchicine doses risk life-threatening toxicity (note \"every hour\" is also an obsolete toxic regimen!). (2) A short course of oral prednisone (e.g., 30 to 35 mg/day for 5 days) is safest and most appropriate. Do not initiate allopurinol/febuxostat alone as acute pain treatment.",
+      "rule_en": "Acute gout + CrCl < 30 mL/min = Short oral prednisone (or intra-articular steroid). Avoid NSAIDs and aggressive colchicine.",
+      "rule_ar": "نوبة نقرس حادة مع CrCl أقل من 30 = بريدنيزون بالفم لفترة قصيرة (أو حقن مفصلي). تجنب NSAIDs والكولشيسين العالي.",
+      "trap_en": "Notice option A also sneaks in the obsolete \"0.6 mg every hour\" regimen—modern AGREE dosing is 1.2 mg then 0.6 mg once 1 h later (and avoid/sharply reduce if CrCl < 30).",
+      "gold": true
     },
     {
       "id": "RQ-MSK-063",
@@ -305,17 +365,22 @@
         "E": "Allopurinol causes hyperkalemia with azathioprine"
       },
       "ans": "C",
-      "why_ar": "الـ xanthine oxidase بيكسّر azathioprine/6-MP. allopurinol (وfebuxostat) بيوقفه → المستوى يعلى → pancytopenia خطيرة. لازم تقليل جرعة azathioprine لربعها لتلتها ومراقبة CBC، أو بديل.",
+      "why_ar": "(1) الأزوثيوبرين (Azathioprine) بيتحول في الجسم لـ 6-MP، وبيتكسر عن طريق إنزيم xanthine oxidase. (2) الألوبيورينول (وكذلك febuxostat) بيوقف الإنزيم ده، فبتتراكم المادة السامة وتعمل تثبيطاً حاداً لنخاع العظم (pancytopenia). تجنبهما معاً أو خفّض جرعة azathioprine إلى نحو 25% إلى 33% مع متابعة CBC باستمرار.",
       "wrong": {
-        "A": "غلط: العكس؛ المستوى بيعلى مش بيقل.",
-        "B": "غلط: في تفاعل خطير ومعروف بيرفع مستوى azathioprine وبيضرب نخاع العظم.",
-        "D": "غلط: المشكلة نخاع العظم مش الضغط.",
-        "E": "غلط: مفيش تأثير على البوتاسيوم."
+        "A": "Allopurinol markedly INCREASES, not decreases, toxic active metabolite levels of azathioprine.\nالألوبيورينول بيرفع مستوى نواتج azathioprine السامة جداً مش بيقلله.",
+        "B": "This is one of the highest-severity classic drug interactions in pharmacy practice.\nده من أخطر التفاعلات الدوائية الكلاسيكية في الصيدلة.",
+        "D": "Hypertension is not the mechanism/concern of the allopurinol-azathioprine interaction.\nارتفاع الضغط ليس هو مشكلة هذا التفاعل.",
+        "E": "Hyperkalemia is not caused by combining allopurinol and azathioprine.\nارتفاع البوتاسيوم ليس نتيجة هذا التفاعل."
       },
-      "trap_ar": "افتكار إن allopurinol آمن مع كل الأدوية.",
+      "trap_ar": "انتبه لاتجاه التفاعل! الخيار A بيقول \"بيقلل المستوى\"؛ والحقيقة إنه بيرفع مستوى 6-MP السام بشكل خطير.",
       "source": "Azathioprine/allopurinol monographs · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Azathioprine is converted to 6-mercaptopurine (6-MP), which is metabolized and inactivated by xanthine oxidase. (2) Allopurinol (and febuxostat) inhibits xanthine oxidase, causing severe accumulation of 6-MP and life-threatening bone marrow toxicity (pancytopenia). Avoid the combination, or reduce azathioprine to about 25% to 33% (one-quarter to one-third) with frequent CBC monitoring.",
+      "rule_en": "Xanthine oxidase inhibitors (allopurinol, febuxostat) + azathioprine/6-MP = severe pancytopenia. Cut AZA to 25% to 33% or avoid.",
+      "rule_ar": "مثبطات xanthine oxidase (ألوبيورينول أو فيبوكسوستات) مع azathioprine/6-MP = تثبيط خطير لنخاع العظم. خفض الجرعة للربع أو الثلث أو تجنبهما.",
+      "trap_en": "Watch direction of the interaction! Option A says \"lowers levels\"—in reality it dramatically RAISES toxic 6-MP levels.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-072",
@@ -329,17 +394,22 @@
         "E": "Start low (≤100 mg/day, lower in CKD) and titrate gradually to a target serum urate (<360 µmol/L)"
       },
       "ans": "E",
-      "why_ar": "treat-to-target: نبدأ بجرعة صغيرة (يقلّل الهجمات وخطر الحساسية) ونزود كل 2–4 أسابيع لحد urate <360 (أو <300 لو فيه tophi). مع وقاية colchicine/NSAID أول 6 شهور.",
+      "why_ar": "(1) ابدأ الألوبيورينول بجرعة قليلة (100 مجم يومياً أو أقل، وأقل في الكلى زي 50 مجم) لتقليل خطر الحساسية والنوبات المبكرة، وزوّد الجرعة بالتدريج كل 2 إلى 5 أسابيع لحد ما توصل لهدف حمض اليوريك في الدم أقل من 360 micromol/L (أقل من 300 لو فيه tophi).",
       "wrong": {
-        "A": "غلط: allopurinol علاج وقائي مزمن.",
-        "B": "غلط: الهدف في الجايدلاين رقم محدد للتحليل، مش نسبة تقليل.",
-        "C": "غلط: بنزود حسب الهدف مش للحد الأقصى أوتوماتيك.",
-        "D": "غلط: البداية العالية بتزوّد الهجمات والحساسية."
+        "A": "Allopurinol is chronic daily therapy, NOT an acute-flare-only medicine.\nالألوبيورينول علاج يومي مزمن مش دواء بيتاخد وقت النوبة فقط.",
+        "B": "The goal is an absolute serum urate <360 micromol/L (not an arbitrary 50% reduction).\nالهدف رقم ثابت أقل من 360 micromol/L مش نسبة 50%.",
+        "C": "Do not force maximum doses if the serum urate target is already reached.\nلا نرفع للحد الأقصى طالما وصلنا لهدف اليوريك المطلوب.",
+        "D": "Never start high and step down; starting high raises hypersensitivity syndrome and acute flare risk.\nممنوع البدء بجرعة عالية وتقليلها بعدين؛ ده بيرفع خطر الحساسية والنوبات."
       },
-      "trap_ar": "نسيان treat-to-target.",
+      "trap_ar": "الخيار B (\"ينزل بنسبة 50%\") رقم مفبرك؛ الهدف الحقيقي رقم ثابت أقل من 360 micromol/L (حوالي 6 mg/dL).",
       "source": "ACR 2020 gout (used in Canada) · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Start allopurinol at a low dose (100 mg/day or less; lower in CKD, e.g., 50 mg/day) to lower hypersensitivity and early flare risk, and titrate gradually (every 2 to 5 weeks) to achieve a target serum urate BELOW 360 micromol/L (below 300 micromol/L for tophaceous/severe gout).",
+      "rule_en": "Allopurinol dosing: start <=100 mg/d (lower in CKD) and titrate to target serum urate <360 micromol/L (<300 if tophi).",
+      "rule_ar": "جرعة الألوبيورينول: ابدأ بـ 100 مجم يومياً أو أقل وزود بالتدريج لهدف يوريك أقل من 360 micromol/L (أقل من 300 مع tophi).",
+      "trap_en": "Option B (\"falls by 50%\") is a fabricated percentage target; the real biochemical goal is an absolute serum urate <360 micromol/L (~6 mg/dL).",
+      "gold": true
     },
     {
       "id": "RQ-MSK-073",
@@ -353,17 +423,22 @@
         "E": "Hydrochlorothiazide"
       },
       "ans": "E",
-      "why_ar": "المدرات (thiazide وloop)، ASA جرعة صغيرة، cyclosporine، niacin، pyrazinamide بيعلّوا اليوريك. losartan بيقلّله شوية.",
+      "why_ar": "(1) الهيدروكلوروثيازيد (ومدرات الثيازيد واللوب عموماً) بينافس حمض اليوريك على الإخراج في الكلى وبيزود إعادة امتصاصه، فبيرفع اليوريك في الدم وممكن يطلق نوبات نقرس. (2) على العكس، اللوسارتان (Losartan) هو الـ ARB الوحيد اللي ليه تأثير خفيف مخفّض لليوريك.",
       "wrong": {
-        "A": "غلط: carbamazepine مش مشهور بارتفاع اليوريك.",
-        "B": "غلط: amiodarone مش مشهور بكده.",
-        "C": "غلط: sulfinpyrazone uricosuric بيقلّل اليوريك.",
-        "D": "غلط: losartan uricosuric بسيط بيقلّله."
+        "A": "Carbamazepine is not a classic drug cause of hyperuricemia or gout.\nكاربامازيبين مش سبب دوائي معروف للنقرس.",
+        "B": "Amiodarone is not classically associated with precipitating gout via hyperuricemia.\nأميودارون غير مرتبط برفع حمض اليوريك والنقرس.",
+        "C": "Sulfinpyrazone is a uricosuric agent that LOWERS, not raises, serum uric acid.\nسلفينبيرازون مدر لليوريك فبيخفضه مش بيرفعه.",
+        "D": "Losartan modestly LOWERS serum uric acid via uricosuric activity.\nاللوسارتان بيخفض حمض اليوريك قليلاً مش بيرفعه."
       },
-      "trap_ar": "نسيان المدرات.",
+      "trap_ar": "فرّق دايماً بين HCTZ (يرفع اليوريك) وبين losartan وsulfinpyrazone (بيخفضوا اليوريك).",
       "source": "Gout references · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Hydrochlorothiazide (and other thiazide/loop diuretics) competes with uric acid for renal tubular secretion and causes mild volume contraction increasing reabsorption—raising serum uric acid and precipitating gout flares. (2) By contrast, losartan is the ONLY ARB with a modest uricosuric (urate-lowering) effect.",
+      "rule_en": "Diuretics (HCTZ, chlorthalidone, furosemide) RAISE uric acid. Losartan and amlodipine are gout-friendly (losartan lowers urate).",
+      "rule_ar": "مدرات البول (ثيازيد ولوب) بترفع حمض اليوريك. اللوسارتان والأملوديبين صديقان لمريض النقرس (اللوسارتان بيخفض اليوريك شوية).",
+      "trap_en": "Always separate HCTZ (raises urate) from losartan (lowers urate) and sulfinpyrazone (a uricosuric drug that lowers urate).",
+      "gold": true
     },
     {
       "id": "RQ-MSK-074",
@@ -377,17 +452,22 @@
         "E": "Naproxen"
       },
       "ans": "A",
-      "why_ar": "NSAIDs (حتى celecoxib) بتعلّي الضغط وبتأذي الكلى. colchicine جرعة صغيرة (1.2 mg ثم 0.6 mg بعد ساعة) أو كورتيزون أفضل. allopurinol مش علاج الهجمة.",
+      "why_ar": "(1) مضادات الالتهاب غير الستيرويدية (NSAIDs بما فيها celecoxib) بتحبس صوديوم ومياه، فبتعلي الضغط وتعاكس أدوية الضغط. (2) عشان الضغط غير متحكم فيه والكلى طبيعية، الأفضل هو كولشيسين بجرعة منخفضة (1.2 مجم ثم 0.6 مجم بعد ساعة) أو كورس قصير من الكورتيزون بدلاً من NSAIDs.",
       "wrong": {
-        "B": "غلط: allopurinol مش علاج الهجمة الحادة.",
-        "C": "غلط: indomethacin NSAID بنفس المشاكل وأكتر CNS.",
-        "D": "غلط: celecoxib كمان بيعلّي الضغط.",
-        "E": "غلط: naproxen بيعلّي الضغط واحتباس الملح."
+        "B": "Starting full-dose allopurinol during an acute attack does not relieve acute pain and worsens flare/SCAR risk.\nبدء الألوبيورينول بجرعة كاملة أثناء النوبة مش بيعالج الألم وبيرفع خطر النوبات والحساسية.",
+        "C": "High-dose indomethacin significantly raises BP and carries heavy GI/CNS/renal toxicity.\nإندوميثاسين بجرعة عالية بيعلي الضغط وبيعمل أعراض جانبية تقيلة على المعدة والأعصاب والكلى.",
+        "D": "Celecoxib still causes sodium/water retention and elevates blood pressure just like non-selective NSAIDs.\nسيليكوكسيب بيحبس أملاح ومياه وبيعلي الضغط زي باقي مضادات الالتهاب.",
+        "E": "Naproxen raises blood pressure and blunts antihypertensive efficacy in uncontrolled hypertension.\nنابروكسين بيعلي الضغط وبيقلل فعالية أدوية الضغط."
       },
-      "trap_ar": "افتكار إن celecoxib آمن للضغط.",
+      "trap_ar": "خيار celecoxib فخ للي فاكر إنه آمن على الضغط والكلى؛ الحقيقة إن celecoxib بيرفع الضغط ويؤثر على الكلى زي باقي NSAIDs.",
       "source": "ACR 2020 gout · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) NSAIDs (both non-selective like indomethacin/naproxen and COX-2 inhibitors like celecoxib) cause sodium/fluid retention, worsen blood pressure control, and counteract antihypertensives. (2) In a patient with poorly controlled hypertension and normal kidney function, low-dose colchicine (1.2 mg then 0.6 mg 1 hour later) OR a short course of corticosteroid is preferred over NSAIDs.",
+      "rule_en": "Acute gout + uncontrolled HTN (normal kidneys) = Low-dose colchicine or corticosteroid; avoid NSAIDs (including COX-2 inhibitors).",
+      "rule_ar": "نوبة نقرس مع ضغط غير مضبوط (كلى سليمة) = كولشيسين جرعة قليلة أو كورتيزون؛ تجنب NSAIDs (حتى celecoxib).",
+      "trap_en": "Examiners offer celecoxib hoping candidates think COX-2 selectivity spares blood pressure/kidneys—FALSE! Celecoxib raises BP and impairs renal function just like traditional NSAIDs.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-082",
@@ -428,17 +508,22 @@
         "E": "It is safe with clarithromycin"
       },
       "ans": "D",
-      "why_ar": "أشهر عرض جانبي للـ colchicine إسهال وتقلصات بطن (أول علامة سمية). بيتكسر بـ CYP3A4 وP-gp، فممنوع grapefruit ومثبطات قوية زي clarithromycin. النظام الحالي: 1.2 mg ثم 0.6 mg بعد ساعة (low dose)، مش لحد الإسهال.",
+      "why_ar": "(1) الإسهال والغثيان والقيء وتقلصات البطن هي أول علامات سمية الكولشيسين؛ لازم المريض يوقف الدواء ويكلم الصيدلي أو الطبيب لو ظهرت. (2) الكولشيسين بيتكسر بـ CYP3A4 وبيتنقل بـ P-gp؛ وعشان كده ممنوع تماماً عصير الجريب فروت والمثبطات القوية زي clarithromycin وcyclosporine.",
       "wrong": {
-        "A": "غلط: النظام القديم \"لحد الإسهال\" اتلغى؛ الجرعة المنخفضة فعالة وأأمن.",
-        "B": "غلط: الألبان بتأثر على tetracyclines وquinolones مش colchicine.",
-        "C": "غلط: الطنين بيحصل مع ASA والجرعات العالية من salicylates مش colchicine.",
-        "E": "غلط: clarithromycin مثبط قوي لـ CYP3A4/P-gp وبيعمل سمية colchicine قاتلة."
+        "A": "Taking colchicine hourly until diarrhea is obsolete and causes severe toxicity; modern dosing is 1.2 mg then 0.6 mg 1 h later (max 1.8 mg).\nأخذ الكولشيسين كل ساعة لحد الإسهال طريقة قديمة سامة؛ الحديث 1.2 مجم ثم 0.6 بعد ساعة فقط.",
+        "B": "Colchicine has no chelation interaction with dairy products.\nالكولشيسين ملوش تفاعل مع منتجات الألبان.",
+        "C": "Tinnitus is classic for salicylate (ASA) toxicity, not colchicine.\nطنين الأذن علامة تسمم الأسبرين مش الكولشيسين.",
+        "E": "Clarithromycin strongly inhibits CYP3A4 and P-gp, causing potentially fatal colchicine toxicity.\nالكلاريثرومايسين مثبط قوي لـ CYP3A4 وP-gp ويسبب تسمماً قاتلاً بالكولشيسين."
       },
-      "trap_ar": "النظام القديم (كل ساعة لحد الإسهال) لسه في ملفات الريكول؛ الإجابة الكندية الحالية low-dose.",
+      "trap_ar": "الخيار A (\"كل ساعة لحد ما يحصل إسهال\") قاعدة قديمة خطيرة وملغية والبيبك بيمتحن إنك عارف إنها غلط.",
       "source": "CPS colchicine; CRA gout · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Diarrhea, nausea, vomiting, and abdominal cramping are the earliest warning signs of COLCHICINE GI toxicity—patients should stop the drug and call their clinician/pharmacist if these occur. (2) Colchicine is metabolized by CYP3A4 and transported by P-gp; therefore, patients MUST avoid grapefruit juice and strong CYP3A4/P-gp inhibitors (e.g., clarithromycin, ketoconazole, cyclosporine, ritonavir).",
+      "rule_en": "Colchicine counselling: low-dose AGREE regimen (1.2 mg then 0.6 mg 1 h later); STOP for diarrhea/GI cramps; AVOID grapefruit juice and clarithromycin.",
+      "rule_ar": "نصائح الكولشيسين: جرعة قليلة (1.2 ثم 0.6 بعد ساعة)؛ أوقفه لو ظهر إسهال أو مغص؛ تجنب الجريب فروت والكلاريثرومايسين.",
+      "trap_en": "Option A (\"every hour until diarrhea\") is the dangerous old high-dose rule that PEBC explicitly tests against today.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-089",
@@ -452,17 +537,22 @@
         "E": "Chronic tophaceous gout and urate kidney stones"
       },
       "ans": "E",
-      "why_ar": "الـ urate بيترسب مع الوقت: tophi في المفاصل والجلد، تآكل المفصل، وحصوات كلى (uric acid nephropathy).",
+      "why_ar": "(1) ارتفاع حمض اليوريك المزمن بدون علاج بيؤدي لترسب البلورات في المفاصل والأنسجة الرخوة (تعمل Tophi) والكلى، وده بيسبب نقرس مزمن وتآكل في المفاصل وحصوات كلى من حمض اليوريك.",
       "wrong": {
-        "A": "غلط: الذئبة مرض مناعي مالوش علاقة باليوريك.",
-        "B": "غلط: psoriasis ممكن يرفع اليوريك، مش العكس.",
-        "C": "غلط: RA مرض مناعي مالوش علاقة بحمض اليوريك.",
-        "D": "غلط: هشاشة العظام مش نتيجة لارتفاع اليوريك."
+        "A": "Lupus (SLE) is an autoimmune connective tissue disease unrelated to hyperuricemia.\nالذئبة الحمراء مرض مناعي ليس سببه اليوريك.",
+        "B": "Psoriasis is an autoimmune skin condition (though severe psoriasis increases cell turnover/secondary hyperuricemia, hyperuricemia does not cause psoriasis).\nالصدفية مرض مناعي جلدي؛ مش ارتفاع اليوريك هو اللي بيسببها.",
+        "C": "Rheumatoid arthritis is a distinct autoimmune inflammatory arthritis.\nالروماتويد التهاب مفاصل مناعي مختلف تماماً عن النقرس.",
+        "D": "Osteoporosis is low bone mineral density, not a direct result of urate crystal deposition.\nهشاشة العظام نقص كثافة العظم وليس مضاعفة مباشرة للنقرس."
       },
-      "trap_ar": "osteoarthritis بيتواجد مع النقرس، لكن النتيجة المميزة هي tophi.",
+      "trap_ar": "سؤال مباشر؛ متخلطش بين ترسب البلورات (النقرس) والأمراض المناعية (الذئبة، الروماتويد، الصدفية).",
       "source": "CRA / ACR gout guideline · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Untreated chronic hyperuricemia causes monosodium urate crystal deposition in joints, soft tissues (forming TOHPI), and kidneys, leading to chronic tophaceous gout, erosive joint destruction, and uric acid nephrolithiasis (kidney stones).",
+      "rule_en": "Chronic untreated hyperuricemia complications = Tophaceous gout, erosive arthritis, and uric acid kidney stones.",
+      "rule_ar": "مضاعفات ارتفاع اليوريك المزمن بدون علاج = نقرس مزمن مع tophi وتآكل مفاصل وحصوات كلى.",
+      "trap_en": "Straightforward recall question—do not mix crystal arthropathy (gout) with autoimmune diseases (lupus, RA, psoriasis).",
+      "gold": true
     },
     {
       "id": "RQ-MSK-098",
@@ -476,17 +566,22 @@
         "E": "A diet rich in shellfish and red meat"
       },
       "ans": "E",
-      "why_ar": "الأكل الغني بالـ purines من مصدر حيواني (seafood/shellfish، اللحمة الحمرا، الأعضاء) مع الكحول (خاصة البيرة) مع المشروبات المحلاة بالـ fructose بيزودوا الـ uric acid ونوبات النقرس. الألبان قليلة الدسم والقهوة مرتبطين بخطر أقل.",
+      "why_ar": "(1) الأكل الغني بالبيورينات الحيوانية (خصوصاً المأكولات البحرية والمحار، اللحوم الحمراء، والكبدة/الأعضاء)، مع الكحول (وخصوصاً البيرة) والمشروبات المحلاة بالفركتوز، بيرفع اليوريك جداً ونوبات النقرس. (2) في المقابل، الخضروات الغنية بالبيورين (زي السبانخ) مش بتزود خطر النقرس، ومنتجات الألبان قليلة الدسم والقهوة ليها أثر وقائي خفيف.",
       "wrong": {
-        "A": "الألبان قليلة الدسم مرتبطة بخطر أقل للنقرس مش أعلى.",
-        "B": "القهوة مرتبطة بانخفاض مستوى اليوريك أسيد وخطر أقل للنقرس.",
-        "C": "الخضار الغنية بالـ purines زي السبانخ ما بتزودش خطر النقرس زي المصدر الحيواني.",
-        "D": "الكربوهيدرات المعقدة مش مصدر purines مهم ومش عامل خطر معروف."
+        "A": "Low-fat dairy is actually associated with LOWER uric acid and reduced gout risk.\nمنتجات الألبان قليلة الدسم مرتبطة بانخفاض خطر النقرس.",
+        "B": "Regular coffee consumption is modestly protective against gout.\nشرب القهوة له أثر وقائي خفيف ضد النقرس.",
+        "C": "Plant-derived purines in vegetables (including spinach) do NOT increase gout flare risk.\nالبيورين النباتي في الخضروات (حتى السبانخ) لا يزود نوبات النقرس.",
+        "D": "Complex carbohydrates do not raise uric acid like fructose-sweetened drinks do.\nالكربوهيدرات المعقدة لا ترفع اليوريك زي مشروبات الفركتوز."
       },
-      "trap_ar": "اختيار السبانخ لأنها فيها purines، مع إن المصدر النباتي مش بيرفع الخطر.",
+      "trap_ar": "فخ التغذية المشهور! النصيحة القديمة كانت تمنع السبانخ والبقول؛ الأبحاث الحديثة أكدت إن البيورين النباتي لا يسبب النقرس، الحيواني بس هو السبب.",
       "source": "ACR 2020 gout / CTC · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Diets rich in animal-derived purines—especially SHELLFISH/seafood, RED MEAT, and organ meats—plus alcohol (especially beer) and high-fructose corn syrup drinks significantly raise serum uric acid and gout flare risk. (2) By contrast, purine-rich VEGETABLES (e.g., spinach) do NOT increase gout risk, and low-fat dairy and coffee actually show modest protective effects.",
+      "rule_en": "Gout diet triggers = Shellfish, red/organ meats, beer/alcohol, high-fructose drinks. SAFE/protective = vegetables (even spinach), low-fat dairy, coffee.",
+      "rule_ar": "محفزات النقرس الغذائية = المحار والمأكولات البحرية، اللحوم الحمراء والأعضاء، البيرة والكحول، والفركتوز. الآمن والمفيد = الخضروات (حتى السبانخ)، الألبان قليلة الدسم، القهوة.",
+      "trap_en": "Classic nutrition trap! Old advice banned spinach/beans/lentils; modern evidence confirms plant purines do NOT trigger gout flares, whereas animal purines (shellfish, red meat) DO.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-099",
@@ -500,17 +595,22 @@
         "E": "Avoid the combination or reduce the azathioprine dose to about one-quarter to one-third with close CBC monitoring"
       },
       "ans": "E",
-      "why_ar": "الألوبيورينول بيثبط xanthine oxidase اللي بيكسر الـ azathioprine/6-mercaptopurine → تراكم 6-MP → bone marrow suppression خطيرة. الحل: تجنب التوليفة (أو febuxostat نفس المشكلة)، ولو لازم: نزل جرعة الأزاثيوبرين لـ 25–33% وراقب CBC.",
+      "why_ar": "(1) الألوبيورينول بيثبط xanthine oxidase المسؤول عن تكسير المادة الفعالة للـ azathioprine (6-MP)، مما يؤدي لتراكمها وتثبيط حاد ومميت لنخاع العظم. (2) يجب تجنب التوليفة أو تخفيض جرعة azathioprine إلى حوالي ربع إلى ثلث الجرعة (25% إلى 33%) مع مراقبة CBC عن قرب.",
       "wrong": {
-        "A": "فيه تفاعل خطير معروف بيسبب كبت نخاع العظم.",
-        "B": "تقليل الألوبيورينول ما بيحلش المشكلة لأن أي جرعة بتثبط الإنزيم.",
-        "C": "الألوبيورينول بيثبط مش بيحفز تكسير الأزاثيوبرين، فزيادة الجرعة خطر.",
-        "D": "زيادة الألوبيورينول بتزود تثبيط تكسير الأزاثيوبرين وتزود السمية."
+        "A": "Co-administering full doses carries extreme risk of fatal pancytopenia.\nالجمع بجرعات كاملة يعرض المريض لتثبيط قاتل لنخاع العظم.",
+        "B": "Reducing allopurinol by half still inhibits xanthine oxidase significantly; reduce or stop AZATHIOPRINE, not allopurinol.\nتخفيض الألوبيورينول للنصف لسه بيثبط الإنزيم؛ التعديل بيكون على azathioprine مش الألوبيورينول.",
+        "C": "Allopurinol inhibits degradation of 6-MP—increasing azathioprine would be catastrophic.\nالألوبيورينول بيمنع تكسير 6-MP؛ زيادة الجرعة هتكون كارثة قاتلة.",
+        "D": "Increasing allopurinol worsens xanthine oxidase blockade and bone marrow toxicity.\nزيادة الألوبيورينول بتزود السمية بشكل خطير."
       },
-      "trap_ar": "تعديل جرعة الألوبيورينول بدل الدوا التاني اللي بيتراكم.",
+      "trap_ar": "احذر الخيار B (\"تقليل الألوبيورينول للنصف\"): حتى الجرعة القليلة من الألوبيورينول بتثبط الإنزيم، فلازم نخفض جرعة azathioprine مش الألوبيورينول.",
       "source": "CPS monograph (azathioprine, allopurinol) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Allopurinol inhibits xanthine oxidase, which is needed to metabolize azathioprine's active metabolite (6-mercaptopurine), resulting in severe, potentially fatal bone marrow suppression (pancytopenia). (2) The pharmacist must contact the prescriber to AVOID the combination or reduce the azathioprine dose to roughly one-quarter to one-third (25% to 33% of normal) with close CBC monitoring.",
+      "rule_en": "Allopurinol + Azathioprine: AVOID or cut azathioprine to 25% to 33% (NOT cut allopurinol!) + close CBC monitoring.",
+      "rule_ar": "ألوبيورينول مع Azathioprine: تجنب التوليفة أو خفّض جرعة azathioprine للربع أو الثلث (مش الألوبيورينول) مع متابعة CBC.",
+      "trap_en": "Watch option B (\"reduce allopurinol by half\")—even low-dose allopurinol markedly inhibits xanthine oxidase, so it is the AZATHIOPRINE dose (not allopurinol) that must be cut to 25% to 33%!",
+      "gold": true
     },
     {
       "id": "RQ-MSK-100",
@@ -524,17 +624,22 @@
         "E": "About every 2–5 weeks during titration, aiming for urate below 360 micromol/L"
       },
       "ans": "E",
-      "why_ar": "Treat-to-target: ابدأ allopurinol بجرعة قليلة (100 مج أو أقل في الـ CKD) وزود كل 2–5 أسابيع حسب اليوريك أسيد لحد الهدف <360 micromol/L (<300 لو فيه tophi). ومعاه وقاية من النوبات (colchicine أو NSAID) أول 3–6 شهور.",
+      "why_ar": "(1) أثناء معايرة جرعة الألوبيورينول للوصول للهدف، بنعيد تحليل حمض اليوريك كل حوالي 2 إلى 5 أسابيع ونعدل الجرعة لحد ما نوصل لهدف أقل من 360 micromol/L (أو أقل من 300 مع وجود tophi). (2) بعد الوصول للهدف واستقراره، بنكتفي بالمتابعة الدورية (مثلاً كل 6 إلى 12 شهراً).",
       "wrong": {
-        "A": "النوبة مش مقياس للتعديل؛ الهدف هو مستوى اليوريك أسيد.",
-        "B": "12 شهر تأخير كبير ويفوت فرصة ضبط الجرعة.",
-        "C": "كل 6 شهور بطيء جدًا أثناء مرحلة ضبط الجرعة.",
-        "D": "أسبوع واحد بدري جدًا والمتابعة لازم تستمر لحد الوصول للهدف."
+        "A": "Waiting only for flares fails the treat-to-target strategy and allows silent crystal deposition.\nالانتظار لحد النوبة الجديدة بيضيع استراتيجية الوصول للهدف وبيسمح بترسب البلورات بصمت.",
+        "B": "Waiting a full year delays reaching protective urate targets.\nالانتظار سنة كاملة بيأخر الوصول للهدف الوقائي.",
+        "C": "Every 6 months is for stable maintenance after reaching target, not active dose titration.\nكل 6 شهور دي للمتابعة بعد الاستقرار، مش أثناء المعايرة.",
+        "D": "Seven days is too soon to reflect steady-state dosing across incremental titration steps, and stopping checks prevents optimization.\n7 أيام بدري جداً ومينفعش نوقف المتابعة قبل الوصول للهدف."
       },
-      "trap_ar": "افتكار إن الألوبيورينول بجرعة ثابتة من غير متابعة.",
+      "trap_ar": "فرّق بين فترة المعايرة (كل 2 إلى 5 أسابيع) والمتابعة بعد الاستقرار (كل 6 إلى 12 شهراً).",
       "source": "ACR 2020 gout (treat-to-target) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) During treat-to-target allopurinol titration, recheck serum urate approximately every 2 to 5 weeks (after starting at <=100 mg/d, lower in CKD) and adjust the dose until serum urate stays below 360 micromol/L (or below 300 micromol/L if tophi are present). (2) Once stabilized at target, monitor periodically (e.g., every 6 to 12 months).",
+      "rule_en": "Allopurinol titration monitoring: recheck serum urate q2 to 5 weeks until <360 micromol/L (<300 if tophi).",
+      "rule_ar": "متابعة معايرة الألوبيورينول: أعد تحليل اليوريك كل 2 إلى 5 أسابيع حتى أقل من 360 micromol/L (أقل من 300 مع tophi).",
+      "trap_en": "Distinguish initial titration interval (every 2 to 5 weeks) from long-term maintenance monitoring (every 6 to 12 months once at target).",
+      "gold": true
     },
     {
       "id": "RQ-MSK-108",
@@ -575,17 +680,22 @@
         "E": "Increased uric acid"
       },
       "ans": "B",
-      "why_ar": "الكلاريثرومايسين strong CYP3A4 + P-gp inhibitor → تراكم الكولشيسين → سمية قاتلة (حالات وفاة مسجلة). الحل: azithromycin بدل الكلاريثرو، أو وقف الكولشيسين مؤقتًا.",
+      "why_ar": "(1) الكلاريثرومايسين مثبط قوي لكل من CYP3A4 وP-gp المسؤولين عن التخلص من الكولشيسين. (2) جمعهم معاً يسبب تراكم شديد للكولشيسين وسمية قاتلة (اعتلال عضلي وتحلل عضلات، نقص كل خلايا الدم، فشل متعدد الأعضاء). البديل الآمن: استخدام azithromycin بدل clarithromycin أو إيقاف الكولشيسين مؤقتاً.",
       "wrong": {
-        "A": "الهبوط في السكر مش التفاعل المعروف هنا.",
-        "C": "التفاعل ده خطير ومسجل فيه وفيات.",
-        "D": "الكولشيسين ما بيقللش فعالية الكلاريثرومايسين.",
-        "E": "الكلاريثرومايسين ما بيرفعش اليوريك أسيد."
+        "A": "Hypoglycemia is not a toxicity of colchicine-clarithromycin interaction.\nهبوط السكر ليس من آثار هذا التفاعل.",
+        "C": "Fatalities have been reported with concurrent colchicine and clarithromycin—this is a severe interaction.\nفيه حالات وفاة مسجلة من هذا التفاعل الشديد.",
+        "D": "The antibiotic retains efficacy; the danger is toxic accumulation of colchicine.\nفعالية المضاد الحيوي لا تقل؛ الخطر هو تراكم الكولشيسين السام.",
+        "E": "Increased uric acid is not the acute life-threatening mechanism here.\nارتفاع اليوريك مش هو الخطر القاتل هنا."
       },
-      "trap_ar": "افتكار إن الكولشيسين ما عندوش تفاعلات.",
+      "trap_ar": "فخ الماكروليد القاتل المشهور! كلاريثرومايسين وإريثرومايسين بيتفاعلوا بشدة، أما أزيثرومايسين فهو البديل الآمن.",
       "source": "Health Canada / CPS colchicine · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Clarithromycin is a STRONG inhibitor of both CYP3A4 and P-glycoprotein (P-gp), which clear colchicine. (2) Co-administration leads to massive colchicine accumulation and severe, potentially FATAL toxicity (myopathy, rhabdomyolysis, pancytopenia, GI collapse, multi-organ failure). Use azithromycin instead of clarithromycin (azithromycin does NOT strongly inhibit CYP3A4/P-gp), or hold colchicine temporarily.",
+      "rule_en": "Colchicine + Clarithromycin (strong CYP3A4/P-gp inhibitor) = FATAL colchicine toxicity. Switch antibiotic to azithromycin.",
+      "rule_ar": "كولشيسين مع كلاريثرومايسين = سمية قاتلة بالكولشيسين. بدّل المضاد الحيوي إلى أزيثرومايسين.",
+      "trap_en": "Classic fatal PEBC macrolide trap! Clarithromycin & erythromycin kill with colchicine (and statins/warfarin); AZITHROMYCIN is the clean alternative!",
+      "gold": true
     },
     {
       "id": "RQ-MSK-110",
@@ -599,17 +709,22 @@
         "E": "Stop allopurinol immediately and refer for urgent assessment"
       },
       "ans": "E",
-      "why_ar": "أي rash مع الألوبيورينول = وقف فوري، لأنه ممكن يكون بداية Allopurinol Hypersensitivity Syndrome/SJS/TEN (fever, rash, eosinophilia, hepatitis, kidney injury) — قاتل. خطر أعلى مع HLA-B*5801 (آسيويين، أفارقة) و CKD وجرعة بداية عالية.",
+      "why_ar": "(1) ظهور طفح جلدي مع سخونية بعد 3 أسابيع من بدء الألوبيورينول هو الصورة الكلاسيكية لمتلازمة فرط الحساسية للألوبيورينول (AHS) أو DRESS أو SJS أو TEN، وهي طوارئ مهددة للحياة (بتظهر عادة بعد 2 إلى 6 أسابيع من البدء). (2) أوقف الألوبيورينول فوراً وحوّل المريض للتقييم الطبي العاجل.",
       "wrong": {
-        "A": "الاستمرار مع rash ممكن يتطور لـ SJS أو hypersensitivity syndrome قاتل.",
-        "B": "التبديل من غير تقييم طبي غلط، والمريض محتاج يتشاف بسرعة.",
-        "C": "تقليل الجرعة مش آمن مع علامات hypersensitivity.",
-        "D": "الكولشيسين ما بيعالجش الـ rash ومش بيوقف التفاعل المناعي."
+        "A": "Continuing allopurinol with an antihistamine risks progression to fatal SCAR/multi-organ failure.\nالاستمرار مع مضاد هيستامين يعرض حياة المريض للخطر.",
+        "B": "A pharmacist cannot independently switch to probenecid, and the urgent priority is medical evaluation of AHS.\nالصيدلي لا يملك تبديل الدواء بنفسه، والأولوية الطارئة هي التقييم الطبي.",
+        "C": "Halving the dose does not stop an immune-mediated hypersensitivity reaction.\nتخفيض الجرعة للنصف لا يوقف تفاعل الحساسية المناعي.",
+        "D": "Colchicine treats gout inflammation, not drug-induced hypersensitivity syndromes.\nالكولشيسين مش علاج لمتلازمات فرط الحساسية الدوائية."
       },
-      "trap_ar": "معاملة الـ rash كحساسية بسيطة.",
+      "trap_ar": "التوقيت مهم جداً: 3 أسابيع هي الفترة الكلاسيكية لظهور متلازمة DRESS/AHS. الطفح مع السخونية = طوارئ فورية.",
       "source": "ACR 2020 / CPS allopurinol · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Rash WITH fever 3 weeks after initiating allopurinol is the textbook presentation of Allopurinol Hypersensitivity Syndrome (AHS) / DRESS / SJS / TEN—a life-threatening emergency with eosinophilia, hepatitis, and acute kidney injury (classic onset 2 to 6 weeks after initiation). (2) STOP allopurinol IMMEDIATELY and refer for urgent medical assessment.",
+      "rule_en": "Allopurinol (2 to 6 wk post-start) + rash + fever = suspected AHS/DRESS/SJS/TEN. STOP immediately and refer urgently.",
+      "rule_ar": "ألوبيورينول (بعد 2 إلى 6 أسابيع) مع طفح وسخونية = اشتباه AHS أو DRESS أو SJS/TEN. أوقف الدواء فوراً وحوّل للطوارئ.",
+      "trap_en": "Notice the timing clue: 3 weeks fits the classic DRESS/AHS latent window (2 to 6 weeks). Fever + rash + internal organ risk means emergency referral, not just outpatient observation.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-112",
@@ -623,17 +738,22 @@
         "E": "It can be safely combined with azathioprine or mercaptopurine"
       },
       "ans": "E",
-      "why_ar": "Febuxostat: xanthine oxidase inhibitor زي الألوبيورينول → ممنوع مع azathioprine/6-MP (نفس التفاعل الخطير). مش محتاج تعديل في الكلى الخفيف/المتوسط، يتابع LFT، وفيه تحذير CV death (CARES) فالألوبيورينول أولًا.",
+      "why_ar": "(1) السؤال يطلب العبارة الغلط (INCORRECT). فيبوكسوستات مثبط لـ xanthine oxidase زي الألوبيورينول بالظبط، وعشان كده بيسبب نفس تثبيط نخاع العظم القاتل مع azathioprine أو 6-MP وممنوع تماماً جمعهم. (2) باقي العبارات صحيحة (تحذير الوفاة القلبية مقارنة بالألوبيورينول، لا يحتاج تعديل في الكلى الخفيفة والمتوسطة، ويحتاج متابعة إنزيمات الكبد).",
       "wrong": {
-        "A": "مش ده الخطأ: فيه تحذير زيادة الوفيات القلبية مقارنة بالألوبيورينول.",
-        "B": "مش ده الخطأ: فعلًا مش محتاج تعديل في القصور الكلوي الخفيف والمتوسط.",
-        "C": "مش ده الخطأ: فعلًا لازم متابعة إنزيمات الكبد.",
-        "D": "مش ده الخطأ: فعلًا هو xanthine oxidase inhibitor."
+        "A": "TRUE statement: febuxostat carries a Health Canada/FDA warning regarding increased CV death risk compared with allopurinol.\nعبارة صحيحة: يحمل تحذيراً عن زيادة خطر الوفاة القلبية مقارنة بالألوبيورينول.",
+        "B": "TRUE statement: febuxostat does not require dose adjustment in mild-to-moderate renal impairment.\nعبارة صحيحة: لا يحتاج تعديل جرعة في ضعف الكلى الخفيف إلى المتوسط.",
+        "C": "TRUE statement: liver function tests (LFTs) should be monitored periodically with febuxostat.\nعبارة صحيحة: يُنصح بمتابعة إنزيمات الكبد مع فيبوكسوستات.",
+        "D": "TRUE statement: febuxostat is a non-purine selective xanthine oxidase inhibitor.\nعبارة صحيحة: فيبوكسوستات مثبط لإنزيم xanthine oxidase."
       },
-      "trap_ar": "افتكار إن تفاعل الأزاثيوبرين خاص بالألوبيورينول بس.",
+      "trap_ar": "غلط شائع إننا نفتكر تبديل الألوبيورينول لفيبوكسوستات بيحل تفاعل azathioprine؛ الاتنين بيثبطوا نفس الإنزيم وممنوعين معاه.",
       "source": "CPS febuxostat / Health Canada · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The question asks for the INCORRECT statement. Febuxostat IS a xanthine oxidase inhibitor just like allopurinol, therefore it causes the exact same severe/fatal bone marrow suppression with azathioprine or 6-mercaptopurine and is CONTRAINDICATED with them. (2) Statements A, B, C, and D are all TRUE (CARES CV death warning, no renal dose adjustment in mild-to-moderate CKD, LFT monitoring).",
+      "rule_en": "Febuxostat facts: XO inhibitor, CV death warning, no dose change in mild-moderate CKD, monitor LFTs, CONTRAINDICATED with azathioprine/6-MP.",
+      "rule_ar": "حقائق فيبوكسوستات: مثبط XO، تحذير وفيات قلبية، بدون تعديل في الكلى الخفيفة/المتوسطة، تابع الكبد، وممنوع مع azathioprine و6-MP.",
+      "trap_en": "Candidates wrongly assume \"switching from allopurinol to febuxostat fixes the azathioprine interaction.\" FALSE—both inhibit xanthine oxidase!",
+      "gold": true
     },
     {
       "id": "RQ-MSK-115",
@@ -647,17 +767,22 @@
         "E": "Hyperthyroidism"
       },
       "ans": "D",
-      "why_ar": "السلفاسالازين (sulfa) ممكن يسبب hemolysis في نقص G6PD + bone marrow suppression (أول 3 شهور) مع rash + GI. ممنوع مع حساسية السلفا. متابعة: CBC وLFT دوريًا، وبيلون البول والجلد برتقالي.",
+      "why_ar": "(1) السلفاسالازين (Sulfasalazine) يحتوي على مجموعة السلفا وقد يسبب تكسراً حاداً للدم (Hemolytic anemia) في مرضى نقص إنزيم G6PD. (2) معلومات إضافية مهمة: متابعة CBC وإنزيمات الكبد (خاصة أول 3 شهور)، ممنوع مع حساسية السلفا، وبيغير لون البول والدموع لبرتقالي-أصفر (بيصبغ العدسات اللينة).",
       "wrong": {
-        "A": "زيادة الحديد مش سبب للـ hemolysis مع السلفاسالازين.",
-        "B": "زيادة B12 مش سبب للانحلال مع السلفاسالازين.",
-        "C": "النقرس مالوش علاقة بانحلال الدم من الدوا.",
-        "E": "فرط الغدة مش مرتبط بانحلال الدم من السلفا."
+        "A": "Iron overload (hemochromatosis) damages liver/heart/pancreas rather than causing acute sulfasalazine hemolysis.\nتراكم الحديد لا يسبب تكسر الدم المرتبط بسلفاسالازين.",
+        "B": "Vitamin B12 excess does not cause drug-induced hemolytic anemia.\nزيادة فيتامين B12 لا تسبب أنيميا تكسرية.",
+        "C": "Gout is crystal arthritis unrelated to acute oxidative hemolysis.\nالنقرس ليس له علاقة بتكسر الدم التأكسدي.",
+        "E": "Hyperthyroidism does not cause sulfasalazine-triggered hemolytic anemia.\nفرط نشاط الغدة الدرقية لا يسبب تكسر الدم مع سلفاسالازين."
       },
-      "trap_ar": "اختيار bone marrow suppression وهو نوع أنيميا تاني.",
+      "trap_ar": "أشهر أدوية تكسير الدم في نقص G6PD: مركبات السلفا وسلفاسالازين، دابسون، بريماكوين، وراسبوريكيز.",
       "source": "CPS sulfasalazine · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Sulfasalazine is a sulfonamide-containing DMARD that causes oxidative stress and can trigger acute HEMOLYTIC ANEMIA in patients with G6PD deficiency. (2) Other key sulfasalazine pearls: CBC/LFT monitoring (myelosuppression especially first 3 months), sulfa allergy contraindication, folate supplementation consideration, and benign orange-yellow urine/tear discoloration (stains soft contact lenses).",
+      "rule_en": "Sulfasalazine + hemolytic anemia = G6PD deficiency. Also monitor CBC/LFT and warn about orange urine/staining contact lenses.",
+      "rule_ar": "سلفاسالازين مع أنيميا تكسرية = نقص G6PD. مع متابعة CBC وLFT والتحذير من تلون البول والعدسات اللينة.",
+      "trap_en": "Remember the top G6PD drug triggers: Sulfonamides/sulfasalazine, dapsone, primaquine, rasburicase, nitrofurantoin (caution), and high-dose vitamin C.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-118",
@@ -671,17 +796,22 @@
         "E": "Full-dose colchicine"
       },
       "ans": "A",
-      "why_ar": "النوبة الحادة: NSAID أو colchicine أو corticosteroid. مع CrCl <30 والضغط غير المتحكم فيه: تجنب NSAIDs، والكولشيسين محتاج تقليل/تجنب → prednisone قصير (30–40 مج ثم تقليل) أو حقنة مفصلية. اليوريك أسيد بيتعالج بعدها (أو يكمل لو كان شغال).",
+      "why_ar": "(1) مع CrCl = 25 مل/دقيقة (أقل من 30) وضغط غير متحكم فيه، مضادات الالتهاب (إندوميثاسين ونابروكسين) ممنوعة لحماية الكلى والضغط، والجرعة الكاملة من الكولشيسين خطرة لتراكمها. (2) الحل الأأمن والفعال هو كورس قصير من بريدنيزون بالفم (أو حقن كورتيزون داخل المفصل لو الإصابة في مفصل واحد أو اتنين).",
       "wrong": {
-        "B": "الألوبيورينول مش علاج للنوبة الحادة ولوحده ممكن يطولها.",
-        "C": "الإندوميثاسين NSAID قوي وخطر على الكلى والضغط.",
-        "D": "النابروكسين NSAID بيسوء الكلى والضغط في الحالة دي.",
-        "E": "الكولشيسين بجرعة كاملة خطر سمية مع CrCl أقل من 30."
+        "B": "Starting allopurinol 300 mg alone treats neither acute inflammation nor respects CKD starting dose limits.\nبدء ألوبيورينول 300 مجم لا يعالج النوبة الحادة وخطأ كبير مع الكلى الضعيفة.",
+        "C": "Indomethacin worsens hypertension and can precipitate acute kidney injury at CrCl 25 mL/min.\nإندوميثاسين يعلي الضغط ويؤذي الكلى بشكل حاد.",
+        "D": "Naproxen worsens blood pressure and risks acute renal failure in severe CKD.\nنابروكسين يعلي الضغط ويهدد الكلى الضعيفة.",
+        "E": "Full-dose colchicine accumulates dangerously when CrCl < 30 mL/min.\nالجرعة الكاملة للكولشيسين تتراكم بسمية خطيرة مع CrCl أقل من 30."
       },
-      "trap_ar": "اختيار NSAID لأنه الأشهر للنقرس.",
+      "trap_ar": "كل ما يجتمع قصور الكلى الشديد مع ضغط غير مضبوط في سؤال نقرس حاد، الكورتيزون هو الفائز فوراً.",
       "source": "ACR 2020 gout / CPS · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) With CrCl 25 mL/min (<30) AND uncontrolled hypertension, NSAIDs (indomethacin, naproxen) are contraindicated/avoided (AKI + worsened BP), and full-dose colchicine risks life-threatening toxicity. (2) A short course of oral prednisone (or intra-articular corticosteroid injection if 1 to 2 accessible joints are involved) is the safest and most effective acute option.",
+      "rule_en": "Acute gout + CrCl < 30 + uncontrolled HTN = Oral prednisone short course (or intra-articular steroid if monoarticular).",
+      "rule_ar": "نوبة نقرس حادة مع CrCl أقل من 30 وضغط غير مضبوط = بريدنيزون بالفم لفترة قصيرة (أو حقن مفصلي لمفصل واحد).",
+      "trap_en": "Whenever severe CKD AND uncontrolled HTN appear together in an acute gout stem, corticosteroid wins immediately.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-124",
@@ -695,17 +825,22 @@
         "E": "Metoprolol"
       },
       "ans": "A",
-      "why_ar": "Losartan (الوحيد في الـ ARBs) له تأثير uricosuric خفيف → مفيد مع النقرس. الثيازايد واللوب بيرفعوا اليوريك. (Amlodipine كمان بيقلل خطر النقرس.)",
+      "why_ar": "(1) من بين أدوية الضغط، اللوسارتان (Losartan) هو الوحيد في عائلة ARBs اللي ليه تأثير خفيف مدر لحمض اليوريك، فبيساعد مرضى الضغط مع النقرس. (2) وحاصرات قنوات الكالسيوم (amlodipine) مفيدة برضه، بينما مدرات الثيازيد (HCTZ وchlorthalidone) بترفع اليوريك ويفضل تجنبها.",
       "wrong": {
-        "B": "Ramipril مش بيقلل اليوريك، وده مش الجواب الصحيح.",
-        "C": "Chlorthalidone ثيازايد بيرفع اليوريك.",
-        "D": "HCTZ بيرفع اليوريك أسيد ويزود نوبات النقرس.",
-        "E": "البيتا بلوكر بيرفع خطر النقرس شوية ومش أول خط في الضغط غير المعقد."
+        "B": "Ramipril (ACE inhibitor) does not have a meaningful uricosuric effect.\nراميبريل لا يملك تأثيراً مخفضاً لليوريك.",
+        "C": "Chlorthalidone is a thiazide-like diuretic that RAISES serum uric acid and can trigger gout.\nكلورثاليدون يرفع حمض اليوريك وممكن يسبب نوبات نقرس.",
+        "D": "Hydrochlorothiazide raises serum uric acid and is a classic gout trigger.\nهيدروكلوروثيازيد يرفع حمض اليوريك ويحفز النوبات.",
+        "E": "Metoprolol (beta-blocker) does not lower uric acid and is not a preferred first-line HTN drug.\nميتوبرولول لا يخفض اليوريك وليس خطاً أولاً للضغط."
       },
-      "trap_ar": "اختيار ACEi لأنه \"حامي للكلى\".",
+      "trap_ar": "ده مش تأثير لكل عائلة ARBs؛ اللوسارتان بس هو اللي ليه الخاصية دي (مش باقي العائلة ولا ACEi).",
       "source": "ACR gout 2020; Hypertension Canada · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Among antihypertensives, LOSARTAN is the ONLY ARB with a modest uricosuric effect (inhibiting URAT1 in the renal tubule), helping lower serum uric acid modestly in patients with comorbid hypertension and gout. (2) Calcium channel blockers (amlodipine) also modestly lower gout risk, whereas thiazide/thiazide-like diuretics (HCTZ, chlorthalidone) RAISE uric acid and should be avoided if alternatives exist.",
+      "rule_en": "HTN + Gout drug choice: prefer LOSARTAN (modest urate-lowering ARB) or amlodipine; AVOID thiazides (HCTZ, chlorthalidone) and loop diuretics.",
+      "rule_ar": "الضغط مع النقرس: فضّل losartan (الوحيد المخفض لليوريك) أو amlodipine؛ تجنب الثيازيد ومدرات اللوب.",
+      "trap_en": "This is NOT a class effect of ARBs—only LOSARTAN has the documented uricosuric property (not valsartan, candesartan, or ramipril).",
+      "gold": true
     },
     {
       "id": "RQ-MSK-125",
@@ -719,17 +854,22 @@
         "E": "Reduce pain and inflammation"
       },
       "ans": "E",
-      "why_ar": "في النوبة الحادة: نعالج الألم والالتهاب (NSAID أو colchicine low dose أو corticosteroid). خفض اليوريك (allopurinol) مش هدف النوبة الحادة، ولو المريض بياخده أصلًا يكمل ومايوقفوش.",
+      "why_ar": "(1) الهدف الأول والمباشر في علاج نوبة النقرس الحادة هو تقليل الألم والالتهاب بسرعة (بـ NSAID، أو كولشيسين قليل، أو كورتيزون). (2) أما خفض حمض اليوريك فده هدف طويل المدى لمنع النوبات المستقبلية؛ لا نوقف الألوبيورينول اللي المريض عليه ولا نبدأه بجرعة عالية كمسكن.",
       "wrong": {
-        "A": "الحصوات مش هدف علاج النوبة الحادة.",
-        "B": "لو المريض على allopurinol يكمله ومايوقفوش في النوبة.",
-        "C": "بدء allopurinol بجرعة عالية وقت النوبة غلط (بنبدأ بجرعة قليلة ونصعد).",
-        "D": "خفض اليوريك بسرعة ممكن يطول أو يحفز النوبة."
+        "A": "Preventing kidney stones is a chronic long-term benefit of urate control, not the immediate acute attack goal.\nمنع حصوات الكلى هدف مزمن طويل المدى وليس هدف النوبة الحادة.",
+        "B": "Stopping established allopurinol during a flare can prolong and worsen inflammation due to urate shifts.\nإيقاف الألوبيورينول أثناء النوبة ممكن يطيل ويسوء الالتهاب.",
+        "C": "Starting high-dose allopurinol during an attack fails to relieve acute pain and increases hypersensitivity/flare risk.\nبدء ألوبيورينول بجرعة عالية وقت النوبة لا يسكن الألم وبيرفع خطر الحساسية والنوبات.",
+        "D": "Rapidly lowering serum urate is NOT the acute goal and can actually mobilize crystals and worsen flares.\nخفض اليوريك بسرعة مش هدف النوبة الحادة وممكن يزود التهاب المفاصل."
       },
-      "trap_ar": "إيقاف allopurinol أثناء النوبة.",
+      "trap_ar": "افصل تماماً بين السيطرة على الألم الحاد وخفض اليوريك على المدى الطويل؛ البيبك بيكرر المفهوم ده جداً.",
       "source": "ACR gout guideline 2020; CRA · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The immediate, primary goal of treating an ACUTE gout attack is to RAPIDLY REDUCE PAIN AND INFLAMMATION (using NSAID, low-dose colchicine, or corticosteroid). (2) Lowering serum uric acid is the LONG-TERM goal to prevent future flares/tophi—never stop established allopurinol during a flare, and never use acute high-dose allopurinol to treat pain.",
+      "rule_en": "Acute gout goal = Reduce pain and inflammation. Chronic gout goal = Lower serum urate (<360 micromol/L).",
+      "rule_ar": "هدف النوبة الحادة = تقليل الألم والالتهاب. هدف العلاج المزمن = خفض اليوريك (أقل من 360 micromol/L).",
+      "trap_en": "Separate \"acute symptom control\" from \"long-term urate lowering\"—PEBC tests this conceptual boundary repeatedly.",
+      "gold": true
     },
     {
       "id": "RQ-MSK-001",
@@ -12730,5 +12870,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 158
+  "goldEnrichedCount": 212
 }
