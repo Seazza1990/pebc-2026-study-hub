@@ -4462,17 +4462,21 @@
         "E": "Amoxicillin-clavulanate (high dose) – or a respiratory fluoroquinolone if beta-lactam allergy"
       },
       "ans": "E",
-      "why_ar": "استخدام antibiotic في آخر 3 شهور = خطر resistant S. pneumoniae/H. influenzae (beta-lactamase) → نوسّع لـ amox-clav.",
+      "why_ar": "استخدام مضاد حيوي خلال آخر 3 شهور (هنا من 3 أسابيع) بيرفع خطر البكتيريا المقاومة (S. pneumoniae وH. influenzae المفرزة لـ beta-lactamase) في التهاب الجيوب الأنفية البكتيري الحاد. عشان كده بنوسّع العلاج إلى amoxicillin-clavulanate بجرعة عالية (أو فلوروكينولون تنفسي لو فيه حساسية بيتا لاكتام).",
       "wrong": {
-        "A": "المريض محتاج antibiotic حسب السؤال (ABRS).",
-        "B": "مقاومة pneumococcus للـ macrolides عالية في كندا.",
-        "C": "نفس الدوا اللي اتاخد قريب = احتمال مقاومة.",
-        "D": "cephalexin ضعيف على H. influenzae وS. pneumoniae."
+        "A": "When bacterial criteria (persistent >10 d, severe, or double-sickening) are met, antibiotics are indicated.\nلما تتوفر معايير العدوى البكتيرية بيكون المضاد الحيوي مطلوب.",
+        "B": "Macrolides like azithromycin have high S. pneumoniae resistance and are not recommended for ABRS.\nدواء azithromycin مقاومته عالية ضد S. pneumoniae ومش مناسب للجيوب الأنفية.",
+        "C": "Repeating plain amoxicillin after recent antibiotic exposure risks treatment failure from beta-lactamase-producing pathogens.\nتكرار amoxicillin لوحده بعد مضاد قريب بيعرض المريض لفشل العلاج.",
+        "D": "Cephalexin lacks reliable coverage against H. influenzae and penicillin-resistant S. pneumoniae.\nدواء cephalexin ضعيف ضد H. influenzae."
       },
-      "trap_ar": "يختار amoxicillin لأنه first-line ناسي إن فيه antibiotic حديث.",
+      "trap_ar": "فخ الامتحان: تكرار amoxicillin لوحده رغم استخدام مضاد من 3 أسابيع، أو اختيار azithromycin.",
       "source": "Canadian ABRS guideline; Bugs & Drugs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Antibiotic exposure within the past 3 months (here 3 weeks ago) raises the risk of drug-resistant S. pneumoniae and beta-lactamase-producing H. influenzae/M. catarrhalis in acute bacterial rhinosinusitis (ABRS). Therefore, escalate to high-dose amoxicillin-clavulanate (or a respiratory fluoroquinolone if beta-lactam allergic).",
+      "rule_en": "(1) ABRS first-line (no recent antibiotic): amoxicillin (typically 5 to 7 days in adults). (2) Recent antibiotic in last 3 months, severe disease, or treatment failure: high-dose amoxicillin-clavulanate (or respiratory FQ if PCN allergic).",
+      "rule_ar": "(1) التهاب الجيوب الأنفية البكتيري بدون مضاد قريب: amoxicillin (غالباً 5 إلى 7 أيام للكبار). (2) مع مضاد خلال آخر 3 شهور أو حالة شديدة أو فشل علاج: amoxicillin-clavulanate جرعة عالية (أو فلوروكينولون تنفسي مع الحساسية).",
+      "trap_en": "Exam trap: repeating plain amoxicillin (C) despite recent antibiotic exposure 3 weeks ago, or picking azithromycin (B, high pneumococcal resistance in Canada)."
     },
     {
       "id": "RQ-ID-053",
@@ -4486,17 +4490,21 @@
         "E": "Azithromycin first"
       },
       "ans": "B",
-      "why_ar": "non-severe → cephalosporin (cross-reactivity قليل). severe (anaphylaxis) → macrolide.",
+      "why_ar": "حسب توصيات الجمعية الكندية لطب الأطفال (CPS)، الطفل المصاب بالتهاب الأذن الوسطى الحاد وعنده حساسية غير شديدة للبنسلين (طفح بسيط بدون شرى أو صدمة) خطر تفاعله المتقاطع مع السيفالوسبورين من الجيل التاني والتالت قليل جداً — عشان كده cefuroxime أو cefprozil مفضل عن الماكرولايد.",
       "wrong": {
-        "A": "عنده حساسية.",
-        "C": "ممنوع تحت 8 سنين (إلا قصير).",
-        "D": "لو عنده tubes بس.",
-        "E": "للحساسية الشديدة بس."
+        "A": "Amoxicillin is avoided when an active penicillin allergy history is reported.\nدواء amoxicillin يُتجنب عند وجود حساسية بنسلين مسجلة.",
+        "C": "Doxycycline is not standard first-line therapy for pediatric AOM.\nدواء doxycycline مش علاج معتاد لالتهاب الأذن الوسطى في الأطفال.",
+        "D": "Ciprofloxacin ear drops are for otitis externa or perforated tympanic membrane/tubes, not routine intact-drum AOM.\nقطرات ciprofloxacin للأذن الخارجية أو وجود ثقب/أنابيب مش الأذن الوسطى السليمة.",
+        "E": "Macrolides are reserved for severe/anaphylactic beta-lactam allergy due to high pneumococcal resistance.\nالماكرولايد للحساسية الشديدة فقط بسبب ارتفاع المقاومة."
       },
-      "trap_ar": "macrolide لأي حساسية.",
+      "trap_ar": "فخ الامتحان: اختيار azithromycin لأي حساسية بنسلين من غير التفرقة بين الشديدة والبسيطة.",
       "source": "CPS AOM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Canadian Paediatric Society (CPS) guidelines, a child with acute otitis media (AOM) and a NON-severe, non-urticarial penicillin rash has very low cross-reactivity risk with 2nd- or 3rd-generation cephalosporins—so cefuroxime axetil or cefprozil is preferred over macrolides (which face higher pneumococcal resistance).",
+      "rule_en": "(1) CPS AOM penicillin-allergy ladder: non-severe rash equals cefuroxime axetil, cefprozil, or IM ceftriaxone; severe/anaphylactic IgE allergy equals azithromycin or clarithromycin.",
+      "rule_ar": "(1) سلم حساسية البنسلين في AOM حسب CPS: طفح غير شديد = cefuroxime أو cefprozil أو ceftriaxone؛ حساسية شديدة أو صدمة = azithromycin أو clarithromycin.",
+      "trap_en": "Exam trap: picking azithromycin first (E) for ANY penicillin allergy label without checking severity."
     },
     {
       "id": "RQ-ID-075",
@@ -4510,17 +4518,21 @@
         "E": "Do not treat in pregnancy"
       },
       "ans": "D",
-      "why_ar": "الحمل = استثناء، لازم نعالج.",
+      "why_ar": "الحمل هو الاستثناء الإلزامي الكلاسيكي اللي لازم نفحص ونعالج فيه البكتيريا بدون أعراض في البول (ASB) لمدة 5 إلى 7 أيام بدواء آمن للحمل (زي cephalexin أو amoxicillin لو حساس أو nitrofurantoin مع تجنبه في آخر أسابيع الحمل) لمنع التهاب الكلى والولادة المبكرة.",
       "wrong": {
-        "A": "خطر pyelonephritis.",
-        "B": "الـ FQ تتجنب في الحمل.",
-        "C": "ممنوع.",
-        "E": "في الحمل لازم يتعالج (خطر pyelonephritis وولادة مبكرة)."
+        "A": "Waiting for symptoms in pregnant ASB risks progression to acute pyelonephritis and preterm labour.\nانتظار الأعراض في الحمل بيعرض الأم لالتهاب الكلى وولادة مبكرة.",
+        "B": "Ciprofloxacin is avoided throughout pregnancy.\nدواء ciprofloxacin يُتجنب في الحمل.",
+        "C": "Tetracyclines are avoided in pregnancy due to fetal tooth and bone risks.\nالتتراسيكلين يُتجنب في الحمل.",
+        "E": "Pregnancy is specifically the main population in which ASB MUST be treated.\nالحمل هو تحديداً الحالة الأساسية اللي لازم تتعالج."
       },
-      "trap_ar": "'asymptomatic = لا تعالج'.",
+      "trap_ar": "فخ الامتحان: تطبيق قاعدة 'ممنوع علاج البكتيريا بدون أعراض' على سيدة حامل.",
       "source": "SOGC; AMMI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Pregnancy is the classic MANDATORY exception where asymptomatic bacteriuria (ASB) MUST be screened and treated (5 to 7 days of pregnancy-safe oral therapy such as cephalexin, susceptible amoxicillin, or nitrofurantoin—avoiding nitrofurantoin near term 38 to 42 wk and avoiding TMP-SMX in 1st trimester/near term) to prevent maternal pyelonephritis and preterm birth.",
+      "rule_en": "(1) Treat ASB ONLY in: pregnancy (5 to 7 days) and prior to invasive urologic procedures with mucosal bleeding. (2) Do NOT treat ASB in older adults, diabetes, or catheters.",
+      "rule_ar": "(1) عالج ASB فقط في: الحمل (5 إلى 7 أيام)، وقبل الإجراءات البولية الغازية. (2) ممنوع تعالجها في كبار السن ومرضى السكر والقسطرة.",
+      "trap_en": "Exam trap: applying the general rule 'never treat asymptomatic bacteriuria' to a pregnant patient (A or E)."
     },
     {
       "id": "RQ-ID-116",
@@ -4534,17 +4546,21 @@
         "E": "Antihistamine alone"
       },
       "ans": "B",
-      "why_ar": "INCS + saline.",
+      "why_ar": "أساس علاج التهاب الجيوب الأنفية المزمن (CRS — أعراض لمدة 12 أسبوع أو أكثر) هو بخاخ الكورتيزون الأنفي اليومي (INCS) مع غسول الأنف بالمحلول الملحي بانتظام لتقليل الالتهاب وتحسين تصريف الجيوب.",
       "wrong": {
-        "A": "مش العلاج الأساسي.",
-        "C": "آثار جانبية جهازية.",
-        "D": "rebound وارتفاع ضغط.",
-        "E": "مالوش دور أساسي في CRS (إلا لو حساسية)."
+        "A": "Chronic rhinosinusitis is primarily inflammatory; monthly antibiotics cause resistance and side effects without lasting benefit.\nالالتهاب المزمن سببه التهاب مخاطي مش عدوى شهرية.",
+        "C": "Continuous oral steroids carry severe systemic toxicity and are avoided (short tapers only for severe polyps/flares).\nالكورتيزون الفموي المستمر آثاره الجانبية خطيرة.",
+        "D": "Long-term oral decongestants cause hypertension, insomnia, and rebound/systemic harm without treating CRS inflammation.\nمزيلات الاحتقان الفموية مش علاج طويل المدى.",
+        "E": "Antihistamines alone do not control chronic sinus mucosal inflammation unless allergic rhinitis coexists.\nمضادات الهيستامين لوحدها مش بتعالج التهاب الجيوب المزمن."
       },
-      "trap_ar": "antibiotics.",
+      "trap_ar": "فخ الامتحان: اختيار كورسات مضاد حيوي شهرية أو مزيلات احتقان فموية طويلة المدى.",
       "source": "Canadian CRS guideline",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The mainstay of chronic rhinosinusitis (CRS, symptoms lasting 12 weeks or longer) is daily intranasal corticosteroid (INCS) therapy combined with regular isotonic/hypertonic saline nasal irrigation to reduce mucosal inflammation and improve drainage.",
+      "rule_en": "(1) Chronic rhinosinusitis foundation: daily INCS plus saline nasal rinses (use distilled, sterile, or previously boiled and cooled water!). (2) Routine monthly antibiotics are ineffective and drive resistance.",
+      "rule_ar": "(1) أساس علاج الجيوب المزمنة: بخاخ INCS يومي مع غسول ملحي (بماء معقم أو مقطر أو مغلي ومبرد!). (2) المضادات الحيوية الشهرية الروتينية مش فعالة.",
+      "trap_en": "Exam trap: selecting repeated antibiotic courses (A) or long-term oral decongestants (D)."
     },
     {
       "id": "RQ-ID-117",
@@ -4558,17 +4574,21 @@
         "E": "Cefixime"
       },
       "ans": "B",
-      "why_ar": "penicillin V 10 أيام؛ يمنع rheumatic fever لو بدأ خلال 9 أيام.",
+      "why_ar": "العلاج الأول لالتهاب الحلق البكتيري (Group A Strep) هو penicillin V فموي لمدة 10 أيام كاملة (أو amoxicillin كبديل ممتاز بطعم أفضل للأطفال). البدء خلال 9 أيام من بداية الأعراض بيمنع الحمى الروماتيزمية الحادة.",
       "wrong": {
-        "A": "مش موصى به.",
-        "C": "للحساسية بس.",
-        "D": "مش فعّال للـstrep.",
-        "E": "مش أول خط."
+        "A": "Doxycycline lacks reliable activity against Group A Streptococcus and is not used for strep throat.\nدواء doxycycline مش موثوق ضد ستريب الحلق.",
+        "C": "Short 3-day azithromycin is NOT first-line and has higher macrolide resistance (5 days only if severe PCN allergy).\nدواء azithromycin 3 أيام مش خط أول.",
+        "D": "Ciprofloxacin has poor activity against Group A Streptococcus.\nدواء ciprofloxacin ضعيف ضد GAS.",
+        "E": "Cefixime is overly broad with weak GAS coverage compared with penicillin V.\nدواء cefixime مش مناسب ومش خط أول لالتهاب الحلق."
       },
-      "trap_ar": "azithro.",
+      "trap_ar": "فخ الامتحان: اختيار azithromycin لمدة 3 أيام أو cefixime؛ بكتيريا GAS لسه حساسة 100% للبنسلين!",
       "source": "Bugs & Drugs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "First-line treatment for confirmed Group A Streptococcus (GAS) pharyngitis is oral PENICILLIN V for 10 full days (amoxicillin is an equally effective, better-tasting pediatric alternative). Starting therapy within 9 days of symptom onset reliably prevents acute rheumatic fever.",
+      "rule_en": "(1) GAS pharyngitis first-line: penicillin V × 10 days (or amoxicillin × 10 days; IM benzathine penicillin G if adherence uncertain). (2) PCN allergy: non-severe = cephalexin × 10 d; severe/anaphylaxis = azithromycin × 5 d (or clarithromycin/clindamycin × 10 d).",
+      "rule_ar": "(1) الخط الأول لالتهاب الحلق البكتيري: penicillin V لمدة 10 أيام (أو amoxicillin لمدة 10 أيام). (2) حساسية البنسلين: غير شديدة = cephalexin 10 أيام؛ شديدة = azithromycin 5 أيام (أو clindamycin 10 أيام).",
+      "trap_en": "Exam trap: picking azithromycin 3 days (C) or cefixime (E). Note GAS remains 100 percent susceptible to penicillin!"
     },
     {
       "id": "RQ-ID-118",
@@ -4582,17 +4602,21 @@
         "E": "Otitis externa"
       },
       "ans": "C",
-      "why_ar": "rheumatic fever (GN مش بيتمنع).",
+      "why_ar": "المضاعفة الخطيرة الأساسية اللي علاج التهاب الحلق البكتيري بيمنعها (خلال 9 أيام من بداية الأعراض) هي الحمى الروماتيزمية الحادة (acute rheumatic fever). أما التهاب الكلى ما بعد الستريب (glomerulonephritis) فالمضاد الحيوي مش مثبت إنه بيمنعه.",
       "wrong": {
-        "A": "العلاج مش بيمنعه.",
-        "B": "مش الهدف.",
-        "D": "مش الهدف.",
-        "E": "مش الهدف."
+        "A": "Post-streptococcal glomerulonephritis is NOT reliably prevented by antibiotic treatment of GAS pharyngitis.\nالمضاد الحيوي مش مثبت إنه بيمنع glomerulonephritis.",
+        "B": "Pneumonia is not the primary complication targeted by strep-throat antibiotic therapy.\nالالتهاب الرئوي مش المضاعفة المستهدفة هنا.",
+        "D": "Preventing sinusitis is not the primary rationale compared with preventing acute rheumatic fever.\nالوقاية من الجيوب الأنفية مش الهدف الأساسي.",
+        "E": "Otitis externa is caused by Pseudomonas, unrelated to GAS pharyngitis.\nالتهاب الأذن الخارجية بـ Pseudomonas مالوش علاقة بستريب الحلق."
       },
-      "trap_ar": "GN.",
+      "trap_ar": "فخ الامتحان: اختيار glomerulonephritis؛ دي المعلومة الفخ اللي بيمتحنوك فيها دايماً!",
       "source": "CPS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The primary serious complication reliably prevented by treating Group A Streptococcus pharyngitis with penicillin (within 9 days of onset) is ACUTE RHEUMATIC FEVER. Antibiotic therapy has NOT been proven to prevent post-streptococcal glomerulonephritis (PSGN).",
+      "rule_en": "(1) GAS pharyngitis antibiotic prevents: acute rheumatic fever (and suppurative complications like peritonsillar abscess). (2) Does NOT prevent: post-streptococcal glomerulonephritis (PSGN).",
+      "rule_ar": "(1) علاج ستريب الحلق بيمنع: الحمى الروماتيزمية الحادة والخراج حول اللوز. (2) مش بيمنع: التهاب كبيبات الكلى (glomerulonephritis).",
+      "trap_en": "Exam trap: picking glomerulonephritis (A), the classic PEBC contrast distractor."
     },
     {
       "id": "RQ-ID-228",
@@ -4606,17 +4630,21 @@
         "E": "Bacteremia (invasive pneumococcal disease)"
       },
       "ans": "C",
-      "why_ar": "S. pneumoniae أهم سبب لـ CAP والتهاب الأذن الوسطى والسحايا والـ bacteremia عند الأطفال، واللقاح بيقلل كلهم. الـ endocarditis غالباً staph/strep viridans/enterococcus، مش هدف اللقاح.",
+      "why_ar": "لقاحات المكورات الرئوية بتحمي من الأمراض اللي بتسببها S. pneumoniae: التسمم الدموي (bacteremia)، التهاب السحايا، الالتهاب الرئوي (CAP)، والتهاب الأذن الوسطى. أما التهاب شغاف القلب فسببه غالباً S. aureus أو viridans strep أو Enterococcus.",
       "wrong": {
-        "A": "غلط: AOM من أشهر أمراض pneumococcus عند الأطفال واللقاح بيقلل حدوثها.",
-        "B": "غلط: السحايا من invasive pneumococcal disease الخطيرة اللي اللقاح بيمنعها.",
-        "D": "غلط: pneumococcus أشهر سبب للـ CAP، واللقاح بيقلله.",
-        "E": "غلط: الـ bacteremia جزء من IPD، والهدف الأساسي للقاح."
+        "A": "Pneumococcal vaccines reduce acute otitis media caused by S. pneumoniae.\nاللقاح بيقلل التهاب الأذن الوسطى بالمكورات الرئوية.",
+        "B": "Pneumococcal meningitis is directly targeted by pneumococcal vaccination.\nاللقاح بيحمي من التهاب السحايا بالمكورات الرئوية.",
+        "D": "Community-acquired pneumonia is a major target of pneumococcal vaccination.\nاللقاح بيحمي من الالتهاب الرئوي.",
+        "E": "Bacteremia (invasive pneumococcal disease) is a primary target prevented by pneumococcal vaccines.\nاللقاح بيحمي من عدوى الدم بالمكورات الرئوية."
       },
-      "trap_ar": "EXCEPT؛ دور على المرض اللي بكتيريته المعتادة مش pneumococcus.",
+      "trap_ar": "فخ الامتحان: عدم الانتباه لكلمة EXCEPT.",
       "source": "Canadian Immunization Guide – pneumococcal vaccine · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Pneumococcal conjugate/polysaccharide vaccines protect against diseases commonly caused by Streptococcus pneumoniae: invasive bacteremia, pneumococcal meningitis, CAP, and acute otitis media. Infective endocarditis is typically caused by S. aureus, viridans streptococci, or Enterococcus—NOT a routine pneumococcal vaccine target.",
+      "rule_en": "(1) S. pneumoniae spectrum prevented by vaccine: bacteremia/IPD, meningitis, pneumonia, acute otitis media. (2) Endocarditis is NOT a classic pneumococcal vaccine target.",
+      "rule_ar": "(1) أمراض بيحمي منها لقاح المكورات الرئوية: عدوى الدم، السحايا، الالتهاب الرئوي، والتهاب الأذن الوسطى. (2) شغاف القلب مش هدف رئيسي للقاح.",
+      "trap_en": "Exam trap: missing EXCEPT and selecting one of the classic pneumococcal diseases."
     },
     {
       "id": "RQ-PEDS-011",
@@ -4630,17 +4658,21 @@
         "E": "E. coli"
       },
       "ans": "A",
-      "why_ar": "الثلاثي.",
+      "why_ar": "الثلاثي البكتيري الكلاسيكي لالتهاب الأذن الوسطى الحاد في الأطفال هو: Streptococcus pneumoniae وHaemophilus influenzae وMoraxella catarrhalis.",
       "wrong": {
-        "B": "otitis externa.",
-        "C": "الفيروسات بتبدأ الحالة بس البكتيريا (pneumococcus، H. flu، Moraxella) هي الأسباب الأساسية.",
-        "D": "الفطريات مش سبب لالتهاب الأذن الوسطى الحاد.",
-        "E": "neonates/UTI مش AOM."
+        "B": "Pseudomonas and S. aureus cause acute otitis externa, not typical acute otitis media.\nدول بكتيريا الأذن الخارجية مش الوسطى.",
+        "C": "Although viral URIs precede AOM, the three classic bacterial AOM pathogens are S. pneumoniae, H. influenzae, and M. catarrhalis.\nصحيح الفيروسات بتبدأ الدور، لكن البكتيريا التلاتة هم المسببات البكتيرية الكلاسيكية.",
+        "D": "Candida does not typically cause pediatric acute otitis media.\nالفطريات مش سبب شائع لالتهاب الأذن الوسطى.",
+        "E": "E. coli is rare outside young neonates and not a typical childhood AOM triad pathogen.\nبكتيريا E. coli مش من الثلاثي المعتاد."
       },
-      "trap_ar": "Pseudomonas.",
+      "trap_ar": "فخ الامتحان: الخلط بين بكتيريا الأذن الوسطى والأذن الخارجية.",
       "source": "CPS AOM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The classic bacterial triad causing acute otitis media (AOM) in children is Streptococcus pneumoniae, Haemophilus influenzae (non-typeable), and Moraxella catarrhalis.",
+      "rule_en": "(1) AOM triad: S. pneumoniae, H. influenzae, M. catarrhalis (explains why high-dose amoxicillin is first-line, and amox-clav covers beta-lactamase H. flu / M. cat). (2) Contrast with otitis externa: Pseudomonas and S. aureus.",
+      "rule_ar": "(1) ثلاثي الأذن الوسطى: S. pneumoniae وH. influenzae وM. catarrhalis. (2) عكس الأذن الخارجية: Pseudomonas وS. aureus.",
+      "trap_en": "Exam trap: confusing AOM pathogens with swimmer's ear pathogens (Pseudomonas/S. aureus, B)."
     },
     {
       "id": "RQ-PEDS-012",
@@ -4654,17 +4686,21 @@
         "E": "Ciprofloxacin"
       },
       "ans": "C",
-      "why_ar": "non-severe → cephalosporin.",
+      "why_ar": "لو طفل عنده AOM وتاريخ طفح بسيط قديم غير شديد مع البنسلين، جمعية الأطفال الكندية (CPS) بتوصي بسيفالوسبورين جيل تاني أو تالت (زي cefuroxime أو cefprozil) بدل الماكرولايد.",
       "wrong": {
-        "A": "الماكروليد للحساسية الحقيقية الشديدة (type 1)؛ مع طفح بسيط السيفالوسبورين أحسن تغطية.",
-        "B": "نفس الكلام: ماكروليد تغطيته أضعف، وبنحتفظ بيه للحساسية الشديدة.",
-        "D": "الطفح البسيط مش anaphylaxis؛ cephalosporin آمن.",
-        "E": "FQ مش للأطفال ومش للـ AOM."
+        "A": "Azithromycin is reserved for severe IgE/anaphylactic beta-lactam allergy due to high pneumococcal resistance.\nدواء azithromycin للحساسية الشديدة فقط.",
+        "B": "Clarithromycin is reserved for severe beta-lactam allergy, not mild non-urticarial rashes.\nدواء clarithromycin للحساسية الشديدة فقط.",
+        "D": "When antibiotics are indicated for AOM, safe cephalosporin options exist for non-severe penicillin rash.\nيوجد بدائل آمنة لو الحالة محتاجة مضاد.",
+        "E": "Ciprofloxacin is not standard oral therapy for pediatric AOM.\nدواء ciprofloxacin مش مناسب لالتهاب الأذن الوسطى في الأطفال."
       },
-      "trap_ar": "macrolide.",
+      "trap_ar": "فخ الامتحان: اختيار الماكرولايد تلقائياً رغم إن الحساسية كانت طفح بسيط غير شديد.",
       "source": "CPS AOM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When a child with AOM has a mild, non-urticarial penicillin rash years ago (low risk of severe IgE reaction), CPS recommends a 2nd- or 3rd-generation cephalosporin (cefuroxime axetil, cefprozil, or IM ceftriaxone) rather than a macrolide.",
+      "rule_en": "(1) Non-severe penicillin rash in AOM: cefuroxime axetil, cefprozil, or ceftriaxone. (2) Reserve macrolides (azithromycin/clarithromycin) for severe anaphylactic beta-lactam allergy.",
+      "rule_ar": "(1) طفح غير شديد من البنسلين في AOM: استخدم cefuroxime أو cefprozil أو ceftriaxone. (2) الماكرولايد للحساسية الشديدة فقط.",
+      "trap_en": "Exam trap: jumping straight to azithromycin (A) or clarithromycin (B) despite a mild non-severe rash."
     },
     {
       "id": "RQ-PEDS-016",
@@ -4678,17 +4714,21 @@
         "E": "Cool mist is the main treatment"
       },
       "ans": "A",
-      "why_ar": "viral.",
+      "why_ar": "الخانوق (croup) مرض فيروسي (غالباً parainfluenza virus) بيتميز بكحة زي صوت الكلب (barky cough) بتسوء بالليل مع بحة وصوت صفير أثناء الشهيق. والعلاج بالبخار البارد (mist therapy) ثبت إنه مش بيفيد طبياً.",
       "wrong": {
-        "B": "الـcroup بيصيب غالبًا من 6 شهور لـ3 سنين.",
-        "C": "croup فيروسي (parainfluenza).",
-        "D": "أكتر في الخريف والشتاء.",
-        "E": "الدراسات أثبتت إن البخار/الرذاذ مالوش فايدة في الـcroup؛ العلاج الأساسي dexamethasone جرعة واحدة."
+        "B": "Croup classically affects young children roughly 6 months to 3 years old, not teens.\nمرض croup بيصيب الأطفال الصغيرين مش المراهقين.",
+        "C": "Croup is viral, so antibiotics are ineffective.\nالخانوق فيروسي ومش بيتعالج بمضادات حيوية.",
+        "D": "Croup peaks in autumn and winter, not summer.\nبيزيد في الخريف والشتاء مش الصيف.",
+        "E": "Randomized trials show cool mist does not improve croup severity; oral dexamethasone is the proven therapy.\nالتجارب أثبتت إن البخار البارد مش بيفيد؛ العلاج هو dexamethasone."
       },
-      "trap_ar": "mist.",
+      "trap_ar": "فخ الامتحان: اختيار البخار البارد كعلاج أساسي من الموروث القديم.",
       "source": "CPS croup",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Croup (laryngotracheobronchitis) is a VIRAL illness (most commonly parainfluenza virus) presenting with a characteristic seal-like barky cough worse at night, hoarseness, and inspiratory stridor. Cool mist therapy has been shown NOT to provide clinical benefit.",
+      "rule_en": "(1) Croup essentials: viral (parainfluenza), children ~6 mo to 3 yr, fall/winter, barky cough worse at night; NO antibiotics and cool mist does NOT help. (2) Cornerstone therapy: single oral dexamethasone (all severities) plus nebulized epinephrine (moderate/severe in ED).",
+      "rule_ar": "(1) أساسيات croup: فيروسي، أطفال من 6 شهور لـ 3 سنين، كحة عالية بتسوء ليلاً؛ مفيش مضاد حيوي ولا فايدة من البخار البارد. (2) العلاج الأساسي: جرعة dexamethasone فموي واحدة (مع epinephrine بالنيبولايزر للحالات المتوسطة والشديدة).",
+      "trap_en": "Exam trap: picking 'cool mist is the main treatment' (E) from outdated home-remedy folklore."
     },
     {
       "id": "RQ-PEDS-017",
@@ -4702,17 +4742,21 @@
         "E": "Dextromethorphan"
       },
       "ans": "A",
-      "why_ar": "dex.",
+      "why_ar": "حسب توصيات CPS للخانوق، كل الأطفال (خفيف أو متوسط أو شديد) ياخدوا جرعة واحدة فموية من dexamethasone 0.6 مجم/كجم (وممكن 0.15 في الخفيف). وبنضيف epinephrine بالنيبولايزر في الحالات المتوسطة والشديدة (مع مراقبة 2 إلى 4 ساعات لاحتمال عودة الأعراض).",
       "wrong": {
-        "B": "الـcroup فيروسي؛ المضاد مالوش دور.",
-        "C": "الكودايين ممنوع للأطفال ومالوش دور في الـcroup.",
-        "D": "salbutamol للتضيّق في الشعب السفلية (ربو)؛ الـcroup ورم في الحنجرة فوق → dexamethasone (وepinephrine رذاذ لو شديد).",
-        "E": "مالوش دور؛ العلاج dexamethasone."
+        "B": "Croup is viral; antibiotics provide no benefit.\nالخانوق فيروسي ومالوش مضاد حيوي.",
+        "C": "Codeine is contraindicated in children under 12 in Canada (life-threatening respiratory depression).\nدواء codeine ممنوع للأطفال تحت 12 سنة في كندا.",
+        "D": "Salbutamol treats lower-airway bronchospasm (wheeze), not upper-airway croup edema (stridor).\nدواء salbutamol للربو مش لـ croup.",
+        "E": "OTC cough suppressants like dextromethorphan are ineffective and unsafe under age 6.\nدواء dextromethorphan غير فعال وغير آمن تحت 6 سنين."
       },
-      "trap_ar": "salbutamol.",
+      "trap_ar": "فخ الامتحان: اختيار salbutamol والخلط بين croup (ضيق مجرى تنفس علوي) والربو (سفلي).",
       "source": "CPS croup",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per CPS croup guidelines, ALL children with croup (mild, moderate, or severe) should receive a single oral dose of dexamethasone 0.6 mg/kg (0.15 mg/kg may suffice in mild croup). Add nebulized epinephrine for moderate-to-severe croup with stridor at rest or distress (observe 2 to 4 hours afterward for rebound).",
+      "rule_en": "(1) Croup drugs: dexamethasone PO × 1 dose (all severities) plus nebulized epinephrine (moderate/severe). (2) Do NOT use antibiotics, salbutamol, codeine, or dextromethorphan.",
+      "rule_ar": "(1) أدوية croup: dexamethasone فموي جرعة واحدة (لكل الدرجات) مع epinephrine بالاستنشاق (متوسط/شديد). (2) ممنوع المضاد الحيوي أو salbutamol أو codeine أو dextromethorphan.",
+      "trap_en": "Exam trap: picking salbutamol (D) confusing croup (upper airway inspiratory stridor) with asthma/bronchiolitis (lower airway wheeze)."
     },
     {
       "id": "RQ-PEDS-018",
@@ -4753,17 +4797,21 @@
         "E": "10 mg/kg/day"
       },
       "ans": "A",
-      "why_ar": "CPS high dose.",
+      "why_ar": "حسب توصيات CPS الكندية، جرعة amoxicillin العالية لالتهاب الأذن الوسطى الحاد في كندا هي 75 إلى 90 مجم/كجم/يوم مقسمة مرتين يومياً (BID) للوصول لتركيز كافي ضد S. pneumoniae المقاوم جزئياً.",
       "wrong": {
-        "B": "قليلة جدًا لـpneumococcus المقاوم.",
-        "C": "جرعة قديمة قليلة؛ كندا 75–90 mg/kg/day.",
-        "D": "الجرعة صح بس بتتقسم مرتين (BID).",
-        "E": "قليلة جدًا ومش هتعالج العدوى."
+        "B": "25 mg/kg/day is far too low for pediatric AOM.\nجرعة 25 مجم/كجم قليلة جداً.",
+        "C": "40 mg/kg/day is an outdated low dose that risks failure against resistant S. pneumoniae.\nجرعة 40 مجم/كجم قديمة وضعيفة ضد البكتيريا المقاومة.",
+        "D": "Amoxicillin requires divided dosing (BID/TID) for time-dependent killing, not once daily.\nدواء amoxicillin لازم يتقسم مرتين يومياً مش مرة واحدة.",
+        "E": "10 mg/kg/day is grossly subtherapeutic.\nجرعة 10 مجم/كجم أقل بكتير من الجرعة العلاجية."
       },
-      "trap_ar": "40 mg/kg.",
+      "trap_ar": "فخ الامتحان: اختيار الجرعة القديمة المنخفضة (40 مجم/كجم/يوم) أو مرة واحدة يومياً.",
       "source": "CPS 2016/2022 AOM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Canadian Paediatric Society (CPS) guidelines, high-dose amoxicillin for acute otitis media in Canada is 75 to 90 mg/kg/day divided twice daily (BID) to achieve adequate middle-ear concentrations against intermediately penicillin-resistant S. pneumoniae.",
+      "rule_en": "(1) Pediatric AOM amoxicillin dosing: 75 to 90 mg/kg/day divided BID (note max usually ~1,500 to 3,000 mg/day depending on age/weight). (2) Duration: 10 days if under 2 years (or severe/perforation); 5 days if 2 years or older with mild-moderate AOM.",
+      "rule_ar": "(1) جرعة amoxicillin في AOM: من 75 إلى 90 مجم/كجم/يوم مقسمة مرتين يومياً. (2) المدة: 10 أيام تحت سنتين أو الحالة الشديدة؛ و5 أيام من سنتين فأكثر للحالة الخفيفة إلى المتوسطة.",
+      "trap_en": "Exam trap: picking outdated low-dose 40 mg/kg/day (C) or once-daily 90 mg/kg (D)."
     },
     {
       "id": "RQ-PEDS-035",
@@ -4777,17 +4825,21 @@
         "E": "Reduced intubation"
       },
       "ans": "A",
-      "why_ar": "CPS croup.",
+      "why_ar": "الأبحاث وتوصيات CPS أثبتت إن الكورتيزون في croup بيحسن الأعراض أسرع، ويقلل الزيارات المتكررة للطوارئ، ويقصر مدة الإقامة، ويقلل الحاجة للتنبيب. لكن تقليل الوفيات مش مثبت علمياً (لأن الوفاة من croup نادرة جداً أصلاً).",
       "wrong": {
-        "B": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "C": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "D": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "E": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء)."
+        "B": "Fewer return visits and readmissions IS a proven benefit of dexamethasone in croup.\nتقليل العودة للطوارئ فائدة مثبتة فعلاً.",
+        "C": "Faster symptom improvement IS a proven benefit.\nتحسن الأعراض أسرع فائدة مثبتة فعلاً.",
+        "D": "Shorter ED/hospital stay IS a proven benefit.\nتقصير مدة البقاء في الطوارئ فائدة مثبتة فعلاً.",
+        "E": "Reduced need for intubation IS a proven benefit in severe croup.\nتقليل الحاجة للتنبيب فائدة مثبتة فعلاً."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: افتكار إن الكورتيزون طالما فعال جداً يبقى أكيد مثبت إنه بيقلل الوفيات.",
       "source": "CPS",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Randomized trials and CPS guidelines demonstrate corticosteroids in croup provide faster symptom improvement, fewer return visits/readmissions, shorter ED stays, and reduced intubation rates. Reduced MORTALITY is NOT proven (mortality from croup is already extremely rare in modern care).",
+      "rule_en": "(1) Proven benefits of dexamethasone in croup: improved symptom scores, fewer return visits, shorter ED stay, less epinephrine use, reduced intubation. (2) NOT proven: reduced mortality.",
+      "rule_ar": "(1) الفوائد المثبتة لـ dexamethasone في croup: تحسن الأعراض، تقليل العودة للطوارئ، تقصير الإقامة، وتقليل التنبيب. (2) غير مثبت: تقليل الوفيات.",
+      "trap_en": "Exam trap: assuming steroids must have proven mortality reduction just because they work so well in croup."
     },
     {
       "id": "RQ-PEDS-039",
@@ -4801,17 +4853,21 @@
         "E": "Start azithromycin immediately"
       },
       "ans": "D",
-      "why_ar": "CPS: watchful waiting مناسب لطفل ≥6 شهور، حالة خفيفة، من غير perforation، لو الأهل يقدروا يتابعوا. المسكن أهم حاجة.",
+      "why_ar": "حسب توصيات CPS لالتهاب الأذن الوسطى، الطفل فوق 6 شهور وحالته خفيفة ومستقرة بدون ثقب أو إفرازات ومع إمكانية متابعة موثوقة يستحق 'المتابعة والمراقبة' (watchful waiting) لمدة 48 إلى 72 ساعة مع مسكنات (acetaminophen أو ibuprofen). ونوبة واحدة سابقة خلال السنة مش معناها تكرار مزمن.",
       "wrong": {
-        "A": "للـ otorrhea مع tubes.",
-        "B": "مش حالة طوارئ؛ مسكنات ومتابعة 48–72 ساعة.",
-        "C": "عنده حساسية مع مش محتاج فورًا.",
-        "E": "مش أول خط ومش محتاج فورًا."
+        "A": "Topical ciprofloxacin drops are not indicated for mild intact-drum AOM.\nقطرة ciprofloxacin مش مناسبة لطبلة أذن سليمة.",
+        "B": "Mild non-toxic AOM does not require emergency department referral.\nالحالة الخفيفة مش محتاجة طوارئ.",
+        "C": "Amoxicillin is contraindicated with penicillin allergy and immediate antibiotics are not needed here.\nدواء amoxicillin غير مناسب مع الحساسية ومفيش داعي لمضاد فوري أصلاً.",
+        "E": "Mild illness with reliable follow-up warrants watchful waiting with analgesia before starting azithromycin.\nالحالة تستاهل مراقبة 48 إلى 72 ساعة مع مسكن قبل إعطاء azithromycin."
       },
-      "trap_ar": "\"give antibiotics\" علشان عنده نوبة قبل كده؛ نوبة واحدة في السنة مش recurrent.",
+      "trap_ar": "فخ الامتحان: البدء الفوري بـ azithromycin لمجرد وجود نوبة واحدة سابقة في السنة.",
       "source": "CPS AOM 2016 (reaffirmed) · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per CPS AOM guidelines, a child aged 6 months or older with MILD, non-toxic illness, intact eardrum (no otorrhea/perforation), and reliable follow-up is a candidate for WATCHFUL WAITING for 48 to 72 hours with scheduled/PRN analgesia (acetaminophen or ibuprofen). One prior episode earlier this year is NOT recurrent AOM.",
+      "rule_en": "(1) Always give effective ANALGESIA (acetaminophen or ibuprofen) in AOM whether prescribing antibiotics or not! (2) Watchful waiting applies if age 6 mo or older, non-severe, no perforation, no high fever (>39°C)/toxicity, and reliable follow-up.",
+      "rule_ar": "(1) لازم تدي مسكن ألم فعال (acetaminophen أو ibuprofen) في كل حالات AOM سواء فيه مضاد أو لأ! (2) المراقبة لمدة 48 إلى 72 ساعة مناسبة فوق 6 شهور والحالة الخفيفة بدون ثقب أو سمية.",
+      "trap_en": "Exam trap: prescribing azithromycin immediately (E) because the child had one prior episode earlier in the year."
     },
     {
       "id": "RQ-PEDS-040",
@@ -4825,17 +4881,21 @@
         "E": "Ciprofloxacin"
       },
       "ans": "B",
-      "why_ar": "CPS: لو الحساسية مش type I شديدة → cephalosporin (2nd/3rd gen). لو anaphylaxis → macrolide. في الاختيارات القديمة كانت الإجابة clarithromycin.",
+      "why_ar": "لو نفس الطفل احتاج مضاد حيوي بعدين: مع حساسية البنسلين غير الشديدة (طفح بسيط)، توصيات CPS بتفضّل سيفالوسبورين جيل تاني أو تالت (cefuroxime أو cefprozil أو ceftriaxone). أما الماكرولايد فمحجوز للحساسية الشديدة/الصدمة فقط.",
       "wrong": {
-        "A": "penicillin؛ ممنوع.",
-        "C": "ممنوع تحت 8 سنين ومش للـ AOM.",
-        "D": "penicillin؛ ممنوع.",
-        "E": "مش للأطفال للـ AOM."
+        "A": "Amoxicillin-clavulanate contains amoxicillin (a penicillin) and should be avoided.\nدواء amoxicillin-clavulanate يحتوي على البنسلين ولازم يُتجنب.",
+        "C": "Doxycycline is not standard pediatric AOM therapy.\nدواء doxycycline مش علاج معتاد لـ AOM.",
+        "D": "Ampicillin is a penicillin and avoided with penicillin allergy.\nدواء ampicillin من البنسلينات ولازم يُتجنب.",
+        "E": "Ciprofloxacin is not standard oral therapy for pediatric AOM.\nدواء ciprofloxacin مش مناسب لـ AOM في الأطفال."
       },
-      "trap_ar": "amox-clav لأنه \"أقوى\"، لكنه penicillin.",
+      "trap_ar": "فخ الامتحان: اختيار amoxicillin-clavulanate ونسيان إنه يحتوي على البنسلين.",
       "source": "CPS AOM · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "If the same child later requires an antibiotic for AOM: for a NON-severe penicillin allergy (mild rash), CPS prefers a 2nd- or 3rd-generation cephalosporin (cefuroxime axetil, cefprozil, or IM ceftriaxone). Reserve macrolides (clarithromycin/azithromycin) strictly for severe/anaphylactic beta-lactam allergy.",
+      "rule_en": "(1) Distinguish penicillin-allergy severity carefully: non-severe rash equals cefuroxime/cefprozil/ceftriaxone; anaphylaxis equals azithromycin/clarithromycin. (2) Never give amoxicillin-clavulanate or ampicillin with penicillin allergy.",
+      "rule_ar": "(1) فرق بين شدة الحساسية: طفح بسيط = cefuroxime أو cefprozil أو ceftriaxone؛ صدمة تحسسية = azithromycin أو clarithromycin. (2) ممنوع amoxicillin-clavulanate أو ampicillin مع حساسية البنسلين.",
+      "trap_en": "Exam trap: choosing amoxicillin-clavulanate (A) forgetting it still contains a penicillin."
     },
     {
       "id": "RQ-PEDS-042",
@@ -4849,17 +4909,21 @@
         "E": "Amoxicillin"
       },
       "ans": "C",
-      "why_ar": "المسكن أهم علاج في AOM؛ watchful waiting للحالات الخفيفة.",
+      "why_ar": "في طفل 6 سنين بألم أذن بسيط ورشح لمدة 24 ساعة فقط بدون علامات خطورة، انصح بمسكن ألم (acetaminophen أو ibuprofen) ومتابعة خلال 48 إلى 72 ساعة. وممنوع تنصح بمضادات الهيستامين ومزيلات الاحتقان للـ AOM.",
       "wrong": {
-        "A": "مش لـ AOM مع tympanic membrane سليمة.",
-        "B": "مش أول خط حتى لو احتاج مضاد.",
-        "D": "مفيش فايدة في الأطفال.",
-        "E": "أعراض خفيفة من 24 ساعة → مسكن وانتظار 48–72 ساعة قبل المضاد."
+        "A": "Topical antibiotic ear drops are not used for intact-eardrum AOM.\nقطرات المضاد الحيوي مش للأذن الوسطى السليمة.",
+        "B": "Immediate azithromycin is unnecessary for mild 24-hour symptoms.\nمش محتاج azithromycin فوراً لحالة خفيفة.",
+        "D": "Antihistamine-decongestant combinations do not speed AOM resolution and carry adverse effects.\nأدوية البرد مش بتساعد في AOM ولها آثار جانبية.",
+        "E": "Immediate amoxicillin is unnecessary before a 48 to 72 hour watchful-waiting trial in mild older-child AOM.\nمفيش داعي لبدء amoxicillin قبل المراقبة 48 إلى 72 ساعة."
       },
-      "trap_ar": "decongestant للـ runny nose — مش فعال ولا آمن تحت 6.",
+      "trap_ar": "فخ الامتحان: إعطاء مضاد حيوي فوري بعد 24 ساعة بس أو وصف دواء برد.",
       "source": "CPS AOM · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In a 6-year-old with mild ear pain and URTI symptoms for only 24 hours (non-toxic), recommend analgesia (acetaminophen or ibuprofen) and watchful waiting with reassessment in 48 to 72 hours. Never recommend OTC antihistamine-decongestants for AOM or runny nose.",
+      "rule_en": "(1) Analgesia is the single most effective immediate symptom relief in AOM. (2) OTC antihistamines/decongestants do NOT improve AOM outcomes and are contraindicated in children under 6.",
+      "rule_ar": "(1) المسكن هو أهم علاج فوري للألم في AOM. (2) أدوية البرد ومزيلات الاحتقان مش بتفيد في AOM وممنوعة تحت 6 سنين.",
+      "trap_en": "Exam trap: picking immediate antibiotics (B or E) after only 24 h of mild symptoms or antihistamine-decongestants (D)."
     },
     {
       "id": "RQ-PEDS-046",
@@ -4873,17 +4937,21 @@
         "E": "Desloratadine"
       },
       "ans": "D",
-      "why_ar": "الأطفال < 6: مفيش cough/cold OTC. مدة طويلة مع fever → doctor.",
+      "why_ar": "استمرار الرشح والاحتقان مع سخونية لأكثر من 10 أيام (أسبوعين) في طفل عمره 3 سنين بيشير لمضاعفة بكتيرية محتملة (زي التهاب الجيوب الأنفية البكتيري أو الأذن الوسطى) ويستلزم تحويل للطبيب. وكمان Health Canada بتمنع أدوية البرد والسعال بدون روشتة تحت سن 6 سنين.",
       "wrong": {
-        "A": "مزيل الاحتقان الموضعي مش منصوح بيه تحت 6 سنين.",
-        "B": "أدوية الكحة والبرد ممنوعة تحت 6 سنين في كندا (مفيش فايدة وفيه خطر).",
-        "C": "ممنوع تحت 6 سنين (تثبيط/تهيّج).",
-        "E": "مضاد الحساسية مش بيعالج المضاعفة المحتملة (جيوب/أذن)؛ محتاج تحويل."
+        "A": "Oxymetazoline is inappropriate for a 3-year-old and misses a likely bacterial complication after 2 weeks.\nبخاخ oxymetazoline غير مناسب لطفل 3 سنين وبيفوّت مضاعفة بكتيرية.",
+        "B": "OTC cough and cold combinations are contraindicated under age 6 in Canada.\nأدوية البرد المركبة ممنوعة تحت سن 6 سنين في كندا.",
+        "C": "First-generation antihistamines are contraindicated for cold symptoms under age 6 and risk sedation/agitation.\nمضادات الهيستامين الجيل الأول ممنوعة لأعراض البرد تحت 6 سنين.",
+        "E": "Desloratadine treats allergic rhinitis, not 2 weeks of febrile infectious illness needing physician assessment.\nدواء desloratadine للحساسية مش لحرارة مستمرة أسبوعين."
       },
-      "trap_ar": "antihistamine.",
+      "trap_ar": "فخ الامتحان: اختيار دواء برد أو نقط أنف لطفل 3 سنين عنده حرارة وأعراض من أسبوعين.",
       "source": "Health Canada / Self-Care · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Persistent nasal symptoms with fever lasting MORE than 10 days (2 weeks) in a 3-year-old suggests a secondary bacterial complication (such as acute bacterial rhinosinusitis or AOM) and warrants physician referral. In addition, Health Canada prohibits OTC cough and cold products in children under 6 years.",
+      "rule_en": "(1) Health Canada pediatric OTC rule: NO OTC cough/cold products (decongestants, antihistamines, antitussives, expectorants) under age 6! (2) URI red flag requiring referral: persistent >10 days, high fever, worsening after initial improvement ('double sickening').",
+      "rule_ar": "(1) قاعدة Health Canada: ممنوع أدوية البرد والكحة بدون روشتة تحت 6 سنين! (2) علامة التحويل للطبيب: استمرار الأعراض أكثر من 10 أيام أو حرارة أو تدهور بعد تحسن.",
+      "trap_en": "Exam trap: picking an OTC antihistamine or oxymetazoline (A, B, C, E) for a 3-year-old with 2 weeks of fever."
     },
     {
       "id": "RQ-PEDS-047",
@@ -4897,17 +4965,21 @@
         "E": "Start amoxicillin high dose now"
       },
       "ans": "C",
-      "why_ar": "CPS (Paediatric) AOM: طفل ≥6 شهور، أعراض خفيفة، متابعة ممكنة → watchful waiting 48–72 ساعة مع مسكن. الحساسية للبنسلين مش بتغيّر قرار الانتظار.",
+      "why_ar": "أول سؤال دايماً: هل الطفل محتاج مضاد حيوي أصلاً؟ الطفل ده (6 سنين) مطابق لكل شروط CPS للمراقبة: ألم بسيط، مفيش إفرازات أو حرارة، ومتابعة مضمونة — فالخطوة الصح مسكن ألم (acetaminophen أو ibuprofen) وإعادة التقييم خلال 48 إلى 72 ساعة.",
       "wrong": {
-        "A": "غلط؛ مفيش علامات خطر.",
-        "B": "غلط؛ مفيش داعي لمضاد دلوقتي، وmacrolide مش الاختيار الأول حتى لو احتجنا.",
-        "D": "غلط؛ القطرات للـ otorrhea مع tubes مش AOM عادي.",
-        "E": "غلط؛ مش الخطوة الأولى في حالة خفيفة، وكمان عنده حساسية."
+        "A": "Mild non-toxic afebrile AOM does not warrant emergency referral.\nالحالة الخفيفة بدون حرارة مش طوارئ.",
+        "B": "Immediate azithromycin is premature when watchful waiting criteria are fully met.\nمش محتاج مضاد فوري طالما مستوفي شروط المراقبة.",
+        "D": "Topical antibiotic ear drops are inappropriate for an intact eardrum.\nقطرات المضاد مش للأذن الوسطى السليمة.",
+        "E": "Immediate amoxicillin is unnecessary AND conflicts with reported penicillin allergy.\nغير مطلوب ومخالف للحساسية المسجلة."
       },
-      "trap_ar": "azithromycin علشان \"حساسية بنسلين\" — الأول تسأل محتاج مضاد أصلاً ولا لأ.",
+      "trap_ar": "فخ الامتحان: تشتيتك بعبارة 'حساسية بنسلين' والقفز لاختيار azithromycin فوراً.",
       "source": "CPS AOM 2016 (reaffirmed) · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "First decide IF an antibiotic is needed before worrying about allergy! This 6-year-old meets every CPS criterion for watchful waiting (age 6 mo or older, mild ear pain, no otorrhea, afebrile, reliable follow-up), so start analgesia (acetaminophen/ibuprofen) and reassess in 48 to 72 hours.",
+      "rule_en": "(1) Always apply watchful-waiting criteria FIRST before choosing an allergy-alternative antibiotic. (2) Scheduled analgesia is the cornerstone regardless of antibiotic decision.",
+      "rule_ar": "(1) طبّق معايير المراقبة الأول قبل ما تختار بديل الحساسية. (2) المسكن هو أساس الراحة في كل الأحوال.",
+      "trap_en": "Exam trap: being distracted by 'penicillin allergy reported' and jumping straight to azithromycin (B)."
     },
     {
       "id": "RQ-PEDS-051",
@@ -4921,17 +4993,21 @@
         "E": "Cefprozil"
       },
       "ans": "B",
-      "why_ar": "CPS AOM: amoxicillin جرعة عالية أولاً؛ amox-clav لو فشل أو خد amoxicillin آخر 30 يوم؛ cefprozil/cefuroxime/ceftriaxone لحساسية غير شديدة؛ macrolide للحساسية الشديدة. cloxacillin وcephalexin ضعاف ضد H. influenzae وM. catarrhalis.",
+      "why_ar": "دواء cloxacillin وcephalexin (سيفالوسبورين جيل أول) ضعاف جداً ضد H. influenzae وM. catarrhalis، وعشان كده مش مناسبين لالتهاب الأذن الوسطى في الأطفال. بينما باقي الاختيارات كلها مدعومة بتوصيات CPS.",
       "wrong": {
-        "A": "غلط: ده الـ first-line في كندا (75–90 mg/kg/day).",
-        "C": "غلط: الـ macrolide بديل مقبول (رغم مقاومة) في الحساسية الشديدة للبنسلين.",
-        "D": "غلط: amox-clav مناسب جداً خصوصاً لو فشل amoxicillin أو العدوى متكررة.",
-        "E": "غلط: cefprozil من البدائل المقبولة لحساسية بنسلين غير شديدة."
+        "A": "High-dose amoxicillin is CPS first-line therapy for AOM.\nدواء amoxicillin جرعة عالية خط أول.",
+        "C": "Azithromycin is appropriate when severe IgE penicillin allergy is present.\nدواء azithromycin مناسب مع الحساسية الشديدة.",
+        "D": "Amoxicillin-clavulanate is appropriate for treatment failure or recent amoxicillin exposure.\nدواء amoxicillin-clavulanate مناسب للفشل أو المضاد القريب.",
+        "E": "Cefprozil (2nd-gen cephalosporin) is appropriate for non-severe penicillin allergy in AOM.\nدواء cefprozil مناسب مع الحساسية غير الشديدة."
       },
-      "trap_ar": "cephalexin \"سيفالوسبورين\" فتفتكره زي cefprozil؛ لكن جيل أول تغطيته ضعيفة للأذن.",
+      "trap_ar": "فخ الامتحان: افتكار إن cephalexin زي cefprozil لمجرد إن الاتنين سيفالوسبورين.",
       "source": "CPS position statement – acute otitis media · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Cloxacillin and cephalexin (1st-gen cephalosporin) have POOR activity against H. influenzae and M. catarrhalis—two of the three key AOM pathogens—so they are NOT appropriate for pediatric AOM. High-dose amoxicillin, amox-clav, cefprozil, and severe-allergy azithromycin are all guideline-supported.",
+      "rule_en": "(1) Never use cloxacillin or 1st-gen cephalexin for AOM (poor H. influenzae/M. catarrhalis coverage!). (2) Use 2nd/3rd-gen cephalosporins (cefuroxime, cefprozil, ceftriaxone) when a cephalosporin is chosen for AOM.",
+      "rule_ar": "(1) ممنوع cloxacillin أو cephalexin في AOM! (2) عند اختيار سيفالوسبورين للأذن الوسطى استخدم الجيل التاني أو التالت (cefuroxime أو cefprozil أو ceftriaxone).",
+      "trap_en": "Exam trap: thinking cephalexin is equivalent to cefprozil because both are cephalosporins."
     },
     {
       "id": "RQ-PEDS-058",
@@ -4945,17 +5021,21 @@
         "E": "Reassure; discharge is normal after AOM"
       },
       "ans": "B",
-      "why_ar": "الإفرازات الكتير ونقص السمع بعد علاج الـ AOM ممكن تعني ثقب في طبلة الودن أو فشل علاج، ولازم كشف دكتور. ما ينفعش نحط حاجة في الودن قبل ما نعرف حالة الطبلة.",
+      "why_ar": "وجود إفرازات كتيرة من الأذن مع ضعف سمع بعد علاج التهاب الأذن الوسطى بيشير لثقب محتمل في طبلة الأذن أو فشل العلاج. لازم تحويل للطبيب فوراً — وممنوع غسيل الأذن أو وضع قطرات بدون روشتة قبل ما نتأكد من سلامة الطبلة.",
       "wrong": {
-        "A": "غلط: الغسيل ممنوع لو في احتمال ثقب في الطبلة.",
-        "C": "غلط: cipro بالفم مش مناسب للأطفال هنا، والقرار محتاج تشخيص.",
-        "D": "غلط: نقط الودن OTC ممكن تضر لو الطبلة مثقوبة.",
-        "E": "غلط: الإفرازات الكتير مع نقص السمع مش طبيعيين بعد العلاج."
+        "A": "Irrigating a possibly perforated eardrum forces fluid/pathogens into the middle ear and risks severe injury.\nغسيل أذن فيها ثقب محتمل خطر جداً.",
+        "C": "Oral ciprofloxacin is not standard pediatric empiric therapy for AOM failure/perforation.\nدواء ciprofloxacin الفموي مش علاج أطفال قياسي.",
+        "D": "OTC ear drops can be ototoxic or painful if the eardrum is perforated.\nالقطرات بدون طبيب ممكن تضر الأذن الوسطى لو الطبلة مثقوبة.",
+        "E": "Heavy discharge with hearing loss is NOT normal after AOM and requires medical reassessment.\nالإفرازات الغزيرة وضعف السمع مش طبيعيين أبداً."
       },
-      "trap_ar": "التعامل مع الحالة كمشكلة بسيطة في الصيدلية مع إن فيها علامة تحويل.",
+      "trap_ar": "فخ الامتحان: تطمين الأهل إن الإفرازات عادية أو نصحهم بغسيل الأذن بماء دافئ.",
       "source": "CPS (Canadian Paediatric Society) AOM 2016/2022 · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Copious ear discharge (otorrhea) with decreased hearing after AOM treatment suggests tympanic membrane perforation or treatment failure. Refer directly to a physician—never irrigate or place unverified OTC ear drops into an ear when perforation is suspected.",
+      "rule_en": "(1) Suspected tympanic membrane perforation red flags: sudden drainage/pus/blood, sudden relief then drainage, hearing loss — refer immediately; NEVER irrigate or use ototoxic ear drops.",
+      "rule_ar": "(1) علامات ثقب الطبلة المحتمل: إفرازات غزيرة أو دم، ضعف سمع — حوّل للطبيب فوراً وممنوع الغسيل أو القطرات غير الآمنة.",
+      "trap_en": "Exam trap: reassuring the parent that discharge is normal (E) or recommending warm-water irrigation (A)."
     },
     {
       "id": "RQ-PEDS-059",
@@ -4969,17 +5049,21 @@
         "E": "High-dose amoxicillin/clavulanate"
       },
       "ans": "E",
-      "why_ar": "لو الـ AOM رجع خلال 30 يوم من amoxicillin، الاحتمال بكتيريا بتفرز beta-lactamase (H. influenzae/M. catarrhalis)، فالاختيار amoxicillin-clavulanate بجرعة amoxicillin عالية.",
+      "why_ar": "لأن الطفل خلص amoxicillin من 3 أسابيع فقط (أقل من 30 يوم)، احتمال وجود بكتيريا مفرزة لـ beta-lactamase (H. influenzae أو M. catarrhalis) بيزيد. توصيات CPS بتقول نحول إلى amoxicillin-clavulanate جرعة عالية.",
       "wrong": {
-        "A": "غلط: cloxacillin ضد staph، ومش بيغطي بكتيريا الودن.",
-        "B": "غلط: azithromycin مقاومة الـ pneumococcus ليه عالية، وبيتحفظ للحساسية الشديدة.",
-        "C": "غلط: cephalexin ضعيف ضد H. influenzae وS. pneumoniae.",
-        "D": "غلط: نفس الدوا اللي فشل من قريب مش مناسب."
+        "A": "Cloxacillin misses H. influenzae and M. catarrhalis.\nدواء cloxacillin مش بيغطي H. influenzae.",
+        "B": "Azithromycin is reserved for severe beta-lactam allergy due to high resistance.\nدواء azithromycin للحساسية الشديدة فقط.",
+        "C": "Cephalexin is a 1st-gen cephalosporin with weak coverage against AOM pathogens.\nدواء cephalexin ضعيف للأذن الوسطى.",
+        "D": "Amoxicillin within the past 30 days calls for adding clavulanate (amox-clav).\nالاستخدام خلال 30 يوم بيحتاج إضافة clavulanate."
       },
-      "trap_ar": "تكرار amoxicillin لأنه خط أول.",
+      "trap_ar": "فخ الامتحان: تكرار amoxicillin لوحده رغم استخدامه من 3 أسابيع فقط.",
       "source": "Canadian Paediatric Society AOM statement · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because this 28-month-old completed high-dose amoxicillin only 3 weeks ago (within the past 30 days), beta-lactamase-producing H. influenzae or M. catarrhalis are more likely. CPS recommends switching to high-dose amoxicillin-clavulanate.",
+      "rule_en": "(1) CPS 30-day AOM rule: amoxicillin within last 30 days, OR concurrent purulent conjunctivitis, OR failure at 48 to 72 h requires high-dose amoxicillin-clavulanate.",
+      "rule_ar": "(1) قاعدة الـ 30 يوم في CPS: أخذ amoxicillin خلال آخر 30 يوم، أو وجود التهاب ملتحمة صديدي مصاحب، أو فشل علاج بعد 48 إلى 72 ساعة = amoxicillin-clavulanate جرعة عالية.",
+      "trap_en": "Exam trap: repeating plain high-dose amoxicillin (D) despite exposure only 3 weeks earlier."
     },
     {
       "id": "RQ-PEDS-065",
@@ -4993,17 +5077,21 @@
         "E": "No antibiotic ever at this age"
       },
       "ans": "C",
-      "why_ar": "CPS: نستخدم amox-clav لو المريض أخد amoxicillin في آخر 30 يوم، أو فيه conjunctivitis، أو فشل علاج. شهرين = أكتر من 30 يوم، فـ amoxicillin بجرعة عالية هو الأول.",
+      "why_ar": "شهرين قبل كده يعني أكثر من 30 يوم! فحسب توصيات CPS الطفل ده مش محتاج amoxicillin-clavulanate. الخط الأول لسه هو amoxicillin بجرعة عالية (75 إلى 90 مجم/كجم/يوم مقسمة مرتين أو تلات مرات).",
       "wrong": {
-        "A": "غلط: cefixime مش خط أول ومش بيغطي pneumococcus كويس.",
-        "B": "غلط: amox-clav لو أخد amoxicillin في آخر 30 يوم بس، وهنا شهرين.",
-        "D": "غلط: azithromycin لحساسية شديدة من البنسلين بس، ومقاومة pneumococcus عالية.",
-        "E": "غلط: طفل 18 شهر مع AOM مؤكد غالباً بيحتاج مضاد حيوي."
+        "A": "Cefixime is reserved as an alternative, not first-line when plain amoxicillin is appropriate.\nدواء cefixime بديل مش خط أول.",
+        "B": "Amoxicillin-clavulanate is triggered by amoxicillin within the last 30 days, not 2 months ago.\nشهرين أكثر من قاعدة الـ 30 يوم.",
+        "D": "Azithromycin is reserved for severe penicillin allergy.\nدواء azithromycin للحساسية الشديدة فقط.",
+        "E": "An 18-month-old child (under 2 years) with confirmed AOM typically warrants antibiotic therapy.\nالأطفال تحت سنتين غالباً محتاجين مضاد حيوي لالتهاب الأذن الوسطى."
       },
-      "trap_ar": "أي amoxicillin سابق = amox-clav؛ القاعدة 30 يوم.",
+      "trap_ar": "فخ الامتحان: افتكار إن أي استخدام سابق لـ amoxicillin (حتى من شهرين) يستلزم amox-clav.",
       "source": "CPS position statement AOM 2016 (reaffirmed) · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Two months ago is GREATER than 30 days, so per CPS guidelines this child does NOT meet the recent-amoxicillin trigger for amoxicillin-clavulanate. High-dose amoxicillin (75 to 90 mg/kg/day divided BID or TID) remains first-line.",
+      "rule_en": "(1) Contrast timing carefully: amoxicillin within 30 days equals amox-clav; amoxicillin > 30 days ago (no conjunctivitis/failure) equals plain high-dose amoxicillin.",
+      "rule_ar": "(1) ركّز في المدة: amoxicillin خلال 30 يوم = amox-clav؛ أكثر من 30 يوم = amoxicillin جرعة عالية لوحده.",
+      "trap_en": "Exam trap: thinking ANY prior amoxicillin history automatically requires amoxicillin-clavulanate (B)."
     },
     {
       "id": "RQ-PEDS-066",
@@ -5017,17 +5105,21 @@
         "E": "Duration too long"
       },
       "ans": "D",
-      "why_ar": "220×2=440 mg/يوم ÷ 11 = 40 mg/kg/يوم. المطلوب 75–90 mg/kg/يوم (يعني ~825–990 mg/يوم) علشان نغطي pneumococcus المقاوم جزئياً.",
+      "why_ar": "احسب الجرعة بالوزن: 220 × 2 = 440 مجم/يوم، نقسم على 11 كجم = 40 مجم/كجم/يوم. ده نص الجرعة المطلوبة تقريباً! توصيات CPS بتطلب 75 إلى 90 مجم/كجم/يوم (يعني حوالي 825 إلى 990 مجم/يوم).",
       "wrong": {
-        "A": "غلط: amoxicillin هو الصح؛ الجرعة بس غلط.",
-        "B": "غلط: 40 mg/kg/day أقل من النص، مش عالي.",
-        "C": "غلط: طفل صغير مع AOM غالباً محتاج مضاد.",
-        "E": "غلط: المشكلة في الجرعة مش المدة (10 أيام تحت سنتين)."
+        "A": "Amoxicillin is the exact right first-line drug; the dose is too low.\nالدواء صح؛ المشكلة إن الجرعة قليلة.",
+        "B": "40 mg/kg/day is roughly half the required dose, not too high.\nالجرعة قليلة للنص مش عالية.",
+        "C": "Assuming antibiotics were indicated, dosing accuracy must be corrected.\nالجرعة نفسها غلط ومحتاجة تصحيح.",
+        "E": "No duration error was stated; the arithmetic shows underdosing.\nالحساب بيوضح نقص الجرعة."
       },
-      "trap_ar": "افتكار إن 40 mg/kg جرعة AOM.",
+      "trap_ar": "فخ الامتحان: قبول جرعة 40 مجم/كجم/يوم على إنها طبيعية رغم إنها مش كافية لـ AOM.",
       "source": "CPS AOM 2016 · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Calculate the daily mg/kg dose: 220 mg × 2 = 440 mg/day; divide by 11 kg = 40 mg/kg/day. That is roughly HALF of the CPS-recommended high-dose AOM target of 75 to 90 mg/kg/day (~825 to 990 mg/day).",
+      "rule_en": "(1) Always verify pediatric mg/kg/day arithmetic on PEBC! High-dose AOM amoxicillin = 75 to 90 mg/kg/day (not standard 40 to 45 mg/kg/day).",
+      "rule_ar": "(1) احسب دايماً جرعة الأطفال بالمجم/كجم/يوم! في AOM الجرعة العالية 75 إلى 90 مجم/كجم/يوم مش 40.",
+      "trap_en": "Exam trap: accepting 40 mg/kg/day as normal (remember 40 to 45 mg/kg/day is standard pharyngitis/mild infection dosing, NOT AOM!)."
     },
     {
       "id": "RQ-PEDS-073",
@@ -5041,17 +5133,21 @@
         "E": "Cephalexin"
       },
       "ans": "D",
-      "why_ar": "CPS: لو أخد amoxicillin خلال آخر 30 يوم أو فشل علاج = amox-clav (high-dose amoxicillin component). لو حساسية penicillin غير خطيرة: cefuroxime، خطيرة: macrolide/clindamycin.",
+      "why_ar": "لأن الطفل أخذ amoxicillin من أسبوعين فقط (خلال آخر 30 يوم)، لازم التحويل إلى amoxicillin-clavulanate جرعة عالية لتغطية H. influenzae وM. catarrhalis المفرزين لـ beta-lactamase.",
       "wrong": {
-        "A": "غلط: cloxacillin للمكورات العنقودية في الجلد، ومش بيغطي H. influenzae.",
-        "B": "غلط: تكرار amoxicillin بعد استخدامه خلال 30 يوم احتمال فشل عالي (beta-lactamase).",
-        "C": "غلط: azithromycin للحساسية الشديدة من penicillin بس، ومقاومة pneumococcus عالية.",
-        "E": "غلط: cephalexin ضعيف على H. influenzae وmoraxella ومش موصى بيه للـ AOM."
+        "A": "Cloxacillin resists staphylococcal beta-lactamase only and misses H. influenzae and M. catarrhalis.\nدواء cloxacillin للستاف فقط ومش بيغطي بكتيريا الأذن.",
+        "B": "Repeating standard-dose amoxicillin after 2 weeks risks treatment failure.\nتكرار amoxicillin العادي بعد أسبوعين خطر فشل علاج.",
+        "C": "Azithromycin is reserved for severe penicillin allergy.\nدواء azithromycin للحساسية الشديدة فقط.",
+        "E": "Cephalexin is a 1st-gen cephalosporin with weak AOM coverage.\nدواء cephalexin ضعيف للأذن الوسطى."
       },
-      "trap_ar": "اختيار cloxacillin علشان مقاوم للـ beta-lactamase.",
+      "trap_ar": "فخ الامتحان: اختيار cloxacillin لأنه مقاوم للـ beta-lactamase — ده بيغطي ستاف فقط ومش بيغطي H. influenzae!",
       "source": "Canadian Paediatric Society: AOM management (2016, reaffirmed) · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because amoxicillin was taken only 2 weeks ago (within 30 days), switch to high-dose amoxicillin-clavulanate to cover beta-lactamase-producing H. influenzae and M. catarrhalis.",
+      "rule_en": "(1) Recent amoxicillin (< 30 days) = high-dose amox-clav (80 to 90 mg/kg/day amoxicillin component).",
+      "rule_ar": "(1) استخدام amoxicillin خلال آخر 30 يوم = amoxicillin-clavulanate جرعة عالية.",
+      "trap_en": "Exam trap: picking cloxacillin (A) because it is beta-lactamase-resistant — cloxacillin ONLY resists staphylococcal beta-lactamase and misses H. influenzae!"
     },
     {
       "id": "RQ-PEDS-074",
@@ -5065,17 +5161,21 @@
         "E": "Ask the doctor for prophylactic antibiotics"
       },
       "ans": "D",
-      "why_ar": "التحسن المتوقع خلال 48–72 ساعة؛ لو مفيش تحسن = يرجع للتقييم (فشل علاج). وكمان مسكن (acetaminophen/ibuprofen) للألم، ويكمل الكورس.",
+      "why_ar": "انصح الأم إن الألم والحرارة لازم يتحسنوا بشكل واضح خلال 48 إلى 72 ساعة من بداية المضاد الحيوي — لو متحسنش لازم ترجع للطبيب لإعادة التقييم (احتمال فشل العلاج). ومعاها مسكن للألم وإكمال الكورس.",
       "wrong": {
-        "A": "غلط: الكمادات مش بديل للمسكنات؛ الألم لازم يتعالج.",
-        "B": "غلط: قياس الحرارة كل 4 ساعات مش ضروري ومش أهم نصيحة.",
-        "C": "غلط: وقف المضاد بمجرد الحرارة ما تنزل بيزود الفشل والمقاومة.",
-        "E": "غلط: الوقاية بالمضاد الحيوي مش موصى بيها في الـ AOM المتكرر (مقاومة)."
+        "A": "Oral analgesics (acetaminophen or ibuprofen) are essential; cold compresses alone are insufficient.\nالمسكنات الفموية أساسية ومش بتتبدل بكمادات.",
+        "B": "Checking temperature strictly every 4 hours overnight interrupts recovery unnecessarily.\nقياس الحرارة كل 4 ساعات طول الليل غير ضروري.",
+        "C": "Stopping antibiotics early once fever falls risks relapse and resistance; finish the full prescribed course.\nوقف المضاد بدري بيعمل انتكاس ومقاومة.",
+        "E": "Prophylactic antibiotics are not routinely recommended for simple single AOM episodes.\nالمضادات الوقائية مش مطلوبة لنوبة عادية."
       },
-      "trap_ar": "نسيان إن عدم التحسن بعد 72 ساعة = فشل علاج.",
+      "trap_ar": "فخ الامتحان: وقف المضاد أول ما الحرارة تنزل.",
       "source": "Canadian Paediatric Society: AOM · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Counsel the mother that ear pain and fever should noticeably improve within 48 to 72 hours of starting antibiotics—if not, return to the physician for reassessment (possible treatment failure). Also provide pain relief (acetaminophen/ibuprofen) and complete the prescribed course.",
+      "rule_en": "(1) AOM treatment-failure window: lack of improvement or worsening at 48 to 72 hours requires reassessment and switching (usually to amox-clav). (2) Never stop antibiotics immediately when fever resolves.",
+      "rule_ar": "(1) نافذة فشل علاج AOM: عدم التحسن بعد 48 إلى 72 ساعة يحتاج إعادة تقييم وتغيير المضاد. (2) ممنوع وقف المضاد أول ما الحرارة تنزل.",
+      "trap_en": "Exam trap: stopping antibiotics as soon as fever resolves (C)."
     },
     {
       "id": "RQ-PEDS-077",
@@ -5089,17 +5189,21 @@
         "E": "Amoxicillin-clavulanate"
       },
       "ans": "C",
-      "why_ar": "cloxacillin بيغطي staph بس، ومش بيغطي H. influenzae ولا M. catarrhalis ولا بيغطي pneumococcus كويس → مالوش دور في AOM. باقي الاختيارات كلها لها مكان في الـ AOM (CPS).",
+      "why_ar": "دواء cloxacillin مضاد ضيق للستاف فقط ومش بيغطي H. influenzae ولا M. catarrhalis ولا S. pneumoniae كويس — فمالوش أي دور في التهاب الأذن الوسطى. باقي الاختيارات كلها مقبولة في CPS.",
       "wrong": {
-        "A": "مش ده: ceftriaxone IM للي مش قادر ياخد بالفم أو فشل، فهو مناسب.",
-        "B": "مش ده: macrolide بديل في الحساسية الحقيقية الشديدة رغم المقاومة، فهو مستخدم.",
-        "D": "مش ده: cefuroxime بديل في حساسية penicillin غير الشديدة، فهو مناسب.",
-        "E": "مش ده: amox-clav هو الاختيار لو أخد amoxicillin خلال 30 يوم أو فشل العلاج، فهو مناسب."
+        "A": "IM ceftriaxone is a recognized CPS option for vomiting/non-adherence/failure in AOM.\nدواء ceftriaxone بالعضل خيار معتمد من CPS.",
+        "B": "Azithromycin is valid for severe beta-lactam allergy.\nدواء azithromycin معتمد للحساسية الشديدة.",
+        "D": "Cefuroxime axetil is a valid option for non-severe penicillin allergy.\nدواء cefuroxime معتمد للحساسية غير الشديدة.",
+        "E": "Amoxicillin-clavulanate is valid for failure/recent amoxicillin/recurrent cases.\nدواء amoxicillin-clavulanate معتمد للحالات المتكررة أو الفشل."
       },
-      "trap_ar": "cloxacillin شكله penicillin فالناس تفتكره مناسب؛ هو anti-staph بس.",
+      "trap_ar": "فخ الامتحان: افتكار إن cloxacillin زي amoxicillin لمجرد إنه بنسلين.",
       "source": "CPS (Canadian Paediatric Society) AOM statement · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Cloxacillin is a narrow anti-staphylococcal penicillin that lacks reliable activity against H. influenzae, M. catarrhalis, and penicillin-resistant S. pneumoniae—so it has NO role in AOM. All other listed choices are accepted CPS options.",
+      "rule_en": "(1) Anti-staph penicillins (cloxacillin) equal skin/MSSA infections, NEVER otitis media or sinusitis.",
+      "rule_ar": "(1) دواء cloxacillin للجلد وستاف فقط؛ ممنوع للأذن الوسطى أو الجيوب الأنفية.",
+      "trap_en": "Exam trap: assuming cloxacillin works because it is a penicillin like amoxicillin."
     },
     {
       "id": "RQ-PEDS-087",
@@ -5113,17 +5217,21 @@
         "E": "Cefuroxime axetil (non-severe penicillin allergy)"
       },
       "ans": "C",
-      "why_ar": "CPS: الـ amoxicillin الأول (75–90 mg/kg/day). البدائل: amox-clav لو أخد amoxicillin قريب أو فشل، cephalosporin لحساسية غير شديدة، macrolide لحساسية شديدة. الـ clindamycin مش بيغطي H. influenzae ولا M. catarrhalis، فمش مناسب لوحده.",
+      "why_ar": "دواء clindamycin مش بيغطي H. influenzae ولا M. catarrhalis، عشان كده مش مناسب كعلاج منفرد خط أول لالتهاب الأذن الوسطى في الأطفال.",
       "wrong": {
-        "A": "مش ده: الـ amox-clav للفشل أو استخدام amoxicillin حديث.",
-        "B": "مش ده: الـ amoxicillin هو الخط الأول.",
-        "D": "مش ده: الـ macrolide للحساسية الشديدة من البنسلين.",
-        "E": "مش ده: الـ cephalosporin مناسب للحساسية غير الشديدة."
+        "A": "Amoxicillin-clavulanate is a valid CPS AOM choice.\nخيار مقبول من CPS.",
+        "B": "High-dose amoxicillin is first-line for AOM.\nخط أول لالتهاب الأذن الوسطى.",
+        "D": "Clarithromycin or azithromycin is valid for severe penicillin allergy.\nخيار معتمد للحساسية الشديدة.",
+        "E": "Cefuroxime axetil is valid for non-severe penicillin allergy.\nخيار معتمد للحساسية غير الشديدة."
       },
-      "trap_ar": "clindamycin = مفيش تغطية H. influenzae.",
+      "trap_ar": "فخ الامتحان: افتكار إن clindamycin بديل تلقائي لكل حساسيات البنسلين بغض النظر عن مكان العدوى.",
       "source": "CPS AOM · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clindamycin lacks activity against Gram-negative H. influenzae and M. catarrhalis, making it UNSUITABLE as first-line monotherapy for pediatric AOM.",
+      "rule_en": "(1) Remember clindamycin spectrum gap: zero activity against H. influenzae and M. catarrhalis (and Gram-negatives generally).",
+      "rule_ar": "(1) ثغرة طيف clindamycin: لا يغطي H. influenzae ولا M. catarrhalis.",
+      "trap_en": "Exam trap: thinking clindamycin is an automatic substitute for every penicillin allergy regardless of infection site."
     },
     {
       "id": "RQ-PEDS-092",
@@ -5137,17 +5245,21 @@
         "E": "Nebulized epinephrine at home"
       },
       "ans": "D",
-      "why_ar": "الـ croup (فيروسي): dexamethasone 0.6 mg/kg (أقل جرعة 0.15 mg/kg ممكن للخفيف) فموي جرعة واحدة لكل الدرجات. الـ nebulized epinephrine في الطوارئ للمتوسط والشديد. الأعراض غالبًا بتتحسن في يومين.",
+      "why_ar": "الخانوق الخفيف (كحة زي صوت الكلب وصفير وقت البكاء فقط بدون ضيق تنفس وقت الراحة) بيتعالج بجرعة واحدة فموية من dexamethasone (0.6 مجم/كجم أو 0.15 مجم/كجم في الخفيف). أما epinephrine بالنيبولايزر ففي الطوارئ للحالات المتوسطة والشديدة فقط.",
       "wrong": {
-        "A": "السالبيوتامول مش بيفيد في انسداد الحنجرة.",
-        "B": "أدوية الكحة ممنوعة في الأطفال الصغيرين ومش بتعالج الـ croup.",
-        "C": "الـ croup فيروسي، والمضاد الحيوي ملوش دور.",
-        "E": "الإبينيفرين المستنشق للحالات المتوسطة والشديدة في المستشفى مش في البيت."
+        "A": "Salbutamol treats asthma wheeze, not upper-airway viral croup.\nدواء salbutamol للربو مش لـ croup.",
+        "B": "Dextromethorphan is ineffective and unsafe in a 3-year-old.\nدواء dextromethorphan غير فعال وغير آمن لطفل 3 سنين.",
+        "C": "Amoxicillin is useless because croup is viral.\nالمضاد الحيوي مالوش دور لأن المرض فيروسي.",
+        "E": "Nebulized epinephrine is reserved for moderate-to-severe croup in hospital/ED settings, never routine home use for mild croup.\nدواء epinephrine للطوارئ للحالات الشديدة مش للبيت."
       },
-      "trap_ar": "اختيار epinephrine لأنه في الجايدلاين.",
+      "trap_ar": "فخ الامتحان: اختيار epinephrine في البيت أو salbutamol بالاستنشاق.",
       "source": "CPS (Paediatric) – Croup · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Mild croup (barky cough, stridor only when crying/agitated, no distress at rest) is treated with a single oral dose of dexamethasone (0.6 mg/kg; 0.15 mg/kg may suffice for mild disease). Nebulized epinephrine is reserved for moderate-to-severe croup in the emergency department.",
+      "rule_en": "(1) Single-dose oral dexamethasone for ALL croup severities. (2) Nebulized epinephrine is NOT for home use — ED only for moderate/severe croup with stridor at rest.",
+      "rule_ar": "(1) جرعة واحدة فموية dexamethasone لكل درجات croup. (2) دواء epinephrine بالاستنشاق للطوارئ فقط ومش للاستخدام المنزلي.",
+      "trap_en": "Exam trap: picking nebulized epinephrine at home (E) or inhaled salbutamol (A)."
     },
     {
       "id": "RQ-PEDS-093",
@@ -5161,17 +5273,21 @@
         "E": "Add a second antibiotic"
       },
       "ans": "B",
-      "why_ar": "التحسن بياخد 48–72 ساعة من بداية المضاد. الألم يتعالج بمسكن. لو مفيش تحسن بعد 48–72 ساعة → إعادة تقييم وممكن يتغير لـ amoxi-clav. (CPS).",
+      "why_ar": "المضاد الحيوي في التهاب الأذن الوسطى بياخد 48 إلى 72 ساعة عشان يبان التحسن. بعد يوم واحد بس، كمّل amoxicillin، ادي مسكن وخافض حرارة (acetaminophen أو ibuprofen)، وأعد التقييم لو مفيش تحسن بعد 48 إلى 72 ساعة.",
       "wrong": {
-        "A": "التغيير بعد يوم واحد بدري جدًا قبل ما المضاد يلحق يشتغل.",
-        "C": "مفيش علامات خطر تستدعي طوارئ في الوصف ده.",
-        "D": "يوم واحد مش كفاية للحكم بالفشل.",
-        "E": "إضافة مضاد تاني مش مبررة وبتزود الآثار الجانبية."
+        "A": "Twenty-four hours is too early to switch to amox-clav; allow 48 to 72 hours unless acutely worsening.\n24 ساعة بدري جداً لتغيير المضاد.",
+        "C": "Uncomplicated mild persistent fever at 24 hours does not require an immediate ER visit without red flags.\nمفيش علامات طوارئ تستدعي الذهاب فوراً.",
+        "D": "Stopping amoxicillin at 24 hours prematurely abandons effective first-line therapy.\nوقف المضاد بعد يوم واحد خطأ.",
+        "E": "Adding a second antibiotic is unnecessary and harmful.\nإضافة مضاد تاني غير مطلوب وضار."
       },
-      "trap_ar": "الحكم بفشل العلاج بعد 24 ساعة.",
+      "trap_ar": "فخ الامتحان: التحويل لـ amoxicillin-clavulanate بعد يوم واحد بس.",
       "source": "CPS – Acute otitis media · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Antibiotics for AOM take 48 to 72 hours to show clear clinical improvement. At just 24 hours ('started yesterday'), continue high-dose amoxicillin, treat pain and fever with acetaminophen or ibuprofen, and reassess if there is no improvement after 48 to 72 hours.",
+      "rule_en": "(1) Never declare antibiotic failure at 24 hours in stable AOM — allow 48 to 72 hours with proper analgesia.",
+      "rule_ar": "(1) ممنوع تحكم بفشل المضاد بعد 24 ساعة في حالة مستقرة؛ استنى 48 إلى 72 ساعة مع مسكن ألم.",
+      "trap_en": "Exam trap: switching to amoxicillin-clavulanate prematurely (A) or stopping amoxicillin (D) after only 1 day."
     },
     {
       "id": "RQ-PEDS-098",
@@ -5185,17 +5301,21 @@
         "E": "The same amoxicillin dose again"
       },
       "ans": "A",
-      "why_ar": "CPS: لو الطفل أخد amoxicillin خلال آخر 30 يوم أو فشل العلاج → amoxicillin-clavulanate جرعة عالية (90 mg/kg/day من الـ amoxicillin). Macrolides للحساسية الشديدة بس (مقاومة).",
+      "why_ar": "لأن الطفل عمره سنتين وأخد amoxicillin من 3 أسابيع (خلال 30 يوم)، لازم نحول إلى amoxicillin-clavulanate جرعة عالية (90 مجم/كجم/يوم من جزء الـ amoxicillin) لتغطية البكتيريا المفرزة لـ beta-lactamase.",
       "wrong": {
-        "B": "القطرات للأذن الخارجية أو مع أنابيب، مش AOM بطبلة سليمة.",
-        "C": "Azithromycin مقاومة عالية، بيستخدم بس في حساسية البنسلين الشديدة.",
-        "D": "طفل عنده سنتين ونوبة متكررة محتاج تقييم وعلاج غالبًا.",
-        "E": "تكرار نفس الدواء خلال 30 يوم احتمال المقاومة (beta-lactamase) عالي."
+        "B": "Ciprofloxacin drops do not cross an intact tympanic membrane to treat AOM.\nقطرات ciprofloxacin مش بتعدي طبلة أذن سليمة.",
+        "C": "Azithromycin is reserved for severe beta-lactam allergy.\nدواء azithromycin للحساسية الشديدة فقط.",
+        "D": "A new episode after recent amoxicillin requires proper medical evaluation/treatment, not dismissing all treatment forever.\nالقول إن مفيش علاج أبداً خطأ.",
+        "E": "Repeating plain amoxicillin within 30 days risks treatment failure.\nتكرار amoxicillin خلال 30 يوم بيعرض الطفل لفشل العلاج."
       },
-      "trap_ar": "تكرار amoxicillin.",
+      "trap_ar": "فخ الامتحان: تكرار نفس جرعة amoxicillin أو استخدام قطرات على طبلة سليمة.",
       "source": "CPS AOM position statement · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because this 2-year-old took amoxicillin 3 weeks ago (within 30 days), switch to high-dose amoxicillin-clavulanate (90 mg/kg/day of the amoxicillin component) to overcome potential beta-lactamase-producing pathogens.",
+      "rule_en": "(1) Repeat AOM rule: amoxicillin within last 30 days = high-dose amoxicillin-clavulanate.",
+      "rule_ar": "(1) قاعدة تكرار AOM: amoxicillin خلال آخر 30 يوم = amoxicillin-clavulanate جرعة عالية.",
+      "trap_en": "Exam trap: repeating the same plain amoxicillin dose (E) or using ciprofloxacin drops on an intact eardrum (B)."
     },
     {
       "id": "RQ-ID-002",
@@ -12484,5 +12604,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 340
+  "goldEnrichedCount": 370
 }
