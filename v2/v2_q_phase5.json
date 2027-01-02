@@ -17,17 +17,21 @@
         "E": "Isolation of everyone only"
       },
       "ans": "C",
-      "why_ar": "AMMI/PHAC: antiviral prophylaxis للكل في الـ outbreak.",
+      "why_ar": "حسب توصيات PHAC وAMMI Canada، عند تفشي الإنفلونزا في دار رعاية مسنين، لازم نبدأ وقاية بـ oseltamivir لكل النزلاء بدون أعراض (سواء مطعمين أو غير مطعمين) لمدة أسبوعين على الأقل وحتى 7 أيام بعد آخر حالة مؤكدة.",
       "wrong": {
-        "A": "المناعة بتاخد وقت.",
-        "B": "متأخر.",
-        "D": "مش كفاية لوحده.",
-        "E": "مش كفاية لوحده؛ محتاج oseltamivir prophylaxis."
+        "A": "Vaccination alone during an active outbreak leaves frail residents vulnerable for 2 weeks while antibodies develop.\nالتطعيم لوحده أثناء التفشي بيسيب النزلاء عرضة للعدوى خلال فترة تكوين الأجسام المضادة.",
+        "B": "Waiting for symptoms increases severe hospitalizations and deaths in frail LTC populations.\nانتظار الأعراض بيرفع الوفيات والمضاعفات في المسنين.",
+        "D": "Restricting visits alone does not stop ongoing resident-to-resident transmission within the home.\nمنع الزيارات لوحده مش بيوقف انتشار العدوى جوه الدار.",
+        "E": "Isolation alone is insufficient without antiviral outbreak chemoprophylaxis.\nالعزل لوحده غير كافي بدون الوقاية الدوائية."
       },
-      "trap_ar": "vaccinated residents مش محتاجين — غلط.",
+      "trap_ar": "فخ الامتحان: استثناء المطعمين من الوقاية. في دور المسنين، الاستجابة المناعية للقاح أضعف فكل النزلاء ياخدوا الوقاية.",
       "source": "AMMI influenza · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per PHAC and AMMI Canada guidelines, during a confirmed influenza outbreak in a long-term care home, start oral oseltamivir prophylaxis for ALL asymptomatic residents (vaccinated AND unvaccinated) for at least 2 weeks and until 7 days after the last confirmed case.",
+      "rule_en": "(1) LTC influenza outbreak prophylaxis: oseltamivir for ALL asymptomatic residents regardless of vaccination status (at least 14 days and until 7 days after last case onset). (2) Always check renal function (CrCl) because elderly LTC residents frequently need reduced prophylaxis dosing.",
+      "rule_ar": "(1) وقاية دور الرعاية أثناء تفشي الإنفلونزا: oseltamivir للجميع بغض النظر عن التطعيم (لمدة 14 يوم على الأقل وحتى 7 أيام بعد آخر حالة). (2) راجع وظائف الكلى (CrCl) لتعديل الجرعة في كبار السن.",
+      "trap_en": "Exam trap: excluding vaccinated residents from prophylaxis. Because vaccine effectiveness is lower in frail older adults, ALL asymptomatic residents receive oseltamivir."
     },
     {
       "id": "RQ-ID-226",
@@ -41,17 +45,21 @@
         "E": "It must be avoided in pregnancy"
       },
       "ans": "A",
-      "why_ar": "الدراسات بتقول إن لقاح الإنفلونزا ممكن يكون مرتبط بخطر GBS صغير جداً (~1/مليون)، والإنفلونزا نفسها بتعمل GBS أكتر. اللي جاله GBS خلال 6 أسابيع من جرعة سابقة ما ياخدش تاني.",
+      "why_ar": "الدراسات بتوضح إن لقاح الإنفلونزا ممكن يرتبط بخطر ضئيل جداً لمتلازمة Guillain-Barre (حوالي حالة لكل مليون جرعة) — أقل بكتير من خطر GBS من عدوى الإنفلونزا نفسها. وممنوع إعادة التطعيم لو حصل GBS خلال 6 أسابيع من جرعة سابقة.",
       "wrong": {
-        "B": "غلط: مفيش أي علاقة بين اللقاحات والتوحد، والدراسة اللي قالت كده اتسحبت.",
-        "C": "غلط: البرد الخفيف مش سبب للتأجيل؛ التأجيل بس لمرض حاد شديد.",
-        "D": "غلط: اللقاح المحقون inactivated ومينفعش يعمل إنفلونزا؛ ممكن ألم أو حرارة خفيفة بس.",
-        "E": "غلط: NACI بيوصي بيه لكل حامل في أي مرحلة لأنها high-risk."
+        "B": "Extensive scientific evidence disproves any link between vaccines and autism.\nالأدلة العلمية نفت تماماً أي علاقة بالتوحد.",
+        "C": "A mild cold without moderate-to-severe acute febrile illness is NOT a contraindication to vaccination.\nدور البرد الخفيف بدون حرارة مش مانع للتطعيم.",
+        "D": "Inactivated influenza vaccines contain no live virus and cannot cause influenza infection.\nاللقاح غير الحي مش فيه فيروس حي ومستحيل يسبب إنفلونزا.",
+        "E": "Inactivated influenza vaccine is safe and strongly recommended in ALL trimesters of pregnancy.\nاللقاح آمن وموصى به في كل مراحل الحمل."
       },
-      "trap_ar": "نفي GBS تماماً أو تصديق خرافة التوحد.",
+      "trap_ar": "فخ الامتحان: نفي خطر GBS الضئيل تماماً أو تصديق خرافات التوحد أو الحمل.",
       "source": "Canadian Immunization Guide – influenza · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Observational data indicate influenza vaccination may be associated with a very small excess risk of Guillain-Barre syndrome (roughly 1 per million doses)—far lower than the risk of GBS from influenza infection itself. Avoid revaccinating anyone who developed GBS within 6 weeks of a prior influenza vaccine.",
+      "rule_en": "(1) True influenza vaccine safety facts: inactivated vaccine CANNOT cause flu, is safe and strongly recommended in pregnancy, does NOT cause autism, and mild cold without fever is NOT a contraindication. (2) GBS within 6 weeks of prior flu shot = precaution/avoid future dose.",
+      "rule_ar": "(1) حقائق أمان لقاح الإنفلونزا: اللقاح غير الحي مستحيل يسبب إنفلونزا، آمن وموصى به في الحمل، مالوش علاقة بالتوحد، ودور البرد البسيط بدون حرارة مش مانع. (2) حدوث GBS خلال 6 أسابيع من جرعة سابقة يستوجب تجنب اللقاح.",
+      "trap_en": "Exam trap: denying the tiny GBS signal entirely or believing myths about autism, catching flu from the shot, or avoiding pregnancy."
     },
     {
       "id": "RQ-ID-244",
@@ -65,17 +73,21 @@
         "E": "No antiviral is ever indicated"
       },
       "ans": "B",
-      "why_ar": "zanamivir استنشاقي ممكن يعمل bronchospasm مع الربو. amantadine عليه مقاومة عالية ومش موصى بيه للإنفلونزا (رغم إنه دواء باركنسون).",
+      "why_ar": "دواء oseltamivir الفموي هو الخيار المفضل للإنفلونزا المؤكدة في مريض عنده ربو. تجنب zanamivir المستنشق لأنه ممكن يعمل تشنج شعبي حاد مع الربو وCOPD، وتجنب amantadine وrimantadine بسبب المقاومة العالية جداً.",
       "wrong": {
-        "A": "غلط: نفس مقاومة الـ adamantanes.",
-        "C": "غلط: خطر bronchospasm في الربو.",
-        "D": "غلط: الإنفلونزا مقاومة له؛ وجوده في سؤال باركنسون فخ.",
-        "E": "غلط: المرضى عاليي الخطورة (ربو) بيتعالجوا."
+        "A": "Rimantadine is ineffective against influenza B and modern resistant influenza A strains.\nدواء rimantadine مقاومته عالية ومش موصى بيه.",
+        "C": "Inhaled zanamivir carries a risk of serious bronchospasm and is avoided in asthma and COPD.\nدواء zanamivir بالاستنشاق بيعمل تشنج شعبي وممنوع في الربو.",
+        "D": "Amantadine is no longer recommended for influenza due to widespread viral resistance (keep only for Parkinson's if prescribed).\nدواء amantadine مبقاش فعال للإنفلونزا بسبب المقاومة العالية.",
+        "E": "Asthma puts patients at higher risk of severe influenza complications, making antiviral treatment indicated.\nالربو بيزود خطر مضاعفات الإنفلونزا فالعلاج مهم."
       },
-      "trap_ar": "اختيار amantadine لأنه \"بيعالج الاتنين\".",
+      "trap_ar": "فخ الامتحان: اختيار amantadine بحجة إنه بيعالج باركنسون والإنفلونزا سوا!",
       "source": "AMMI Canada influenza antiviral guidance · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Oral oseltamivir is the preferred antiviral for confirmed influenza in a patient with asthma. Avoid inhaled zanamivir because it can trigger severe bronchospasm in asthma or COPD, and avoid amantadine/rimantadine due to widespread resistance in circulating influenza strains.",
+      "rule_en": "(1) Influenza antiviral choice: oral oseltamivir first-line (especially asthma/COPD, pregnancy, elderly, severe illness); adjust dose in CKD. (2) Avoid inhaled zanamivir in asthma/COPD; amantadine is obsolete for influenza.",
+      "rule_ar": "(1) اختيار مضاد الإنفلونزا: oseltamivir الفموي خط أول (خصوصاً مع الربو وCOPD والحمل وكبار السن). (2) تجنب zanamivir المستنشق في الربو وCOPD؛ وamantadine متوقف للإنفلونزا.",
+      "trap_en": "Exam trap: picking amantadine (D) thinking it 'treats both Parkinson's and influenza', or zanamivir (C) despite asthma."
     },
     {
       "id": "RQ-ID-245",
@@ -89,17 +101,21 @@
         "E": "The virus strain"
       },
       "ans": "C",
-      "why_ar": "oseltamivir بيخرج من الكلى، وكبار السن في دار الرعاية كتير منهم عندهم ضعف كلى؛ لازم تعديل الجرعة حسب CrCl.",
+      "why_ar": "دواء oseltamivir بيخرج أساساً عن طريق الكلى. ولأن ضعف وظائف الكلى شائع جداً في كبار السن بدور الرعاية، فحص وظائف الكلى (CrCl) وتعديل الجرعة هو أهم عامل لازم يتراجع.",
       "wrong": {
-        "A": "غلط: حساسية البيض متعلقة بالتطعيم مش oseltamivir، ومش بتمنع التطعيم في كندا كمان.",
-        "B": "غلط: الوزن مهم في الأطفال، مش هو العامل الأساسي في الكبار.",
-        "D": "غلط: التكلفة مش أهم عامل لسلامة المريض في وباء.",
-        "E": "غلط: oseltamivir بيشتغل على influenza A وB، فنوع الـ strain مش بيغير قرار الوقاية بيه."
+        "A": "Egg allergy is relevant to vaccine considerations (though flu vaccine is now safe in egg allergy per NACI), not oseltamivir.\nحساسية البيض ملهاش علاقة بـ oseltamivir.",
+        "B": "Adult oseltamivir dosing is guided by renal function (CrCl), not weight alone.\nجرعة البالغين بتتحدد بالكلى مش بالوزن لوحده.",
+        "D": "Medication cost does not override renal safety checks during an LTC outbreak.\nالتكلفة مش أهم من أمان الكلى.",
+        "E": "Oseltamivir covers both influenza A and B; checking CrCl is the critical patient-specific dosing check.\nتعديل الجرعة حسب الكلى هو الأهم للمريض."
       },
-      "trap_ar": "اختيار \"strain\" لأنه بيبان علمي.",
+      "trap_ar": "فخ الامتحان: اختيار حساسية البيض (تخص اللقاح مش الدواء) أو سلالة الفيروس.",
       "source": "AMMI Canada influenza antiviral guidance · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Oseltamivir is eliminated primarily via renal excretion (active metabolite oseltamivir carboxylate). Because impaired renal function is very common among frail elderly LTC residents, checking RENAL FUNCTION (CrCl) and adjusting the prophylaxis/treatment dose is the highest-priority patient check.",
+      "rule_en": "(1) Oseltamivir renal dosing check: always verify CrCl (reduce treatment and prophylaxis doses when CrCl drops below 60 mL/min, with further adjustment below 30 mL/min).",
+      "rule_ar": "(1) تعديل جرعة oseltamivir للكلى: راجع CrCl دايماً (قلل الجرعة لو أقل من 60، وأكثر لو أقل من 30).",
+      "trap_en": "Exam trap: picking egg allergy (A, vaccine concern not oseltamivir) or virus strain (E)."
     },
     {
       "id": "RQ-ID-342",
@@ -113,17 +129,21 @@
         "E": "Amantadine"
       },
       "ans": "D",
-      "why_ar": "AMMI Canada: oseltamivir أول اختيار للمعرضين لمضاعفات (فوق 65، أمراض مزمنة، حوامل، أقل من سنتين)، وأحسن خلال 48 ساعة (ولو شديد حتى بعدها). Zanamivir استنشاق → bronchospasm في الربو/COPD. Amantadine مش مستخدم (مقاومة مع A بس).",
+      "why_ar": "حسب توصيات AMMI Canada، دواء oseltamivir الفموي هو الخط الأول للمعرضين للمضاعفات (سن 65 أو أكثر، COPD، أمراض مزمنة، الحمل) ويفضل خلال 48 ساعة من بداية الأعراض (هنا 30 ساعة!). تجنب zanamivir في COPD وتجنب amantadine.",
       "wrong": {
-        "A": "المريض لسه جوه 48 ساعة، وكمان عالي الخطورة فبيستفيد.",
-        "B": "Acyclovir للهربس مش للإنفلونزا.",
-        "C": "Zanamivir بالاستنشاق ممكن يعمل bronchospasm في COPD.",
-        "E": "Amantadine مقاومة عالية وبيغطي influenza A بس، مش موصى به."
+        "A": "Thirty hours is well within the 48-hour window (and high-risk/severe patients benefit even past 48 hours).\n30 ساعة أقل من 48 ساعة أصلاً.",
+        "B": "Acyclovir treats herpes/varicella, not influenza.\nدواء acyclovir للهربس مش الإنفلونزا.",
+        "C": "Inhaled zanamivir risks severe bronchospasm in COPD.\nدواء zanamivir خطر في COPD.",
+        "E": "Amantadine is obsolete for influenza due to widespread resistance.\nدواء amantadine غير فعال للإنفلونزا."
       },
-      "trap_ar": "افتكار إن بعد 48 ساعة ممنوع؛ المرضى عاليي الخطورة أو المحجوزين بيتعالجوا حتى بعدها.",
+      "trap_ar": "فخ الامتحان: عدم الانتباه إن 30 ساعة أقل من 48 ساعة.",
       "source": "AMMI Canada influenza guidance · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per AMMI Canada guidelines, oral OSELTAMIVIR is first-line antiviral therapy for high-risk patients (age 65 or older, COPD/chronic disease, pregnancy, hospitalized/severe disease)—ideally started within 48 hours of symptom onset (here 30 hours!). Avoid zanamivir in COPD (bronchospasm) and amantadine (resistance).",
+      "rule_en": "(1) High-risk/hospitalized influenza: treat with oseltamivir (ideal within 48 h, but STILL treat beyond 48 h if severe, progressive, or hospitalized!). (2) Avoid zanamivir in asthma/COPD.",
+      "rule_ar": "(1) مرضى الخطر العالي أو المحجوزين: عالج بـ oseltamivir (يفضل خلال 48 ساعة، وحتى بعدها لو شديد أو محجوز!). (2) تجنب zanamivir في الربو وCOPD.",
+      "trap_en": "Exam trap: picking 'no antiviral over 48 hours' (A) — 30 hours IS within 48 hours, and even past 48 h high-risk patients still benefit."
     },
     {
       "id": "RQ-RES-085",
@@ -137,17 +157,21 @@
         "E": "Give zanamivir to every family member instead of vaccine"
       },
       "ans": "D",
-      "why_ar": "الـ inactivated vaccine مش بيعمل إنفلونزا (ممكن ألم مكان الحقنة أو أعراض خفيفة). NACI: كل الناس من 6 شهور يتطعموا، خصوصًا المخالطين لكبار السن. الطفل العيان يتطعم بعد ما يخف لو كان مرضه متوسط أو شديد.",
+      "why_ar": "لقاح الإنفلونزا غير الحي مفيهوش فيروس حي ومستحيل يسبب إنفلونزا (ممكن ألم مكان الحقنة أو إرهاق بسيط مؤقت). وحسب لجنة NACI، كل شخص من سن 6 شهور فما فوق — خصوصاً المخالطين لكبار السن — لازم يتطعم، والطفل المريض يتطعم بعد ما يخف.",
       "wrong": {
-        "A": "المعلومة غلط: اللقاح المعطّل مش بيعمل إنفلونزا.",
-        "B": "كل المخالطين لازم يتطعموا لحماية كبار السن.",
-        "C": "التطعيم مهم جدًا وقت انتشار المرض.",
-        "E": "المضاد الفيروسي مش بديل للتطعيم لكل الأسرة."
+        "A": "Inactivated flu vaccine cannot cause influenza; delaying until spring leaves her unprotected all winter.\nاللقاح مش بيسبب إنفلونزا وتأجيله للربيع بيسيبها بدون حماية.",
+        "B": "Vaccinating household contacts protects vulnerable older adults and reduces family spread ('cocooning').\nتطعيم كل الأسرة بيحمي كبار السن.",
+        "C": "Eligible asymptomatic contacts should still be vaccinated during influenza season/outbreaks.\nالمخالطين الأصحاء لازم يتطعموا عادي.",
+        "E": "Zanamivir prophylaxis is not a routine substitute for influenza vaccination for healthy household contacts.\nالوقاية بالدواء مش بديل عن التطعيم."
       },
-      "trap_ar": "تصديق إن اللقاح بيعمل البرد.",
+      "trap_ar": "فخ الامتحان: تصديق خرافة إن اللقاح بيسبب إنفلونزا أو منع تطعيم الأسرة.",
       "source": "NACI – influenza · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Inactivated influenza vaccines contain NO live virus and CANNOT cause influenza (only transient injection-site soreness or mild systemic symptoms). Per NACI, all eligible individuals aged 6 months and older—especially household contacts of high-risk older adults—should receive the vaccine, and the sick child should be vaccinated once recovered from moderate/severe illness.",
+      "rule_en": "(1) NACI annual influenza recommendation: vaccinate everyone 6 months and older without contraindication (especially contacts of seniors/infants < 6 mo). (2) Defer vaccination only for moderate-to-severe acute febrile illness until recovered.",
+      "rule_ar": "(1) توصية NACI: تطعيم الإنفلونزا سنوياً لكل من هم 6 شهور فأكثر (خصوصاً مخالطي كبار السن). (2) يُؤجّل التطعيم فقط لو المرض الحاد متوسط إلى شديد لحين الشفاء.",
+      "trap_en": "Exam trap: agreeing the vaccine causes mild flu (A) or withholding vaccination from everyone during an outbreak (C)."
     },
     {
       "id": "RQ-RES-003",
@@ -13346,5 +13370,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 283
+  "goldEnrichedCount": 312
 }
