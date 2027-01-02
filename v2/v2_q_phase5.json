@@ -772,17 +772,21 @@
         "E": "Needs antibiotic"
       },
       "ans": "A",
-      "why_ar": "codeine مش لازم.",
+      "why_ar": "التهاب الشعب الهوائية الحاد سببه فيروسي غالباً. شراب الكودين للكحة مالوش دليل فعالية قوي وليه مخاطر تثبيط تنفس ونعاس وسوء استخدام (وممنوع تحت 12 سنة في كندا). أما salbutamol فممكن يكون مناسب لو فيه أزيز وتشنج شعبي.",
       "wrong": {
-        "B": "bronchitis مش محتاج steroids.",
-        "C": "salbutamol مفيد لو فيه wheeze.",
-        "D": "فيه مشكلة: الكودايين مش فعال للكحة وأضراره أكتر.",
-        "E": "الالتهاب الشعبي الحاد فيروسي غالبًا؛ المضاد مش مفيد."
+        "B": "Systemic prednisone is not indicated for routine uncomplicated acute bronchitis.\nالكورتيزون الفموي غير مطلوب لالتهاب الشعب الحاد البسيط.",
+        "C": "Salbutamol is NOT contraindicated when wheezing is present.\nدواء salbutamol مش ممنوع مع وجود الأزيز.",
+        "D": "Codeine cough syrup represents a clear unnecessary drug-therapy problem.\nوجود شراب الكودين مشكلة دوائية واضحة.",
+        "E": "Acute bronchitis is mostly viral and does not require routine antibiotics.\nالتهاب الشعب الحاد فيروسي غالباً ومش محتاج مضاد."
       },
-      "trap_ar": "antibiotic.",
+      "trap_ar": "فخ الامتحان: اختيار الحاجة لمضاد حيوي أو افتكار إن الكودين أفضل دواء للكحة.",
       "source": "ACCP/Choosing Wisely",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Acute bronchitis is predominantly viral. Codeine cough syrup lacks good efficacy evidence and carries serious respiratory-depression, sedation, and misuse risks (and is prohibited under age 12 in Canada). Salbutamol may be appropriate selectively if wheezing/bronchospasm is present.",
+      "rule_en": "(1) Avoid codeine cough syrups for acute bronchitis/viral cough. (2) Offer supportive care (fluids, honey >1 yr, lozenges); selective SABA only when wheeze/airflow obstruction exists.",
+      "rule_ar": "(1) تجنب شراب الكودين للكحة الفيروسية والتهاب الشعب الحاد. (2) العلاج داعم (سوائل، عسل فوق سنة، مص) وsalbutamol فقط لو فيه أزيز.",
+      "trap_en": "Exam trap: picking 'needs antibiotic' (E) or thinking codeine is the gold-standard cough syrup."
     },
     {
       "id": "RQ-RES-026",
@@ -796,17 +800,21 @@
         "E": "Cough >6 months"
       },
       "ans": "D",
-      "why_ar": "8 أسابيع.",
+      "why_ar": "السعال المزمن (chronic cough) يُعرّف بأنه يستمر أكثر من 8 أسابيع في البالغين (وأكثر من 4 أسابيع في الأطفال). السعال الحاد أقل من 3 أسابيع، وتحت الحاد من 3 إلى 8 أسابيع.",
       "wrong": {
-        "A": "أقل من 3 أسابيع = حادة.",
-        "B": "التوقيت مش تعريف.",
-        "C": "3–8 أسابيع = subacute؛ المزمنة >8.",
-        "E": "المدة 8 أسابيع مش 6 شهور."
+        "A": "Cough over 1 week is still acute viral cough.\nأسبوع واحد لسه كحة حادة.",
+        "B": "Night cough describes timing (e.g., asthma/GERD/UACS), not the chronic duration cutoff.\nالكحة الليلية صفة زمنية مش تعريف المدة.",
+        "C": "Over 3 weeks defines subacute (3 to 8 weeks), not chronic cough in adults.\nأكثر من 3 أسابيع ده تحت الحاد.",
+        "E": "Chronic cough begins after 8 weeks in adults, well before 6 months.\nالمزمن بيبدأ بعد 8 أسابيع مش 6 شهور."
       },
-      "trap_ar": "3 أسابيع.",
+      "trap_ar": "فخ الامتحان: اختيار 3 أسابيع (ده تحت الحاد) أو 6 شهور.",
       "source": "CTS cough",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Chronic cough is defined as lasting MORE than 8 weeks in adults (and MORE than 4 weeks in children). Acute cough lasts < 3 weeks; subacute cough lasts 3 to 8 weeks.",
+      "rule_en": "(1) Adult cough durations: acute < 3 weeks; subacute 3 to 8 weeks; chronic > 8 weeks (children > 4 weeks). (2) Common adult chronic cough causes: UACS/post-nasal drip, asthma, GERD, ACE inhibitors, smoking/COPD.",
+      "rule_ar": "(1) مدد السعال في الكبار: حاد أقل من 3 أسابيع؛ تحت حاد 3 إلى 8 أسابيع؛ مزمن أكثر من 8 أسابيع (الأطفال أكثر من 4 أسابيع). (2) أشهر الأسباب المزمنة: التنقيط الأنفي الخلفي، الربو، الارتجاع، ACE inhibitors، والتدخين.",
+      "trap_en": "Exam trap: picking > 3 weeks (C, subacute threshold) or > 6 months (E)."
     },
     {
       "id": "RQ-RES-028",
@@ -820,17 +828,21 @@
         "E": "Fever >40 °C"
       },
       "ans": "C",
-      "why_ar": "أسبوع لوحده مش red flag.",
+      "why_ar": "كحة لمدة أسبوع واحد فقط لوحدها (بدون أي علامات خطر) طبيعية مع نزلة برد فيروسية ومش بتستدعي تحويل للطبيب. أما الكحة بدم، أو القيء مع الكحة وصوت السعال الديكي (whoop)، أو ضيق النفس، أو حرارة فوق 40 فكلها علامات خطر تستوجب التحويل.",
       "wrong": {
-        "A": "كحة بدم علامة خطر تستدعي تحويل.",
-        "B": "ده شكل السعال الديكي = تحويل.",
-        "D": "ضيق النفس علامة خطر.",
-        "E": "حرارة عالية جدًا علامة خطر."
+        "A": "Hemoptysis (coughing blood) is a serious red flag requiring prompt referral.\nالكحة بدم علامة خطر خطيرة.",
+        "B": "Post-tussive vomiting or inspiratory whoop suggests pertussis and requires referral.\nالقيء أو صوت السعال الديكي يستدعي التحويل.",
+        "D": "Shortness of breath is a clear respiratory red flag.\nضيق النفس علامة خطر واضحة.",
+        "E": "Fever above 40°C requires urgent medical evaluation.\nالحرارة فوق 40 تستوجب تقييم طبي."
       },
-      "trap_ar": "whoop.",
+      "trap_ar": "فخ الامتحان: تفويت كلمة NOT أو عدم معرفة علامات السعال الديكي.",
       "source": "Patient Self-Care",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "An acute cough lasting 1 week alone (without systemic red flags) is typical of a self-limited viral URI and does NOT require urgent referral. Hemoptysis, cough-induced vomiting/whoop (pertussis), shortness of breath, and fever > 40°C are all red flags.",
+      "rule_en": "(1) Cough referral red flags: hemoptysis, dyspnea/hypoxia, chest pain, high persistent fever, pertussis whoop/vomiting, weight loss, age-specific concerns, duration > 3 wk.",
+      "rule_ar": "(1) علامات خطر الكحة للتحويل: دم، ضيق نفس، ألم صدر، حرارة عالية مستمرة، صوت السعال الديكي/قيء، فقدان وزن، أو استمرار أكثر من 3 أسابيع.",
+      "trap_en": "Exam trap: missing NOT or failing to recognize pertussis ('whoop' / vomiting)."
     },
     {
       "id": "RQ-RES-030",
@@ -844,17 +856,21 @@
         "E": "Hoarseness (also cough, rhinorrhea, conjunctivitis)"
       },
       "ans": "E",
-      "why_ar": "viral features.",
+      "why_ar": "بحة الصوت (ومعاها الكحة والرشح والتهاب الملتحمة وتقرحات الفم) بتدل بقوة على التهاب حلق فيروسي مش بكتيري. أما الحرارة، وتضخم الغدد الليمفاوية المؤلم، وعدم وجود كحة، وإفرازات اللوز فدي معايير Centor الأربعة اللي بتشير لبكتيريا GAS.",
       "wrong": {
-        "A": "الحرارة من علامات strep (Centor).",
-        "B": "الغدد الأمامية المؤلمة من علامات strep.",
-        "C": "غياب الكحة من علامات strep؛ وجود الكحة يرجّح فيروس.",
-        "D": "الصديد على اللوز من علامات strep (Centor)."
+        "A": "Fever is one of the Centor criteria favouring GAS testing.\nالحرارة ضمن معايير Centor للبكتيريا.",
+        "B": "Tender anterior cervical lymphadenopathy is a Centor criterion favouring GAS.\nتضخم الغدد المؤلم من معايير GAS.",
+        "C": "Absence of cough is a Centor criterion favouring GAS.\nعدم وجود كحة من معايير GAS.",
+        "D": "Tonsillar exudate is a Centor criterion favouring GAS.\nإفرازات اللوز من معايير GAS."
       },
-      "trap_ar": "fever.",
+      "trap_ar": "فخ الامتحان: اختيار الحرارة أو صديد اللوز بدل بحة الصوت المميزة للفيروس.",
       "source": "Centor/McIsaac",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Hoarseness (along with cough, rhinorrhea, oral ulcers, and conjunctivitis) strongly suggests VIRAL pharyngitis rather than Group A Streptococcus (GAS). Fever, tender anterior cervical nodes, absence of cough, and tonsillar exudates are the 4 Centor criteria pointing toward GAS.",
+      "rule_en": "(1) Centor criteria (point toward GAS): Fever, Tonsillar exudates, Tender anterior cervical lymphadenopathy, Absence of cough (+1 if age 3 to 14; −1 if age 45 or older). (2) Viral clues: cough, hoarseness, runny nose, conjunctivitis.",
+      "rule_ar": "(1) معايير Centor للبكتيريا: حرارة، صديد باللوز، غدد رقبة مؤلمة، عدم وجود كحة. (2) علامات الفيروس: كحة، بحة صوت، رشح، والتهاب ملتحمة.",
+      "trap_en": "Exam trap: picking fever (A) — fever occurs in viral too, though it is one of the Centor items."
     },
     {
       "id": "RQ-RES-031",
@@ -868,17 +884,21 @@
         "E": "Purulent nasal discharge"
       },
       "ans": "D",
-      "why_ar": "cough.",
+      "why_ar": "العرض الأساسي المميز لالتهاب الشعب الهوائية الحاد هو الكحة الجديدة (ببلغم أو بدونه، شفاف أو ملون) واللي بتستمر عادة من أسبوع إلى 3 أسابيع.",
       "wrong": {
-        "A": "ممكن يحصل بس مش العرض الأساسي.",
-        "B": "الحرارة العالية ترجّح الالتهاب الرئوي، مش الشعبي.",
-        "C": "مش العرض الرئيسي؛ لو شديد يحتاج تقييم.",
-        "E": "إفراز صديدي من الأنف = جيوب أنفية."
+        "A": "Wheezing may accompany bronchitis but is not the sole defining symptom.\nالأزيز ممكن يحصل بس مش العرض الوحيد.",
+        "B": "High fever points away from simple viral bronchitis toward pneumonia or influenza.\nالحرارة العالية بتشير لالتهاب رئوي أو إنفلونزا.",
+        "C": "Significant chest pain is a red flag warranting evaluation beyond simple bronchitis.\nألم الصدر علامة خطر تستوجب فحص.",
+        "E": "Purulent nasal discharge points toward URI/sinusitis rather than bronchitis.\nالإفرازات الأنفية الصديدية تخص الأنف والجيوب."
       },
-      "trap_ar": "fever.",
+      "trap_ar": "فخ الامتحان: اختيار الحرارة العالية (التهاب رئوي) أو الإفرازات الأنفية (جيوب أنفية).",
       "source": "Patient Self-Care",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "The hallmark defining symptom of acute bronchitis is a new COUGH (with or without sputum, clear or coloured) lasting roughly 1 to 3 weeks (commonly 10 to 20 days).",
+      "rule_en": "(1) Acute bronchitis classic course: cough lasting up to 3 weeks (colored sputum does NOT mean bacterial pneumonia!). (2) High fever, tachypnea, focal crackles, or hypoxia shift concern toward pneumonia.",
+      "rule_ar": "(1) مسار التهاب الشعب الحاد: كحة حتى 3 أسابيع (البلغم الملون لوحده مش معناه التهاب رئوي بكتيري!). (2) الحرارة العالية أو ضيق النفس بترجّح التهاب رئوي.",
+      "trap_en": "Exam trap: picking high fever (B, pneumonia) or purulent nasal discharge (E, sinusitis/URI)."
     },
     {
       "id": "RQ-RES-037",
@@ -892,17 +912,21 @@
         "E": "Salbutamol if wheezing"
       },
       "ans": "A",
-      "why_ar": "viral.",
+      "why_ar": "في التهاب الشعب الهوائية الحاد البسيط (فيروسي)، ولا بخاخات الكورتيزون (ICS) ولا المضادات الحيوية الروتينية موصى بيها. العلاج الداعم يشمل السوائل وacetaminophen والعسل (فوق عمر سنة) وsalbutamol فقط لو فيه أزيز.",
       "wrong": {
-        "B": "مسكن/خافض مناسب ومنصوح بيه، فمش هو الإجابة.",
-        "C": "السوايل مفيدة ومنصوح بيها، فمش هي الإجابة.",
-        "D": "العسل فوق سنة منصوح بيه للكحة، فمش هو الإجابة.",
-        "E": "مقبول لو فيه صفير، فمش هو الإجابة."
+        "B": "Acetaminophen is appropriate for mild aches or low-grade fever.\nدواء acetaminophen مناسب للألم أو الحرارة.",
+        "C": "Oral fluids help soothe airways and prevent dehydration.\nالسوائل مفيدة جداً.",
+        "D": "Honey is evidence-supported and safe for acute cough in children/adults over 1 year old.\nالعسل آمن ومفيد فوق سن سنة.",
+        "E": "Short-acting salbutamol may be helpful selectively if wheezing occurs.\nدواء salbutamol مسموح عند وجود أزيز."
       },
-      "trap_ar": "antibiotic.",
+      "trap_ar": "فخ الامتحان: افتكار إن بخاخ الكورتيزون مطلوب لتهدئة التهاب الشعب الفيروسي.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In uncomplicated acute bronchitis (viral), neither inhaled corticosteroids (ICS) nor routine antibiotics are recommended. Supportive care includes fluids, acetaminophen, honey for cough (> 1 yr old), and selective salbutamol only if wheezing occurs.",
+      "rule_en": "(1) Choosing Wisely Canada: NO routine antibiotics and NO routine ICS/oral steroids in acute bronchitis without underlying asthma/COPD. (2) Honey is safe and modestly effective for acute cough ONLY above age 1 year (botulism risk < 1 yr!).",
+      "rule_ar": "(1) ممنوع مضاد حيوي روتيني أو بخاخ كورتيزون لالتهاب الشعب الحاد بدون ربو/COPD. (2) العسل آمن ومفيد فقط فوق عمر سنة (خطر botulism تحت سنة!).",
+      "trap_en": "Exam trap: thinking inhaled corticosteroids calm viral bronchitis inflammation routinely."
     },
     {
       "id": "RQ-RES-059",
@@ -916,17 +940,21 @@
         "E": "Hypoglycemia"
       },
       "ans": "D",
-      "why_ar": "DXM بجرعات كبيرة NMDA antagonist (زي ketamine): هلاوس، هياج، ataxia، رأرأة، وsympathetic. مع SSRIs/MAOIs = serotonin syndrome.",
+      "why_ar": "في الجرعات العالية أو سوء الاستخدام، دواء dextromethorphan (DXM) بيشتغل كمضاد لمستقبلات NMDA (زي الكيتامين) فبيعمل هياج وهذيان وهلاوس وانفصال عن الواقع وحركات عين لاإرادية وسرعة قلب — وكمان خطر متلازمة السيروتونين مع SSRIs أو SNRIs أو MAOIs.",
       "wrong": {
-        "A": "غلط: DXM مش بيعمل ضيق شعب؛ ده أقرب لـ beta-blockers.",
-        "B": "غلط: الحدقة الدبوسية والغيبوبة صورة الأفيون، مش DXM.",
-        "C": "غلط: DXM بجرعات عالية بيعمل tachycardia مش bradycardia.",
-        "E": "غلط: هبوط السكر مش من علامات سمية dextromethorphan."
+        "A": "Bronchospasm is not a hallmark feature of DXM toxicity.\nالتشنج الشعبي مش علامة تسمم DXM.",
+        "B": "Pinpoint pupils and coma typify classic mu-opioid overdose; high-dose DXM is dissociative (NMDA antagonist).\nالحدقة الدبوسية للأفيونات؛ DXM بجرعة عالية بيسبب هلاوس وهياج.",
+        "C": "High-dose DXM typically causes tachycardia rather than bradycardia.\nدواء DXM بيعمل سرعة قلب مش بطء.",
+        "E": "Hypoglycemia is not a classic sign of DXM overdose.\nهبوط السكر مش علامة DXM."
       },
-      "trap_ar": "افتكار إن DXM \"opioid\" فيعمل نفس الصورة.",
+      "trap_ar": "فخ الامتحان: اختيار الحدقة الدبوسية والغيبوبة على افتراض إن DXM بيشتغل زي المورفين.",
       "source": "Dextromethorphan toxicology · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "At high supratherapeutic doses, dextromethorphan (DXM) acts as an NMDA receptor antagonist (ketamine-like) causing agitation, delirium, dissociation, hallucinations, nystagmus, ataxia, tachycardia, and hypertension—and risks SEROTONIN SYNDROME when combined with SSRIs, SNRIs, or MAOIs.",
+      "rule_en": "(1) DXM toxicity profile: NMDA dissociation/hallucinations/agitation + serotonergic risk (SSRI/SNRI/MAOI) — NOT classic opioid pinpoint-pupil coma! (2) Naloxone rarely reverses DXM reliably (only variable high-dose case reports).",
+      "rule_ar": "(1) صورة تسمم DXM: هياج وهلاوس وتفكك وخطر متلازمة السيروتونين — مش صورة تسمم الأفيون الكلاسيكية (حدقة دبوسية وغيبوبة)!",
+      "trap_en": "Exam trap: choosing pinpoint pupils with coma (B) assuming DXM acts like morphine/heroin."
     },
     {
       "id": "RQ-GI-018",
@@ -13450,5 +13478,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 332
+  "goldEnrichedCount": 339
 }
