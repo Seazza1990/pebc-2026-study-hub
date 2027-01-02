@@ -3662,18 +3662,19 @@
       "ans": "D",
       "why_ar": "palliative care لأي مرض life-limiting.",
       "wrong": {
-        "A": "بيبدأ بدري مع التشخيص، مش في آخر أسبوع.",
-        "B": "palliative care منفصل عن MAID ومش شرط.",
-        "C": "ممكن في البيت أو العيادة أو دار الرعاية.",
-        "E": "palliative care لأي مرض يقصّر العمر (قلب، COPD، dementia) مش السرطان بس."
+        "A": "Palliative care begins early after diagnosis, not only in the final week of life.\nغلط: الرعاية التلطيفية بتبدأ بدري مع التشخيص، مش في آخر أسبوع فقط.",
+        "B": "Palliative care is separate from MAID and does not require a MAID request.\nغلط: الرعاية التلطيفية منفصلة تماماً عن MAID ومش شرط.",
+        "C": "Palliative care can be provided at home, outpatient clinics, or long-term care, not only in hospital.\nغلط: ممكن تتقدم في البيت أو العيادة أو دار الرعاية، مش المستشفى بس.",
+        "E": "Palliative care covers any serious life-limiting condition, not cancer alone.\nغلط: الرعاية التلطيفية لأي مرض يحد من العمر، مش السرطان بس."
       },
       "trap_ar": "palliative = cancer.",
       "source": "CSPCP ⚑",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Palliative care improves quality of life and symptom control for ANY patient with a serious life-limiting illness (e.g., end-stage dementia, heart failure, COPD, CKD, ALS) — NOT restricted to cancer or the final days of life.",
-      "rule_en": "Palliative care eligibility: ANY serious life-limiting condition (cancer OR non-cancer) alongside disease-directed care when helpful.",
-      "trap_en": "Dispelling the 'cancer-only / final-week hospice' myth is a classic PEBC question."
+      "rule_en": "Palliative care eligibility:\n• ANY patient with a serious life-limiting illness (cancer OR non-cancer such as HF, COPD, CKD, dementia, ALS) — NOT restricted to final days or cancer!",
+      "trap_en": "Dispelling the 'cancer-only / final-week hospice' myth is a classic PEBC question.",
+      "rule_ar": "استحقاق الرعاية التلطيفية:\n• أي مريض عنده مرض مزمن يحدّ من العمر (سرطان أو غير سرطان زي فشل القلب وCOPD والخرف) — مش مقتصرة على السرطان أو آخر أسبوع!"
     },
     {
       "id": "RQ-ONC_HEME-001",
@@ -4615,20 +4616,21 @@
         "E": "Nystatin rinse routinely"
       },
       "ans": "B",
-      "why_ar": "MASCC/ISOO: مضمضة bland (ملح/بيكربونات) عدة مرات يومياً مع فرشاة ناعمة؛ chlorhexidine مش موصى بيه للـ mucositis من الكيماوي ⚑.",
+      "why_ar": "إرشادات MASCC/ISOO: مضمضة لطيفة متكررة (محلول ملح أو بيكربونات صوديوم) مع فرشاة أسنان ناعمة؛ الكلورهيكسيدين مش موصى بيه لتقرحات الفم من الكيماوي.",
       "wrong": {
-        "A": "غلط: chlorhexidine مش موصى بيه للوقاية من الـ mucositis.",
-        "C": "غلط: الكحول بيحرق وبينشّف الأغشية.",
-        "D": "غلط: بيهيّج الأنسجة الملتهبة.",
-        "E": "غلط: nystatin للفطريات بس لو في thrush."
+        "A": "Chlorhexidine is not recommended for preventing or treating chemotherapy-induced mucositis.\nغلط: الكلورهيكسيدين مش موصى بيه للوقاية من أو علاج تقرحات الكيماوي.",
+        "C": "Alcohol-containing mouthwashes sting, dry, and worsen ulcerated mucosa.\nغلط: الكحول بيحرق وبينشّف ويسوّئ تقرحات الفم.",
+        "D": "Undiluted hydrogen peroxide irritates inflamed ulcerated tissue.\nغلط: ماء الأكسجين المركز بيهيّج الأنسجة الملتهبة.",
+        "E": "Nystatin is reserved for documented oral candidiasis (thrush), not routine mucositis.\nغلط: نيستاتين للفطريات بس لو في thrush، مش روتيني."
       },
       "trap_ar": "افتكار إن أي mouthwash مطهر أحسن.",
       "source": "MASCC/ISOO mucositis guidelines ⚑ · recall May 2016",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Per MASCC/ISOO oral mucositis guidelines, recommend frequent bland oral rinses (normal saline or sodium bicarbonate) and gentle soft-bristle hygiene; chlorhexidine is NOT recommended for preventing/treating chemo-induced mucositis.",
-      "rule_en": "Chemo oral mucositis basic care: frequent bland saline/bicarbonate rinses + soft toothbrush (avoid alcohol mouthwash & routine chlorhexidine!).",
-      "trap_en": "Alcohol-containing mouthwashes sting and worsen ulcerated oral mucosa."
+      "rule_en": "Chemo oral mucositis basic care:\n• Use frequent bland normal saline or sodium bicarbonate rinses plus a soft-bristle toothbrush.\n• Avoid alcohol-containing mouthwashes and routine chlorhexidine!",
+      "trap_en": "Alcohol-containing mouthwashes sting and worsen ulcerated oral mucosa.",
+      "rule_ar": "العناية الأساسية بتقرحات الفم من الكيماوي:\n• مضمضة لطيفة متكررة بملح أو بيكربونات صوديوم مع فرشاة ناعمة.\n• تجنب غسولات الكحول والكلورهيكسيدين الروتيني!"
     },
     {
       "id": "RQ-ONC_HEME-064",
@@ -4691,7 +4693,7 @@
     {
       "id": "RQ-ONC_HEME-067",
       "topic": "OTH-04",
-      "q": "A patient's oncologist switches to a new, more effective cancer drug costing about $10,000 per month that his insurance does not yet cover. What should the pharmacist do first?",
+      "q": "A patient's oncologist switches to a new, more effective cancer drug costing about 10,000 CAD per month that his insurance does not yet cover. What should the pharmacist do first?",
       "opts": {
         "A": "Check for a manufacturer patient-support (compassionate/financial assistance) program and coverage options",
         "B": "Tell him nothing can be done",
@@ -4876,18 +4878,19 @@
       "ans": "D",
       "why_ar": "حرارة مع كيماوي = febrile neutropenia لحد ما يثبت العكس = طوارئ فوراً (مضاد حيوي IV خلال ساعة). ما تخفيش الحرارة بخافض وتستنى.",
       "wrong": {
-        "A": "غلط: acetaminophen بيخبي الحرارة ويأخر علاج عدوى ممكن تقتل بسرعة في مريض مناعته ضعيفة.",
-        "B": "غلط: ibuprofen بيخبي الحرارة وبيزود خطر النزيف لو الصفائح قليلة، والـ 48 ساعة تأخير قاتل.",
-        "C": "غلط: الحرارة مع الكيماوي مش حاجة طبيعية، دي علامة إنذار لعدوى.",
-        "E": "غلط: العلاج غير الدوائي في البيت تأخير خطير لحالة طوارئ."
+        "A": "Acetaminophen masks fever and dangerously delays IV antibiotics for potentially fatal infection.\nغلط: باراسيتامول بيخبي الحرارة ويأخر علاج عدوى ممكن تقتل المريض بسرعة.",
+        "B": "Ibuprofen masks fever, increases bleeding risk if thrombocytopenic, and waiting 48 h is dangerous.\nغلط: إيبوبروفين بيخبي الحرارة ويزود خطر النزيف، وتأخير 48 ساعة قاتل.",
+        "C": "Fever during chemotherapy is a red-flag emergency, never a normal expected side effect.\nغلط: الحرارة مع الكيماوي مش حاجة طبيعية، دي علامة إنذار لعدوى خطيرة.",
+        "E": "Home supportive care alone dangerously delays emergency sepsis treatment.\nغلط: العلاج غير الدوائي في البيت تأخير خطير لحالة طوارئ."
       },
       "trap_ar": "التعامل معاها كحرارة عادية والاكتفاء بخافض.",
       "source": "Cancer Care Ontario/ASCO febrile neutropenia guidance ⚑ · recall Nov 2014",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Any fever (≥ 38.3°C once, or ≥ 38.0°C sustained ≥ 1 h) in a patient receiving chemotherapy is an oncology emergency — presumptive febrile neutropenia until proven otherwise! Send directly to the ED for cultures and IV antipseudomonal beta-lactam within 1 hour.",
-      "rule_en": "Chemo + fever = febrile neutropenia until proven otherwise → ED IMMEDIATELY (do NOT tell patient to take acetaminophen and wait!).",
-      "trap_en": "Giving antipyretics at home masks fever and delays life-saving < 1 h IV antibiotics!"
+      "rule_en": "Chemo + fever = febrile neutropenia until proven otherwise:\n• Send to the ED IMMEDIATELY for cultures and IV antipseudomonal beta-lactam within 1 hour.\n• Do NOT give antipyretics at home to mask fever and wait!",
+      "trap_en": "Giving antipyretics at home masks fever and delays life-saving < 1 h IV antibiotics!",
+      "rule_ar": "حرارة مع كيماوي = حمى نقص عدلات لحد ما يثبت العكس:\n• حوّل للطوارئ فوراً لمزارع الدم ومضاد حيوي وريدي ضد السودوموناس خلال ساعة.\n• ممنوع تدي خافض حرارة في البيت وتستنى!"
     },
     {
       "id": "RQ-ONC_HEME-074",
@@ -4901,20 +4904,21 @@
         "E": "Add ondansetron to granisetron"
       },
       "ans": "B",
-      "why_ar": "لو الـ CINV مش متحكم فيه على 5-HT3 + dex: نضيف دوا من class مختلف، والأقوى olanzapine (أو NK1 antagonist في الدورة الجاية). prochlorperazine/metoclopramide برضه للـ breakthrough.",
+      "why_ar": "لو قيء الكيماوي مش متحكم فيه على 5-HT3 مع ديكساميثازون، نضيف دواء من عائلة مختلفة، والأقوى هو أولانزابين (أو NK1 في الدورة الجاية). وممكن بروكلوربيرازين أو ميتوكلوبراميد للحالات المفاجئة.",
       "wrong": {
-        "A": "غلط: diphenhydramine بيستخدم مع metoclopramide لمنع EPS، مش مضاد قيء قوي للكيماوي.",
-        "C": "غلط: lorazepam مساعد للقيء التوقعي والقلق، مش مضاد قيء أساسي.",
-        "D": "غلط: prednisone مش بديل أحسن؛ dexamethasone هو الكورتيزون المثبت كمضاد قيء.",
-        "E": "غلط: نفس الـ class (5-HT3) مالوش فايدة إضافية وبيزود الإمساك وQT."
+        "A": "Diphenhydramine is used to prevent metoclopramide EPS, not as a potent CINV antiemetic.\nغلط: ديفينهيدرامين بيُستخدم لمنع EPS مع ميتوكلوبراميد، مش مضاد قيء قوي للكيماوي.",
+        "C": "Lorazepam helps anticipatory nausea and anxiety, not primary breakthrough CINV.\nغلط: لورازيبام مساعد للقيء التوقعي والقلق، مش مضاد قيء أساسي.",
+        "D": "Dexamethasone is the proven antiemetic corticosteroid; switching to prednisone offers no advantage.\nغلط: بريدنيزون مش بديل أحسن؛ ديكساميثازون هو الكورتيزون المثبت كمضاد قيء.",
+        "E": "Adding a second 5-HT3 antagonist offers minimal extra benefit and adds constipation/QT risk.\nغلط: نفس العائلة (5-HT3) مالهاش فايدة إضافية وبتزود الإمساك وخطر QT."
       },
       "trap_ar": "إضافة دوا من نفس الـ class بدل class مختلف.",
       "source": "MASCC/ESMO & ASCO antiemetic guidelines; Cancer Care Ontario ⚑ · recall Nov 2014",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "For breakthrough chemotherapy-induced nausea despite a 5-HT3 antagonist (granisetron) plus dexamethasone, add a drug from a DIFFERENT receptor class — olanzapine has the strongest evidence for refractory/breakthrough CINV (or an NK1 antagonist).",
-      "rule_en": "Breakthrough CINV rule: NEVER double up the same class — ADD a new mechanism (olanzapine is #1 for breakthrough CINV!).",
-      "trap_en": "Repeating extra ondansetron/granisetron provides minimal benefit when 5-HT3 receptors are already saturated."
+      "rule_en": "Breakthrough CINV rule:\n• NEVER double up the same receptor class (e.g., extra 5-HT3).\n• Add a DIFFERENT mechanism — olanzapine is #1 for breakthrough CINV!",
+      "trap_en": "Repeating extra ondansetron/granisetron provides minimal benefit when 5-HT3 receptors are already saturated.",
+      "rule_ar": "قاعدة قيء الكيماوي المخترق للعلاج:\n• ممنوع تكرار نفس العائلة (زي زيادة 5-HT3).\n• ضيف آلية مختلفة — أولانزابين هو رقم 1 للقيء المخترق!"
     },
     {
       "id": "RQ-ONC_HEME-076",
@@ -4930,18 +4934,19 @@
       "ans": "A",
       "why_ar": "سلم الألم: الـ NSAID مع الأفيون (multimodal) مفيد خصوصاً لألم العضم. الإدمان نادر بس ممكن. الألم المستمر = جرعة ثابتة (around the clock) مع breakthrough.",
       "wrong": {
-        "B": "غلط: الإدمان نادر في ألم السرطان بس مش مستحيل.",
-        "C": "غلط: الألم المستمر محتاج جرعات منتظمة؛ الـ PRN بس بيسيب فترات ألم.",
-        "D": "غلط: الجمع بينهم بيحسن السيطرة على الألم ويقلل جرعة الأفيون.",
-        "E": "غلط: الـ tolerance بيتعالج بزيادة الجرعة أو تغيير الأفيون، مش وقفه."
+        "B": "Addiction is uncommon in cancer pain management, yet not impossible.\nغلط: الإدمان نادر في ألم السرطان بس مش مستحيل.",
+        "C": "Constant pain requires scheduled around-the-clock dosing, not PRN-only use.\nغلط: الألم المستمر محتاج جرعات ثابتة منتظمة، مش عند اللزوم فقط.",
+        "D": "Combining an NSAID with an opioid improves multimodal analgesia and spares opioid dose.\nغلط: الجمع بينهم بيحسن السيطرة على الألم ويقلل جرعة الأفيون.",
+        "E": "Tolerance is managed by dose titration or opioid rotation, not abrupt discontinuation.\nغلط: الـ tolerance بيتعالج بتعديل الجرعة أو تغيير الأفيون، مش وقفه."
       },
       "trap_ar": "اختيار الجملة المطلقة إن مرضى السرطان ما بيدمنوش.",
       "source": "WHO cancer pain ladder; Canadian Hospice Palliative Care guidance ⚑ · recall May 2014",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Adding an NSAID to an opioid provides synergistic multimodal analgesia — especially effective for metastatic bone pain — allowing lower opioid doses and fewer opioid adverse effects.",
-      "rule_en": "WHO cancer pain ladder: combine non-opioids (NSAID/APAP, watching renal/GI/bleeding status) with opioids for bone/inflammatory pain (opioid-sparing!).",
-      "trap_en": "Do NOT assume opioids replace NSAIDs — multimodal therapy works better for bone metastases."
+      "rule_en": "WHO cancer pain ladder:\n• Combine non-opioids (NSAID or APAP, checking renal/GI/bleeding status) with opioids for bone or inflammatory pain (opioid-sparing effect!).",
+      "trap_en": "Do NOT assume opioids replace NSAIDs — multimodal therapy works better for bone metastases.",
+      "rule_ar": "سلم ألم السرطان:\n• اجمع غير الأفيونيات (NSAID أو باراسيتامول بعد مراجعة الكلى والمعدة والنزيف) مع الأفيون لألم العظم أو الالتهاب لتقليل جرعة الأفيون!"
     },
     {
       "id": "RQ-ONC_HEME-077",
@@ -4957,18 +4962,19 @@
       "ans": "A",
       "why_ar": "زيادة الجرعة بسبب ألم مش متحكم فيه = pseudoaddiction غالباً. الحل: تقييم الألم مع الدكتور وتعديل الجرعة أو إضافة adjuvant.",
       "wrong": {
-        "B": "غلط: وصفها بالإدمان بيتجاهل إن السبب ألم مش متعالج.",
-        "C": "غلط: زيادة الجرعة من نفسها خطر (هبوط تنفس) ولازم تقييم.",
-        "D": "غلط: رفض الصرف بيسيب المريضة في ألم وممكن انسحاب.",
-        "E": "غلط: العلاجات الطبيعية مش بديل في ألم سرطان شديد."
+        "B": "Labeling the patient an abuser ignores likely undertreated cancer pain.\nغلط: وصفها بالإدمان بيتجاهل إن السبب غالباً ألم مش متعالج.",
+        "C": "Self-escalating opioids risks fatal respiratory depression and requires clinical reassessment.\nغلط: زيادة الجرعة من نفسها خطر (هبوط تنفس) ولازم تقييم طبي.",
+        "D": "Refusing the next refill abandons severe pain and risks withdrawal.\nغلط: رفض الصرف بيسيب المريضة في ألم وممكن أعراض انسحاب.",
+        "E": "Natural remedies cannot replace reassessment and opioid therapy in severe cancer pain.\nغلط: العلاجات الطبيعية مش بديل في ألم سرطان شديد."
       },
       "trap_ar": "افتراض الإدمان بدل الألم غير المتحكم فيه.",
       "source": "Canadian opioid guidance for cancer pain ⚑ · recall May 2014",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "A cancer patient escalating opioid use because of poorly controlled ongoing pain most likely reflects undertreated pain (pseudoaddiction), NOT addiction — contact the prescriber to reassess pain etiology/progression and appropriately adjust the regimen.",
-      "rule_en": "Cancer pain escalating opioid use: assess uncontrolled pain/disease progression FIRST (pseudoaddiction!) and collaborate with prescriber — never abruptly cut off or accuse.",
-      "trap_en": "Avoid stigmatizing undertreated cancer pain as drug-seeking addiction."
+      "rule_en": "Cancer pain escalating opioid use:\n• Assess uncontrolled pain and disease progression FIRST (pseudoaddiction!) and collaborate with the prescriber — never abruptly cut off or accuse the patient.",
+      "trap_en": "Avoid stigmatizing undertreated cancer pain as drug-seeking addiction.",
+      "rule_ar": "زيادة استخدام الأفيون في مريض السرطان:\n• قيّم عدم السيطرة على الألم وتطور المرض الأول (pseudoaddiction) وتواصل مع الطبيب — ممنوع تتهم المريض أو تقطع الدواء فجأة."
     },
     {
       "id": "RQ-ONC_HEME-078",
@@ -4984,18 +4990,19 @@
       "ans": "D",
       "why_ar": "hypercalcemia of malignancy: سوائل وريدية أولاً (الناس جفافها عالي)، وبعدين bisphosphonate وريدي (مفعوله بعد 2–4 أيام)، calcitonin للسرعة. furosemide بس بعد الترطيب لو فيه زيادة سوائل.",
       "wrong": {
-        "A": "غلط: cinacalcet لفرط الغدة الجار درقية، مش علاج أولي لـ hypercalcemia السرطان.",
-        "B": "غلط: الأنسولين لعلاج ارتفاع البوتاسيوم مش الكالسيوم.",
-        "C": "غلط: الثيازايد بيقلل إخراج الكالسيوم فبيرفعه.",
-        "E": "غلط: الكالسيوم وفيتامين D بيزودوا المشكلة."
+        "A": "Cinacalcet is used for hyperparathyroidism, not initial therapy for hypercalcemia of malignancy.\nغلط: سيناكالسيت لفرط الجار درقية، مش علاج أولي لارتفاع كالسيوم السرطان.",
+        "B": "Insulin treats hyperkalemia, not hypercalcemia.\nغلط: الأنسولين لعلاج ارتفاع البوتاسيوم مش الكالسيوم.",
+        "C": "Thiazide diuretics reduce calcium excretion and worsen hypercalcemia.\nغلط: الثيازايد بيقلل إخراج الكالسيوم فبيرفعه أكتر.",
+        "E": "Calcium and vitamin D supplements would worsen hypercalcemia.\nغلط: الكالسيوم وفيتامين D بيزودوا المشكلة."
       },
       "trap_ar": "اختيار مدر بول قبل الترطيب أو thiazide.",
       "source": "Pamidronate/zoledronic acid monographs; Canadian oncology practice ⚑ · recall May 2014",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Hypercalcemia of malignancy (corrected Ca ~3 mmol/L, symptomatic) requires aggressive IV normal saline hydration FIRST to restore volume and promote calciuresis, followed by an IV bisphosphonate (zoledronic acid or pamidronate) for durable osteoclast inhibition.",
-      "rule_en": "Malignant hypercalcemia sequence: (1) IV NS hydration FIRST → (2) IV bisphosphonate (zoledronic acid/pamidronate; ± calcitonin for rapid temporary bridge!).",
-      "trap_en": "Never skip IV saline hydration or give a loop diuretic before correcting dehydration (worsens hypercalcemia and AKI!)."
+      "rule_en": "Malignant hypercalcemia sequence:\n• Step 1: aggressive IV 0.9% normal saline hydration FIRST.\n• Step 2: IV bisphosphonate (zoledronic acid or pamidronate; consider short-term calcitonin bridge if severe).",
+      "trap_en": "Never skip IV saline hydration or give a loop diuretic before correcting dehydration (worsens hypercalcemia and AKI!).",
+      "rule_ar": "ترتيب علاج ارتفاع الكالسيوم بسبب السرطان:\n• الخطوة 1: سوائل ملح 0.9% وريدية بكثافة الأول.\n• الخطوة 2: بيسفوسفونات وريدي (زوليدرونيك أو باميدرونات، مع كالسيتونين مؤقت لو شديد)."
     },
     {
       "id": "RQ-ONC_HEME-079",
@@ -5009,20 +5016,21 @@
         "E": "Metoclopramide alone as the main agent"
       },
       "ans": "A",
-      "why_ar": "الكيماوي عالي التقيؤ: 5-HT3 + dex + NK1 (aprepitant/fosaprepitant/netupitant) ± olanzapine. الـ NK1 مهم خصوصاً للقيء المتأخر.",
+      "why_ar": "الكيماوي عالي التقيؤ يحتاج: 5-HT3 مع ديكساميثازون مع NK1 (أبريبيتانت أو فوسأبريبيتانت أو نيتوبيتانت) مع أو بدون أولانزابين. الـ NK1 مهم جداً خصوصاً للقيء المتأخر.",
       "wrong": {
-        "B": "غلط: الـ 5-HT3 تأثيره ضعيف على المرحلة المتأخرة، والزيادة بتزود الإمساك والـ QT.",
-        "C": "غلط: lorazepam مساعد للقلق والقيء التوقعي مش علاج أساسي للقيء المتأخر.",
-        "D": "غلط: diphenhydramine مش مضاد قيء قوي للكيماوي.",
-        "E": "غلط: metoclopramide للـ breakthrough بس، مش أساس الوقاية."
+        "B": "5-HT3 antagonists have limited delayed-phase benefit and higher doses raise constipation and QT risk.\nغلط: تأثير 5-HT3 ضعيف على المرحلة المتأخرة والزيادة بتزود الإمساك وخطر QT.",
+        "C": "Lorazepam is adjunct therapy for anxiety/anticipatory nausea, not core delayed CINV prevention.\nغلط: لورازيبام مساعد للقلق والقيء التوقعي مش علاج أساسي للقيء المتأخر.",
+        "D": "Diphenhydramine is ineffective as primary prophylaxis for highly emetogenic chemo.\nغلط: ديفينهيدرامين مش مضاد قيء قوي للكيماوي.",
+        "E": "Metoclopramide is reserved for breakthrough nausea rather than primary HEC prophylaxis.\nغلط: ميتوكلوبراميد للقيء المفاجئ بس، مش أساس الوقاية."
       },
       "trap_ar": "زيادة جرعة 5-HT3 بدل إضافة NK1.",
       "source": "MASCC/ESMO 2023; ASCO antiemetic guideline ⚑ · recall May 2014",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "Highly emetogenic chemotherapy (e.g., cisplatin, AC) causes both acute and delayed CINV; prophylaxis requires adding an NK1 receptor antagonist (aprepitant/fosaprepitant/netupitant) to 5-HT3 + dexamethasone (± olanzapine). Remember aprepitant lowers warfarin INR (~7–10 d) and requires halving oral dexamethasone dose!",
-      "rule_en": "Highly emetogenic CINV regimen: 5-HT3 + dexamethasone (halve PO dex w/ aprepitant!) + NK1 antagonist ± olanzapine.",
-      "trap_en": "Don't forget aprepitant's CYP3A4/2C9 DDIs (halve dexamethasone; warfarin INR falls; backup contraception × 1 mo!)."
+      "rule_en": "Highly emetogenic CINV regimen:\n• Use 5-HT3 antagonist + dexamethasone (halve oral dex with aprepitant!) + NK1 antagonist, with or without olanzapine.",
+      "trap_en": "Don't forget aprepitant's CYP3A4/2C9 DDIs (halve dexamethasone; warfarin INR falls; backup contraception × 1 mo!).",
+      "rule_ar": "نظام الوقاية للكيماوي عالي التقيؤ:\n• 5-HT3 مع ديكساميثازون (نصّف جرعة ديكساميثازون الفموي مع أبريبيتانت!) مع NK1، مع أو بدون أولانزابين."
     },
     {
       "id": "RQ-ONC_HEME-080",
@@ -5038,18 +5046,19 @@
       "ans": "B",
       "why_ar": "febrile neutropenia عالي الخطر = beta-lactam ضد Pseudomonas لوحده (pip-tazo، cefepime، meropenem) خلال ساعة. vancomycin بيتضاف بس لأسباب محددة (قسطرة ملتهبة، MRSA، عدم استقرار).",
       "wrong": {
-        "A": "غلط: vancomycin لوحده بيغطي gram positive بس وما بيغطيش Pseudomonas.",
-        "C": "غلط: cipro لوحده مش كفاية للمريض المحجوز عالي الخطر.",
-        "D": "غلط: cefazolin مش بيغطي Pseudomonas ولا gram negatives كفاية.",
-        "E": "غلط: metronidazole للـ anaerobes بس، مش تغطية كافية."
+        "A": "Vancomycin alone lacks gram-negative and Pseudomonas coverage.\nغلط: فانكومايسين لوحده بيغطي موجب الجرام بس وما بيغطيش السودوموناس.",
+        "C": "Ciprofloxacin alone IV is inadequate empiric monotherapy for high-risk inpatient febrile neutropenia.\nغلط: سيبروفلوكساسين لوحده مش كفاية للمريض المحجوز عالي الخطر.",
+        "D": "Cefazolin lacks Pseudomonas and adequate gram-negative coverage.\nغلط: سيفازولين مش بيغطي السودوموناس ولا سالب الجرام كفاية.",
+        "E": "Metronidazole covers anaerobes only and provides no Pseudomonas coverage.\nغلط: ميترونيدازول لللاهوائيات بس ومش تغطية كافية."
       },
       "trap_ar": "إضافة vancomycin روتيني أو اختيار cefazolin.",
       "source": "IDSA/ASCO febrile neutropenia guideline (used in Canada) ⚑ · recall May 2014",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
       "why_en": "High-risk febrile neutropenia requires immediate empiric IV antipseudomonal beta-lactam monotherapy — piperacillin-tazobactam, cefepime, or meropenem (add vancomycin ONLY for specific clues such as catheter infection, skin/soft-tissue infection, pneumonia, hemodynamic instability, or MRSA!).",
-      "rule_en": "Empiric febrile neutropenia: antipseudomonal beta-lactam MONOTHERAPY (pip-tazo, cefepime, or meropenem) within 1 h!",
-      "trap_en": "Do NOT add empiric vancomycin routinely to every febrile neutropenia admission without targeted MRSA/line indications."
+      "rule_en": "Empiric febrile neutropenia:\n• Start IV antipseudomonal beta-lactam MONOTHERAPY (piperacillin-tazobactam, cefepime, or meropenem) within 1 hour!\n• Add vancomycin only for specific MRSA, catheter, skin/soft-tissue, pneumonia, or shock clues.",
+      "trap_en": "Do NOT add empiric vancomycin routinely to every febrile neutropenia admission without targeted MRSA/line indications.",
+      "rule_ar": "العلاج التجريبي لحمى نقص العدلات:\n• ابدأ بمضاد بيتا لاكتام ضد السودوموناس لوحده (pip-tazo أو cefepime أو meropenem) وريدياً خلال ساعة!\n• ضيف فانكومايسين بس لو في دلائل MRSA أو التهاب قسطرة أو جلد أو صدمة."
     },
     {
       "id": "RQ-ONC_HEME-084",
@@ -12823,7 +12832,7 @@
         "E": "1.0 × 10⁹/L"
       },
       "ans": "B",
-      "why_ar": "معادلة حساب العدلات المطلقة (ANC): كرات الدم البيضاء مضروبة في مجموع (segmented + bands) على 100. إذن: 4.0 مضروبة في (8 + 2) على 100 = 0.4 × 10⁹/L! بما إنه أقل من 0.5 فهذا نقص عدلات شديد (خطر حمى قلة العدلات!).",
+      "why_ar": "معادلة حساب العدلات المطلقة (ANC): كرات الدم البيضاء مضروبة في مجموع (segmented مع bands) على 100. إذن: 4.0 مضروبة في (8 مع 2) على 100 = 0.4 × 10⁹/L! بما إنه أقل من 0.5 فهذا نقص عدلات شديد (خطر حمى قلة العدلات!).",
       "wrong": {
         "A": "0.08 x 10⁹/L multiplies by only 2% instead of (8 + 2) = 10%.\nخطأ حسابي (ضرب في 2% فقط بدل 10%).",
         "C": "0.32 x 10⁹/L forgets to include the 2% BANDS (immature neutrophils count in ANC!).\nنسي جمع نسبة الـ bands (2%) مع الـ segs (8%).",
@@ -12835,7 +12844,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – OTH-04 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Absolute Neutrophil Count (ANC) = WBC x (% segmented neutrophils + % bands) / 100. Plugging in: 4.0 x (8 + 2) / 100 = 4.0 x 10 / 100 = 0.4 x 10⁹/L! Because ANC <0.5 x 10⁹/L, this patient has SEVERE neutropenia (high febrile neutropenia risk!).",
-      "rule_en": "ANC Formula & Cutoffs: ANC = WBC x (%segs + %bands) / 100. Neutropenia <1.5 | Severe <0.5 | Profound <0.1 (x 10⁹/L)! Febrile Neutropenia = single oral temp >=38.3 °C (or >=38.0 °C for >=1 h) + ANC <0.5 (or expected <0.5 in 48 h) -> MEDICAL EMERGENCY (IV antipseudomonal beta-lactam within 1 h!)!",
+      "rule_en": "ANC Formula & Cutoffs: ANC = WBC x (%segs + %bands) / 100. Neutropenia <1.5; Severe <0.5; Profound <0.1 (x 10⁹/L)! Febrile Neutropenia = single oral temp >=38.3 °C (or >=38.0 °C for >=1 h) + ANC <0.5 (or expected <0.5 in 48 h); MEDICAL EMERGENCY (IV antipseudomonal beta-lactam within 1 h!)!",
       "rule_ar": "معادلة ANC: البيضاء × (المجزأة زائد الشريطية) ÷ 100. أقل من 0.5 نقص شديد! مع حرارة >=38.3°C (أو >=38.0 لمدة ساعة) = طوارئ حمى قلة العدلات (مضاد وريد ضد السودوموناس خلال ساعة!).",
       "trap_en": "Exam Trap: Forgetting to ADD %bands to %segmented neutrophils! (Option C = 0.32 is the exact trap waiting for students who forget bands!)",
       "gold": true
@@ -12864,7 +12873,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – OTH-04 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "During active cytotoxic chemotherapy (immunosuppression!), ALL live attenuated vaccines (MMR, varicella, yellow fever, LAIV, oral typhoid, live zoster) are STRICTLY CONTRAINDICATED due to risk of uncontrolled vaccine-strain infection! Only non-live (inactivated/recombinant/subunit) vaccines — like inactivated influenza vaccine (IIV), Shingrix, COVID-19, pneumococcal — may be given.",
-      "rule_en": "Vaccines in Chemo / Immunosuppression (CIG Canada): Live vaccines -> give >=4 weeks BEFORE chemo OR wait >=3+ months AFTER (6–12 mo post-rituximab/CAR-T/HSCT!). Non-live (IIV flu, Shingrix, COVID, PCV20) -> SAFE anytime (best >=2 wk before cycle if possible for optimal response!).",
+      "rule_en": "Vaccines in Chemo / Immunosuppression (CIG Canada): Live vaccines; give >=4 weeks BEFORE chemo OR wait >=3+ months AFTER (6–12 mo post-rituximab/CAR-T/HSCT!). Non-live (IIV flu, Shingrix, COVID, PCV20); SAFE anytime (best >=2 wk before cycle if possible for optimal response!).",
       "rule_ar": "التطعيم مع الكيميائي (CIG): اللقاحات الحية قبل الكيميائي بـ 4 أسابيع على الأقل أو بعده بـ 3+ شهور (ممنوعة أثناءه!). اللقاحات غير الحية (حقنة الإنفلونزا، شينجريكس) آمنة في أي وقت!",
       "trap_en": "Exam Trap: Remember Shingrix (non-live recombinant zoster!) IS safe during chemo, whereas live Zostavax (no longer sold in Canada) was banned!",
       "gold": true
@@ -12922,8 +12931,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – OTH-04 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Aprepitant (NK1 receptor antagonist for CINV!) is a complex CYP interaction perpetrator: it acutely inhibits CYP3A4 (day 1) AND INDUCES CYP2C9 — lowering warfarin (S-warfarin!) concentrations with a DELAYED drop in INR peaking ~7–10 days after dosing! Monitor INR closely for ~2 weeks after each cycle.",
-      "rule_en": "Aprepitant Signature DDIs (3 Rules!): (1) CYP2C9 INDUCER -> INR FALLS ~7–10 d later w/ warfarin! (2) CYP3A4 INHIBITOR -> HALVE oral dexamethasone dose (e.g., 12 mg instead of 20 mg day 1!)! (3) INDUCES CYP2C9/3A4 later -> DECREASES oral contraceptive efficacy (add backup contraception for 1 mo post-dose!)!",
-      "rule_ar": "تفاعلات أبريبيتانت الثلاثية الذهبية: (1) مع وارفارين ← INR ينخفض بعد 7–10 أيام! (2) مع ديكساميثازون الفموي ← قلل جرعته للنصف! (3) مع حبوب منع الحمل ← يضعفها (واقي إضافي لمدة شهر!).",
+      "rule_en": "Aprepitant Signature DDIs (3 Rules!): (1) CYP2C9 INDUCER; INR FALLS ~7–10 d later w/ warfarin! (2) CYP3A4 INHIBITOR; HALVE oral dexamethasone dose (e.g., 12 mg instead of 20 mg day 1!)! (3) INDUCES CYP2C9/3A4 later; DECREASES oral contraceptive efficacy (add backup contraception for 1 mo post-dose!)!",
+      "rule_ar": "تفاعلات أبريبيتانت الثلاثية الذهبية: (1) مع وارفارين — INR ينخفض بعد 7–10 أيام! (2) مع ديكساميثازون الفموي — قلل جرعته للنصف! (3) مع حبوب منع الحمل — يضعفها (واقي إضافي لمدة شهر!).",
       "trap_en": "Exam Trap: Notice the contrast with CAPECITABINE/5-FU (INR RISES sharply!) vs APREPITANT (INR FALLS ~7–10 d later!) — BOTH classic PEBC oncology-warfarin questions!",
       "gold": true
     },
@@ -12980,8 +12989,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – OTH-04 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Ifosfamide (and high-dose cyclophosphamide!) produces the urotoxic metabolite ACROLEIN, which accumulates in the bladder and causes severe HEMORRHAGIC CYSTITIS. MESNA MUST always be co-administered with ifosfamide (along with aggressive hydration!) to bind and inactivate acrolein in the urine!",
-      "rule_en": "Classic Oncology Rescue/Protectant Match: Ifosfamide / HD-Cyclophosphamide -> MESNA (bladder, acrolein)! High-dose Methotrexate -> LEUCOVORIN (marrow/mucosa)! Anthracyclines (doxorubicin) -> DEXRAZOXANE (heart + extravasation)! Cisplatin -> IV hydration/Mg (nephrotoxicity)! Fluorouracil overdose -> uridine triacetate!",
-      "rule_ar": "أهم أدوية الحماية في الأورام: إيفوسفاميد ← ميسنا (المثانة)؛ ميثوتريكسات ← ليكوفورين؛ دوكسوروبيسين ← ديكسرازوكسان (القلب والتسرب)؛ سيسبلاتين ← سوائل وماغنسيوم!",
+      "rule_en": "Classic Oncology Rescue/Protectant Match: Ifosfamide / HD-Cyclophosphamide; MESNA (bladder, acrolein)! High-dose Methotrexate; LEUCOVORIN (marrow/mucosa)! Anthracyclines (doxorubicin); DEXRAZOXANE (heart + extravasation)! Cisplatin; IV hydration/Mg (nephrotoxicity)! Fluorouracil overdose; uridine triacetate!",
+      "rule_ar": "أهم أدوية الحماية في الأورام: إيفوسفاميد — ميسنا (المثانة)؛ ميثوتريكسات — ليكوفورين؛ دوكسوروبيسين — ديكسرازوكسان (القلب والتسرب)؛ سيسبلاتين — سوائل وماغنسيوم!",
       "trap_en": "Exam Trap: Lock in 'IFOSFAMIDE = MESNA (hemorrhagic cystitis); DOXORUBICIN = DEXRAZOXANE (heart); MTX = LEUCOVORIN'!",
       "gold": true
     },
@@ -13008,9 +13017,9 @@
       "source": "PEBC 2026 Original QB (OTH-04, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – OTH-04 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "Vincristine is a vesicant VINCA ALKALOID! For ANY extravasation: STOP infusion immediately, aspirate gently, remove cannula (do NOT flush or apply firm pressure!). Specifically for VINCA alkaloids (and etoposide!): apply WARM compresses + subcutaneous HYALURONIDASE (promotes dispersion/absorption — COLD worsens vinca tissue injury!). Contrast: ANTHRACYCLINES (doxorubicin) -> COLD packs + IV dexrazoxane!",
-      "rule_en": "Extravasation Split (PEBC Classic!): ALL -> STOP, aspirate, remove line (NO flush/firm pressure!). VINCA (vincristine/vinblastine) + etoposide -> WARM compress + HYALURONIDASE! ANTHRACYCLINE (doxorubicin/epirubicin) -> COLD pack + IV DEXRAZOXANE! (Also remember: vincristine is FATAL if given INTRATHECALLY!)",
-      "rule_ar": "التسرب الوريدي (Extravasation): الفينكا (فينكريستين) ← دافئ وهيالورونيداز! الأنثراسيكلين (دوكسوروبيسين) ← بارد وديكسرازوكسان! وتذكّر فينكريستين قاتل لو أُعطي في النخاع الشوكي!",
+      "why_en": "Vincristine is a vesicant VINCA ALKALOID! For ANY extravasation: STOP infusion immediately, aspirate gently, remove cannula (do NOT flush or apply firm pressure!). Specifically for VINCA alkaloids (and etoposide!): apply WARM compresses + subcutaneous HYALURONIDASE (promotes dispersion/absorption — COLD worsens vinca tissue injury!). Contrast: ANTHRACYCLINES (doxorubicin); COLD packs + IV dexrazoxane!",
+      "rule_en": "Extravasation Split (PEBC Classic!): ALL; STOP, aspirate, remove line (NO flush/firm pressure!). VINCA (vincristine/vinblastine) + etoposide; WARM compress + HYALURONIDASE! ANTHRACYCLINE (doxorubicin/epirubicin); COLD pack + IV DEXRAZOXANE! (Also remember: vincristine is FATAL if given INTRATHECALLY!)",
+      "rule_ar": "التسرب الوريدي (Extravasation): الفينكا (فينكريستين) — دافئ وهيالورونيداز! الأنثراسيكلين (دوكسوروبيسين) — بارد وديكسرازوكسان! وتذكّر فينكريستين قاتل لو أُعطي في النخاع الشوكي!",
       "trap_en": "Exam Trap: Flipping WARM+hyaluronidase (Vinca!) vs COLD+dexrazoxane (Anthracycline!) — mnemonic: 'Vinca = Very warm; Anthracycline = Arctic cold!'",
       "gold": true
     },
@@ -13067,8 +13076,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – OTH-04 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Per NAPRA sterile compounding standards, a Horizontal Laminar Airflow Workbench (LAFW) blows HEPA-filtered air directly TOWARD the operator — making it suitable ONLY for NON-HAZARDOUS sterile preparations like cefazolin! ALL hazardous/cytotoxic drugs (vincristine, cyclophosphamide, methotrexate, docetaxel) MUST be prepared inside a negative-pressure Class II Biological Safety Cabinet (BSC) or Compounding Aseptic Containment Isolator (CACI)!",
-      "rule_en": "NAPRA Sterile Hood Split: Non-hazardous sterile (cefazolin, TPN, vancomycin) -> Horizontal LAFW (ISO 5, air blows OUT at operator). HAZARDOUS/cytotoxic (vincristine, MTX, chemo, hormones) -> Class II BSC or CACI (vertical airflow + NEGATIVE pressure room, vented outside!).",
-      "rule_ar": "الفرق في كابينات التعقيم (NAPRA): غير خطر (سيفازولين/TPN) ← LAFW أفقي. خطر/كيميائي ← كابينة أمان Class II BSC بضغط سالب وتصريف خارجي!",
+      "rule_en": "NAPRA Sterile Hood Split: Non-hazardous sterile (cefazolin, TPN, vancomycin); Horizontal LAFW (ISO 5, air blows OUT at operator). HAZARDOUS/cytotoxic (vincristine, MTX, chemo, hormones); Class II BSC or CACI (vertical airflow + NEGATIVE pressure room, vented outside!).",
+      "rule_ar": "الفرق في كابينات التعقيم (NAPRA): غير خطر (سيفازولين/TPN) — LAFW أفقي. خطر/كيميائي — كابينة أمان Class II BSC بضغط سالب وتصريف خارجي!",
       "trap_en": "Exam Trap: Don't confuse positive-pressure non-hazardous rooms (protects the drug) with NEGATIVE-pressure hazardous rooms (protects BOTH drug AND staff!)!",
       "gold": true
     },
@@ -13125,7 +13134,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – OTH-04 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Capecitabine (an oral prodrug of 5-fluorouracil / 5-FU) carries a Health Canada serious warning for dramatically increasing warfarin INR (inhibiting CYP2C9/altering clotting synthesis), causing severe or FATAL bleeding — sometimes days to weeks after starting AND lasting even after stopping! Monitor INR very frequently (e.g., weekly) or switch to LMWH/DOAC if clinically appropriate.",
-      "rule_en": "Warfarin + Oncology Drugs (Remember the Sign!): INR RISES steeply -> CAPECITABINE / 5-FU (boxed warning — major bleed!), erlotinib, imatinib. INR FALLS -> APREPITANT (7–10 d delayed!), enzalutamide (strong inducer!).",
+      "rule_en": "Warfarin + Oncology Drugs (Remember the Sign!): INR RISES steeply; CAPECITABINE / 5-FU (boxed warning — major bleed!), erlotinib, imatinib. INR FALLS; APREPITANT (7–10 d delayed!), enzalutamide (strong inducer!).",
       "rule_ar": "تفاعلات الوارفارين في الأورام: INR يرتفع بشدة مع كابيسيتابين/5-FU (خطر نزيف قاتل!). INR ينخفض مع أبريبيتانت (بعد 7–10 أيام!) وإنزالوتاميد!",
       "trap_en": "Exam Trap: Don't flip capecitabine (INR UP!) vs aprepitant (INR DOWN after 7–10 d!)!",
       "gold": true
@@ -13149,7 +13158,7 @@
         "C": "Furosemide eliminates potassium via urine over hours — not a rapid 30-min intracellular shift.\nفوروسيميد يخرج البوتاسيوم خلال ساعات.",
         "E": "Patiromer has a slow onset (~7 hours) for GI elimination, not acute shifting.\nباتيرومير بطيء (يبدأ بعد 7 ساعات تقريباً)."
       },
-      "trap_ar": "فخ الامتحان: لو قال 'أول خطوة مع تغير ECG' ← كالسيوم جلوكونات؛ لو قال 'يخفض K داخل الخلايا خلال 30 دقيقة' ← إنسولين مع جلوكوز!",
+      "trap_ar": "فخ الامتحان: لو قال 'أول خطوة مع تغير ECG' — كالسيوم جلوكونات؛ لو قال 'يخفض K داخل الخلايا خلال 30 دقيقة' — إنسولين مع جلوكوز!",
       "source": "PEBC 2026 Original QB (OTH-04, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – OTH-04 (Dec 2026 original Canadian PEBC-style MCQ).",
@@ -13200,7 +13209,7 @@
         "E": "Hydromorphone IR 4 mg q4h"
       },
       "ans": "C",
-      "why_ar": "الخطوة 1: إجمالي هيدرومورفون اليومي = (2 مجم × 6 جرعات = 12 مجم) + (3 جرعات اختراق × 2 مجم = 6 مجم) = 18 مجم/يوم! الخطوة 2: نفس الدواء فبدون تخفيض تحويل ← 18 ÷ 2 = هيدرومورفون CR 9 مجم كل 12 ساعة! الخطوة 3: جرعة الاختراق ~10% من اليومي (≈ 2 مجم IR عند اللزوم)!",
+      "why_ar": "الخطوة 1: إجمالي هيدرومورفون اليومي = (2 مجم × 6 جرعات = 12 مجم) مع (3 جرعات اختراق × 2 مجم = 6 مجم) = 18 مجم/يوم! الخطوة 2: نفس الدواء فبدون تخفيض تحويل — 18 ÷ 2 = هيدرومورفون CR 9 مجم كل 12 ساعة! الخطوة 3: جرعة الاختراق ~10% من اليومي (≈ 2 مجم IR عند اللزوم)!",
       "wrong": {
         "A": "6 mg q12h (12 mg/d) drops the 3 breakthrough doses (6 mg/d) that kept his pain controlled!\n6 مجم مرتين نسي احتساب جرعات الاختراق الثلاث.",
         "B": "12 mg q12h (24 mg/d) overestimates total daily dose by 33% and risks sedation/respiratory depression.\n12 مجم مرتين أعلى بكثير من الإجمالي اليومي (18 مجم).",
@@ -13211,8 +13220,8 @@
       "source": "PEBC 2026 Original QB (OTH-04, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – OTH-04 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "Step 1: Calculate total 24-hour oral hydromorphone: scheduled 2 mg q4h (= 6 doses x 2 = 12 mg) + 3 breakthrough doses x 2 mg (= 6 mg) = 18 mg/day total! Step 2: Same opioid, NO cross-tolerance reduction needed -> divide 18 mg/day by 2 for q12h CR dosing = Hydromorphone CR 9 mg q12h! Step 3: Breakthrough IR dose = ~10% of total daily dose (10% of 18 mg = 1.8 mg ≈ 2 mg IR q1h PRN)!",
-      "rule_en": "Opioid Conversion 3 Golden Rules: (1) Same drug IR -> CR: NO reduction (100% total TDD split q12h!). (2) Different opioid rotation: REDUCE calculated TDD by 25–50% for incomplete cross-tolerance! (3) Breakthrough IR = ~10–15% of TDD (usually q1h PRN in palliative!).",
+      "why_en": "Step 1: Calculate total 24-hour oral hydromorphone: scheduled 2 mg q4h (= 6 doses x 2 = 12 mg) + 3 breakthrough doses x 2 mg (= 6 mg) = 18 mg/day total! Step 2: Same opioid, NO cross-tolerance reduction needed; divide 18 mg/day by 2 for q12h CR dosing = Hydromorphone CR 9 mg q12h! Step 3: Breakthrough IR dose = ~10% of total daily dose (10% of 18 mg = 1.8 mg ≈ 2 mg IR q1h PRN)!",
+      "rule_en": "Opioid Conversion 3 Golden Rules: (1) Same drug IR; CR: NO reduction (100% total TDD split q12h!). (2) Different opioid rotation: REDUCE calculated TDD by 25–50% for incomplete cross-tolerance! (3) Breakthrough IR = ~10–15% of TDD (usually q1h PRN in palliative!).",
       "rule_ar": "قواعد تحويل الأفيونات الثلاث: (1) نفس الدواء من IR إلى CR = 100% من الإجمالي بدون تخفيض! (2) التبديل لدواء أفيوني آخر = خفّض 25–50%! (3) جرعة الاختراق = ~10–15% من الإجمالي اليومي!",
       "trap_en": "Exam Trap: Don't forget option D's deadly error (writing TDD 18 mg q12h = 36 mg/d!), AND don't reduce 25–50% when staying on the SAME opioid!",
       "gold": true
@@ -13241,7 +13250,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – OTH-04 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Standard Canadian oral equianalgesic ratio: Oral Morphine 30 mg = Oral Oxycodone 20 mg = Oral Hydromorphone 6 mg (morphine : oxycodone = 1.5 : 1)! Therefore: 60 mg oral oxycodone x 1.5 = 90 mg oral morphine equivalent (MED) per day!",
-      "rule_en": "Canadian Oral Opioid Equianalgesic Anchor (to PO Morphine 30 mg): PO Codeine 200 mg | PO Tramadol ~150–300 mg | PO Morphine 30 mg (IV 10 mg!) | PO Oxycodone 20 mg | PO Hydromorphone 6 mg (some charts 4–7.5 mg; 5:1 PO Morph:PO HM common in CA — know 1.5x oxy, 5x HM!).",
+      "rule_en": "Canadian Oral Opioid Equianalgesic Anchor (to PO Morphine 30 mg): PO Codeine 200 mg; PO Tramadol ~150–300 mg; PO Morphine 30 mg (IV 10 mg!); PO Oxycodone 20 mg; PO Hydromorphone 6 mg (some charts 4–7.5 mg; 5:1 PO Morph:PO HM common in CA — know 1.5x oxy, 5x HM!).",
       "rule_ar": "مكافئات المورفين الفموي الكندية (لمورفين 30 مجم فموي): كوديين 200 مجم = أوكسيكودون 20 مجم (×1.5) = هيدرومورفون 6 مجم (×5) = مورفين وريد 10 مجم!",
       "trap_en": "Exam Trap: Remember oxycodone is 1.5x stronger than morphine (NOT weaker!), AND if actually ROTATING to morphine, apply a 25–50% incomplete cross-tolerance reduction AFTER finding the 90 mg MED!",
       "gold": true
@@ -13299,8 +13308,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – OTH-04 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "New agitation/delirium in a dying patient on SC hydromorphone with a distended bladder and 12 hours without voiding = ACUTE URINARY RETENTION (classic opioid-induced reversible cause of terminal agitation!). ALWAYS treat the reversible cause FIRST (insert urinary catheter!), and ONLY add low-dose haloperidol if distressing agitation persists afterward!",
-      "rule_en": "Palliative Agitation / Delirium Order: (1) Search & treat REVERSIBLE causes FIRST (urinary retention/distended bladder, severe constipation/impaction, uncontrolled pain, hypoxia, opioid toxicity, meds!); (2) Non-drug comfort; (3) If still agitated/distressed -> low-dose HALOPERIDOL (1st line antipsychotic; avoid benzos alone — worsen delirium!).",
-      "rule_ar": "ترتيب علاج الهياج التلطيفي: (1) ابحث وعالج السبب القابل للعكس أولاً (احتباس بول، إمساك شديد، ألم، سمية أفيون، نقص أكسجين)؛ (2) لو استمر الهياج ← هالوبيريدول بجرعة صغيرة (تجنب البنزوديازيبين وحده لأنه يزيد الهذيان!).",
+      "rule_en": "Palliative Agitation / Delirium Order: (1) Search & treat REVERSIBLE causes FIRST (urinary retention/distended bladder, severe constipation/impaction, uncontrolled pain, hypoxia, opioid toxicity, meds!); (2) Non-drug comfort; (3) If still agitated/distressed; low-dose HALOPERIDOL (1st line antipsychotic; avoid benzos alone — worsen delirium!).",
+      "rule_ar": "ترتيب علاج الهياج التلطيفي: (1) ابحث وعالج السبب القابل للعكس أولاً (احتباس بول، إمساك شديد، ألم، سمية أفيون، نقص أكسجين)؛ (2) لو استمر الهياج — هالوبيريدول بجرعة صغيرة (تجنب البنزوديازيبين وحده لأنه يزيد الهذيان!).",
       "trap_en": "Exam Trap: Throwing a sedative (lorazepam!) or more opioid at a patient crying out from a bursting bladder! Always check bladder + bowel FIRST in palliative agitation!",
       "gold": true
     },
