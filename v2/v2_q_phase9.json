@@ -1575,17 +1575,21 @@
         "E": "Hypertension, tachycardia, UTI, headache (little dry mouth)"
       },
       "ans": "E",
-      "why_ar": "beta-3 agonist.",
+      "why_ar": "دواء mirabegron محفز لمستقبلات بيتا-3 (beta-3 agonist) لعلاج فرط نشاط المثانة (OAB)—مش مضاد كولين! (1) أشهر آثاره الجانبية: ارتفاع ضغط الدم، تسارع النبض، التهاب بول، صداع! (2) ميزته الكبيرة عن oxybutynin وtolterodine: جفاف فم وإمساك وأعراض معرفية أقل بكتير!",
       "wrong": {
-        "A": "mirabegron (β3 agonist) مش بيأثر على السكر؛ أعراضه ارتفاع الضغط والنبض وUTI وصداع.",
-        "B": "antimuscarinic.",
-        "C": "مش بيرفع البوتاسيوم؛ المتابعة المهمة هي الضغط.",
-        "D": "بالعكس؛ ممكن يعمل tachycardia."
+        "A": "Mirabegron does not cause hypoglycemia.\nمش بيعمل هبوط سكر.",
+        "B": "Dry mouth and constipation are hallmark antimuscarinic effects (oxybutynin), minimal with mirabegron.\nدي أعراض مضادات الكولين مش mirabegron.",
+        "C": "Hyperkalemia is not an adverse effect of mirabegron.\nمش بيرفع البوتاسيوم.",
+        "D": "Beta-3 agonism can increase heart rate (tachycardia), not bradycardia.\nممكن يزود النبض مش يبطئه."
       },
-      "trap_ar": "anticholinergic.",
+      "trap_ar": "متطبقش أعراض مضادات الكولين (جفاف فم وإمساك) على mirabegron!",
       "source": "Mirabegron",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Mirabegron is a BETA-3 ADRENERGIC AGONIST for overactive bladder (OAB)—NOT an antimuscarinic! (1) Key adverse effects: HYPERTENSION (monitor BP; avoid in severe uncontrolled HTN!), tachycardia/palpitations, UTI, headache, and nasopharyngitis. (2) Major advantage over antimuscarinics (oxybutynin/tolterodine): minimal dry mouth, constipation, and cognitive decline!",
+      "rule_en": "Mirabegron (Beta-3 Agonist) Profile: (1) Side effects: elevated BP, tachycardia, headache, UTI. (2) Minimal dry mouth, constipation, or dementia risk (preferred in older adults!).",
+      "rule_ar": "ملف mirabegron: بيرفع الضغط والنبض، لكن جفاف الفم والإمساك والدوخة المعرفية أقل بكتير (مفضّل لكبار السن!).",
+      "trap_en": "Don't apply antimuscarinic side effects (dry mouth/constipation) to mirabegron!"
     },
     {
       "id": "RQ-RENAL-005",
@@ -1599,17 +1603,21 @@
         "E": "Constipation"
       },
       "ans": "B",
-      "why_ar": "mirabegron = β3 agonist → ممكن يرفع الضغط؛ أعراض anticholinergic أقل بكتير من oxybutynin.",
+      "why_ar": "بما إن mirabegron محفز بيتا-3، لازم نتابع ضغط الدم عند البداية وبشكل دوري (وتجنبه في الضغط العالي جدًا غير المنتظم!).",
       "wrong": {
-        "A": "نادر، مش القاعدة.",
-        "C": "anticholinergic (oxybutynin).",
-        "D": "anticholinergic عند الكبار.",
-        "E": "anticholinergic."
+        "A": "Routine urinary retention is NOT a universal adverse effect of mirabegron.\nمش بيعمل احتباس بول لكل المرضى.",
+        "C": "Dry mouth is much lower with mirabegron than with oxybutynin.\nجفاف الفم قليل جدًا معاه.",
+        "D": "Cognitive impairment is a major concern with oxybutynin (Beers!), NOT mirabegron.\nمش بيعمل تدهور معرفي زي oxybutynin.",
+        "E": "Constipation is a hallmark antimuscarinic effect, minimal with mirabegron.\nالإمساك قليل جدًا معاه."
       },
-      "trap_ar": "اختيار آثار oxybutynin.",
+      "trap_ar": "جفاف الفم والارتباك الذهني والإمساك يخصوا oxybutynin مش mirabegron!",
       "source": "Myrbetriq Canadian PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because mirabegron is a beta-3 adrenergic agonist, monitor BLOOD PRESSURE at baseline and periodically (especially in patients with hypertension—avoid in severe uncontrolled HTN, e.g., ≥180/110 mmHg!).",
+      "rule_en": "Mirabegron Key Monitoring = Blood Pressure (avoid in severe uncontrolled HTN).",
+      "rule_ar": "أهم متابعة لـ mirabegron = قياس ضغط الدم.",
+      "trap_en": "Dry mouth, cognitive impairment, and constipation belong to antimuscarinics (oxybutynin), NOT mirabegron!"
     },
     {
       "id": "RQ-RENAL-011",
@@ -1623,17 +1631,21 @@
         "E": "Stress incontinence – pelvic floor (Kegel) exercises"
       },
       "ans": "E",
-      "why_ar": "stress → Kegel.",
+      "why_ar": "تسريب البول مع الكحة أو العطس هو سلس بول إجهادي (stress incontinence)، والخط الأول ليه هو تمارين تقوية قاع الحوض (Kegel).",
       "wrong": {
-        "A": "ده stress مش functional، والقسطرة مش أول خط.",
-        "B": "الـoverflow = تقطير مستمر من مثانة مليانة، مش تسريب مع الكحة.",
-        "C": "antimuscarinic للـurge، مش للـstress.",
-        "D": "التسريب مع الكحة/العطس = stress مش urge؛ والـurge بيكون إحساس مفاجئ بالحاجة."
+        "A": "Functional incontinence reflects mobility/cognitive barriers, not coughing leakage.\nمش وظيفي.",
+        "B": "Overflow incontinence involves incomplete emptying/dribbling, not coughing leakage.\nمش overflow.",
+        "C": "Oxybutynin treats urge (OAB), not stress incontinence.\noxybutynin مش للـ stress.",
+        "D": "Urge incontinence causes sudden compelling urgency, not cough-induced leakage.\nده إجهادي مش إلحاحي."
       },
-      "trap_ar": "oxybutynin.",
+      "trap_ar": "دواء oxybutynin للـ urge مش للـ stress!",
       "source": "CUA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Urine leakage triggered by coughing, sneezing, or laughing defines STRESS urinary incontinence—first-line therapy is pelvic floor muscle training (Kegel exercises).",
+      "rule_en": "Stress Incontinence (cough/sneeze) = Kegel / PFMT First-Line.",
+      "rule_ar": "السلس الإجهادي (مع كحة أو عطس) = تمارين Kegel خط أول.",
+      "trap_en": "Oxybutynin treats urge incontinence (OAB), NOT stress incontinence!"
     },
     {
       "id": "RQ-RENAL-023",
@@ -1647,17 +1659,21 @@
         "E": "Tamsulosin"
       },
       "ans": "A",
-      "why_ar": "OAB.",
+      "why_ar": "سلس البول الإلحاحي بدون تسريب مجهودي هو فرط نشاط المثانة (OAB). العلاج الدوائي (بعد تدريب المثانة) هو مضاد كولين زي oxybutynin أو mirabegron (المفضّل في كبار السن لتجنب الأعراض المعرفية!).",
       "wrong": {
-        "B": "duloxetine بيُستخدم (off-label) للـstress incontinence مش الـurge.",
-        "C": "finasteride لتضخم البروستاتا، مالوش دور في urge.",
-        "D": "desmopressin للتبول الليلي (nocturia)، مش لفرط نشاط المثانة.",
-        "E": "tamsulosin لأعراض تضخم البروستاتا، مش لفرط نشاط المثانة."
+        "B": "Duloxetine is not first-line for urge incontinence (used off-label occasionally for stress).\nمش خط أول للـ urge.",
+        "C": "Finasteride shrinks prostate tissue in BPH, not OAB.\nللـ BPH مش OAB.",
+        "D": "Desmopressin reduces nighttime urine production (nocturnal enuresis), not daytime OAB urgency.\nللتبول الليلي مش OAB.",
+        "E": "Tamsulosin relaxes prostate/bladder neck in BPH, not detrusor overactivity.\nللـ BPH مش OAB."
       },
-      "trap_ar": "none.",
+      "trap_ar": "tamsulosin وfinasteride للـ BPH؛ desmopressin للتبول الليلي.",
       "source": "CUA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Urgency incontinence without stress leakage defines overactive bladder (OAB / urge incontinence). First-line pharmacotherapy (after bladder training!) is an antimuscarinic (e.g., oxybutynin, tolterodine, solifenacin) OR mirabegron (beta-3 agonist — preferred in older adults to avoid anticholinergic cognitive decline!).",
+      "rule_en": "OAB / Urge Incontinence Drug Options: Antimuscarinic (oxybutynin/tolterodine/solifenacin) or mirabegron (better for elderly/dementia).",
+      "rule_ar": "علاج فرط نشاط المثانة (OAB): مضاد كولين أو mirabegron (أأمن لكبار السن).",
+      "trap_en": "Remember: tamsulosin and finasteride treat BPH obstruction; desmopressin treats nocturnal enuresis/polyuria!"
     },
     {
       "id": "RQ-RENAL-040",
@@ -1671,17 +1687,21 @@
         "E": "Finasteride"
       },
       "ans": "D",
-      "why_ar": "tamsulosin uroselective (مش بيوطي الضغط كتير). doxazosin/terazosin بيوطوا الاتنين.",
+      "why_ar": "لعلاج تضخم البروستاتا (BPH) والضغط المرتفع مع بعض بدواء واحد، بنختار حاصر alpha-1 غير انتقائي: terazosin أو doxazosin (بيوطي الضغط وكمان بيرخي البروستاتا!). (1) خد بالك: مش خط أول للضغط لوحده (دراسة ALLHAT!) وبيتاخد بالليل عشان هبوط أول جرعة. أما tamsulosin فانتقائي للبروستاتا وتأثيره قليل على الضغط.",
       "wrong": {
-        "A": "tamsulosin انتقائي للبروستاتا (uroselective) فتأثيره على الضغط ضعيف.",
-        "B": "prazosin قصير المفعول (جرعات كتير وهبوط ضغط الجرعة الأولى)؛ doxazosin/terazosin أنسب.",
-        "C": "anticholinergic يسوّء الاحتباس في تضخم البروستاتا ومالوش تأثير على الضغط.",
-        "E": "finasteride بيصغّر البروستاتا بس ومالوش تأثير على الضغط."
+        "A": "Tamsulosin is uroselective (alpha-1A) with minimal systemic BP lowering—does not treat HTN well.\nتأثيره على الضغط ضعيف جدًا.",
+        "B": "Prazosin is very short-acting (severe orthostasis/multiple daily doses) and not preferred over terazosin/doxazosin.\nأقصر عمرًا ومش مفضل عن terazosin وdoxazosin.",
+        "C": "Oxybutynin worsens urinary retention in BPH and does not lower BP.\nبيسوء احتباس البول ومش للضغط.",
+        "E": "Finasteride shrinks the prostate but has zero blood-pressure-lowering effect.\nمش بيوطي الضغط."
       },
-      "trap_ar": "tamsulosin.",
+      "trap_ar": "دواء tamsulosin انتقائي للبروستاتا ومش بيعالج الضغط كويس!",
       "source": "CUA BPH · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "To treat BOTH BPH AND hypertension with a single medication, choose a NON-uroselective alpha-1 blocker: TERAZOSIN or DOXAZOSIN (blocks vascular alpha-1 lowering BP + prostatic alpha-1 easing LUTS!). (1) Note: alpha-1 blockers are NOT first-line for hypertension ALONE (ALLHAT trial showed higher heart failure risk!), and start low at bedtime (\"first-dose syncope\"). Tamsulosin is uroselective and lowers BP minimally.",
+      "rule_en": "BPH + HTN Single Drug: Terazosin or doxazosin (non-uroselective alpha-1; give first dose at bedtime; NOT first-line for HTN alone per ALLHAT).",
+      "rule_ar": "دواء واحد للـ BPH مع الضغط: terazosin أو doxazosin (أول جرعة بالليل؛ مش خط أول للضغط لوحده).",
+      "trap_en": "Option A (tamsulosin) is uroselective (alpha-1A) and does NOT effectively control hypertension!"
     },
     {
       "id": "RQ-RENAL-041",
@@ -1695,17 +1715,21 @@
         "E": "Pseudoephedrine"
       },
       "ans": "B",
-      "why_ar": "OAB: antimuscarinic أو beta-3 agonist (mirabegron أفضل لكبار السن).",
+      "why_ar": "لما سلس البول الإلحاحي (OAB) يستمر رغم تدريب المثانة، نضيف مضاد كولين (زي tolterodine أو solifenacin) أو mirabegron (المفضّل في كبار السن لتجنب الأعراض المعرفية وجفاف الفم!).",
       "wrong": {
-        "A": "SSRI مالوش دور في OAB؛ العلاج antimuscarinic أو mirabegron.",
-        "C": "systemic estrogen بيسوء.",
-        "D": "doxepin مضاد اكتئاب ثلاثي مش علاج OAB معتمد، وanticholinergic قوي بأعراض جانبية كتير.",
-        "E": "stress incontinence (off-label)."
+        "A": "Citalopram is not an OAB pharmacotherapy.\nمش علاج للـ OAB.",
+        "C": "Systemic estrogen worsens urinary incontinence.\nالاستروجين الجهازي بيزود السلس.",
+        "D": "Doxepin carries severe sedation/anticholinergic toxicity and is not recommended for OAB.\nخطير ومش علاج قياسي.",
+        "E": "Pseudoephedrine worsens urinary retention/BP and is not OAB therapy.\nمش علاج للـ OAB."
       },
-      "trap_ar": "estrogen (vaginal ممكن يساعد، systemic لا).",
+      "trap_ar": "الاستروجين بالفم بيزود السلس—الموضعي المهبلي فقط هو اللي بيساعد!",
       "source": "CUA OAB · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When urge incontinence (OAB) persists despite bladder training, add an ANTIMUSCARINIC (e.g., tolterodine, solifenacin, darifenacin, trospium) OR the beta-3 agonist MIRABEGRON (preferred in older adults to minimize anticholinergic cognitive/dry-mouth burden!).",
+      "rule_en": "OAB After Bladder Training: Antimuscarinic (tolterodine/solifenacin) or mirabegron.",
+      "rule_ar": "علاج OAB بعد تدريب المثانة: مضاد كولين أو mirabegron.",
+      "trap_en": "Systemic estrogen WORSENS incontinence—only local low-dose vaginal estrogen helps atrophy/recurrent UTIs!"
     },
     {
       "id": "RQ-RENAL-047",
@@ -1719,17 +1743,21 @@
         "E": "Strict fluid restriction all day"
       },
       "ans": "A",
-      "why_ar": "enuresis alarm أكفأ علاج على المدى الطويل (نسبة رجوع أقل من desmopressin) ومحتاج دعم الأهل والتزام ~3 شهور. مع تقليل السوائل قبل النوم بس مش طول اليوم.",
+      "why_ar": "حسب إرشادات الجمعية الكندية لطب الأطفال (CPS)، جهاز منبه التبول الليلي (enuresis alarm) هو أقوى وأنجح علاج على المدى الطويل بأقل نسبة انتكاسة (بيحتاج التزام الأسرة لمدة حوالي 3 شهور)!",
       "wrong": {
-        "B": "غلط: الصحيان كل ساعة بيبوظ النوم ومش علاج فعال.",
-        "C": "غلط: الاستسلام والانتظار بيأثر على ثقة الطفل؛ وفي علاج فعال.",
-        "D": "غلط: العقاب بيأثر نفسياً ويزود المشكلة؛ ده لا إرادي.",
-        "E": "غلط: تقليل السوائل طول اليوم يضر؛ التقليل بس آخر 1–2 ساعة قبل النوم."
+        "B": "Waking hourly disrupts sleep without teaching bladder-arousal conditioning.\nبيبوظ النوم بدون تعليم الطفل الإحساس بالمثانة.",
+        "C": "Indefinite diapers do not resolve underlying enuresis.\nالحفاضات مش علاج للمشكلة.",
+        "D": "Punishment causes psychological harm and worsens bed-wetting.\nالعقاب ضار نفسيًا وبيسوء المشكلة.",
+        "E": "Strict daytime fluid restriction risks dehydration; only limit fluids in the evening before bed.\nتقييد السوائل طول اليوم مضر."
       },
-      "trap_ar": "اختيار تقليل السوائل كحل كافي.",
+      "trap_ar": "ممنوع العقاب أو منع السوائل طول اليوم (بنقللها قبل النوم بس!).",
       "source": "CPS / Caring for Kids – bedwetting · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under Canadian Paediatric Society (CPS) guidelines, the ENURESIS (bed-wetting) ALARM is the MOST effective LONG-TERM treatment for primary nocturnal enuresis in children aged 5 to 6+, achieving the highest sustained cure rate and lowest relapse rate (requires motivated family commitment over ~3 months)!",
+      "rule_en": "Pediatric Nocturnal Enuresis (CPS): (1) Best LONG-TERM cure: enuresis alarm. (2) Short-term/sleepovers: desmopressin (restrict fluids 1 h before to 8 h after!).",
+      "rule_ar": "التبول الليلي عند الأطفال (CPS): (1) أفضل علاج طويل المدى: جهاز الإنذار (enuresis alarm). (2) للمناسبات والرحلات القصيرة: desmopressin (مع منع السوائل ساعة قبل و8 ساعات بعد!).",
+      "trap_en": "Never punish a child (harms psychology and worsens bed-wetting!) or restrict fluids all day long (only limit evening fluids before bed!)."
     },
     {
       "id": "RQ-RENAL-048",
@@ -1743,17 +1771,21 @@
         "E": "Tolterodine; drink extra fluid at night"
       },
       "ans": "B",
-      "why_ar": "desmopressin (antidiuretic) فعال للـ enuresis الليلية، بس خطر hyponatremia لو شرب كتير؛ فممنوع سوائل ساعة قبل و8 ساعات بعد.",
+      "why_ar": "للتحكم القصير في التبول الليلي (زي المبيت بره البيت أو الرحلات)، دواء desmopressin بالفم بيقلل كمية البول بالليل! (1) أهم نصيحة أمان: منع أو تقليل السوائل بشدة من ساعة قبل الجرعة لحد 8 ساعات بعدها لتجنب تسمم المية ونقص الصوديوم الخطير (hyponatremia — صداع، غثيان، ارتباك، تشنجات)!",
       "wrong": {
-        "A": "غلط: مدر بول بالليل بيزود البول ويزود المشكلة.",
-        "C": "غلط: mirabegron مش معتمد للأطفال في الحالة دي.",
-        "D": "غلط: oxybutynin مش first-line للـ enuresis الليلية لوحدها، والسوائل الكتير غلط.",
-        "E": "غلط: tolterodine للمثانة الزائدة النهارية، والسوائل الزيادة غلط."
+        "A": "Furosemide is a diuretic that worsens nocturnal urination.\nدواء furosemide بيزود البول بالليل.",
+        "C": "Mirabegron is not the short-term drug of choice for nocturnal enuresis.\nمش دواء الرحلات/التبول الليلي.",
+        "D": "Giving oxybutynin with plenty of water at bedtime worsens nighttime voiding.\nشرب مية كتير بالليل بيزود التبول.",
+        "E": "Extra fluid at night defeats enuresis management.\nالسوائل الزيادة بالليل غلط."
       },
-      "trap_ar": "نسيان تحذير السوائل مع desmopressin.",
+      "trap_ar": "شرب مية كتير بالليل مع desmopressin ممكن يعمل نقص صوديوم وتشنجات خطيرة!",
       "source": "Desmopressin product monograph; CPS · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For short-term control of nocturnal enuresis (such as a sleepover or camp), oral DESMOPRESSIN (synthetic ADH analogue) reduces nighttime urine output. (1) ESSENTIAL SAFETY COUNSELLING: strictly LIMIT fluid intake from 1 HOUR BEFORE to 8 HOURS AFTER the dose (avoiding evening drinks/overnight water) to prevent severe WATER INTOXICATION and HYPONATREMIA (headache, nausea, confusion, seizures)!",
+      "rule_en": "Desmopressin Enuresis Safety Rule (1 h Before to 8 h After!): (1) NO excess fluids 1 h before through 8 h after dose (prevent hyponatremia/seizures!). (2) Oral tablets preferred over nasal spray for enuresis (nasal spray carries higher hyponatremia risk — Health Canada!).",
+      "rule_ar": "قاعدة أمان desmopressin (ساعة قبل لـ 8 ساعات بعد): (1) ممنوع السوائل من ساعة قبل لحد 8 ساعات بعد الجرعة لمنع نقص الصوديوم والتشنجات!",
+      "trap_en": "Options D and E encourage drinking water with bedtime OAB meds—with desmopressin, drinking water overnight can trigger hyponatremic seizures!"
     },
     {
       "id": "RQ-RENAL-055",
@@ -1767,17 +1799,21 @@
         "E": "Oral estrogen"
       },
       "ans": "D",
-      "why_ar": "urge incontinence: تدريب المثانة أولاً، بعدين antimuscarinic (tolterodine، solifenacin) أو mirabegron (أحسن لكبار السن، أقل cognitive). الاستروجين المهبلي ممكن يساعد، بس الفموي بيزوّد السلس.",
+      "why_ar": "لسلس البول الإلحاحي (OAB) عند سيدة 60 سنة: مضاد كولين زي tolterodine (أو solifenacin) أو mirabegron (المفضّل في كبار السن لتقليل جفاف الفم والإمساك وتأثير المخ!).",
       "wrong": {
-        "A": "غلط: doxazosin ممكن يعمل سلس في الستات.",
-        "B": "غلط: المدرات بتزوّد التبول والسلس.",
-        "C": "غلط: bethanechol بيزوّد انقباض المثانة (للاحتباس).",
-        "E": "غلط: الاستروجين بالفم بيزوّد السلس."
+        "A": "Doxazosin relaxes the bladder neck/urethra and WORSENS stress incontinence in women.\nدواء doxazosin بيزود تسريب البول في الستات.",
+        "B": "Furosemide induces rapid urine output and worsens urgency/incontinence.\nدواء furosemide بيزود الإلحاح والسلس.",
+        "C": "Bethanechol stimulates detrusor contraction (treats urinary retention, NOT OAB!).\nدواء bethanechol لاحتباس البول مش للـ OAB.",
+        "E": "Oral/systemic estrogen worsens urinary incontinence (only vaginal estrogen helps local GSM).\nالاستروجين بالفم بيسوء السلس."
       },
-      "trap_ar": "اختيار الاستروجين بالفم.",
+      "trap_ar": "الاستروجين بالفم وdoxazosin بيزودوا سلس البول عند السيدات!",
       "source": "Canadian Urological Association OAB guideline · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For urge urinary incontinence (OAB) after bladder training, prescribe an antimuscarinic (TOLTERODINE, solifenacin, darifenacin) OR beta-3 agonist MIRABEGRON (preferred in older adults to minimize dry mouth, constipation, and cognitive decline!).",
+      "rule_en": "OAB Oral Choices: Tolterodine/solifenacin or mirabegron (preferred in elderly!). Avoid oral estrogen (worsens incontinence!).",
+      "rule_ar": "خيارات OAB بالفم: tolterodine أو mirabegron (تجنب الاستروجين بالفم لأنه بيزود السلس!).",
+      "trap_en": "Oral estrogen (option E) worsens incontinence—and doxazosin (alpha-1 blocker) relaxes the urethral sphincter causing stress leakage in women!"
     },
     {
       "id": "RQ-RENAL-057",
@@ -1791,17 +1827,21 @@
         "E": "Furosemide"
       },
       "ans": "E",
-      "why_ar": "loop diuretics بتعمل إدرار سريع وكتير → urgency وسلس. أدوية تانية: alpha-blockers عند الستات، sedatives، cholinesterase inhibitors.",
+      "why_ar": "دواء furosemide بيعمل إدرار بول سريع وغزير، وده بيسبب أو بيزود الإلحاح البولي وسلس البول! (1) ومن الأدوية التانية: حاصرات ألفا عند السيدات، المهدئات، وأدوية الزهايمر (cholinesterase inhibitors).",
       "wrong": {
-        "A": "غلط: levodopa مش سبب معروف لسلس البول.",
-        "B": "غلط: PEG ملين مالوش تأثير على المثانة.",
-        "C": "غلط: الأوبيويدز بتعمل احتباس مش سلس.",
-        "D": "غلط: oxybutynin علاج لسلس urgency مش سبب."
+        "A": "Levodopa/carbidopa is not the classic diuretic urgency culprit here.\nمش المسبب الأساسي هنا.",
+        "B": "PEG 3350 treats constipation (and relieving fecal impaction actually IMPROVES incontinence!).\nعلاج الإمساك بيحسن السلس مش بيزوده.",
+        "C": "Opioids (meperidine) cause urinary RETENTION, not urgency incontinence.\nالأفيونات بتحبس البول.",
+        "D": "Oxybutynin treats urge incontinence and risks urinary RETENTION.\nدواء oxybutynin علاج للـ urge وخطره احتباس بول."
       },
-      "trap_ar": "اختيار opioid ونسيان إن الأوبيويدز بتحبس البول.",
+      "trap_ar": "دواء oxybutynin وmeperidine بيعملوا احتباس بول مش سلس!",
       "source": "Canadian Urological Association; Beers · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "FUROSEMIDE (potent loop diuretic) produces sudden, high-volume diuresis that directly triggers or worsens URGENCY and urinary incontinence! (1) Other classic drug-induced incontinence culprits: alpha-1 blockers in women (stress), sedatives/alcohol (functional), cholinesterase inhibitors (urge).",
+      "rule_en": "Drug-Induced Incontinence vs Retention: (1) INCONTINENCE: furosemide (diuretics), alpha-1 blockers (in women), cholinesterase inhibitors, sedatives. (2) RETENTION: anticholinergics (oxybutynin), opioids (meperidine), decongestants.",
+      "rule_ar": "أدوية السلس مقابل احتباس البول: (1) سلس بول: furosemide، حاصرات ألفا عند السيدات، أدوية الزهايمر، مهدئات. (2) احتباس بول: مضادات كولين، أفيونات، مزيلات احتقان.",
+      "trap_en": "Oxybutynin and meperidine (opioid) cause urinary RETENTION, not urgency incontinence!"
     },
     {
       "id": "RQ-OTHER-181",
@@ -3891,5 +3931,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 123
+  "goldEnrichedCount": 133
 }
