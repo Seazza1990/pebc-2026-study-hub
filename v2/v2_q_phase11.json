@@ -4430,17 +4430,22 @@
         "E": "Parenteral opioid, e.g., hydromorphone SC/IV (or PCA)"
       },
       "ans": "E",
-      "why_ar": "بعد جراحة القولون غالباً NPO مع ألم شديد حاد → opioid parenteral. fentanyl patch مش للألم الحاد ولا المريض opioid-naive.",
+      "why_ar": "(1) بعد جراحة القولون المريض صائم عن الفم (NPO) وعنده ألم حاد شديد؛ فالحبوب غير مناسبة، والخيار الصح هو أفيون بالحقن زي Hydromorphone تحت الجلد أو بالوريد (أو جهاز PCA). (2) لصقة الفينتانيل ممنوعة تماماً للألم الحاد أو للمرضى اللي مش معتادين على الأفيونات.",
       "wrong": {
-        "A": "المريض صايم (NPO) بعد عملية قولون؛ مينفعش بالفم.",
-        "B": "غلط؛ ممنوع للحاد ولـ opioid-naive.",
-        "C": "غلط؛ oral مع خطر نزيف/كلى بعد الجراحة.",
-        "D": "غلط؛ مش كفاية للألم الشديد وكمان oral."
+        "A": "Oral morphine cannot be used while the patient is NPO after colon surgery.\nمورفين بالفم غير مناسب والمريض ممنوع من الأكل والشرب.",
+        "B": "Transdermal fentanyl patch is strictly contraindicated for acute post-op pain and opioid-naive patients (delayed onset, fatal overdose risk).\nلصقة فينتانيل ممنوعة تماماً للألم الحاد والمريض غير المعتاد على الأفيونات.",
+        "C": "Oral ibuprofen is inappropriate while NPO and raises post-op GI bleeding/anastomotic risk.\nأيبوبروفين بالفم غير مناسب مع NPO وممكن يزود النزيف.",
+        "D": "Oral acetaminophen alone is unusable NPO and insufficient for severe acute pain.\nأسيتامينوفين بالفم غير مناسب وغير كافٍ للألم الشديد."
       },
-      "trap_ar": "fentanyl patch \"قوي\" — بطيء وخطر.",
+      "trap_ar": "لصقة الفينتانيل فخ قاتل في الامتحان مع أي ألم حاد أو مريض مش معتاد على الأفيونات.",
       "source": "CPS / TC Pain · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) After colon surgery, the patient is NPO (nothing by mouth) and experiencing severe acute pain—therefore oral drugs are inappropriate, and a PARENTERAL opioid such as SC/IV HYDROMORPHONE (or PCA) is the best option. (2) Transdermal fentanyl patches are NEVER used for acute post-op pain or opioid-naive patients (slow onset, dangerous respiratory depression risk).",
+      "rule_en": "Post-op NPO severe acute pain = parenteral opioid (SC/IV hydromorphone or PCA). NEVER start fentanyl patch for acute pain or opioid-naive patients.",
+      "rule_ar": "ألم حاد بعد جراحة والمريض صائم (NPO) = أفيون بالحقن (hydromorphone أو PCA). ممنوع لصقة fentanyl للألم الحاد.",
+      "trap_en": "Option B (fentanyl patch) is a lethal red-flag PEBC distractor whenever a patient is opioid-naive or in acute post-op pain.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-057",
@@ -4454,17 +4459,22 @@
         "E": "Increase LA dose"
       },
       "ans": "B",
-      "why_ar": "incident pain = pre-emptive IR من نفس الـ opioid.",
+      "why_ar": "(1) الألم اللي بيحصل مع نشاط متوقع زي تغيير الغيار اسمه Incident pain. علاجه هو إعطاء جرعة وقائية فورية المفعول (IR) من نفس الأفيون (hydromorphone) بنسبة 10% إلى 15% من الجرعة اليومية قبل تغيير الغيار بحوالي 30 دقيقة.",
       "wrong": {
-        "A": "غلط؛ patch بطيء جداً ومش للـ incident pain.",
-        "C": "غلط؛ IM مؤلم وامتصاصه متقلب ومش نفس الـ opioid.",
-        "D": "غلط؛ NSAID مش كفاية لألم شديد ومخاطر نزيف/كلى.",
-        "E": "غلط؛ الألم مرتبط بحدث، زيادة الـ LA بتعرضه لآثار جانبية طول اليوم."
+        "A": "Fentanyl patches have slow onset and are not used for brief incident pain.\nلصقة الفينتانيل بطيئة ومش مناسبة للألم العارض.",
+        "C": "IM morphine causes injection pain, erratic absorption, and switches opioids unnecessarily.\nالحقن العضلي مؤلم وامتصاصه غير ثابت.",
+        "D": "IM ketorolac adds bleeding/renal risk and does not specifically target incident opioid-responsive pain.\nكيتورولاك يضيف مخاطر نزيف وكلى.",
+        "E": "Increasing the long-acting background dose risks continuous oversedation outside dressing changes.\nزيادة الجرعة طويلة المفعول هتسبب دوخة ونعاساً مستمراً بدون داعي."
       },
-      "trap_ar": "زيادة LA.",
+      "trap_ar": "متزودش الجرعة الأساسية طويلة المفعول عشان متعملش نعاس طول اليوم؛ عالج الحدث القصير بجرعة IR قبلها.",
       "source": "Canadian pain/palliative · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Pain predictably provoked by a specific activity (dressing change) is INCIDENT PAIN. Manage with a pre-emptive immediate-release (IR) breakthrough dose of the SAME opioid (IR hydromorphone, 10% to 15% of the total daily dose) given ~30 minutes before the dressing change.",
+      "rule_en": "Predictable incident pain = pre-emptive IR dose of the SAME opioid (10% to 15% of total daily dose) ~30 min prior.",
+      "rule_ar": "ألم متوقع أثناء تغيير الغيار (Incident pain) = جرعة IR من نفس الأفيون (10 إلى 15% من اليومية) قبلها بـ 30 دقيقة.",
+      "trap_en": "Do NOT raise the long-acting background dose (causes oversedation between dressing changes!)—target the brief event with IR breakthrough dosing.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-058",
@@ -4478,17 +4488,22 @@
         "E": "It is safe to touch; no precautions needed"
       },
       "ans": "B",
-      "why_ar": "temozolomide دواء hazardous (cytotoxic)؛ مقدم الرعاية يلبس جوانتي وهو بيمسك الكبسولات، يغسل إيديه بعدها، ومافيش فتح أو سحق للكبسولة، وأي حامل/حامل محتملة تتجنب التعامل.",
+      "why_ar": "(1) التيموزولوميد بالفم دواء كيماوي خطر؛ مقدم الرعاية لازم يلبس قفازات عند لمسه، ويغسل إيده بعده كويس، وممنوع تماماً فتح الكبسولات أو سحقها، والحوامل تتجنب لمسها.",
       "wrong": {
-        "A": "غلط: فتح الكبسولة بيطلع بودرة سامة ممكن تتشم أو تلمس الجلد، وده ممنوع.",
-        "C": "غلط: المسح بالكحول لوحده مش احتياط كافي ومش بيعطّل الدواء؛ الأساس جوانتي مع غسل اليدين.",
-        "D": "غلط: غسل الإيد كويس بس ناقص؛ الجوانتي هو الحاجز الأساسي أثناء التعامل.",
-        "E": "غلط: ده cytotoxic وممكن يتمتص من الجلد أو البودرة لو الكبسولة اتكسرت، فلازم احتياطات."
+        "A": "Opening temozolomide capsules into food exposes caregiver and patient to hazardous cytotoxic dust.\nفتح الكبسولة بالأكل يعرض لمادة سامة.",
+        "C": "Alcohol spray does not substitute for gloves or safely clean/prevent exposure to cytotoxic drugs.\nالكحول لا يغني عن القفازات.",
+        "D": "Gloves are recommended for caregivers handling hazardous cytotoxic capsules.\nالقفازات مطلوبة لحماية مقدم الرعاية.",
+        "E": "Temozolomide is a NIOSH hazardous drug requiring protective handling.\nتموزولوميد دواء خطر يحتاج احتياطات أمان."
       },
-      "trap_ar": "\"الدواء بالفم يبقى آمن\"؛ أي oral chemo = hazardous drug ويتعامل معاه بجوانتي.",
+      "trap_ar": "رش الكحول مش بيلغي خطورة الكيماوي؛ الوقاية بالقفازات والماء والصابون.",
       "source": "Temozolomide product monograph; NAPRA/USP 800 hazardous drug handling · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Oral temozolomide is a hazardous cytotoxic chemotherapy agent. Caregivers should wear disposable gloves when handling capsules, wash hands thoroughly afterward, and NEVER open or crush capsules (and pregnant caregivers should avoid handling them).",
+      "rule_en": "Home oral temozolomide handling = disposable gloves + wash hands after + NEVER open/crush + avoid pregnancy exposure.",
+      "rule_ar": "تداول temozolomide بالمنزل = قفازات، غسل يدين بعدها، ممنوع فتح أو سحق الكبسولة، وتجنب لمس الحوامل.",
+      "trap_en": "Alcohol spray does not deactivate cytotoxic residue—water and soap + gloves prevent exposure.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-060",
@@ -4502,17 +4517,22 @@
         "E": "Prochlorperazine interacts with metformin"
       },
       "ans": "D",
-      "why_ar": "الكورتيزون بيرفع السكر خصوصاً عند مريض السكر؛ لازم متابعة وتعديل علاج السكر أيام الكيماوي.",
+      "why_ar": "(1) الديكساميثازون ضمن بروتوكول قيء السيسبلاتين بيرفع سكر الدم بوضوح (مقاومة إنسولين)، فلازم نتابع سكر الدم عن قرب ونجهز تعديل مؤقت لعلاج السكر أيام الكيماوي.",
       "wrong": {
-        "A": "غلط: aprepitant مش بيعمل هبوط سكر.",
-        "B": "غلط: مفيش سبب لوقف bupropion هنا.",
-        "C": "غلط: ondansetron مع bupropion مش تداخل serotonin syndrome معروف.",
-        "E": "غلط: مفيش تداخل مهم بين prochlorperazine وmetformin."
+        "A": "Aprepitant does not classically cause hypoglycemia.\nأبريبيتانت مش بيسبب هبوط سكر.",
+        "B": "Bupropion is not mentioned in this patient's regimen and does not need to be stopped here.\nبوبروبيون مش في سؤال المريض أصلاً.",
+        "C": "Bupropion is primarily dopaminergic/noradrenergic, not a major serotonin syndrome risk with ondansetron.\nمفيش خطر متلازمة سيروتونين هنا.",
+        "E": "Prochlorperazine does not have a major metformin interaction.\nبروكلوربيرازين ملوش تفاعل خطير مع ميتفورمين."
       },
-      "trap_ar": "البحث عن تداخل نادر وتجاهل أهم مشكلة: السكر.",
+      "trap_ar": "أبريبيتانت مش بيوطي السكر؛ المشكلة الأساسية هي ارتفاع السكر من ديكساميثازون.",
       "source": "Dexamethasone monograph; CINV guidelines · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Dexamethasone used in cisplatin CINV prophylaxis reliably raises blood glucose (hyperglycemia) through insulin resistance and hepatic gluconeogenesis—monitor blood glucose closely and prepare temporary diabetic therapy adjustments around chemo days.",
+      "rule_en": "Cisplatin CINV regimen in diabetes = monitor for DEXAMETHASONE-induced hyperglycemia.",
+      "rule_ar": "بروتوكول قيء الكيماوي في مريض سكري = راقب ارتفاع السكر من ديكساميثازون.",
+      "trap_en": "Watch distractor A (\"aprepitant causes hypoglycemia\")—it doesn't! Hyperglycemia from dexamethasone is the headline monitoring point.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-061",
@@ -4526,17 +4546,22 @@
         "E": "Stop all antiemetics"
       },
       "ans": "C",
-      "why_ar": "MASCC/ASCO: للـ breakthrough CINV: olanzapine (أفضل دليل)، ومعاه أدوية من class مختلف.",
+      "why_ar": "(1) حسب توصيات MASCC وASCO، دواء Olanzapine هو الأفضل والأقوى دليلاً لعلاج الغثيان والقيء الاختراقي رغم الوقاية القياسية (وكمان جزء من البروتوكول الرباعي للكيماوي عالي القيء).",
       "wrong": {
-        "A": "غلط: aprepitant للوقاية، مش rescue.",
-        "B": "غلط: ما بنضيفش دواء من نفس الـ class؛ نختار class مختلف.",
-        "D": "غلط: dimenhydrinate ضعيف ومش كفاية لوحده.",
-        "E": "غلط: الغثيان محتاج علاج إضافي مش وقف."
+        "A": "Repeating aprepitant is not effective rescue for breakthrough CINV.\nتكرار أبريبيتانت مش فعال كعلاج إنقاذ للقيء الاختراقي.",
+        "B": "Adding a second 5-HT3 antagonist duplicates an already saturated pathway and adds QT risk.\nإضافة 5-HT3 تاني ازدواجية غير مفيدة وبتزود خطر QT.",
+        "D": "Dimenhydrinate has weak efficacy for breakthrough CINV compared with olanzapine.\nديمينهيدرينات ضعيف جداً مقارنة بـ olanzapine.",
+        "E": "Stopping all antiemetics leaves the patient with uncontrolled severe CINV.\nإيقاف كل مضادات القيء يترك المريض بدون حماية."
       },
-      "trap_ar": "افتكار إن aprepitant يتكرر كـ rescue.",
+      "trap_ar": "تكرار أبريبيتانت أو إعطاء 5-HT3 تاني مش بيفيد لأن المستقبلات مشبعة بالفعل.",
       "source": "MASCC/ESMO 2023; ASCO antiemetic guideline · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Per MASCC/ASCO oncology guidelines, OLANZAPINE is the best evidence-based agent to add for breakthrough chemotherapy-induced nausea and vomiting occurring despite standard prophylaxis (and is also part of standard 4-drug HEC prophylaxis!).",
+      "rule_en": "Breakthrough CINV = add OLANZAPINE (different class, best evidence).",
+      "rule_ar": "القيء الاختراقي بعد الكيماوي = أضف Olanzapine (عائلة مختلفة، أقوى دليل).",
+      "trap_en": "Repeating aprepitant or giving another 5-HT3 antagonist fails because those receptors are already occupied.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-062",
@@ -4550,17 +4575,22 @@
         "E": "Ramipril"
       },
       "ans": "A",
-      "why_ar": "hand-foot syndrome (palmar-plantar erythrodysesthesia) عرض معروف لـ capecitabine و5-FU. التعامل: إيقاف/تقليل الجرعة حسب الدرجة، مرطبات urea، وتجنب الحرارة والاحتكاك.",
+      "why_ar": "(1) احمرار وألم وتورم وتقشير راحتي اليدين وباطن القدمين مع دواء Capecitabine (الشكل الفموي من 5-FU) هو الصورة الكلاسيكية لمتلازمة اليد والقدم (Hand-foot syndrome). (2) التعامل: إيقاف أو تخفيض الجرعة حسب الشدة، مرطبات يوريا، وتجنب الاحتكاك والحرارة.",
       "wrong": {
-        "B": "غلط: التوزيع على الكفين والقدمين مع capecitabine بيشاور على الدواء.",
-        "C": "غلط: cipro ممكن يعمل photosensitivity أو tendinopathy، مش الصورة دي.",
-        "D": "غلط: الفطريات مش بتيجي فجأة على الكفين والقدمين بالشكل ده.",
-        "E": "غلط: ramipril بيعمل angioedema أو كحة، مش احمرار الكفين."
+        "B": "Soap dermatitis spares classic symmetric palmar-plantar tingling erythema on capecitabine.\nحساسية الصابون مش بتدي الصورة المتماثلة دي على الكفين والقدمين.",
+        "C": "Ciprofloxacin causes tendinopathy/QT/rash, not classic palmar-plantar erythrodysesthesia.\nسيبروفلوكساسين مش بيسبب متلازمة اليد والقدم.",
+        "D": "Fungal tinea rarely appears acutely symmetrically on both palms and soles right during capecitabine therapy.\nالفطريات مش بتظهر بالشكل الحاد المتماثل ده مع الكابيسيتابين.",
+        "E": "Ramipril causes dry cough/hyperkalemia/angioedema, not hand-foot syndrome.\nراميبريل مش بيسبب متلازمة اليد والقدم."
       },
-      "trap_ar": "لوم آخر دواء اتاخد (cipro).",
+      "trap_ar": "اربط كابيسيتابين فوراً بمتلازمة اليد والقدم (ومعاها الإسهال الشديد ونقص إنزيم DPD).",
       "source": "Capecitabine monograph; Cancer Care Ontario · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Painful erythema, swelling, tingling, and peeling of the palms and soles on CAPECITABINE (oral prodrug of 5-FU) is classic HAND-FOOT SYNDROME (palmar-plantar erythrodysesthesia, PPE). (2) Manage with dose interruption/reduction per severity, urea-based emollients, avoiding heat/friction, and pyridoxine has weak evidence.",
+      "rule_en": "Capecitabine (or 5-FU / liposomal doxorubicin) + red painful palms/soles = HAND-FOOT SYNDROME (hold/reduce dose + urea cream).",
+      "rule_ar": "كابيسيتابين (أو 5-FU أو دوكسوروبيسين الليبوزومي) مع احمرار وألم الكفين والقدمين = متلازمة اليد والقدم.",
+      "trap_en": "Always connect capecitabine directly to hand-foot syndrome (AND severe diarrhea/mucositis — watch DPD deficiency!).",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-063",
@@ -4601,17 +4631,22 @@
         "E": "Ceftriaxone IV"
       },
       "ans": "B",
-      "why_ar": "الـ febrile neutropenia طوارئ: مضاد حيوي واسع ضد Pseudomonas خلال ساعة (pip/tazo أو cefepime أو meropenem). vancomycin بيتضاف بس لو في سبب (عدوى قسطرة، MRSA، عدم استقرار).",
+      "why_ar": "(1) نقص شديد في النيتروفيل (ANC أقل من 0.5) مع حرارة 38.5 درجة (أعلى من 38.3) = طوارئ Febrile neutropenia! (2) ابدأ فوراً خلال ساعة بمضاد وريدي ضد السودوموناس: Piperacillin-tazobactam (أو cefepime أو meropenem) بعد سحب المزارع فوراً بدون انتظار نتائجها. الفانكوميسين يُضاف فقط لو فيه دواعي خاصة.",
       "wrong": {
-        "A": "غلط: cipro بالفم لوحده للحالات قليلة الخطورة بس ومع amox-clav، مش للشديدة.",
-        "C": "غلط: vancomycin لوحده ما بيغطيش الـ gram-negative وده أخطر حاجة هنا.",
-        "D": "غلط: التأخير بيزود الوفيات؛ العلاج يبدأ بعد أخذ المزرعة على طول.",
-        "E": "غلط: ceftriaxone ما بيغطيش Pseudomonas."
+        "A": "Oral ciprofloxacin alone is inadequate for high-risk febrile neutropenia.\nسيبروفلوكساسين بالفم وحده غير كافٍ.",
+        "C": "Vancomycin lacks Gram-negative and antipseudomonal coverage.\nفانكوميسين لا يغطي البكتيريا السالبة أو السودوموناس.",
+        "D": "Delaying antibiotics while awaiting cultures drastically increases mortality.\nتأخير المضاد لانتظار المزرعة بيرفع الوفيات جداً.",
+        "E": "Ceftriaxone lacks Pseudomonas aeruginosa activity and cannot be used empirically in febrile neutropenia.\nسيفترياكسون لا يغطي السودوموناس وممنوع كعلاج تجريبي هنا."
       },
-      "trap_ar": "اختيار vancomycin لأنه \"أقوى\" مع إنه ما بيغطيش gram-negative.",
+      "trap_ar": "فخ خطير في الخيار E: السيفترياكسون (Ceftriaxone) لا يغطي السودوموناس! لازم pip-tazo أو cefepime أو meropenem.",
       "source": "IDSA/ASCO febrile neutropenia; Canadian centres · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Severe neutropenia (ANC <0.5 × 10^9/L) PLUS fever (38.5 degrees C — above single 38.3 degrees C threshold) = FEBRILE NEUTROPENIA emergency! (2) Start empiric IV ANTIPSEUDOMONAL beta-lactam monotherapy—PIPERACILLIN-TAZOBACTAM (or cefepime/meropenem)—immediately after drawing blood cultures (within 1 hour). Add vancomycin ONLY if MRSA/catheter/skin/instability criteria apply.",
+      "rule_en": "Febrile neutropenia (ANC <0.5 + T >=38.3 C or >=38.0 C x 1 h) = IV pip-tazo (or cefepime/meropenem) within 1 hour.",
+      "rule_ar": "حمى نقص النيتروفيل (ANC أقل من 0.5 مع حرارة 38.3 فأكثر) = pip-tazo وريدي (أو cefepime أو meropenem) خلال ساعة.",
+      "trap_en": "Notice option E (\"ceftriaxone IV\")—ceftriaxone does NOT cover Pseudomonas aeruginosa! Never pick ceftriaxone for febrile neutropenia.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-066",
@@ -4625,17 +4660,22 @@
         "E": "Vitamin D"
       },
       "ans": "C",
-      "why_ar": "العلاج: محلول ملح وريد كتير مع bisphosphonate وريد (zoledronic acid أو pamidronate)، وcalcitonin للتأثير السريع المؤقت، وdenosumab للحالات المقاومة.",
+      "why_ar": "(1) علاج ارتفاع الكالسيوم الشديد الناتج عن الأورام: محاليل ملح وريدية (NS) بكمية كافية الأول، وبعدها بايفوسفونيت وريدي (Zoledronic acid وهو الأقوى، أو Pamidronate) لوقف تآكل العظم (وcalcitonin ممكن للتأثير السريع المؤقت، وdenosumab لو مقاوم أو فشل كلوي).",
       "wrong": {
-        "A": "غلط: الفموي بطيء وامتصاصه ضعيف ومش لحالة حادة.",
-        "B": "غلط: إعطاء كالسيوم بيزود المشكلة.",
-        "D": "غلط: الـ thiazide بيقلل إخراج الكالسيوم فبيرفعه.",
-        "E": "غلط: فيتامين D بيزود امتصاص الكالسيوم."
+        "A": "Oral weekly alendronate is too slow and poorly absorbed for acute severe hypercalcemia of malignancy.\nالأليندرونات بالفم بطيء جداً وغير مناسب للطوارئ.",
+        "B": "Calcium carbonate worsens hypercalcemia!\nكربونات الكالسيوم ترفع الكالسيوم أكتر.",
+        "D": "Thiazide diuretics reduce renal calcium excretion and WORSEN hypercalcemia.\nمدرات الثيازيد بتحبس الكالسيوم وتسوء الحالة.",
+        "E": "Vitamin D increases intestinal calcium absorption and worsens hypercalcemia.\nفيتامين D بيرفع الكالسيوم أكتر."
       },
-      "trap_ar": "اختيار thiazide لأنه \"مدر\" وفاكره بيطلع الكالسيوم.",
+      "trap_ar": "تجنب الثيازيد (بيحبس الكالسيوم ويزوده!) والأقراص الفموية (بطيئة جداً في الطوارئ).",
       "source": "Zoledronic acid/pamidronate monographs · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Severe hypercalcemia of malignancy is treated with aggressive IV 0.9% normal saline hydration FIRST, followed by an IV BISPHOSPHONATE—ZOLEDRONIC ACID (preferred, more potent) or PAMIDRONATE—to inhibit osteoclast-mediated bone resorption (calcitonin may bridge rapid acute lowering; denosumab if refractory or severe CKD).",
+      "rule_en": "Hypercalcemia of malignancy = IV normal saline hydration + IV bisphosphonate (zoledronic acid or pamidronate).",
+      "rule_ar": "ارتفاع الكالسيوم الشديد بسبب الأورام = محاليل ملح وريدية مع بايفوسفونيت وريدي (zoledronic acid أو pamidronate).",
+      "trap_en": "Avoid hydrochlorothiazide (thiazides RETAIN calcium and worsen hypercalcemia!) and oral bisphosphonates (too slow/poorly absorbed acutely).",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-067",
@@ -4649,17 +4689,22 @@
         "E": "Tell the doctor to go back to the old drug"
       },
       "ans": "A",
-      "why_ar": "معظم الشركات عندها patient support programs بتساعد في التغطية (navigators، دعم مالي، تسجيل في الخطط العامة). SAP للأدوية غير المسوقة في كندا بس.",
+      "why_ar": "(1) لما دواء سرطان غالي ومرخص وموجود في كندا التأمين لسه ما بيغطيهوش، أفضل خطوة أولى للصيدلي هي التواصل مع برنامج دعم المرضى الخاص بالشركة (Patient Support Program) اللي بيساعد في التمويل والتغطية والتأمين العام.",
       "wrong": {
-        "B": "غلط: فيه حلول كتير زي برامج الشركات والخطط الإقليمية.",
-        "C": "غلط: الشراء من مواقع أجنبية خطر وغير قانوني.",
-        "D": "غلط: SAP للأدوية اللي مش متسوّقة في كندا، مش مشكلة سعر.",
-        "E": "غلط: الرجوع لدوا أضعف قرار طبي مش حل أول؛ ندوّر على التمويل الأول."
+        "B": "Many oncology manufacturers offer robust financial/compassionate patient-support programs.\nمعظم شركات الأورام عندها برامج دعم فعالة.",
+        "C": "Directing patients to unverified online foreign pharmacies is unsafe and unprofessional.\nالشراء من مواقع أجنبية غير موثوقة خطر وغير مهني.",
+        "D": "Health Canada's Special Access Program (SAP) is strictly for drugs NOT marketed/approved in Canada, not coverage gaps.\nبرنامج SAP للأدوية غير المتوفرة في كندا فقط مش لمشاكل التغطية.",
+        "E": "Don't immediately abandon a more effective therapy before exploring access/coverage programs.\nمتتراجعش عن الدواء الأفضل قبل ما تبحث برامج الدعم والتغطية."
       },
-      "trap_ar": "اختيار SAP لأنه برنامج \"access\".",
+      "trap_ar": "فخ سياسات كندي مشهور! برنامج SAP بتاع Health Canada للأدوية غير المرخصة في كندا فقط، مش لمشكلة الفلوس والتأمين!",
       "source": "Canadian practice – drug access/coverage · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For an expensive cancer drug already MARKETED in Canada (~10,000 CAD/month) not yet reimbursed by insurance, the pharmacist's BEST first step is checking the manufacturer's PATIENT SUPPORT PROGRAM (PSP)—which provides reimbursement navigation, compassionate access, and bridge funding—along with public/exceptional access coverage options.",
+      "rule_en": "Expensive MARKETED Canadian cancer drug not covered = Manufacturer Patient Support Program (PSP) + coverage options. (SAP = UNmarketed drugs ONLY!)",
+      "rule_ar": "دواء أورام مرخص في كندا بدون تغطية = برنامج دعم المرضى للشركة المصنعة (PSP). أما SAP فللأدوية غير المرخصة في كندا فقط!",
+      "trap_en": "Classic Canadian policy trap! Option D (Health Canada Special Access Program — SAP) applies ONLY to unmarketed drugs unavailable in Canada, NOT marketed drugs lacking insurance coverage.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-068",
@@ -4673,17 +4718,22 @@
         "E": "Dimenhydrinate is the first-line agent for highly emetogenic chemotherapy"
       },
       "ans": "A",
-      "why_ar": "5-HT3 antagonists: صداع وإمساك وQT. للعلاج عالي القيء: NK1 + 5-HT3 + dexamethasone + olanzapine من اليوم الأول. aprepitant مثبط CYP3A4 (بيزوّد dexamethasone).",
+      "why_ar": "(1) مثبطات 5-HT3 (زي granisetron وondansetron) أشهر أعراضها الجانبية: الصداع والإمساك وإطالة فترة QT. (2) باقي الخيارات غلط: الديكساميثازون بيبدأ من اليوم الأول، والقيء المتأخر بيحتاج dexamethasone وNK1 وolanzapine، وأبريبيتانت ليه تفاعلات CYP3A4 مهمة، وديمينهيدرينات مش خط أول للكيماوي عالي القيء.",
       "wrong": {
-        "B": "غلط: dexamethasone بيبدأ قبل الكيماوي يوم 1 وبيكمل للقيء المتأخر.",
-        "C": "غلط: الـ 5-HT3 أقوى على القيء الحاد؛ المتأخر محتاج NK1 وdexa وolanzapine.",
-        "D": "غلط: aprepitant عنده تداخلات CYP3A4 مهمة.",
-        "E": "غلط: dimenhydrinate ضعيف ومش أساسي للعلاج عالي القيء."
+        "B": "Dexamethasone starts on DAY 1 before chemotherapy for both acute and delayed CINV.\nالديكساميثازون يبدأ من اليوم الأول قبل الجلسة.",
+        "C": "5-HT3 antagonists work best for ACUTE CINV (first 24 h); dexamethasone/NK1/olanzapine dominate delayed CINV.\nمثبطات 5-HT3 أقوى للقيء الحاد (أول 24 ساعة) مش المتأخر لوحدها.",
+        "D": "Aprepitant is a moderate CYP3A4 inhibitor (cuts dex ~50%) and CYP2C9 inducer (warfarin!).\nأبريبيتانت له تفاعلات دوائية قوية مع ديكساميثازون ووارفارين.",
+        "E": "HEC requires 4-drug prophylaxis (NK1 + 5-HT3 + dex + olanzapine), NOT dimenhydrinate.\nالكيماوي عالي القيء يحتاج البروتوكول الرباعي مش ديمينهيدرينات."
       },
-      "trap_ar": "افتكار dexamethasone بيبدأ متأخر.",
+      "trap_ar": "احفظ ثلاثية 5-HT3: صداع مع إمساك مع QT.",
       "source": "MASCC/ASCO antiemetic; Cancer Care Ontario · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) 5-HT3 receptor antagonists (granisetron, ondansetron, palonosetron) classically cause HEADACHE, CONSTIPATION, and QT prolongation (check combos!). (2) All other choices are false: dexamethasone starts day 1, NK1/dexamethasone/olanzapine cover delayed CINV best, aprepitant has major CYP3A4/CYP2C9 interactions, and dimenhydrinate is NOT first-line for HEC.",
+      "rule_en": "5-HT3 antagonists (ondansetron, granisetron) hallmark ADRs = HEADACHE, CONSTIPATION, QT prolongation.",
+      "rule_ar": "أشهر أعراض مثبطات 5-HT3 (أوندانسيترون وجرانيسترون) = صداع، إمساك، وإطالة QT.",
+      "trap_en": "Always remember \"5-HT3 = headache + constipation + QT\" for rapid option elimination.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-069",
@@ -4697,17 +4747,22 @@
         "E": "NK1 antagonists"
       },
       "ans": "A",
-      "why_ar": "القيء التوقعي مشروط نفسياً (بيحصل قبل الجلسة) فالبنزو (lorazepam) مع العلاج السلوكي أحسن. الوقاية الأفضل: تحكم كويس في القيء من أول دورة.",
+      "why_ar": "(1) الغثيان والقيء التوقعي قبل الكيماوي استجابة نفسية مشروطة، والبنزوديازيبينات (خصوصاً Lorazepam) مع العلاج السلوكي هي الفئة الدوائية الأفضل.",
       "wrong": {
-        "B": "غلط: مش العلاج المناسب للتوقعي.",
-        "C": "غلط: 5-HT3 بيمنع القيء الحاد بس مش التوقعي.",
-        "D": "غلط: الكورتيزون للحاد والمتأخر.",
-        "E": "غلط: مضادات NK1 بتمنع القيء الحاد والمتأخر بعد الكيماوي، مش القيء التوقعي اللي قبله."
+        "B": "Anticholinergics (scopolamine) are for motion sickness, not anticipatory CINV.\nمضادات الكولين لدوار الحركة مش القيء التوقعي.",
+        "C": "5-HT3 antagonists treat acute CINV, not conditioned anticipatory anxiety/nausea.\n5-HT3 للقيء الحاد مش التوقعي.",
+        "D": "Corticosteroids treat acute/delayed CINV, not anticipatory nausea.\nالكورتيزون للقيء الحاد والمتأخر مش التوقعي.",
+        "E": "NK1 antagonists prevent acute/delayed CINV, not conditioned anticipatory responses.\nمضادات NK1 مش للقيء التوقعي."
       },
-      "trap_ar": "اختيار أقوى مضاد قيء.",
+      "trap_ar": "اربط نوع القيء بالعلاج: حاد (أول يوم) = 5-HT3؛ متأخر = ديكساميثازون وNK1 وأولانزابين؛ توقعي = لورازيبام!",
       "source": "MASCC/ASCO antiemetic · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Anticipatory nausea and vomiting (before chemotherapy begins) is a conditioned psychological response—BENZODIAZEPINES (specifically LORAZEPAM) combined with behavioral relaxation therapy are the drug class of choice.",
+      "rule_en": "Anticipatory CINV drug class = BENZODIAZEPINES (e.g., lorazepam) + behavioral therapy.",
+      "rule_ar": "فئة دواء الغثيان التوقعي = البنزوديازيبينات (مثل lorazepam) مع علاج سلوكي.",
+      "trap_en": "Match CINV type to class: Acute (0 to 24 h) = 5-HT3 + dex + NK1; Delayed (>24 h) = dex + NK1 + olanzapine; Anticipatory = lorazepam!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-070",
@@ -4721,17 +4776,22 @@
         "E": "Stop all antiemetics"
       },
       "ans": "A",
-      "why_ar": "للـ breakthrough: نضيف دوا من class مختلف (olanzapine، prochlorperazine، metoclopramide، lorazepam). تغيير 5-HT3 بواحد تاني من نفس الـ class مش مفيد عادةً.",
+      "why_ar": "(1) لو حصل غثيان اختراقي رغم granisetron (5-HT3)، أضف دواء من عائلة مختلفة (زي prochlorperazine أو olanzapine عند اللزوم). التبديل إلى ondansetron أو تكرار granisetron غير مجدٍ.",
       "wrong": {
-        "B": "غلط: dimenhydrinate ضعيف لـ CINV.",
-        "C": "غلط: جرعة زيادة من نفس الدوا بتزوّد الأعراض الجانبية من غير فايدة.",
-        "D": "غلط: ondansetron نفس الـ class ومش أقوى.",
-        "E": "غلط: المريض لسه عنده أعراض، يعني محتاج علاج إضافي مش إيقاف."
+        "B": "Dimenhydrinate has poor efficacy for CINV breakthrough compared with olanzapine or prochlorperazine.\nديمينهيدرينات ضعيف جداً مقارنة بـ olanzapine أو prochlorperazine.",
+        "C": "Repeating granisetron adds QT/constipation risk without reliable extra efficacy.\nتكرار جرانيسترون بيزود الآثار الجانبية بدون فائدة.",
+        "D": "Ondansetron is the same 5-HT3 class as granisetron and does not fix breakthrough failure.\nأوندانسيترون من نفس عائلة جرانيسترون.",
+        "E": "Stopping all antiemetics worsens nausea and risks dehydration.\nإيقاف مضادات القيء يسوء الحالة."
       },
-      "trap_ar": "افتكار إن ondansetron أقوى.",
+      "trap_ar": "خيار التبديل لـ ondansetron فخ لأن الدواءين من نفس العائلة.",
       "source": "MASCC/ASCO antiemetic · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For breakthrough nausea despite granisetron (5-HT3 antagonist), ADD an agent from a DIFFERENT pharmacologic class (e.g., olanzapine or prochlorperazine PRN). Switching to ondansetron or repeating granisetron wastes efficacy inside the same saturated class.",
+      "rule_en": "Breakthrough nausea on 5-HT3 = ADD a different class (olanzapine, prochlorperazine, metoclopramide), NOT another 5-HT3.",
+      "rule_ar": "غثيان اختراقي على 5-HT3 = أضف عائلة مختلفة (olanzapine أو prochlorperazine)، ولا تكرر نفس العائلة.",
+      "trap_en": "Option D (\"switch to ondansetron\") is the classic same-class trap—always step outside 5-HT3!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-071",
@@ -4745,17 +4805,22 @@
         "E": "Serum creatinine only"
       },
       "ans": "B",
-      "why_ar": "الكالسيوم مرتبط بالألبومين. Corrected Ca = Ca + 0.02 × (40 − albumin g/L). الألبومين الواطي (شائع في السرطان) بيخبّي ارتفاع الكالسيوم.",
+      "why_ar": "(1) حوالي 40% من الكالسيوم مرتبط بالألبومين. مرضى السرطان غالباً عندهم نقص ألبومين، وده بيخفي الارتفاع الحقيقي للكالسيوم! (2) عشان كده لازم نقيس الألبومين لحساب الكالسيوم المصحح [بالمعادلة الكندية: الكالسيوم المصحح = المقاس زائد 0.02 × (40 ناقص الألبومين بـ g/L)] أو نقيس الكالسيوم المتأين (Ionized Ca) مباشرة.",
       "wrong": {
-        "A": "غلط: TSH بيتابع الغدة الدرقية، ومش هو اللي بيصحّح قراءة الكالسيوم؛ الألبومين هو اللي بيصحّحها.",
-        "C": "غلط: CK بيقيس تلف العضلات، ومالوش دور في تفسير الكالسيوم.",
-        "D": "غلط: amylase بيقيس التهاب البنكرياس، ومالوش دور في تفسير الكالسيوم.",
-        "E": "غلط: الكرياتينين مهم للكلى بس مش لتفسير الكالسيوم."
+        "A": "TSH evaluates thyroid function, not calcium binding.\nTSH للغدة الدرقية مش لتصحيح الكالسيوم.",
+        "C": "CK reflects muscle injury, not albumin-bound calcium.\nCK للعضلات مش لتصحيح الكالسيوم.",
+        "D": "Amylase evaluates pancreatitis (which hypercalcemia can trigger), not calcium correction.\nأميلاز للبنكرياس مش لحساب الكالسيوم.",
+        "E": "Serum creatinine alone cannot correct total calcium for hypoalbuminemia.\nالكرياتينين وحده مش بيصحح الكالسيوم لنقص الألبومين."
       },
-      "trap_ar": "نسيان تصحيح الكالسيوم.",
+      "trap_ar": "احفظ المعادلة الكندية بوحدة SI: ضرب 0.02 في (40 ناقص الألبومين بـ g/L)!",
       "source": "Hypercalcemia of malignancy references · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) ~40% of serum calcium is bound to ALBUMIN. Cancer patients frequently have hypoalbuminemia, which makes total serum calcium appear falsely normal or underestimates true hypercalcemia! (2) Always measure ALBUMIN to calculate corrected calcium [SI units: Corrected Ca (mmol/L) = Measured Ca + 0.02 × (40 − albumin in g/L)] OR check IONIZED calcium directly.",
+      "rule_en": "Corrected Ca (SI mmol/L) = Measured Ca + 0.02 × (40 − albumin g/L). Hypoalbuminemia masks hypercalcemia!",
+      "rule_ar": "معادلة تصحيح الكالسيوم الكندية (mmol/L): المقاس زائد 0.02 × (40 ناقص الألبومين بـ g/L). نقص الألبومين يخفي ارتفاع الكالسيوم!",
+      "trap_en": "Memorize the Canadian SI formula (0.02 × [40 − albumin g/L]), NOT just the US mg/dL formula (0.8 × [4.0 − albumin g/dL])!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-072",
@@ -4769,17 +4834,22 @@
         "E": "Pulmonary fibrosis"
       },
       "ans": "D",
-      "why_ar": "vincristine = اعتلال أعصاب طرفية (تنميل، إمساك من الأعصاب الذاتية) وهو اللي بيحدد الجرعة؛ قليل التأثير على النخاع. ومهم: IV بس (intrathecal قاتل).",
+      "why_ar": "(1) السمية اللي بتحدد جرعة الفينكريستين (Dose-limiting) هي اعتلال الأعصاب الطرفية (تنميل ووخز، ضعف عضلات، وإمساك شديد بسبب الأعصاب الذاتية). تأثيره على نخاع العظم قليل نسبياً. (وافتكر: قاتل داخل النخاع!).",
       "wrong": {
-        "A": "غلط: سمية القلب مميزة لـ doxorubicin (anthracyclines) وtrastuzumab.",
-        "B": "غلط: السمية الكلوية مميزة لـ cisplatin مش vincristine.",
-        "C": "غلط: النزيف من المثانة مميز لـ cyclophosphamide وifosfamide (الوقاية mesna).",
-        "E": "غلط: تليف الرئة مميز لـ bleomycin وbusulfan."
+        "A": "Cardiotoxicity is classic for doxorubicin (anthracyclines) and trastuzumab.\nسمية القلب تخص دوكسوروبيسين وتراستوزوماب.",
+        "B": "Nephrotoxicity is classic for cisplatin, not vincristine.\nسمية الكلى تخص السيسبلاتين.",
+        "C": "Hemorrhagic cystitis is classic for cyclophosphamide and ifosfamide.\nالتهاب المثانة النزفي يخص سيكلوفوسفاميد وإيفوسفاميد.",
+        "E": "Pulmonary fibrosis is classic for bleomycin (and amiodarone/busulfan).\nتليف الرئة يخص بليومايسين."
       },
-      "trap_ar": "الخلط بين سميات أدوية الكيماوي المشهورة؛ احفظ دوا ↔ عضو.",
+      "trap_ar": "احفظ خريطة السميات الكلاسيكية: فينكريستين = أعصاب؛ دوكسوروبيسين = قلب؛ بليومايسين = تليف رئة؛ سيسبلاتين = كلى وأذن؛ سيكلوفوسفاميد = مثانة.",
       "source": "Vincristine product monograph (Health Canada) · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The DOSE-LIMITING toxicity of VINCRISTINE is PERIPHERAL NEUROPATHY (sensory tingling/numbness, loss of ankle reflexes, motor weakness, and autonomic neuropathy causing severe constipation/ileus). Vincristine causes relatively minimal myelosuppression compared with other cytotoxics. (Always remember: FATAL intrathecally!)",
+      "rule_en": "Vincristine = Peripheral neuropathy (dose-limiting) + autonomic constipation + FATAL intrathecally + minimal myelosuppression.",
+      "rule_ar": "فينكريستين = اعتلال أعصاب طرفية (يحدد الجرعة) مع إمساك وقاتل داخل النخاع وتأثير قليل على النخاع.",
+      "trap_en": "Match classic dose-limiting toxicities: Vincristine = neuropathy; Doxorubicin = cardiotoxicity; Bleomycin = pulmonary fibrosis; Cisplatin = nephro/ototoxicity; Cyclophosphamide = hemorrhagic cystitis.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-073",
@@ -4982,17 +5052,22 @@
         "E": "Hydroxyurea capsules"
       },
       "ans": "E",
-      "why_ar": "الـ hydroxyurea دوا hazardous (cytotoxic): ما تفتحش الكبسولة، اغسل الإيد أو البس جوانتي، الحوامل يتجنبوا لمسه، وخزّنه بعيد عن الأطفال. الـ digoxin محتاج متابعة مستوى وأعراض، بس مش احتياطات تعامل خطرة.",
+      "why_ar": "(1) الهيدروكسي يوريا (Hydroxyurea) دواء سام للخلايا (NIOSH خطر): ممنوع فتح الكبسولة، البس قفازات أو اغسل إيديك فوراً، الحوامل تتجنب لمسه، واحفظه بعيداً عن الأطفال.",
       "wrong": {
-        "A": "الـ salbutamol counselling بيكون على طريقة الاستخدام، مش احتياطات سمية للمتعاملين.",
-        "B": "الـ lactulose آمن في التعامل ومش محتاج احتياطات خاصة.",
-        "C": "نقط الأذن counselling على الاستخدام فقط، ومش دوا hazardous.",
-        "D": "الـ digoxin محتاج متابعة أعراض التسمم للمريض، بس مش خطر على اللي بيلمسه."
+        "A": "Salbutamol inhaler is non-hazardous.\nبخاخ سالبيوتامول غير خطر.",
+        "B": "Lactulose syrup is non-hazardous.\nشراب لاكتولوز غير خطر.",
+        "C": "Ciprofloxacin-dexamethasone ear drops are non-hazardous.\nقطرة الأذن غير خطرة.",
+        "D": "Digoxin tablets are high-alert NTI drugs, NOT NIOSH cytotoxic hazardous drugs.\nديجوكسين ضيق المدى العلاجي مش دواء كيماوي خطر."
       },
-      "trap_ar": "digoxin (therapeutic index ضيق) مغري؛ السؤال عن hazardous handling.",
+      "trap_ar": "الديجوكسين ضيق المدى العلاجي، لكن الهيدروكسي يوريا دواء كيماوي خطر على اللي بيمسكه.",
       "source": "NIOSH hazardous drugs · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) HYDROXYUREA is a NIOSH Group 1 hazardous cytotoxic drug: do NOT open or crush capsules, wear disposable gloves (or wash hands thoroughly immediately), avoid direct contact by pregnant caregivers, and keep strictly out of reach of children.",
+      "rule_en": "Outpatient NIOSH hazardous oral drug = HYDROXYUREA (gloves, do not open/crush, avoid pregnancy handling).",
+      "rule_ar": "دواء فموي خطر بالمنزل = Hydroxyurea (قفازات، ممنوع فتح الكبسولة، تتجنبه الحوامل).",
+      "trap_en": "Digoxin is high-alert NTI (patient dosing error risk), NOT a hazardous NIOSH drug (handler toxicity risk).",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-085",
@@ -5006,17 +5081,22 @@
         "E": "Docusate alone"
       },
       "ans": "B",
-      "why_ar": "إمساك الأوبيويد مش بيحصله tolerance، فكل مريض على أوبيويد منتظم ياخد ملين وقائي: stimulant (senna/bisacodyl) ± osmotic (PEG). الـ bulk-forming ممكن يزوّد الانسداد لو السوائل قليلة، والـ docusate لوحده فعاليته ضعيفة.",
+      "why_ar": "(1) إمساك الأفيونات لا يحدث له تعود (No tolerance) أبداً! كل مريض بياخد أفيونات بانتظام لازم يبدأ ملين محفّز منتظم زي Senna (مع أو بدون PEG 3350) طول فترة استخدام الأفيون. (2) الألياف (psyllium) وdocusate لوحده غير فعالين وممكن يسوءوا الإمساك.",
       "wrong": {
-        "A": "الـ bulk-forming ممكن يعمل انسداد في مريض قليل الحركة والسوائل.",
-        "C": "تقليل المسكن على حساب الألم مش الحل الأول.",
-        "D": "الانتظار بيخلي الإمساك يبقى impaction.",
-        "E": "الـ docusate لوحده دليله ضعيف في إمساك الأوبيويد."
+        "A": "Psyllium (bulk-forming) can worsen bloating and impaction in slow opioid-induced motility.\nالألياف (psyllium) ممكن تزود الانسداد مع بطء حركة الأمعاء من الأفيونات.",
+        "C": "Never force a cancer patient to endure uncontrolled pain instead of properly treating OIC.\nممنوع نقلل المسكن ونسيب مريض السرطان يتألم.",
+        "D": "Waiting 7 days causes severe discomfort and fecal impaction.\nانتظار 7 أيام يسبب إمساكاً حاداً وانسداداً برازياً.",
+        "E": "Docusate alone has no proven efficacy over placebo in OIC.\nدوكيوسات وحده غير فعال في إمساك الأفيونات."
       },
-      "trap_ar": "psyllium \"طبيعي\"؛ أوبيويد = stimulant ± PEG.",
+      "trap_ar": "الألياف زي psyllium بتحتاج حركة أمعاء وسوائل كتير؛ مع الأفيونات ممكن تزود الانسداد المعوي!",
       "source": "Opioid-induced constipation · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Opioid-induced constipation (OIC) NEVER develops tolerance! Every patient taking regular opioids (here acetaminophen-codeine + PRN morphine) needs a PROPHYLACTIC scheduled STIMULANT laxative such as SENNA (plus or minus an osmotic laxative like PEG 3350) for as long as opioids continue. (2) Bulk-forming fiber (psyllium) and docusate alone are ineffective/discouraged in OIC!",
+      "rule_en": "OIC rule = ALWAYS start scheduled stimulant laxative (senna/bisacodyl) with or without osmotic (PEG 3350). NO psyllium, NO docusate alone!",
+      "rule_ar": "قاعدة إمساك الأفيونات = ملين محفّز منتظم (senna أو bisacodyl) مع أو بدون أسموزي (PEG 3350). ممنوع psyllium أو docusate لوحده!",
+      "trap_en": "Bulk-forming psyllium needs high fluid intake and peristalsis—with opioids paralyzing gut motility, psyllium can worsen impaction/obstruction!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-086",
@@ -5030,17 +5110,22 @@
         "E": "Wait 1 week before treating"
       },
       "ans": "D",
-      "why_ar": "الإمساك من الأفيونات مش بيحصله tolerance، فلازم ملين منتظم من الأول (stimulant زي senna أو osmotic زي PEG). الـ docusate لوحده مش فعال، والألياف ممكن تزوده سوءًا لو السوائل قليلة.",
+      "why_ar": "(1) إمساك الأفيونات مش بيتحسن بالتعود؛ لازم بدء ملين منتظم زي senna (محفّز) أو PEG 3350 (أسموزي) فوراً والاستمرار عليه طول فترة الأفيونات. تجنب docusate وحده وpsyllium.",
       "wrong": {
-        "A": "الأدلة بتقول الـ docusate لوحده مش فعال في إمساك الأفيونات.",
-        "B": "الألياف في مريض بيشرب سوائل قليلة ومش بيتحرك ممكن تعمل انسداد.",
-        "C": "تقليل المسكن هيسيب الألم مش متحكم فيه في مريض سرطان، والحل الملين.",
-        "E": "الإمساك ده متوقع ومش هيتحسن لوحده، والتأخير بيسبب fecal impaction."
+        "A": "Docusate monotherapy is ineffective for OIC.\nدوكيوسات وحده غير فعال.",
+        "B": "Bulk-forming psyllium is ineffective and risks impaction in OIC.\nالألياف غير فعالة وممكن تعمل انسداد.",
+        "C": "Lowering analgesia leaves cancer pain undertreated when OIC is readily manageable.\nتقليل الأفيون بيترك المريض في ألم بدون داعي.",
+        "E": "Treat proactively now; waiting a week risks fecal impaction.\nالانتظار أسبوع يسبب انسداداً برازياً."
       },
-      "trap_ar": "اختيار الـ docusate أو الألياف لأنها \"لطيفة\".",
+      "trap_ar": "في أسئلة المسكنات والأورام، senna مع أو بدون PEG دايماً بيكسب docusate وpsyllium.",
       "source": "Canadian palliative care / opioid guideline · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Opioid-induced constipation does NOT resolve with tolerance—start a regular scheduled laxative such as SENNA (stimulant) and/or PEG 3350 (osmotic) right away and continue while on opioids. Avoid docusate alone and bulk-forming psyllium.",
+      "rule_en": "OIC = scheduled senna and/or PEG 3350 (not docusate alone, not psyllium).",
+      "rule_ar": "إمساك الأفيونات = senna أو PEG 3350 بانتظام (وليس docusate وحده أو psyllium).",
+      "trap_en": "Note: \"senna\" beats \"docusate\" and \"psyllium\" every single time on PEBC palliative/oncology OIC stems.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-087",
@@ -5054,17 +5139,22 @@
         "E": "Refer promptly to a physician for assessment, including a digoxin level, kidney function and electrolytes"
       },
       "ans": "E",
-      "why_ar": "القيء ممكن يكون علامة digoxin toxicity، وكمان الجفاف مع الـ ACEi ممكن يعمل AKI ويرفع مستوى الديجوكسين وتغير البوتاسيوم. تحويل سريع للتقييم مش علاج عرضي.",
+      "why_ar": "(1) قيء لمدة 4 أيام لمريض على ديجوكسين مع إنالابريل (ACEi) يمثل خطري طوارئ: (أ) القيء والغثيان من أول علامات تسمم الديجوكسين! (ب) الجفاف مع ACEi ممكن يعمل فشل كلوي حاد يرفع مستوى الديجوكسين ويغيّر البوتاسيوم (نقص البوتاسيوم يضاعف سمية الديجوكسين!). (2) حوّله فوراً للطبيب لقياس مستوى الديجوكسين ووظائف الكلى والأملاح.",
       "wrong": {
-        "A": "زيادة الـ ACEi مع جفاف بتزود خطر الفشل الكلوي.",
-        "B": "وقف الديجوكسين من غير تقييم مش القرار الصح للصيدلي لوحده.",
-        "C": "اللوبيراميد للإسهال، ومش بيعالج القيء ولا السبب.",
-        "D": "علاج العرض ممكن يخفي سمية الديجوكسين ويأخر التشخيص."
+        "A": "Doubling enalapril during dehydration precipitates severe hypotension, hyperkalemia, and AKI.\nمضاعفة إنالابريل أثناء الجفاف بتسبب فشل كلوي وهبوط ضغط.",
+        "B": "Abruptly stopping digoxin without medical assessment leaves heart failure/AF uncontrolled and misses toxicity evaluation.\nإيقاف الديجوكسين من نفسك بدون تقييم طبي خطأ.",
+        "C": "Loperamide is for diarrhea, not prolonged vomiting/suspected digoxin toxicity.\nلوبيراميد للإسهال مش للقيء أو تسمم الديجوكسين.",
+        "D": "Giving dimenhydrinate masks evolving digoxin toxicity and delays urgent evaluation by a week.\nإعطاء مضاد قيء بيخفي تسمم الديجوكسين ويأخر العلاج العاجل."
       },
-      "trap_ar": "صرف مضاد قيء بدون التفكير في سمية الديجوكسين.",
+      "trap_ar": "ممنوع تخبي تسمم الديجوكسين بـ dimenhydrinate وممنوع توقف الديجوكسين من نفسك بدون طبيب!",
       "source": "Digoxin monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Four days of vomiting in a patient on DIGOXIN + ENALAPRIL (ACEi) raises TWO urgent red flags: (a) vomiting/nausea/anorexia is an EARLY sign of DIGOXIN toxicity, and (b) dehydration plus enalapril risks acute kidney injury (AKI), reduced digoxin clearance, and dangerous potassium shifts (hypokalemia sensitizes myocardium to digoxin toxicity!). (2) Refer PROMPTLY to a physician/ED for assessment including digoxin level, renal function (SCr/eGFR), and electrolytes (K+).",
+      "rule_en": "Digoxin + ACEi + vomiting x 4 d = urgent referral for digoxin level + renal function (SCr) + electrolytes (K+). Rule out digoxin toxicity!",
+      "rule_ar": "ديجوكسين مع ACEi مع قيء 4 أيام = تحويل عاجل لقياس مستوى الديجوكسين والكلى والبوتاسيوم لاستبعاد تسمم الديجوكسين!",
+      "trap_en": "Never mask potential digoxin toxicity with OTC dimenhydrinate, and never tell the patient to stop digoxin unilaterally without medical evaluation!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-088",
@@ -5078,17 +5168,22 @@
         "E": "Hemorrhagic cystitis"
       },
       "ans": "C",
-      "why_ar": "الـ platinum (cisplatin): nephrotoxicity (hydration + magnesium)، ototoxicity (audiometry)، neuropathy، قيء شديد جدًا. ربط سريع: doxorubicin = قلب، bleomycin = رئة، cyclophosphamide/ifosfamide = hemorrhagic cystitis (mesna)، vincristine = neuropathy.",
+      "why_ar": "(1) السيسبلاتين (Cisplatin) مشهور بسمية الكلى (نمنعها بمحاليل ملح وريدية كتير وماغنسيوم!) وسمية الأذن التراكمية (طنين وضعف سمع — نحتاج قياس سمع Audiometry)، بالإضافة لقيء شديد واعتلال أعصاب.",
       "wrong": {
-        "A": "تليف الرئة مرتبط بالبليومايسين مش السيسبلاتين.",
-        "B": "السمية القلبية مرتبطة بالـ anthracyclines زي الدوكسوروبيسين.",
-        "D": "hand-foot syndrome مرتبط بالكابيسيتابين والـ 5-FU مش السيسبلاتين.",
-        "E": "النزيف من المثانة مرتبط بالسيكلوفوسفاميد والإيفوسفاميد."
+        "A": "Pulmonary fibrosis is classic for bleomycin.\nتليف الرئة يخص بليومايسين.",
+        "B": "Cardiotoxicity is classic for doxorubicin/anthracyclines and trastuzumab.\nسمية القلب تخص دوكسوروبيسين.",
+        "D": "Hand-foot syndrome is classic for capecitabine and 5-FU.\nمتلازمة اليد والقدم تخص كابيسيتابين.",
+        "E": "Hemorrhagic cystitis is classic for cyclophosphamide and ifosfamide.\nالتهاب المثانة النزفي يخص سيكلوفوسفاميد وإيفوسفاميد."
       },
-      "trap_ar": "خلط سميات أدوية الكيماوي ببعض.",
+      "trap_ar": "فرّق بين مركبات البلاتين: سيسبلاتين = كلى وأذن وقيء؛ كاربوبلاتين = نخاع؛ أوكساليبلاتين = أعصاب مع البرد.",
       "source": "CPS / Cancer Care Ontario monographs · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) CISPLATIN causes signature NEPHROTOXICITY (prevent with aggressive IV saline hydration + magnesium replacement!) and cumulative irreversible OTOTOXICITY (tinnitus/high-frequency hearing loss—obtain baseline/ongoing audiometry), plus severe CINV and peripheral neuropathy.",
+      "rule_en": "Cisplatin classic toxicities = NEPHROTOXICITY (IV hydration + Mg) + OTOTOXICITY (audiometry) + severe CINV + neuropathy.",
+      "rule_ar": "سميات السيسبلاتين الكلاسيكية = سمية الكلى (محاليل وماغنسيوم) وسمية الأذن (قياس سمع) وقيء شديد واعتلال أعصاب.",
+      "trap_en": "Contrast carboplatin (more myelosuppressive, less nephro/ototoxic) and oxaliplatin (cold-triggered acute neuropathy)!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-089",
@@ -5102,17 +5197,22 @@
         "E": "Loperamide"
       },
       "ans": "D",
-      "why_ar": "الـ anticipatory CINV (conditioned response قبل الجلسة) بيتعالج بـ benzodiazepine (lorazepam) مع behavioural therapy. أحسن وقاية منه: تحكم كويس في الغثيان من أول دورة (5-HT3 + dexamethasone + NK1 ± olanzapine حسب الـ emetogenicity).",
+      "why_ar": "(1) القيء حتى قبل الوصول للجلسة هو القيء التوقعي (استجابة نفسية مشروطة). علاجه هو Lorazepam قبل الجلسة مع علاج سلوكي، مع ضبط ممتاز لمضادات القيء أثناء الجلسة.",
       "wrong": {
-        "A": "زيادة الأوندانسيترون مش فعالة في الغثيان الاستباقي النفسي الأصل.",
-        "B": "الديفينهيدرامين مش علاج أساسي للغثيان قبل الجلسة.",
-        "C": "الميتوكلوبراميد لوحده مش علاج الغثيان الاستباقي.",
-        "E": "اللوبيراميد للإسهال ومالوش دور في الغثيان."
+        "A": "Increasing ondansetron fails to break a conditioned psychological anticipatory response.\nزيادة أوندانسيترون لا تعالج القيء التوقعي.",
+        "B": "Diphenhydramine is ineffective for anticipatory CINV.\nديفينهيدرامين غير فعال هنا.",
+        "C": "Metoclopramide alone does not resolve anticipatory anxiety/conditioning.\nميتوكلوبراميد غير فعال هنا.",
+        "E": "Loperamide treats diarrhea, not nausea/vomiting.\nلوبيراميد للإسهال مش للقيء."
       },
-      "trap_ar": "زيادة جرعة نفس الدوا اللي فشل.",
+      "trap_ar": "بمجرد ما تقرأ \"قبل ما توصل للجلسة\" = قيء توقعي = لورازيبام.",
       "source": "MASCC/ASCO antiemetic guideline · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Vomiting BEFORE even arriving for chemotherapy is classic ANTICIPATORY nausea/vomiting (conditioned response). Use LORAZEPAM (benzodiazepine) prior to treatment alongside behavioral/relaxation therapy (and maintain optimal antiemetic prophylaxis so future cycles remain well controlled).",
+      "rule_en": "Pre-chemo vomiting (anticipatory CINV) = LORAZEPAM prior to treatment + behavioral therapy.",
+      "rule_ar": "القيء قبل الجلسة (الغثيان التوقعي) = Lorazepam قبل الجلسة مع علاج سلوكي.",
+      "trap_en": "Easy recognition—vomiting before the IV starts = anticipatory = lorazepam.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-090",
@@ -5126,17 +5226,22 @@
         "E": "Hyperkalemia"
       },
       "ans": "B",
-      "why_ar": "السيتالوبرام مع الكلاريثرومايسين مع الأوندانسيترون الاتلاتة بيطولوا الـ QT → خطر torsades. والسيتالوبرام مع الأوندانسيترون (serotonergic) = خطر serotonin syndrome (تحذير Health Canada). الحل: azithromycin مش أفضل في الـ QT؛ فكر في مضاد حيوي تاني ومراقبة ECG/أملاح.",
+      "why_ar": "(1) التلات أدوية مع بعض — Citalopram وClarithromycin وOndansetron — كلهم بيطولوا فترة QT في القلب، وده بيعمل خطراً مضاعفاً لإطالة QT واضطراب نبض القلب الخطير (Torsades de pointes). (2) وكمان جمع citalopram مع ondansetron ممكن يزود خطر متلازمة السيروتونين.",
       "wrong": {
-        "A": "التوليفة دي ما بتسببش هبوط سكر.",
-        "C": "المشكلة مش نقص فعالية السيتالوبرام؛ المشكلة الـ QT والسيروتونين.",
-        "D": "فيه تفاعلات مهمة على القلب والسيروتونين.",
-        "E": "التوليفة دي ما بترفعش البوتاسيوم."
+        "A": "Hypoglycemia is not caused by this drug combination.\nهبوط السكر ليس من آثار التوليفة.",
+        "C": "Clarithromycin inhibits CYP3A4, raising (not lowering) certain drug levels—QT/serotonin toxicity is the true danger.\nالخطر هو QT ومتلازمة السيروتونين.",
+        "D": "Stacking three QT-prolonging medications is a major high-alert cardiac interaction.\nده تفاعل قلبي خطير جداً مش آمن.",
+        "E": "Hyperkalemia is not the signature hazard (in fact HYPOkalemia worsens QT risk!).\nنقص البوتاسيوم هو اللي بيسوء QT مش زيادته."
       },
-      "trap_ar": "اختيار QT بس ونسيان السيروتونين.",
+      "trap_ar": "ضربة ثلاثية على QT! راجع دايماً البوتاسيوم والماغنسيوم، وافتكر حد سيتالوبرام 20 مجم فوق 60 سنة.",
       "source": "Health Canada ondansetron / CPS · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) All three drugs—CITALOPRAM (SSRI), CLARITHROMYCIN (macrolide), AND ONDANSETRON (5-HT3 antagonist)—prolong the QTc interval, creating major ADDITIVE QT PROLONGATION and torsades de pointes risk (check K+/Mg2+; consider switching clarithromycin to azithromycin/non-QT agent!). (2) Combining citalopram + ondansetron also carries a possible additive SEROTONIN SYNDROME risk.",
+      "rule_en": "Citalopram + Clarithromycin + Ondansetron = ADDITIVE QT PROLONGATION (torsades risk!) + possible serotonin syndrome (SSRI + 5-HT3).",
+      "rule_ar": "سيتالوبرام مع كلاريثرومايسين مع أوندانسيترون = إطالة QT مضاعفة (خطر Torsades) مع احتمال متلازمة سيروتونين.",
+      "trap_en": "Triple-QT hit! Always check electrolytes (K+ and Mg2+) and watch Health Canada max citalopram limits (20 mg if >60 yr or hepatic impairment).",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-091",
@@ -5150,17 +5255,22 @@
         "E": "Add nabilone first-line"
       },
       "ans": "A",
-      "why_ar": "الألم العصبي (حرقان، كهربا، shooting) بيستجيب جزئيًا للأفيونات → أضف adjuvant: gabapentinoid أو TCA/duloxetine (± corticosteroid لو ضغط على عصب). الـ cannabinoids مش خيار أول.",
+      "why_ar": "(1) الألم اللي وصفه \"حرقان أو كهرباء أو طعن\" هو ألم عصبي (Neuropathic pain)، وده بيستجيب جزئياً فقط للأفيونات لوحدها. (2) الحل الصح: أضف دواء مساعد للألم العصبي زي gabapentin أو pregabalin (أو duloxetine أو TCA).",
       "wrong": {
-        "B": "وقف الأفيونات هيرجع الألم الأساسي ومش مبرر.",
-        "C": "زيادة الأفيون لوحده أقل فعالية في الألم العصبي.",
-        "D": "أفيون طويل المفعول تاني تكرار وخطر بدون فايدة.",
-        "E": "النابيلون مش خيار أول للألم العصبي في السرطان."
+        "B": "Stopping all opioids worsens total cancer pain and triggers opioid withdrawal.\nإيقاف الأفيونات يفاقم الألم ويسبب أعراض انسحاب.",
+        "C": "Pure opioid escalation rarely controls neuropathic burning pain well and increases sedation/constipation.\nزيادة الأفيون وحده لا تسيطر على الألم العصبي وبتزود الأعراض الجانبية.",
+        "D": "Never combine two long-acting opioids—duplicate therapy risks severe respiratory depression.\nجمع أفيونين طويلَي المفعول خطير وغير مبرر.",
+        "E": "Cannabinoids (nabilone) are NOT first-line adjuvants for neuropathic cancer pain.\nنابيلون مش خط أول للألم العصبي."
       },
-      "trap_ar": "رفع الأفيون بدل إضافة adjuvant.",
+      "trap_ar": "ممنوع توقف الأفيونات الأساسية أو تضيف أفيون طويل المفعول تاني؛ أضف adjuvant للألم العصبي.",
       "source": "Cancer pain guidelines (CCO) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Burning, shooting, electric-shock pain reflects NEUROPATHIC PAIN, which responds only partially to opioids alone. (2) Add a first-line neuropathic pain adjuvant such as GABAPENTIN or PREGABALIN (or duloxetine/TCA, plus or minus corticosteroids if nerve compression/edema is present).",
+      "rule_en": "Cancer pain with burning/shooting neuropathic component = ADD adjuvant (gabapentin, pregabalin, duloxetine, or TCA) to opioid.",
+      "rule_ar": "ألم سرطان مصحوب بحرقان وكهرباء (ألم عصبي) = أضف دواء مساعد زي gabapentin أو pregabalin فوق الأفيون.",
+      "trap_en": "Never stop baseline opioids (A is correct!) and never add a second long-acting opioid (unsafe duplicate therapy!).",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-092",
@@ -5174,17 +5284,22 @@
         "E": "Metoclopramide is better than dexamethasone for delayed emesis"
       },
       "ans": "B",
-      "why_ar": "الـ CINV: الوقاية قبل الجلسة وبمواعيد ثابتة أحسن من PRN. الـ delayed (بعد 24 ساعة) يتمنع بـ dexamethasone ± NK1 antagonist ± olanzapine حسب الـ emetogenicity.",
+      "why_ar": "(1) في قيء الكيماوي، الوقاية المنتظمة بمواعيد ثابتة قبل الجلسة وطوال فترة الخطر أفضل بكتير من أخذ الدواء عند اللزوم (PRN) بعد ما القيء يبدأ! (2) القيء المتأخر (بعد 24 ساعة) يُمنع أساساً بـ dexamethasone مع أو بدون NK1 أو olanzapine.",
       "wrong": {
-        "A": "الـ delayed nausea ممكن تتمنع بالنظام المناسب.",
-        "C": "الديكساميثازون من أهم أدوية الـ delayed emesis.",
-        "D": "الانتظار للقيء بيقلل الفعالية والوقاية أفضل.",
-        "E": "الديكساميثازون أساسي للـ delayed emesis ومش الميتوكلوبراميد."
+        "A": "Delayed nausea IS largely preventable with guideline-based dexamethasone/NK1/olanzapine.\nالقيء المتأخر يمكن منعه بفعالية بالعلاج الموجه.",
+        "C": "Dexamethasone is a cornerstone agent for delayed CINV prevention.\nالديكساميثازون أساس منع القيء المتأخر.",
+        "D": "Waiting for vomiting to start leads to poor control and anticipatory nausea.\nالانتظار لحد بدء القيء فشل في البروتوكول.",
+        "E": "Dexamethasone (with NK1/olanzapine as indicated) is far superior to metoclopramide for delayed emesis.\nالديكساميثازون أفضل بكتير من ميتوكلوبراميد للقيء المتأخر."
       },
-      "trap_ar": "افتكار إن الـ PRN كفاية.",
+      "trap_ar": "أول ما يبدأ القيء المريض مش هيستفيد من الحبوب وممكن يتكون عنده قيء توقعي، فالوقاية دايماً تكسب.",
       "source": "MASCC/ASCO antiemetic · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In CINV, SCHEDULED (around-the-clock) prophylaxis BEFORE chemotherapy and during the risk window works FAR BETTER than PRN dosing after vomiting starts! (2) Delayed CINV (>24 hours) is prevented primarily with dexamethasone plus or minus NK1 antagonist/olanzapine depending on emetogenic risk.",
+      "rule_en": "CINV golden rule = SCHEDULED (around-the-clock) prophylaxis before chemo works far better than PRN rescue after vomiting begins.",
+      "rule_ar": "القاعدة الذهبية لـ CINV = الوقاية بمواعيد ثابتة قبل الجلسة أحسن بكتير من الاستخدام عند اللزوم بعد بدء القيء.",
+      "trap_en": "Once vomiting starts, oral absorption fails and anticipatory conditioning develops—prevention always beats rescue!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-093",
@@ -5198,17 +5313,22 @@
         "E": "Plain dextrose 5% bag"
       },
       "ans": "D",
-      "why_ar": "الأدوية الخطرة (cytotoxic زي vincristine) لازم تتحضر في BSC (vertical flow) عشان تحمي المحضر والبيئة. الـ horizontal hood بيدفع الهوا ناحية المحضر فيحمي المنتج بس. (NAPRA sterile compounding standards.)",
+      "why_ar": "(1) الفينكريستين (Vincristine) دواء كيماوي خطر لازم يتحضر داخل خزانة أمان بيولوجي (Class II BSC بتدفق رأسي وضغط سلبي) لحماية الصيدلي والبيئة. باقي المحاليل (ملح، بوتاسيوم، سيفازولين، جلوكوز) غير خطرة وتتحضر في الكابينة الأفقية العادية.",
       "wrong": {
-        "A": "الملح العادي مش hazardous، وده مش الجواب الصحيح.",
-        "B": "KCl مش cytotoxic (خطر بس لو الجرعة غلط).",
-        "C": "Cefazolin مش hazardous ويتحضر في horizontal hood.",
-        "E": "Dextrose مش hazardous، وده مش الجواب الصحيح."
+        "A": "Normal saline flush is non-hazardous.\nمحلول الملح غير خطر.",
+        "B": "Potassium chloride is high-alert (patient cardiac lethality), NOT a cytotoxic hazardous drug.\nكلوريد البوتاسيوم عالي الخطورة لكنه مش كيماوي يحتاج BSC.",
+        "C": "Cefazolin IV bag is a standard non-hazardous antibiotic.\nسيفازولين مضاد حيوي غير خطر.",
+        "E": "Plain D5W is non-hazardous.\nمحلول الجلوكوز غير خطر."
       },
-      "trap_ar": "افتكار إن الـ horizontal hood بيحمي الصيدلي.",
+      "trap_ar": "البوتاسيوم المركز عالي الخطورة (خطأ قاتل للمريض)، لكنه مش دواء كيماوي يحتاج BSC.",
       "source": "NAPRA Model Standards hazardous sterile compounding · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) VINCRISTINE is a hazardous cytotoxic chemotherapy agent requiring preparation inside a vertical laminar airflow Class II BIOLOGICAL SAFETY CABINET (negative pressure) to protect compounding staff and the environment. Non-hazardous sterile fluids/antibiotics (NS, KCl, cefazolin, D5W) use standard horizontal laminar airflow hoods.",
+      "rule_en": "Hazardous sterile prep (vincristine) = Class II BSC (vertical airflow). Non-hazardous IVs (NS, KCl, cefazolin, D5W) = horizontal hood.",
+      "rule_ar": "تحضير الكيماوي (فينكريستين) = خزانة Class II BSC رأسية. المحاليل غير الخطرة = كابينة أفقية عادية.",
+      "trap_en": "Although concentrated KCl is a high-alert electrolyte (error lethality risk), it is NOT a cytotoxic NIOSH hazardous drug requiring a BSC.",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-094",
@@ -5222,17 +5342,22 @@
         "E": "Paroxetine"
       },
       "ans": "C",
-      "why_ar": "Tamoxifen prodrug بيتحول لـ endoxifen (الفعال) عن طريق CYP2D6. الـ inhibitors القوية (paroxetine, fluoxetine, bupropion) بتقلل endoxifen وممكن تقلل فعالية العلاج. Venlafaxine (أو escitalopram/citalopram) تأثيرهم ضعيف على 2D6 → مفضلين.",
+      "why_ar": "(1) التاموكسيفين بيتنشط بـ CYP2D6 إلى endoxifen. فينلافاكسين (Venlafaxine) تأثيره ضئيل جداً على CYP2D6، وبيعالج الاكتئاب، وكمان بيقلل الهبات الساخنة! تجنب paroxetine وfluoxetine وbupropion وduloxetine بجرعة عالية (مثبط متوسط لـ CYP2D6).",
       "wrong": {
-        "A": "Fluoxetine inhibitor قوي لـ CYP2D6 ونصف عمره طويل.",
-        "B": "Bupropion inhibitor قوي لـ CYP2D6.",
-        "D": "Duloxetine inhibitor متوسط لـ 2D6، مش الاختيار المفضل.",
-        "E": "Paroxetine inhibitor قوي جدًا لـ CYP2D6 → يقلل تحويل tamoxifen للشكل الفعال."
+        "A": "Fluoxetine strongly inhibits CYP2D6, lowering endoxifen.\nفلوكستين مثبط قوي لـ CYP2D6.",
+        "B": "Bupropion strongly inhibits CYP2D6, impairing tamoxifen activation.\nبوبروبيون مثبط قوي لـ CYP2D6.",
+        "D": "Duloxetine moderately inhibits CYP2D6; venlafaxine is clearly safer/preferred.\nدولوكستين مثبط متوسط لـ CYP2D6 ففينلافاكسين أأمن.",
+        "E": "Paroxetine is a potent CYP2D6 inhibitor and strictly avoided with tamoxifen.\nباروكستين أقوى مثبط لـ CYP2D6 وممنوع مع التاموكسيفين."
       },
-      "trap_ar": "اختيار paroxetine لأنه بيستخدم لـ hot flashes (Brisdelle) ناسيين تفاعله مع tamoxifen.",
+      "trap_ar": "دولوكستين مثبط متوسط لـ CYP2D6 عشان كده venlafaxine يكسب بوضوح.",
       "source": "CPS tamoxifen; NAMS/SOGC VMS · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Tamoxifen is activated via CYP2D6 to endoxifen. VENLAFAXINE has negligible CYP2D6 inhibition, treats depression/mood, AND effectively reduces tamoxifen-related HOT FLASHES—making it the clear first choice! Avoid paroxetine, fluoxetine, bupropion, and high-dose duloxetine (moderate CYP2D6 inhibitor!).",
+      "rule_en": "Tamoxifen + mood/hot flashes = VENLAFAXINE (safe with CYP2D6 + helps hot flashes). Avoid paroxetine, fluoxetine, bupropion, high-dose duloxetine.",
+      "rule_ar": "تاموكسيفين مع مزاج وهبات ساخنة = Venlafaxine. تجنب paroxetine وfluoxetine وbupropion وduloxetine العالي.",
+      "trap_en": "Note why option D specifies \"at high dose\"—duloxetine is a moderate CYP2D6 inhibitor, so venlafaxine beats it cleanly!",
+      "gold": true
     },
     {
       "id": "RQ-ONC_HEME-095",
@@ -5246,17 +5371,22 @@
         "E": "Refuse to fill any further opioids"
       },
       "ans": "B",
-      "why_ar": "احتياجه يضاعف الجرعة معناه إن الألم مش متحكم فيه → لازم إعادة تقييم (زيادة الجرعة الأساسية، breakthrough 10–15% من الجرعة اليومية). نتواصل مع الطبيب ونقيم علامات السمية (نعاس، تنفس) ونعلم المريض.",
+      "why_ar": "(1) إن مريض سرطان يضاعف جرعة المورفين من نفسه معناه إن الألم مش متحكم فيه (وكمان بيعرّض نفسه لخطر سمية وتنفس بطيء!). (2) دور الصيدلي: اتصل بالطبيب فوراً لتبليغه بشدة الألم وتغيير الجرعة لإعادة تقييم البروتوكول بأمان (جرعة الإنقاذ عادة 10 إلى 15% من الجرعة اليومية)، وتأكد من عدم وجود علامات سمية أفيون حالياً.",
       "wrong": {
-        "A": "تجاهل الموقف خطر (سمية) وكمان الألم مش متعالج صح.",
-        "C": "أخذ الجرعات كلها الصبح خطر ومش منطقي.",
-        "D": "الإيقاف المفاجئ بيعمل withdrawal وألم شديد.",
-        "E": "رفض الصرف بيسيب مريض سرطان بألم من غير علاج."
+        "A": "Doing nothing ignores both uncontrolled pain and unmonitored opioid overdose risk.\nعدم التصرف يتجاهل الألم الشديد وخطر التسمم.",
+        "C": "Shifting all opioid doses to the morning causes dangerous peak toxicity and nighttime pain.\nتجميع كل الجرعات الصبح خطر جداً ويسبب تسمماً.",
+        "D": "Abruptly stopping morphine causes severe withdrawal and rebound cancer pain.\nإيقاف المورفين فجأة يسبب أعراض انسحاب وألماً شديداً.",
+        "E": "Punitive refusal of future opioids abandons a cancer patient in severe pain.\nرفض الصرف العقابي تصرف غير مهني ويترك مريض السرطان يتألم."
       },
-      "trap_ar": "افتكار إن ده \"إدمان\" بدل ألم غير متحكم فيه.",
+      "trap_ar": "تجنب التطرفين: السكوت غلط، وإيقاف المورفين فجأة أو رفض الصرف بيسبب ألماً مبرحاً وأعراض انسحاب!",
       "source": "Canadian cancer pain guidance · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A cancer patient unilaterally doubling his morphine dose signals UNCONTROLLED PAIN (and raises overdose/toxicity risks!). (2) The pharmacist's professional duty is to CONTACT THE PHYSICIAN promptly to report both the uncontrolled pain and unauthorized dose escalation so the background/breakthrough regimen can be safely reassessed (breakthrough dose is typically 10% to 15% of total daily dose). Assess for red-flag opioid toxicity (sedation, slow breathing) as well.",
+      "rule_en": "Patient self-doubled morphine = contact prescriber to report uncontrolled pain + dose change for safe regimen reassessment (and screen for toxicity).",
+      "rule_ar": "المريض ضاعف المورفين من نفسه = اتصل بالطبيب لإعادة تقييم الألم والجرعة بأمان وتأكد من غياب علامات السمية.",
+      "trap_en": "Avoid both extremes: doing nothing (A) leaves toxicity/uncontrolled pain unaddressed, while stopping morphine abruptly (D) or refusing all opioids (E) causes cruel pain rebound and withdrawal!",
+      "gold": true
     },
     {
       "id": "RQ-DERM_EYE-004",
@@ -13435,5 +13565,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 325
+  "goldEnrichedCount": 351
 }
