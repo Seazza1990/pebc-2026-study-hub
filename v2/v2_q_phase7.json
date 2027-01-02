@@ -1718,17 +1718,21 @@
         "E": "Metoclopramide alone"
       },
       "ans": "D",
-      "why_ar": "4-drug regimen. هدف = no nausea + no vomiting.",
+      "why_ar": "للعلاج الكيماوي شديد التسبب في القيء (زي cisplatin)، الإرشادات الحديثة (ASCO وCCO) بتوصي بنظام وقاية رباعي من 4 أدوية: (1) مضاد مستقبلات NK1 (زي aprepitant)، (2) مضاد مستقبلات 5-HT3 (زي ondansetron)، (3) ديكساميثازون، (4) أولانزابين (olanzapine — مهم جدًا للسيطرة على الغثيان!).",
       "wrong": {
-        "A": "لوحده كفاية للكيماوي الخفيف بس، مش cisplatin.",
-        "B": "لوحده مش كفاية للـHEC؛ لازم NK1 + 5-HT3 + dexa (± olanzapine).",
-        "C": "lorazepam للغثيان التوقعي.",
-        "E": "ضعيف ومش جزء من الوقاية القياسية للـHEC."
+        "A": "Ondansetron monotherapy is far too weak for highly emetogenic chemotherapy like cisplatin.\nدواء ondansetron لوحده أضعف بكتير من المطلوب مع cisplatin.",
+        "B": "Dexamethasone alone leaves high risk of severe acute and delayed vomiting.\nدواء dexamethasone لوحده غير كافي تمامًا.",
+        "C": "Lorazepam is used for anticipatory nausea/anxiety, not standalone HEC prophylaxis.\nدواء lorazepam للغثيان التوقعي قبل الكيماوي مش للوقاية الأساسية.",
+        "E": "Metoclopramide alone is insufficient for highly emetogenic chemotherapy.\nدواء metoclopramide لوحده غير كافي هنا."
       },
-      "trap_ar": "ينسى olanzapine.",
+      "trap_ar": "الإرشادات القديمة كانت 3 أدوية فقط، لكن الإرشادات الحديثة بتضيف olanzapine كدواء رابع أساسي!",
       "source": "MASCC/ASCO; CCO",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For HIGHLY emetogenic chemotherapy (HEC, such as cisplatin or AC regimen in breast cancer), ASCO/MASCC/Cancer Care Ontario guidelines recommend a 4-DRUG prophylactic antiemetic regimen: (1) NK1 receptor antagonist (aprepitant or fosaprepitant), (2) 5-HT3 receptor antagonist (ondansetron, granisetron, or palonosetron), (3) Dexamethasone, and (4) Olanzapine (low dose, e.g., 5 to 10 mg daily days 1 to 4; key for nausea control!).",
+      "rule_en": "HEC (Cisplatin) 4-Drug CINV Prophylaxis: (1) NK1 antagonist, 5-HT3 antagonist, dexamethasone, AND olanzapine.",
+      "rule_ar": "الوقاية الرباعية لكيماوي cisplatin الشديد: (1) NK1 antagonist مع 5-HT3 antagonist مع dexamethasone مع olanzapine.",
+      "trap_en": "Older exams used a 3-drug regimen (omitting olanzapine). Modern guidelines clearly include olanzapine as the 4th agent!"
     },
     {
       "id": "RQ-GI-024",
@@ -1742,17 +1746,21 @@
         "E": "Metoclopramide"
       },
       "ans": "A",
-      "why_ar": "anticipatory = conditioning → benzo.",
+      "why_ar": "الغثيان اللي بيبدأ قبل جلسة الكيماوي بساعات هو غثيان توقعي (anticipatory nausea) — استجابة نفسية شرطية بسبب نوبات قيء سابقة. (1) علاجه هو المهدئ lorazepam (مع تقنيات الاسترخاء والسلوك المعرفي). مضادات القيء العادية زي ondansetron أو aprepitant مش بتعالج الغثيان التوقعي!",
       "wrong": {
-        "B": "للغثيان الحاد/المتأخر بعد الكيماوي، مش الغثيان التوقعي (نفسي/مشروط).",
-        "C": "5-HT3 مش فعّال في الغثيان التوقعي.",
-        "D": "مضاد هيستامين للدوار/الحركة؛ مش علاج الغثيان التوقعي.",
-        "E": "مش فعّال في الغثيان التوقعي؛ العلاج benzodiazepine."
+        "B": "Aprepitant prevents acute/delayed chemo-induced emesis, not conditioned anticipatory nausea.\nدواء aprepitant للوقاية بعد الكيماوي مش للغثيان التوقعي قبل الجلسة.",
+        "C": "Ondansetron is poorly effective for anticipatory nausea.\nدواء ondansetron ضعيف في الغثيان التوقعي.",
+        "D": "Dimenhydrinate is mainly for motion sickness, not anticipatory CINV.\nدواء dimenhydrinate لدوار الحركة مش للغثيان التوقعي.",
+        "E": "Metoclopramide does not address conditioned anticipatory nausea.\nدواء metoclopramide مش علاج للغثيان التوقعي."
       },
-      "trap_ar": "ondansetron.",
+      "trap_ar": "متختارش ondansetron أو aprepitant لأن الغثيان هنا شرطي نفسي قبل الجلسة وعلاجه lorazepam!",
       "source": "MASCC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Nausea that starts HOURS BEFORE the next chemotherapy cycle is ANTICIPATORY nausea—a classically conditioned psychological response to prior poorly controlled chemo nausea. (1) First-line prevention of future cycles is optimal antiemetic control from cycle 1; once anticipatory nausea develops, add a benzodiazepine such as LORAZEPAM (alongside behavioural desensitization). Standard 5-HT3 or NK1 antagonists do NOT treat conditioned anticipatory nausea effectively.",
+      "rule_en": "Anticipatory CINV Rule: (1) Best prevention: strong antiemetics starting Cycle 1. (2) Best drug once developed: LORAZEPAM (plus behavioural therapy).",
+      "rule_ar": "قاعدة الغثيان التوقعي قبل الكيماوي: (1) أفضل وقاية: تحكم قوي من أول جلسة. (2) أفضل دواء: lorazepam مع العلاج السلوكي.",
+      "trap_en": "Do not pick ondansetron or aprepitant—those target chemical chemoreceptor/serotonin pathways after chemo infusion, NOT conditioned pre-cycle anticipatory nausea!"
     },
     {
       "id": "RQ-GI-025",
@@ -1766,17 +1774,21 @@
         "E": "Pregnancy only"
       },
       "ans": "C",
-      "why_ar": "hot showers = علامة.",
+      "why_ar": "القيء المتكرر عند شاب بالغ اللي بيتحسن بشكل مميز جدًا بالاستحمام بماء سخن (hot showers) هو العلامة الكلاسيكية لمتلازمة القيء بسبب القنب/الحشيش (cannabinoid hyperemesis syndrome / CHS). (1) لازم نسأل عن استخدام القنب/الحشيش المزمن! (2) العلاج النهائي الوحيد هو التوقف التام عن القنب (مع إمكانية استخدام كابسيسين موضعي أو haloperidol بجرعة صغيرة في الطوارئ).",
       "wrong": {
-        "A": "الكحول بيعمل قيء بس الحمّام الساخن مش علامته.",
-        "B": "الأفيونات بتعمل إمساك/غثيان، والحمّام الساخن علامة الحشيش (CHS).",
-        "D": "مش بيعمل قيء متكرر يتحسن بالحمّام السخن.",
-        "E": "ممكن تعمل قيء بس الحمّام الساخن القهري علامة مميزة للـCHS."
+        "A": "Alcohol causes acute gastritis/vomiting, not cyclic relief specifically from hot showers.\nالكحول مش معروف بعلامة التحسن بالدش السخن.",
+        "B": "Opioid withdrawal causes nausea/diarrhea/yawning, not hot-shower-relieved hyperemesis.\nانسحاب الأفيونات مش مرتبط بتحسن القيء بالدش السخن.",
+        "D": "Caffeine does not cause classic cyclic hyperemesis relieved by hot showers.\nالكافيين مش سبب المتلازمة دي.",
+        "E": "Pregnancy should always be checked in patients of childbearing potential, yet hot-shower relief specifically signals cannabis hyperemesis syndrome.\nلازم نطمن على الحمل لو مناسب، لكن علامة الدش السخن بتشاور تحديدًا على القنب (CHS)."
       },
-      "trap_ar": "pregnancy.",
+      "trap_ar": "جملة \"بيتحسن بالدش السخن فقط\" علامة امتحان معروفة جدًا لمتلازمة القنب (CHS)!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Recurrent cyclic nausea/vomiting in a young adult relieved distinctively by COMPULSIVE HOT SHOWERS or hot baths is the classic pathognomonic clue for CANNABINOID HYPEREMESIS SYNDROME (CHS). (1) Always ask about heavy/chronic cannabis use! (2) Standard antiemetics (ondansetron) often fail; definitive cure is complete CANNABIS CESSATION (topical capsaicin or low-dose haloperidol may help acutely).",
+      "rule_en": "Cannabinoid Hyperemesis Syndrome (CHS) Pearl: (1) Classic clue: cyclic vomiting plus compulsive hot showers for relief. (2) Definitive treatment: complete cannabis cessation.",
+      "rule_ar": "علامة متلازمة CHS: (1) قيء دوري يتحسن بالاستحمام بماء ساخن. (2) الحل النهائي: وقف القنب تمامًا.",
+      "trap_en": "Thinking only of pregnancy or alcohol misses the unmistakable \"relieved only by hot showers\" exam hallmark for cannabis hyperemesis!"
     },
     {
       "id": "RQ-GI-108",
@@ -1790,17 +1802,21 @@
         "E": "Start empiric therapy; no testing is needed at this stage"
       },
       "ans": "E",
-      "why_ar": "الـ GERD النموذجي من غير alarm features → علاج تجريبي بدون فحوصات. الـ alarm features (dysphagia، فقد وزن، نزيف/أنيميا، قيء مستمر، سن كبير مع أعراض جديدة) = endoscopy.",
+      "why_ar": "مريض 40 سنة عنده حرقان معدة نموذجي مرتين أو 3 مرات أسبوعيًا بدون أي علامات خطر (مفيش صعوبة بلع، نزيف، أنيميا، نقص وزن، أو قيء مستمر) بيبدأ علاج تجريبي مباشر (PPI لمدة 4 إلى 8 أسابيع مع تعديل نمط الحياة) بدون داعي لمنظار أو فحوصات معقدة دلوقتي!",
       "wrong": {
-        "A": "الجراحة للحالات المقاومة والمختارة بس.",
-        "B": "المنظار لما يكون في علامات خطر، وهي مش موجودة هنا.",
-        "C": "قياس الـ pH للحالات اللي مش بتستجيب أو قبل الجراحة.",
-        "D": "الباريوم مش مطلوب للتشخيص في الأعراض النموذجية."
+        "A": "Surgery is reserved for refractory GERD after medical therapy failure and full workup.\nالجراحة مش خط أول لحرقان بسيط.",
+        "B": "Urgent endoscopy is reserved for alarm features, not uncomplicated typical heartburn.\nالمنظار العاجل لعلامات الخطر فقط.",
+        "C": "24-hour pH monitoring is reserved for refractory symptoms or diagnostic uncertainty before surgery.\nقياس حموضة المريء للحالات المستعصية فقط.",
+        "D": "Barium swallow is not routinely recommended for uncomplicated typical GERD.\nأشعة الباريوم مش مطلوبة هنا."
       },
-      "trap_ar": "طلب فحوصات لكل حالة حرقان.",
+      "trap_ar": "متطلبش منظار أو فحوصات معقدة لحالة حرقان نموذجية بدون علامات خطر—ابدأ علاج تجريبي الأول!",
       "source": "CAG Dyspepsia/GERD guideline · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A 40-year-old with typical heartburn 2 to 3 times weekly and ZERO alarm features (no dysphagia, GI bleeding/anemia, unintended weight loss, persistent vomiting) qualifies for empiric acid-suppression therapy (e.g., standard-dose PPI for 4 to 8 weeks plus lifestyle measures)—NO routine endoscopy or invasive testing is required at this stage!",
+      "rule_en": "GERD Empiric Therapy vs Endoscopy Rule: (1) Typical heartburn and NO alarm features: empiric PPI trial (4 to 8 weeks), no testing. (2) Alarm features (dysphagia, odynophagia, weight loss, bleeding/anemia, persistent vomiting, new onset older adult): prompt endoscopy!",
+      "rule_ar": "قاعدة العلاج التجريبي مقابل المنظار في GERD: (1) حرقان نموذجي بدون علامات خطر: علاج تجريبي بالـ PPI من غير فحوصات. (2) وجود علامات خطر (صعوبة بلع، نقص وزن، نزيف، أنيميا، قيء مستمر): منظار فوري!",
+      "trap_en": "Do not over-investigate uncomplicated typical GERD with urgent endoscopy or pH monitoring—reserve testing for alarm features or failed empiric PPI!"
     },
     {
       "id": "RQ-GI-112",
@@ -1814,17 +1830,21 @@
         "E": "Metoclopramide"
       },
       "ans": "D",
-      "why_ar": "الدومبيريدون D2 antagonist طرفي ما بيعديش الـ BBB → EPS قليل جدًا. لكن: Health Canada: max 30 مج/يوم، خطر QT/ventricular arrhythmia، تجنب مع CYP3A4 inhibitors وفي السن >60 بحذر.",
+      "why_ar": "لمريض محتاج دواء محرك للمعدة (prokinetic) وعنده تاريخ سابق مع الأعراض خارج الهرمية (EPS)، نختار domperidone بدل metoclopramide. (1) دواء domperidone بيشتغل طرفيًا ومش بيعدي الحاجز الدماغي بكفاءة، فخطر الـ EPS معاه قليل جدًا. (2) تحذير Health Canada مهم جدًا: أقصى جرعة 30 مجم في اليوم (10 مجم 3 مرات)، خطر إطالة QT واضطراب نبض خطير—تجنبه مع مثبطات CYP3A4 القوية والأدوية المطيلة لـ QT وأمراض الكبد المتوسطة للشديدة واحذر فوق سن 60!",
       "wrong": {
-        "A": "الهالوبيريدول مضاد ذهان قوي بخطر EPS عالي.",
-        "B": "الأولانزابين مضاد ذهان مش prokinetic ومش العلاج المناسب للامتلاء.",
-        "C": "البروكلوربيرازين phenothiazine بيسبب EPS.",
-        "E": "الميتوكلوبراميد بيعدي المخ ومعروف إنه بيسبب EPS وtardive dyskinesia."
+        "A": "Haloperidol is a high-potency antipsychotic with very high EPS risk and no prokinetic indication.\nدواء haloperidol خطر الـ EPS معاه عالي جدًا ومش محرك للمعدة.",
+        "B": "Olanzapine is an antipsychotic that does not act as a routine prokinetic for bloating.\nدواء olanzapine مضاد ذهان ومش دواء prokinetic.",
+        "C": "Prochlorperazine is a centrally acting dopamine antagonist with significant EPS risk.\nدواء prochlorperazine ليه خطر EPS عالي.",
+        "E": "Metoclopramide crosses the blood-brain barrier and carries high risk of EPS and tardive dyskinesia—avoid after prior EPS.\nدواء metoclopramide بيعدي للمخ وبيزود خطر EPS ومينفعش مع تاريخ EPS."
       },
-      "trap_ar": "نسيان تحذير الـ QT والجرعة القصوى للدومبيريدون.",
+      "trap_ar": "كل الاختيارات التانية (haloperidol، olanzapine، prochlorperazine، metoclopramide) بتقفل الدوبامين في المخ وليها خطر EPS!",
       "source": "Health Canada domperidone advisory · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a patient who needs a prokinetic for early satiety/bloating (e.g., gastroparesis/dyspepsia) AND has a history of EXTRAPYRAMIDAL SYMPTOMS (EPS), choose DOMPERIDONE over metoclopramide. (1) Domperidone is a peripheral D2 antagonist that crosses the blood-brain barrier poorly, giving a very LOW risk of EPS/tardive dyskinesia. (2) IMPORTANT HEALTH CANADA SAFETY WARNING: maximum dose 30 mg/day (10 mg TID), risk of QT prolongation and serious ventricular arrhythmia/sudden death—avoid strong CYP3A4 inhibitors, other QT drugs, moderate-to-severe liver impairment, and use extreme caution over age 60!",
+      "rule_en": "Domperidone vs Metoclopramide (Health Canada): (1) Metoclopramide crosses BBB: high EPS and tardive dyskinesia risk (limit duration to under 12 weeks). (2) Domperidone is peripheral: low EPS, BUT QT prolongation risk (MAX 30 mg/day!).",
+      "rule_ar": "مقارنة domperidone مع metoclopramide (Health Canada): (1) دواء metoclopramide بيعدي للمخ: خطر EPS عالي. (2) دواء domperidone طرفي: خطر EPS قليل، لكن خطر إطالة QT عالي (الحد الأقصى 30 مجم/يوم!).",
+      "trap_en": "Options A, B, C, and E are all centrally acting dopamine antagonists with substantial EPS risk! Remember domperidone's 30 mg/day max QT warning as well."
     },
     {
       "id": "RQ-GI-125",
@@ -1838,17 +1858,21 @@
         "E": "Increase fluids and rest at home"
       },
       "ans": "A",
-      "why_ar": "الأعراض الأولى لسمية الأسيتامينوفين شبه الإنفلونزا (غثيان، قيء، عرق، توعك). مدمن الكحول عنده خطر أعلى (glutathione قليل، CYP2E1 مُحَفَّز) → لازم ED فورًا (مستوى APAP، LFTs، وممكن N-acetylcysteine).",
+      "why_ar": "مريض بيشرب كحول بكثرة وأخد 4 جم باراسيتامول يوميًا لعدة أيام ودلوقتي عنده تعب وعرق وغثيان وقيء دي علامات مبكرة كلاسيكية لتسمم الكبد بالباراسيتامول (بتتشابه مع أعراض البرد!). (1) الكحول المزمن بيحفز إنزيم CYP2E1 (فيزود المادة السامة NAPQI) وبيستنفد الجلوتاثيون في الكبد، فالحد الآمن بيقل (غالبًا حوالي 2 جم/يوم). (2) لازم يتحول للطوارئ فورًا لقياس مستوى الباراسيتامول وإنزيمات الكبد وإعطاء الترياق N-acetylcysteine (NAC) لو لزم!",
       "wrong": {
-        "B": "الإيبوبروفين مش حل وكمان خطر نزيف في مدمني الكحول.",
-        "C": "علاج الغثيان بيخبي علامة تسمم خطير.",
-        "D": "الاستمرار ولو بجرعة أقل بيزود تلف الكبد.",
-        "E": "العلاج المنزلي بيأخر NAC اللي فعاليته بتعتمد على الوقت."
+        "B": "Switching to ibuprofen risks severe GI bleeding and AKI in a heavy drinker and does not treat existing acetaminophen toxicity.\nالتبديل لـ ibuprofen بيعرضه لنزيف معدة وضرر كلى ومش بيعالج تسمم الكبد.",
+        "C": "Masking nausea with dimenhydrinate dangerously delays life-saving ED evaluation and NAC therapy.\nتغطية الغثيان بـ dimenhydrinate بيأخر الطوارئ والإنقاذ.",
+        "D": "Continuing acetaminophen (even 3 g/day) in suspected active hepatotoxicity is dangerous and can trigger fatal liver failure.\nالاستمرار على الباراسيتامول حتى 3 جم خطير جدًا وممكن يعمل فشل كبد قاتل.",
+        "E": "Home rest and fluids fail to detect or treat impending hepatic necrosis.\nالراحة في البيت مش هتكشف أو تعالج تسمم الكبد."
       },
-      "trap_ar": "افتكار إن الأعراض \"إنفلونزا\" فيعالج عرضيًا.",
+      "trap_ar": "إياك تعالج الغثيان والعرق في البيت أو تقول له \"نزلها لـ 3 جم\"—تأخير التحويل بيضيع فرصة إنقاذ الكبد بـ NAC!",
       "source": "CPS acetaminophen; Poison centre guidance · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A heavy alcohol drinker taking up to 4 g/day of acetaminophen for several days presenting with malaise, sweating, nausea, and vomiting shows classic EARLY signs of acetaminophen hepatotoxicity (often mistaken for \"flu\"!). (1) Chronic heavy alcohol intake induces CYP2E1 (increasing toxic NAPQI metabolite) AND depletes hepatic glutathione—lowering safe acetaminophen ceiling (often to about 2 g/day!). (2) Refer IMMEDIATELY to the emergency department for urgent acetaminophen level, liver enzymes/INR, and consideration of N-acetylcysteine (NAC).",
+      "rule_en": "Chronic Heavy Alcohol plus Acetaminophen Rule: (1) Max safe daily dose is reduced (generally 2 g/day in heavy drinkers/cirrhosis). (2) Early toxicity mimics flu (nausea, vomiting, diaphoresis, malaise) — REFER TO ED IMMEDIATELY for APAP level, LFTs, INR, and NAC.",
+      "rule_ar": "قاعدة الكحول المزمن مع الباراسيتامول: (1) الحد الأقصى الآمن بيقل (غالبًا حوالي 2 جم يوميًا مع الكحول الثقيل أو التليف). (2) الأعراض المبكرة زي الإنفلونزا (غثيان، قيء، عرق، توعك) — حوّل للطوارئ فورًا للتحليل وإعطاء NAC.",
+      "trap_en": "Never treat early nausea/sweating symptomatically at home (dimenhydrinate, fluids, or \"reduce to 3 g/day\")—missing the NAC window risks fatal fulminant liver failure!"
     },
     {
       "id": "RQ-GI-002",
@@ -4904,5 +4928,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 150
+  "goldEnrichedCount": 156
 }
