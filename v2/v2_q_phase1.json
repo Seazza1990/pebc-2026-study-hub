@@ -7185,20 +7185,21 @@
         "E": "Idarucizumab"
       },
       "ans": "E",
-      "why_ar": "idarucizumab (Praxbind).",
+      "why_ar": "دواء idarucizumab (الاسم التجاري Praxbind بجرعة 5 جم وريدي على حقنتين 2.5 جم) هو الترياق النوعي المخصص لدواء dabigatran فقط.\nوبمجرد استقرار النزيف يمكن إعادة بدء dabigatran بعد 24 ساعة.",
       "wrong": {
-        "A": "لـ warfarin.",
-        "B": "لـ heparin.",
-        "C": "مش specific.",
-        "D": "لمثبطات Xa."
+        "A": "Vitamin K reverses warfarin only, not dabigatran or any DOAC.\nفيتامين K يعكس مفعول الوارفارين فقط وليس دابيجاتران أو أي DOAC.",
+        "B": "Protamine sulfate reverses unfractionated heparin (and partially LMWH), not dabigatran.\nبروتامين سلفات يعكس الهيبارين غير المجزأ (وجزئياً LMWH) وليس دابيجاتران.",
+        "C": "Fresh frozen plasma is not a specific reversal agent for dabigatran and is ineffective for direct thrombin inhibition.\nالبلازما الطازجة المجمدة ليست ترياقاً نوعياً لدابيجاتران.",
+        "D": "Andexanet alfa targets factor Xa inhibitors (not dabigatran), and Health Canada cancelled Ondexxya post-market on August 21, 2026.\nدواء andexanet alfa مخصص لمثبطات Xa وليس دابيجاتران، كما إن Ondexxya اتلغى من السوق الكندي في 21 أغسطس 2026."
       },
-      "trap_ar": "andexanet.",
+      "trap_ar": "فيتامين K لا يعكس مفعول dabigatran ولا أي دواء من عائلة DOAC.\nولا تختار andexanet alfa (Ondexxya) لأنه ليس لدابيجاتران، وكمان اتلغى في كندا يوم 21 أغسطس 2026.",
       "source": "Thrombosis Canada",
       "flag2026": true,
       "auditNote": "Health Canada DPD (DIN 02538539, DHPP 102725): Ondexxya® (andexanet alfa) was Cancelled Post-Market on 2026-08-21 (following US FDA voluntary exit Dec 22, 2025 over ANNEXA-I thrombosis). Use 4F-PCC (Octaplex®/Beriplex®) for FXa-inhibitor major bleeds; Praxbind® is for dabigatran ONLY.",
-      "why_en": "Idarucizumab (Praxbind) is the specific humanized Fab reversal agent for DABIGATRAN only (restart dabigatran 24 h post-reversal once hemostasis is stable!).",
-      "rule_en": "Reversal match: Dabigatran = Praxbind (idarucizumab) | FXa inhibitors = 4F-PCC (Ondexxya withdrawn Aug 21, 2026!).",
-      "trap_en": "Vitamin K does NOT reverse any DOAC!"
+      "why_en": "Idarucizumab (Praxbind, 5 g IV given as two 2.5 g doses) is the specific humanized antibody fragment reversal agent for dabigatran ONLY.\nOnce hemostasis is stable, dabigatran may be restarted 24 hours after reversal.",
+      "rule_en": "Anticoagulant reversal match in Canada (updated August 2026):\nDabigatran: idarucizumab (Praxbind) 5 g IV.\nFactor Xa inhibitors (apixaban, rivaroxaban, edoxaban): 4F-PCC (Octaplex/Beriplex), because Health Canada cancelled Ondexxya (andexanet alfa) post-market on August 21, 2026.",
+      "trap_en": "Vitamin K does NOT reverse dabigatran or any other DOAC.\nDo NOT choose andexanet alfa (Ondexxya) for dabigatran — and remember it was cancelled in Canada on August 21, 2026.",
+      "rule_ar": "خريطة الترياق في كندا (محدّثة أغسطس 2026):\nلدواء dabigatran: نستخدم idarucizumab (Praxbind) بجرعة 5 جم وريدي.\nلمثبطات العامل العاشر (أبيكسابان، ريفاروكسابان، إدوكسابان): نستخدم 4F-PCC لأن Ondexxya (andexanet alfa) اتلغى من السوق الكندي يوم 21 أغسطس 2026."
     },
     {
       "id": "RQ-CVS-111",
@@ -7268,20 +7269,21 @@
         "E": "Apixaban full dose"
       },
       "ans": "A",
-      "why_ar": "حسب Thrombosis Canada، الـ DOACs مش موصى بها عند CrCl < 15 mL/min (بيانات أمان قليلة وخطر تراكم ونزيف)؛ الـ warfarin يظل الاختيار المفضل مع متابعة INR عن قرب.",
+      "why_ar": "حسب Thrombosis Canada، أدوية DOACs غير موصى بها عموماً عند تصفية كلى CrCl أقل من 15 مل/دقيقة لقلة بيانات الأمان وخطر التراكم والنزيف.\nالوارفارين يظل الاختيار القياسي مع متابعة INR عن قرب (مع ملاحظة إن أبيكسابان هو الوحيد اللي ممكن يُناقش أحياناً بمشورة أخصائي في الفشل الكلوي النهائي).",
       "wrong": {
-        "B": "بيعتمد على الكلى بشدة وممنوع تحت 30.",
-        "C": "مش موصى به <15.",
-        "D": "مش موصى به <15.",
-        "E": "⚑ بعض البيانات بس مش approved."
+        "B": "Dabigatran depends heavily on renal elimination (~80%) and is contraindicated when CrCl is below 30 mL/min.\nدابيجاتران يعتمد بشدة على الكلى (~80%) وممنوع تماماً أقل من CrCl 30 مل/دقيقة.",
+        "C": "Edoxaban is not recommended when CrCl is below 15 mL/min, and 60 mg daily is overdosed in severe renal impairment.\nإدوكسابان غير موصى به أقل من CrCl 15 مل/دقيقة، وجرعة 60 مجم عالية جداً.",
+        "D": "Rivaroxaban is not recommended when CrCl is below 15 mL/min, and 20 mg daily is overdosed below CrCl 50 mL/min.\nريفاروكسابان غير موصى به أقل من CrCl 15 مل/دقيقة، وجرعة 20 مجم زائدة.",
+        "E": "Apixaban is not approved or routinely recommended at full dose when CrCl is below 15 mL/min; only specialist-guided consideration exists in selected dialysis cases.\nأبيكسابان غير معتمد بجرعة كاملة عند CrCl أقل من 15؛ يُناقش فقط في حالات غسيل مختارة تحت إشراف أخصائي."
       },
-      "trap_ar": "apixaban.",
+      "trap_ar": "احسب دايماً CrCl بمعادلة Cockcroft-Gault ولا تعتمد على eGFR وحده.\nولا تختار 'أبيكسابان بجرعة كاملة' لمريض CrCl أقل من 15 مل/دقيقة.",
       "source": "Thrombosis Canada",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
-      "why_en": "At CrCl < 15 mL/min, warfarin remains the standard choice (note Thrombosis Canada states DOACs are generally not recommended < 15, though apixaban is the ONLY DOAC sometimes considered with thrombosis specialist input!).",
-      "rule_en": "CG CrCl < 15 mL/min: warfarin standard; dabigatran CI < 30; edoxaban/rivaroxaban not rec < 15.",
-      "trap_en": "ALWAYS calculate actual Cockcroft-Gault CrCl (mL/min), NOT lab eGFR!"
+      "why_en": "At Cockcroft-Gault CrCl below 15 mL/min, warfarin remains the standard oral anticoagulant because DOACs are generally NOT recommended below 15 mL/min.\nNote that apixaban is the ONLY DOAC occasionally considered in ESRD or dialysis, and only with thrombosis specialist input.",
+      "rule_en": "Use Cockcroft-Gault CrCl (mL/min), NOT lab eGFR, to check DOAC renal limits.\nAt CrCl below 15 mL/min: warfarin is standard; DOACs are generally not recommended (dabigatran is contraindicated below 30 mL/min).",
+      "trap_en": "ALWAYS calculate actual Cockcroft-Gault CrCl in mL/min rather than relying on estimated GFR from the lab report.\nDo NOT choose 'apixaban full dose' when CrCl is below 15 mL/min.",
+      "rule_ar": "استخدم دائماً معادلة Cockcroft-Gault لحساب CrCl (وليس eGFR المختبري) عند تحديد حدود الكلى لأدوية DOACs.\nلو CrCl أقل من 15 مل/دقيقة: الوارفارين هو الخيار القياسي، وأدوية DOACs غير موصى بها عموماً (ودابيجاتران ممنوع أقل من 30)."
     },
     {
       "id": "RQ-CVS-156",
@@ -7407,20 +7409,21 @@
         "E": "Fluconazole"
       },
       "ans": "D",
-      "why_ar": "azoles، cimetidine، macrolides، metronidazole = CYP inhibitors → INR ↑. phenytoin تأثيره معقد (بداية ↑ ثم ↓ بالـ induction) ⚑.",
+      "why_ar": "أدوية azoles وcimetidine وmacrolides وmetronidazole كلها مثبطات لإنزيمات الكبد CYP وترفع INR.\nأما phenytoin فهو محفّز قوي للإنزيمات: رغم إنه ممكن يرفع INR بشكل عابر في البداية، إلا إن استخدامه المزمن بيقلل INR ومفعول الوارفارين.",
       "wrong": {
-        "A": "غلط؛ CYP3A4 inhibitor.",
-        "B": "غلط؛ inhibitor.",
-        "C": "غلط؛ 2C9 inhibitor.",
-        "E": "غلط؛ CYP2C9 inhibitor قوي."
+        "A": "Clarithromycin is a strong CYP3A4 inhibitor that raises INR and bleeding risk on warfarin.\nدواء clarithromycin مثبط قوي لـ CYP3A4 وبيرفع INR ويزود خطر النزيف.",
+        "B": "Cimetidine inhibits multiple CYP enzymes (including CYP2C9/1A2/3A4) and elevates warfarin INR.\nدواء cimetidine بيثبط عدة إنزيمات كبدية وبيرفع INR مع الوارفارين.",
+        "C": "Metronidazole strongly inhibits CYP2C9 (blocking S-warfarin clearance) and markedly increases INR.\nدواء metronidazole مثبط قوي لـ CYP2C9 وبيرفع INR بشدة.",
+        "E": "Fluconazole is a potent CYP2C9 inhibitor that dramatically spikes INR and bleeding risk.\nدواء fluconazole مثبط قوي لـ CYP2C9 وبيرفع INR بشكل خطير."
       },
-      "trap_ar": "cimetidine اتنسى إنه inhibitor.",
+      "trap_ar": "انتبه لدواء cimetidine لأن كتير من الطلبة بينسوا إنه مثبط للإنزيمات وبيرفع INR.\nواحفظ أشهر 4 أدوية بترفع INR: TMP-SMX وmetronidazole وfluconazole وamiodarone.",
       "source": "Thrombosis Canada warfarin interactions · recall May 2018",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
-      "why_en": "Phenytoin is a potent enzyme inducer — after a brief transient protein-binding INR rise early on, chronic phenytoin typically DECREASES INR (requires warfarin monitoring and often higher warfarin doses!).",
-      "rule_en": "Enzyme inducers (phenytoin, carbamazepine, rifampin, St. John's wort) DECREASE sustained INR!",
-      "trap_en": "Contrast with potent INR boosters: TMP-SMX, metronidazole, fluconazole, amiodarone!"
+      "why_en": "Phenytoin is a potent hepatic enzyme inducer: although it can occasionally cause a brief transient INR rise early via protein-binding displacement, chronic phenytoin typically DECREASES INR and lowers warfarin effect.\nBy contrast, clarithromycin, cimetidine, metronidazole, and fluconazole are CYP inhibitors that reliably raise INR.",
+      "rule_en": "Potent enzyme inducers (phenytoin, carbamazepine, rifampin, phenobarbital, St. John's wort) DECREASE sustained warfarin INR and increase clot risk.\nPotent CYP2C9/3A4 inhibitors (fluconazole, metronidazole, TMP-SMX, amiodarone, clarithromycin, cimetidine) INCREASE INR and bleeding risk.",
+      "trap_en": "Watch out for cimetidine: many candidates forget it is a broad CYP inhibitor that raises INR.\nRemember the classic INR-boosting quartet: TMP-SMX, metronidazole, fluconazole, and amiodarone.",
+      "rule_ar": "المحفزات القوية للإنزيمات (phenytoin وcarbamazepine وrifampin وphenobarbital وSt. John's wort) بتخفض INR مع الاستخدام المستمر وتزود خطر الجلطات.\nأما المثبطات القوية لـ CYP2C9/3A4 (زي fluconazole وmetronidazole وTMP-SMX وamiodarone وclarithromycin وcimetidine) بترفع INR وتزود خطر النزيف."
     },
     {
       "id": "RQ-CVS-184",
@@ -7742,20 +7745,21 @@
         "E": "Rivaroxaban"
       },
       "ans": "C",
-      "why_ar": "dabigatran = direct thrombin (IIa) inhibitor والـ antidote هو idarucizumab (Praxbind®). rivaroxaban/apixaban/edoxaban = FXa inhibitors — تنبيه كندا 2026: Ondexxya® (andexanet alfa) اتلغى من السوق الكندي بعد التسويق يوم 21 أغسطس 2026، فالنزيف الشديد يُعالج بـ 4F-PCC (Octaplex®/Beriplex®). warfarin = vitamin K antagonist.",
+      "why_ar": "دواء dabigatran (الاسم التجاري Pradaxa) هو المثبط الفموي المباشر الوحيد للثرومبين (Factor IIa)، وترياقه النوعي هو idarucizumab (Praxbind).\nأما rivaroxaban وapixaban وedoxaban فمثبطات مباشرة للعامل العاشر (Factor Xa) — وتنبيه كندا 2026: Ondexxya (andexanet alfa) اتلغى من السوق الكندي يوم 21 أغسطس 2026، فالنزيف الشديد يُعالج بـ 4F-PCC.",
       "wrong": {
-        "A": "غلط: warfarin بيقلّل عوامل II، VII، IX، X بشكل غير مباشر.",
-        "B": "غلط: clopidogrel مضاد صفائح (P2Y12).",
-        "D": "غلط: apixaban مثبط Xa مباشر مش thrombin.",
-        "E": "غلط: rivaroxaban مثبط Xa مباشر."
+        "A": "Warfarin inhibits vitamin K epoxide reductase, indirectly lowering synthesis of factors II, VII, IX, and X.\nالوارفارين بيقلل تصنيع عوامل التجلط II وVII وIX وX بشكل غير مباشر عبر فيتامين K.",
+        "B": "Clopidogrel is an antiplatelet P2Y12 receptor antagonist, not an anticoagulant.\nدواء clopidogrel مضاد صفائح دموية (P2Y12) مش مضاد تجلط.",
+        "D": "Apixaban is a direct Factor Xa inhibitor, not a direct thrombin (IIa) inhibitor.\nدواء apixaban مثبط مباشر للعامل العاشر Xa وليس للثرومبين IIa.",
+        "E": "Rivaroxaban is a direct Factor Xa inhibitor, not a direct thrombin (IIa) inhibitor.\nدواء rivaroxaban مثبط مباشر للعامل العاشر Xa وليس للثرومبين IIa."
       },
-      "trap_ar": "الخلط بين IIa وXa.",
+      "trap_ar": "لا تخلط بين مثبطات الثرومبين IIa ومثبطات العامل العاشر Xa.\nمعلومة تحاليل مهمة: تحليل TT الطبيعي بيستبعد وجود مفعول نشط لدواء dabigatran.",
       "source": "Thrombosis Canada · recall May 2015",
       "flag2026": true,
       "auditNote": "Health Canada DPD (DIN 02538539, DHPP 102725): Ondexxya® (andexanet alfa) was Cancelled Post-Market on 2026-08-21 (following US FDA voluntary exit Dec 22, 2025 over ANNEXA-I thrombosis). Use 4F-PCC (Octaplex®/Beriplex®) for FXa-inhibitor major bleeds; Praxbind® is for dabigatran ONLY.",
-      "why_en": "Dabigatran (Pradaxa) is the ONLY oral direct thrombin (Factor IIa) inhibitor; apixaban, rivaroxaban, and edoxaban inhibit Factor Xa.",
-      "rule_en": "Generic stem shortcut: -gatran = direct thrombin (IIa) | -xaban = Factor Xa inhibitor!",
-      "trap_en": "Normal thrombin time (TT) reliably rules out active dabigatran!"
+      "why_en": "Dabigatran (Pradaxa) is the ONLY oral direct thrombin (Factor IIa) inhibitor.\nApixaban, rivaroxaban, and edoxaban are direct Factor Xa inhibitors, and warfarin is a vitamin K antagonist.",
+      "rule_en": "Use the generic drug stem shortcut:\nDrugs ending in '-gatran' (dabigatran) are direct thrombin (Factor IIa) inhibitors.\nDrugs ending in '-xaban' (apixaban, rivaroxaban, edoxaban) are direct Factor Xa inhibitors.",
+      "trap_en": "Do NOT confuse Factor IIa (thrombin) with Factor Xa.\nLab pearl: a normal thrombin time (TT) reliably rules out clinically active dabigatran.",
+      "rule_ar": "احفظ قاعدة نهاية الاسم العلمي:\nالمقطع '-gatran' (مثل dabigatran) يعني مثبط مباشر للثرومبين (Factor IIa).\nالمقطع '-xaban' (مثل apixaban وrivaroxaban وedoxaban) يعني مثبط مباشر للعامل العاشر (Factor Xa)."
     },
     {
       "id": "RQ-CVS-232",
@@ -8329,20 +8333,21 @@
         "E": "Andexanet"
       },
       "ans": "D",
-      "why_ar": "protamine بيعادل UFH بالكامل وLMWH جزئياً (~60%).",
+      "why_ar": "كبريتات البروتامين (protamine sulfate) بتعادل مفعول الهيبارين غير المجزأ UFH بالكامل (~1 مجم لكل 100 وحدة أُخذت في آخر 30 دقيقة)، وتعكس LMWH جزئياً فقط (~60%).\nالحد الأقصى 50 مجم وتُعطى وريدياً ببطء خلال 10 دقائق على الأقل لمنع هبوط الضغط وبطء النبض والحساسية.",
       "wrong": {
-        "A": "مش antidote للهيبارين.",
-        "B": "ترياق dabigatran.",
-        "C": "فيتامين K ترياق الوارفارين.",
-        "E": "ترياق مثبطات Xa (rivaroxaban/apixaban)."
+        "A": "Fresh frozen plasma is NOT the specific antidote for heparin overdose.\nالبلازما الطازجة المجمدة ليست الترياق النوعي لجرعة الهيبارين الزائدة.",
+        "B": "Idarucizumab (Praxbind) is the specific reversal agent for dabigatran, not heparin.\nدواء idarucizumab (Praxbind) ترياق dabigatran فقط وليس الهيبارين.",
+        "C": "Vitamin K reverses warfarin (vitamin K antagonist), not heparin.\nفيتامين K ترياق الوارفارين فقط وليس الهيبارين.",
+        "E": "Andexanet alfa targets factor Xa inhibitors (not UFH/LMWH), and Ondexxya was cancelled in Canada on August 21, 2026.\nدواء andexanet alfa يستهدف مثبطات Xa وليس الهيبارين، كما إن Ondexxya اتلغى في كندا في 21 أغسطس 2026."
       },
-      "trap_ar": "vitamin K.",
+      "trap_ar": "الحقن الوريدي السريع للبروتامين بيسبب هبوط ضغط حاد وبطء قلب وصدمة — لازم يُعطى ببطء.\nولا تختار فيتامين K (ترياق الوارفارين) ولا andexanet alfa (ملغى في كندا 21 أغسطس 2026).",
       "source": "Thrombosis Canada",
       "flag2026": true,
       "auditNote": "Health Canada DPD (DIN 02538539, DHPP 102725): Ondexxya® (andexanet alfa) was Cancelled Post-Market on 2026-08-21 (following US FDA voluntary exit Dec 22, 2025 over ANNEXA-I thrombosis). Use 4F-PCC (Octaplex®/Beriplex®) for FXa-inhibitor major bleeds; Praxbind® is for dabigatran ONLY.",
-      "why_en": "Protamine sulfate completely neutralizes unfractionated heparin (UFH; ~1 mg per 100 units UFH within last hour) and only PARTIALLY (~60%) reverses LMWH (enoxaparin/dalteparin).",
-      "rule_en": "Heparin antidote = protamine sulfate (full for UFH, partial for LMWH; ineffective for fondaparinux!).",
-      "trap_en": "Rapid IV protamine causes severe hypotension, bradycardia, and anaphylaxis — infuse slowly!"
+      "why_en": "Protamine sulfate completely neutralizes unfractionated heparin (UFH; ~1 mg IV per 100 units of UFH given within the past 30 minutes) and only PARTIALLY (~60%) reverses LMWH (enoxaparin, dalteparin, tinzaparin).\nMax single dose is 50 mg given slowly IV over at least 10 minutes to prevent hypotension, bradycardia, and anaphylaxis.",
+      "rule_en": "Heparin antidote: protamine sulfate (full reversal for UFH, ~60% partial reversal for LMWH, ZERO reversal for fondaparinux).\nAdminister slowly IV (over 10 minutes or longer, max single dose 50 mg) and screen for fish allergy or prior NPH insulin exposure.",
+      "trap_en": "Rapid IV protamine causes severe hypotension, bradycardia, and anaphylactoid collapse — always infuse slowly.\nDo NOT choose vitamin K (that is warfarin) or andexanet alfa (FXa inhibitors, cancelled in Canada Aug 21, 2026).",
+      "rule_ar": "ترياق الهيبارين: كبريتات البروتامين (عكس كامل لـ UFH، وجزئي حوالي 60% لـ LMWH، وصفر مفعول مع fondaparinux).\nتُعطى ببطء وريدياً (خلال 10 دقائق فأكثر وبحد أقصى 50 مجم للجرعة)، واسأل عن حساسية السمك أو استخدام أنسولين NPH سابقاً."
     },
     {
       "id": "RQ-ONC_HEME-038",
@@ -13072,8 +13077,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-07 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Per Thrombosis Canada's DVT diagnostic algorithm, a LOW/unlikely pre-test probability (Wells score ≤1, e.g., 0) combined with a negative sensitive D-dimer safely rules out acute DVT (~99% negative predictive value) — no imaging and no anticoagulation are required.",
-      "rule_en": "Thrombosis Canada DVT Algorithm: Wells ≤1 ('unlikely') + negative D-dimer → DVT ruled out (stop). Wells ≤1 + positive D-dimer OR Wells ≥2 ('likely') → proceed directly to compression ultrasound (skip D-dimer if Wells ≥2!).",
-      "rule_ar": "خوارزمية DVT في كندا: Wells ≤1 مع D-dimer سلبي ← استبعد الجلطة فوراً. لو D-dimer إيجابي أو Wells ≥2 (احتمال عالي) ← اعمل سونار وريدي مباشرة (متستناش D-dimer لو Wells ≥2!).",
+      "rule_en": "Thrombosis Canada DVT algorithm:\nIf Wells score is 1 or lower ('unlikely') AND D-dimer is negative: DVT is ruled out (no imaging and no anticoagulation).\nIf Wells score is 1 or lower AND D-dimer is positive, OR if Wells score is 2 or higher ('likely'): proceed directly to compression ultrasound (skip D-dimer when Wells is 2 or higher).",
+      "rule_ar": "خوارزمية DVT في كندا:\nلو درجة Wells تساوي 1 أو أقل (غير مرجّح) وتحليل D-dimer سلبي: الجلطة مستبعدة تماماً ولا داعي لأشعة أو سيولة.\nلو D-dimer إيجابي أو درجة Wells تساوي 2 فأكبر (مرجّح): اعمل سونار وريدي ضاغط مباشرة وتخطَّ D-dimer.",
       "trap_en": "Do NOT order ultrasound or start apixaban 'just to be safe' when Wells is unlikely AND D-dimer is negative; equally, remember to SKIP D-dimer when Wells is likely (≥2)."
     },
     {
@@ -13128,7 +13133,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-07 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Therapeutic enoxaparin once-daily dosing is 1.5 mg/kg SC q24h: 1.5 × 80 kg = 120 mg SC once daily. (For high-risk patients such as cancer, obesity, or severe VTE/PE, clinicians prefer 1 mg/kg SC q12h = 80 mg BID.)",
-      "rule_en": "Enoxaparin Weight-Based Dosing (Normal CrCl ≥30): Prophylaxis = 40 mg SC OD. Treatment = 1 mg/kg SC q12h (preferred in PE/cancer/obesity) OR 1.5 mg/kg SC OD (uncomplicated DVT). If CrCl <30 → treatment drops to 1 mg/kg SC OD (prophylaxis 30 mg SC OD).",
+      "rule_en": "Enoxaparin weight-based dosing when CrCl is 30 mL/min or higher:\nProphylaxis: 40 mg SC once daily.\nTreatment: 1 mg/kg SC every 12 hours (preferred in PE, cancer, or obesity) OR 1.5 mg/kg SC once daily (uncomplicated DVT).\nWhen CrCl is below 30 mL/min: treatment drops to 1 mg/kg SC once daily and prophylaxis drops to 30 mg SC once daily.",
       "rule_ar": "حساب جرعة enoxaparin (مع CrCl ≥30): وقاية = 40 مجم يومياً. علاج = 1 مجم/كجم كل 12 ساعة (مفضّل في PE والسرطان والسمنة) أو 1.5 مجم/كجم مرة يومياً. لو CrCl <30: العلاج 1 مجم/كجم مرة يومياً والوقاية 30 مجم مرة يومياً.",
       "trap_en": "Quick PEBC calc trap: read the prescribed frequency! 80 mg BID is also therapeutic, so rushing leads you to pick E instead of computing 1.5 × 80 = 120 mg daily."
     },
@@ -13184,7 +13189,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-07 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Starting warfarin while platelets are still low (<150 × 10⁹/L) during acute HIT severely depletes natural anticoagulants (protein C and S) before clotting factors fall, triggering venous limb gangrene and warfarin-induced skin necrosis. Wait until platelets recover to ≥150 × 10⁹/L, start at a low dose (≤5 mg/day), and overlap with the non-heparin anticoagulant (e.g., argatroban) for ≥5 days until INR is therapeutic.",
-      "rule_en": "HIT → Warfarin Transition (Thrombosis Canada): (1) STOP all heparin immediately (including flushes!). (2) Start non-heparin AC (argatroban, bivalirudin, fondaparinux, or selected DOAC). (3) Start warfarin ONLY after platelets ≥150 × 10⁹/L, low dose (≤5 mg/day), ≥5 days overlap! Clinical gem: argatroban falsely elevates INR!",
+      "rule_en": "HIT to warfarin transition (Thrombosis Canada):\nFirst, STOP all heparin immediately, including line flushes.\nSecond, start a non-heparin anticoagulant (argatroban, bivalirudin, fondaparinux, or selected DOAC).\nThird, start warfarin ONLY after platelets recover to 150 × 10⁹/L or higher, at a low dose (5 mg/day or less), overlapping for at least 5 days (remember argatroban falsely elevates INR).",
       "rule_ar": "قواعد التحويل من HIT لوارفارين: (1) وقف كل أنواع الهيبارين فوراً حتى الـ flushes. (2) ابدأ بديل غير هيبارين. (3) ممنوع تبدأ وارفارين إلا بعد رجوع الصفايح ≥150، بجرعة قليلة (≤5 مجم) وتغطية ≥5 أيام! (تريكة: الـ argatroban بيرفع الـ INR بشكل كاذب!).",
       "trap_en": "Two classic HIT traps in one question: (1) Never start warfarin before platelets ≥150 × 10⁹/L (NO 10 mg loading!), and (2) remember argatroban falsely raises the INR (check chromogenic factor X or follow Thrombosis Canada's INR >4 pause protocol)."
     },
@@ -13268,8 +13273,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-07 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Prior VTE is a major risk factor for travel-associated DVT on long flights (≥4–8 h). Thrombosis Canada / ASH advise frequent walking and calf exercises, an aisle seat if possible, properly fitted below-knee graduated compression stockings (15–30 mmHg), and considering a single prophylactic dose of LMWH (or DOAC only in selected high-risk patients per specialist) for very high-risk travellers.",
-      "rule_en": "Long-Haul Flight VTE Prevention (Thrombosis Canada): Low risk → ambulation + calf exercises + avoid dehydration. High risk (prior VTE, active cancer, recent surgery) → add below-knee compression stockings (15–30 mmHg) ± consider single-dose prophylactic LMWH (NOT ASA, NOT full-dose DOAC!).",
-      "rule_ar": "الوقاية من جلطات السفر الطويل: خطر عادي ← مشي وتمارين السمانة وشرب سوائل. خطر عالي (جلطة سابقة، سرطان، عملية قريبة) ← شراب ضاغط تحت الركبة مع إمكانية جرعة وقائية واحدة LMWH (ممنوع الأسبرين وممنوع جرعة علاجية من DOAC!).",
+      "rule_en": "Long-haul flight VTE prevention (Thrombosis Canada):\nLow-risk travellers: ambulation, calf exercises, and hydration.\nHigh-risk travellers (prior VTE, active cancer, recent surgery): add below-knee graduated compression stockings (15 to 30 mmHg) and consider a single prophylactic dose of LMWH (do NOT use ASA or full-dose DOAC).",
+      "rule_ar": "الوقاية من جلطات السفر الطويل في كندا:\nالخطر العادي: مشي وتمارين السمانة وشرب سوائل كافية.\nالخطر العالي (جلطة سابقة، سرطان نشط، عملية قريبة): شراب ضاغط متدرج تحت الركبة (15 إلى 30 mmHg) مع دراسة جرعة وقائية واحدة من LMWH (بدون أسبرين ولا جرعة علاجية من DOAC).",
       "trap_en": "Two PEBC favorites: (1) ASA does NOT prevent flight DVT, and (2) sedatives/sleeping pills make clot risk WORSE by preventing leg movement!"
     },
     {
@@ -13286,7 +13291,7 @@
       "ans": "C",
       "why_ar": "مريض محجوز في المستشفى بدرجة Padua ≥4 (يعني ≥4 خطر عالي) ونزيف منخفض محتاج وقاية دوائية من الجلطات. بما إن تصفية الكلى 25 (<30)، لازم نخفض جرعة الوقاية من enoxaparin لـ 30 مجم تحت الجلد مرة يومياً (أو نستخدم UFH 5000 وحدة كل 8–12 ساعة). والفوندابارينوكس ممنوع تحت 30.",
       "wrong": {
-        "A": "Enoxaparin 40 mg BID is double the standard prophylaxis dose and grossly overdosed in CrCl 25 mL/min → severe bleeding.\nإينوكسابارين 40 مجم مرتين ده ضعف جرعة الوقاية وكارثة في تصفية كلى 25!",
+        "A": "Enoxaparin 40 mg twice daily is double the standard prophylaxis dose and is severely overdosed at CrCl 25 mL/min, causing major bleeding.\nإينوكسابارين 40 مجم مرتين ضعف جرعة الوقاية وخطير جداً مع تصفية كلى 25 وبيسبب نزيف حاد.",
         "B": "Fondaparinux is almost exclusively renally cleared and CONTRAINDICATED at CrCl <30 mL/min.\nالفوندابارينوكس بيخرج عن طريق الكلى وممنوع تماماً لما CrCl <30.",
         "D": "Rivaroxaban 20 mg daily is a therapeutic AF/VTE dose, NOT routine inpatient medical prophylaxis (and risky in elderly with CrCl 25).\nريفاروكسابان 20 مجم دي جرعة علاجية مش وقاية للمرضى المحجوزين.",
         "E": "ASA 81 mg is inferior to heparin/LMWH and not recommended for acute medical inpatient VTE prophylaxis.\nالأسبرين 81 غير كافي ومش موصى بيه للوقاية من الجلطات داخل المستشفى."
@@ -13298,7 +13303,7 @@
       "why_en": "A hospitalized medical patient with Padua score ≥4 and low bleeding risk requires pharmacological VTE prophylaxis. Because CrCl is 25 mL/min (<30 mL/min), renally cleared LMWH accumulates — reduce enoxaparin prophylaxis to 30 mg SC once daily (or use unfractionated heparin 5000 units SC q8–12h). Fondaparinux is contraindicated at CrCl <30 mL/min.",
       "rule_en": "Inpatient Medical VTE Prophylaxis in Severe Renal Impairment (CrCl <30 mL/min): Enoxaparin 30 mg SC OD (NOT 40 mg!) OR UFH 5000 units SC q8–12h. Fondaparinux is CONTRAINDICATED when CrCl <30 mL/min.",
       "rule_ar": "الوقاية من الجلطات بالمستشفى مع قصور كلوي شديد (CrCl <30): enoxaparin 30 مجم مرة يومياً (مش 40!) أو UFH 5000 وحدة كل 8–12 ساعة. و fondaparinux ممنوع تماماً تحت CrCl 30.",
-      "trap_en": "Check CrCl BEFORE picking enoxaparin 40 mg or fondaparinux! Below 30 mL/min: enoxaparin prophylaxis drops from 40 mg → 30 mg OD, and fondaparinux is strictly CONTRAINDICATED."
+      "trap_en": "Always check CrCl BEFORE choosing enoxaparin 40 mg or fondaparinux.\nWhen CrCl is below 30 mL/min: reduce enoxaparin prophylaxis from 40 mg to 30 mg daily (or use UFH 5000 units SC q8–12h), and NEVER use fondaparinux (strictly contraindicated below 30)."
     },
     {
       "id": "QB-CVS-07-O11",
@@ -13312,7 +13317,7 @@
         "E": "2.5 mg daily"
       },
       "ans": "B",
-      "why_ar": "لو المريض عنده رجفان أذيني (AF) وكمان جلطة وريدية (DVT)، الجرعة المستمرة بتتحكم فيها الدلالة الأقوى — والرجفان محتاج جرعة الوقاية الكاملة من السكتة مدى الحياة! راجع شروط تخفيض أبيكسابان في الرجفان (2 من 3: سن ≥80، وزن ≤60، كرياتينين ≥133): هنا عمره 74 ووزنه 78 والكرياتينين 95 (0 من 3!) ← نكمل 5 مجم مرتين، مش جرعة VTE الممتدة 2.5 مرتين!",
+      "why_ar": "لو المريض عنده رجفان أذيني (AF) وكمان جلطة وريدية (DVT)، الجرعة المستمرة بتتحكم فيها الدلالة الأقوى، والرجفان محتاج جرعة الوقاية الكاملة من السكتة مدى الحياة.\nراجع شروط تخفيض أبيكسابان في الرجفان (2 من 3: سن 80 فأكبر، وزن 60 كجم أو أقل، كرياتينين 133 فأكبر): هنا عمره 74 ووزنه 78 وكرياتينينه 95 (صفر من 3 معايير)، فبالتالي نكمّل 5 مجم مرتين مش 2.5 مرتين.",
       "wrong": {
         "A": "2.5 mg BID is the extended secondary-prevention dose for isolated VTE after ≥6 months — it under-anticoagulates AF and raises stroke risk!\nجرعة 2.5 مجم مرتين مخصصة لـ VTE المنفرد بعد 6 شهور؛ في مريض رجفان أذيني بتكون أقل من اللازم وبترفع خطر السكتة!",
         "C": "10 mg BID is strictly the 7-day acute VTE lead-in dose; continuing it past 7 days causes severe bleeding.\n10 مجم مرتين دي لأول 7 أيام في الجلطة الحادة فقط؛ استمرارها بيعمل نزيف خطير.",
@@ -13323,9 +13328,9 @@
       "source": "PEBC 2026 Original QB (CVS-07, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-07 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "When a patient has BOTH atrial fibrillation and prior VTE, the stronger long-term indication dictates the maintenance dose: AF requires full stroke-prevention anticoagulation indefinitely! Check apixaban's 2-of-3 AF reduction criteria (age ≥80, weight ≤60 kg, SCr ≥133 µmol/L): he is 74, 78 kg, SCr 95 — he meets 0 of 3 criteria → continue 5 mg BID, NOT the extended VTE 2.5 mg BID dose.",
+      "why_en": "When a patient has BOTH atrial fibrillation and prior VTE, the stronger long-term indication sets the maintenance dose: AF requires full indefinite stroke-prevention anticoagulation.\nCheck apixaban's 2-of-3 AF reduction criteria (age 80 years or older, weight 60 kg or less, SCr 133 umol/L or higher): this patient is 74 years old, 78 kg, and SCr 95 umol/L (0 of 3 criteria), so continue 5 mg BID rather than the 2.5 mg BID extended VTE dose.",
       "rule_en": "AF + VTE Dual Indication Rule: After the acute VTE phase (≥6 mo), DO NOT step down to extended VTE low-dose (apixaban 2.5 mg BID / rivaroxaban 10 mg OD) if the patient ALSO has AF! Continue the full AF stroke-prevention dose (using AF reduction criteria: apixaban 2-of-3).",
-      "rule_ar": "قاعدة الرجفان مع جلطة وريدية (AF + VTE): بعد 6 شهور، ممنوع تنزّل الجرعة لجرعة الوقاية الممتدة للجلطات (apixaban 2.5 مرتين أو rivaroxaban 10 يومياً) طالما فيه رجفان أذيني! لازم تكمل بجرعة الرجفان الكاملة.",
+      "rule_ar": "قاعدة الرجفان الأذيني مع جلطة وريدية: بعد 6 شهور، ممنوع تنزّل الجرعة لجرعة الوقاية الممتدة للجلطات (أبيكسابان 2.5 مرتين أو ريفاروكسابان 10 يومياً) طالما فيه رجفان أذيني.\nلازم تكمل بجرعة الوقاية الكاملة للسكتة الخاصة بالرجفان الأذيني حسب معايير التخفيض.",
       "trap_en": "Super sneaky exam trap: seeing 'DVT at 6 months' triggers knee-jerk 'step down to 2.5 mg BID' — ALWAYS check the whole history for atrial fibrillation (and verify apixaban's 2-of-3 rule!)."
     },
     {
@@ -13352,8 +13357,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-07 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Confirmed PE with persistent hypotension (SBP <90 mmHg — here 80/50 mmHg) defines high-risk (massive) PE with ~25–50% mortality. In the absence of contraindications, Thrombosis Canada recommends urgent inpatient systemic thrombolysis (e.g., alteplase 100 mg IV over 2 h) plus IV unfractionated heparin.",
-      "rule_en": "PE Risk Stratification (Thrombosis Canada): Hemodynamically unstable (SBP <90 mmHg, shock) + NO CI → Systemic thrombolysis (alteplase) + IV UFH in hospital. Hemodynamically stable → DOAC (preferred), LMWH, or UFH (NO routine thrombolysis!).",
-      "rule_ar": "تصنيف خطورة جلطة الرئة (PE): ضغط واطي (<90) وصدمة ← مذيب جلطة (alteplase) مع UFH وريدي في المستشفى (لو مفيش موانع). ضغط مستقر ← DOAC مفضّل أو LMWH (ومفيش مذيب جلطة روتيني!).",
+      "rule_en": "PE risk stratification (Thrombosis Canada):\nHemodynamically unstable / massive PE (persistent SBP below 90 mmHg or shock) with no contraindication: give urgent inpatient systemic thrombolysis (alteplase) plus IV UFH.\nHemodynamically stable PE: treat with a DOAC (preferred), LMWH, or UFH — NO routine thrombolysis.",
+      "rule_ar": "تصنيف خطورة جلطة الرئة (PE):\nغير مستقرة أو ضخمة (ضغط انقباضي أقل من 90 وصدمة) بدون موانع: مذيب جلطة وريدي فوري (alteplase) مع هيبارين وريدي غير مجزأ UFH في المستشفى.\nمستقرة: علاج بـ DOAC (مفضّل) أو LMWH أو UFH، وبدون مذيب جلطة روتيني.",
       "trap_en": "SBP <90 mmHg flips PE management immediately from oral DOAC to hospital systemic thrombolysis + IV UFH (not LMWH, because UFH is short-acting and titratable around thrombolysis)."
     },
     {
@@ -13380,8 +13385,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-07 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Although anatomically superficial, a great saphenous vein (GSV) thrombosis extending within ≤3 cm of the saphenofemoral junction (SFJ) — here 2 cm! — carries a high risk of immediate propagation into the femoral deep vein. Thrombosis Canada treats it identically to proximal DVT: therapeutic-dose anticoagulation for ~3 months.",
-      "rule_en": "Superficial Vein Thrombosis (SVT) Distance Rule (Thrombosis Canada): ≤3 cm from SFJ or SPJ → THERAPEUTIC-dose AC × 3 months (treat as proximal DVT!). Length ≥5 cm AND >3 cm from SFJ/SPJ → Fondaparinux 2.5 mg SC OD (or rivaroxaban 10 mg OD) × 45 days. Length <5 cm & >3 cm from junction → supportive care + follow-up.",
-      "rule_ar": "قاعدة جلطة الأوردة السطحية (SVT) حسب المسافة من SFJ: لو ≤3 سم ← جرعة علاجية كاملة لمدة 3 شهور (زي DVT بالظبط!). لو طولها ≥5 سم وبعيدة >3 سم ← fondaparinux 2.5 مجم (أو rivaroxaban 10 مجم) لمدة 45 يوم. أقل من 5 سم وبعيدة ← علاج داعم ومتابعة.",
+      "rule_en": "Superficial vein thrombosis (SVT) distance rule (Thrombosis Canada):\nWithin 3 cm or less of the SFJ or SPJ: treat identically to proximal DVT with therapeutic-dose anticoagulation for 3 months.\nLength 5 cm or longer AND more than 3 cm away from SFJ/SPJ: treat with fondaparinux 2.5 mg SC daily (or rivaroxaban 10 mg daily) for 45 days.\nLength under 5 cm AND more than 3 cm away: supportive care and follow-up.",
+      "rule_ar": "قاعدة جلطة الأوردة السطحية (SVT) حسب المسافة من التقاء الوريد العميق:\nعلى بُعد 3 سم أو أقل من SFJ أو SPJ: جرعة علاجية كاملة لمدة 3 شهور زي جلطة عميقة DVT.\nطولها 5 سم فأكثر وبعيدة أكثر من 3 سم: fondaparinux 2.5 مجم (أو rivaroxaban 10 مجم) لمدة 45 يوماً.\nأقل من 5 سم وبعيدة: علاج داعم ومتابعة.",
       "trap_en": "Memorize the exact 3 cm cutoff! Students often see 'superficial vein thrombosis' and automatically grab 'fondaparinux 2.5 mg × 45 days' — at 2 cm from the SFJ, it MUST be therapeutic DVT dosing × 3 months!"
     },
     {
@@ -13398,7 +13403,7 @@
       "ans": "E",
       "why_ar": "الريتونافير (ritonavir) مع darunavir من أقوى مثبطات CYP3A4 و P-gp في الطب، وبيرفع تركيز apixaban و rivaroxaban بشدة فبيعمل نزيف خطير! الحل الآمن هو تجنّب الـ DOACs واستخدام LMWH لوحده أو التحويل لوارفارين مع متابعة دقيقة جداً للـ INR.",
       "wrong": {
-        "A": "Rivaroxaban relies heavily on CYP3A4 and P-gp clearance; ritonavir markedly elevates rivaroxaban AUC → life-threatening bleeding.\nالريفاروكسابان بيعتمد على CYP3A4 و P-gp؛ الريتونافير بيرفع تركيزه جداً ويعمل نزيف خطير.",
+        "A": "Rivaroxaban depends heavily on CYP3A4 and P-gp clearance, so ritonavir markedly elevates rivaroxaban exposure and risks life-threatening bleeding.\nريفاروكسابان بيعتمد على CYP3A4 وP-gp، فالريتونافير بيرفع تركيزه جداً ويسبب نزيفاً خطيراً.",
         "B": "Apixaban is also a dual CYP3A4/P-gp substrate; Health Canada/Thrombosis Canada advise avoiding concomitant ritonavir-boosted regimens.\nالأبيكسابان برضه بيتكسر بنفس المسارين وممنوع مع الريتونافير.",
         "C": "ASA 81 mg is grossly inadequate for acute proximal DVT treatment.\nالأسبرين 81 غير كافي تماماً لعلاج جلطة ساق عميقة حادة.",
         "D": "Withholding anticoagulation in an acute proximal DVT carries a high risk of PE and death.\nعدم علاج جلطة وريدية عميقة بيعرض المريض لجلطة رئة ومضاعفات خطيرة."
@@ -13408,7 +13413,7 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-07 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Ritonavir (HIV pharmacokinetic booster) is one of the strongest CYP3A4 AND P-gp inhibitors in pharmacology. It dramatically increases apixaban and rivaroxaban exposure (severe bleeding risk!). Avoid FXa-inhibitor DOACs and use LMWH alone or LMWH bridged to warfarin with close INR monitoring (note ritonavir can also induce/alter CYP2C9/warfarin, so frequent INR checks are essential).",
-      "rule_en": "DOACs + Strong Combined CYP3A4/P-gp Inhibitors (ritonavir, cobicistat, ketoconazole, itraconazole): AVOID apixaban and rivaroxaban (↑↑ bleed risk). Use LMWH or warfarin with close INR monitoring. (Same avoid rule applies to strong inducers: rifampin, carbamazepine, phenytoin, St. John's wort → ↓↓ levels/stroke!)",
+      "rule_en": "DOACs with strong combined CYP3A4 and P-gp inhibitors (ritonavir, cobicistat, ketoconazole, itraconazole): AVOID apixaban and rivaroxaban because of major bleeding risk; use LMWH or warfarin with close INR monitoring.\nThe same avoid rule applies to strong combined inducers (rifampin, carbamazepine, phenytoin, phenobarbital, St. John's wort) because they drop DOAC levels and risk stroke or VTE failure.",
       "rule_ar": "الـ DOACs مع المثبطات القوية لـ CYP3A4 و P-gp (ritonavir، cobicistat، ketoconazole، itraconazole): تجنّب apixaban و rivaroxaban تماماً! واستخدم LMWH أو وارفارين بمتابعة INR لصيقة. (ونفس المنع مع المحفزات القوية زي rifampin و carbamazepine و phenytoin).",
       "trap_en": "Think 'ritonavir/cobicistat = CHECK EVERY DRUG!' — and remember warfarin IS allowed with ritonavir, just monitor INR frequently because ritonavir can unpredictably lower or shift INR."
     },
@@ -13431,13 +13436,13 @@
         "D": "Lifelong anticoagulation is NOT indicated for first VTE provoked by a transient, discontinued risk factor (bleeding risk outweighs recurrence risk).\nالعلاج مدى الحياة مش مطلوب لما يكون السبب مؤقت وتم إزالته (خطر النزيف أعلى من خطر الرجوع).",
         "E": "D-dimer alone does not dictate stopping duration in a clear estrogen-provoked DVT (especially while still taking anticoagulants!).\nالـ D-dimer لوحده مش هو اللي بيحدد الوقف في جلطة واضحة بسبب حبوب منع الحمل (وخصوصاً والمريض لسه بياخد السيولة!)."
       },
-      "trap_ar": "طالما السبب مؤقت واتشال (حبوب الإستروجين اتوقفت) ← 3 شهور وتقف! وافتكر تنصحها ببديل آمن من غير إستروجين (زي اللولب الهرموني أو النحاسي أو حبوب البروجستين فقط).",
+      "trap_ar": "طالما السبب مؤقت واتشال (حبوب الإستروجين اتوقفت): العلاج 3 شهور وتقف.\nومتنساش تنصحها بوسيلة منع حمل بديلة بدون إستروجين زي اللولب الهرموني أو النحاسي أو حبوب البروجستين فقط.",
       "source": "PEBC 2026 Original QB (CVS-07, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-07 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Combined oral contraceptive (COC)–associated DVT is provoked by a minor, reversible hormonal risk factor that has now been eliminated. Thrombosis Canada recommends finite anticoagulation for ~3 months (sometimes 3–6 months), then stopping/reassessing — and permanently avoiding estrogen-containing contraception.",
-      "rule_en": "VTE Treatment Duration (Thrombosis Canada): Provoked by major transient risk (surgery) → 3 months. Provoked by minor transient risk (COC/estrogen stopped, long flight, minor cast) → 3–6 months (usually 3 months), then stop! Unprovoked proximal DVT/PE or persistent risk → ≥3 months then consider extended therapy (if low/moderate bleed risk).",
-      "rule_ar": "مدة علاج الجلطة (Thrombosis Canada): بسبب مؤقت كبير (عملية) ← 3 شهور. بسبب مؤقت بسيط (حبوب إستروجين وقفت، سفر، جبس) ← 3–6 شهور (غالباً 3) ونوقف! غير مسبَّبة (unprovoked) أو سبب مستمر ← ≥3 شهور ونفكر في العلاج الممتد لو خطر النزيف قليل.",
+      "rule_en": "VTE treatment duration (Thrombosis Canada):\nProvoked by major transient risk factor (e.g., surgery): treat for 3 months and STOP.\nProvoked by minor transient risk factor (e.g., stopped COC/estrogen, long flight, minor cast): treat for 3 to 6 months (typically 3 months) and stop.\nUnprovoked proximal DVT/PE or persistent risk factor: treat for 3 months or longer, then evaluate for extended therapy if bleeding risk is low or moderate.",
+      "rule_ar": "مدة علاج الجلطة (Thrombosis Canada):\nبسبب مؤقت كبير (مثل عملية جراحية): 3 شهور ثم توقف.\nبسبب مؤقت بسيط (حبوب إستروجين وتوقفت، سفر طويل، جبس): 3 إلى 6 شهور (غالباً 3 شهور) ثم توقف.\nغير مسبَّبة أو بسبب مستمر: 3 شهور فأكثر ثم دراسة العلاج الممتد لو خطر النزيف منخفض أو متوسط.",
       "trap_en": "Provoked = STOP at 3 months (even if the hormone pill was a 'minor' factor once stopped!). Don't forget to counsel alternative estrogen-free contraception (progestin-only pill, LNG-IUS, copper IUD)."
     },
     {
@@ -13480,7 +13485,7 @@
         "E": "10 mg BID"
       },
       "ans": "B",
-      "why_ar": "الجرعة العلاجية لـ fondaparinux (سواء للجلطة أو كبديل في HIT) بتعتمد على الوزن مرة واحدة يومياً تحت الجلد: أقل من 50 كجم = 5 مجم، من 50 لـ 100 كجم = 7.5 مجم، وأكتر من 100 كجم = 10 مجم يومياً. بما إن وزنه 110 كجم وكليته سليمة ← 10 مجم مرة يومياً.",
+      "why_ar": "الجرعة العلاجية لـ fondaparinux (سواء للجلطة أو كبديل في HIT) تعتمد على الوزن مرة واحدة يومياً تحت الجلد:\nأقل من 50 كجم: 5 مجم يومياً.\nمن 50 إلى 100 كجم: 7.5 مجم يومياً.\nأكثر من 100 كجم: 10 مجم يومياً.\nوبما إن وزنه 110 كجم وكليته سليمة فالجرعة الصحيحة هي 10 مجم مرة يومياً.",
       "wrong": {
         "A": "2.5 mg SC daily is the prophylaxis dose (and the 45-day SVT dose), grossly subtherapeutic for acute HIT treatment.\n2.5 مجم يومياً دي جرعة الوقاية والـ SVT، مش علاج الـ HIT.",
         "C": "7.5 mg SC daily is for patients weighing 50–100 kg — underdosed at 110 kg.\n7.5 مجم مخصصة لوزن 50–100 كجم — قليلة على وزن 110 كجم.",
@@ -13492,8 +13497,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-07 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Fondaparinux (Arixtra) therapeutic dosing for acute VTE or off-label HIT is weight-tiered ONCE daily SC: <50 kg = 5 mg OD, 50–100 kg = 7.5 mg OD, and >100 kg = 10 mg OD. For a 110 kg patient with normal renal function, the correct dose is 10 mg SC once daily.",
-      "rule_en": "Fondaparinux SC Once-Daily Weight Tiers (CrCl ≥30 mL/min!): Prophylaxis / SVT (>3 cm from SFJ) = 2.5 mg OD. Treatment (VTE / HIT): <50 kg = 5 mg OD | 50–100 kg = 7.5 mg OD | >100 kg = 10 mg OD. CONTRAINDICATED if CrCl <30 mL/min!",
-      "rule_ar": "شرائح وزن Fondaparinux (مرة يومياً بشرط CrCl ≥30!): الوقاية أو SVT (أبعد من 3 سم) = 2.5 مجم. العلاج (VTE / HIT): أقل من 50 كجم = 5 مجم | 50–100 كجم = 7.5 مجم | فوق 100 كجم = 10 مجم. وممنوع تماماً تحت CrCl 30!",
+      "rule_en": "Fondaparinux SC once-daily weight tiers (ONLY when CrCl is 30 mL/min or higher):\nProphylaxis or SVT (more than 3 cm from junction): 2.5 mg once daily.\nTherapeutic VTE or HIT: 5 mg daily if under 50 kg; 7.5 mg daily if 50 to 100 kg; 10 mg daily if over 100 kg.\nCONTRAINDICATED when CrCl is below 30 mL/min.",
+      "rule_ar": "شرائح وزن fondaparinux مرة يومياً (بشرط CrCl يساوي 30 مل/دقيقة فأكبر):\nالوقاية أو SVT (أبعد من 3 سم): 2.5 مجم يومياً.\nالعلاج (VTE أو HIT): أقل من 50 كجم = 5 مجم؛ من 50 إلى 100 كجم = 7.5 مجم؛ فوق 100 كجم = 10 مجم.\nممنوع تماماً لو CrCl أقل من 30 مل/دقيقة.",
       "trap_en": "Easy 3-tier memory anchor: 5 – 7.5 – 10 mg OD (cutoffs 50 and 100 kg). And remember: fondaparinux is a valid Thrombosis Canada off-label option in stable HIT — but strictly NOT if CrCl <30 mL/min!"
     },
     {
