@@ -5770,17 +5770,22 @@
         "E": "Hydromorphone CR 9 mg BID + 2 mg q4–6h PRN"
       },
       "ans": "E",
-      "why_ar": "oxy/يوم = 60+20 = 80 → morphine 120 → HM 24 → ‑25% = 18 → 9 mg BID. breakthrough ≈10% من اليومي ≈ 2 mg.",
+      "why_ar": "(1) احسب إجمالي الأوكسيكودون اليومي: ممتد المفعول 30 مجم مرتين = 60 مجم، مع 5 مجم × 4 = 20 مجم، الإجمالي = 80 مجم أوكسيكودون يومياً. (2) حوّل للهيدرومورفون بالنسبة المعطاة (20 أوكسيكودون = 6 هيدرومورفون): 80 × 6 ÷ 20 = 24 مجم هيدرومورفون يومياً. (3) اخفض 25% عشان عدم اكتمال التحمل المتصالب: 24 × 0.75 = 18 مجم يومياً = 9 مجم ممتد المفعول مرتين يومياً. (4) جرعة الإنقاذ PRN = حوالي 10% إلى 15% من اليومية (1.8 مجم تتقرب لـ 2 مجم كل 4 إلى 6 ساعات عند اللزوم).",
       "wrong": {
-        "A": "أقل بكتير من المكافئ (~9 mg BID بعد تقليل التحمل المتقاطع) → ألم غير مسيطر.",
-        "B": "من غير تقليل ولا PRN.",
-        "C": "مافيش breakthrough.",
-        "D": "من غير تقليل وبجرعة مضاعفة."
+        "A": "4 mg BID (8 mg/day) severely underdoses after proper conversion from 80 mg/day oxycodone.\n4 مجم مرتين (8 يومياً) جرعة ناقصة جداً.",
+        "B": "12 mg BID (24 mg/day) omits the 25% cross-tolerance reduction AND omits PRN breakthrough analgesia.\n12 مجم مرتين نسيت تخفيض 25% ونسيت جرعة الإنقاذ.",
+        "C": "Hydromorphone CR is dosed q12h (BID), NOT once daily (unless a 24 h Jurnista/Hydromorph Contin formulation—standard CR is q12h).\nالصيغة المعتادة ممتدة المفعول بتتاخد مرتين يومياً مش مرة.",
+        "D": "24 mg BID = 48 mg/day, DOUBLE the unconverted daily dose—potentially fatal overdose!\n24 مجم مرتين (48 يومياً) جرعة قاتلة!"
       },
-      "trap_ar": "تنسى تقلل 25–50% عشان incomplete cross-tolerance.",
+      "trap_ar": "متنساش تجمع الـ 4 أقراص PRN (20 مجم)، ومتنساش تخفيض الـ 25%، ومتنساش جرعة الإنقاذ!",
       "source": "Opioid conversion",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Sum total daily oxycodone: CR 30 mg BID = 60 mg, plus oxycodone/acetaminophen 5 mg × 4 = 20 mg, total = 80 mg/day oxycodone. (2) Convert using given ratio (20 mg oxycodone = 6 mg hydromorphone): 80 × (6 ÷ 20) = 24 mg/day hydromorphone. (3) Reduce by 25% for incomplete cross-tolerance: 24 × 0.75 = 18 mg/day = Hydromorphone CR 9 mg BID! (4) Breakthrough PRN dose = ~10% to 15% of total daily dose (18 × 0.10 = 1.8 mg, rounded to 2 mg q4 to 6h PRN).",
+      "rule_en": "Opioid rotation steps: (1) sum total daily opioid, (2) convert ratio, (3) cut 25% to 50% for cross-tolerance, (4) add 10% to 15% IR breakthrough PRN.",
+      "rule_ar": "خطوات تبديل الأفيون: (1) اجمع الجرعة اليومية، (2) حوّل بالنسبة، (3) اخفض 25% إلى 50% للتحمل المتصالب، (4) أضف 10% إلى 15% جرعة إنقاذ.",
+      "trap_en": "Don't forget the PRN oxycodone 5 mg × 4 (20 mg/d!), the 25% cross-tolerance reduction, AND adding an IR breakthrough dose!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-003",
@@ -5794,17 +5799,22 @@
         "E": "10:1 without reduction"
       },
       "ans": "C",
-      "why_ar": "5 mg morphine ≈ 1 mg HM، وبعدين نقلل.",
+      "why_ar": "(1) نسبة التحويل القياسية من المورفين الفموي للهيدرومورفون الفموي هي 5 إلى 1 تقريباً (كل 5 مجم مورفين = 1 مجم هيدرومورفون). (2) عند التبديل بين أفيونين، لازم نقلل الجرعة المحسوبة بنسبة 25% إلى 50% بسبب عدم اكتمال التحمل المتصالب!",
       "wrong": {
-        "A": "hydromorphone أقوى ~5 مرات؛ 1:1 = overdose.",
-        "B": "مقلوبة: hydromorphone أقوى 5 مرات فبنقسم على 5 مش نضرب → جرعة قاتلة.",
-        "D": "لازم نقلل 25–50% بسبب التحمل المتقاطع غير الكامل.",
-        "E": "النسبة غلط ومن غير تقليل للـ cross-tolerance."
+        "A": "1:1 ignores that hydromorphone is ~5× more potent than morphine (5× overdose!).\nنسبة 1 إلى 1 خطر قاتل (5 أضعاف الجرعة).",
+        "B": "Multiplying morphine by 5 yields a catastrophic 25-fold overdose!\nالضرب في 5 كارثة قاتلة 25 ضعفاً.",
+        "D": "Skipping the 25% to 50% cross-tolerance reduction risks serious respiratory depression.\nتجاهل التخفيض خطر جداً.",
+        "E": "10:1 underestimates hydromorphone potency incorrectly and skips proper clinical cross-tolerance adjustment.\nنسبة 10 إلى 1 مش النسبة القياسية 5 إلى 1."
       },
-      "trap_ar": "ماتقللش.",
+      "trap_ar": "أوعى تضرب المورفين في 5؛ الهيدرومورفون أقوى 5 مرات فبنقسم على 5!",
       "source": "Opioid conversion",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The standard equianalgesic ratio for oral morphine to oral hydromorphone is approximately 5:1 (30 mg oral morphine = 6 mg oral hydromorphone). (2) When rotating opioids, ALWAYS reduce the calculated equianalgesic dose by 25% to 50% to account for incomplete cross-tolerance!",
+      "rule_en": "Oral morphine : oral hydromorphone ≈ 5:1, THEN reduce 25% to 50% for incomplete cross-tolerance.",
+      "rule_ar": "المورفين الفموي إلى الهيدرومورفون الفموي تقريباً 5 إلى 1، ثم اخفض 25% إلى 50% للتحمل المتصالب.",
+      "trap_en": "Never multiply morphine × 5 (option B would give 25× overdose!). Hydromorphone is 5× STRONGER, so divide morphine by 5!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-005",
@@ -5818,17 +5828,22 @@
         "E": "50 mcg/h"
       },
       "ans": "E",
-      "why_ar": "جدول المونوجراف الكندي: 180–224 mg/day → 50 mcg/h (و135–179 mg/day → 37 mcg/h). الجدول الأمريكي القديم كان بيقول 135–224 = 50، صححناه للكندي.",
+      "why_ar": "(1) استخدم جدول المونوجراف الكندي لتحويل المورفين للوصول للصقة الفينتانيل! (2) حسب الجدول الكندي: 180 إلى 224 مجم مورفين فموي يومياً تعادل لصقة 50 ميكروجرام/ساعة (و135 إلى 179 مجم = 37 ميكروجرام/ساعة). يعني 180 مجم يومياً = 50 ميكروجرام/ساعة!",
       "wrong": {
-        "A": "أقل من التحويل المعتاد (180 mg/day ≈ 50 mcg/h).",
-        "B": "25 mcg/h يقابل مورفين <135 mg/يوم؛ هو بياخد 180.",
-        "C": "75 يقابل 225–314 mg/يوم، أكتر من اللي بياخده.",
-        "D": "أعلى بكتير → خطر تثبيط تنفس."
+        "A": "37 mcg/h corresponds to 135 to 179 mg/day oral morphine in the Canadian monograph.\n37 ميكروجرام تعادل 135 إلى 179 مجم فقط.",
+        "B": "25 mcg/h corresponds to ~90 to 134 mg/day oral morphine.\n25 ميكروجرام تعادل 90 إلى 134 مجم فقط.",
+        "C": "75 mcg/h corresponds to 270 to 314 mg/day oral morphine (too high!).\n75 ميكروجرام جرعة عالية جداً لـ 180 مجم.",
+        "D": "100 mcg/h corresponds to 360 to 404 mg/day oral morphine (dangerous overdose!).\n100 ميكروجرام جرعة سامة."
       },
-      "trap_ar": "2:1 rule تقريبية.",
+      "trap_ar": "امتحان البيبك يعتمد على الجدول الكندي الرسمي: 180 مجم يومياً تقع في فئة 180 إلى 224 = 50 ميكروجرام/ساعة!",
       "source": "Fentanyl patch monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Use the CANADIAN transdermal fentanyl product monograph conversion table (different from older conservative US charts!). (2) Per the Canadian monograph, oral morphine 180 to 224 mg/day converts to 50 mcg/h transdermal fentanyl (135 to 179 mg/day converts to 37 mcg/h; 90 to 134 mg/day converts to 25 mcg/h). Therefore 180 mg/day = 50 mcg/h!",
+      "rule_en": "Canadian fentanyl patch monograph: 135 to 179 mg/d PO morphine = 37 mcg/h; 180 to 224 mg/d = 50 mcg/h; 225 to 269 mg/d = 62 mcg/h.",
+      "rule_ar": "جدول لصقة الفينتانيل الكندي: 135 إلى 179 مجم/يوم = 37 ميكروجرام/ساعة؛ 180 إلى 224 مجم/يوم = 50 ميكروجرام/ساعة.",
+      "trap_en": "PEBC uses the official CANADIAN fentanyl monograph table—180 mg/day lands squarely at the bottom of the 180 to 224 mg/d = 50 mcg/h band!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-007",
@@ -5842,17 +5857,22 @@
         "E": "SR 20 mg q12h"
       },
       "ans": "B",
-      "why_ar": "نفس اليومي (60) مقسوم على 2. breakthrough 10–15%.",
+      "why_ar": "(1) إجمالي المورفين اليومي: 10 مجم × 6 مرات (كل 4 ساعات = 6 مرات في اليوم) = 60 مجم يومياً. (2) نفس الدواء (بدون تخفيض تحمل متصالب): نقسم 60 على 2 = مورفين ممتد المفعول 30 مجم كل 12 ساعة. (3) جرعة الإنقاذ PRN = 10% إلى 15% من 60 مجم = 6 إلى 9 مجم (عملياً 5 إلى 10 مجم عند اللزوم).",
       "wrong": {
-        "A": "ضعف الجرعة: الإجمالي 60 mg/يوم = 30 كل 12 ساعة.",
-        "C": "30 في اليوم = نص الجرعة، والمنتج كل 12 ساعة.",
-        "D": "قليل جدًا (20 mg/يوم بدل 60).",
-        "E": "40 mg/يوم أقل من 60."
+        "A": "60 mg q12h equals 120 mg/day—DOUBLE her current dose!\n60 مجم مرتين بتساوي 120 يومياً (ضعف الجرعة!).",
+        "C": "30 mg once daily provides only half her current 60 mg/day requirement.\n30 مرة واحدة نصف الجرعة المطلوبة.",
+        "D": "10 mg q12h (20 mg/day) drastically underdoses.\n10 مجم مرتين قليلة جداً.",
+        "E": "20 mg q12h (40 mg/day) underdoses her established 60 mg/day need.\n20 مجم مرتين أقل من المطلوب."
       },
-      "trap_ar": "نفس الجرعة الفردية.",
+      "trap_ar": "الخيار A (60 مجم كل 12 ساعة = 120 يومياً) بيضاعف الجرعة اليومية بالغلط!",
       "source": "Opioid",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total daily morphine IR = 10 mg × 6 doses (q4h = 24 ÷ 4 = 6) = 60 mg/day. (2) Same drug (no cross-tolerance reduction needed!): divide 60 mg by 2 = Morphine SR 30 mg q12h. (3) Add IR breakthrough dose = 10% to 15% of 60 mg = 6 to 9 mg (clinically 5 to 10 mg q1 to 2h PRN).",
+      "rule_en": "Same-opioid IR to SR conversion = exact same total daily dose ÷ 2 (q12h), NO cross-tolerance cut, plus 10% to 15% IR PRN.",
+      "rule_ar": "تحويل نفس الأفيون من فوري لممتد = نفس الجرعة اليومية ÷ 2 (كل 12 ساعة) بدون تخفيض، مع 10 إلى 15% جرعة إنقاذ.",
+      "trap_en": "Option A (SR 60 mg q12h = 120 mg/day) doubles the total daily dose by mistake!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-009",
@@ -5866,17 +5886,22 @@
         "E": "9 kcal"
       },
       "ans": "A",
-      "why_ar": "dextrose (monohydrate) = 3.4 kcal/g؛ amino acids = 4؛ lipid = 9 (emulsion 20% ≈ 2 kcal/mL).",
+      "why_ar": "(1) في التغذية الوريدية (TPN)، كل 1 جرام من الدكستروز الوريدي (Monohydrate) يدي 3.4 سعرة حرارية (kcal)! (2) احفظ التلاتة: الدكستروز الوريدي = 3.4 kcal/g؛ الأحماض الأمينية = 4 kcal/g؛ الدهون = 9 kcal/g (مستحلب 20% ≈ 2 kcal/mL).",
       "wrong": {
-        "B": "emulsion 20% لكل mL.",
-        "C": "7 kcal/g للكحول.",
-        "D": "ده للبروتين/الكارب الجاف.",
-        "E": "9 kcal/g للدهون."
+        "B": "2 kcal/mL is the caloric density of 20% lipid emulsion, not 1 g dextrose.\n2 kcal/mL ده لمستحلب الدهون 20%.",
+        "C": "7 kcal/g is alcohol (ethanol), not dextrose.\n7 kcal/g ده للكحول.",
+        "D": "4 kcal/g applies to amino acids (and dietary carbs), NOT IV dextrose monohydrate in PN.\n4 kcal/g للأحماض الأمينية مش لدكستروز الوريد.",
+        "E": "9 kcal/g is pure lipid/fat.\n9 kcal/g للدهون."
       },
-      "trap_ar": "4 kcal (كارب من الأكل).",
+      "trap_ar": "الكربوهيدرات بالأكل = 4 kcal/g، لكن دكستروز الوريد في TPN = 3.4 kcal/g دايماً!",
       "source": "ASPEN/clinical nutrition",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In parenteral nutrition (IV dextrose monohydrate), 1 g of DEXTROSE provides 3.4 kcal! (2) Memorize the full PN caloric triad: Dextrose (hydrosol/monohydrate) = 3.4 kcal/g; Amino acids = 4 kcal/g; Lipids = 9 kcal/g (10% lipid ≈ 1.1 kcal/mL, 20% lipid ≈ 2 kcal/mL).",
+      "rule_en": "PN kcal values: IV dextrose = 3.4 kcal/g; Amino acids = 4 kcal/g; Lipids = 9 kcal/g (20% emulsion = 2 kcal/mL).",
+      "rule_ar": "سعرات التغذية الوريدية: دكستروز = 3.4 kcal/g؛ أحماض أمينية = 4 kcal/g؛ دهون = 9 kcal/g (20% دهون = 2 kcal/mL).",
+      "trap_en": "Oral anhydrous carbohydrate is 4 kcal/g, whereas IV dextrose monohydrate in PN is ALWAYS 3.4 kcal/g!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-010",
@@ -5890,17 +5915,22 @@
         "E": "37.5 mg/day"
       },
       "ans": "E",
-      "why_ar": "30 mg MP × 5/4 = 37.5 mg pred.",
+      "why_ar": "(1) إجمالي ميثيل بريدنيزولون اليومي = 15 مجم مرتين = 30 مجم يومياً. (2) نسبة التكافؤ: 4 مجم ميثيل بريدنيزولون = 5 مجم بريدنيزون. (3) الحساب: 30 × 5 ÷ 4 = 37.5 مجم بريدنيزون يومياً!",
       "wrong": {
-        "A": "ده نفس رقم الميثيل بس من غير تحويل ولا مراعاة BID.",
-        "B": "اعتبرهم 1:1؛ methylprednisolone 4 mg = prednisone 5 mg → 30×5/4 = 37.5.",
-        "C": "قلب النسبة (ضرب في 4/5 بدل 5/4).",
-        "D": "حساب غلط؛ 30 mg ميثيل × 5/4 = 37.5."
+        "A": "15 mg/day forgets BID dosing AND ignores potency conversion.\n15 مجم نسيت مرتين يومياً والتحويل.",
+        "B": "30 mg/day treats them as 1:1 instead of 4:5.\n30 مجم اعتبرتهم متساويين.",
+        "C": "24 mg/day flipped the ratio (30 × 4/5 instead of 30 × 5/4)!\n24 مجم عكس النسبة!",
+        "D": "60 mg/day is nearly double the equivalent dose.\n60 مجم عالية جداً."
       },
-      "trap_ar": "24 (قسمة عكس).",
+      "trap_ar": "انتبه للاتجاه: البريدنيزون أضعف شوية من ميثيل بريدنيزولون فبنحتاج جرعة أكبر (× 5/4 = 37.5 مش 24!).",
       "source": "Steroid equivalence",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total daily methylprednisolone = 15 mg BID = 30 mg/day. (2) Equipotent corticosteroid ratio: methylprednisolone 4 mg = prednisone 5 mg. (3) Multiply: 30 mg × (5 ÷ 4) = 37.5 mg/day prednisone!",
+      "rule_en": "Steroid equivalence: hydrocortisone 20 = prednisone 5 = methylprednisolone 4 = dexamethasone 0.75 mg.",
+      "rule_ar": "تكافؤ الكورتيزون: هيدروكورتيزون 20 = بريدنيزون 5 = ميثيل بريدنيزولون 4 = ديكساميثازون 0.75 مجم.",
+      "trap_en": "Watch direction! Multiplying by 4/5 gives 24 mg (option C—backwards!), whereas prednisone is slightly WEAKER so you need MORE (× 5/4 = 37.5 mg)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-011",
@@ -5914,17 +5944,22 @@
         "E": "900 mg"
       },
       "ans": "A",
-      "why_ar": "600 + 300 = 900 → ناقص 300.",
+      "why_ar": "(1) الهدف اليومي = 1,200 مجم كالسيوم عنصري. (2) المريض بياخد من الأكل: كوبايتين لبن (2 × 300 = 600 مجم) مع أكل تاني (300 مجم) = 900 مجم يومياً. (3) النقص المطلوب كمكمل: 1,200 ناقص 900 = حوالي 300 مجم يومياً!",
       "wrong": {
-        "B": "2 كوباية لبن (~600) مع أكل (~300) = ~900؛ محتاج ~300.",
-        "C": "ده الهدف كله؛ لازم نطرح اللي بياخده من الأكل.",
-        "D": "كتير؛ الكوبين مع الأكل بيغطوا أغلب الهدف.",
-        "E": "كتير جدًا؛ هيتخطى الاحتياج."
+        "B": "Dietary total is 900 mg, leaving a 300 mg shortfall below 1,200 mg.\nلسه ناقص 300 مجم.",
+        "C": "1,200 mg supplement ignores 900 mg dietary intake (total 2,100 mg = too high!).\n1,200 فوق الأكل بيبقى عالي جداً.",
+        "D": "600 mg supplement yields 1,500 mg total (excessive).\n600 مجم بيخلي المجموع 1,500.",
+        "E": "900 mg is what the patient already gets from food—not the gap!\n900 مجم ده اللي المريض بياخده بالفعل مش الناقص!"
       },
-      "trap_ar": "1200 كامل.",
+      "trap_ar": "الأكل الأول! إعطاء مكمل زيادة فوق الأكل بيرفع خطر حصوات الكلى.",
       "source": "Osteoporosis Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Target daily elemental calcium = 1,200 mg. (2) Dietary calcium = 2 glasses milk (2 × 300 mg = 600 mg) + other foods (300 mg) = 900 mg/day. (3) Supplement gap needed = 1,200 − 900 = ~300 mg elemental calcium/day!",
+      "rule_en": "Calcium supplement = 1,200 mg target minus dietary calcium (1 serving dairy ≈ 300 mg).",
+      "rule_ar": "مكمل الكالسيوم = هدف 1,200 مجم ناقص الكالسيوم من الأكل (كوب اللبن ≈ 300 مجم).",
+      "trap_en": "Food FIRST! Over-supplementing excess calcium (1,200 mg pill on top of 900 mg diet = 2,100 mg!) increases kidney stone risk.",
+      "gold": true
     },
     {
       "id": "RQ-CALC-014",
@@ -5938,17 +5973,22 @@
         "E": "Both 24.5%"
       },
       "ans": "B",
-      "why_ar": "markup على التكلفة، margin على سعر البيع.",
+      "why_ar": "(1) الربح الإجمالي = سعر البيع ناقص التكلفة = 2.49 ناقص 2.00 = 0.49 دولار كندي. (2) نسبة الـ Markup (على التكلفة): 0.49 ÷ 2.00 = 24.5%! (3) نسبة الـ Gross margin (على سعر البيع): 0.49 ÷ 2.49 = 19.7%!",
       "wrong": {
-        "A": "قسمة غلط: 0.49/2.00 = 24.5% مش 49%.",
-        "C": "markup على التكلفة.",
-        "D": "مقلوبين: markup على التكلفة (0.49/2.00) والـmargin على سعر البيع (0.49/2.49).",
-        "E": "margin على السعر مش التكلفة."
+        "A": "49% confuses 0.49 CAD with a percentage.\n49% خلط بين المبلغ 0.49 والنسبة.",
+        "C": "Markup and gross margin have different denominators (cost vs selling price).\nالمقام مختلف فمش متساويين.",
+        "D": "Swapped: markup divides by COST (2.00 = 24.5%), margin divides by SELLING PRICE (2.49 = 19.7%).\nمعكوسة تماماً.",
+        "E": "They cannot both equal 24.5%.\nغير متساويين."
       },
-      "trap_ar": "يعكس القاسمين.",
+      "trap_ar": "الخيار D بدّل المقام بين التكلفة وسعر البيع — أشهر فخ في حسابات الصيدلية الإدارية!",
       "source": "Pharmacy management",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Gross profit = selling price minus cost = 2.49 − 2.00 = 0.49 CAD. (2) MARKUP (% over COST) = (0.49 ÷ 2.00) × 100 = 24.5%! (3) GROSS MARGIN (% of SELLING PRICE) = (0.49 ÷ 2.49) × 100 = 19.7%!",
+      "rule_en": "Markup % = Profit ÷ COST. Gross margin % = Profit ÷ SELLING PRICE. (Markup is ALWAYS larger than gross margin!)",
+      "rule_ar": "نسبة Markup = الربح ÷ التكلفة. نسبة Gross margin = الربح ÷ سعر البيع. (الـ Markup دايماً أكبر من Margin!).",
+      "trap_en": "Option D swaps the two denominators (classic PEBC pharmacy business math trap)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-019",
@@ -5962,17 +6002,22 @@
         "E": "≈1.6 h"
       },
       "ans": "A",
-      "why_ar": "10,20,40,80 ×0.25 h = 37.5 mL؛ الباقي ÷160.",
+      "why_ar": "(1) احسب الحجم في أول ساعة (4 فترات × ربع ساعة): (10 زائد 20 زائد 40 زائد 80) × 0.25 = 37.5 مل. (2) الحجم المتبقي: 250 ناقص 37.5 = 212.5 مل عند سرعة ثابتة 160 مل/ساعة: 212.5 ÷ 160 = 1.33 ساعة. (3) الإجمالي = 1 ساعة زائد 1.33 ساعة = ≈ 2.3 ساعة!",
       "wrong": {
-        "B": "نسيت إن المعدل بيوصل 160 mL/h بعد ساعة.",
-        "C": "لو 10 mL/h طول الوقت.",
-        "D": "أطول من الحساب الصح (≈2.3 h): 37.5 mL في أول ساعة ثم الباقي بـ160 mL/h.",
-        "E": "نسي الساعة الأولى."
+        "B": "4 h overestimates infusion duration substantially.\n4 ساعات مبالغ فيها.",
+        "C": "25 h assumes running the whole bag at the starting rate of 10 mL/h.\n25 ساعة بافتراض البقاء على 10 مل/ساعة.",
+        "D": "3 h miscalculates remaining volume or step duration.\n3 ساعات خطأ حسابي.",
+        "E": "1.56 h ignores the slow 1-hour ramp-up phase (250 ÷ 160 = 1.56 h).\n1.6 ساعة تجاهلت أول ساعة تصاعدية."
       },
-      "trap_ar": "ينسى إن الساعة الأولى بطيئة.",
+      "trap_ar": "لازم تحوّل 15 دقيقة إلى 0.25 ساعة قبل ما تضرب في مل/ساعة!",
       "source": "IVIG-type titration",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Calculate volume infused each 15-min (0.25 h) step until hitting max 160 mL/h: 10×0.25 = 2.5 mL, 20×0.25 = 5 mL, 40×0.25 = 10 mL, 80×0.25 = 20 mL. Total in first 1 hour = 37.5 mL. (2) Remaining volume = 250 − 37.5 = 212.5 mL, infused at 160 mL/h: 212.5 ÷ 160 = 1.33 h. (3) Total infusion time = 1 h plus 1.33 h = 2.33 h (≈ 2.3 hours)!",
+      "rule_en": "Step-up infusion time = sum (rate × step_duration_h) for ramp steps, then remaining volume ÷ max_rate.",
+      "rule_ar": "وقت التسريب المتصاعد = احسب حجم كل خطوة تدريجية الأول، ثم الباقي ÷ أقصى سرعة.",
+      "trap_en": "Always convert 15 min = 0.25 h before multiplying by mL/h—forgetting gives 4× too much ramp volume!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-020",
@@ -5986,17 +6031,22 @@
         "E": "60 mg BID"
       },
       "ans": "A",
-      "why_ar": "مجموع 7200–9000 mg؛ أخذ 840 → الباقي ÷60 ≈ 106–136 يوم.",
+      "why_ar": "(1) الجرعة التراكمية المستهدفة لوزن 60 كجم (120 إلى 150 مجم/كجم) = 7,200 إلى 9,000 مجم. (2) ما أخذه في أول 4 أسابيع (28 × 30) = 840 مجم؛ المتبقي = 6,360 إلى 8,160 مجم. (3) الجرعة الجديدة = 1 مجم/كجم/يوم = 60 مجم/يوم (30 مجم مرتين يومياً)؛ المدة الباقية = 106 إلى 136 يوماً (حوالي 4 شهور إضافية!).",
       "wrong": {
-        "B": "جرعة قليلة ومدة طويلة.",
-        "C": "قليل جدًا؛ المطلوب 60 mg/يوم.",
-        "D": "مش وصل cumulative.",
-        "E": "120 mg/يوم = 2 mg/kg، ضعف المطلوب."
+        "B": "30 mg/day for 1 year gives 10,950 mg extra (~196 mg/kg total—excessive).\nسنة كاملة بجرعة 30 أعلى من المطلوب.",
+        "C": "10 mg daily does not match the ordered 1 mg/kg/day (60 mg/day).\n10 مجم يومياً لا تطابق 1 مجم/كجم.",
+        "D": "Stopping after 4 weeks leaves only 14 mg/kg—guaranteed acne relapse.\nالتوقف بعد 4 أسابيع بيرجع حب الشباب فوراً.",
+        "E": "60 mg BID = 120 mg/day (2 mg/kg/day)—double the intended dose!\n60 مجم مرتين ضعف الجرعة المطلوبة."
       },
-      "trap_ar": "ينسى cumulative.",
+      "trap_ar": "متنساش تطرح كمية أول 4 أسابيع (840 مجم) قبل القسمة على 60 مجم يومياً!",
       "source": "Isotretinoin monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Target cumulative isotretinoin dose for 60 kg (120 to 150 mg/kg) = 7,200 to 9,000 mg total. (2) Dose taken during first 4 weeks (28 days × 30 mg/day) = 840 mg. Remaining = 6,360 to 8,160 mg. (3) Next dose = 1 mg/kg/day = 60 mg/day = 30 mg BID. Remaining days = 6,360 ÷ 60 = 106 days to 8,160 ÷ 60 = 136 days (≈ 3.5 to 4.5 months, i.e., ~4 more months)!",
+      "rule_en": "Isotretinoin cumulative goal = 120 to 150 mg/kg total minus mg already taken, then ÷ daily mg.",
+      "rule_ar": "حساب كورس الأيزوتريتينوين = (الوزن × 120 إلى 150 مجم) ناقص المأخوذ ÷ الجرعة اليومية الجديدة.",
+      "trap_en": "Subtract the initial 4-week lower-dose induction phase (840 mg) before dividing by the maintenance daily dose (60 mg)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-032",
@@ -6010,17 +6060,22 @@
         "E": "To recruit faster only"
       },
       "ans": "B",
-      "why_ar": "التسجيل = شفافية.",
+      "why_ar": "(1) تسجيل التجارب السريرية مسبقاً قبل بدئها بيضمن الشفافية عشان النتائج السلبية أو غير المرغوبة ما تتخبّاش، فبيقلل انحياز النشر (Publication bias) وانحياز الانتقاء في الإبلاغ عن النتائج.",
       "wrong": {
-        "A": "التسجيل مش شرط تمويل أساسي.",
-        "C": "الهدف شفافية مش دعاية.",
-        "D": "مالوش علاقة بالمدة.",
-        "E": "مش الهدف الأساسي."
+        "A": "Trial registration is an ethics/transparency requirement, not a grant-funding source.\nمش للحصول على تمويل.",
+        "C": "It prevents selective marketing spin rather than serving as marketing.\nمش للتسويق.",
+        "D": "Registration does not shorten clinical trial duration.\nمش لتقصير مدة التجربة.",
+        "E": "Recruitment visibility is secondary—core rationale is reducing publication/selective reporting bias.\nتقليل انحياز النشر هو الهدف الأساسي."
       },
-      "trap_ar": "none.",
+      "trap_ar": "التسجيل المسبق بيسمح للباحثين بكشف التجارب المخفية أو أي تغيير في نقطة النهاية الأساسية!",
       "source": "ICMJE",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Prospective registration of clinical trials (e.g., ClinicalTrials.gov) BEFORE enrollment begins ensures transparency so negative or unfavorable trials cannot quietly disappear—reducing PUBLICATION BIAS and SELECTIVE OUTCOME REPORTING bias!",
+      "rule_en": "Prospective clinical trial registration purpose = reduce publication bias and selective reporting bias.",
+      "rule_ar": "الهدف من تسجيل التجارب السريرية مسبقاً = تقليل انحياز النشر والإبلاغ الانتقائي عن النتائج.",
+      "trap_en": "Negative trials are less likely to be published—public registration lets reviewers spot missing trials and changed primary endpoints!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-033",
@@ -6034,17 +6089,22 @@
         "E": "Spectrum bias"
       },
       "ans": "E",
-      "why_ar": "اختلاف شدة المرض.",
+      "why_ar": "(1) تطبيق اختبار تم التحقق منه على مرضى شديدي الخطورة (العناية المركزة ICU) على كل أقسام المستشفى (درجات أخف وأوسع) بيسبب انحياز الطيف (Spectrum bias) — أداء الاختبار بيتغير مع اختلاف شدة المرض!",
       "wrong": {
-        "A": "خاص بتذكر المرضى في case-control.",
-        "B": "تحيز من انسحاب المشاركين.",
-        "C": "متغير تالت؛ هنا المشكلة اختلاف طيف المرضى.",
-        "D": "تحيز الفحص المبكر (screening) في حساب البقاء."
+        "A": "Recall bias happens when cases remember past exposures differently from controls.\nانحياز التذكر في الدراسات الاسترجاعية.",
+        "B": "Attrition bias arises from unequal loss to follow-up between study arms.\nانحياز التسرب من الدراسة.",
+        "C": "Confounding occurs when a third variable distorts an exposure-outcome association.\nالالتباس من متغير ثالث.",
+        "D": "Lead-time bias creates an illusion of longer survival purely from earlier screening diagnosis.\nانحياز زمن التقدم يخص الفحص المبكر."
       },
-      "trap_ar": "selection.",
+      "trap_ar": "فرّق بين Spectrum bias (اختلاف شدة المرض) وLead-time bias (الوهم الناتج عن التشخيص المبكر!).",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Applying a diagnostic test validated in a narrow SEVERE spectrum (ICU patients) to a broad DIFFERENT spectrum (all general wards with milder disease) introduces SPECTRUM BIAS—test performance (sensitivity/specificity/PPV) shifts unpredictably across differing disease severity!",
+      "rule_en": "Test validated in severe/ICU group applied to general/mild population = SPECTRUM BIAS.",
+      "rule_ar": "اختبار تم تقييمه في حالات شديدة (ICU) وتطبيقه على عامة المرضى = انحياز الطيف (Spectrum bias).",
+      "trap_en": "Don't confuse with lead-time bias (earlier screening detection appearing to prolong survival without changing death date!).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-035",
@@ -6058,17 +6118,22 @@
         "E": "When the CI bound for the difference does not cross the pre-set non-inferiority margin"
       },
       "ans": "E",
-      "why_ar": "المقارنة بالـ margin.",
+      "why_ar": "(1) في تجارب عدم الدونية (Non-inferiority)، الدواء الجديد يُعتبر غير أدنى من القياسي لما حد فترة الثقة (95% CI) للفرق بين العلاجين ما يعدّيش حد عدم الدونية المحدد مسبقاً (Non-inferiority margin)!",
       "wrong": {
-        "A": "ده معيار التفوق مش عدم الدونية.",
-        "B": "السعر مش معيار إحصائي.",
-        "C": "تساوي التقدير مش كفاية؛ المهم حد الفترة الثقة.",
-        "D": "ده equivalence/no difference."
+        "A": "p < 0.05 for superiority tests superiority, not non-inferiority.\nده اختبار التفوق مش عدم الدونية.",
+        "B": "Price never determines statistical non-inferiority.\nالسعر ليس معياراً إحصائياً.",
+        "C": "Point estimates alone ignore statistical uncertainty (must inspect the CI bound).\nالتقدير النقطي لوحده لا يكفي.",
+        "D": "CI including zero means \"no statistically significant difference,\" NOT automatically proving non-inferiority (CI might still cross the margin!).\nكون الصفر داخل CI لا يثبت عدم الدونية لو الحد عدّى الـ Margin."
       },
-      "trap_ar": "CI includes 0.",
+      "trap_ar": "فرّق: التفوق (Superiority) = CI لا يشمل الصفر؛ عدم الدونية (Non-inferiority) = CI لا يعبر الـ Margin!",
       "source": "EBM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In a NON-INFERIORITY trial, the new drug is judged non-inferior when the relevant boundary of the 95% confidence interval (CI) for the treatment difference does NOT cross the pre-specified non-inferiority margin!",
+      "rule_en": "Non-inferiority trial success = 95% CI bound does NOT cross the pre-set non-inferiority margin.",
+      "rule_ar": "نجاح تجربة Non-inferiority = عدم تجاوز حد فترة الثقة 95% لحد عدم الدونية المحدد مسبقاً.",
+      "trap_en": "Contrast superiority (95% CI excludes zero / p < 0.05) vs non-inferiority (95% CI stays inside the pre-specified margin)!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-041",
@@ -6082,17 +6147,22 @@
         "E": "Wrong units: epoetin is dosed in units; clarify with prescriber"
       },
       "ans": "E",
-      "why_ar": "وحدات.",
+      "why_ar": "(1) الإيبويتين ألفا (Epoetin) بيتحسب بالوحدات الدولية (Units) مش بالمليجرام أبداً! كتابة \"400 mg\" خطأ وحدات خطير جداً — لازم التواصل الفوري مع الطبيب للتوضيح.",
       "wrong": {
-        "A": "المشكلة وحدة الجرعة مش تداخل.",
-        "B": "epoetin بالوحدات؛ mg خطأ لازم يتوضح.",
-        "C": "مرة أسبوعيًا ممكنة؛ المشكلة الوحدة (mg بدل units).",
-        "D": "المشكلة الوحدة."
+        "A": "There is no drug-drug interaction here.\nمفيش تفاعل دوائي.",
+        "B": "Wrong units on epoetin is a critical medication error.\nخطأ خطير مش طبيعي.",
+        "C": "Frequency (once weekly) is common for epoetin—the error is the UNIT (\"mg\").\nالتكرار الأسبوعي عادي؛ الغلط في الوحدة.",
+        "D": "The exact error is WRONG UNITS (\"mg\" instead of units), not simply a numeric dose tweak.\nالمشكلة الأساسية هي خطأ الوحدة."
       },
-      "trap_ar": "dose too high.",
+      "trap_ar": "راجع الوحدات دايماً (mg ولا mcg ولا units)!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Epoetin alfa (erythropoiesis-stimulating agent) is dosed in INTERNATIONAL UNITS (units), NEVER milligrams (mg)! Writing \"400 mg\" is a severe WRONG-UNITS error—clarify immediately with the prescriber!",
+      "rule_en": "Drugs dosed in UNITS (never mg!): insulin, epoetin, heparin, penicillin G (some forms), vitamin D IU.",
+      "rule_ar": "أدوية تُحسب بالوحدات (مش مجم): إنسولين، إيبويتين، هيبارين، فيتامين D.",
+      "trap_en": "Always scan prescriptions for wrong units (mg vs mcg vs units)—one of the deadliest PEBC dispensing checks!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-043",
@@ -6106,17 +6176,22 @@
         "E": "18 hours"
       },
       "ans": "C",
-      "why_ar": "25+50+75+100+125+150+175+200 = 900 mg على 8 فترات × 30 دقيقة.",
+      "why_ar": "(1) السرعة بتزيد 50 مجم/ساعة كل نص ساعة (0.5 h). احسب الكمية في كل نص ساعة: 25 ثم 50 ثم 75 ثم 100 ثم 125 ثم 150 ثم 175 ثم 200 = 900 مجم بالظبط! (2) عدد الفترات = 8 فترات × نص ساعة = 4 ساعات كاملة!",
       "wrong": {
-        "A": "أقل من الوقت الصح (المجموع مش هيوصل 900).",
-        "B": "لسه 375 mg باقيين.",
-        "D": "أكتر من الوقت الصح.",
-        "E": "لو 50 mg/h ثابت."
+        "A": "2 hours (4 intervals) delivers only 250 mg (far short of 900 mg).\nساعتين تدي 250 مجم فقط.",
+        "B": "3 hours (6 intervals) delivers only 525 mg.\n3 ساعات تدي 525 مجم فقط.",
+        "D": "5 hours (10 intervals) delivers 1,375 mg (overshoots 900 mg).\n5 ساعات تدي 1,375 مجم.",
+        "E": "18 hours ignores the 50 mg/h step-up every 30 min (900 ÷ 50 = 18 h).\n18 ساعة تجاهلت الزيادة التدريجية."
       },
-      "trap_ar": "يحسب rate ثابت.",
+      "trap_ar": "الخيار E (18 ساعة) نسي زيادة السرعة كل نص ساعة!",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Rate increases by 50 mg/h every 30 min (0.5 h). Sum mg delivered per 0.5 h interval: 25 + 50 + 75 + 100 + 125 + 150 + 175 + 200 = 900 mg! (2) Count intervals: 8 intervals × 0.5 h = 4 HOURS total!",
+      "rule_en": "Ramped dose-time calc: list mg delivered per step (rate × 0.5 h) until cumulative sum hits total ordered mg.",
+      "rule_ar": "حساب زمن التسريب المتصاعد: اجمع الكمية في كل فترة (السرعة × 0.5 ساعة) لحد ما توصل للمجموع المطلوب.",
+      "trap_en": "Option E (18 h) assumes staying forever at 50 mg/h (900 ÷ 50 = 18)! Don't forget the ramp-up!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-045",
@@ -6130,17 +6205,22 @@
         "E": "8"
       },
       "ans": "C",
-      "why_ar": "mEq × MW = mg (K monovalent).",
+      "why_ar": "(1) إجمالي البوتاسيوم اليومي = 20 mEq × 3 مرات = 60 mEq يومياً. (2) البوتاسيوم أحادي التكافؤ، فالوزن بالمجم = 60 × 39 = 2,340 مجم بوتاسيوم يومياً. (3) عدد الموز = 2,340 ÷ 602 = 3.89 ≈ 4 موزات يومياً!",
       "wrong": {
-        "A": "قليل: 60 mEq × 39 = 2340 mg ÷ 602 ≈ 4.",
-        "B": "حسبت كل جرعة لوحدها غلط؛ 60 mEq × 39 = 2340 ÷ 602 ≈ 4.",
-        "D": "ده لجرعة واحدة تقريباً.",
-        "E": "ضعف المطلوب."
+        "A": "1 banana covers less than a single 20 mEq dose (780 mg needed per dose).\nموزة واحدة أقل حتى من جرعة واحدة.",
+        "B": "12 bananas triples the required 4 bananas.\n12 موزة 3 أضعاف المطلوب.",
+        "D": "2 bananas supplies ~1,204 mg (~31 mEq), only half the daily need.\nموزتين نص الاحتياج فقط.",
+        "E": "8 bananas doubles the daily requirement (~4,816 mg).\n8 موزات ضعف المطلوب."
       },
-      "trap_ar": "يحسب جرعة واحدة.",
+      "trap_ar": "متنساش تضرب في 3 مرات (TID) قبل ما تقسم على 602!",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total daily K+ = 20 mEq × 3 (TID) = 60 mEq/day. (2) Potassium is monovalent (valence = 1), so mg = mEq × MW ÷ valence = 60 × 39 ÷ 1 = 2,340 mg K+/day. (3) Number of bananas = 2,340 ÷ 602 = 3.89 ≈ 4 bananas/day!",
+      "rule_en": "mEq to mg formula: mg = (mEq × MW) ÷ valence. For K+ (valence 1, MW 39): 1 mEq = 39 mg.",
+      "rule_ar": "تحويل mEq إلى مجم: المجم = (mEq × الوزن الجزيئي) ÷ التكافؤ. للبوتاسيوم: 1 mEq = 39 مجم.",
+      "trap_en": "Remember TID means 3 doses per day—forgetting TID gives 20 mEq = 1.3 bananas (option A!).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-049",
@@ -6154,17 +6234,22 @@
         "E": "3"
       },
       "ans": "D",
-      "why_ar": "7.5 × 0.2 = 1.5 mg.",
+      "why_ar": "(1) إجمالي الدواء المطلوب = 7.5 مل × 200 ميكروجرام/مل = 1,500 ميكروجرام = 1.5 مجم. (2) الأمبول المتوفر تركيزه 1 مجم/مل وحجمه 5.5 مل (فيه 5.5 مجم كلي!). (3) المطلوب سحبه = 1.5 مل فقط — يعني قارورة واحدة تكفي!",
       "wrong": {
-        "A": "محتاج 1.5 mL بس من المخزون، وفيال واحد فيه 5.5.",
-        "B": "زيادة كبيرة.",
-        "C": "زيادة كبيرة.",
-        "E": "زيادة؛ فيال واحد كفاية."
+        "A": "2 vials are unnecessary—1 vial contains 5.5 mg (far exceeding 1.5 mg needed).\nقارورة واحدة فيها 5.5 مجم وتكفي بزيادة.",
+        "B": "8 vials drastically overestimates stock need.\n8 قوارير خطأ حسابي كبير.",
+        "C": "5 vials is far too many.\n5 قوارير خطأ.",
+        "E": "3 vials is unnecessary since 1.5 mL comes cleanly from a single 5.5 mL vial.\nقارورة واحدة تكفي."
       },
-      "trap_ar": "units mcg/mg.",
+      "trap_ar": "انتبه: الـ 7.5 مل ده الحجم النهائي بعد التخفيف، مش حجم السحب من الأمبول (بتسحب 1.5 مل بس!).",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Total drug needed = 7.5 mL × 200 mcg/mL = 1,500 mcg = 1.5 mg. (2) Stock vial concentration = 1 mg/mL (5.5 mL vial holds 5.5 mg total!). (3) Volume needed from stock = 1.5 mg ÷ 1 mg/mL = 1.5 mL — easily obtained from 1 vial!",
+      "rule_en": "Stock vial calc: (1) convert units (mcg to mg), (2) find total mg needed, (3) divide by stock mg/mL, (4) check total mg per vial.",
+      "rule_ar": "حساب عدد القوارير: وحّد الوحدات الأول، احسب المجم المطلوب، اقسم على تركيز المخزون، وقارن بالكمية في القارورة الواحدة.",
+      "trap_en": "Watch mcg vs mg AND notice you need 7.5 mL FINAL volume, NOT 7.5 mL of stock (only 1.5 mL of stock + 6 mL diluent!).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-050",
@@ -6178,17 +6263,22 @@
         "E": "60 × 500 + 90 × 150"
       },
       "ans": "C",
-      "why_ar": "2854 mg/day → 1427 → 1450 mg/dose؛ 30 يوم.",
+      "why_ar": "(1) الجرعة اليومية = 1,650 × 1.73 = 2,854.5 مجم يومياً. (2) الجرعة الواحدة (مرتين يومياً) = 1,427.25 مجم وتتقرب لأقرب 50 مجم = 1,450 مجم للجرعة! (3) تركيبة الأقراص للجرعة الواحدة: قرصين 500 مجم (1,000) مع 3 أقراص 150 مجم (450) = 1,450 مجم! (4) عدد الجرعات الكلي: 5 أيام × 6 أسابيع × مرتين = 60 جرعة؛ المطلوب: 120 قرص 500 مجم و180 قرص 150 مجم!",
       "wrong": {
-        "A": "غلط في عدد 150: محتاج 3 حبات للجرعة × 60 = 180.",
-        "B": "احتسب 42 يوم (نسي 5 أيام/أسبوع).",
-        "D": "حسب 21 يوم بدل 30 يوم علاج.",
-        "E": "نص الكمية (حسب نص الأيام أو جرعة واحدة)."
+        "A": "120 × 150 mg gives only 1,300 mg/dose (wrong combination).\nالتركيبة دي تدي 1,300 مجم فقط.",
+        "B": "168 × 500 + 252 × 150 mistakenly uses 7 days/week (42 days) instead of 5 days/week (30 days)!\nاستخدم 7 أيام أسبوعياً بدل 5!",
+        "D": "84 × 500 + 126 × 150 uses 21 days (42 doses) instead of 30 days (60 doses).\nاستخدم 42 جرعة بدل 60.",
+        "E": "60 × 500 + 90 × 150 gives only ONCE-daily dosing (30 doses), forgetting BID!\nنسي إن الجرعة مرتين يومياً!"
       },
-      "trap_ar": "7 أيام/أسبوع.",
+      "trap_ar": "انتبه إن العلاج 5 أيام في الأسبوع فقط (30 يوماً) مش 7 أيام (42 يوماً)!",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Daily capecitabine dose = 1,650 mg/m2 × 1.73 m2 = 2,854.5 mg/day. (2) Single dose (BID) = 2,854.5 ÷ 2 = 1,427.25 mg; round to nearest 50 mg = 1,450 mg per dose! (3) Tablet combo per dose: 2 × 500 mg (1,000 mg) plus 3 × 150 mg (450 mg) = 1,450 mg! (4) Total doses = 5 days/wk × 6 wk × 2 doses/day = 60 doses. Dispense: 60 × 2 = 120 tablets of 500 mg, AND 60 × 3 = 180 tablets of 150 mg!",
+      "rule_en": "Capecitabine calc: (BSA × mg/m2/d) ÷ 2, round to nearest 50 mg using 500 + 150 mg tabs, × total doses.",
+      "rule_ar": "حساب كابيسيتابين: اضرب BSA في الجرعة واقسم على 2 وقرّب لأقرب 50 مجم بتركيبة أقراص 500 و150 واضرب في عدد الجرعات.",
+      "trap_en": "Remember ONLY 5 days/week (NOT 7 days/week = 42 days, which yields option B!).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-051",
@@ -6202,17 +6292,22 @@
         "E": "511"
       },
       "ans": "E",
-      "why_ar": "700 + (45..20)×7 = 1365 + (17.5..2.5)×7 = 490 → 2555 mg ÷ 5.",
+      "why_ar": "(1) المرحلة 1: 50 مجم × 14 يوماً = 700 مجم. (2) المرحلة 2 (تقليل 5 مجم أسبوعياً لحد 20: 45، 40، 35، 30، 25، 20): المجموع 195 × 7 = 1,365 مجم. (3) المرحلة 3 (تقليل 2.5 أسبوعياً لحد الصفر: 17.5، 15، 12.5، 10، 7.5، 5، 2.5): المجموع 70 × 7 = 490 مجم. (4) الإجمالي: 700 زائد 1,365 زائد 490 = 2,555 مجم ÷ 5 مجم = 511 قرصاً!",
       "wrong": {
-        "A": "نسي جزء كبير من الحساب.",
-        "B": "تقريب غلط؛ الإجمالي 511 بالظبط.",
-        "C": "زيادة.",
-        "D": "نسي جزء من التدريج."
+        "A": "364 tablets undercounts several taper weeks (1,820 mg total).\n364 قرص ناقص عدة أسابيع.",
+        "B": "500 tablets is short by 11 tablets (55 mg).\n500 قرص ناقص 11 قرصاً.",
+        "C": "600 tablets overcounts by 89 tablets (445 mg).\n600 قرص زيادة عن المطلوب.",
+        "D": "455 tablets misses 280 mg (56 tablets).\n455 قرص ناقص."
       },
-      "trap_ar": "ينسى الأسبوع الأخير.",
+      "trap_ar": "اكتب كل أسبوع على حدة عشان متنساش أسبوع الـ 20 أو الـ 2.5 مجم!",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Phase 1: 50 mg/day × 14 days = 700 mg. (2) Phase 2 (drop 5 mg weekly down to 20 mg: 45, 40, 35, 30, 25, 20): sum = 195 mg/week × 7 days = 1,365 mg. (3) Phase 3 (drop 2.5 mg weekly down to stop: 17.5, 15, 12.5, 10, 7.5, 5, 2.5): sum = 70 mg/week × 7 days = 490 mg. (4) Total mg = 700 + 1,365 + 490 = 2,555 mg ÷ 5 mg/tablet = 511 tablets!",
+      "rule_en": "Multi-step steroid taper calc = sum total mg across every weekly step, THEN divide by tablet strength (5 mg).",
+      "rule_ar": "حساب جدول سحب الكورتيزون = اجمع كل المجم في كل أسبوع الأول، ثم اقسم على قوة القرص (5 مجم).",
+      "trap_en": "List every single step explicitly (do not skip 20 mg or 2.5 mg!)—easy to drop one week under exam stress!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-052",
@@ -6226,17 +6321,22 @@
         "E": "56"
       },
       "ans": "D",
-      "why_ar": "280 + 490 = 770 mg ÷ 5.",
+      "why_ar": "(1) المرحلة 1: 20 مجم × 14 يوماً = 280 مجم. (2) المرحلة 2 (تقليل 2.5 أسبوعياً حتى الصفر: 17.5، 15، 12.5، 10، 7.5، 5، 2.5): المجموع 70 × 7 أيام = 490 مجم. (3) الإجمالي: 280 زائد 490 = 770 مجم ÷ 5 مجم = 154 قرصاً!",
       "wrong": {
-        "A": "قريب بس غلط؛ الحساب الصح 154.",
-        "B": "عدّ غلط لأيام الـ taper.",
-        "C": "نسي الـ 14 يوم الأولى.",
-        "E": "حسبت الأسبوعين الأولين بس."
+        "A": "140 tablets (700 mg) omits 70 mg (2 weeks of lower doses).\n140 قرص ناقص.",
+        "B": "168 tablets (840 mg) adds an extra week erroneously.\n168 قرص زيادة.",
+        "C": "98 tablets (490 mg) omits the initial 2 weeks at 20 mg/day!\n98 قرص نسي أول أسبوعين!",
+        "E": "56 tablets (280 mg) covers ONLY the first 2 weeks!\n56 قرص لأول أسبوعين فقط!"
       },
-      "trap_ar": "يحسب أسبوع 20 مرتين.",
+      "trap_ar": "الأقراص 5 مجم مقسمة لنص قرص للجرعات الكسرية، والعدد الكلي الدقيق = 154 قرصاً.",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Phase 1: 20 mg/day × 14 days = 280 mg. (2) Phase 2 (decrease 2.5 mg weekly to stop: 17.5, 15, 12.5, 10, 7.5, 5, 2.5): sum = 70 × 7 days = 490 mg. (3) Total mg = 280 + 490 = 770 mg ÷ 5 mg/tablet = 154 tablets!",
+      "rule_en": "Taper total = (20×14) + 7×(17.5+15+12.5+10+7.5+5+2.5) = 770 mg ÷ 5 mg = 154 tablets.",
+      "rule_ar": "إجمالي السحب = 280 زائد 490 = 770 مجم ÷ 5 مجم = 154 قرصاً.",
+      "trap_en": "Option D requires scored 5 mg tablets (half-tablets for 2.5, 7.5, 12.5, 17.5 mg)—total exact count = 154!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-053",
@@ -6250,17 +6350,22 @@
         "E": "20 mL"
       },
       "ans": "B",
-      "why_ar": "powder volume = 25−23 = 2 mL؛ 500,000/mL → 10 mL total → 8 mL ماء.",
+      "why_ar": "(1) احسب حجم البودرة الأول: 5,000,000 ÷ 200,000 = 25 مل حجم كلي؛ وبما إننا أضفنا 23 مل ماء، يبقى حجم البودرة = 25 ناقص 23 = 2 مل! (2) التركيز المطلوب = 250,000 وحدة لكل 0.5 مل = 500,000 وحدة/مل. (3) الحجم النهائي المطلوب = 5,000,000 ÷ 500,000 = 10 مل؛ اطرح حجم البودرة: 10 ناقص 2 = 8 مل ماء!",
       "wrong": {
-        "A": "حجم البودرة = 25−23 = 2 mL؛ 5 mL ماء → 7 mL كلي → ~714,000 وحدة/mL (أكتر من المطلوب).",
-        "C": "نسي حجم البودرة.",
-        "D": "12 mL ماء + 2 mL بودرة = 14 mL → ~357,000 وحدة/mL (أقل من 500,000 المطلوبة).",
-        "E": "غلط؛ الجرعة ÷ التركيز."
+        "A": "5 mL gives 5,000,000 ÷ 7 mL = 714,286 units/mL (too concentrated!).\n5 مل تركيزها عالي جداً.",
+        "C": "10 mL forgets to subtract the 2 mL powder volume (gives 12 mL total!).\n10 مل نسي يطرح حجم البودرة.",
+        "D": "12 mL yields 14 mL total volume (too dilute).\n12 مل مخففة زيادة.",
+        "E": "20 mL yields 22 mL total volume (far too dilute).\n20 مل مخففة جداً."
       },
-      "trap_ar": "10 mL.",
+      "trap_ar": "الخيار C (10 مل) نسي يطرح حجم البودرة (2 مل) — أشهر فخ في حسابات إذابة البودرة!",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Find powder volume (displacement!): 5,000,000 units ÷ 200,000 units/mL = 25 mL total volume. Since 23 mL water was added, POWDER VOLUME = 25 − 23 = 2 mL! (2) Desired concentration = 250,000 units / 0.5 mL = 500,000 units/mL. (3) Required total final volume = 5,000,000 ÷ 500,000 = 10 mL. Subtract powder volume: 10 − 2 = 8 mL of water!",
+      "rule_en": "Reconstitution with powder volume: Powder vol = Final vol − Diluent added; Water needed = New final vol − Powder vol.",
+      "rule_ar": "حساب حجم البودرة: حجم البودرة = الحجم النهائي ناقص الماء المضاف؛ الماء المطلوب = الحجم الجديد ناقص حجم البودرة.",
+      "trap_en": "Option C (10 mL) forgets to subtract the 2 mL powder displacement volume—classic PEBC compounding math trap!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-055",
@@ -6274,17 +6379,22 @@
         "E": "41.7 mL + 250 mL"
       },
       "ans": "A",
-      "why_ar": "C1V1 = C2V2.",
+      "why_ar": "(1) طبّق قانون التخفيف (C1 × V1 = C2 × V2): 0.75% × V1 = 0.125% × 250 مل. (2) V1 = (0.125 × 250) ÷ 0.75 = 41.7 مل من محلول 0.75%. (3) كمية المذيب للوصول لـ 250 مل: 250 ناقص 41.7 = 208.3 مل (~208 مل)!",
       "wrong": {
-        "B": "تركيز أعلى من المطلوب.",
-        "C": "C1V1: 250×0.125/0.75 = 41.7 مش 20.",
-        "D": "تركيز 0.375% أعلى بكتير.",
-        "E": "الحجم النهائي 291."
+        "B": "50 mL of 0.75% in 250 mL gives 0.15%, not 0.125%.\n50 مل بتدي تركيز 0.15% مش 0.125%.",
+        "C": "20 mL gives only 0.06%.\n20 مل بتدي 0.06%.",
+        "D": "125 mL gives 0.375%.\n125 مل بتدي 0.375%.",
+        "E": "Adding 250 mL diluent produces 291.7 mL total volume (too dilute!).\nإضافة 250 مل مذيب بيخلي الحجم 291.7 مل."
       },
-      "trap_ar": "يضيف 250.",
+      "trap_ar": "الخيار E خطأ لأنه أضاف 250 مل مذيب بدل ما يكمّل الحجم النهائي إلى 250 مل!",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Apply C1 × V1 = C2 × V2: 0.75% × V1 = 0.125% × 250 mL. (2) V1 = (0.125 × 250) ÷ 0.75 = 41.67 mL (~41.7 mL) of 0.75% stock. (3) Diluent volume (\"qs to 250 mL\") = 250 − 41.7 = 208.3 mL (~208 mL) diluent!",
+      "rule_en": "Dilution formula: C1V1 = C2V2; Diluent = Final Volume (V2) − Stock Volume (V1).",
+      "rule_ar": "معادلة التخفيف: C1V1 = C2V2؛ وحجم المذيب = الحجم النهائي ناقص حجم المحلول المركز.",
+      "trap_en": "Option E (\"41.7 mL + 250 mL diluent\") adds 250 mL instead of filling UP TO 250 mL (gives 291.7 mL = wrong concentration!).",
+      "gold": true
     },
     {
       "id": "RQ-CALC-056",
@@ -6298,17 +6408,22 @@
         "E": "25 + 25"
       },
       "ans": "C",
-      "why_ar": "alligation: 0.5 : 1.",
+      "why_ar": "(1) بطريقة الـ Alligation للوصول لـ 2% من محلولي 1% و2.5%: (2) أجزاء 1% = (2.5 ناقص 2.0) = 0.5 جزء؛ أجزاء 2.5% = (2.0 ناقص 1.0) = 1.0 جزء؛ المجموع = 1.5 جزء. (3) الحجوم لـ 50 مل: من 1% = 50 × 0.5 ÷ 1.5 = 16.7 مل؛ ومن 2.5% = 50 × 1.0 ÷ 1.5 = 33.3 مل!",
       "wrong": {
-        "A": "مقلوب؛ هيطلع 1.5%.",
-        "B": "معكوس ويدي تركيز أقل من 2%.",
-        "D": "alligation: أجزاء 0.5 و1 → 1/3 و2/3.",
-        "E": "نص ونص = 1.75%، مش 2%."
+        "A": "Backwards! More 1% than 2.5% produces 1.5%, NOT 2.0%.\nمعكوسة! دي بتدي 1.5% مش 2%.",
+        "B": "40 mL of 1% + 10 mL of 2.5% gives only 1.3%.\nدي بتدي 1.3%.",
+        "D": "10 mL of 1% + 40 mL of 2.5% gives 2.2%.\nدي بتدي 2.2%.",
+        "E": "Equal parts (25 + 25) give the exact midpoint 1.75%, not 2%.\nكميات متساوية بتدي المتوسط 1.75%."
       },
-      "trap_ar": "مقلوب.",
+      "trap_ar": "الخيار A عكس الكميتين؛ دايماً اتأكد الهدف أقرب لأي تركيز!",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Use ALLIGATION MEDIAL/ALTERNATE: target = 2%, low = 1%, high = 2.5%. (2) Parts of 1% = |2.5 − 2.0| = 0.5 parts; Parts of 2.5% = |2.0 − 1.0| = 1.0 part. Total parts = 1.5! (3) Volumes for 50 mL: 1% = 50 × (0.5 ÷ 1.5) = 16.7 mL; 2.5% = 50 × (1.0 ÷ 1.5) = 33.3 mL!",
+      "rule_en": "Alligation sanity check: target 2% is closer to 2.5% than 1%, so you MUST need MORE 2.5% (33.3 mL) than 1% (16.7 mL)!",
+      "rule_ar": "تأكد منطقي للـ Alligation: الهدف 2% أقرب لـ 2.5% من 1%، فلازم نحتاج كمية أكبر من 2.5% (33.3 مل)!",
+      "trap_en": "Option A reverses the two volumes—always sanity-check which strength the target sits closer to!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-058",
@@ -6322,17 +6437,22 @@
         "E": "900 kcal"
       },
       "ans": "D",
-      "why_ar": "IV dextrose 3.4 kcal/g.",
+      "why_ar": "(1) لتر واحد (1,000 مل) من دكستروز 10% يحتوي على 100 جم دكستروز. (2) كل جرام دكستروز وريدي يدي 3.4 سعرة: 100 × 3.4 = 340 سعرة حرارية (kcal)!",
       "wrong": {
-        "A": "4 kcal/g للكربوهيدرات الأكل.",
-        "B": "ده عدد الجرامات مش السعرات؛ ×3.4.",
-        "C": "نص القيمة؛ 100 g × 3.4 = 340.",
-        "E": "استخدم 9 kcal/g (للدهون)."
+        "A": "400 kcal wrongly multiplies by 4 kcal/g instead of 3.4 kcal/g.\nضرب في 4 بدل 3.4.",
+        "B": "100 is the grams of dextrose, not calories.\n100 دي وزن الجرامات مش السعرات.",
+        "C": "170 kcal is for 1 L of D5W (50 g), not D10W.\n170 سعرة دي للتر دكستروز 5%.",
+        "E": "900 kcal would be 100 g of pure lipid (9 kcal/g), not dextrose.\n900 سعرة دي للدهون مش دكستروز."
       },
-      "trap_ar": "4 kcal/g.",
+      "trap_ar": "الخيار A (400 سعرة) استخدم 4 kcal/g بدل 3.4 kcal/g للدكستروز الوريدي!",
       "source": "PN",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) 1 L (1,000 mL) of D10W (10% w/v dextrose) contains 10 g / 100 mL × 10 = 100 g dextrose. (2) IV dextrose monohydrate yields 3.4 kcal/g: 100 g × 3.4 kcal/g = 340 kcal!",
+      "rule_en": "1 L D10W = 100 g dextrose × 3.4 kcal/g = 340 kcal. (1 L D5W = 50 g × 3.4 = 170 kcal!)",
+      "rule_ar": "لتر دكستروز 10% = 100 جم × 3.4 = 340 سعرة. (لتر 5% = 50 جم × 3.4 = 170 سعرة!).",
+      "trap_en": "Option A (400 kcal) mistakenly uses oral carb 4 kcal/g instead of IV dextrose 3.4 kcal/g!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-059",
@@ -6346,17 +6466,22 @@
         "E": "mOsm/L = g/L × 1000"
       },
       "ans": "A",
-      "why_ar": "ضرب عدد الجزيئات (NaCl = 2) أهم خطوة؛ و×1000 عشان mOsm.",
+      "why_ar": "(1) قانون الأسموزية باللتر (mOsm/L): (الوزن بالجرام في اللتر ÷ الوزن الجزيئي MW) × عدد الأيونات/الجزيئات المتفككة × 1,000! (2) مثال: كلوريد الصوديوم NaCl بيتفكك لجزيئين (صوديوم وكلوريد)، أما الدكستروز فمش بيتفكك (جزيء واحد).",
       "wrong": {
-        "B": "مقلوبة.",
-        "C": "دي معادلة غلط تخلط mEq؛ الصح g/L ÷ MW × عدد الجزيئات × 1000.",
-        "D": "لازم نقسم على MW ونضرب في عدد الجزيئات × 1000.",
-        "E": "ناقص القسمة على الوزن الجزيئي وعدد الجزيئات."
+        "B": "MW ÷ g is inverted and omits dissociation/mOsm conversion.\nمعادلة مقلوبة وناقصة.",
+        "C": "mEq × valence applies to millimoles/valence, not milliosmolarity (mOsm/L).\nمش معادلة الأسموزية.",
+        "D": "Multiplying g × MW is dimensionally incorrect.\nغلط في الأبعاد الرياضية.",
+        "E": "Omitting MW and particle count fails to yield mOsm/L.\nبتتجاهل الوزن الجزيئي وعدد الأيونات."
       },
-      "trap_ar": "ينسى particles.",
+      "trap_ar": "متنساش تضرب في عدد الأيونات (NaCl = 2، CaCl2 = 3، دكستروز = 1) وفي 1,000!",
       "source": "Calculation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Milliosmolarity (mOsm/L) = (g/L ÷ MW) × (number of dissociated particles/species per molecule) × 1,000! (2) Example: NaCl dissociates into 2 particles (Na+ and Cl−), whereas dextrose does NOT dissociate (1 particle).",
+      "rule_en": "mOsm/L = (g/L ÷ MW) × i (number of particles) × 1,000.",
+      "rule_ar": "الأسموزية mOsm/L = (جم/لتر ÷ الوزن الجزيئي) × عدد الجزيئات المتفككة × 1,000.",
+      "trap_en": "Always multiply by the number of dissociated particles (NaCl = 2, CaCl2 = 3, dextrose = 1) AND by 1,000 to convert Osm to mOsm!",
+      "gold": true
     },
     {
       "id": "RQ-CALC-060",
@@ -25307,5 +25432,5 @@
       "auditNote": ""
     }
   ],
-  "goldEnrichedCount": 415
+  "goldEnrichedCount": 440
 }
