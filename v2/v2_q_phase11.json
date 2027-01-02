@@ -8321,17 +8321,22 @@
         "E": "Pacemaker"
       },
       "ans": "C",
-      "why_ar": "high-risk بس.",
+      "why_ar": "(1) حسب توصيات الوقاية من التهاب شغاف القلب (IE) قبل إجراءات الأسنان، الفئات الأعلى خطورة فقط هي اللي بتحتاج مضاد حيوي وقائي: صمام قلب صناعي، تاريخ IE سابق، عيوب خلقية معينة بالقلب، أو زراعة قلب مع اعتلال صمامي.",
       "wrong": {
-        "A": "مش indication للوقاية قبل الأسنان؛ الوقاية للصمامات الصناعية والـ endocarditis السابق بس.",
-        "B": "مش indication للوقاية قبل الأسنان؛ الوقاية للصمامات الصناعية والـ endocarditis السابق بس.",
-        "D": "مش كفاية؛ بس الفئات عالية الخطورة.",
-        "E": "مش indication للوقاية قبل الأسنان؛ الوقاية للصمامات الصناعية والـ endocarditis السابق بس."
+        "A": "Hypertension does not require endocarditis prophylaxis.\nارتفاع الضغط لا يحتاج وقاية IE.",
+        "B": "Coronary artery stents do NOT require dental IE prophylaxis.\nدعامات الشرايين التاجية لا تحتاج وقاية IE.",
+        "D": "Routine heart murmurs (including mitral valve prolapse without prosthetic material) no longer require IE prophylaxis.\nاللغط العادي لا يحتاج وقاية IE.",
+        "E": "Pacemakers/ICDs do NOT require routine dental IE prophylaxis.\nمنظم ضربات القلب لا يحتاج وقاية IE."
       },
-      "trap_ar": "stent/pacemaker.",
+      "trap_ar": "دعامات القلب، منظم الضربات، ارتخاء الصمام الميترالي، واللغط العادي مش محتاجين مضاد وقائي قبل الأسنان!",
       "source": "AHA 2021 (used in Canada)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Per AHA/Canadian dental IE prophylaxis guidelines, ONLY HIGHEST-RISK cardiac conditions require antibiotic prophylaxis before invasive dental procedures (gingival manipulation/periapical perforation): (a) prosthetic heart valve or prosthetic material used for valve repair, (b) prior infective endocarditis, (c) specific unrepaired/recent congenital heart disease, and (d) cardiac transplant recipients developing cardiac valvulopathy.",
+      "rule_en": "Dental IE prophylaxis ONLY for: prosthetic valve, prior IE, select congenital heart disease, or cardiac transplant with valvulopathy. (Amoxicillin 2 g PO 30 to 60 min pre-procedure.)",
+      "rule_ar": "وقاية IE قبل الأسنان فقط لـ: صمام صناعي، IE سابق، عيوب خلقية محددة، وزراعة قلب مع اعتلال صمامي (أموكلسيسيلين 2 جم قبلها بـ 30 إلى 60 دقيقة).",
+      "trap_en": "Stents, pacemakers, MVP, and routine murmurs do NOT need dental IE prophylaxis anymore!",
+      "gold": true
     },
     {
       "id": "RQ-ID-052",
@@ -8345,17 +8350,22 @@
         "E": "Mosquitoes"
       },
       "ans": "B",
-      "why_ar": "HCV = دم (IDU أكتر حاجة).",
+      "why_ar": "(1) في كندا، فيروس الكبد الوبائي C بينتقل أساساً عبر الدم — وأكتر سبب للعدوى الجديدة هو مشاركة أدوات حقن المخدرات (الإبر والسرنجات).",
       "wrong": {
-        "A": "نادر لـ HCV.",
-        "C": "ده HAV/HEV.",
-        "D": "مش طريق انتقال.",
-        "E": "مش بينتقل بالبعوض."
+        "A": "Sexual transmission of HCV is much less efficient than percutaneous blood exposure (though possible in higher-risk contexts).\nالنقل الجنسي أقل بكتير من الدم.",
+        "C": "Food and water transmit hepatitis A and E, not HCV.\nالأكل والمياه ينقلان A وE مش C.",
+        "D": "Breastfeeding is generally safe in HCV unless nipples are cracked/bleeding.\nالرضاعة الطبيعية آمنة غالباً إلا لو الحلمة متشققة وبتنزف.",
+        "E": "HCV is NOT mosquito-borne.\nHCV لا ينقله البعوض."
       },
-      "trap_ar": "sexual (ده HBV).",
+      "trap_ar": "فرّق: A وE = أكل ومياه؛ B = دم وجنس ومن الأم للوليد؛ C = دم (مشاركة الإبر أساساً).",
       "source": "PHAC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In Canada, Hepatitis C virus (HCV) is transmitted primarily via percutaneous BLOOD exposure—specifically SHARING drug-injection equipment (needles, syringes, cookers, pipes), accounting for the majority of new infections!",
+      "rule_en": "Main HCV transmission route in Canada = Sharing drug-injection equipment (blood-borne).",
+      "rule_ar": "أشهر طريقة انتقال لـ HCV في كندا = مشاركة أدوات حقن المخدرات (منقول بالدم).",
+      "trap_en": "Contrast hepatitis viruses: Hep A/E = fecal-oral (food/water); Hep B = sexual + vertical + blood; Hep C = blood (injection equipment primarily)!",
+      "gold": true
     },
     {
       "id": "RQ-ID-061",
@@ -8369,17 +8379,22 @@
         "E": "Check lipids"
       },
       "ans": "C",
-      "why_ar": "anti-TNF = reactivation TB/HBV.",
+      "why_ar": "(1) قبل بدء إنفليكسيماب (أو أي دواء بيولوجي مضاد لـ TNF)، لازم فحص الدرن الكامن (TST أو IGRA مع أشعة صدر) وفحص الكبد الوبائي B لمنع إعادة تنشيط الدرن أو الفيروس بشكل قاتل.",
       "wrong": {
-        "A": "live ممنوع أثناء.",
-        "B": "مش الأولوية؛ الأهم TB وHBV.",
-        "D": "لازم فحص TB والتهاب كبد B.",
-        "E": "مش الأولوية."
+        "A": "Live vaccines are strictly contraindicated AFTER starting infliximab.\nاللقاحات الحية ممنوعة تماماً بعد بدء إنفليكسيماب.",
+        "B": "HbA1c does not screen for the critical infectious reactivation risks of anti-TNF therapy.\nالسكر التراكمي مش فحص البدء المطلوب.",
+        "D": "Skipping TB/HBV screening before anti-TNF is dangerously negligent.\nبدء إنفليكسيماب بدون فحص خطير جداً.",
+        "E": "Lipids are not the key pre-infliximab requirement (lipids monitor JAK inhibitors/tocilizumab).\nالدهون مش الفحص الأساسي لـ infliximab."
       },
-      "trap_ar": "live vaccine.",
+      "trap_ar": "اللقاحات الحية ممنوعة بعد بدء إنفليكسيماب؛ تتاخد قبل البدء بـ 4 أسابيع على الأقل لو مطلوبة.",
       "source": "CRA; Remicade PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Before initiating infliximab (or ANY anti-TNF biologic), screen for LATENT TUBERCULOSIS (TST or IGRA plus chest X-ray) AND HEPATITIS B (HBsAg, anti-HBc, anti-HBs), because anti-TNF blockade can trigger fatal TB or HBV reactivation!",
+      "rule_en": "Pre-infliximab mandatory screening = Latent TB (TST/IGRA + CXR) AND Hepatitis B serology.",
+      "rule_ar": "الفحص الإلزامي قبل إنفليكسيماب = الدرن الكامن (TST/IGRA مع أشعة صدر) وفحص الكبد الوبائي B.",
+      "trap_en": "Option A (\"live vaccines after first dose\") is backwards and dangerous—give needed live vaccines BEFORE starting anti-TNF (>=4 wk prior), never after!",
+      "gold": true
     },
     {
       "id": "RQ-ID-068",
@@ -8393,17 +8408,22 @@
         "E": "Never exposed"
       },
       "ans": "D",
-      "why_ar": "anti-HBc = تعرض طبيعي؛ anti-HBs لوحده = تطعيم.",
+      "why_ar": "(1) اقرأ تحاليل الكبد الوبائي B خطوة خطوة: (أ) HBsAg سلبي = مفيش عدوى نشطة حالياً؛ (ب) anti-HBs إيجابي = عنده مناعة؛ (ج) anti-HBc إيجابي = اتعرض للفيروس طبيعياً قبل كده (التطعيم بيدي anti-HBs فقط عمره ما يدي anti-HBc!). النتيجة: عدوى سابقة وشفيت (مناعة طبيعية).",
       "wrong": {
-        "A": "HBsAg هيبقى موجب.",
-        "B": "HBsAg هيبقى موجب.",
-        "C": "التطعيم مابيعملش anti-HBc.",
-        "E": "فيه antibodies."
+        "A": "Acute infection requires positive HBsAg (and IgM anti-HBc).\nالعدوى الحادة لازم HBsAg إيجابي.",
+        "B": "Chronic infection requires persistent positive HBsAg (>6 months).\nالعدوى المزمنة لازم HBsAg إيجابي.",
+        "C": "Vaccination produces isolated anti-HBs+ with NEGATIVE anti-HBc!\nالتطعيم بيدي anti-HBs إيجابي بس وanti-HBc لازم يكون سلبي.",
+        "E": "Never-exposed patients are negative for ALL three markers.\nغير المتعرض بيكون سلبي في التحاليل التلاتة."
       },
-      "trap_ar": "vaccinated.",
+      "trap_ar": "ملاحظة مهمة: حتى اللي شفي (anti-HBc إيجابي) ممكن الفيروس ينشط عنده تاني مع أدوية زي rituximab!",
       "source": "PHAC; CDC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Decode HBV serology step by step: (a) HBsAg NEGATIVE = NO active infection (rules out acute/chronic); (b) anti-HBs POSITIVE = immune; (c) anti-HBc (core) POSITIVE = prior NATURAL infection (vaccine only produces anti-HBs, NEVER anti-HBc!). Therefore: PAST RESOLVED INFECTION (natural immunity).",
+      "rule_en": "HBV serology: Vaccinated = anti-HBs+ ONLY. Resolved past infection = HBsAg−, anti-HBs+, anti-HBc+. Chronic = HBsAg+ (>6 mo).",
+      "rule_ar": "تحاليل HBV: متطعم = anti-HBs إيجابي فقط؛ شفي من عدوى سابقة = HBsAg سلبي، anti-HBs إيجابي، anti-HBc إيجابي؛ مزمن = HBsAg إيجابي.",
+      "trap_en": "Important biologic/chemo nuance: even with resolved past infection (anti-HBc+), strong immunosuppressants (e.g., rituximab) still carry HBV reactivation risk!",
+      "gold": true
     },
     {
       "id": "RQ-ID-101",
@@ -8417,17 +8437,22 @@
         "E": "Start antibiotics"
       },
       "ans": "A",
-      "why_ar": "HBV دم/جنس.",
+      "why_ar": "(1) الكبد الوبائي B بينتقل عبر الدم والجنس ومن الأم للجنين (مش بالأكل!). النصائح الأساسية: تجنب الكحول والأدوية الضارة بالكبد، ممارسة جنسية آمنة، عدم مشاركة أدوات الحلاقة/الأسنان/الإبر، وتطعيم المخالطين في البيت والشريك الجنسي.",
       "wrong": {
-        "B": "ده HAV.",
-        "C": "سام للكبد.",
-        "D": "لازم تجنب الكحول والأدوية الضارة بالكبد والحماية.",
-        "E": "فيروس."
+        "B": "Hepatitis A and E are food-borne; HBV is blood/sexual/perinatal.\nاللي بينتقل بالأكل هو A وE مش B.",
+        "C": "High-dose acetaminophen risks severe worsening hepatic necrosis in acute hepatitis.\nالأسيتامينوفين بجرعة عالية خطير جداً على الكبد الملتهب.",
+        "D": "Transmission precautions and alcohol avoidance are essential.\nتجنب الكحول وإجراءات منع العدوى ضرورية.",
+        "E": "HBV is a virus, so antibacterial antibiotics do not treat it.\nالفيروس مش بيتعالج بمضاد حيوي."
       },
-      "trap_ar": "none.",
+      "trap_ar": "أوعى تنصح بأسيتامينوفين جرعة عالية أو مضاد حيوي (95% من الكبار بيشفوا لوحدهم).",
       "source": "PHAC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Acute hepatitis B is transmitted via blood, sexual contact, and perinatally (NOT food!). Key counselling: strictly avoid alcohol and unnecessary hepatotoxic drugs, practice safer sex (condoms), do not share razors/toothbrushes/needles, and ensure HOUSEHOLD and SEXUAL contacts are vaccinated against HBV.",
+      "rule_en": "Acute HBV counselling = avoid alcohol/hepatotoxins + safe sex + vaccinate household/sexual contacts (blood/sex-borne, NOT food).",
+      "rule_ar": "نصائح HBV الحاد = تجنب الكحول والأدوية الضارة بالكبد مع جنسية آمنة وتطعيم المخالطين والشريك.",
+      "trap_en": "Never tell an acute HBV patient to take high-dose acetaminophen or antibiotics (acute HBV in adults resolves spontaneously in ~95%!).",
+      "gold": true
     },
     {
       "id": "RQ-ID-126",
@@ -8441,17 +8466,22 @@
         "E": "Hepatitis B (adults ~5%)"
       },
       "ans": "B",
-      "why_ar": "HBV مزمن في الرضّع، HCV في البالغين.",
+      "why_ar": "(1) في البالغين، الكبد الوبائي C بيتحول لعدوى مزمنة في ~75 إلى 85% من الحالات — أعلى بكتير من B في البالغين (~5% مزمن، رغم إن B في الرضع ~90% مزمن!). أما A وE فغالباً حاد ويشفى لوحده.",
       "wrong": {
-        "A": "حاد غالبًا.",
-        "C": "حاد بس.",
-        "D": "HCV غالباً مزمن.",
-        "E": "5% بس في البالغين."
+        "A": "Hepatitis E is usually acute self-limited (high risk of fulminant failure in pregnancy; chronic only in severe immunosuppression).\nالكبد E غالباً حاد ويشفى لوحده.",
+        "C": "Hepatitis A NEVER becomes chronic.\nالكبد A لا يصبح مزمناً أبداً.",
+        "D": "HCV clearly becomes chronic in the majority of adults.\nHCV يتحول لمزمن في أغلب البالغين.",
+        "E": "Only ~5% of adults with acute HBV become chronic (contrast ~90% of infants!).\nفقط ~5% من البالغين مع B يتحول لمزمن."
       },
-      "trap_ar": "HBV.",
+      "trap_ar": "انتبه للعمر: في الكبار HCV الأكثر إزماناً؛ في الرضع HBV (~90%)!",
       "source": "PHAC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In ADULTS, HEPATITIS C (HCV) progresses to chronic infection in ~75% to 85% of cases—far higher than HBV in adults (~5% chronic, though perinatal/infant HBV is ~90% chronic!). Hepatitis A and E generally cause acute self-limited infection in immunocompetent adults.",
+      "rule_en": "Chronicity in ADULTS: HCV (~75 to 85%) >> HBV (~5% in adults; ~90% in infants). Hep A/E = acute self-limited.",
+      "rule_ar": "التحول لمزمن في البالغين: HCV (~75 إلى 85%) أعلى بكتير من HBV (~5% في الكبار مقابل ~90% في الرضع).",
+      "trap_en": "Classic age-twist trap: in ADULTS = HCV is highest; in INFANTS/neonates = HBV is ~90% chronic!",
+      "gold": true
     },
     {
       "id": "RQ-ID-127",
@@ -8492,17 +8522,22 @@
         "E": "Squeeze and apply bleach"
       },
       "ans": "B",
-      "why_ar": "أول حاجة غسيل بالماية والصابون، وبعدين تبليغ فوري وتقييم (HBV، HCV، HIV PEP خلال ساعات). مفيش PEP لـ HCV بس فيه متابعة وعلاج بدري.",
+      "why_ar": "(1) بعد الوخز بإبرة ملوثة بدم مريض كبد وبائي C، أول خطوة فورية هي غسل الجرح فوراً بالماء والصابون (سيب الدم ينزل لوحده برفق — ممنوع العصر أو استخدام الكلور!). (2) وبعدها التبليغ فوراً والتقييم الطبي والمتابعة المخبرية (مفيش وقاية بعد التعرض PEP لـ HCV، بس بيتعالج ويشفى بالأدوية المضادة للفيروس لو ظهرت العدوى).",
       "wrong": {
-        "A": "غلط: لازم إسعاف فوري وتبليغ وتقييم للتعرض.",
-        "C": "غلط: الانتظار بيضيّع فرصة PEP لـ HIV/HBV.",
-        "D": "غلط: المضادات الحيوية مش بتفيد للفيروسات.",
-        "E": "غلط: العصر والمبيض بيأذوا الأنسجة ومش موصى بيهم."
+        "A": "Ignoring an HCV needle-stick misses crucial baseline testing, reporting, and follow-up.\nالتجاهل يضيع المتابعة الطبية.",
+        "C": "Do not wait for symptoms—report immediately for baseline testing and exposure assessment.\nممنوع الانتظار لظهور الأعراض.",
+        "D": "Antibiotics have no role against viral hepatitis C or HIV.\nالمضاد الحيوي لا يفيد الفيروسات.",
+        "E": "Squeezing damages tissue and bleach is caustic; wash gently with soap and water only.\nالعصر والكلور يضران الجرح."
       },
-      "trap_ar": "نسيان أبسط خطوة (الغسيل).",
+      "trap_ar": "ممنوع تعصر مكان الوخز أو تحط كلور على الجرح!",
       "source": "PHAC occupational exposure guidelines · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) After a needle-stick injury involving a source with HCV, the FIRST immediate action is to WASH the wound thoroughly with soap and water (allow gentle free bleeding; do NOT squeeze/milk the wound or apply caustic bleach!). (2) Immediately afterward, report the exposure per workplace protocol for urgent medical evaluation (baseline/follow-up serology for HBV, HCV, HIV—note there is NO post-exposure prophylaxis for HCV, though DAAs cure it early if seroconversion occurs, and HIV/HBV PEP may apply if risk warrants).",
+      "rule_en": "Needle-stick injury FIRST step = wash immediately with soap and water (NO squeezing, NO bleach), then report/assess urgently.",
+      "rule_ar": "أول خطوة بعد وخز الإبرة = اغسل فوراً بالماء والصابون (ممنوع العصر أو الكلور) ثم أبلغ وقيّم فوراً.",
+      "trap_en": "Never squeeze/express a needle-stick (damages tissue/worsens inoculation!) and never pour bleach onto skin!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-003",
@@ -8516,17 +8551,22 @@
         "E": "Tacrolimus"
       },
       "ans": "E",
-      "why_ar": "grapefruit = CYP3A4 معوي → tacrolimus/simvastatin/felodipine يعلوا.",
+      "why_ar": "(1) عصير الجريب فروت بيثبط إنزيم CYP3A4 في الأمعاء بشكل لا رجعة فيه، فبيرفع مستوى دواء Tacrolimus بشكل خطير جداً (سمية كلى وأعصاب وبوتاسيوم عالي!). (2) باقي الأدوية (راميبريل، ميتفورمين، برافاستاتين، روسوفاستاتين) ملهاش تفاعل مهم مع الجريب فروت.",
       "wrong": {
-        "A": "مش substrate لـCYP3A4.",
-        "B": "مش بيتكسر بـCYP3A4؛ مفيش تداخل.",
-        "C": "pravastatin مش بيتكسّر بـCYP3A4، فمفيش تداخل مهم مع الجريب فروت.",
-        "D": "rosuvastatin مش substrate مهم لـCYP3A4، فالتداخل بسيط."
+        "A": "Ramipril is not a major CYP3A4 substrate affected by grapefruit juice.\nراميبريل مش بيتفاعل مع الجريب فروت.",
+        "B": "Metformin is renally excreted without CYP metabolism.\nميتفورمين يُطرح بالكلى.",
+        "C": "Pravastatin is NOT metabolized via CYP3A4 (grapefruit-safe statin).\nبرافاستاتين آمن مع الجريب فروت.",
+        "D": "Rosuvastatin is NOT a major CYP3A4 substrate (minimal grapefruit effect).\nروسوفاستاتين آمن نسبياً مع الجريب فروت."
       },
-      "trap_ar": "أي statin.",
+      "trap_ar": "تذكر: pravastatin وrosuvastatin آمنين مع الجريب فروت عكس simvastatin.",
       "source": "Interactions",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Grapefruit juice irreversibly inhibits intestinal CYP3A4 (and affects OATP/P-gp), markedly raising blood levels of TACROLIMUS (risking severe nephrotoxicity, neurotoxicity, hyperkalemia, and over-immunosuppression!). (2) Ramipril, metformin, pravastatin, and rosuvastatin lack clinically significant CYP3A4 grapefruit interactions.",
+      "rule_en": "Major grapefruit (CYP3A4) interactions = Tacrolimus, cyclosporine, simvastatin/atorvastatin, felodipine/nifedipine, colchicine, amiodarone.",
+      "rule_ar": "أخطر تفاعلات الجريب فروت (CYP3A4) = tacrolimus وcyclosporine وsimvastatin وfelodipine وcolchicine وamiodarone.",
+      "trap_en": "Remember statin differences: pravastatin & rosuvastatin are NOT CYP3A4-dependent (safe with grapefruit), unlike simvastatin/lovastatin/atorvastatin!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-018",
@@ -8540,17 +8580,22 @@
         "E": "Heparin fridge"
       },
       "ans": "A",
-      "why_ar": "الأدوية البيولوجية في التلاجة؛ heparin room temp.",
+      "why_ar": "(1) الأدوية البيولوجية/الببتيدية زي octreotide وglatiramer وevolocumab وepoetin لازم تتحفظ بالثلاجة (2 إلى 8 درجات)، مع سماح محدود بحرارة الغرفة حسب كل منتج (زي evolocumab 30 يوم وglatiramer شهر). (2) في المقابل، الهيبارين (وLMWH زي enoxaparin) بيتحفظ في حرارة الغرفة!",
       "wrong": {
-        "B": "التجميد بيبوظ البروتينات.",
-        "C": "الإريثروبويتين تلاجة 2–8°C.",
-        "D": "كلهم تلاجة (مع سماح محدود بحرارة الغرفة).",
-        "E": "الهيبارين بيتخزن في حرارة الغرفة."
+        "B": "Freezing permanently denatures biologic proteins and ruins injectables.\nالتجميد يتلف الأدوية البيولوجية نهائياً.",
+        "C": "Epoetin alfa requires refrigeration (2 to 8 degrees C).\nإيبويتين يحتاج ثلاجة.",
+        "D": "Biologics/peptides require cold-chain refrigeration for long-term storage.\nالأدوية دي تحتاج ثلاجة للتخزين الأساسي.",
+        "E": "Standard unfractionated heparin is stored at room temperature, not strictly refrigerated.\nالهيبارين العادي بحرارة الغرفة."
       },
-      "trap_ar": "heparin fridge.",
+      "trap_ar": "ممنوع تجميد أي من الأدوية البيولوجية أو الهيبارين!",
       "source": "PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Biologic/peptide injectables—octreotide, glatiramer, evolocumab, and epoetin—MUST be stored refrigerated (2 to 8 degrees C), though each permits a defined limited room-temperature excursion (e.g., evolocumab 30 days, glatiramer 1 month, octreotide short-term). (2) By contrast, unfractionated HEPARIN (and LMWHs like enoxaparin) are stored at ROOM temperature!",
+      "rule_en": "Biologics/peptides (octreotide, glatiramer, evolocumab, epoetin) = REFRIGERATE (limited RT allowed). Heparin / enoxaparin = ROOM TEMP.",
+      "rule_ar": "الأدوية البيولوجية (octreotide وglatiramer وevolocumab وepoetin) = ثلاجة. الهيبارين = حرارة الغرفة.",
+      "trap_en": "Never freeze biologics or heparin!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-021",
@@ -8564,17 +8609,22 @@
         "E": "Avoid grapefruit juice (CYP3A4/P-gp inhibition); BP, SCr, K and Mg are monitored"
       },
       "ans": "E",
-      "why_ar": "cyclosporine: nephrotoxicity، HTN، hyperkalemia، hypomagnesemia، gingival hyperplasia، hirsutism. narrow therapeutic index فما يغيرش البراند.",
+      "why_ar": "(1) السيكلوسبورين (Cyclosporine) دواء ضيق المدى العلاجي بيتكسر بـ CYP3A4 وP-gp: ممنوع عصير الجريب فروت (بيرفع مستواه بشكل سام!)، ولازم نتابع الضغط والكرياتينين (سمية كلى) والبوتاسيوم (ارتفاع) والماغنسيوم (انخفاض). وممنوع التبديل بين الماركات بحرية!",
       "wrong": {
-        "A": "ناقص وغلط؛ المتابعة الأهم الضغط والكرياتينين والبوتاسيوم والماغنسيوم والمستوى، وتجنّب الجريب فروت.",
-        "B": "غلط؛ يرفع المستوى بشكل غير متوقع.",
-        "C": "نطاقه العلاجي ضيق (NTI)؛ تغيير الماركة لازم بمتابعة المستوى.",
-        "D": "cyclosporine عنده تداخلات كتير جدًا (CYP3A4/P-gp)، فمش صحيح."
+        "A": "Blood glucose alone ignores critical nephrotoxicity, hypertension, electrolyte shifts, and trough levels.\nمتابعة السكر فقط بتتجاهل الكلى والضغط والأملاح.",
+        "B": "Grapefruit juice spikes cyclosporine to dangerously toxic levels—must AVOID!\nالجريب فروت بيرفع سمية السيكلوسبورين جداً.",
+        "C": "Neoral (microemulsion) and Sandimmune (non-microemulsion) are NOT interchangeable without level monitoring.\nالماركات غير قابلة للتبديل العشوائي لاختلاف الامتصاص.",
+        "D": "Cyclosporine has extensive, severe CYP3A4/P-gp drug interactions.\nالسيكلوسبورين مليان تفاعلات دوائية خطيرة."
       },
-      "trap_ar": "brand interchange.",
+      "trap_ar": "فرّق: السيكلوسبورين يعمل تضخم لثة وزيادة شعر؛ تاكروليموس يعمل سكري أكتر ورعشة.",
       "source": "CPS · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Cyclosporine is a narrow-therapeutic-index immunosuppressant metabolized by CYP3A4 and P-gp: AVOID grapefruit juice (spikes toxic levels!) and monitor blood pressure, serum creatinine (nephrotoxicity!), potassium (hyperkalemia!), magnesium (hypomagnesemia!), lipids, and trough concentrations. Do NOT switch brands freely without monitoring (bioavailability differs).",
+      "rule_en": "Cyclosporine counselling = AVOID grapefruit; do NOT switch brands freely; monitor trough level, BP, SCr, ↑ K+, ↓ Mg2+ (+ gingival hyperplasia/hirsutism).",
+      "rule_ar": "نصائح السيكلوسبورين = تجنب الجريب فروت، لا تبدل الماركات عشوائياً، تابع الضغط والكرياتينين والبوتاسيوم (يعلى) والماغنسيوم (يقل).",
+      "trap_en": "Remember the classic oral/skin side effects: gingival hyperplasia + hirsutism (unlike tacrolimus, which causes hair loss and higher DM risk!).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-027",
@@ -8588,17 +8638,22 @@
         "E": "Decreases cyclosporine"
       },
       "ans": "D",
-      "why_ar": "amiodarone inhibitor واسع (warfarin، digoxin، statins، cyclosporine).",
+      "why_ar": "(1) الأميودارون مثبط واسع للإنزيمات (CYP3A4 وP-gp وغيرهم). مع السيكلوسبورين بيرفع مستوى السيكلوسبورين بشكل واضح ويزود سمية الكلى؛ فلازم نتابع مستوى الدواء ووظائف الكلى ونعدل الجرعة.",
       "wrong": {
-        "A": "التداخل مش بيعمل هبوط سكر؛ الخطر سمية كلوية من ارتفاع cyclosporine.",
-        "B": "الاتجاه بالعكس: amiodarone هو اللي بيرفع cyclosporine (يثبط CYP3A4/P-gp).",
-        "C": "فيه تداخل مهم: ارتفاع cyclosporine → سمية كلى.",
-        "E": "العكس: amiodarone بيثبط CYP3A4/P-gp فبيرفع cyclosporine."
+        "A": "Hypoglycemia is not the mechanism of this interaction.\nهبوط السكر ليس أثر التفاعل.",
+        "B": "Amiodarone inhibits cyclosporine clearance, NOT the reverse.\nالأميودارون هو اللي بيرفع السيكلوسبورين مش العكس.",
+        "C": "This is a clinically important high-severity interaction.\nالتفاعل خطير ومهم سريرياً.",
+        "E": "Amiodarone INHIBITS CYP3A4/P-gp, so it RAISES (never decreases) cyclosporine levels.\nأميودارون بيرفع السيكلوسبورين مش بيخفضه."
       },
-      "trap_ar": "يعكس الاتجاه.",
+      "trap_ar": "أشهر 4 ضحايا للأميودارون: الوارفارين، الديجوكسين (اقطع النص)، سيمفاستاتين (حد أقصى 20)، وسيكلوسبورين/تاكروليموس!",
       "source": "CPS · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Amiodarone is a broad inhibitor of CYP3A4, CYP2C9, CYP2D6, and P-gp. Combining it with cyclosporine significantly INCREASES cyclosporine levels, raising nephrotoxicity and neurotoxicity risk—monitor cyclosporine trough levels and renal function closely and adjust dose!",
+      "rule_en": "Amiodarone + Cyclosporine = ↑ cyclosporine levels (CYP3A4/P-gp inhibition); monitor trough + SCr closely.",
+      "rule_ar": "أميودارون مع سيكلوسبورين = يرفع مستوى السيكلوسبورين (تابع المستوى ووظائف الكلى).",
+      "trap_en": "Classic amiodarone inhibitor quartet: Warfarin (cut ~30 to 50%), Digoxin (cut ~50%), Simvastatin (max 20 mg), Cyclosporine/Tacrolimus!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-072",
@@ -8612,17 +8667,22 @@
         "E": "Phenytoin (enzyme inducer)"
       },
       "ans": "E",
-      "why_ar": "cyclosporine substrate لـ CYP3A4/P-gp: المحفزات (phenytoin، carbamazepine، rifampin، St John's wort) بتقلّله ورفض العضو. المثبطات (azoles، macrolides، grapefruit) بتعلّيه وسمية كلى.",
+      "why_ar": "(1) الفينيتوين (Phenytoin) محفز قوي لإنزيم CYP3A4 وP-gp، فبيسرّع تكسير السيكلوسبورين ويخفض مستواه جداً في الدم وبيعرض المريض لخطر رفض العضو المزروع! (محفزات أخرى: carbamazepine وrifampin ونبتة سانت جون).",
       "wrong": {
-        "A": "غلط: alendronate مالوش تداخل مع cyclosporine.",
-        "B": "غلط: donepezil مش بيأثر على cyclosporine.",
-        "C": "غلط: acetaminophen مش محفز إنزيمات، فمش هو السبب في نقص تأثير الدوا.",
-        "D": "غلط: ampicillin مش محفز إنزيمي."
+        "A": "Alendronate does not induce CYP3A4.\nأليندرونات مش محفز إنزيمات.",
+        "B": "Donepezil does not induce CYP3A4.\nدونيبيزيل مش محفز إنزيمات.",
+        "C": "Acetaminophen does not significantly lower cyclosporine levels.\nأسيتامينوفين لا يخفض السيكلوسبورين.",
+        "D": "Ampicillin is not a CYP3A4 inducer.\nأمبيسيلين مش محفز إنزيمات."
       },
-      "trap_ar": "نسيان إن المحفزات بتقلّل المستوى.",
+      "trap_ar": "تذكر: المثبطات تسبب سمية كلى؛ المحفزات تسبب رفض العضو المزروع!",
       "source": "Cyclosporine monograph · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) PHENYTOIN is a potent CYP3A4 and P-gp INDUCER—accelerating cyclosporine clearance, slashing blood levels, and risking ACUTE TRANSPLANT REJECTION! (Other classic inducers: carbamazepine, rifampin, St. John's wort, phenobarbital.)",
+      "rule_en": "Cyclosporine/tacrolimus ↓ levels (rejection risk!) = CYP3A4 inducers (phenytoin, carbamazepine, rifampin, St. John's wort).",
+      "rule_ar": "أدوية تخفض السيكلوسبورين (خطر رفض العضو) = المحفزات (phenytoin وcarbamazepine وrifampin وSt. John's wort).",
+      "trap_en": "Remember: inhibitors (azoles, macrolides, diltiazem, grapefruit, amiodarone) cause TOXICITY; inducers (phenytoin, rifampin, carbamazepine, SJW) cause REJECTION!",
+      "gold": true
     },
     {
       "id": "RQ-END-030",
@@ -8636,17 +8696,22 @@
         "E": "Obesity"
       },
       "ans": "D",
-      "why_ar": "ESKD وT1DM.",
+      "why_ar": "(1) مثبطات SGLT2 ممنوعة في السكري من النوع الأول (خطر الحماض الكيتوني DKA مع سكر طبيعي!)، ومش بتُبدأ في مرضى الغسيل الكلوي/الفشل الكلوي النهائي (ESKD).",
       "wrong": {
-        "A": "هبوط القلب دلالة لاستخدامه (بيقلل الدخول للمستشفى).",
-        "B": "مناسب وفيه فايدة قلبية.",
-        "C": "الـ CKD دلالة (بيحمي الكلى).",
-        "E": "مناسب وبينزّل الوزن شوية."
+        "A": "Heart failure (HFrEF and HFpEF) is a major INDICATION for SGLT2i.\nفشل القلب داعي استخدام قوي مش مانع.",
+        "B": "ASCVD is a major INDICATION for SGLT2i.\nأمراض القلب والشرايين داعي استخدام قوي.",
+        "C": "CKD with eGFR 45 mL/min/1.73m2 is a major INDICATION for SGLT2i (cardiorenal protection!).\nقصور الكلى عند 45 داعي استخدام لحماية الكلى.",
+        "E": "Obesity benefits from modest weight loss with SGLT2i.\nالسمنة بتستفيد من خفض الوزن مع SGLT2i."
       },
-      "trap_ar": "CKD.",
+      "trap_ar": "تحديث مهم جداً: فشل القلب وأمراض الشرايين والكلى (eGFR 45) مش موانع؛ دي أصلاً أهم دواعي SGLT2i!",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) SGLT2 inhibitors (empagliflozin, dapagliflozin, canagliflozin) are CONTRAINDICATED in TYPE 1 diabetes (markedly elevated euglycemic DKA risk!) and generally NOT initiated on DIALYSIS/ESKD (severe loss of glycemic efficacy / unapproved per monograph).",
+      "rule_en": "SGLT2i contraindications = Type 1 DM (DKA risk!) and Dialysis/ESKD (note: HF, ASCVD, and CKD eGFR 45 are INDICATIONS!).",
+      "rule_ar": "موانع SGLT2i = السكري نوع 1 (خطر DKA) والغسيل الكلوي (أما فشل القلب وASCVD والكلى eGFR 45 فهي أصلاً دواعي استخدام!).",
+      "trap_en": "Big modern update: HF, ASCVD, and CKD (eGFR 20 to 45+) are NOT contraindications—they are strong guideline INDICATIONS for SGLT2 inhibitors!",
+      "gold": true
     },
     {
       "id": "RQ-END-059",
@@ -8660,17 +8725,22 @@
         "E": "Orlistat"
       },
       "ans": "A",
-      "why_ar": "repaglinide لأ.",
+      "why_ar": "(1) الأدوية المثبتة لتأخير تطور ما قبل السكري لسكري النوع التاني (بعد نمط الحياة): ميتفورمين، أكاربوز، ليراجلوتيد، وأورليستات. أما Repaglinide فمش مثبت لتأخير السكري.",
       "wrong": {
-        "B": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "C": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "D": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء).",
-        "E": "عبارة صحيحة، فمش هي الإجابة (السؤال بيدوّر على الاستثناء)."
+        "B": "Metformin IS proven in DPP to delay T2DM onset (especially BMI >=35, age <60, prior GDM).\nميتفورمين مثبت بوضوح لتأخير السكري.",
+        "C": "Acarbose reduced progression in the STOP-NIDDM trial.\nأكاربوز مثبت لتأخير السكري.",
+        "D": "Liraglutide (and semaglutide) strongly lowers T2DM progression in obesity/prediabetes.\nليراجلوتيد مثبت لتأخير السكري.",
+        "E": "Orlistat modestly delayed T2DM in the XENDOS trial.\nأورليستات أظهر تأخيراً في دراسة XENDOS."
       },
-      "trap_ar": "orlistat.",
+      "trap_ar": "محفزات الإنسولين (زي repaglinide) بتعمل هبوط سكر ومش مناسبة لمرحلة ما قبل السكري.",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Evidence supports lifestyle modification (#1), metformin, acarbose, liraglutide (GLP-1 RA), and orlistat in delaying progression from prediabetes to T2DM. REPAGLINIDE (short-acting meglitinide secretagogue) has NOT been shown to prevent/delay diabetes progression.",
+      "rule_en": "Prediabetes delay evidence = Lifestyle (#1) + metformin, acarbose, liraglutide, orlistat (NOT repaglinide!).",
+      "rule_ar": "تأخير السكري في ما قبل السكري = نمط حياة أولاً، ثم ميتفورمين أو أكاربوز أو ليراجلوتيد أو أورليستات (وليس repaglinide).",
+      "trap_en": "Also watch hypoglycemia risk—secretagogues (sulfonylureas/meglitinides) are inappropriate for prediabetes prevention!",
+      "gold": true
     },
     {
       "id": "RQ-END-076",
@@ -8711,17 +8781,22 @@
         "E": "Discard after 7 days"
       },
       "ans": "A",
-      "why_ar": "pen storage.",
+      "why_ar": "(1) أقلام ليراجلوتيد (Saxenda) تُحفظ بالثلاجة (2 إلى 8 درجات) قبل أول استخدام. بعد أول استخدام تُحفظ لمدة 30 يوماً في حرارة الغرفة (30 درجة أو أقل) أو في الثلاجة (ممنوع التجميد!).",
       "wrong": {
-        "B": "الحرارة العالية بتبوظه.",
-        "C": "قبل الاستخدام في التلاجة.",
-        "D": "التجميد بيبوّظ البروتين.",
-        "E": "30 يوم بعد الفتح."
+        "B": "Extreme car temperatures ruin peptide biologics quickly.\nحرارة العربية بتتلف الدواء فوراً.",
+        "C": "Unopened pens require cold-chain refrigeration.\nالأقلام المقفولة لازم ثلاجة.",
+        "D": "Freezing permanently denatures liraglutide.\nالتجميد يتلف الدواء نهائياً.",
+        "E": "In-use stability is 30 days, not 7 days.\nصلاحية القلم بعد الاستخدام 30 يوماً مش 7 أيام."
       },
-      "trap_ar": "none.",
+      "trap_ar": "قارن: Ozempic صلاحية الفتح 56 يوماً (8 أسابيع)؛ Saxenda وVictoza 30 يوماً فقط!",
       "source": "Saxenda PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Liraglutide (Saxenda/Victoza) pens MUST be stored refrigerated (2 to 8 degrees C) BEFORE first use. After first use, store for up to 30 DAYS either at room temperature (<=30 degrees C) or in the refrigerator (never freeze!).",
+      "rule_en": "Saxenda (liraglutide) storage: Fridge (2 to 8 C) unopened; 30 days at <=30 C or fridge after first use.",
+      "rule_ar": "تخزين Saxenda: ثلاجة قبل الفتح؛ 30 يوماً بحرارة الغرفة (حتى 30 درجة) أو الثلاجة بعد أول استخدام.",
+      "trap_en": "Contrast Ozempic (semaglutide): 56 days (8 weeks) after first use vs Saxenda/Victoza (liraglutide): 30 days!",
+      "gold": true
     },
     {
       "id": "RQ-END-100",
@@ -8735,17 +8810,22 @@
         "E": "BMI ≥30, or ≥27 with weight-related comorbidity, as adjunct to lifestyle"
       },
       "ans": "E",
-      "why_ar": "Obesity Canada: BMI ≥30 أو ≥27 مع comorbidity.",
+      "why_ar": "(1) حسب إرشادات السمنة الكندية (Obesity Canada)، أدوية السمنة (بجانب نمط الحياة) تُستخدم عند مؤشر كتلة جسم (BMI) 30 فأكثر، أو 27 فأكثر مع مرض مرتبط بالسمنة (زي الضغط أو السكري أو الكوليسترول أو انقطاع التنفس أثناء النوم).",
       "wrong": {
-        "A": "مش المعيار؛ المعيار BMI ≥30 أو ≥27 مع مرض مرتبط.",
-        "B": "أقل من كده مسموح.",
-        "C": "≥30 أو ≥27 مع أمراض.",
-        "D": "مش لكل الأوزان."
+        "A": "Waist circumference alone does not establish anti-obesity drug eligibility.\nمحيط الخصر لوحده مش معيار الصرف.",
+        "B": "BMI >=35 with comorbidity reflects bariatric surgery cutoffs, not pharmacotherapy.\n35 ده رقم الجراحة مش الأدوية.",
+        "C": "BMI >=25 without comorbidities is overweight—managed with lifestyle first.\n25 لوحده وزن زائد بيتعالج بنمط الحياة.",
+        "D": "Drugs require meeting specific BMI/comorbidity thresholds.\nالأدوية مش لأي وزن."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الأرقام المعتمدة: أدوية = 30 (أو 27 مع مرض)؛ جراحة السمنة = 40 (أو 35 مع مرض).",
       "source": "Obesity Canada 2020",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Per Obesity Canada guidelines, anti-obesity pharmacotherapy (adjunct to nutrition/exercise/behaviour therapy) is indicated for adults with BMI >=30 kg/m2, OR BMI >=27 kg/m2 WITH at least one weight-related comorbidity (e.g., hypertension, T2DM, dyslipidemia, OSA).",
+      "rule_en": "Obesity Canada pharmacotherapy threshold = BMI >=30, OR BMI >=27 with weight-related comorbidity (adjunct to lifestyle).",
+      "rule_ar": "شروط أدوية السمنة بكندا = BMI 30 فأكثر، أو 27 فأكثر مع مرض مصاحب مرتبط بالوزن.",
+      "trap_en": "Memorize the classic Canadian cutoffs: pharmacotherapy = 30 / 27+comorbidity; bariatric surgery = generally 40 / 35+comorbidity (or >=30 T2DM)!",
+      "gold": true
     },
     {
       "id": "RQ-END-138",
@@ -8759,17 +8839,22 @@
         "E": "Gliclazide"
       },
       "ans": "D",
-      "why_ar": "Diabetes Canada: لو الهدف وزن، GLP-1 RA (أو SGLT2i) أحسن. sulfonylurea وTZD والإنسولين بيزودوا الوزن. sitagliptin محايد.",
+      "why_ar": "(1) حسب Diabetes Canada، لو مريضة سكري نوع تاني على ميتفورمين لسه A1C عالي وعندها زيادة وزن، أفضل إضافة هي GLP-1 RA (زي semaglutide): بينزل السكر التراكمي بقوة، وبينزل الوزن، بدون هبوط سكر، وبيحمي القلب كمان!",
       "wrong": {
-        "A": "غلط: acarbose محايد تقريباً وتأثيره على الوزن صغير جداً.",
-        "B": "غلط: الإنسولين بيزوّد الوزن ومش أول إضافة هنا.",
-        "C": "غلط: pioglitazone بيزوّد الوزن واحتباس السوائل.",
-        "E": "غلط: gliclazide بيزوّد الوزن والهبوط."
+        "A": "Acarbose is weight-neutral with GI gas/bloating, not a strong weight-loss add-on.\nأكاربوز محايد للوزن.",
+        "B": "Insulin NPH promotes weight GAIN and hypoglycemia.\nإنسولين NPH بيزود الوزن ويسبب هبوط سكر.",
+        "C": "Pioglitazone causes weight GAIN and fluid retention.\nبيوجليتازون بيزود الوزن ويحبس سوائل.",
+        "E": "Gliclazide (sulfonylurea) causes weight GAIN and hypoglycemia.\nجليكلازيد بيزود الوزن ويسبب هبوط سكر."
       },
-      "trap_ar": "نسيان أولوية تأثير الوزن.",
+      "trap_ar": "الإنسولين والجليكلازيد والبيوجليتازون كلهم بيزودوا الوزن!",
       "source": "Diabetes Canada 2020–2024 pharmacologic update · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Per Diabetes Canada, when weight loss is a priority alongside A1C lowering in T2DM uncontrolled on metformin, a GLP-1 RECEPTOR AGONIST (e.g., semaglutide, liraglutide) is ideal (strong A1C drop, substantial weight loss, low hypoglycemia risk, plus CV benefits for select agents!). SGLT2 inhibitors also promote modest weight loss.",
+      "rule_en": "T2DM above target + weight gain priority = ADD GLP-1 RA (strongest weight loss) or SGLT2i. Avoid weight-gain drugs (insulin, SU, TZD).",
+      "rule_ar": "سكري غير مضبوط مع زيادة وزن = أضف GLP-1 RA (أقوى إنقاص وزن) أو SGLT2i؛ تجنب الإنسولين وSU وTZD.",
+      "trap_en": "Insulin, gliclazide (SU), and pioglitazone (TZD) ALL promote weight GAIN (and SU/insulin cause hypoglycemia!).",
+      "gold": true
     },
     {
       "id": "RQ-END-141",
@@ -8783,17 +8868,22 @@
         "E": "Start semaglutide for weight loss"
       },
       "ans": "A",
-      "why_ar": "Obesity Canada: الأدوية لـ BMI ≥30 أو ≥27 مع مرض مرتبط. BMI 26 من غير أمراض = نمط حياة. المشي 2 كم يومي نشاط سهل ومستدام.",
+      "why_ar": "(1) احسب مؤشر كتلة الجسم: 73 على (1.68 × 1.68) = 25.9، ومحيط خصر طبيعي بدون أمراض مصاحبة — يعني مش مؤهلة لأدوية السمنة (اللي بتحتاج 30 فأكثر، أو 27 مع مرض)! (2) الحل الصح والمستدام هو نمط الحياة: المشي 2 كم للشغل يومياً وتعديل الأكل!",
       "wrong": {
-        "B": "غلط: الحميات القاسية بتفشل وبيرجع الوزن.",
-        "C": "غلط: الاشتراك لوحده مش ضمان، والمشي للشغل أسهل وأرخص.",
-        "D": "غلط: orlistat لـ BMI ≥30 أو ≥27 مع أمراض.",
-        "E": "غلط: GLP-1 للوزن نفس شروط الـ BMI ومش مناسب هنا."
+        "B": "Crash very-low-calorie diets are unsustainable and medically inappropriate here.\nالحمية القاسية غير مستدامة وغير مناسبة.",
+        "C": "Gym membership alone is passive and less sustainable than integrating daily walking plus diet.\nاشتراك الجيم لوحده مش كافي زي دمج المشي والأكل.",
+        "D": "Orlistat requires BMI >=30 (or >=27 with comorbidity).\nأورليستات غير مناسب لـ BMI 26 بدون أمراض.",
+        "E": "Semaglutide weight-loss therapy requires BMI >=30 (or >=27 with comorbidity).\nسيماجلوتيد للتخسيس غير مناسب لـ BMI 26 بدون أمراض."
       },
-      "trap_ar": "اختيار دوا لأي حد عايز يخس.",
+      "trap_ar": "احسب BMI بنفسك قبل ما تختار أي دواء للتخسيس!",
       "source": "Obesity Canada CPG 2020 · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Check BMI: 73 / (1.68 × 1.68) = 25.9 kg/m2, with normal waist circumference (<88 cm) and NO comorbidities—she does NOT qualify for weight-loss pharmacotherapy (needs BMI >=30, or >=27 + comorbidity!). (2) Sustainable LIFESTYLE measures (daily 2 km walk to work + healthy dietary adjustments) are the safest, best first-line advice!",
+      "rule_en": "BMI ~26 + no comorbidities = LIFESTYLE FIRST (sustainable walking + diet); does NOT qualify for orlistat/semaglutide.",
+      "rule_ar": "مؤشر كتلة جسم 26 بدون أمراض = نمط الحياة فقط (مشي يومي وتعديل الأكل)؛ غير مؤهل لأدوية السمنة.",
+      "trap_en": "Always calculate BMI first before picking any weight-loss medication!",
+      "gold": true
     },
     {
       "id": "RQ-END-178",
@@ -8807,17 +8897,22 @@
         "E": "Stop metformin and start insulin"
       },
       "ans": "A",
-      "why_ar": "Diabetes Canada: مع الحاجة لدواء إضافي وفي obesity، الـ GLP-1 RA أو الـ SGLT2i بيقللوا السكر والوزن ومن غير هبوط (ومفيدين للقلب والكلى). الإنسولين خيار برضه لكن بيزود الوزن والهبوط.",
+      "why_ar": "(1) حسب Diabetes Canada، لمريض سكري بدين (BMI = 32) على ميتفورمين وجليكلازيد والتراكمي 8.4%، إضافة GLP-1 RA أو SGLT2i أفضل بكتير من البدء بإنسولين قاعدي، لأنهم بينزلوا السكر والوزن من غير هبوط سكر وليهم حماية للقلب والكلى.",
       "wrong": {
-        "B": "الـ NPH بيعمل هبوط ليلي ووزن أكتر من البدائل.",
-        "C": "جمع جليكلازيد وجليبورايد = اتنين SU، خطر هبوط.",
-        "D": "ممنوع تجمع اتنين sulfonylurea.",
-        "E": "الميتفورمين بيفضل أساس العلاج حتى مع الإنسولين."
+        "B": "Starting NPH insulin BID increases weight gain and hypoglycemia risk compared with GLP-1 RA or SGLT2i.\nإنسولين NPH مرتين بيزود الوزن وخطر الهبوط.",
+        "C": "Combining gliclazide and glyburide is unsafe duplicate therapy causing severe hypoglycemia.\nجمع جليكلازيد مع جليبورايد ازدواجية خطيرة.",
+        "D": "Adding a second sulfonylurea is contraindicated duplicate therapy.\nإضافة سلفونيل يوريا تاني خطأ تماماً.",
+        "E": "Continue metformin (foundational therapy) unless contraindicated/intolerated.\nلا توقف الميتفورمين أبداً بدون مانع."
       },
-      "trap_ar": "افتكار إن الإنسولين هو الخطوة التالية الوحيدة.",
+      "trap_ar": "ممنوع جمع اتنين سلفونيل يوريا مع بعض، وممنوع توقف ميتفورمين بدون مانع!",
       "source": "Diabetes Canada pharmacologic therapy · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Per Diabetes Canada, in an obese patient (BMI 32) on metformin + gliclazide with A1C 8.4%, adding a GLP-1 receptor agonist OR SGLT2 inhibitor is strongly preferred over starting basal insulin right away—both lower A1C without weight gain or extra hypoglycemia and offer cardiorenal benefits!",
+      "rule_en": "Obese T2DM on dual oral therapy (A1C 8.4%) = add GLP-1 RA or SGLT2i BEFORE basal insulin (weight loss, no added hypoglycemia).",
+      "rule_ar": "مريض سكري بدين بتراكمي 8.4% = أضف GLP-1 RA أو SGLT2i قبل الإنسولين القاعدي.",
+      "trap_en": "Never combine TWO sulfonylureas (option C/D—duplicate class, severe hypoglycemia!), and never stop metformin without contraindication.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-005",
@@ -8831,17 +8926,22 @@
         "E": "Normal BMI in 3 months"
       },
       "ans": "D",
-      "why_ar": "5–10% بيحسن الضغط والسكر والدهون.",
+      "why_ar": "(1) الهدف الواقعي الموصى به كبداية في كندا هو إنقاص 5% إلى 10% من الوزن الحالي (ده كافي جداً لتحسين الضغط والسكر والدهون الثلاثية!).",
       "wrong": {
-        "A": "معدل النزول مش بيستمر ثابت؛ الوزن بيثبت بعد فترة، والهدف نسبة 5–10%.",
-        "B": "لازم هدف واقعي (5–10%) لأنه بيحسّن الضغط والسكر.",
-        "C": "مستحيل وخطر؛ الهدف الواقعي 5–10% على شهور.",
-        "E": "مش واقعي؛ فايدة صحية حقيقية بتبدأ من 5–10%."
+        "A": "1 kg/week indefinitely is unrealistic and often unsustainable long term.\n1 كجم أسبوعياً للأبد غير واقعي.",
+        "B": "Setting a clear modest goal improves monitoring and adherence.\nتحديد هدف واقعي بيساعد على الالتزام.",
+        "C": "20% weight loss in 1 month is dangerously rapid.\n20% في شهر خطر جداً.",
+        "E": "Reaching normal BMI in 3 months is unrealistic for most adults with obesity.\nالوصول لوزن مثالي في 3 شهور غير واقعي."
       },
-      "trap_ar": "BMI طبيعي.",
+      "trap_ar": "تجنب الأهداف غير الواقعية أو السريعة أوي.",
       "source": "Obesity Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A realistic, evidence-based initial weight-loss target per Obesity Canada is 5% to 10% of initial body weight (sustained over 6 months)—enough to meaningfully improve blood pressure, A1C/insulin sensitivity, triglycerides, and sleep apnea!",
+      "rule_en": "Initial evidence-based weight-loss goal = 5% to 10% of baseline body weight.",
+      "rule_ar": "الهدف المبدئي الواقعي لإنقاص الوزن = 5% إلى 10% من الوزن الحالي.",
+      "trap_en": "Avoid aggressive unrealistic goals (20% in 1 mo, normal BMI in 3 mo).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-006",
@@ -8855,17 +8955,22 @@
         "E": "Take with fat-free meals only no vitamins"
       },
       "ans": "B",
-      "why_ar": "ADEK + levothyroxine.",
+      "why_ar": "(1) أورليستات (بيوقف امتصاص ~30% من الدهون) بيعمل إسهال دهني وغازات (مش إمساك!) وبيقلل امتصاص الفيتامينات الذائبة في الدهون (A وD وE وK). (2) النصائح: خد مالتي فيتامين قبل النوم بعيد عن أورليستات بساعتين على الأقل، وانتبه لأنه ممكن يقلل امتصاص levothyroxine (افصل 4 ساعات)، وراقب علامات نادرة لإصابة الكبد.",
       "wrong": {
-        "A": "بالعكس: orlistat بيعمل براز دهني وإسهال واستعجال.",
-        "C": "فيه: بيقلل امتصاص فيتامينات A,D,E,K و levothyroxine و cyclosporine.",
-        "D": "الأورليستات بيقلل امتصاص الدهون؛ مش بيزود الشهية.",
-        "E": "لازم multivitamin لأنه بيقلل امتصاص الفيتامينات الذائبة في الدهون."
+        "A": "Orlistat causes oily loose stools/flatus/fecal urgency, NOT constipation.\nأورليستات يسبب برازاً دهنياً مش إمساكاً.",
+        "C": "Orlistat has key interactions (fat-soluble vitamins, levothyroxine, cyclosporine, warfarin).\nليه تفاعلات مهمة كتير.",
+        "D": "Orlistat acts locally in the gut lumen and does NOT increase appetite.\nلا يفتح الشهية.",
+        "E": "Fat-soluble vitamin supplementation IS explicitly recommended (separated >=2 h).\nلازم تعويض الفيتامينات الذائبة في الدهون."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "افتكر كمان: أورليستات يقلل امتصاص السيكلوسبورين، ومع الوارفارين ممكن يرفع INR بسبب نقص فيتامين K!",
       "source": "Xenical PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Orlistat (gastric/pancreatic lipase inhibitor) blocks ~30% of dietary fat absorption—causing oily spotting/flatus/steatorrhea (NOT constipation!) and impairing absorption of FAT-SOLUBLE vitamins (A, D, E, K). (2) Counsel to take a multivitamin at bedtime AT LEAST 2 HOURS apart from orlistat, separate levothyroxine by >=4 h (may reduce absorption!), and watch rare severe liver injury signs.",
+      "rule_en": "Orlistat counselling = oily stools/GI upset; take ADEK multivitamin >=2 h apart (bedtime); separate levothyroxine >=4 h; rare liver injury.",
+      "rule_ar": "نصائح أورليستات = براز دهني وغازات؛ مالتي فيتامين قبل النوم بفاصل ساعتين؛ افصل levothyroxine 4 ساعات؛ وراقب أعراض الكبد النادرة.",
+      "trap_en": "Also watch cyclosporine (separate >=3 h; reduces absorption!) and warfarin (vitamin K depletion raises INR!).",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-129",
@@ -8879,17 +8984,22 @@
         "E": "Metformin was most effective in those with BMI 35 or higher and least effective in those 60 and older"
       },
       "ans": "E",
-      "why_ar": "الـ RRR أعلى في الـ BMI 35+ (53% وsignificant)، وأقل وnot significant في 60+. not significant مش معناه ضرر.",
+      "why_ar": "(1) اقرأ أرقام التحليل الفرعي بدقة: ميتفورمين خفّض خطر السكري بنسبة 53% (ذات دلالة إحصائية) مع BMI 35 فأكثر، مقابل 11% فقط (غير ذات دلالة إحصائية) في عمر 60 سنة فأكثر! (2) والأهم: \"غير ذي دلالة إحصائية\" لا يعني إنه ضار؛ بس معناه الفائدة أقل وغير مؤكدة إحصائياً في الفئة دي.",
       "wrong": {
-        "A": "الأرقام مختلفة جداً بين المجموعات.",
-        "B": "في 60+ الـ RRR كان 11% بس وnot significant، فده الأقل.",
-        "C": "النتيجة not significant مش معناها ضرر، معناها مفيش فايدة مثبتة.",
-        "D": "الـ BMI 35+ كانت أعلى فايدة (53%)، مش الأقل."
+        "A": "Results clearly differed sharply (53% vs 11%).\nالنتائج مختلفة تماماً (53% مقابل 11%).",
+        "B": "Backwards: 11% (NS) was the lowest benefit, NOT the highest.\nمعكوسة تماماً.",
+        "C": "Non-significant risk reduction does NOT prove harm!\nعدم الدلالة الإحصائية لا يثبت وجود ضرر.",
+        "D": "Backwards: 53% reduction in BMI >=35 was the strongest efficacy.\nمعكوسة تماماً."
       },
-      "trap_ar": "not significant ≠ harmful.",
+      "trap_ar": "فخ إحصائي شهير: عدم وجود دلالة إحصائية لا يعني أبداً إن الدواء ضار!",
       "source": "DPP subgroup · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Read the exact subgroup numbers carefully: metformin yielded a 53% relative risk reduction (statistically significant) in participants with BMI >=35, versus only 11% (NOT statistically significant) in those aged 60+! (2) Crucially, \"not statistically significant\" does NOT prove harm—it simply means benefit was smaller/not definitively distinguished from no effect in that subgroup.",
+      "rule_en": "DPP subgroup interpretation: Metformin BEST in BMI >=35 (and age <60 / prior GDM); weakest in age 60+. \"Not significant\" != \"harmful\".",
+      "rule_ar": "تحليل DPP الفرعي: ميتفورمين أقوى فعالية في BMI 35 فأكثر، وأقل في 60 سنة فأكثر. \"غير دال إحصائياً\" لا يعني \"ضار\".",
+      "trap_en": "Option C (\"proves metformin is harmful in seniors\") is the classic biostatistics misinterpretation trap!",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-010",
@@ -14050,5 +14160,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 448
+  "goldEnrichedCount": 470
 }
