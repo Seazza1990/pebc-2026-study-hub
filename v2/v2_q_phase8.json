@@ -2672,17 +2672,21 @@
         "E": "Continue ramipril"
       },
       "ans": "A",
-      "why_ar": "ACEi/ARB ممنوع. labetalol، nifedipine XL، methyldopa.",
+      "why_ar": "أدوية ACE inhibitors (زي ramipril) وARBs (زي losartan) ممنوعة تمامًا في الحمل لأنها بتعمل فشل كلوي شديد للجنين ونقص السائل الأمينوسي وتشوهات الجمجمة وموت الجنين! (1) نبدّل فورًا لعلاج ضغط آمن خط أول في الحمل حسب SOGC: nifedipine XL أو labetalol أو methyldopa.",
       "wrong": {
-        "B": "مش من الخيارات المفضلة في الحمل.",
-        "C": "مش من الخيارات الأولى في الحمل.",
-        "D": "ARB ممنوع في الحمل (سمية للجنين).",
-        "E": "ACEi ممنوع في الحمل (سمية كلى للجنين)."
+        "B": "Hydrochlorothiazide is not a preferred first-line oral antihypertensive over labetalol/nifedipine XL/methyldopa in pregnancy.\nمش خط أول لضغط الحمل.",
+        "C": "Verapamil is not the preferred SOGC first-line agent (nifedipine XL is the preferred CCB).\nالـ nifedipine XL هو المفضل مش verapamil.",
+        "D": "ARBs (losartan) carry the exact same severe fetal renal toxicity as ACE inhibitors—contraindicated.\nدواء losartan بنفس خطورة ramipril وممنوع في الحمل.",
+        "E": "Continuing ramipril risks fatal fetal renal dysplasia and oligohydramnios.\nالاستمرار على ramipril خطر جدًا على الجنين."
       },
-      "trap_ar": "ARB.",
+      "trap_ar": "التبديل من ramipril إلى losartan فخ كبير—الـ ARB بنفس خطورة الـ ACEi على الجنين!",
       "source": "SOGC HTN in pregnancy",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "ACE inhibitors (ramipril) and ARBs (losartan) are strictly contraindicated in pregnancy because they cause severe fetal renal toxicity, oligohydramnios, pulmonary hypoplasia, skull hypoplasia, and fetal death! (1) Switch immediately to a pregnancy-safe first-line oral antihypertensive per SOGC: NIFEDIPINE XL, LABETALOL, or METHYLDOPA.",
+      "rule_en": "Hypertension in Pregnancy (SOGC First-Line): (1) SAFE: Labetalol, Nifedipine XL, Methyldopa. (2) CONTRAINDICATED (STOP!): ACEi, ARB, DRI (aliskiren), spironolactone.",
+      "rule_ar": "ضغط الدم في الحمل (SOGC الخط الأول): (1) آمن: labetalol، nifedipine XL، methyldopa. (2) ممنوع فورًا: ACEi، ARB، aliskiren، وspironolactone.",
+      "trap_en": "Option D (losartan) is a classic trap—switching an ACEi to an ARB keeps the exact same fetal RAAS toxicity!"
     },
     {
       "id": "RQ-WOMEN-015",
@@ -2696,17 +2700,21 @@
         "E": "Start at 30 weeks"
       },
       "ans": "B",
-      "why_ar": "SOGC.",
+      "why_ar": "حسب إرشادات SOGC الكندية، الحوامل عاليات الخطورة لتسمم الحمل بياخدوا أسبرين بجرعة صغيرة (81 إلى 162 مجم) وقت النوم، من الأسبوع 12 إلى 16 لحد الأسبوع 36 تقريبًا.",
       "wrong": {
-        "A": "الوقاية قبل 16 أسبوع، مش بعد الولادة.",
-        "C": "الجرعة 81–162 ولحد 36 أسبوع؛ الكتير = نزيف.",
-        "D": "منصوح بيه للعالي الخطورة.",
-        "E": "متأخر؛ الفايدة لو بدأ 12–16 أسبوع."
+        "A": "Postpartum initiation is far too late to prevent pre-eclampsia.\nالبداية بعد الولادة ملهاش أي فايدة للوقاية.",
+        "C": "325 mg daily throughout pregnancy is higher than recommended and raises bleeding risk.\nجرعة 325 مجم أعلى من الموصى به.",
+        "D": "Low-dose ASA IS strongly recommended for high-risk women per SOGC.\nالأسبرين بجرعة صغيرة مُوصى به بقوة.",
+        "E": "Starting at 30 weeks is far too late; start between 12 and 16 weeks.\nالأسبوع 30 متأخر جدًا؛ الصح 12 إلى 16."
       },
-      "trap_ar": "مفيش.",
+      "trap_ar": "البداية المتأخرة عند الأسبوع 30 أو بعد الولادة بتضيع الفترة الحرجة لتكون المشيمة!",
       "source": "SOGC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per SOGC guidelines, pregnant women at HIGH risk for pre-eclampsia should take LOW-DOSE ASA (81 to 162 mg) AT BEDTIME, initiated at 12 to 16 weeks gestation and continued until ~36 weeks.",
+      "rule_en": "Pre-Eclampsia Prophylaxis (SOGC): Low-dose ASA 81 to 162 mg PO at bedtime, weeks 12 to 16 through 36.",
+      "rule_ar": "الوقاية من تسمم الحمل: أسبرين 81 إلى 162 مجم عند النوم من الأسبوع 12 إلى 16 حتى 36.",
+      "trap_en": "Starting at 30 weeks (option E) or postpartum (option A) misses the critical early placental remodelling window!"
     },
     {
       "id": "RQ-WOMEN-016",
@@ -2720,17 +2728,21 @@
         "E": "Ramipril"
       },
       "ans": "C",
-      "why_ar": "SOGC: labetalol، nifedipine، methyldopa. ACEi/ARB/DRI ممنوعين (fetotoxic).",
+      "why_ar": "في كندا (SOGC)، الثلاثي الخط الأول بالفم لضغط الحمل غير الشديد هو: labetalol، nifedipine XL، وmethyldopa. (1) أدوية ACEi وARB وaliskiren ممنوعة تمامًا بسبب سميتها الشديدة على الجنين.",
       "wrong": {
-        "A": "ممنوع في الحمل (RAAS).",
-        "B": "ARB ممنوع في الحمل.",
-        "D": "مش من أول اختيار في الحمل.",
-        "E": "ACEi ممنوع في الحمل."
+        "A": "Aliskiren (direct renin inhibitor) is fetotoxic and strictly contraindicated in pregnancy.\nدواء aliskiren ممنوع في الحمل.",
+        "B": "Losartan (ARB) causes severe fetal renal injury and oligohydramnios.\nدواء losartan ممنوع في الحمل.",
+        "D": "Hydrochlorothiazide is not preferred first-line over labetalol/nifedipine XL/methyldopa.\nمش الخط الأول المفضل.",
+        "E": "Ramipril (ACE inhibitor) is severely fetotoxic and contraindicated in pregnancy.\nدواء ramipril ممنوع في الحمل."
       },
-      "trap_ar": "ACEi لأنه أول خط برا الحمل.",
+      "trap_ar": "إياك تنقل أدوية الضغط الأولى لغير الحامل (ACEi/ARB) إلى الحمل!",
       "source": "SOGC HDP 2022",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In Canada (SOGC), the three classic first-line oral antihypertensives for non-severe hypertension in pregnancy are LABETALOL, NIFEDIPINE XL, and METHYLDOPA. (1) ACE inhibitors, ARBs, and direct renin inhibitors (aliskiren) are strictly contraindicated due to severe fetotoxicity.",
+      "rule_en": "SOGC Pregnancy HTN Trio: Labetalol, Nifedipine XL, Methyldopa. STOP ACEi/ARB/Aliskiren.",
+      "rule_ar": "ثلاثي ضغط الحمل الأول في كندا: labetalol، nifedipine XL، methyldopa. أوقف ACEi وARB وaliskiren.",
+      "trap_en": "Never carry non-pregnant first-line rules (ACEi/ARB) into pregnancy!"
     },
     {
       "id": "RQ-WOMEN-021",
@@ -2744,17 +2756,21 @@
         "E": "Insulin"
       },
       "ans": "E",
-      "why_ar": "insulin أول (metformin بديل).",
+      "why_ar": "لما سكر الحمل (GDM) مش بيتظبط بالنظام الغذائي والرياضة، Diabetes Canada بتوصي بالأنسولين كخط أول مفضّل لأنه مش بيعدي المشيمة وبيحقق تحكم ممتاز! (1) الـ metformin بديل تاني مقبول (بيعدي المشيمة). ونتجنب glyburide (بيزود هبوط سكر المولود) وSGLT2i وTZDs وDPP-4i.",
       "wrong": {
-        "A": "مش مستخدم في الحمل.",
-        "B": "مش مستخدم في الحمل.",
-        "C": "مفيش بيانات أمان في الحمل.",
-        "D": "بيعدّي المشيمة وهبوط سكر للمولود؛ مش مفضل."
+        "A": "Pioglitazone is NOT recommended in pregnancy.\nدواء pioglitazone ممنوع/غير مُوصى به في الحمل.",
+        "B": "Empagliflozin (SGLT2 inhibitor) is avoided in pregnancy.\nدواء empagliflozin يُتجنب في الحمل.",
+        "C": "Sitagliptin (DPP-4 inhibitor) lacks safety data and is avoided in pregnancy.\nدواء sitagliptin يُتجنب في الحمل.",
+        "D": "Glyburide crosses the placenta and causes more neonatal hypoglycemia and macrosomia than insulin.\nدواء glyburide بيزود هبوط سكر المولود ومش مفضل."
       },
-      "trap_ar": "glyburide.",
+      "trap_ar": "ابعد عن glyburide لأنه بيزود هبوط سكر المولود وزيادة وزنه!",
       "source": "Diabetes Canada GDM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When gestational diabetes mellitus (GDM) is NOT controlled by nutrition therapy and physical activity, Diabetes Canada recommends INSULIN as the preferred FIRST-LINE pharmacotherapy because it achieves tight control and does NOT cross the placenta! (1) Metformin is an accepted second-line alternative (crosses placenta; monitor long-term counseling). Avoid glyburide (higher neonatal hypoglycemia/macrosomia), SGLT2i, TZDs, and DPP-4i!",
+      "rule_en": "GDM Pharmacotherapy (Diabetes Canada): (1) 1st-line: INSULIN (does not cross placenta). (2) Alternative: metformin. (3) Avoid glyburide, SGLT2i, DPP-4i, TZDs, GLP-1 RA.",
+      "rule_ar": "علاج سكر الحمل (Diabetes Canada): (1) الخط الأول: الأنسولين (لا يعبر المشيمة). (2) البديل: metformin. (3) تجنب glyburide وباقي الأدوية الفموية الحديثة.",
+      "trap_en": "Avoid picking glyburide (option D)—it carries higher rates of neonatal hypoglycemia and macrosomia than insulin!"
     },
     {
       "id": "RQ-WOMEN-025",
@@ -2768,17 +2784,21 @@
         "E": "A1C only"
       },
       "ans": "C",
-      "why_ar": "two-step preferred.",
+      "why_ar": "الطريقة المفضّلة في كندا (Diabetes Canada) لفحص سكر الحمل بين الأسبوع 24 و28 هي طريقة الخطوتين (two-step): (1) الخطوة 1: اختبار تحدي 50 جم جلوكوز (غير صائم) — لو أقل من 7.8 طبيعي؛ لو 11.1 أو أكثر يثبت سكر حمل فورًا! (2) الخطوة 2: لو النتيجة بين 7.8 و11.0، نعمل اختبار 75 جم جلوكوز صائم (OGTT).",
       "wrong": {
-        "A": "غير دقيق تماماً.",
-        "B": "ده أسلوب أمريكي؛ كندا 50 g ثم 75 g.",
-        "D": "مش الطريقة المعتمدة.",
-        "E": "A1C مش دقيق في الحمل لتشخيص GDM."
+        "A": "Urine glucose screening is far too insensitive for diagnosing GDM.\nتحليل السكر في البول غير دقيق أبدًا.",
+        "B": "The 100 g OGTT is a US protocol—Diabetes Canada uses a 75 g OGTT after an abnormal 50 g screen.\nالـ 100 جم بروتوكول أمريكي مش كندي.",
+        "D": "Fasting glucose alone misses many GDM cases diagnosed by post-load thresholds.\nالصائم لوحده بيفوّت حالات كتير.",
+        "E": "A1C alone is NOT recommended to screen for GDM at 24 to 28 weeks (red-cell turnover alters A1C in pregnancy).\nالسكر التراكمي مش معتمد لفحص سكر الحمل."
       },
-      "trap_ar": "100 g (US).",
+      "trap_ar": "اختبار 100 جم ده النظام الأمريكي؛ كندا بتستخدم 50 جم ثم 75 جم!",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Diabetes Canada's PREFERRED GDM screening approach at 24 to 28 weeks gestation is the TWO-STEP strategy: (1) Step 1: non-fasting 50 g oral glucose challenge test (GCT) — 1-hour PG under 7.8 mmol/L is normal; 1-hour PG of 11.1 mmol/L or HIGHER diagnoses GDM directly! (2) Step 2: if 1-hour PG is 7.8 to 11.0 mmol/L, proceed to a fasting 75 g oral glucose tolerance test (OGTT).",
+      "rule_en": "Diabetes Canada GDM Screening (24 to 28 wk, Two-Step Preferred): (1) 50 g GCT: <7.8 normal; 7.8 to 11.0 proceed to 75 g OGTT; 11.1 or higher = GDM.",
+      "rule_ar": "فحص سكر الحمل في كندا (الأسبوع 24 إلى 28، خطوتين): (1) اختبار 50 جم: أقل من 7.8 طبيعي؛ 7.8 إلى 11.0 نعمل 75 جم OGTT؛ 11.1 فأكثر = سكر حمل.",
+      "trap_en": "Option B (100 g OGTT) is the American (ACOG/US) 2-step method—Canada uses 50 g then 75 g OGTT!"
     },
     {
       "id": "RQ-WOMEN-026",
@@ -2792,17 +2812,21 @@
         "E": "Fasting <7, 2-h <10"
       },
       "ans": "D",
-      "why_ar": "أرقام الحمل.",
+      "why_ar": "احفظ أهداف سكر الحمل الصارمة حسب Diabetes Canada: (1) الصائم: أقل من 5.3 ملي مول/لتر. (2) بعد الأكل بساعة: أقل من 7.8 ملي مول/لتر. (3) بعد الأكل بساعتين: أقل من 6.7 ملي مول/لتر.",
       "wrong": {
-        "A": "ده هدف غير الحامل؛ GDM <5.3.",
-        "B": "قليل = hypoglycemia.",
-        "C": "عالي جداً؛ الأهداف في الحمل أشد.",
-        "E": "دي أهداف غير الحامل؛ الحمل أقل (صائم <5.3)."
+        "A": "Fasting <6.1 is too high for pregnancy (target is <5.3 mmol/L).\nأقل من 6.1 أعلى من هدف الحمل.",
+        "B": "Fasting <4.0 invites dangerous maternal hypoglycemia.\nأقل من 4.0 هبوط سكر خطر.",
+        "C": "A1C <8 percent is far too loose for pregnancy.\nالتراكمي أقل من 8 عالي جدًا على الحمل.",
+        "E": "Fasting 4 to 7 and 2-h <10 mmol/L are non-pregnant adult targets, NOT GDM targets.\nدي أرقام غير الحامل مش سكر الحمل."
       },
-      "trap_ar": "أرقام غير الحامل.",
+      "trap_ar": "متخلطش بين أرقام غير الحامل (4 إلى 7 و<10) وأرقام الحمل (5.3 / 7.8 / 6.7)!",
       "source": "Diabetes Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Memorize Diabetes Canada's strict gestational diabetes (GDM) glycemic targets: (1) Fasting: BELOW 5.3 mmol/L. (2) 1-hour postprandial: BELOW 7.8 mmol/L. (3) 2-hour postprandial: BELOW 6.7 mmol/L.",
+      "rule_en": "GDM Targets (Diabetes Canada — 5.3 / 7.8 / 6.7): (1) Fasting <5.3; 1-h post-meal <7.8; 2-h post-meal <6.7 mmol/L (contrast non-pregnant 4 to 7 / 5 to 10!).",
+      "rule_ar": "أرقام سكر الحمل في كندا (5.3 / 7.8 / 6.7): (1) صائم أقل من 5.3؛ بعد ساعة أقل من 7.8؛ بعد ساعتين أقل من 6.7 ملي مول/لتر.",
+      "trap_en": "Do NOT mix up non-pregnant diabetes targets (fasting 4 to 7, 2-h <10) with pregnancy targets (5.3 / 7.8 / 6.7)!"
     },
     {
       "id": "RQ-WOMEN-027",
@@ -2870,17 +2894,21 @@
         "E": "Contraceptive patch now"
       },
       "ans": "B",
-      "why_ar": "VTE عالي postpartum + estrogen يقلل اللبن.",
+      "why_ar": "بعد الولادة بـ 3 إلى 4 أسابيع عند أم بترضع طبيعي، ممنوع كل وسائل الاستروجين (COC، لاصقة، حلقة) لسببين: (1) ارتفاع شديد في خطر الجلطات بعد الولادة (تُتجنب قبل 6 أسابيع على الأقل!). (2) الاستروجين ممكن يقلل إدرار اللبن! (3) البدائل الآمنة: حبوب POP، أو حقنة DMPA، أو اللولب حسب التوقيت.",
       "wrong": {
-        "A": "LAM بس بشروط صارمة.",
-        "C": "estrogen <6 أسابيع ممنوع.",
-        "D": "فيه إستروجين: خطر جلطة بعد الولادة وممكن يقلل اللبن.",
-        "E": "فيه إستروجين: نفس المشكلة."
+        "A": "Pregnancy can occur well before 6 months postpartum without exclusive lactational amenorrhea criteria.\nممكن يحصل حمل قبل 6 شهور بسهولة لو مفيش وسيلة.",
+        "C": "COC is contraindicated before 6 weeks postpartum (VTE risk and lower milk supply).\nالحبوب المركبة ممنوعة قبل 6 أسابيع بعد الولادة.",
+        "D": "Vaginal ring contains estrogen—avoid before 6 weeks postpartum.\nالحلقة فيها استروجين وممنوعة قبل 6 أسابيع.",
+        "E": "Contraceptive patch contains estrogen—avoid before 6 weeks postpartum.\nاللاصقة فيها استروجين وممنوعة قبل 6 أسابيع."
       },
-      "trap_ar": "COC.",
+      "trap_ar": "مفيش حاجة اسمها \"مش محتاجة وسيلة لحد 6 شهور\"—ده خطأ إلا لو متحققة كل شروط الرضاعة الطبيعية المطلقة بدون دورة!",
       "source": "SOGC contraception; WHO MEC",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "At 3 to 4 weeks postpartum in a BREASTFEEDING mother, ALL estrogen-containing contraceptives (COC, patch, vaginal ring) are AVOIDED because of: (1) Markedly elevated postpartum VTE risk (avoid CHCs before 6 weeks postpartum—longer if extra VTE risks!). (2) Estrogen can suppress breast milk supply! (3) Safe options now: progestin-only pill (POP), DMPA, or IUD per postpartum timing.",
+      "rule_en": "Postpartum Breastfeeding Contraception Rule (SOGC): (1) AVOID CHC (estrogen) before 6 weeks postpartum (VTE risk and milk suppression). (2) SAFE: POP, DMPA, IUD (timing per obstetric guidelines).",
+      "rule_ar": "منع الحمل بعد الولادة مع الرضاعة (SOGC): (1) ممنوع الاستروجين قبل 6 أسابيع بعد الولادة (خطر جلطة وتقليل اللبن). (2) الآمن: POP أو DMPA أو اللولب.",
+      "trap_en": "Never trust \"no method needed until 6 months\"—lactational amenorrhea fails unless ALL 3 strict criteria are met (exclusive breastfeeding, amenorrheic, under 6 months)!"
     },
     {
       "id": "RQ-WOMEN-039",
@@ -2894,17 +2922,21 @@
         "E": "Give half dose"
       },
       "ans": "D",
-      "why_ar": "live = ممنوع حمل.",
+      "why_ar": "لقاح MMR (الحصبة والنكاف والحصبة الألمانية) والجديري المائي لقاحات حية مُضعّفة—وممنوعة تمامًا أثناء الحمل! (1) تُعطى بعد الولادة (آمنة في الرضاعة!)، ولو حامل غير محصنة اتعرضت للحصبة وقت تفشي، بتاخد أجسام مضادة جاهزة (immune globulin)!",
       "wrong": {
-        "A": "live vaccine ممنوع طول الحمل.",
-        "B": "الجديري كمان لقاح حي ممنوع.",
-        "C": "لقاح حي ممنوع في الحمل.",
-        "E": "مفيش half dose."
+        "A": "MMR is contraindicated throughout ALL three trimesters of pregnancy.\nممنوع في كل مراحل الحمل بما فيها التلت التالت.",
+        "B": "Varicella is also a live vaccine and equally contraindicated in pregnancy.\nلقاح الجديري المائي حي برضه وممنوع.",
+        "C": "Live vaccines must never be administered during pregnancy, even during outbreaks.\nممنوع إعطاء لقاح حي للحامل حتى وقت التفشي.",
+        "E": "A half dose of a live vaccine is still contraindicated and provides unreliable immunity.\nنص الجرعة برضه حي وممنوع."
       },
-      "trap_ar": "outbreak يبرر.",
+      "trap_ar": "حتى وجود تفشي أو وباء مش بيسمح بلقاح حي للحامل—العلاج immune globulin بعد التعرض واللقاح بعد الولادة!",
       "source": "CIG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "MMR (measles, mumps, rubella) and varicella are LIVE attenuated vaccines—and ALL live vaccines are CONTRAINDICATED during pregnancy! (1) Give MMR postpartum (safe in breastfeeding!), and if a non-immune pregnant woman is exposed to measles during an outbreak, arrange prompt post-exposure IMMUNE GLOBULIN (IgG) instead!",
+      "rule_en": "Live Vaccines in Pregnancy (NACI): (1) CONTRAINDICATED: MMR, varicella, LAIV (live nasal flu), live zoster. (2) Avoid pregnancy for 4 weeks (1 month) after MMR/varicella. (3) Exposed non-immune pregnant woman: Immune Globulin!",
+      "rule_ar": "اللقاحات الحية في الحمل (NACI): (1) ممنوعة: MMR، الجديري المائي، وبخاخ الإنفلونزا الحي. (2) تأجيل الحمل شهر بعد MMR أو الجديري المائي. (3) لو اتعرضت لحصبة وهي حامل وغير محصنة: immune globulin!",
+      "trap_en": "Even an active outbreak does NOT override the live-vaccine pregnancy contraindication—use immune globulin for exposure and vaccinate postpartum!"
     },
     {
       "id": "RQ-WOMEN-051",
@@ -2918,17 +2950,21 @@
         "E": "Nothing"
       },
       "ans": "B",
-      "why_ar": "SOGC.",
+      "why_ar": "مرض الذئبة الحمراء (SLE) بيزود جدًا خطر تسمم الحمل وخطر نوبات المرض في الحمل! (1) ابدأ أسبرين بجرعة صغيرة (81 إلى 162 مجم عند النوم) من الأسبوع 12 إلى 16 لحد الأسبوع 36. (2) وكمل على hydroxychloroquine طول الحمل—وقفه بيزود جدًا النوبات الخطيرة وفقدان الحمل!",
       "wrong": {
-        "A": "HCQ يقلل flares.",
-        "C": "ACEi مشوّه/سام للجنين.",
-        "D": "warfarin مشوّه للأجنة.",
-        "E": "غلط؛ ASA جرعة قليلة منصوح بيه للعالي الخطورة."
+        "A": "Stopping hydroxychloroquine sharply increases severe SLE flares and adverse pregnancy outcomes.\nوقف HCQ بيزود النوبات وخطر الإجهاض.",
+        "C": "ACE inhibitors are severely fetotoxic and contraindicated in pregnancy.\nأدوية ACEi ممنوعة في الحمل.",
+        "D": "Warfarin is teratogenic and contraindicated in pregnancy (not for routine pre-eclampsia prophylaxis).\nالوارفارين ممنوع في الحمل.",
+        "E": "Doing nothing misses critical pre-eclampsia prevention with low-dose ASA.\nتجاهل الوقاية بالأسبرين خطر."
       },
-      "trap_ar": "stop HCQ.",
+      "trap_ar": "إياك توقف hydroxychloroquine أو تضيف ACEi أو وارفارين!",
       "source": "SOGC preeclampsia",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "SLE (systemic lupus erythematosus) puts a woman at HIGH risk for pre-eclampsia AND lupus flares during pregnancy! (1) Start low-dose ASA (81 to 162 mg at bedtime) from 12 to 16 weeks until ~36 weeks to prevent pre-eclampsia. (2) CONTINUE HYDROXYCHLOROQUINE throughout pregnancy—stopping HCQ dramatically increases severe lupus flares, pregnancy loss, and preterm birth!",
+      "rule_en": "SLE in Pregnancy Rule: (1) CONTINUE hydroxychloroquine (prevents flares!). (2) ADD low-dose ASA 81 to 162 mg at bedtime (weeks 12 to 16 until 36) for pre-eclampsia prevention.",
+      "rule_ar": "قاعدة الذئبة الحمراء (SLE) في الحمل: (1) استمر على hydroxychloroquine. (2) أضف أسبرين 81 إلى 162 مجم عند النوم من الأسبوع 12 إلى 16 حتى 36.",
+      "trap_en": "Never stop hydroxychloroquine (option A) or add teratogenic ACEi/warfarin!"
     },
     {
       "id": "RQ-WOMEN-052",
@@ -2942,17 +2978,21 @@
         "E": "Continue ramipril"
       },
       "ans": "C",
-      "why_ar": "ACEi/ARB fetotoxic.",
+      "why_ar": "أوقف ramipril (ACE inhibitor) فورًا في الحمل وبدّل لدواء آمن خط أول حسب SOGC: labetalol أو nifedipine XL أو methyldopa!",
       "wrong": {
-        "A": "atenolol مرتبط بتأخر نمو الجنين.",
-        "B": "ARB سام للجنين.",
-        "D": "مضاد أندروجين ممكن يأثر على الجنين الذكر.",
-        "E": "ACEi سام للجنين."
+        "A": "Atenolol is NOT preferred first-line (associated with fetal growth restriction); labetalol is preferred.\nدواء atenolol مش مفضل (ارتبط بنقص نمو الجنين).",
+        "B": "Losartan (ARB) carries the same severe fetal renal toxicity as ACE inhibitors.\nدواء losartan ممنوع في الحمل.",
+        "D": "Spironolactone is avoided in pregnancy (antiandrogenic risk to male fetus).\nدواء spironolactone يُتجنب في الحمل.",
+        "E": "Continuing ramipril risks severe fetal renal dysplasia and death.\nالاستمرار على ramipril خطر شديد."
       },
-      "trap_ar": "ARB.",
+      "trap_ar": "ابعد عن losartan (نفس السمية!) وspironolactone (مضاد أندروجين غير مناسب للحمل)!",
       "source": "SOGC HTN",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Stop ramipril (ACE inhibitor) immediately in pregnancy and switch to a safe SOGC first-line agent: LABETALOL, NIFEDIPINE XL, or METHYLDOPA!",
+      "rule_en": "Pregnancy HTN Switch: STOP ACEi/ARB; start labetalol, nifedipine XL, or methyldopa.",
+      "rule_ar": "التحويل في ضغط الحمل: أوقف ACEi وARB، وابدأ labetalol أو nifedipine XL أو methyldopa.",
+      "trap_en": "Avoid switching to losartan (ARB = same fetal toxicity!) or spironolactone (antiandrogen/avoided in pregnancy)!"
     },
     {
       "id": "RQ-WOMEN-068",
@@ -2966,17 +3006,21 @@
         "E": "Switch to irbesartan"
       },
       "ans": "A",
-      "why_ar": "SOGC: labetalol، nifedipine XL، methyldopa هم أول خط.",
+      "why_ar": "أثناء التخطيط للحمل وطول الحمل، بدّل enalapril إلى دواء آمن خط أول: labetalol أو nifedipine XL أو methyldopa (ممنوع تسيب ضغط 150/100 بدون علاج وممنوع تحول لـ ARB زي irbesartan!).",
       "wrong": {
-        "B": "مش first-line في الحمل.",
-        "C": "الضغط ده محتاج علاج.",
-        "D": "خطر لو الحمل اتأخر اكتشافه.",
-        "E": "ARB نفس مشكلة ACEI."
+        "B": "Hydrochlorothiazide is not a preferred SOGC first-line agent over labetalol/nifedipine XL/methyldopa.\nمش خط أول لضغط الحمل.",
+        "C": "Leaving BP 150/100 untreated puts mother and fetus at high risk of stroke and placental complications.\nترك ضغط 150/100 بدون علاج خطر.",
+        "D": "Stop ACE inhibitors pre-conception whenever pregnancy is planned—do not wait for a positive test.\nلازم يقف قبل الحمل مش بعد ما تطلع حامل.",
+        "E": "Irbesartan (ARB) is just as fetotoxic as enalapril—contraindicated.\nدواء irbesartan ممنوع بنفس خطورة enalapril."
       },
-      "trap_ar": "يحفظ \"ACEI ممنوع\" ويختار ARB.",
+      "trap_ar": "الاختيار E (irbesartan) فخ للي يفتكر إن ACEi فقط ممنوع وينسى إن ARB بنفس السمية!",
       "source": "SOGC 2022 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "While planning and during pregnancy, switch from enalapril to an SOGC first-line antihypertensive: LABETALOL, NIFEDIPINE XL, or METHYLDOPA (never leave BP 150/100 untreated or switch to an ARB like irbesartan!).",
+      "rule_en": "Pre-Conception HTN Switch: Replace ACEi/ARB with labetalol, nifedipine XL, or methyldopa.",
+      "rule_ar": "تعديل دواء الضغط قبل الحمل: بدّل ACEi وARB إلى labetalol أو nifedipine XL أو methyldopa.",
+      "trap_en": "Option E (irbesartan) catches students who remember \"stop ACEi\" but forget ARBs share the exact same fetotoxicity!"
     },
     {
       "id": "RQ-WOMEN-071",
@@ -2990,17 +3034,21 @@
         "E": "Dimenhydrinate first-line"
       },
       "ans": "B",
-      "why_ar": "SOGC: doxylamine-pyridoxine أول خط دوائي.",
+      "why_ar": "حسب إرشادات SOGC لغثيان وقيء الحمل، لما النصايح غير الدوائية (أو الزنجبيل اللي هنا عمل حرقان!) تفشل، الخط الأول الدوائي في كندا هو doxylamine-pyridoxine (Diclectin)!",
       "wrong": {
-        "A": "الجنزبيل هو اللي عمل الحرقة؛ زيادته تسوّء.",
-        "C": "خط تاني/تالت.",
-        "D": "مالوش دليل.",
-        "E": "خط تاني بعد Diclectin."
+        "A": "Increasing ginger will worsen heartburn further.\nتزويد الزنجبيل هيزود الحرقان أكتر.",
+        "C": "Ondansetron is NOT first-line for routine NVP (reserved for refractory cases after counselling).\nدواء ondansetron مش خط أول لغثيان الحمل.",
+        "D": "Garlic is not an evidence-based treatment for NVP and may worsen heartburn/nausea.\nالثوم مش علاج وممكن يزود الحرقان.",
+        "E": "Dimenhydrinate is an acceptable second-line/adjunct option, NOT preferred first-line over Diclectin.\nدواء dimenhydrinate خط تاني مش أول."
       },
-      "trap_ar": "dimenhydrinate علشان OTC.",
+      "trap_ar": "متختارش dimenhydrinate أو ondansetron كخط أول قبل Diclectin!",
       "source": "SOGC NVP 2016 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under SOGC nausea and vomiting of pregnancy (NVP) guidelines, when non-drug measures (small frequent meals, ginger—note ginger worsened heartburn here!) fail, FIRST-LINE pharmacotherapy is delayed-release DOXYLAMINE-PYRIDOXINE (Diclectin)!",
+      "rule_en": "NVP Stepwise Therapy (SOGC Canada): (1) Lifestyle/diet + optional ginger (non-drug). (2) 1st-line drug: Doxylamine-pyridoxine (Diclectin, up to 4 tabs/day). (3) Next lines: dimenhydrinate, metoclopramide; reserve ondansetron for refractory cases.",
+      "rule_ar": "علاج غثيان الحمل بالتدريج (SOGC كندا): (1) تعديل الأكل والزنجبيل. (2) خط أول دوائي: doxylamine-pyridoxine (Diclectin حتى 4 أقراص يوميًا). (3) بعده: dimenhydrinate أو metoclopramide ثم ondansetron للحالات الشديدة.",
+      "trap_en": "Do not pick dimenhydrinate (option E—second-line) or ondansetron (option C—reserved for refractory NVP) over Diclectin!"
     },
     {
       "id": "RQ-WOMEN-072",
@@ -3041,17 +3089,21 @@
         "E": "Amoxicillin"
       },
       "ans": "D",
-      "why_ar": "nitrofurantoin آمن (تجنب قرب الولادة). cephalexin ممكن بحذر مع non-severe allergy.",
+      "why_ar": "لالتهاب المسالك البولية البسيط في حامل في آخر التلت الأول وعندها حساسية بنسلين (شرى/hives)، دواء nitrofurantoin هو أنسب وأأمن خط أول هنا! (1) نتجنب ciprofloxacin طول الحمل، وamoxicillin بسبب الحساسية، وTMP-SMX في التلت الأول (مضاد فوليك!). (ونتجنب nitrofurantoin قرب الولادة بعد الأسبوع 36 إلى 38.)",
       "wrong": {
-        "A": "ممنوع في الحمل.",
-        "B": "بديل بس مع urticaria حذر.",
-        "C": "مضاد فولات يتجنب في الثلث الأول.",
-        "E": "عندها حساسية."
+        "A": "Fluoroquinolones (ciprofloxacin) are avoided throughout pregnancy.\nالفلوروكينولونات بتتجنب في الحمل.",
+        "B": "Given hives allergy to penicillin, nitrofurantoin is cleaner and preferred over cephalexin here.\nمع حساسية شرى للبنسلين، nitrofurantoin أأمن هنا.",
+        "C": "Trimethoprim is a folate antagonist—avoid in the first trimester (NTD risk).\nالـ trimethoprim مضاد للفوليك ويُتجنب في التلت الأول.",
+        "E": "Amoxicillin is contraindicated given her prior penicillin allergy with hives.\nممنوع بسبب حساسية البنسلين السابقة."
       },
-      "trap_ar": "cephalexin.",
+      "trap_ar": "انتبه إن trimethoprim مضاد فوليك في التلت الأول، وإن فيه حساسية بنسلين (hives)!",
       "source": "SOGC / AMMI · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For uncomplicated UTI in a pregnant woman (end of first trimester) with a prior penicillin allergy with hives, NITROFURANTOIN (100 mg BID for 5 to 7 days) is the safest, cleanest first-line choice here! (1) Avoid fluoroquinolones (ciprofloxacin) throughout pregnancy, avoid amoxicillin with hives allergy, and avoid TMP-SMX in the first trimester (folate antagonist!). Note: avoid nitrofurantoin near delivery (~36 to 38+ weeks) due to rare neonatal hemolysis risk.",
+      "rule_en": "UTI in Pregnancy (Penicillin Allergy): (1) 1st/2nd trimester: nitrofurantoin (avoid close to delivery/38+ wk) or single-dose fosfomycin. (2) Avoid TMP-SMX in 1st trimester (folate antagonist) and near term; avoid ciprofloxacin throughout pregnancy.",
+      "rule_ar": "التهاب البول في الحمل مع حساسية بنسلين: (1) التلت الأول/التاني: nitrofurantoin (تجنبه قرب الولادة) أو fosfomycin جرعة واحدة. (2) تجنب TMP-SMX في التلت الأول وقرب الولادة، وتجنب ciprofloxacin طول الحمل.",
+      "trap_en": "Catch the trimethoprim trap (folate antagonist in 1st trimester = NTD risk!) and prior hives allergy to penicillin!"
     },
     {
       "id": "RQ-WOMEN-090",
@@ -3065,17 +3117,21 @@
         "E": "Start metoclopramide"
       },
       "ans": "B",
-      "why_ar": "galactagogues (domperidone) فقط لو فيه نقص حقيقي بعد non-pharm. هنا الرضاعة كويسة.",
+      "why_ar": "الرضيع بيرضع كويس، وبيعمل حفاضات مبللة كتير، وزاد واستعاد وزن الولادة—ده دليل قاطع إن إدرار اللبن كافي وطبيعي تمامًا! (1) الصح نطمّن الأم وندعم الرضاعة الطبيعية من غير أي أدوية. مدرات اللبن زي domperidone بتُحجز فقط للنقص الحقيقي المثبت بعد فشل الطرق غير الدوائية.",
       "wrong": {
-        "A": "غلط؛ مفيش نقص لبن مع domperidone عنده خطر QT.",
-        "C": "مفيش سبب لوقف الرضاعة.",
-        "D": "غلط؛ الـ formula بتقلل طلب الرضاعة وبالتالي اللبن.",
-        "E": "غلط؛ اكتئاب وEPS."
+        "A": "Domperidone is unnecessary (and carries QT arrhythmia risks) when objective infant hydration/weight confirm adequate supply.\nمفيش أي داعي لـ domperidone طالما الطفل بيزيد وبيتبول كويس.",
+        "C": "Stopping breastfeeding is completely unwarranted.\nوقف الرضاعة غلط تمامًا.",
+        "D": "Formula supplementation is unnecessary and can actually reduce maternal milk supply.\nإضافة الصناعي هنا غير لازمة وممكن تقلل اللبن الطبيعي.",
+        "E": "Metoclopramide is unnecessary and carries depression/EPS risks.\nدواء metoclopramide مش مطلوب وليه مخاطر اكتئاب وEPS."
       },
-      "trap_ar": "domperidone لأنه \"آمن\".",
+      "trap_ar": "إياك تعرض الأم لخطر إطالة QT بتاع domperidone بينما اللبن أصلًا كويس جدًا!",
       "source": "Academy of Breastfeeding Medicine / CPS · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "This infant is feeding well, producing plenty of wet diapers, and regaining birth weight—clear objective proof of ADEQUATE milk supply! (1) Reassure and support breastfeeding with NO medication needed. Galactagogues like domperidone (off-label) are reserved strictly for TRUE confirmed low milk supply after non-pharmacologic measures fail.",
+      "rule_en": "Galactagogue Appropriateness Check: (1) Check wet diapers, stools, and weight gain FIRST! Adequate markers = reassure only (NO domperidone!).",
+      "rule_ar": "قاعدة صرف مدرات اللبن (domperidone): (1) راجع الحفاضات المبللة وزيادة وزن الطفل الأول! لو طبيعي = طمأنة فقط بدون أدوية.",
+      "trap_en": "Do not expose mothers needlessly to domperidone's Health Canada QT-prolongation/arrhythmia warning when milk supply is already completely normal!"
     },
     {
       "id": "RQ-WOMEN-091",
@@ -3089,17 +3145,21 @@
         "E": "Drug–drug interaction with calcium carbonate"
       },
       "ans": "A",
-      "why_ar": "Diclectin يبدأ 2 HS ويزود لحد 4/يوم. Tums مالوش interaction مهم.",
+      "why_ar": "جرعة بداية Diclectin بتكون قرصين قبل النوم، وممكن تزيد بالتدريج لحد الحد الأقصى 4 أقراص في اليوم (2 قبل النوم، 1 الصبح، 1 العصر) لو الغثيان لسه مستمر! (1) فمع استخدام قرص أو قرصين بس يوميًا، المشكلة ببساطة هي إن الجرعة قليلة (dose too low)!",
       "wrong": {
-        "B": "غلط؛ الأول نوصل للجرعة الكاملة قبل ما نضيف دواء.",
-        "C": "غلط؛ مناسب ومعتمد في الحمل.",
-        "D": "غلط؛ مفيش أعراض جانبية مذكورة.",
-        "E": "غلط؛ مفيش تداخل مهم بين Tums وDiclectin."
+        "B": "Titrate Diclectin to max 4 tabs/day before adding a second antiemetic.\nارفع جرعة Diclectin الأول لحد 4 أقراص قبل إضافة دواء تاني.",
+        "C": "Persistent NVP clearly warrants appropriate Diclectin dosing.\nالدواء مطلوب ومستطب هنا.",
+        "D": "Persistent nausea represents inadequate efficacy from underdosing, not an adverse reaction.\nده نقص جرعة مش أثر جانبي.",
+        "E": "Calcium carbonate (Tums) has no clinically significant interaction with doxylamine/pyridoxine.\nمفيش تفاعل مهم مع Tums."
       },
-      "trap_ar": "interaction مع antacid.",
+      "trap_ar": "ظبط جرعة الدواء الأول (لحد 4 أقراص/يوم) قبل ما تضيف دواء تاني!",
       "source": "SOGC NVP · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Standard dosing of delayed-release doxylamine/pyridoxine (Diclectin) starts at 2 tablets at bedtime, and can be titrated up to a MAXIMUM of 4 tablets per day (2 at bedtime, 1 in the morning, and 1 mid-afternoon) when nausea persists! (1) At only 1 to 2 tablets daily, the drug therapy problem is simply DOSE TOO LOW.",
+      "rule_en": "Diclectin (Doxylamine/Pyridoxine) Dosing Escalation: (1) Start 2 tabs HS; titrate up to MAX 4 tabs/day (2 HS, 1 AM, 1 mid-afternoon). Swallow whole (delayed release!).",
+      "rule_ar": "جرعات Diclectin: (1) البداية قرصين قبل النوم؛ تتزود لحد 4 أقراص يوميًا (2 بالليل، 1 الصبح، 1 العصر). تتبلع كاملة!",
+      "trap_en": "Optimize the safe first-line drug (up to 4 tabs/day) BEFORE adding a second agent—and don't invent a fake calcium-carbonate interaction!"
     },
     {
       "id": "RQ-WOMEN-103",
@@ -3113,17 +3173,21 @@
         "E": "Refer to the emergency department now"
       },
       "ans": "B",
-      "why_ar": "الغثيان والترجيع في الحمل لما يأثر على الحياة اليومية بيتعالج؛ الخط الأول في كندا doxylamine/pyridoxine (آمن في الحمل) مع نصايح أكل. الطوارئ لو جفاف أو مش قادرة تشرب أو نزول وزن.",
+      "why_ar": "لما غثيان وقيء الحمل يأثر على الحياة اليومية (غياب يومين من الشغل!) حتى بدون جفاف، لازم يتعالج فورًا بـ doxylamine-pyridoxine (Diclectin) مع نصائح الأكل (وجبات صغيرة متكررة). الطوارئ بتكون لو فيه جفاف أو مش قادرة تشرب سوائل أو فقدان وزن!",
       "wrong": {
-        "A": "غلط: هو شائع، بس لما يأثر على شغلها يستاهل علاج آمن.",
-        "C": "غلط: ممكن نغير وقت الفيتامين أو نوعه، بس ما نوقفش حمض الفوليك.",
-        "D": "غلط: dimenhydrinate ممكن كخط تاني، بس الأول doxylamine/pyridoxine.",
-        "E": "غلط: مفيش علامات جفاف أو خطر تستدعي طوارئ."
+        "A": "Impaired work attendance warrants safe first-line treatment rather than dismissal.\nتأثر الشغل يستدعي علاج آمن.",
+        "C": "Stopping folic acid/prenatal vitamins permanently increases NTD risk (temporarily switching to plain folic acid + taking with food helps if iron causes nausea!).\nممنوع وقف حمض الفوليك نهائيًا.",
+        "D": "Dimenhydrinate alone is second-line, not preferred first-line over doxylamine-pyridoxine.\nدواء dimenhydrinate خط تاني مش أول.",
+        "E": "Because she keeps fluids down with no dehydration, outpatient Diclectin is appropriate rather than ED.\nطالما بتقدر تشرب ومفيش جفاف فمش محتاجة طوارئ."
       },
-      "trap_ar": "\"ده طبيعي\" فتسيبها من غير علاج.",
+      "trap_ar": "قول \"ده طبيعي ومش محتاج علاج\" خطأ؛ بنعالج بدري عشان نمنع التدهور والجفاف!",
       "source": "SOGC 2016 NVP guideline · recall May 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When nausea and vomiting of pregnancy interferes with daily function (missed 2 days of work!)—even without dehydration—treat proactively with delayed-release DOXYLAMINE-PYRIDOXINE (Diclectin) plus dietary adjustments (small frequent bland meals, hydration, avoid triggers). Reserve the ED for dehydration, inability to keep fluids down, ketonuria, or significant weight loss (hyperemesis gravidarum).",
+      "rule_en": "NVP Treatment Trigger (SOGC): (1) Impacts QoL/work = treat with Diclectin + diet measures. (2) Dehydration / unable to keep fluids down / >5 percent weight loss = refer to ED (hyperemesis gravidarum).",
+      "rule_ar": "متى نعالج غثيان الحمل؟ (1) يأثر على الشغل والحياة = Diclectin مع تعديل الأكل. (2) جفاف أو عدم تحمل السوائل أو نقص وزن = طوارئ فورًا!",
+      "trap_en": "Dismissing functional impairment with \"it is normal, no treatment needed\" (option A) causes unnecessary suffering and progression to hyperemesis gravidarum!"
     },
     {
       "id": "RQ-WOMEN-104",
@@ -3137,17 +3201,21 @@
         "E": "Lithium"
       },
       "ans": "A",
-      "why_ar": "الـ warfarin embryopathy (أسابيع 6–12): أنف صغير مسطح ونقط في أطراف العظام (stippled epiphyses). علشان كده بيتغير لـ LMWH في الحمل.",
+      "why_ar": "تشوه الجنين الناتج عن الوارفارين (warfarin embryopathy — أخطر فترة أسابيع 6 إلى 12) بيظهر كلاسيكيًا بضمور الأنف (nasal hypoplasia) وتنقيط أطراف العظام (stippled epiphyses)!",
       "wrong": {
-        "B": "غلط: valproate مرتبط بـ neural tube defects وتأخر إدراكي.",
-        "C": "غلط: isotretinoin بيعمل تشوهات وش وودن وقلب وجهاز عصبي.",
-        "D": "غلط: phenytoin بيعمل fetal hydantoin syndrome (شكل وش، ضعف أظافر وأصابع).",
-        "E": "غلط: lithium مرتبط بـ Ebstein anomaly في القلب."
+        "B": "Valproic acid classically causes neural tube defects (spina bifida) and neurodevelopmental delay.\nدواء valproate مشهور بعيوب الأنبوب العصبي.",
+        "C": "Isotretinoin causes severe microtia/anotia, cardiac, thymic, and CNS malformations.\nالـ isotretinoin تشوهات وجه وأذن وقلب ومخ.",
+        "D": "Phenytoin causes fetal hydantoin syndrome (clefts, distal digital/nail hypoplasia).\nالـ phenytoin مرتبط بمتلازمة hydantoin.",
+        "E": "Lithium is classically linked to Ebstein anomaly (tricuspid valve defect).\nالليثيوم مرتبط بتشوه Ebstein في القلب."
       },
-      "trap_ar": "الخلط بين تشوهات كل دوا.",
+      "trap_ar": "احفظ العلامتين المميزتين: ضمور الأنف مع تنقيط العظام = وارفارين!",
       "source": "Product monographs; Motherisk/SOGC · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "WARFARIN embryopathy (most critical exposure: weeks 6 to 12 of gestation!) classically presents with NASAL HYPOPLASIA (flat depressed nasal bridge) and STIPPLED EPIPHYSES on X-ray!",
+      "rule_en": "Classic Teratogen Fingerprint Match: (1) Warfarin = nasal hypoplasia + stippled epiphyses. (2) Valproate = neural tube defects. (3) Lithium = Ebstein cardiac anomaly. (4) Phenytoin = fetal hydantoin syndrome (clefts/nails). (5) Isotretinoin = severe craniofacial/cardiac/thymic/CNS defects.",
+      "rule_ar": "بصمات مشوهات الأجنة الكلاسيكية: (1) الوارفارين = ضمور الأنف ونقط العظام. (2) valproate = عيوب الأنبوب العصبي. (3) lithium = تشوه قلب Ebstein. (4) isotretinoin = تشوهات شديدة في الوجه والقلب والمخ.",
+      "trap_en": "Memorize the exact buzzword pair \"nasal hypoplasia + stippled epiphyses\" = WARFARIN!"
     },
     {
       "id": "RQ-WOMEN-109",
@@ -3161,17 +3229,21 @@
         "E": "Domperidone (off-label; lowest dose, e.g. 10 mg TID, max 30 mg/day; check QT risk)"
       },
       "ans": "E",
-      "why_ar": "domperidone بيعلّي البرولاكتين (antagonist dopamine) وبيستخدم off-label كـ galactagogue في كندا. Health Canada: أقل جرعة، وأقصى 30 mg/يوم، وحذر من QT والوفاة القلبية المفاجئة. metoclopramide بديل بس بيعمل اكتئاب وEPS.",
+      "why_ar": "لما يفضل فيه نقص حقيقي في اللبن بعد تظبيط الرضاعة الطبيعية والضخ، أشهر دواء off-label في كندا هو domperidone (مضاد دوبامين طرفي بيرفع البرولاكتين!). (1) تحذير Health Canada: أقل جرعة فعالة (غالبًا 10 مجم 3 مرات، الحد الأقصى 30 مجم يوميًا) مع مراجعة خطر إطالة QT والتفاعلات القلبية!",
       "wrong": {
-        "A": "غلط: pseudoephedrine بيقلّل إنتاج اللبن.",
-        "B": "غلط: cabergoline بيستخدم لوقف الرضاعة، عكس المطلوب.",
-        "C": "غلط: bromocriptine agonist dopamine بيقلّل البرولاكتين فبيقلّل اللبن (كان بيستخدم لتجفيفه).",
-        "D": "غلط: pramipexole agonist dopamine بيقلّل البرولاكتين واللبن."
+        "A": "Pseudoephedrine decreases—not increases—milk supply.\nدواء pseudoephedrine بيقلل إدرار اللبن.",
+        "B": "Cabergoline is a dopamine agonist that SUPPRESSES prolactin and stops lactation.\nدواء cabergoline بيوقف اللبن!",
+        "C": "Bromocriptine is a dopamine agonist that suppresses lactation.\nدواء bromocriptine بيوقف اللبن!",
+        "D": "Pramipexole is a dopamine agonist that lowers prolactin and suppresses milk supply.\nدواء pramipexole بيقلل البرولاكتين واللبن!"
       },
-      "trap_ar": "نسيان إن agonists الدوبامين بتعمل عكس المطلوب.",
+      "trap_ar": "مضاد الدوبامين (domperidone) بيزود اللبن؛ محفزات الدوبامين وpseudoephedrine بيقللوا اللبن!",
       "source": "Health Canada domperidone advisory 2015; CPS · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When true low milk supply persists after optimizing latch, frequent feeding, and pumping, Canadian clinicians most often prescribe off-label DOMPERIDONE (a peripheral D2 antagonist that raises prolactin!). (1) Health Canada safety guidance: use lowest effective dose (commonly 10 mg TID; MAX 30 mg/day) and screen for QT prolongation/ventricular arrhythmia risks, CYP3A4 inhibitors, and cardiac history!",
+      "rule_en": "Galactagogue Rule (Canada): (1) Optimize non-drug latch/frequency/pumping FIRST. (2) Off-label domperidone (MAX 30 mg/day; QT/CYP3A4 screen!). (3) Dopamine AGONISTS (bromocriptine, cabergoline) SUPPRESS lactation!",
+      "rule_ar": "قاعدة مدرات اللبن في كندا: (1) الطرق غير الدوائية أولًا. (2) domperidone بحد أقصى 30 مجم/يوم مع فحص QT. (3) محفزات الدوبامين (bromocriptine، cabergoline) بتوقف اللبن مش بتزوده!",
+      "trap_en": "Remember: dopamine ANTAGONIST (domperidone) RAISES prolactin and milk; dopamine AGONISTS (cabergoline, bromocriptine, pramipexole) LOWER prolactin and STOP milk! And pseudoephedrine also dries up milk supply!"
     },
     {
       "id": "RQ-WOMEN-111",
@@ -3185,17 +3257,21 @@
         "E": "Folic acid 5 mg daily only after a positive pregnancy test"
       },
       "ans": "A",
-      "why_ar": "SOGC 2022: الخطر المنخفض = 0.4 mg يوميًا في multivitamin قبل الحمل بـ 3 شهور على الأقل. الخطر المتوسط (سكري، مضادات تشنج، سمنة...) = 1 mg، والعالي (حمل سابق بـ NTD) = 4 mg. الأنبوب العصبي بيقفل في أول 4 أسابيع قبل ما الست تعرف إنها حامل.",
+      "why_ar": "حسب إرشادات SOGC 2022 الكندية، السيدة السليمة بدون عوامل خطر بتاخد فيتامين متعدد للحوامل فيه 0.4 مجم حمض فوليك يوميًا قبل الحمل بـ 3 شهور على الأقل وطوال الحمل والرضاعة! (1) مستويات SOGC 2022: خطورة عادية = 0.4 مجم؛ متوسطة (سكري، سمنة، سوء امتصاص) = 1 مجم؛ عالية (تاريخ NTD، valproate أو carbamazepine) = 4 مجم لحد الأسبوع 12 وبعدها 0.4 إلى 1 مجم.",
       "wrong": {
-        "B": "غلط: الأنبوب العصبي بيقفل في أول شهر، فالثلث التاني متأخر جداً.",
-        "C": "غلط: الحديد لوحده ما بيمنعش عيوب الأنبوب العصبي.",
-        "D": "غلط: فيتامين A بجرعة عالية بيعمل تشوهات، ومفيهوش حمض الفوليك.",
-        "E": "غلط: الجرعة العالية للخطر العالي بس، والبدء بعد اختبار الحمل متأخر."
+        "B": "Waiting until the second trimester completely misses neural tube closure (day 28).\nالتلت التاني متأخر جدًا.",
+        "C": "Iron alone lacks folic acid needed to prevent NTDs.\nالحديد لوحده ناقصه حمض الفوليك.",
+        "D": "High-dose fat-soluble vitamin A (retinol) is teratogenic and lacks folic acid.\nمفيش فوليك وفيتامين A العالي مشوّه.",
+        "E": "5 mg is outdated/excessive for low-risk women, and starting after a positive test is too late.\nجرعة 5 مجم زيادة والبدء بعد تأكيد الحمل متأخر."
       },
-      "trap_ar": "اختيار 5 mg لأنها \"أكتر\"، أو البدء بعد الحمل.",
+      "trap_ar": "متختارش 5 مجم ولا تستنى اختبار الحمل الإيجابي!",
       "source": "SOGC Guideline No. 427 (2022) folic acid · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under SOGC 2022 folic acid guidelines, a healthy woman with NO extra NTD risk factors takes a daily prenatal multivitamin containing 0.4 mg FOLIC ACID, starting AT LEAST 3 MONTHS BEFORE conception and continuing through pregnancy and breastfeeding (4 to 6 weeks postpartum or as long as nursing)! (1) SOGC 2022 tiers: Low risk = 0.4 mg; Moderate risk (pre-existing diabetes, obesity, GI malabsorption) = 1 mg; High risk (prior NTD, valproate/carbamazepine) = 4 mg until 12 weeks then 0.4 to 1 mg.",
+      "rule_en": "SOGC 2022 Folic Acid Start & Tier Rule: (1) Start >=3 months pre-conception (neural tube closes by day 28!). (2) Healthy low-risk = 0.4 mg/day in multivitamin.",
+      "rule_ar": "قاعدة بداية ومستوى حمض الفوليك (SOGC 2022): (1) قبل الحمل بـ 3 شهور على الأقل. (2) الخطورة العادية = 0.4 مجم يوميًا.",
+      "trap_en": "Do not pick 5 mg (\"more is better\") or wait until a positive pregnancy test (misses day 28 neural tube closure!)."
     },
     {
       "id": "RQ-WOMEN-131",
@@ -3209,17 +3285,21 @@
         "E": "Only after the first ultrasound"
       },
       "ans": "C",
-      "why_ar": "SOGC 2022: 0.4 mg (أو حسب الخطر) يومياً قبل الحمل بـ 3 شهور على الأقل ولحد 4–6 أسابيع بعد الولادة/طول الرضاعة. الأنبوب العصبي بيقفل في أول 4 أسابيع.",
+      "why_ar": "حسب إرشادات SOGC 2022، نبدأ حمض الفوليك قبل الحمل بـ 3 شهور على الأقل عشان نحمي الجنين قبل إغلاق الأنبوب العصبي في أول 4 أسابيع!",
       "wrong": {
-        "A": "غلط: التريمستر التاني متأخر جداً على الوقاية من عيوب الأنبوب العصبي.",
-        "B": "غلط: التريمستر التالت مالوش علاقة بالوقاية من NTD.",
-        "D": "غلط: عند تأكيد الحمل غالباً الأنبوب العصبي قرب يقفل؛ لازم قبلها.",
-        "E": "غلط: أول سونار بيكون بعد ما الأنبوب العصبي قفل."
+        "A": "Far too late—neural tube closes weeks earlier.\nمتأخر جدًا.",
+        "B": "Far too late for neural tube defect prevention.\nمتأخر جدًا.",
+        "D": "Most women confirm pregnancy around weeks 4 to 6—after the neural tube has already closed.\nغالبًا بعد إغلاق الأنبوب العصبي أصلًا.",
+        "E": "Waiting for the first ultrasound is far too late.\nمتأخر جدًا."
       },
-      "trap_ar": "افتكار إن البداية مع تأكيد الحمل كفاية.",
+      "trap_ar": "البداية بعد تأكيد الحمل بتفوّت الفترة الحرجة لإغلاق الأنبوب العصبي!",
       "source": "SOGC Guideline No. 427 (2022) folic acid · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under SOGC 2022 guidelines, start folic acid (0.4 mg/day for low-risk, or risk-stratified dose) AT LEAST 3 MONTHS BEFORE conception so protective maternal folate levels exist before the neural tube closes around day 28 of gestation!",
+      "rule_en": "Folic Acid Start Timing = At Least 3 Months BEFORE Conception (SOGC 2022).",
+      "rule_ar": "توقيت بداية حمض الفوليك = قبل الحمل بـ 3 شهور على الأقل.",
+      "trap_en": "Starting once pregnancy is confirmed (option D) misses the critical closure window (days 21 to 28 post-conception)!"
     },
     {
       "id": "RQ-WOMEN-134",
@@ -3233,17 +3313,21 @@
         "E": "Switch the baby to bottle feeding during treatment"
       },
       "ans": "C",
-      "why_ar": "لازم نعالج الاتنين علشان العدوى ماترجعش بينهم. الكريم بعد الرضعة (ويمسح الزيادة قبل الرضعة الجاية)، والنقط بـ dropper أو قطنة على كل أجزاء الفم بعد الرضعة. نعقم الببرونات والـ pump parts.",
+      "why_ar": "عالج الأم والرضيع في نفس الوقت عشان العدوى مترجعش، وكمّل الرضاعة الطبيعية! (1) الرضيع: معلق nystatin بقطارة أو مسحة على كل أجزاء الفم بعد الرضعة. (2) الأم: كريم nystatin على الحلمة بعد الرضعة (وتعقيم الببرونات والتيتينة وأجزاء الشفاط!).",
       "wrong": {
-        "A": "غلط: علاج طرف واحد يخلي العدوى ترجع (ping-pong).",
-        "B": "غلط: الكريم قبل الرضعة هيتمسح في بق البيبي وهيقل مفعوله.",
-        "D": "غلط: الرضاعة بعدها على طول تغسل الدوا قبل ما يشتغل؛ ناخده بعد الرضعة.",
-        "E": "غلط: مش لازم نوقف الرضاعة الطبيعية؛ العلاج المشترك كفاية."
+        "A": "Treating only the baby lets infection bounce right back from the mother's nipples.\nعلاج الطفل لوحده بيرجع العدوى.",
+        "B": "Apply nipple cream AFTER feeds, not right before feeding.\nالكريم بعد الرضعة مش قبلها.",
+        "D": "Give oral nystatin AFTER feeds so it stays in contact with the oral mucosa.\nالنقط بعد الرضعة مش قبلها.",
+        "E": "Stopping breastfeeding is unnecessary during topical nystatin treatment.\nمفيش داعي لوقف الرضاعة."
       },
-      "trap_ar": "نسيان علاج الأم والبيبي مع بعض.",
+      "trap_ar": "وضع الكريم أو النقط قبل الرضعة مباشرة بيغسل الدواء ويقلل مفعوله!",
       "source": "Patient Self-Care (oral candidiasis); CPS nystatin · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Treat BOTH mother and infant simultaneously for nipple/oral candidiasis to break re-infection while continuing breastfeeding! (1) Infant: apply nystatin oral suspension to ALL inner mouth surfaces (cheeks, tongue, gums) with a dropper or swab AFTER feeds. (2) Mother: apply nystatin cream to nipples AFTER feeds (gently wipe off excess before the next feed if advised). Sterilize pacifiers, bottles, and pump parts!",
+      "rule_en": "Breastfeeding Candidiasis Dyad: Treat BOTH after feeds; sterilize bottles/pacifiers/pump parts; keep breastfeeding.",
+      "rule_ar": "فطريات الأم والرضيع: عالج الاتنين بعد الرضعة، عقّم الببرونات والتيتينة، وكمّل الرضاعة.",
+      "trap_en": "Applying cream or drops immediately BEFORE feeding washes medication away and lowers mucosal contact time!"
     },
     {
       "id": "RQ-WOMEN-142",
@@ -3257,17 +3341,21 @@
         "E": "Less than 5.3 mmol/L"
       },
       "ans": "E",
-      "why_ar": "أهداف السكر في الحمل (Diabetes Canada): صائم أقل من 5.3، بعد الأكل بساعة أقل من 7.8، بعد ساعتين أقل من 6.7 mmol/L. أهداف غير الحامل (4–7 صائم) أعلى.",
+      "why_ar": "حسب Diabetes Canada، هدف سكر الدم الصائم في سكر الحمل هو أقل من 5.3 ملي مول/لتر (وبعد ساعة أقل من 7.8، وبعد ساعتين أقل من 6.7).",
       "wrong": {
-        "A": "4–7 هدف الصائم لغير الحامل، والحمل أشد.",
-        "B": "أقل من 7 هو تشخيص السكر في غير الحامل، مش هدف الحمل.",
-        "C": "6.1 ده رقم الـ impaired fasting glucose، مش هدف الحمل.",
-        "D": "أقل من 8 عالي جداً ومش هدف مقبول في الحمل."
+        "A": "4.0 to 7.0 mmol/L is the non-pregnant adult fasting target.\nده هدف غير الحامل.",
+        "B": "Less than 7.0 mmol/L is too high for pregnancy.\nأعلى من هدف الحمل.",
+        "C": "Less than 6.1 mmol/L is still higher than Diabetes Canada's 5.3 cutoff.\nأعلى من 5.3.",
+        "D": "Less than 8.0 mmol/L is far too high for pregnancy.\nعالي جدًا على الحمل."
       },
-      "trap_ar": "أهداف غير الحامل (4–7)؛ الحمل: 5.3 / 7.8 / 6.7.",
+      "trap_ar": "رقم 4.0 إلى 7.0 ده هدف غير الحامل—في الحمل أقل من 5.3!",
       "source": "Diabetes Canada 2018 ch.36 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Diabetes Canada guidelines, the FASTING plasma glucose target in gestational diabetes (and pre-existing DM in pregnancy) is LESS THAN 5.3 mmol/L (with 1-h <7.8 and 2-h <6.7 mmol/L).",
+      "rule_en": "Diabetes Canada GDM Fasting Target = LESS THAN 5.3 mmol/L.",
+      "rule_ar": "هدف الصائم في سكر الحمل (كندا) = أقل من 5.3 ملي مول/لتر.",
+      "trap_en": "Option A (4.0 to 7.0 mmol/L) is the NON-pregnant diabetes target—never use it in pregnancy!"
     },
     {
       "id": "RQ-WOMEN-153",
@@ -3308,17 +3396,21 @@
         "E": "Ondansetron as first line"
       },
       "ans": "B",
-      "why_ar": "SOGC: لو الـ non-drug ما نفعش → doxylamine-pyridoxine (Diclectin) أول خيار، آمن ومدروس. Ginger مقبول كخيار non-drug. بعدها: dimenhydrinate/metoclopramide، وondansetron للحالات الشديدة بعد تقييم.",
+      "why_ar": "حسب إرشادات SOGC، لو تعديل الأكل مش كافي لعلاج غثيان الحمل في التلت الأول، الخط الأول الدوائي هو doxylamine-pyridoxine (Diclectin) — أقوى دليل أمان وفعالية في كندا!",
       "wrong": {
-        "A": "الميتوكلوبراميد خيار تاني مش أول.",
-        "C": "ترك الغثيان من غير علاج مش مستحب لما يأثر على الحياة.",
-        "D": "البروكلوربيرازين خيار تالي مش أول.",
-        "E": "الأوندانسيترون مش خيار أول ويحتفظ للحالات الشديدة."
+        "A": "Metoclopramide is a later-line option after Diclectin/dimenhydrinate.\nدواء metoclopramide مش خط أول.",
+        "C": "Untreated persistent NVP can progress to dehydration and hyperemesis gravidarum—safe therapy exists.\nفيه علاج آمن ومفيش داعي لتركها تتعذب.",
+        "D": "Prochlorperazine is reserved for refractory cases after first-line therapy.\nمش خط أول.",
+        "E": "Ondansetron is reserved for refractory/severe NVP after first-line therapy fails.\nدواء ondansetron مش خط أول."
       },
-      "trap_ar": "اختيار الزنجبيل لأنه طبيعي على إنه أقوى.",
+      "trap_ar": "دواء Diclectin هو الخط الأول قبل metoclopramide وprochlorperazine وondansetron!",
       "source": "SOGC NVP guideline · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per SOGC guidelines, when dietary/lifestyle changes do not control first-trimester nausea and vomiting of pregnancy (NVP), FIRST-LINE medication is delayed-release DOXYLAMINE-PYRIDOXINE (Diclectin)—best safety and efficacy evidence in Canada!",
+      "rule_en": "NVP First-Line Drug (SOGC) = Doxylamine-Pyridoxine (Diclectin).",
+      "rule_ar": "الخط الأول الدوائي لغثيان الحمل (SOGC) = doxylamine-pyridoxine (Diclectin).",
+      "trap_en": "Metoclopramide, prochlorperazine, and ondansetron are subsequent-line options—Diclectin is always first-line!"
     },
     {
       "id": "RQ-WOMEN-163",
@@ -5217,5 +5309,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 165
+  "goldEnrichedCount": 188
 }
