@@ -10466,17 +10466,21 @@
         "E": "Gliclazide interaction only"
       },
       "ans": "D",
-      "why_ar": "naltrexone ممنوع مع opioids. كمان bupropion + duloxetine: seizure/serotonin.",
+      "why_ar": "دواء التنحيف Contrave فيه مادة naltrexone (مضاد قوي لمستقبلات الأفيون). إعطائه لمريض بياخد hydromorphone تحت الجلد هيمنع تسكين الألم تماماً وهيدخّله في أعراض انسحاب أفيون حادة وشديدة (وكمان bupropion مع duloxetine بيرفعوا خطر التشنجات والسيروتونين!).",
       "wrong": {
-        "A": "metformin مالوش تداخل مهم مع naltrexone.",
-        "B": "معلومة جانبية مش هي المشكلة الأخطر في الحالة.",
-        "C": "فيه مشكلة كبيرة: naltrexone بيعمل withdrawal ويمنع التسكين.",
-        "E": "مفيش تداخل مهم؛ الخطر الحقيقي إن naltrexone بيلغي الأفيون."
+        "A": "Metformin does not share this critical acute opioid-antagonist interaction.\nمش التفاعل الخطير هنا.",
+        "B": "Duloxetine is generally weight-neutral or mildly weight-reducing, not the key Contrave contraindication.\nدواء duloxetine مش هو المانع الأساسي هنا.",
+        "C": "Combining naltrexone with hydromorphone is strictly contraindicated.\nممنوع تماماً مع الأفيون.",
+        "E": "Gliclazide is not the acute life-threatening contraindication here.\nالخطر الحاد هو naltrexone مع hydromorphone."
       },
-      "trap_ar": "تركز على تداخل السكر.",
+      "trap_ar": "فخ الامتحان: نسيان وجود naltrexone جوه دواء Contrave اللي بيعاكس hydromorphone فوراً!",
       "source": "Contrave monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Naltrexone/bupropion (Contrave) contains NALTREXONE, a potent opioid receptor antagonist. Giving naltrexone to a patient on SC hydromorphone will both BLOCK analgesia and precipitate severe ACUTE OPIOID WITHDRAWAL (plus note bupropion with duloxetine raises seizure and serotonin risks!).",
+      "rule_en": "(1) Contrave (naltrexone/bupropion) contraindications: chronic OPIOID use (stop opioids 7 to 14 days before starting!), seizure disorder, eating disorders, uncontrolled HTN, MAOIs. (2) Safer obesity choices in chronic opioid patients: GLP-1 RA (semaglutide/liraglutide) or orlistat.",
+      "rule_ar": "(1) موانع Contrave: استخدام الأفيونات المزمن (يجب إيقافها قبلها بـ 7 إلى 14 يوم!)، التشنجات، اضطرابات الأكل، ضغط غير مسيطر عليه، ومثبطات MAO. (2) بدائل تنحيف آمنة مع الأفيون: GLP-1 RA أو orlistat.",
+      "trap_en": "Exam trap: focusing on metformin or gliclazide and missing the hidden opioid antagonist (naltrexone) inside Contrave!"
     },
     {
       "id": "RQ-CNS-039",
@@ -10490,17 +10494,21 @@
         "E": "Needs refrigeration"
       },
       "ans": "A",
-      "why_ar": "75 mcg/h ≈ 180+ mg morphine/يوم → خطر وفاة.",
+      "why_ar": "لصقة fentanyl بتركيز 75 مكج/ساعة بتعادل تقريباً 180 مج أو أكتر مورفين بالفم يومياً — ودي جرعة قاتلة جداً لطفل 3 سنين بياخد oxycodone بجرعة صغيرة! لصقات fentanyl مخصصة فقط للمرضى المتحملين للأفيون (60 MME يومياً أو أكتر لمدة أسبوع على الأقل) وبجرعة مكافئة محسوبة بدقة.",
       "wrong": {
-        "B": "خطر قاتل: fentanyl patch للـ opioid-tolerant فقط والجرعة دي عالية جداً.",
-        "C": "العكس؛ أقوى بكتير.",
-        "D": "اللاصقة كل 72 ساعة؛ والمشكلة إن الطفل مش opioid-tolerant.",
-        "E": "اللصقة مش محتاجة تلاجة؛ المشكلة الجرعة لطفل مش متحمّل."
+        "B": "This dose is potentially fatal in a 3-year-old on low-dose oxycodone.\nالجرعة دي قاتلة للطفل.",
+        "C": "Fentanyl is roughly 50 to 100 times MORE potent than morphine (and far stronger than oxycodone).\nدواء fentanyl أقوى بكتير جداً من oxycodone.",
+        "D": "Fentanyl patches are changed every 72 hours, not daily.\nبتتغير كل 72 ساعة مش يومياً.",
+        "E": "Fentanyl patches are stored at room temperature, NOT in the refrigerator.\nبتتحفظ في حرارة الغرفة مش الثلاجة."
       },
-      "trap_ar": "تبص على الدوا مش الجرعة.",
+      "trap_ar": "فخ الامتحان: رقم 75 مكج يبان صغير قدام ملجم oxycodone، لكن fentanyl أقوى بـ 100 ضعف من المورفين!",
       "source": "Fentanyl monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A fentanyl 75 mcg/h transdermal patch delivers roughly 180 mg or more of oral morphine equivalents per day — a MASSIVE lethal overdose in a 3-year-old child on low-dose oxycodone! Fentanyl patches are strictly restricted to opioid-TOLERANT patients (e.g., 60 MME/day or more for at least 1 week) at properly calculated equianalgesic doses.",
+      "rule_en": "(1) Fentanyl patch safety gate (Health Canada): ONLY opioid-tolerant patients (60 mg/day oral morphine eq. or more for 7+ days). (2) NEVER start in opioid-naive patients, acute pain, post-op pain, or uncalibrated pediatric dosing! (3) Verify equianalgesic conversions twice before dispensing!",
+      "rule_ar": "(1) شرط صرف لصقة fentanyl في كندا: مريض متحمل للأفيون (60 مج مورفين/يوم أو أكتر لمدة 7 أيام على الأقل). (2) ممنوع تماماً في المرضى الجدد على الأفيون أو الألم الحاد! (3) دايماً احسب الجرعة المكافئة مرتين قبل الصرف.",
+      "trap_en": "Exam trap: note how fentanyl mcg/h sounds tiny next to mg oxycodone — NEVER confuse mcg/h potency with low dose!"
     },
     {
       "id": "RQ-CNS-055",
@@ -10514,17 +10522,21 @@
         "E": "Causes bradycardia only"
       },
       "ans": "A",
-      "why_ar": "normeperidine سام → CNS excitation/seizures.",
+      "why_ar": "دواء meperidine بيتحول لمادة سامة للأعصاب اسمها normeperidine بتخرج عن طريق الكلى. مع ضعف الكلى (أو كبار السن أو الجرعات المتكررة)، المادة دي بتتراكم وتعمل تهيج عصبي ورعشة وmyoclonus وتشنجات (ومش بتتعالج بـ naloxone!).",
       "wrong": {
-        "B": "مش من آثاره.",
-        "C": "مش من آثاره.",
-        "D": "المشكلة تراكم المستقلب السام.",
-        "E": "المشكلة normeperidine يتراكم ويعمل تشنجات، مش bradycardia."
+        "B": "Meperidine does not classically cause hypoglycemia in CKD.\nمش بيعمل هبوط سكر.",
+        "C": "Hyperkalemia is not meperidine's hallmark renal toxicity.\nمش ارتفاع البوتاسيوم.",
+        "D": "Normeperidine is neurotoxic, not an analgesic activated by the kidneys.\nالناتج سام عصبياً مش فعال مسكن.",
+        "E": "Normeperidine causes CNS excitation and seizures, not bradycardia only.\nخطره الأساسي هو التشنجات."
       },
-      "trap_ar": "تحفظ morphine (metabolites) بس.",
+      "trap_ar": "فخ الامتحان: اربط meperidine في الكلى دايماً بتراكم normeperidine والتشنجات!",
       "source": "Opioids in renal failure",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Meperidine is metabolized to NORMERPERIDINE, a neurotoxic metabolite cleared by the kidneys. In renal impairment (and elderly or repeated dosing), normeperidine accumulates and causes CNS excitation — tremor, agitation, myoclonus, and SEIZURES (not reversed by naloxone!).",
+      "rule_en": "(1) Meperidine AVOID (Beers / ISMP Canada / acute & chronic pain): normeperidine neurotoxicity (tremor, myoclonus, seizures) + serotonin syndrome risk! (2) Safer opioids in severe CKD: hydromorphone (cautiously lowered) or fentanyl / methadone (preferred!).",
+      "rule_ar": "(1) نتجنب meperidine تماماً: تراكم normeperidine بيعمل تشنجات وmyoclonus وكمان خطر متلازمة سيروتونين. (2) أفيونات أأمن في الكلى: fentanyl أو methadone (أو hydromorphone بحذر).",
+      "trap_en": "Exam trap: picking hypoglycemia or hyperkalemia — always link meperidine in CKD directly to normeperidine seizures!"
     },
     {
       "id": "RQ-CNS-059",
@@ -10538,17 +10550,21 @@
         "E": "Loperamide"
       },
       "ans": "B",
-      "why_ar": "OIC: laxative من أول يوم. docusate لوحده مش فعال.",
+      "why_ar": "المريض مش بيتعود على إمساك الأفيونات أبداً. عشان كده لازم نبدأ الوقاية من أول يوم مع أي أفيون منتظم بملين محفز (senna أو bisacodyl) و/أو أسموزي (PEG 3350).",
       "wrong": {
-        "A": "متأخر.",
-        "C": "غير فعال.",
-        "D": "ممكن يسوء الإمساك مع الـ opioid.",
-        "E": "العكس."
+        "A": "Waiting until constipated causes preventable severe impaction and pain.\nالانتظار بيؤدي لإمساك شديد مؤلم.",
+        "C": "Docusate alone performs no better than placebo for OIC.\nدواء docusate لوحده غير فعال.",
+        "D": "Fibre alone can worsen bloating and risk bowel impaction with slowed opioid motility.\nالألياف لوحدها خطر انسداد مع الأفيون.",
+        "E": "Loperamide is an antidiarrheal opioid agonist that severely worsens constipation.\nدواء loperamide بيسوء الإمساك جداً."
       },
-      "trap_ar": "docusate.",
+      "trap_ar": "فخ الامتحان: docusate لوحده غير فعال، والألياف لوحدها ممكن تعمل انسداد!",
       "source": "2025 Canadian opioid guideline",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Patients do NOT develop tolerance to opioid-induced constipation (OIC). Therefore, start prophylaxis from DAY ONE alongside scheduled opioids using a stimulant laxative (senna or bisacodyl) and/or an osmotic laxative (PEG 3350).",
+      "rule_en": "(1) OIC rule: start senna/bisacodyl and/or PEG 3350 upfront on Day 1! (2) Do NOT wait until constipated, do NOT rely on docusate alone (equal to placebo!), and do NOT use bulk fibre alone (impaction risk!).",
+      "rule_ar": "(1) ابدأ الوقاية من أول يوم بـ senna/bisacodyl أو PEG 3350! (2) ممنوع الانتظار أو docusate لوحده أو الألياف لوحدها.",
+      "trap_en": "Exam trap: picking docusate alone (widely proven ineffective in OIC!) or fibre supplement alone."
     },
     {
       "id": "RQ-CNS-101",
@@ -10562,17 +10578,21 @@
         "E": "Amitriptyline"
       },
       "ans": "C",
-      "why_ar": "gabapentinoids: edema، dizziness، وزن.",
+      "why_ar": "عائلة gabapentinoids — وخصوصاً pregabalin (وكمان gabapentin) — بتعمل تورم رجلين شائع ومرتبط بالجرعة (مع دوخة ونعاس وزيادة وزن، فانتبه في فشل القلب!).",
       "wrong": {
-        "A": "أثره غثيان.",
-        "B": "أثره حرقان موضعي.",
-        "D": "موضعي.",
-        "E": "anticholinergic."
+        "A": "Duloxetine is noted for nausea, dry mouth, constipation, and slight BP rise — not classic peripheral edema.\nمش مشهور بتورم الرجلين.",
+        "B": "Topical capsaicin causes local burning/erythema, not systemic leg edema.\nموضعي يعمل حرقان بسيط.",
+        "D": "Lidocaine patches act locally without classic bilateral leg edema.\nلصقة موضعية.",
+        "E": "Amitriptyline causes anticholinergic effects, sedation, orthostasis, and weight gain, not classic dose-related edema like pregabalin.\nمش مشهور بالتورم زي pregabalin."
       },
-      "trap_ar": "TCA.",
+      "trap_ar": "فخ الامتحان: افتكر دايماً pregabalin وgabapentin من أسباب تورم الرجلين!",
       "source": "Pregabalin",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Gabapentinoids — especially PREGABALIN (and gabapentin) — commonly cause dose-dependent peripheral edema (along with dizziness, somnolence, and weight gain; watch in heart failure!).",
+      "rule_en": "(1) Major drug causes of bilateral leg edema: DHP CCBs (amlodipine), TZDs (pioglitazone), NSAIDs, systemic corticosteroids, AND gabapentinoids (pregabalin/gabapentin). (2) Adjust pregabalin/gabapentin dose in CKD!",
+      "rule_ar": "(1) أشهر أدوية بتورّم الرجلين: حاصرات الكالسيوم (amlodipine)، TZDs (pioglitazone)، NSAIDs، الكورتيزون، وpregabalin/gabapentin. (2) عدّل جرعتهم في ضعف الكلى!",
+      "trap_en": "Exam trap: picking duloxetine or amitriptyline — pregabalin is the classic neuropathic edema culprit!"
     },
     {
       "id": "RQ-CNS-109",
@@ -10586,17 +10606,21 @@
         "E": "Contact the prescriber to reassess and adjust the prescription"
       },
       "ans": "E",
-      "why_ar": "ألم متقدم = تعديل الوصفة.",
+      "why_ar": "لما مريض سرطان يضاعف جرعة الأفيون بسبب زيادة الألم ويطلب صرف بدري، ده غالباً معناه تطور المرض أو إن الألم مش مسيطر عليه — مش إساءة استخدام تلقائياً. لازم نتصل بالطبيب فوراً لإعادة التقييم وتعديل الروشتة بأمان.",
       "wrong": {
-        "A": "مش سوء استخدام؛ ألم محتاج تقييم.",
-        "B": "غير مناسب.",
-        "C": "مش رحيم؛ نتواصل مع الطبيب.",
-        "D": "لازم الطبيب يعرف."
+        "A": "Reporting a cancer patient in worsening pain to police is inappropriate and unethical.\nتصرف غير مهني وغير أخلاقي.",
+        "B": "Recommending OTC codeine is completely inadequate for severe cancer pain and bypasses clinical assessment.\nغير مناسب تماماً لألم السرطان.",
+        "C": "Abruptly refusing leaves a cancer patient in severe pain and opioid withdrawal.\nالرفض بدون تواصل مع الطبيب يضر المريض.",
+        "D": "Dispensing an unauthorized early controlled-substance refill violates federal/provincial regulations and safety.\nصرف مبكر بدون إذن الطبيب مخالف للقانون."
       },
-      "trap_ar": "الرفض.",
+      "trap_ar": "فخ الامتحان: التوازن بين الأمان والرحمة هو التواصل الفوري مع الطبيب!",
       "source": "Palliative",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When a cancer patient doubles their opioid dose due to worsening pain and runs out early, this signals possible disease progression or inadequate pain control — NOT automatically illicit diversion. Empathetically contact the prescriber promptly to reassess pain and adjust the prescription safely.",
+      "rule_en": "(1) Early opioid refill in cancer/palliative pain: assess pain control empathetically, screen for sedation/toxicity, and CONTACT PRESCRIBER to adjust regimen (do NOT abruptly refuse and leave patient in agony/withdrawal, do NOT report to police, and do NOT illegally dispense an early controlled refill without authorization!).",
+      "rule_ar": "(1) صرف أفيون مبكر لمريض سرطان: تواصل فوراً مع الطبيب لإعادة تقييم الألم وتعديل الوصفة (لا تطرد المريض في ألم شديد، ولا تبلغ الشرطة، ولا تصرف دواء مخدر بدري بدون إذن الطبيب!).",
+      "trap_en": "Exam trap: picking refuse coldly, report to police, or dispense early without prescriber authorization!"
     },
     {
       "id": "RQ-CNS-110",
@@ -10610,17 +10634,21 @@
         "E": "Overlap for 72 h"
       },
       "ans": "B",
-      "why_ar": "الـpatch بياخد 12–24 ساعة.",
+      "why_ar": "لصقة fentanyl بتكوّن مخزن تحت الجلد بياخد حوالي 12 إلى 24 ساعة عشان توصل للمستوى العلاجي في الدم. عشان كده لازم المريض يكمل المورفين العادي خلال أول 12 ساعة تقريباً بعد وضع أول لصقة!",
       "wrong": {
-        "A": "اللصقة 72 ساعة.",
-        "C": "ألم وانسحاب.",
-        "D": "اللاصقة محتاجة 12–24 ساعة → ألم.",
-        "E": "الـ patch بيوصل steady state ~12–24 ساعة؛ تداخل 72 ساعة = overdose."
+        "A": "Fentanyl patches stay on for 72 hours, not 12 hours.\nبتفضل 72 ساعة مش 12.",
+        "C": "Leaving a cancer/chronic-pain patient opioid-free for 3 days causes severe pain and withdrawal.\nتلات أيام من غير مسكن خطر جداً.",
+        "D": "Stopping IR morphine immediately leaves a 12-hour analgesic gap before the patch takes effect.\nبيسيب فجوة 12 ساعة ألم شديد.",
+        "E": "Overlapping scheduled morphine for 72 hours causes severe opioid overdose once the patch peaks.\nالتداخل 72 ساعة خطر جرعة زائدة."
       },
-      "trap_ar": "وقف فوري.",
+      "trap_ar": "فخ الامتحان: الإيقاف الفوري بيعمل ألم وانسحاب، والتداخل 72 ساعة بيعمل جرعة زائدة!",
       "source": "Fentanyl monograph",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Transdermal fentanyl forms a subcutaneous depot that takes approximately 12 to 24 hours to reach therapeutic serum levels. Therefore, continue the regular immediate-release morphine for the first ~12 hours after applying the first fentanyl patch (and note that levels also persist for ~17 hours after removing a patch!).",
+      "rule_en": "(1) Starting fentanyl patch transition: (a) From IR opioid (q4h) = continue regular IR for first ~12 hours after applying patch (keep PRN breakthrough available!). (b) From LA/SR oral opioid (q12h) = apply patch simultaneously with LAST LA dose! (2) Removing patch: drug lingers for 17+ hours (monitor for late toxicity if switched off!).",
+      "rule_ar": "(1) التحويل لصقة fentanyl: (أ) من IR كل 4 ساعات = استمر 12 ساعة بعد اللصقة مع إتاحة جرعات breakthrough! (ب) من SR كل 12 ساعة = حط اللصقة مع آخر جرعة SR! (2) بعد شيل اللصقة الدواء بيفضل يمتص 17 ساعة أو أكتر!",
+      "trap_en": "Exam trap: picking stop morphine immediately when applied (causes 12 hours of uncontrolled pain/withdrawal!) or overlap for 72 h (causes overdose!)."
     },
     {
       "id": "RQ-CNS-111",
@@ -10661,17 +10689,21 @@
         "E": "You are addicted"
       },
       "ans": "D",
-      "why_ar": "OIH: الجرعات العالية بتزود الحساسية؛ tapering ممكن يحسن.",
+      "why_ar": "فرط الحساسية للألم الناتج عن الأفيونات (OIH) هو حالة متناقضة بتخلي الجرعات العالية طويلة المدى تزوّد حساسية الأعصاب للألم فيزيد الإحساس بيه. أحسن شرح مبسط للمريض: الجرعات العالية لمدة طويلة ممكن تخلي الجسم حساس أكتر للألم، وعشان كده تقليل الجرعة بحذر ممكن يساعد.",
       "wrong": {
-        "A": "يسوء.",
-        "B": "يسوء.",
-        "C": "غير مهني وغلط؛ الألم حقيقي وناتج عن حساسية زايدة من الأفيون.",
-        "E": "وصمة وغلط علميًا."
+        "A": "Increasing the dose worsens opioid-induced hyperalgesia.\nرفع الجرعة بيسوء الحالة أكتر.",
+        "B": "Escalating to a stronger opioid perpetuates OIH.\nأفيون أقوى بيزود الحساسية أكتر.",
+        "C": "Saying pain is imaginary is dismissive and scientifically false.\nكلام غير مهني وغلط طبياً.",
+        "E": "Calling a physiological pain sensitization 'addiction' stigmatizes the patient and is medically incorrect.\nده خطأ طبي وأخلاقي."
       },
-      "trap_ar": "تزود الجرعة.",
+      "trap_ar": "فخ الامتحان: رفع الجرعة بيسوّئ OIH أكتر، وكلام 'الألم وهمي' أو 'أنت مدمن' غلط أخلاقياً!",
       "source": "2025 opioid guideline",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Opioid-induced hyperalgesia (OIH) is a paradoxical state where prolonged high-dose opioids sensitize pain pathways so pain actually feels WORSE or more widespread. The best lay explanation acknowledges this empathetically: long-term high doses can make the body more sensitive to pain, so a careful dose reduction (or rotation) may help.",
+      "rule_en": "(1) Distinguish tolerance vs OIH: Tolerance = localized pain improves when dose increases. OIH = diffuse/worsening pain (often allodynia) gets WORSE when dose increases — fix by careful tapering or opioid rotation!",
+      "rule_ar": "(1) فرق بين التعوّد وOIH: في التعوّد الألم بيخف لو رفعنا الجرعة؛ في OIH الألم بيزيد وينتشر لو رفعنا الجرعة — الحل سحب حذر أو تبديل الأفيون!",
+      "trap_en": "Exam trap: picking increase it / need a stronger opioid (worsens OIH!) or blaming/insulting the patient ('pain is imaginary' / 'addicted')."
     },
     {
       "id": "RQ-CNS-163",
@@ -10685,17 +10717,21 @@
         "E": "Codeine with antihistamine"
       },
       "ans": "C",
-      "why_ar": "intolerance.",
+      "why_ar": "الغثيان والإمساك مع codeine آثار جانبية متوقعة (عدم تحمل / intolerance) مش حساسية مناعية حقيقية. عشان كده ممكن نصرف أفيون تاني (مورفين أو hydromorphone أو oxycodone) مع وقاية من الغثيان والإمساك، مع توضيح إنها عدم تحمل مش حساسية في الملف.",
       "wrong": {
-        "A": "يتجنب (normeperidine).",
-        "B": "عدم تحمّل مش حساسية.",
-        "D": "مش لازم نحصر في tramadol؛ ده intolerance مش حساسية فأي opioid تاني مناسب.",
-        "E": "نفس المشكلة."
+        "A": "Meperidine is avoided due to normeperidine seizure neurotoxicity.\nدواء meperidine متجنب لسميته العصبية.",
+        "B": "GI intolerance does NOT prohibit all future opioid therapy.\nمش ممنوع كل الأفيونات عشان غثيان.",
+        "D": "Tramadol is not required as the only option and carries serotonin/seizure risks.\nمش الخيار الوحيد هنا.",
+        "E": "If codeine causes severe intolerance, other opioids (not simply adding antihistamine) are reasonable options.\nاستبدال الأفيون مع وقاية أحسن."
       },
-      "trap_ar": "no opioid.",
+      "trap_ar": "فخ الامتحان: دايماً اسأل عن طبيعة العرض قبل ما تعتبر الكلمة المكتوبة حساسية حقيقية!",
       "source": "Allergy assessment",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Nausea and constipation are classic predictable side effects (INTOLERANCE) of codeine, NOT a true IgE-mediated allergy. Therefore, carefully prescribing another opioid (morphine, hydromorphone, or oxycodone) with antiemetic/laxative prophylaxis is appropriate (documenting clearly it is intolerance, not true allergy).",
+      "rule_en": "(1) Differentiate opioid intolerance (GI nausea, constipation, mild itching from histamine release) from TRUE allergy (anaphylaxis, hives/angioedema, bronchospasm). (2) Even in true morphine allergy, switching to a structurally different class (fentanyl/methadone phenylpiperidines) is safe!",
+      "rule_ar": "(1) فرّق بين عدم التحمل (غثيان، إمساك، حكة بسيطة) وبين الحساسية الحقيقية (تورم، طفح، ضيق تنفس). (2) حتى مع حساسية المورفين الحقيقية ممكن نحول لعيلة مختلفة زي fentanyl!",
+      "trap_en": "Exam trap: picking no opioid ever or meperidine (neurotoxic!) just because the chart says 'allergy'."
     },
     {
       "id": "RQ-CNS-168",
@@ -10709,17 +10745,21 @@
         "E": "Never"
       },
       "ans": "C",
-      "why_ar": "titration.",
+      "why_ar": "بعكس المسكنات السريعة، دواء amitriptyline لألم الأعصاب محتاج تدرج بطيء وبياخد عادة 2 إلى 4 أسابيع على جرعة مناسبة عشان يبدأ يظهر أثر — وتجربة كاملة 6 إلى 8 أسابيع قبل ما نحكم إنه فشل ونغيره.",
       "wrong": {
-        "A": "بدري.",
-        "B": "طويل.",
-        "D": "قصير.",
-        "E": "لازم تقييم."
+        "A": "Neuropathic pain modulators do not work in 1 day.\nمش بيشتغل في يوم واحد.",
+        "B": "Waiting 6 months before assessing efficacy leaves pain untreated far too long.\nستة شهور متأخر جداً.",
+        "D": "1 week at a tiny starting dose is too early to assess efficacy.\nأسبوع واحد بدري جداً.",
+        "E": "Efficacy should always be reassessed systematically.\nلازم نتابع الفعالية دايماً."
       },
-      "trap_ar": "1 week.",
+      "trap_ar": "فخ الامتحان: ألم الأعصاب مش بيستجيب من أول ليلة؛ اصبر 2 إلى 4 أسابيع على جرعة مناسبة.",
       "source": "CPS neuropathic",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Unlike acute analgesics, amitriptyline for neuropathic pain requires gradual titration and typically takes 2 to 4 weeks at an adequate dose to show early benefit — and a full trial of 6 to 8 weeks before declaring failure and switching.",
+      "rule_en": "(1) Neuropathic pain trial durations: TCAs (amitriptyline/nortriptyline) = 2 to 4 weeks initial, 6 to 8 weeks full trial. (2) Gabapentin/pregabalin/duloxetine = similarly evaluate over several weeks at target tolerated dose.",
+      "rule_ar": "(1) مدة تجربة أدوية ألم الأعصاب: 2 إلى 4 أسابيع لتقييم أولي، و6 إلى 8 أسابيع تجربة كاملة قبل الحكم بالفشل.",
+      "trap_en": "Exam trap: expecting relief after 1 day or switching after 1 week at a tiny starter dose!"
     },
     {
       "id": "RQ-CNS-184",
@@ -10733,17 +10773,21 @@
         "E": "Pregabalin (peripheral edema; also dizziness, somnolence, weight gain)"
       },
       "ans": "E",
-      "why_ar": "pregabalin بيعمل peripheral edema معتمد على الجرعة.",
+      "why_ar": "تورم الرجلين الجديد بعد شهرين من بداية pregabalin ده عرض جانبي كلاسيكي معتمد على الجرعة لعائلة gabapentinoids (مع الدوخة والنعاس وزيادة الوزن). نفحص كمان إن مفيش سبب تاني ونناقش تقليل الجرعة أو التغيير.",
       "wrong": {
-        "A": "التوقيت مع الدوا.",
-        "B": "بيبقى في رجل واحدة.",
-        "C": "مش النمط.",
-        "D": "ممكن بس الأول الدوا."
+        "A": "Hypothyroidism causes non-pitting myxedema, less likely right after pregabalin initiation.\nمش الأقرب زمنياً هنا.",
+        "B": "Unilateral warm painful swelling suggests DVT, whereas new post-pregabalin edema strongly implicates pregabalin.\nالسبب الواضح هنا هو pregabalin.",
+        "C": "Peripheral edema from pregabalin is pharmacologic/dose-dependent, not an allergy.\nأثر دوائي مش حساسية.",
+        "D": "Saying heart failure always ignores the very common pregabalin adverse effect.\nمش فشل قلب دايماً."
       },
-      "trap_ar": "HF.",
+      "trap_ar": "فخ الامتحان: تذكر pregabalin دايماً كسبب دوائي لتورم الرجلين!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "New bilateral leg edema appearing 2 months after starting PREGABALIN is a classic dose-dependent adverse effect of gabapentinoids (along with dizziness, somnolence, and weight gain). Assess for other causes too (HF/DVT if asymmetric) and discuss lowering dose or switching.",
+      "rule_en": "(1) Pregabalin/gabapentin adverse effect quartet: peripheral edema, dizziness, somnolence, weight gain. (2) Always adjust renally in CKD!",
+      "rule_ar": "(1) رباعي أعراض pregabalin: تورم رجلين، دوخة، نعاس، وزيادة وزن. (2) عدّل الجرعة في الكلى!",
+      "trap_en": "Exam trap: jumping straight to heart failure always or DVT for symmetric drug-induced edema after starting pregabalin."
     },
     {
       "id": "RQ-CNS-186",
@@ -10757,17 +10801,21 @@
         "E": "Lidocaine 5% (patch/cream) – capsaicin second"
       },
       "ans": "E",
-      "why_ar": "lidocaine patch آمن وموضعي للـ PHN؛ capsaicin بيحرق في الأول.",
+      "why_ar": "دواء lidocaine 5 بالمئة الموضعي (لصقة أو كريم) خيار آمن وموضعي لألم ما بعد الحزام الناري (PHN) وآثاره الجهازية قليلة جداً (وكريم capsaicin خيار تاني بس بيعمل حرقان في الأول).",
       "wrong": {
-        "A": "مضاد بكتيري.",
-        "B": "مش الموصى به لـ PHN.",
-        "C": "مش للألم العصبي.",
-        "D": "مضاد فطري."
+        "A": "Mupirocin is a topical antibiotic with no role in neuropathic pain.\nمضاد حيوي مش لألم الأعصاب.",
+        "B": "Topical diclofenac targets osteoarthritis/inflammatory pain, not PHN.\nللخشونة والالتهاب مش لـ PHN.",
+        "C": "Hydrocortisone does not relieve neuropathic PHN pain.\nمش لألم الأعصاب.",
+        "D": "Clotrimazole is an antifungal with no role in PHN.\nمضاد فطريات مش لألم الأعصاب."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: المراهم التانية مضاد حيوي وفطريات وكورتيزون ومالهاش علاقة بألم الأعصاب!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Topical LIDOCAINE 5 percent (patch or cream/ointment) is a safe, localized option for postherpetic neuralgia (PHN) with minimal systemic adverse effects (capsaicin cream is a second-line topical alternative, though initial burning reduces tolerance).",
+      "rule_en": "(1) PHN localized/elderly topical options: lidocaine 5 percent (minimal systemic absorption — great for frail seniors!), capsaicin (initial burning, wash hands after applying!). (2) Oral first-line systemic PHN: pregabalin, gabapentin, TCA (nortriptyline), duloxetine.",
+      "rule_ar": "(1) خيارات موضعية لـ PHN: lidocaine 5 بالمئة (آمن جداً لكبار السن)، ثم capsaicin (بيحرق في الأول). (2) خيارات فموية: pregabalin، gabapentin، nortriptyline، duloxetine.",
+      "trap_en": "Exam trap: picking mupirocin (antibiotic), clotrimazole (antifungal), or hydrocortisone (steroid — none treat neuropathic PHN!)."
     },
     {
       "id": "RQ-CNS-188",
@@ -10808,17 +10856,21 @@
         "E": "Cut patch"
       },
       "ans": "A",
-      "why_ar": "fentanyl patch كل 72 ساعة؛ الحرارة بتزود الامتصاص؛ المستعمل يتطبق ويرجع.",
+      "why_ar": "لصقات fentanyl بتتغير كل 72 ساعة، بتتحفظ في حرارة الغرفة (مش الثلاجة)، ولازم تبعد عن الحرارة الخارجية (الكمادات السخنة/السخونية/الماء السخن لأنها بتسرع الامتصاص لجرعة قاتلة!)، ولما تتشال تتطوى الجوانب اللاصقة على بعض وترجع للصيدلية (ممنوع تقصها أو ترميها في الحمام!).",
       "wrong": {
-        "B": "نطويها ونرجعها.",
-        "C": "كل 72 ساعة.",
-        "D": "غلط: اللاصقة بتتخزن في درجة حرارة الغرفة؛ الممنوع هو الحرارة (كمادات سخنة/ساونا) لأنها بتزود الامتصاص، مش البرودة.",
-        "E": "ممنوع."
+        "B": "Return folded used patches to the pharmacy take-back rather than flushing routinely in standard counselling.\nالأفضل إرجاعها للصيدلية مش الرمي في الصرف.",
+        "C": "Standard interval is every 72 hours, not 24 hours.\nكل 72 ساعة مش 24.",
+        "D": "Do NOT refrigerate fentanyl patches.\nمش بتتحفظ في الثلاجة.",
+        "E": "Never cut a fentanyl patch (destroys matrix/reservoir control and causes fatal overdose).\nممنوع قص اللصقة أبداً."
       },
-      "trap_ar": "fridge.",
+      "trap_ar": "فخ الامتحان: ممنوع القص أو الثلاجة أو التغيير اليومي!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Transdermal fentanyl patches are changed every 72 HOURS, stored at room temperature (NOT refrigerated), shielded from EXTERNAL HEAT (heating pads/hot tubs/fever spike absorption dangerously!), and disposed safely by folding sticky sides together and returning used patches to the pharmacy (or proper take-back — never cut or flush!).",
+      "rule_en": "(1) Fentanyl patch key rules: change q72h; rotate sites; avoid direct heat (heating pad, sauna, high fever = overdose!); NEVER cut patch (dumping risk!); fold used patch adhesive-to-adhesive and return to pharmacy (Ontario patch-for-patch program is a classic exam tie-in!).",
+      "rule_ar": "(1) قواعد لصقة fentanyl: تغيير كل 72 ساعة، تبديل المكان، ممنوع الحرارة المباشرة، ممنوع القص، اطويها ورجعها للصيدلية!",
+      "trap_en": "Exam trap: picking flush (environmental toxicity/diversion risk), cut patch, every 24 h, or keep in fridge!"
     },
     {
       "id": "RQ-CNS-196",
@@ -10832,17 +10884,21 @@
         "E": "May cause drowsiness; do not stop abruptly (withdrawal seizures/hallucinations)"
       },
       "ans": "E",
-      "why_ar": "baclofen إيقاف مفاجئ = withdrawal (هلاوس/تشنجات).",
+      "why_ar": "دواء baclofen بيعمل نعاس ودوخة، وكمان وقفه فجأة (خصوصاً المزمن أو داخل النخاع!) بيعمل أعراض انسحاب خطيرة جداً — تيبس شديد، هياج، هلاوس، سخونية، وتشنجات.",
       "wrong": {
-        "A": "مش التعليمة.",
-        "B": "مش التعليمة.",
-        "C": "مش التعليمة.",
-        "D": "أقراص."
+        "A": "Photosensitivity is not baclofen's signature auxiliary label.\nمش من تحذيراته الأساسية.",
+        "B": "Oral baclofen tablets do not require refrigeration.\nمش محتاج ثلاجة.",
+        "C": "Taking with milk is not a mandatory baclofen rule.\nمش قاعدة أساسية.",
+        "D": "Oral baclofen tablets do not require 'shake well'.\nمش معلق سائل."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: وقف baclofen فجأة بيعمل هلاوس وتشنجات زي البنزوديازيبينات!",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Baclofen causes CNS drowsiness/dizziness, AND abrupt cessation (especially chronic oral or intrathecal!) triggers severe, potentially life-threatening WITHDRAWAL — rebound spasticity, agitation, hallucinations, fever, and SEIZURES.",
+      "rule_en": "(1) Baclofen auxiliary label: may cause drowsiness/alcohol caution + DO NOT STOP ABRUPTLY (taper slowly over 1 to 2+ weeks!). (2) Intrathecal baclofen withdrawal is a true life-threatening ICU emergency!",
+      "rule_ar": "(1) تحذيرات baclofen: ممكن يعمل نعاس، وممنوع يوقف فجأة (يتسحب ببطء على أسبوع لأسبوعين على الأقل لتفادي الهلاوس والتشنجات!).",
+      "trap_en": "Exam trap: forgetting abrupt oral baclofen stop causes hallucinations and seizures just like benzodiazepines/alcohol!"
     },
     {
       "id": "RQ-CNS-226",
@@ -10856,17 +10912,21 @@
         "E": "Only when all else fails"
       },
       "ans": "B",
-      "why_ar": "الـ breakthrough يتاخد بدري. لو بيحتاج > 3–4 جرعات/يوم → نعدل الـ long-acting.",
+      "why_ar": "جرعة الإنقاذ (breakthrough PRN) بتتاخد في بداية نوبة الألم (قبل ما يزيد ويبقى شديد) مع الالتزام بالوقت الفاصل المسموح. لو المريض بيحتاج أكتر من 3 إلى 4 جرعات إنقاذ يومياً باستمرار، لازم الطبيب يراجع ويرفع الجرعة الثابتة طويلة المفعول.",
       "wrong": {
-        "A": "الزيادة للأساسي بعد تقييم استهلاك الـ PRN، مش بديل فوري.",
-        "C": "الـ PRN وقت الألم في أي وقت.",
-        "D": "ده دور الـ long-acting.",
-        "E": "متأخر."
+        "A": "Never double scheduled long-acting hydromorphone independently.\nممنوع مضاعفة طويل المفعول.",
+        "C": "Breakthrough flares can happen at any time of day, not only night.\nممكن تحصل أي وقت.",
+        "D": "PRN breakthrough doses are taken as needed for flares, not on a fixed schedule.\nدي عند اللزوم مش جدول ثابت.",
+        "E": "Waiting until pain is extreme makes relief much slower and less effective.\nالانتظار بيصعّب السيطرة على الألم."
       },
-      "trap_ar": "regular basis.",
+      "trap_ar": "فخ الامتحان: ممنوع مضاعفة القرص طويل المفعول من نفسك وممنوع استنى لما الألم يبقى لا يُحتمل!",
       "source": "Canadian opioid guideline 2025 · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Breakthrough PRN hydromorphone should be taken at the ONSET of breakthrough pain (before pain escalates and becomes severe), respecting the prescribed minimum dosing interval. If more than 3 to 4 breakthrough doses per day are consistently needed, reassess and increase the scheduled long-acting dose.",
+      "rule_en": "(1) Breakthrough dose rule: ~10 to 15 percent of total daily scheduled opioid dose (typically q4h PRN or q1–2h PRN in cancer care). (2) Take early at flare onset; if using over 3 to 4 PRN doses/day regularly, titrate scheduled LA opioid up.",
+      "rule_ar": "(1) جرعة الإنقاذ: حوالي 10 إلى 15 بالمئة من الجرعة اليومية الثابتة. (2) تتاخد في بداية الألم؛ لو احتاج أكتر من 3 إلى 4 مرات يومياً نرفع الجرعة الثابتة.",
+      "trap_en": "Exam trap: picking double the long-acting dose or wait until all else fails (makes severe pain much harder to break!)."
     },
     {
       "id": "RQ-CNS-227",
@@ -10880,17 +10940,21 @@
         "E": "Oxycodone IR low dose"
       },
       "ans": "D",
-      "why_ar": "fentanyl patch بس للـ opioid-tolerant (≥ 60 MME/day). meperidine كمان مش مفضلة لأي حد.",
+      "why_ar": "لصقات fentanyl ممنوع تماماً تتبدأ لمريض جديد على الأفيونات (opioid-naive) لأن قوتها عالية جداً وامتصاصها البطيء بيعمل خطر توقف تنفس قاتل. نبدأ دايماً بجرعات صغيرة من الأفيونات القصيرة بالفم لو لازم.",
       "wrong": {
-        "A": "مسموح للمريض اللي مش متعود على الأفيونات بجرعة صغيرة.",
-        "B": "مسموح للمريض اللي مش متعود على الأفيونات بجرعة صغيرة.",
-        "C": "مسموح للمريض اللي مش متعود على الأفيونات بجرعة صغيرة.",
-        "E": "مسموح للمريض اللي مش متعود على الأفيونات بجرعة صغيرة."
+        "A": "Low-dose oral morphine IR is appropriate for opioid-naive severe acute pain.\nمناسب للبداية بجرعة صغيرة.",
+        "B": "Low-dose oral hydromorphone IR can be started cautiously in opioid-naive patients.\nمناسب للبداية بجرعة صغيرة.",
+        "C": "Codeine/acetaminophen is commonly initiated in opioid-naive patients.\nمناسب للبداية.",
+        "E": "Low-dose oral oxycodone IR can be started cautiously in opioid-naive patients.\nمناسب للبداية بجرعة صغيرة."
       },
-      "trap_ar": "meperidine — مش مفضلة بس مش contraindicated بالـ naive.",
+      "trap_ar": "فخ الامتحان: باقي الاختيارات كلها أقراص قصيرة المفعول آمنة للبداية؛ لصقة fentanyl هي الممنوعة!",
       "source": "Health Canada fentanyl · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "TRANSDERMAL FENTANYL PATCHES must NEVER be started in an opioid-naive patient because slow absorption and very high potency (even 12 to 25 mcg/h!) risk fatal delayed respiratory depression. Use low-dose oral IR opioids first if an opioid is indicated.",
+      "rule_en": "(1) Opioid-tolerant requirement for fentanyl patch (and high-strength ER opioids): equivalent to at least 60 mg/day oral morphine (or 30 mg oxycodone / 8 mg hydromorphone / 12 mg? note check exact table!) for 7+ days!",
+      "rule_ar": "(1) لصقة fentanyl للمريض المتحمل للأفيون فقط (ما يعادل 60 مج مورفين/يوم أو أكتر لمدة أسبوع على الأقل!).",
+      "trap_en": "Exam trap: every oral IR choice is safe to initiate carefully; only the transdermal fentanyl patch is strictly contraindicated in opioid-naive patients!"
     },
     {
       "id": "RQ-CNS-240",
@@ -10904,17 +10968,21 @@
         "E": "Normal recovery"
       },
       "ans": "C",
-      "why_ar": "meperidine مش مفضل؛ metabolite بيتراكم خصوصًا مع الكلى.",
+      "why_ar": "الجرعات المتكررة من meperidine كل 4 ساعات بتعمل تراكم للمادة السامة للأعصاب normeperidine، وده بيسبب ارتعاش وتقلصات لا إرادية (myoclonus) وتهيج وتشنجات.",
       "wrong": {
-        "A": "ممكن يسبب تشنجات بس الصورة مع meperidine = normeperidine.",
-        "B": "المخدر الإيبيدورال مش بيعمل رعشة وتشنجات بعد أيام؛ ده تراكم normeperidine من الجرعات المتكررة.",
-        "D": "oxytocin مابيعملش تشنجات عضلية.",
-        "E": "تشنجات ورعشة مش طبيعية."
+        "A": "Low magnesium does not explain classic q4h meperidine toxicity.\nالسبب الواضح هو meperidine.",
+        "B": "Epidural analgesia does not classically cause q4h twitching/myoclonus.\nمش أثر epidural.",
+        "D": "Oxytocin does not cause neurotoxic myoclonus.\nمش أثر oxytocin.",
+        "E": "Twitching and myoclonus are dangerous warning signs of impending seizures, NOT normal recovery.\nدي علامة خطر قبل التشنجات!"
       },
-      "trap_ar": "epidural.",
+      "trap_ar": "فخ الامتحان: الارتعاش مع meperidine كل 4 ساعات = تراكم normeperidine فوراً!",
       "source": "ISMP / CPS · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Repeated dosing of meperidine q4h leads to accumulation of its neurotoxic metabolite NORMERPERIDINE, causing CNS hyperexcitability: tremor, twitching, myoclonus, agitation, and seizures.",
+      "rule_en": "(1) Avoid repeated meperidine dosing (especially postpartum/elderly/CKD!). (2) Normeperidine half-life (~15 to 30+ h) far exceeds meperidine (~3 h), causing rapid buildup and naloxone-resistant seizures!",
+      "rule_ar": "(1) تجنب تكرار meperidine تماماً! (2) عمر النصف لـ normeperidine أطول بكتير من meperidine نفسه فبيتراكم بسرعة ويعمل تشنجات مش بتتحل بـ naloxone!",
+      "trap_en": "Exam trap: picking delayed epidural effect or oxytocin effect — twitching/myoclonus on q4h meperidine is textbook normeperidine neurotoxicity!"
     },
     {
       "id": "RQ-CNS-246",
@@ -10928,17 +10996,21 @@
         "E": "Dimenhydrinate high dose"
       },
       "ans": "A",
-      "why_ar": "opioid nausea: metoclopramide أو haloperidol/prochlorperazine.",
+      "why_ar": "لما مريض سرطان على hydromorphone يكون عنده غثيان وإمساك مع بعض، دواء metoclopramide مفضل لأنه بيحرك المعدة (prokinetic) وبيساعد في تفريغها ومش بيزود الإمساك — بالعكس ondansetron بيسوء الإمساك بوضوح!",
       "wrong": {
-        "B": "مش أول.",
-        "C": "anticholinergic.",
-        "D": "بيزود الإمساك.",
-        "E": "sedation/anticholinergic."
+        "B": "Dexamethasone is not first-line alone over metoclopramide for opioid gastric-stasis nausea.\nمش الأول هنا.",
+        "C": "Scopolamine is anticholinergic and sharply worsens opioid constipation.\nبيسوء الإمساك جداً.",
+        "D": "Ondansetron is notorious for worsening opioid-induced constipation.\nدواء ondansetron بيزود الإمساك جداً.",
+        "E": "High-dose dimenhydrinate is strongly anticholinergic and worsens both sedation and constipation.\nبيزود النعاس والإمساك."
       },
-      "trap_ar": "ondansetron.",
+      "trap_ar": "فخ الامتحان: اختيار ondansetron بالعادة؛ هنا المريض عنده إمساك وondansetron بيسوء الإمساك جداً!",
       "source": "Canadian palliative · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When a cancer patient on hydromorphone has BOTH nausea AND constipation, METOCLOPRAMIDE is preferred because it is a prokinetic D2 antagonist that relieves opioid-induced gastric stasis AND avoids worsening constipation — whereas ondansetron (5-HT3 blocker) noticeably worsens constipation!",
+      "rule_en": "(1) Opioid nausea + constipation: metoclopramide (or low-dose haloperidol/prochlorperazine for CTZ nausea; watch EPS/avoid in Parkinson!). (2) AVOID ondansetron if constipation is already troublesome (classic constipation side effect!).",
+      "rule_ar": "(1) غثيان الأفيون مع الإمساك: metoclopramide (تحسين حركة المعدة وعدم زيادة الإمساك!). (2) تجنب ondansetron لما الإمساك يكون مشكلة لأن ondansetron نفسه بيعمل إمساك شديد!",
+      "trap_en": "Exam trap: picking ondansetron by reflex as the best cancer antiemetic — in opioid-induced constipation, ondansetron makes constipation much worse!"
     },
     {
       "id": "RQ-CNS-252",
@@ -10952,17 +11024,21 @@
         "E": "The benefit always outweighs risks for everyone"
       },
       "ans": "A",
-      "why_ar": "empathy مع معلومات دقيقة مع خطة متابعة.",
+      "why_ar": "اتعامل مع قلق المريض بتعاطف ومعلومات دقيقة وخطة متابعة: وضح إن جرعة 10 مج (أقل بكتير من جرعات الاكتئاب!) غالباً محتملة جداً، والأعراض الشائعة (جفاف فم أو نعاس بسيط) ممكن إدارتها، واعرض إنكم تتابعوا مع بعض.",
       "wrong": {
-        "B": "غير مهني.",
-        "C": "ضد الاستقلالية.",
-        "D": "غير دقيق.",
-        "E": "كلمة \"always\" مبالغة وغير صادقة."
+        "B": "Telling patients to stop reading leaflets damages trust and autonomy.\nأسلوب غير مهني.",
+        "C": "Commanding a patient to take a drug violates informed consent and autonomy.\nبيخرق حق المريض.",
+        "D": "Mild dry mouth/drowsiness are common, not rare; claiming rare is inaccurate.\nغير دقيق علمياً.",
+        "E": "Benefit-risk balance is individualized, not universally guaranteed for everyone.\nغير دقيق طبياً."
       },
-      "trap_ar": "\"rare people\".",
+      "trap_ar": "فخ الامتحان: ردود التسلط (B وC) أو الوعود المطلقة (D وE) كلها غلط!",
       "source": "Communication · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Address medication anxiety with empathy, accurate dose-specific reassurance, and shared follow-up: explain that at 10 mg (far below antidepressant doses!), amitriptyline is usually well tolerated, common effects (mild dry mouth/drowsiness) are manageable, and offer to monitor together.",
+      "rule_en": "(1) Patient-centered counselling when reading side-effect lists scares them: first validate concern, then put frequency and low dose in accurate perspective, and finally offer practical coping tips with active follow-up! (2) Never lecture ('stop reading leaflets', 'you must take it') or give absolute false claims!",
+      "rule_ar": "(1) التواصل لما المريض يخاف من النشرة: تفهّم قلقه، وضّح إن الجرعة الصغيرة محتملة جداً، واديله خطة متابعة مع بعض! (2) ممنوع الأسلوب الآمر أو المبالغ.",
+      "trap_en": "Exam trap: picking dismissive authoritarian replies (B, C) or overbroad false guarantees (D, E)."
     },
     {
       "id": "RQ-CNS-280",
@@ -11003,17 +11079,21 @@
         "E": "Hydromorphone oral IR"
       },
       "ans": "B",
-      "why_ar": "الـ fentanyl patch بس للمرضى المتحملين (≥60 mg morphine/يوم لمدة أسبوع على الأقل). عند غير المتحملين = تثبيط تنفس ووفيات. (meperidine كمان مش مفضل بسبب normeperidine.)",
+      "why_ar": "لصقات fentanyl ممنوع تبدأ في مريض جديد على الأفيونات (فقط للمتحملين على 60 مج مورفين/يوم أو أكتر لمدة أسبوع). باقي الأفيونات القصيرة ممكن تبدأ بحذر بجرعات صغيرة عند الحاجة.",
       "wrong": {
-        "A": "غلط: morphine IR بجرعة صغيرة مناسب لغير المتحملين.",
-        "C": "غلط: الـ fentanyl IV بيتستخدم في المستشفى مع مراقبة.",
-        "D": "غلط: oxycodone IR بجرعة صغيرة ممكن.",
-        "E": "غلط: hydromorphone IR بجرعة صغيرة ممكن."
+        "A": "Oral morphine IR low dose is safe to start in opioid-naive severe pain.\nآمن للبداية.",
+        "C": "IV fentanyl in a monitored hospital setting can be titrated carefully in naive patients.\nمستخدم تحت المراقبة في المستشفى.",
+        "D": "Oral oxycodone IR low dose can be started carefully in naive patients.\nآمن للبداية.",
+        "E": "Oral hydromorphone IR low dose can be started carefully in naive patients.\nآمن للبداية."
       },
-      "trap_ar": "اختيار meperidine (سيء بس مش \"ممنوع\" بنفس الدرجة).",
+      "trap_ar": "فخ الامتحان: فرق بين الوريد تحت المراقبة (مستخدم عادي) وبين اللصقة الجلدية (ممنوعة للمبتدئ!).",
       "source": "Fentanyl patch monograph; Canadian opioid guideline 2025 · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Transdermal fentanyl patches MUST NOT be started in opioid-naive patients (only for opioid-tolerant patients receiving 60 MME/day or more for at least 7 days). All other listed opioids can be cautiously started at low doses when indicated.",
+      "rule_en": "(1) Never initiate transdermal fentanyl patches in opioid-naive patients! (2) Note IV fentanyl IS used in monitored acute hospital settings (titratable short-acting IV).",
+      "rule_ar": "(1) ممنوع لصقة fentanyl لمريض جديد على الأفيونات! (2) حقنة fentanyl الوريدية تحت المراقبة في المستشفى حاجة تانية خالص.",
+      "trap_en": "Exam trap: picking fentanyl IV in a monitored hospital setting — IV fentanyl IS routinely titrated in hospitals/ERs; the TRANSDERMAL PATCH is what is forbidden in naive patients!"
     },
     {
       "id": "RQ-CNS-325",
@@ -11027,17 +11107,21 @@
         "E": "Serum drug levels routinely"
       },
       "ans": "D",
-      "why_ar": "gabapentin بيطلع من الكلى من غير تكسير. في الفشل الكلوي بيتراكم (دوخة، نعاس، تثبيط تنفس مع الأفيون). مفيش تداخلات كبد.",
+      "why_ar": "دواء gabapentin بيخرج بالكامل تقريباً من الكلى كما هو بدون تكسير كبدي. عشان كده لازم متابعة وظائف الكلى (CrCl/eGFR) وتعديل الجرعة في ضعف الكلى لتفادي التراكم (نعاس شديد، دوخة، سقوط، وتثبيط تنفس مع الأفيونات!).",
       "wrong": {
-        "A": "غلط: CBC مش متابعة روتينية لـ gabapentin.",
-        "B": "غلط: gabapentin مالوش تأثير على INR أو التجلط.",
-        "C": "غلط: gabapentin ما بيتكسرش في الكبد.",
-        "E": "غلط: قياس مستوى gabapentin في الدم مش روتيني ومالوش نطاق علاجي."
+        "A": "Routine CBC monitoring is not required for gabapentin.\nمش مطلوب CBC.",
+        "B": "INR monitoring is unrelated to gabapentin.\nمش مطلوب INR.",
+        "C": "Gabapentin is not hepatically metabolized and requires no routine LFTs.\nبيخرج من الكلى مش الكبد.",
+        "E": "Routine serum levels are not monitored for gabapentin.\nمفيش تحليل مستوى روتيني."
       },
-      "trap_ar": "افتكار إن كل antiepileptics محتاجة LFT.",
+      "trap_ar": "فخ الامتحان: الكلى هي الأساس لـ gabapentin مش الكبد ولا تحليل المستوى!",
       "source": "Gabapentin monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Gabapentin is eliminated almost entirely UNCHANGED by the kidneys (no hepatic metabolism). Therefore, monitor RENAL function (CrCl/eGFR) and adjust doses in CKD to prevent accumulation (severe sedation, dizziness, ataxia, falls, respiratory depression with opioids).",
+      "rule_en": "(1) Gabapentin and pregabalin: 100 percent renally excreted unchanged, therefore ALWAYS check CrCl and reduce dose in CKD! (2) Health Canada warning: additive serious respiratory depression when combined with opioids or CNS depressants, or in COPD and elderly patients!",
+      "rule_ar": "(1) gabapentin وpregabalin: خروج كلوي كامل كما هما — لازم تعديل الجرعة في الكلى! (2) تحذير Health Canada: تثبيط تنفس مع الأفيونات أو كبار السن أو COPD!",
+      "trap_en": "Exam trap: picking liver function or routine serum drug levels — gabapentin has NO liver metabolism and NO routine TDM!"
     },
     {
       "id": "RQ-CNS-327",
@@ -11051,17 +11135,21 @@
         "E": "25 mcg per 24 hours, changed daily"
       },
       "ans": "C",
-      "why_ar": "patch fentanyl بيتكتب بالـ mcg/ساعة وبيتغير كل 72 ساعة (قليل كل 48 لو المفعول بيخلص). 25 mcg/h ≈ 60–90 mg morphine فموي/يوم. نكمل الأفيون القديم أول 12 ساعة.",
+      "why_ar": "لصقات fentanyl بتتكتب دايماً بوحدة ميكروجرام في الساعة (mcg/h زي 25 mcg/h) وبتتغير كل 72 ساعة (3 أيام).",
       "wrong": {
-        "A": "غلط: 48 ساعة استثناء، مش الطريقة العادية.",
-        "B": "غلط: الوحدة ميكروجرام مش ملليجرام؛ ده خطأ قاتل.",
-        "D": "غلط: أسبوعي مش صح لـ fentanyl (ده buprenorphine patch).",
-        "E": "غلط: الوحدة mcg/h مش mcg/24h، والتغيير كل 3 أيام."
+        "A": "Standard interval is 72 hours, not 48 hours.\nالطبيعي 72 ساعة.",
+        "B": "mg per 72 h would be a catastrophic thousand-fold overdose! Correct unit is mcg/h.\nوحدة mg خطأ قاتل 1000 ضعف!",
+        "D": "Fentanyl patches are changed every 72 hours, not weekly (buprenorphine Butrans is weekly!).\nالأسبوعي ده لصقة buprenorphine مش fentanyl!",
+        "E": "Fentanyl patches are expressed in mcg/hour and changed every 72 h, not daily.\nبتتغير كل 72 ساعة مش يومياً."
       },
-      "trap_ar": "كتابة \"/72 h\" كأنها جزء من الجرعة.",
+      "trap_ar": "فخ الامتحان: انتبه لوحدة mg الغلط في الاختيار B!",
       "source": "Fentanyl patch monograph · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Transdermal fentanyl patches are ALWAYS prescribed in MICROGRAMS PER HOUR (mcg/h — e.g., 25 mcg/h) and changed every 72 HOURS (3 days).",
+      "rule_en": "(1) Fentanyl patch units: mcg/h (NEVER mg/h — 1000-fold fatal error!). (2) Standard interval: every 72 hours (occasionally every 48 h if documented end-of-dose failure under prescriber supervision).",
+      "rule_ar": "(1) الوحدة: mcg/h (ممنوع mg/h — خطأ قاتل ألف ضعف!). (2) التغيير: كل 72 ساعة.",
+      "trap_en": "Exam trap: catching the deadly mg vs mcg unit swap in option B!"
     },
     {
       "id": "RQ-CNS-358",
@@ -11075,17 +11163,21 @@
         "E": "It is started at a low dose at bedtime, takes 2–4 weeks for full effect; if side effects occur, contact the prescriber rather than stopping"
       },
       "ans": "E",
-      "why_ar": "TCA للألم العصبي: جرعة صغيرة بالليل (نعاس)، المفعول بياخد أسابيع، الأعراض (جفاف، إمساك، نعاس) غالباً بتقل. الكودايين مش الأساس في الألم العصبي.",
+      "why_ar": "في ألم ما بعد الحزام الناري (PHN)، دواء amitriptyline بيبدأ بجرعة صغيرة قبل النوم (عشان النعاس)، وبياخد 2 إلى 4 أسابيع عشان يظهر أثره الكويس، ولو حصلت أعراض جانبية المريض يتواصل مع الطبيب بدل ما يوقفه لوحده.",
       "wrong": {
-        "A": "غلط: amitriptyline بيعمل نعاس فبيتاخد بالليل مش الصبح.",
-        "B": "غلط: T#1 جرعة كودايين أقل ومش بتحل مشكلة الألم العصبي، والتغيير مش من دور الصيدلي هنا.",
-        "C": "غلط: مفعوله على الألم العصبي بياخد أسابيع مش يوم.",
-        "D": "غلط: وقف amitriptyline والاعتماد على الكودايين غلط؛ الأفيونات مش أول اختيار للألم العصبي."
+        "A": "Morning dosing causes heavy daytime sedation and falls.\nالصبح بيعمل نعاس شديد.",
+        "B": "Tylenol #1 (lower codeine) does not optimize neuropathic PHN therapy.\nمش مناسب.",
+        "C": "Amitriptyline takes 2 to 4 weeks for meaningful neuropathic pain relief, not the first night.\nمش بيشتغل من أول ليلة.",
+        "D": "Stopping amitriptyline and relying on codeine degrades PHN care and adds opioid harm.\nالاعتماد على Tylenol #3 غلط."
       },
-      "trap_ar": "افتكار إن المسكن الأفيوني أهم من الـ TCA في الألم العصبي.",
+      "trap_ar": "فخ الامتحان: ممنوع الصبح (نعاس شديد) وممنوع الاعتماد على Tylenol #3 لوحده!",
       "source": "Canadian Pain Society neuropathic pain guideline (2022) · recall Nov 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For postherpetic neuralgia, amitriptyline is started at a LOW dose AT BEDTIME (to manage drowsiness), takes 2 to 4 weeks for meaningful effect, and should NOT be stopped unilaterally if mild side effects occur — contact the prescriber instead.",
+      "rule_en": "(1) Low-dose bedtime TCA counselling: QHS timing, slow onset (2 to 4 wk; full 6 to 8 wk), manage dry mouth/constipation, do NOT stop abruptly or rely solely on opioids (Tylenol #3)!",
+      "rule_ar": "(1) نصائح TCA لألم الأعصاب: قبل النوم، المفعول بياخد 2 إلى 4 أسابيع، والتواصل مع الطبيب لو ظهرت آثار جانبية.",
+      "trap_en": "Exam trap: picking take in the morning or stop it and rely on Tylenol #3!"
     },
     {
       "id": "RQ-CNS-419",
@@ -11099,17 +11191,21 @@
         "E": "Add acetaminophen with codeine"
       },
       "ans": "C",
-      "why_ar": "في ألم السرطان: جرعة ثابتة (SR) مع IR للـ breakthrough بحوالي 10–15% من الإجمالي اليومي (30 mg → حوالي 2.5–5 mg IR). لو احتاج كتير (أكتر من 2–3 مرات/يوم) أو ألم end-of-dose، تزود الجرعة الثابتة.",
+      "why_ar": "في ألم السرطان على morphine SR 15 مج مرتين (المجموع 30 مج/يوم) مع رجوع الألم قبل الجرعة بساعتين، نضيف مورفين سريع (IR) عند اللزوم بحوالي 10 إلى 15 بالمئة من المجموع اليومي (يعني 3 إلى 5 مج عند اللزوم) — ولو المريض احتاجه كتير نرفع الجرعة الثابتة SR.",
       "wrong": {
-        "A": "SR كل 4 ساعات تكرار غلط للمستحضر وخطر تراكم.",
-        "B": "Codeine أضعف ومحتاج تحويل بـ CYP2D6، مش خطوة منطقية.",
-        "D": "الـ PRN لوحده في ألم مستمر بيعمل فترات ألم؛ الجدول الثابت أساسي.",
-        "E": "إضافة codeine مع morphine = تكرار opioids مش منطقي."
+        "A": "Giving 12-hour SR morphine every 4 hours causes massive overdose and respiratory arrest.\nإعطاء SR كل 4 ساعات قاتل.",
+        "B": "Codeine is far weaker and unpredictable (CYP2D6) for cancer pain.\nضعيف ومش مناسب لألم السرطان.",
+        "D": "Stopping scheduled SR abandons continuous baseline cancer pain control.\nوقف القرص الثابت غلط.",
+        "E": "Adding codeine duplicates opioids poorly instead of clean IR morphine.\nغير مناسب."
       },
-      "trap_ar": "SR مش بيتكسر أو يتكرر؛ الـ breakthrough يتعالج بـ IR.",
+      "trap_ar": "فخ الامتحان: ممنوع إعطاء SR كل 4 ساعات (خطر جرعة زائدة قاتلة!).",
       "source": "Cancer pain · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In cancer pain with scheduled morphine SR 15 mg BID (TDD = 30 mg/day) and pain returning 2 hours before each dose, add immediate-release morphine PRN for breakthrough pain at ~10 to 15 percent of the total daily dose (~3 to 5 mg IR q4h PRN) — AND if breakthrough doses are needed frequently, increase the scheduled SR dose.",
+      "rule_en": "(1) Cancer opioid breakthrough formula: 10 to 15 percent of total daily scheduled opioid dose! (2) End-of-dose failure (pain consistently 2 h before next q12h SR dose) also calls for checking/adjusting the scheduled SR dose or interval.",
+      "rule_ar": "(1) جرعة الإنقاذ في ألم السرطان: 10 إلى 15 بالمئة من المجموع اليومي الثابت! (2) لو الألم بيرجع قبل ميعاد الجرعة باستمرار بنرفع الجرعة الثابتة.",
+      "trap_en": "Exam trap: picking give SR every 4 hours (catastrophic 3-fold overdose!) or stop SR completely."
     },
     {
       "id": "RQ-CNS-420",
@@ -11123,17 +11219,21 @@
         "E": "Pain that does not respond to any medication"
       },
       "ans": "A",
-      "why_ar": "الـ breakthrough pain: نوبة ألم عابرة فوق ألم أساسي متحكم فيه (spontaneous، incident، أو end-of-dose).",
+      "why_ar": "ألم الاختراق (breakthrough pain) بيتعرّف بأنه نوبة ألم مؤقتة وعابرة بتزيد فجأة فوق ألم أساسي متحكم فيه ومستقر.",
       "wrong": {
-        "B": "الصحيان من الألم ممكن يكون breakthrough لكن ده مش التعريف.",
-        "C": "بيحصل في الألم المزمن عموماً مش السرطان بس.",
-        "D": "ده انسحاب (withdrawal) مش breakthrough.",
-        "E": "ده refractory pain مش breakthrough."
+        "B": "Nocturnal pain alone does not define breakthrough pain.\nمش شرط بالليل فقط.",
+        "C": "Breakthrough pain can occur in non-cancer conditions as well.\nمش حصر على مرضى السرطان.",
+        "D": "Pain from stopping an opioid reflects withdrawal, not breakthrough pain.\nده ألم انسحاب.",
+        "E": "Breakthrough pain typically responds to rapid IR rescue doses.\nبيستجيب لجرعة الإنقاذ السريعة."
       },
-      "trap_ar": "التعريف = flare فوق baseline controlled.",
+      "trap_ar": "فخ الامتحان: مش حصر على السرطان فقط ومش ألم انسحاب أفيون.",
       "source": "Pain definitions · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Breakthrough pain is defined as a transient, temporary flare/exacerbation of pain occurring on top of otherwise stable, controlled baseline pain.",
+      "rule_en": "(1) Breakthrough pain types: spontaneous (unpredictable), incident (predictable — e.g., movement/dressing change), or end-of-dose failure (pain returning before next scheduled LA dose).",
+      "rule_ar": "(1) أنواع breakthrough pain: تلقائي، مرتبط بحركة/إجراء، أو نهاية مفعول الجرعة.",
+      "trap_en": "Exam trap: picking occurs only in cancer patients (also happens in chronic non-cancer pain!)."
     },
     {
       "id": "RQ-CNS-462",
@@ -11147,17 +11247,21 @@
         "E": "Acetaminophen alone"
       },
       "ans": "C",
-      "why_ar": "الـ PHN ألم neuropathic: first-line = gabapentinoids أو TCA (nortriptyline) أو SNRI؛ الليدوكايين الموضعي خيار. الأفيونات خط تالت. الـ NSAIDs والباراسيتامول لوحدهم ضعاف في الألم العصبي.",
+      "why_ar": "ألم ما بعد الحزام الناري (PHN) هو ألم أعصاب كلاسيكي. خط العلاج الأول الفموي هو gabapentinoids (pregabalin أو gabapentin) أو TCA بجرعة صغيرة (وموضعي lidocaine 5 بالمئة).",
       "wrong": {
-        "A": "الكورتيزون الموضعي ملوش دور في الـ PHN.",
-        "B": "الـ NSAIDs مش فعالة في الألم العصبي ومخاطرها أعلى في كبار السن.",
-        "D": "الأفيونات خط تالت في الألم العصبي (Canadian Pain Society) بسبب الأمان.",
-        "E": "الباراسيتامول لوحده مش فعال في الألم العصبي المزمن."
+        "A": "Topical corticosteroids do not relieve established PHN neuropathic pain.\nمش علاج لـ PHN.",
+        "B": "Ibuprofen lacks efficacy for neuropathic PHN.\nغير فعال لألم الأعصاب.",
+        "D": "Morphine is not first-line due to side effects and dependence risks.\nالمورفين مش خط أول.",
+        "E": "Acetaminophen alone is ineffective for neuropathic PHN.\nضعيف جداً لألم الأعصاب."
       },
-      "trap_ar": "اختيار الأفيون لأن الألم شديد.",
+      "trap_ar": "فخ الامتحان: المسكنات العادية مش فعالة لألم الأعصاب PHN!",
       "source": "Canadian Pain Society neuropathic pain guideline · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Postherpetic neuralgia (PHN) is classic neuropathic pain. First-line systemic options are gabapentinoids (pregabalin or gabapentin) or low-dose TCAs (nortriptyline/amitriptyline), alongside topical lidocaine 5 percent.",
+      "rule_en": "(1) PHN first-line: pregabalin, gabapentin, nortriptyline/amitriptyline, topical lidocaine 5 percent. (2) NOT first-line: ibuprofen, acetaminophen alone, topical steroids, or morphine.",
+      "rule_ar": "(1) خط أول PHN: pregabalin، gabapentin، nortriptyline/amitriptyline، أو lidocaine موضعي. (2) مش خط أول: ibuprofen، باراسيتامول لوحده، كورتيزون موضعي، أو مورفين.",
+      "trap_en": "Exam trap: picking ibuprofen or acetaminophen — standard nociceptive analgesics fail in neuropathic PHN!"
     },
     {
       "id": "RQ-CNS-469",
@@ -11171,17 +11275,21 @@
         "E": "Increasing to 120 mg/day gives additional pain benefit over 60 mg/day"
       },
       "ans": "E",
-      "why_ar": "الدولوكستين للألم: يبدأ 30 مج أسبوع وبعدين 60 مج مرة يوميًا. الجرعات الأعلى من 60 مج ما زودتش الفايدة للألم وزودت الآثار الجانبية.",
+      "why_ar": "في الألم المزمن العضلي أو العصبي، دواء duloxetine بيبدأ 30 مج يومياً (لمدة أسبوع لتقليل الغثيان) وبعدين يترفع للجرعة المستهدفة 60 مج مرة يومياً. الدراسات أثبتت إن الزيادة إلى 120 مج يومياً مش بتدي تسكين ألم زيادة عن 60 مج — بس بتزود الأعراض الجانبية — عشان كده الاختيار E غلط.",
       "wrong": {
-        "A": "مش ده: صحيح، بيقوي المسارات الهابطة اللي بتثبط الألم.",
-        "B": "مش ده: صحيح، الأكل بيقلل الغثيان أول أسابيع.",
-        "C": "مش ده: صحيح، 60 مج هي الجرعة المستهدفة للألم.",
-        "D": "مش ده: صحيح، هو serotonin-norepinephrine reuptake inhibitor."
+        "A": "Duloxetine enhances descending serotonin/norepinephrine pain inhibition (true).\nآلية صحيحة.",
+        "B": "Food helps reduce early nausea (true).\nصحيح.",
+        "C": "Usual pain target dose is 60 mg once daily (true).\nصحيح.",
+        "D": "Duloxetine is an SNRI (true).\nصحيح."
       },
-      "trap_ar": "افتكار إن الجرعة الأعلى دايمًا أقوى.",
+      "trap_ar": "فخ الامتحان: تسكين الألم بـ duloxetine بيقف عند سقف 60 مج يومياً!",
       "source": "Product monograph · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For chronic musculoskeletal/neuropathic pain, duloxetine starts at 30 mg once daily (for 1 week to reduce nausea) and increases to the usual target of 60 mg once daily. Clinical trials show NO meaningful additional pain benefit at 120 mg/day over 60 mg/day — only more side effects — so option E is INCORRECT.",
+      "rule_en": "(1) Duloxetine pain ceiling: start 30 mg daily x 1 week, then 60 mg daily (ceiling for pain efficacy — 120 mg/day adds adverse effects without extra pain relief!). (2) Take with food if nausea; avoid in severe CKD (CrCl below 30) or chronic liver disease/heavy alcohol!",
+      "rule_ar": "(1) سقف duloxetine للألم: ابدأ 30 مج أسبوع ثم 60 مج يومياً (ده السقف للألم — 120 مج بتزود الأعراض الجانبية فقط من غير تسكين زيادة!). (2) مع الأكل للغثيان؛ تجنب في الكلى أقل من 30 أو أمراض الكبد.",
+      "trap_en": "Exam trap: assuming higher dose always gives better pain relief — duloxetine plateaus at 60 mg/day for pain!"
     },
     {
       "id": "RQ-MSK-009",
@@ -11222,17 +11330,21 @@
         "E": "ASA"
       },
       "ans": "D",
-      "why_ar": "OARSI/Arthritis Society: topical NSAID أول للركبة خصوصًا كبار السن.",
+      "why_ar": "في مريض عمره 82 سنة ووزنه قليل (BMI 20) وعنده خشونة ركبة، المسكن الموضعي (جل diclofenac) هو خط العلاج الدوائي الأول المفضل لأنه بيدي تسكين موضعي من غير مخاطر المعدة والكلى والقلب بتاعة الحبوب.",
       "wrong": {
-        "A": "الأفيونات مش أول خط في الخشونة (أضرار كتير لكبار السن).",
-        "B": "GI/CV/renal risk.",
-        "C": "NSAID بالفم جرعة عالية عند 82 سنة = خطر نزيف معدة وكلى وقلب.",
-        "E": "الأسبرين مش مسكن مفضل للخشونة وبيزوّد النزيف."
+        "A": "Morphine is inappropriate first-line for OA.\nالمورفين مش خط أول للخشونة.",
+        "B": "Oral diclofenac still carries major systemic renal, CV, and GI risk in an 82-year-old.\nالأقراص خطرة على الكلى والقلب في سن 82.",
+        "C": "High-dose oral ibuprofen risks GI bleed, AKI, and CV harm in frail seniors.\nخطر جداً في كبار السن.",
+        "E": "ASA is not recommended as an OA analgesic due to GI bleeding risk.\nالأسبرين مش مسكن مفضل للخشونة."
       },
-      "trap_ar": "capsaicin (مقبول بس مش الأفضل).",
+      "trap_ar": "فخ الامتحان: الحبوب ليها مخاطر معدة وكلى وقلب كبيرة في سن 82؛ الجل الموضعي هو الأول!",
       "source": "OARSI 2019 · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In an 82-year-old frail patient (BMI 20) with knee osteoarthritis, TOPICAL NSAID (diclofenac gel) is the preferred first pharmacologic choice (OARSI/Arthritis Society Canada guidelines) because it delivers localized relief with minimal systemic GI, renal, and cardiovascular risk.",
+      "rule_en": "(1) Knee/hand OA in older adults (especially 75+): TOPICAL NSAID (diclofenac gel) first-line (plus non-drug exercise/weight/heat/cold)! (2) AVOID chronic oral NSAIDs in frail elderly (GI bleed, AKI, HTN/HF/MI!) and avoid ASA/morphine!",
+      "rule_ar": "(1) خشونة الركبة/اليد في كبار السن: جل diclofenac الموضعي خط أول (مع التمارين والكمادات)! (2) تجنب NSAIDs بالفم قدر الإمكان في المسنين!",
+      "trap_en": "Exam trap: picking oral diclofenac/misoprostol or oral ibuprofen in an 82-year-old with BMI 20 — high GI bleed, AKI, and HF risk!"
     },
     {
       "id": "RQ-MSK-049",
@@ -11246,17 +11358,21 @@
         "E": "Strict bed rest"
       },
       "ans": "D",
-      "why_ar": "Canadian LBP: النشاط مع heat؛ acetaminophen ضعيف الدليل.",
+      "why_ar": "لألم أسفل الظهر الحاد غير المحدد (3 أيام ومن غير علامات خطر)، الإرشادات الكندية بتوصي بالاستمرار في الحركة والنشاط وتجنب الراحة في السرير، مع كمادات دافئة ومضاد التهاب NSAID عند اللزوم.",
       "wrong": {
-        "A": "الأفيونات مش أول خط؛ الأول حركة وحرارة وNSAID.",
-        "B": "من غير red flags الأشعة مش مطلوبة.",
-        "C": "مرخيات العضلات لفترة قصيرة بس لو احتاج.",
-        "E": "الراحة التامة بتأخر الشفاء؛ النصيحة الاستمرار في الحركة."
+        "A": "Opioids like codeine are NOT first-line for routine acute low back pain.\nمش خط أول لألم الظهر.",
+        "B": "Imaging (X-ray) is NOT indicated within the first 6 weeks unless red flags exist.\nالأشعة مش مطلوبة بدون علامات خطر.",
+        "C": "Long-term muscle relaxants cause sedation/dependence and are not appropriate.\nمضادات التقلص مش طويلة المدى.",
+        "E": "Strict bed rest delays recovery and worsens disability.\nالراحة في السرير بتأخر التحسن."
       },
-      "trap_ar": "bed rest.",
+      "trap_ar": "فخ الامتحان: ممنوع راحة السرير التامة والأشعة الفورية والـ codeine في ألم الظهر البسيط!",
       "source": "TOP/Alberta LBP guideline · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For acute non-specific low back pain (3 days, NO red flags), Canadian guidelines recommend STAYING ACTIVE and avoiding bed rest, plus local heat and a short course of NSAID if needed. Imaging (X-ray) and opioids (codeine) are NOT routinely indicated.",
+      "rule_en": "(1) Acute LBP without red flags: reassure, STAY ACTIVE (no bed rest!), superficial heat, short-term NSAID if safe. (2) Red flags requiring imaging/urgent referral: cauda equina (saddle anesthesia, bowel/bladder loss), fever/infection, cancer history, major trauma, progressive neurologic deficit.",
+      "rule_ar": "(1) ألم ظهر حاد من غير علامات خطر: حركة ونشاط (ممنوع راحة السرير!)، كمادات دافئة، وNSAID قصير لو آمن. (2) علامات الخطر: فقدان تحكم بول/براز، تنميل منطقة السرج، سخونية، تاريخ سرطان، أو إصابة قوية.",
+      "trap_en": "Exam trap: picking strict bed rest, immediate X-ray, or codeine upfront — all three worsen outcomes!"
     },
     {
       "id": "RQ-MSK-058",
@@ -11270,17 +11386,21 @@
         "E": "Hypercalcemia symptoms"
       },
       "ans": "A",
-      "why_ar": "raloxifene (SERM) بيزود خطر VTE وstroke، وبيعمل hot flashes وتقلصات رجل؛ يتوقف قبل الجراحة أو الرقاد الطويل. مش بيحفّز بطانة الرحم (عكس tamoxifen).",
+      "why_ar": "دواء raloxifene (SERM) عليه تحذيرات خطيرة من جلطات الأوردة (DVT/PE) والسكتة الدماغية، وكمان بيعمل هبات ساخنة وتقلصات في الرجلين (وخد بالك مش بيزود سرطان بطانة الرحم زي tamoxifen!).",
       "wrong": {
-        "B": "غلط: raloxifene مش بيزود سرطان الرحم؛ ده tamoxifen.",
-        "C": "غلط: مالوش علاقة بالسكر.",
-        "D": "غلط: مالوش تأثير على الدم يستدعي CBC.",
-        "E": "غلط: مش بيرفع الكالسيوم."
+        "B": "Tamoxifen (NOT raloxifene) increases endometrial cancer risk.\nسرطان بطانة الرحم مع tamoxifen مش raloxifene.",
+        "C": "Raloxifene does not cause hypoglycemia.\nمش بيوطي السكر.",
+        "D": "Monthly CBC is not required for raloxifene.\nمش محتاج CBC شهري.",
+        "E": "Raloxifene does not classically cause hypercalcemia.\nمش بيعلي الكالسيوم."
       },
-      "trap_ar": "الخلط بين raloxifene وtamoxifen في الرحم.",
+      "trap_ar": "فخ الامتحان: tamoxifen هو اللي بيزود سرطان بطانة الرحم مش raloxifene!",
       "source": "Raloxifene product monograph; Osteoporosis Canada · recall May 2017",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Raloxifene (a SERM) carries serious warnings for VENOUS THROMBOEMBOLISM (DVT/PE) and fatal stroke, and commonly causes hot flashes and leg cramps (note: it does NOT increase endometrial cancer risk like tamoxifen!).",
+      "rule_en": "(1) Raloxifene key counseling: watch VTE signs (leg pain/swelling, sudden dyspnea/chest pain — stop 72 h before prolonged immobilization/flight!), hot flashes, leg cramps. (2) Contrast tamoxifen: DOES increase endometrial cancer risk; raloxifene does NOT!",
+      "rule_ar": "(1) تحذيرات raloxifene: علامات الجلطات (تورم/ألم الساق، ضيق تنفس مفاجئ)، هبات ساخنة، وتقلصات ساق. (2) فرق مع tamoxifen: الـ raloxifene مش بيزود سرطان بطانة الرحم!",
+      "trap_en": "Exam trap: picking increased endometrial cancer risk (confusing raloxifene with tamoxifen!)."
     },
     {
       "id": "RQ-MSK-059",
@@ -11294,17 +11414,21 @@
         "E": "Wear a back brace at all times"
       },
       "ans": "A",
-      "why_ar": "آلام الضهر الحادة: الحركة والنشاط أفضل من الراحة في السرير؛ الكمادات الدافية (heat wrap) عليها دليل لتقليل الألم.",
+      "why_ar": "الاستمرار في النشاط والحركة قدر الإمكان — مع الكمادات الدافئة — هو أحسن نصيحة غير دوائية مثبتة لألم أسفل الظهر الحاد غير المحدد.",
       "wrong": {
-        "B": "غلط: الراحة في السرير بتأخر التعافي.",
-        "C": "غلط: عدم الحركة بيزود التيبس والإعاقة.",
-        "D": "غلط: الثلج دليله ضعيف، وعدم الحركة غلط.",
-        "E": "غلط: الحزام طول الوقت بيضعّف العضلات."
+        "B": "Strict bed rest slows recovery.\nبيأخر الشفاء.",
+        "C": "Avoiding all movement worsens stiffness and recovery.\nتجنب الحركة بيسوء الحالة.",
+        "D": "No activity with continuous ice for 48 h contradicts stay-active guidance (heat has better evidence).\nمخالف لتوصية الحركة والدفء.",
+        "E": "Continuous back braces weaken core muscles and are not recommended.\nالحزام المستمر بيضعف العضلات."
       },
-      "trap_ar": "\"ارتاح\" هي الغريزة؛ الدليل بيقول \"اتحرك\".",
+      "trap_ar": "فخ الامتحان: راحة السرير التامة والحزام الدائم بيزودوا ضعف العضلات ويأخروا الشفاء!",
       "source": "Toward Optimized Practice (Alberta) LBP guideline · recall Nov 2016",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Staying active and continuing usual activities as tolerated — alongside superficial heat — is the BEST evidence-based non-drug advice for acute non-specific low back pain.",
+      "rule_en": "(1) Acute LBP non-drug core: stay active (avoid bed rest!), superficial heat, reassurance (most cases improve within weeks).",
+      "rule_ar": "(1) غير الدوائي الأساسي: حركة ونشاط، كمادات دافئة، وطمأنة المريض.",
+      "trap_en": "Exam trap: picking strict bed rest for 1 week or back brace continuously."
     },
     {
       "id": "RQ-MSK-083",
@@ -11318,17 +11442,21 @@
         "E": "Strict bed rest for a week"
       },
       "ans": "C",
-      "why_ar": "ألم أسفل الظهر الحاد من غير red flags: يفضل نشيط ويكمل أنشطته (الراحة في السرير بتأخر الشفاء)، حرارة موضعية، NSAID/acetaminophen لفترة قصيرة. الأشعة مش محتاجة بدري.",
+      "why_ar": "في ألم أسفل الظهر الحاد من غير علامات خطر، الحفاظ على النشاط ومواصلة الأنشطة اليومية قدر المستطاع أفضل من راحة السرير أو الأشعة المبكرة أو التوقف عن السباحة.",
       "wrong": {
-        "A": "غلط: السباحة نشاط مفيد للظهر، ووقف كل حاجة غلط.",
-        "B": "غلط: الأشعة مش مطلوبة في ألم حاد من غير علامات خطر (Choosing Wisely).",
-        "D": "غلط: تغيير الشغل نهائياً مش ضروري لألم حاد غالباً بيتحسن.",
-        "E": "غلط: الراحة التامة بتأخر التعافي وبتزود التيبس."
+        "A": "Light tolerated activity including gentle swimming helps recovery.\nالنشاط الخفيف بيساعد.",
+        "B": "Early X-rays without red flags add radiation/cost without benefit.\nالأشعة بدون علامات خطر مش مطلوبة.",
+        "D": "Permanent job restriction is inappropriate for acute uncomplicated LBP.\nمش حل مناسب لألم حاد بسيط.",
+        "E": "Strict bed rest delays recovery.\nبيأخر التحسن."
       },
-      "trap_ar": "افتكار إن الراحة في السرير هي العلاج.",
+      "trap_ar": "فخ الامتحان: مفيش داعي للأشعة الفورية ولا لراحة السرير.",
       "source": "Toward Optimized Practice (TOP) low back pain guideline; Choosing Wisely Canada · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In acute non-specific low back pain with no red flags, staying active and continuing daily activities as tolerated beats bed rest, premature X-rays, or quitting active hobbies.",
+      "rule_en": "(1) Acute LBP: reassure, stay active, heat/short-term NSAID; avoid imaging without red flags.",
+      "rule_ar": "(1) طمأنة مع حركة ونشاط وكمادات دافئة، ومن غير أشعة طالما مفيش علامات خطر.",
+      "trap_en": "Exam trap: picking request an X-ray right away or strict bed rest."
     },
     {
       "id": "RQ-MSK-102",
@@ -11342,17 +11470,21 @@
         "E": "No problem; they work on different pain types"
       },
       "ans": "A",
-      "why_ar": "اتنين NSAIDs مع بعض = duplication → خطر نزيف معدة وكلى وقلب أعلى من غير فايدة زيادة. (والـ SSRI كمان بيزود خطر النزيف مع NSAIDs.) الحل: NSAID واحد بس.",
+      "why_ar": "دواء ibuprofen ودواء meloxicam الاتنين مسكنات التهاب NSAIDs بنفس الآلية. أخذهم مع بعض هو تكرار علاجي كلاسيكي (duplication) مش بيزود التسكين كتير لكنه بيضاعف جداً خطر نزيف المعدة وفشل الكلى ومضاعفات القلب.",
       "wrong": {
-        "B": "المشكلة مش الجرعة؛ المشكلة إنهم اتنين من نفس الكلاس.",
-        "C": "الميلوكسيكام NSAID (preferential COX-2).",
-        "D": "التفاعل مع SSRI موجود بس المشكلة الأساسية هي التكرار.",
-        "E": "الاتنين بيشتغلوا بنفس الآلية COX inhibition مهما كان نوع الألم."
+        "B": "Increasing ibuprofen while adding meloxicam makes toxicity even worse.\nرفع الجرعة بيزود السمية.",
+        "C": "Meloxicam IS an NSAID (preferentially COX-2 selective at lower doses, still an NSAID).\nدواء meloxicam فعلاً من عائلة NSAIDs.",
+        "D": "Meloxicam shares systemic NSAID toxicity and drug interactions broadly, not only fluoxetine.\nمش fluoxetine فقط.",
+        "E": "Two systemic NSAIDs stack GI, renal, and CV toxicity regardless of pain site.\nتكرار خطير بغض النظر عن مكان الألم."
       },
-      "trap_ar": "اختيار التفاعل مع الفلوكستين بدل التكرار الأوضح.",
+      "trap_ar": "فخ الامتحان: إنك تفتكر دواء للركبة ودواء للعضلات فما يتعارضوش! نفس العيلة مع بعض = نزيف معدة وكلى!",
       "source": "CPS / Beers-STOPP · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Both ibuprofen and meloxicam are systemic NSAIDs sharing the same COX-inhibition mechanism. Taking them together is a classic THERAPEUTIC DUPLICATION that gives minimal extra analgesia while multiplying risks of GI bleeding, acute kidney injury, and cardiovascular harm.",
+      "rule_en": "(1) NEVER combine two systemic NSAIDs (e.g., ibuprofen + naproxen/meloxicam/celecoxib)! (2) Watch hidden OTC NSAIDs in cold/sinus/menstrual products (Advil/Motrin/Aleve)!",
+      "rule_ar": "(1) ممنوع أبداً جمع اتنين NSAIDs بالفم مع بعض! (2) انتبه لـ NSAIDs المستخبية في أدوية البرد بدون روشتة!",
+      "trap_en": "Exam trap: picking no problem; different pain types (mechanism duplication harms regardless of which body part hurts!)."
     },
     {
       "id": "RQ-MSK-111",
@@ -11366,17 +11498,21 @@
         "E": "Stop work immediately"
       },
       "ans": "A",
-      "why_ar": "الـ acute low back pain من غير red flags: طمأنة مع stay active مع حرارة موضعية مع NSAID قصير. الراحة في السرير بتأخر الشفاء. Red flags: عمر >50 مع cancer history، حمى، فقدان وزن، saddle anesthesia، incontinence، ضعف عصبي.",
+      "why_ar": "لألم أسفل الظهر الحاد غير المحدد من غير علامات خطر، الاستمرار في النشاط ومواصلة الأنشطة اليومية قدر التحمل هي التوصية الأساسية.",
       "wrong": {
-        "B": "الحزام المستمر مش مدعوم بالدليل ويضعف العضلات.",
-        "C": "الأشعة مش مطلوبة من غير red flags في أول 6 أسابيع.",
-        "D": "الراحة الطويلة في السرير بتأخر الشفاء وبتزود العجز.",
-        "E": "وقف الشغل مش لازم وبيزود التحول للمزمن."
+        "B": "Continuous bracing weakens core musculature.\nالحزام الدائم بيضعف العضلات.",
+        "C": "Routine imaging is not recommended without red flags.\nالأشعة مش مطلوبة بدون علامات خطر.",
+        "D": "Strict bed rest slows recovery.\nبيأخر الشفاء.",
+        "E": "Stopping work immediately is unnecessary unless physically unsafe.\nمش مطلوب التوقف التام."
       },
-      "trap_ar": "اختيار bed rest لأنه \"يريح الضهر\".",
+      "trap_ar": "فخ الامتحان: الأشعة والحزام والراحة في السرير كلها غلط بدون علامات خطر.",
       "source": "TOP Alberta low back pain guideline · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For acute non-specific low back pain without red flags, staying active and continuing usual activities as tolerated is the cornerstone recommendation.",
+      "rule_en": "(1) Acute LBP first-line: reassure, stay active, heat, optional short-term NSAID; no routine imaging or bed rest.",
+      "rule_ar": "(1) طمأنة، حركة، كمادات دافئة، ومن غير أشعة ولا راحة سرير.",
+      "trap_en": "Exam trap: picking X-ray, brace, bed rest, or stopping work."
     },
     {
       "id": "RQ-MSK-128",
@@ -11390,17 +11526,21 @@
         "E": "Add codeine to acetaminophen"
       },
       "ans": "D",
-      "why_ar": "إرشادات TOP Alberta (Canadian) لآلام أسفل الظهر: acetaminophen لوحده فايدته ضعيفة؛ NSAIDs كورس قصير مع الحركة والحرارة هي الخطوة الأولى الفعالة. الأفيونات مش أول خيار، وgabapentin مش مُوصى بيه.",
+      "why_ar": "لما الباراسيتامول لوحده ما يكفيش في ألم أسفل الظهر الحاد ومن غير موانع، الإرشادات الكندية بتوصي بكورس قصير من مسكن NSAID بالفم (زي ibuprofen أو naproxen) مع الاستمرار في الحركة والكمادات الدافئة.",
       "wrong": {
-        "A": "Gabapentin مالوش دليل في ألم الظهر غير العصبي.",
-        "B": "Devil's claw فيه دليل ضعيف ومفيش أمان طويل المدى.",
-        "C": "الراحة في السرير بتأخر التحسن؛ الحركة أفضل.",
-        "E": "الأفيونات (codeine) مش مُفضّلة في ألم الظهر الحاد غير المختلط؛ فايدة قليلة وأضرار."
+        "A": "Gabapentin is ineffective for acute non-specific (non-radicular) low back pain.\nمش فعال لألم الظهر العادي.",
+        "B": "Devil's claw lacks strong guideline support ahead of NSAIDs.\nمش خط أول بديل لـ NSAID.",
+        "C": "Strict bed rest worsens recovery.\nبيأخر التحسن.",
+        "E": "Opioids like codeine carry dependence/harms and are NOT preferred ahead of NSAIDs.\nالـ codeine مش مفضل قبل NSAID."
       },
-      "trap_ar": "الكتاب اختار acetaminophen + codeine؛ الإرشاد الكندي بيفضل NSAID. ⚠",
+      "trap_ar": "فخ الامتحان: إنك تضيف codeine أو gabapentin قبل NSAID القصير!",
       "source": "TOP Alberta Low Back Pain guideline (2017) · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "When regular acetaminophen gives inadequate relief in acute low back pain with NO contraindications, Canadian guidelines (TOP Alberta / Choosing Wisely) recommend a SHORT COURSE of an oral NSAID (such as ibuprofen or naproxen) alongside staying active and local heat.",
+      "rule_en": "(1) Step-up acute LBP (no GI/renal/CV contraindications): short-course oral NSAID (lowest effective dose, shortest duration) + activity + heat. (2) Avoid routine opioids (codeine) and gabapentin for acute non-neuropathic LBP!",
+      "rule_ar": "(1) لو الباراسيتامول مش كفاية ومفيش موانع: كورس قصير من NSAID بالفم مع حركة ودفء. (2) تجنب codeine وgabapentin في ألم الظهر الحاد العادي!",
+      "trap_en": "Exam trap: picking add codeine (opioids are NOT recommended ahead of NSAIDs!) or gabapentin (ineffective for non-radicular LBP!)."
     },
     {
       "id": "RQ-CNS-002",
@@ -20302,5 +20442,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 613
+  "goldEnrichedCount": 648
 }
