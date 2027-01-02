@@ -1026,9 +1026,9 @@
       },
       "ans": "B",
       "why_en": "In Canada, ALWAYS use the SI Cockcroft-Gault constants (NOT US mg/dL 72!): Male = 1.23 × (140 − Age) × Weight(kg) ÷ SCr(µmol/L); Female = 1.04 × (140 − Age) × Weight(kg) ÷ SCr(µmol/L)! Plug in: 1.04 × (140 − 72) × 60 ÷ 120 = 1.04 × 68 × 0.5 = 35.36 ≈ 35 mL/min!",
-      "why_ar": "في كندا، لازم تستخدم ثوابت Cockcroft-Gault بوحدات SI (مش ثابت 72 الأمريكي!): الرجال = 1.23 × (140 − السن) × الوزن(كجم) ÷ الكرياتينين(µmol/L) | السيدات = 1.04 × (140 − السن) × الوزن ÷ الكرياتينين! احسب: 1.04 × (140 − 72) × 60 ÷ 120 = 1.04 × 68 × 0.5 ≈ 35 mL/min!",
+      "why_ar": "في كندا، لازم تستخدم ثوابت Cockcroft-Gault بوحدات SI (مش ثابت 72 الأمريكي).\nمعادلة الرجال: 1.23 × (140 ناقص السن) × الوزن بالكجم ÷ الكرياتينين بوحدة µmol/L.\nمعادلة السيدات: 1.04 × (140 ناقص السن) × الوزن بالكجم ÷ الكرياتينين بوحدة µmol/L.\nاحسب هنا: 1.04 × (140 ناقص 72) × 60 ÷ 120 يساوي 1.04 × 68 × 0.5 يساوي تقريبًا 35 مل/دقيقة.",
       "rule_en": "Canadian SI Cockcroft-Gault Formula: Male = 1.23 × (140 − age) × wt ÷ SCr(µmol/L). Female = 1.04 × (140 − age) × wt ÷ SCr(µmol/L). [Conversion check: 1.23 × 0.85 ≈ 1.04!]. Use IBW if obese (or AdjBW if >120–130% IBW); lower of IBW/ABW if underweight! Watch frail elderly with falsely low SCr (<60–70 µmol/L).",
-      "rule_ar": "معادلة Cockcroft-Gault الكندية (SI): رجال = 1.23 × (140 − السن) × الوزن ÷ SCr | سيدات = 1.04 × (140 − السن) × الوزن ÷ SCr! (لاحظ 1.23 × 0.85 = 1.04!) وانتبه لو سمنة ← استخدم IBW/AdjBW؛ ولو مسن هزيل بـ SCr منخفض كذباً!",
+      "rule_ar": "معادلة Cockcroft-Gault الكندية بوحدات SI:\nللرجال: 1.23 × (140 ناقص السن) × الوزن بالكجم ÷ SCr بوحدة µmol/L.\nللسيدات: 1.04 × (140 ناقص السن) × الوزن بالكجم ÷ SCr (لاحظ إن 1.23 × 0.85 يساوي 1.04).\nملاحظة: في السمنة استخدم الوزن المثالي أو المعدّل (IBW/AdjBW)، وفي المسن الهزيل انتبه إن SCr المنخفض بيدي CrCl عالي كاذب.",
       "wrong": {
         "A": "28 mL/min underestimates CrCl (possible arithmetic error).\n28 أقل من الناتج الصحيح.",
         "C": "42 mL/min comes from using the MALE constant 1.23 instead of the FEMALE constant 1.04! (1.23 × 68 × 0.5 = 41.8!)\n42 جت من استخدام ثابت الرجالة (1.23) بدل الستات (1.04) — أشهر غلطة في الحسابات!",
@@ -1054,17 +1054,17 @@
       },
       "ans": "C",
       "why_en": "About 40–45% of total serum calcium travels bound to albumin — so LOW albumin makes total calcium look falsely low! Canadian SI correction formula: Corrected Ca = Total Ca + 0.02 × (40 − albumin in g/L)! Plug in: 1.98 + 0.02 × (40 − 25) = 1.98 + 0.02 × 15 = 1.98 + 0.30 = 2.28 mmol/L (completely NORMAL — 2.10–2.60 mmol/L! Confirm with ionized calcium if critically ill!).",
-      "why_ar": "حوالي 40–45% من الكالسيوم في الدم ماسك في الألبومين — عشان كده نقص الألبومين بيخلّي الكالسيوم الكلي يبان واطي كذباً! معادلة التصحيح الكندية (SI): الكالسيوم المصحّح = الكالسيوم الكلي + 0.02 × (40 − الألبومين بـ g/L)! احسب: 1.98 + 0.02 × (40 − 25) = 1.98 + 0.30 = 2.28 mmol/L (طبيعي تماماً 2.10–2.60 — مفيش داعي لكالسيوم وريدي طارئ!).",
-      "rule_en": "Canadian SI Albumin-Corrected Calcium: Corrected Ca (mmol/L) = Measured Total Ca + 0.02 × (40 − albumin [g/L]). Normal total Ca = 2.10–2.60 mmol/L! (Compare US mg/dL: Total Ca + 0.8 × (4.0 − albumin [g/dL]) — NEVER mix US & SI constants!) When in doubt/acid-base shift → check IONIZED Ca²⁺!",
-      "rule_ar": "معادلة الكالسيوم المصحّح (SI كندا): الكلي + 0.02 × (40 − الألبومين g/L)! الطبيعي: 2.10–2.60 mmol/L. (أوعى تستخدم ثابت أمريكا 0.8!) ولو الحالة حرجة أو فيها اضطراب حموضة ← اطلب ionized Ca²⁺!",
+      "why_ar": "حوالي 40 إلى 45% من الكالسيوم في الدم ماسك في الألبومين، علشان كده نقص الألبومين بيخلّي الكالسيوم الكلي يبان واطي كذبًا.\nمعادلة التصحيح الكندية (SI): الكالسيوم المصحّح يساوي الكالسيوم الكلي زائد 0.02 × (40 ناقص الألبومين بـ g/L).\nاحسب: 1.98 زائد 0.02 × (40 ناقص 25) يساوي 1.98 زائد 0.30 يساوي 2.28 mmol/L (طبيعي تمامًا بين 2.10 و2.60، فمفيش داعي لكالسيوم وريدي طارئ).",
+      "rule_en": "Canadian SI albumin-corrected calcium formula: Corrected Ca (mmol/L) equals Measured Total Ca plus 0.02 times (40 minus albumin in g/L).\nNormal total calcium range is 2.10 to 2.60 mmol/L.\nNever mix US mg/dL constants (0.8 and 4.0) with Canadian SI values.\nWhen acid-base shifts exist or the patient is critically ill, measure ionized calcium directly.",
+      "rule_ar": "معادلة الكالسيوم المصحّح بالألبومين في كندا (وحدات SI): الكالسيوم الكلي زائد 0.02 × (40 ناقص الألبومين بوحدة g/L).\nالمعدل الطبيعي للكالسيوم الكلي هو 2.10 إلى 2.60 mmol/L.\nإياك تستخدم الثابت الأمريكي (0.8) مع الوحدات الكندية.\nولو الحالة حرجة أو فيها اضطراب حموضة، اطلب قياس الكالسيوم المتأين (ionized Ca2+) مباشرة.",
       "wrong": {
         "A": "1.68 mmol/L subtracts 0.30 instead of adding it — classic sign-error trap!\n1.68 طرحت 0.30 بدل ما تجمعها!",
         "B": "1.98 mmol/L ignores severe hypoalbuminemia (25 vs 40 g/L) and misdiagnoses normal calcium as hypocalcemia!\n1.98 بدون تصحيح هتغلطك وتشخص نقص كالسيوم كاذب!",
         "D": "2.88 mmol/L over-corrects by using wrong multiplier.\n2.88 خطأ حسابي في الضرب.",
         "E": "3.18 mmol/L over-corrects wildly — far from 1.98 + 0.30.\n3.18 رقم مبالغ فيه وبعيد تماماً عن 1.98 + 0.30!"
       },
-      "trap_en": "Verify direction every time: LOW albumin (<40 g/L) → corrected Ca²⁺ goes UP (+0.02 per g/L below 40)! Same principle for phenytoin (Sheiner-Tozer!)!",
-      "trap_ar": "قاعدة اتجاه سهلة: الألبومين واطي (<40) ← الكالسيوم المصحّح بيزيد لفوق! (ونفس الفكرة مع phenytoin!)",
+      "trap_en": "Always verify the direction: when albumin is low (below 40 g/L), corrected calcium goes UP by 0.02 mmol/L for every 1 g/L below 40.\nThe same direction rule applies to phenytoin correction (Sheiner-Tozer).",
+      "trap_ar": "قاعدة اتجاه سهلة: لما الألبومين يكون قليل (أقل من 40 g/L)، الكالسيوم المصحّح بيزيد لفوق.\nونفس الفكرة بالظبط بتنطبق على تصحيح الفينيتوين.",
       "source": "PEBC 2026 Phase 0 Gold Practice Bank (v2-m39)",
       "flag2026": true,
       "auditNote": "Hand-crafted Canadian 2026 PEBC-style Gold Bilingual MCQ (Phase 0 foundational skills & troublemakers)."
@@ -1081,10 +1081,10 @@
         "E": "Ignore it completely and never repeat labs"
       },
       "ans": "B",
-      "why_en": "Potassium is predominantly INTRACELLULAR (~98%!) — hemolysis from a tight tourniquet, small needle, fist clenching, or delayed processing spills K⁺ into serum causing PSEUDOHYPERKALEMIA (falsely elevated K⁺!). With NO risk factors, ZERO symptoms, a NORMAL ECG, AND an explicit 'hemolyzed specimen' flag → repeat a fresh, non-hemolyzed specimen promptly BEFORE risking iatrogenic hypokalemia!",
-      "why_ar": "حوالي 98% من البوتاسيوم جوه الخلايا! فتكسّر كرات الدم (hemolysis) بسبب ربطة ذراع ضيقة أو إبرة رفيعة أو قبضة إيد قوية بيطلع البوتاسيوم بره ويعمل ارتفاع بوتاسيوم كاذب (pseudohyperkalemia)! طالما المريضة بدون أعراض، ومفيش أدوية رافعة للبوتاسيوم، ورسم القلب طبيعي، والمعمل كاتب «hemolyzed» ← أعد العينة فوراً قبل ما تبدأ علاج تنزيل خطر!",
-      "rule_en": "Pseudohyperkalemia vs True Hyperkalemia: Flagged 'hemolyzed specimen', extreme thrombocytosis/leukocytosis, prolonged tourniquet + NORMAL ECG + asymptomatic + NO culprit meds → REPEAT fresh sample promptly! (TRUE K⁺ ≥6.0 or ECG peaked T waves / widened QRS / culprit ACEi+MRA+TMP-SMX → IMMEDIATE IV calcium gluconate to stabilize membrane + insulin/D50W to shift K⁺!)",
-      "rule_ar": "البوتاسيوم الكاذب مقابل الحقيقي: عينة «hemolyzed» أو صفائح/كريات بيضاء عالية جداً مع ECG طبيعي وبدون أعراض أو أدوية سببية ← أعد عينة طازجة فوراً! (أما لو حقيقي ≥6.0 أو موجات T طويلة ← IV calcium gluconate فوراً لحماية القلب مع إنسولين وجلوكوز!)",
+      "why_en": "Potassium is predominantly intracellular (about 98%), so hemolysis from a tight tourniquet, small needle, fist clenching, or delayed processing spills potassium into serum and causes pseudohyperkalemia.\nWhen there are no risk factors, zero symptoms, a normal ECG, and an explicit 'hemolyzed specimen' flag, repeat a fresh non-hemolyzed blood draw promptly before risking dangerous potassium-lowering therapy.",
+      "why_ar": "حوالي 98% من البوتاسيوم جوه الخلايا، فتكسّر كرات الدم (hemolysis) بسبب ربطة ذراع ضيقة أو إبرة رفيعة أو قبض الإيد بيطلع البوتاسيوم بره ويعمل ارتفاع بوتاسيوم كاذب (pseudohyperkalemia).\nطالما المريضة بدون أعراض، ومفيش أدوية رافعة للبوتاسيوم، ورسم القلب طبيعي، والمعمل كاتب إن العينة متحللة، أعد عينة طازجة فورًا قبل ما تبدأ علاج تنزيل خطر.",
+      "rule_en": "Distinguish pseudohyperkalemia from true hyperkalemia before treating.\nWhen a specimen is flagged hemolyzed (or severe thrombocytosis/leukocytosis/prolonged tourniquet) with asymptomatic status, normal ECG, and no culprit drugs, repeat a fresh draw first.\nWhen hyperkalemia is TRUE (6.0 mmol/L or higher, peaked T waves, widened QRS, or culprit ACEi/MRA/TMP-SMX), immediately give IV calcium gluconate to stabilize cardiac membranes, then shift potassium with insulin and dextrose.",
+      "rule_ar": "فرّق بين البوتاسيوم الكاذب والحقيقي قبل ما تبدأ علاج.\nلما العينة تكون متحللة (hemolyzed) أو في صفائح أو كريات بيضاء عالية جدًا مع ECG طبيعي وبدون أعراض أو أدوية مسببة، أعد عينة طازجة الأول.\nأما لما يكون حقيقي (6.0 أو أعلى أو موجات T طويلة)، ادي جلوكونات كالسيوم وريد فورًا لحماية القلب ثم إنسولين مع جلوكوز.",
       "wrong": {
         "A": "Giving aggressive K⁺-lowering therapy (insulin/dextrose/furosemide) for a hemolyzed lab artifact can induce dangerous TRUE hypokalemia!\nعلاج تنزيل عنيف لعينة متكسّرة ممكن يعمل هبوط بوتاسيوم حقيقي خطير!",
         "C": "Chronic K⁺ binder therapy is inappropriate for a hemolyzed artifact.\nمش منطقي بدء دوا مزمن عشان عينة غلط!",
@@ -1120,7 +1120,7 @@
         "E": "Giving 80 mEq KCl without knowing serum K⁺ risks fatal hyperkalemia!\nإعطاء بوتاسيوم عالي من غير تحليل خطير جداً!"
       },
       "trap_en": "ALWAYS check the TIME between last dose and blood draw on every TDM question (digoxin ≥6–8 h! lithium = 12 h!) BEFORE changing a single milligram!",
-      "trap_ar": "أول حاجة تبص عليها في أي سؤال TDM: «الدم اتسحب بعد كام ساعة من آخر جرعة؟» (ديجوكسين ≥6–8 ساعات | ليثيوم = 12 ساعة!).",
+      "trap_ar": "أول حاجة تبص عليها في أي سؤال TDM هي: الدم اتسحب بعد كام ساعة من آخر جرعة؟\nالديجوكسين: على الأقل 6 إلى 8 ساعات بعد الجرعة.\nالليثيوم: 12 ساعة بالظبط بعد الجرعة المسائية.",
       "source": "PEBC 2026 Phase 0 Gold Practice Bank (v2-m39)",
       "flag2026": true,
       "auditNote": "Hand-crafted Canadian 2026 PEBC-style Gold Bilingual MCQ (Phase 0 foundational skills & troublemakers)."
@@ -1166,7 +1166,7 @@
       },
       "ans": "C",
       "why_en": "Step 1 — ICR (500 rule): 500 ÷ 50 = 10 g/U, so 60 g ÷ 10 = 6 units meal dose. Step 2 — Canadian SI ISF (100 rule!): 100 ÷ 50 = 2.0 mmol/L per unit, so (14.0 − 6.0) ÷ 2.0 = 4 units correction dose. Total = 6 + 4 = 10 units!",
-      "why_ar": "الخطوة 1 — نسبة الكربوهيدرات (500 rule): 500 ÷ 50 = 10 جم لكل وحدة ← 60 ÷ 10 = 6 وحدات للوجبة. الخطوة 2 — معامل التصحيح الكندي SI (قاعدة 100!): 100 ÷ 50 = 2.0 mmol/L لكل وحدة ← (14.0 − 6.0) ÷ 2.0 = 4 وحدات تصحيح. الإجمالي = 10 وحدات!",
+      "why_ar": "الخطوة 1 (نسبة الكربوهيدرات بقاعدة 500): 500 ÷ 50 يساوي 10 جم لكل وحدة، يبقى وجبة 60 جم ÷ 10 تحتاج 6 وحدات.\nالخطوة 2 (معامل التصحيح الكندي SI بقاعدة 100): 100 ÷ 50 يساوي 2.0 mmol/L لكل وحدة، يبقى (14.0 ناقص 6.0) ÷ 2.0 يساوي 4 وحدات تصحيح.\nالإجمالي: 6 زائد 4 يساوي 10 وحدات إنسولين سريع.",
       "rule_en": "Canadian SI Rapid Insulin: ICR = 500 ÷ TDD (g carbs/U); ISF = 100 ÷ TDD (mmol/L drop per U). US TRAP: 1800 ÷ TDD is for mg/dL (1800 ÷ 18 = 100)!",
       "rule_ar": "قواعد الأنسولين الكندية SI: ICR = 500 ÷ TDD؛ ISF = 100 ÷ TDD (نزول بـ mmol/L لكل وحدة). الفخ الأمريكي: 1800 ÷ TDD ده للـ mg/dL مش mmol/L!",
       "wrong": {
@@ -1194,7 +1194,7 @@
       },
       "ans": "B",
       "why_en": "SI Sheiner-Tozer formula (CrCl > 15 mL/min): C_corr = C_meas ÷ [(0.02 × Albumin g/L) + 0.1] = 28 ÷ [(0.02 × 20) + 0.1] = 28 ÷ 0.5 = 56 µmol/L, right inside the therapeutic range (40–80 µmol/L)! Still, measured FREE phenytoin (4–8 µmol/L) is strongly preferred because Sheiner-Tozer mispredicts ~1/3 of ICU/low-albumin cases.",
-      "why_ar": "معادلة Sheiner-Tozer الكندية SI: 28 ÷ [(0.02 × 20) + 0.1] = 28 ÷ 0.5 = 56 µmol/L، يعني جوه النطاق العلاجي (40–80 µmol/L)! ومع كده، قياس الفينيتوين الحر مباشرة (4–8 µmol/L) هو المعيار الأدق لأن المعادلة بتغلط في ثُلث حالات العناية!",
+      "why_ar": "معادلة Sheiner-Tozer الكندية SI: 28 ÷ [(0.02 × 20) زائد 0.1] يساوي 28 ÷ 0.5 يساوي 56 µmol/L، يعني جوه النطاق العلاجي (40 إلى 80 µmol/L).\nومع كده، قياس الفينيتوين الحر مباشرة (4 إلى 8 µmol/L) هو المعيار الأدق لأن المعادلة بتغلط في ثُلث حالات العناية.",
       "rule_en": "SI Sheiner-Tozer: C_corr = C_meas ÷ [(0.02 × Alb g/L) + 0.1]; use 0.01 instead of 0.02 if CrCl < 10–15 mL/min. Always prefer measured FREE phenytoin (4–8 µmol/L) in hypoalbuminemia, ESRD, pregnancy, or valproate.",
       "rule_ar": "معادلة Sheiner-Tozer SI: استخدم 0.02 مع الألبومين (أو 0.01 لو CrCl أقل من 10–15)، والأفضل دايمًا قياس الفينيتوين الحر في نقص الألبومين والفشل الكلوي والحمل ومع فالبروات!",
       "wrong": {
@@ -1222,7 +1222,7 @@
       },
       "ans": "C",
       "why_en": "SI Corrected Ca2+ = Measured Ca (mmol/L) + 0.02 × (40 − Albumin g/L) = 1.85 + 0.02 × (40 − 25) = 1.85 + 0.30 = 2.15 mmol/L (within normal 2.15–2.6 mmol/L!). Ionized Ca2+ remains the gold standard for true active calcium.",
-      "why_ar": "تصحيح الكالسيوم الكندي SI: 1.85 + 0.02 × (40 − 25) = 1.85 + 0.30 = 2.15 mmol/L (جوه الطبيعي 2.15–2.6)! والكالسيوم المتأين (ionized Ca2+) هو الأدق دايمًا.",
+      "why_ar": "تصحيح الكالسيوم الكندي SI: 1.85 زائد 0.02 × (40 ناقص 25) يساوي 1.85 زائد 0.30 يساوي 2.15 mmol/L (جوه الطبيعي 2.15 إلى 2.6).\nوالكالسيوم المتأين (ionized Ca2+) هو الأدق دايمًا.",
       "rule_en": "SI Corrected Ca2+ = Measured Ca + 0.02 × (40 − Alb g/L). US contrast uses + 0.8 × (4 − Alb g/dL) — NEVER apply 0.8 to g/L numbers!",
       "rule_ar": "في كندا SI: زوّد 0.02 لكل 1 g/L نقص عن 40. الثابت الأمريكي 0.8 خاص بـ g/dL وممنوع استخدامه هنا!",
       "wrong": {
@@ -1250,7 +1250,7 @@
       },
       "ans": "A",
       "why_en": "(1) Standard Anion Gap = Na+ − (Cl− + HCO3−) = 128 − (94 + 10) = 24 mmol/L (normal 8–12 — elevated, MUDPILES!). (2) SI Corrected Na+ = 128 + 0.3 × (35.6 − 5.6) = 128 + 9.0 = 137 mmol/L (normal!). Hyperglycemia causes translocational (hypertonic) hyponatremia — treat DKA with IV NS plus insulin, NOT fluid restriction!",
-      "why_ar": "(1) فجوة الأنيونات = 128 − (94 + 10) = 24 mmol/L (عالية — الطبيعي 8–12!). (2) الصوديوم المصحح SI = 128 + 0.3 × (35.6 − 5.6) = 128 + 9 = 137 mmol/L (طبيعي!). ارتفاع السكر بيعمل تخفيف أسموزي للصوديوم وعلاجه سوائل وأنسولين مش تقييد سوائل!",
+      "why_ar": "1. فجوة الأنيونات: 128 ناقص (94 زائد 10) يساوي 24 mmol/L (عالية، لأن الطبيعي 8 إلى 12).\n2. الصوديوم المصحّح بوحدات SI: 128 زائد 0.3 × (35.6 ناقص 5.6) يساوي 128 زائد 9 يساوي 137 mmol/L (طبيعي!).\nارتفاع السكر بيعمل تخفيف أسموزي للصوديوم، وعلاجه سوائل وإنسولين مش تقييد سوائل.",
       "rule_en": "AG = Na+ − (Cl− + HCO3−) [8–12 mmol/L; do NOT include K+]. SI Corrected Na+ = Measured Na + 0.3 × (Glucose mmol/L − 5.6). Terminology: hypertonic / translocational hyponatremia (NOT pseudohyponatremia!).",
       "rule_ar": "فجوة الأنيونات = Na − (Cl مع HCO3) بدون البوتاسيوم! وتصحيح الصوديوم = Na مع 0.3 × (السكر − 5.6).",
       "wrong": {
@@ -1306,7 +1306,7 @@
       },
       "ans": "C",
       "why_en": "Partial dissociation formula: i = 1 + α × (n − 1), where α = fraction dissociated (0.7) and n = number of ions per molecule (2). Thus i = 1 + 0.7 × (2 − 1) = 1.7! Remember the 30% undissociated molecules still remain as 0.3 intact particles (0.3 + 0.7 × 2 = 1.7!).",
-      "why_ar": "معادلة التفكك الجزئي: i = 1+α×(n−1) ← 1+0.7×(2−1) = 1.7! لأن 30% من الجزيئات لسه سليمة (0.3) مع 70% متفككة إلى أيونين (1.4) = 1.7!",
+      "why_ar": "معادلة التفكك الجزئي هي i يساوي 1 زائد α × (n ناقص 1).\nبالتعويض: 1 زائد 0.7 × (2 ناقص 1) يساوي 1.7.\nلأن 30% من الجزيئات لسه سليمة (0.3) ومعاها 70% متفككة إلى أيونين (1.4)، والمجموع 1.7.",
       "rule_en": "Osmolarity mOsm = mmol × i. Complete dissociation: dextrose/urea/mannitol i = 1; NaCl/KCl/NaHCO3/MgSO4 i = 2; CaCl2 i = 3; sodium citrate i = 4. Partial dissociation: i = 1 + α(n − 1).",
       "rule_ar": "الأسمولارية: mOsm = mmol × i. في التفكك الجزئي: استخدم دايمًا i = 1+α(n−1) وماتنساش الجزيئات غير المتفككة!",
       "wrong": {
@@ -1335,8 +1335,8 @@
       "ans": "C",
       "why_en": "Potassium phosphates contains 4.4 mmol K+/mL (more than DOUBLE KCl concentrate at 2 mmol/mL!). Therefore 5 mL × 4.4 mmol K+/mL = 22.0 mmol K+ (and 15 mmol phosphate!). Never push concentrated KPhos or KCl undiluted IV — fatal never-event!",
       "why_ar": "فوسفات البوتاسيوم (KPhos) تركيزه 4.4 mmol بوتاسيوم لكل مل (أكثر من ضعف تركيز KCl اللي هو 2 mmol/mL!). يعني 5 مل × 4.4 = 22.0 mmol بوتاسيوم (و15 mmol فوسفات!). والحقن المباشر بدون تخفيف حادث قاتل!",
-      "rule_en": "ISMP Canada High-Alert Strengths: KCl concentrate = 2 mmol/mL | Potassium phosphates = 4.4 mmol K+/mL + 3 mmol phosphate/mL | NaHCO3 8.4% = 1 mmol/mL | 0.9% NaCl = 154 mmol/L.",
-      "rule_ar": "تركيزات ISMP عالية الخطورة: KCl = 2 mmol/mL | فوسفات البوتاسيوم = 4.4 mmol K+/mL مع 3 mmol فوسفات/mL | بيكربونات 8.4% = 1 mmol/mL.",
+      "rule_en": "Memorize ISMP Canada high-alert electrolyte concentrate strengths:\nKCl concentrate equals 2 mmol/mL.\nPotassium phosphates equal 4.4 mmol K+/mL and 3 mmol phosphate/mL (more than double KCl potassium).\nSodium bicarbonate 8.4% equals 1 mmol/mL.\n0.9% NaCl equals 154 mmol/L.",
+      "rule_ar": "احفظ تركيزات المحاليل عالية الخطورة (ISMP Canada):\nكلوريد البوتاسيوم المركّز (KCl): 2 mmol/mL.\nفوسفات البوتاسيوم: 4.4 mmol بوتاسيوم/mL مع 3 mmol فوسفات/mL (أكثر من ضعف KCl).\nبيكربونات الصوديوم 8.4%: 1 mmol/mL.\nمحلول الملح 0.9% NaCl: 154 mmol/L.",
       "wrong": {
         "A": "Used KCl strength (2 mmol/mL × 5 = 10 mmol) instead of KPhos (4.4 mmol K+/mL) — underestimates K+ by more than half!\nاستخدمت تركيز KCl (2 mmol/mL) بدل KPhos (4.4) فقللت البوتاسيوم للنص!",
         "B": "Calculated mmol of PHOSPHATE (3 × 5 = 15 mmol), NOT potassium!\nحسبت كمية الفوسفات (3 × 5 = 15) مش البوتاسيوم!",
@@ -1417,10 +1417,10 @@
         "E": "Add ibuprofen 400 mg TID for tremor stiffness"
       },
       "ans": "B",
-      "why_en": "Ontario Health Sep 16, 2026 / U of T LMP May 2026 age-specific lithium 12-h troughs: < 60 y = maint 0.6–1.0 (acute 0.8–1.2) | 60–79 y = 0.4–0.8 | ≥ 80 y = 0.4–0.7 mmol/L! At 83 years old, 0.9 mmol/L is ELEVATED and classic toxicity mimics parkinsonism/dementia (do NOT add levodopa!).",
-      "why_ar": "حسب نطاقات أونتاريو هيلث سبتمبر 2026: أقل من 60 سنة = 0.6–1.0 (حاد 0.8–1.2) | 60–79 سنة = 0.4–0.8 | 80 سنة فأكبر = 0.4–0.7 mmol/L! فمستوى 0.9 لمريضة 83 سنة عالي، والتسمم بيتنكّر في شكل باركنسون!",
-      "rule_en": "ON Health Sep 16, 2026 Lithium 12-h Troughs: < 60 y 0.6–1.0 (acute 0.8–1.2) | 60–79 y 0.4–0.8 | ≥ 80 y 0.4–0.7 mmol/L | Critical tox ≥ 1.5 mmol/L (dialyzable; NO charcoal!).",
-      "rule_ar": "نطاقات الليثيوم الكندية 2026 حسب العمر: تحت 60 = 0.6–1.0 | 60–79 = 0.4–0.8 | 80 فأكبر = 0.4–0.7 | حرج 1.5 فأكبر (يُغسل كلويًا — ممنوع الفحم النشط!).",
+      "why_en": "Per Ontario Health (Sep 16, 2026) and U of T LMP (May 2026), age-specific 12-hour lithium troughs are:\nUnder 60 years: maintenance 0.6 to 1.0 mmol/L (acute mania 0.8 to 1.2).\nAge 60 to 79 years: 0.4 to 0.8 mmol/L.\nAge 80 years or older: 0.4 to 0.7 mmol/L.\nAt age 83, a level of 0.9 mmol/L is ELEVATED, and toxicity classically mimics parkinsonism or dementia (do NOT start levodopa).",
+      "why_ar": "حسب نطاقات Ontario Health (سبتمبر 2026) حسب العمر:\nأقل من 60 سنة: الصيانة 0.6 إلى 1.0 (الهوس الحاد 0.8 إلى 1.2).\nمن 60 إلى 79 سنة: 0.4 إلى 0.8 mmol/L.\n80 سنة فأكبر: 0.4 إلى 0.7 mmol/L.\nفمستوى 0.9 لمريضة عمرها 83 سنة مرتفع، وتسمم الليثيوم بيتنكّر في شكل باركنسون أو خرف.",
+      "rule_en": "Ontario Health Sep 16, 2026 lithium 12-hour trough ranges:\nUnder 60 years: 0.6 to 1.0 maintenance (0.8 to 1.2 acute).\nAge 60 to 79 years: 0.4 to 0.8 mmol/L.\nAge 80 years or older: 0.4 to 0.7 mmol/L.\nCritical toxicity alert: 1.5 mmol/L or higher (dialyzable; do NOT use activated charcoal).",
+      "rule_ar": "نطاقات الليثيوم الكندية 2026 حسب العمر:\nتحت 60 سنة: 0.6 إلى 1.0 صيانة (و0.8 إلى 1.2 حاد).\nمن 60 إلى 79 سنة: 0.4 إلى 0.8 mmol/L.\n80 سنة فأكبر: 0.4 إلى 0.7 mmol/L.\nالتسمم الحرج: 1.5 فأكبر (يُغسل كلويًا، وممنوع الفحم النشط).",
       "wrong": {
         "A": "Classic prescribing cascade trap — adding levodopa treats lithium toxicity instead of fixing it!\nفخ شلال الوصفات: ليفودوبا بيعالج عرض التسمم بدل ما يعالج السبب!",
         "C": "Dangerous dose increase in a symptomatic older adult already above range!\nزيادة جرعة خطيرة جدًا لمريضة فوق النطاق وعندها أعراض تسمم!",
@@ -1445,8 +1445,8 @@
         "E": "NNT = 7, NNH = 7"
       },
       "ans": "B",
-      "why_en": "NNT = 1 ÷ 0.07 = 14.29 → ALWAYS round UP to 15 (you must treat 15 whole patients to guarantee 1 stroke prevented!). NNH = 1 ÷ 0.067 = 14.93 → ALWAYS round DOWN to 14 (clinically conservative: harm starts earlier!).",
-      "why_ar": "NNT = 1 ÷ 0.07 = 14.29 ← قرّبه لأعلى دايمًا = 15 (لضمان منع جلطة واحدة كاملة!). NNH = 1 ÷ 0.067 = 14.93 ← قرّبه لأسفل دايمًا = 14 (للأمان السريري لأن الضرر بيظهر بدري!).",
+      "why_en": "NNT equals 1 divided by 0.07 equals 14.29; always round UP to 15 because you must treat 15 whole patients to guarantee 1 stroke prevented.\nNNH equals 1 divided by 0.067 equals 14.93; always round DOWN to 14 to stay clinically conservative because harm begins earlier.",
+      "why_ar": "حساب NNT: واحد على 0.07 يساوي 14.29؛ قرّبه لأعلى دايمًا ليصبح 15 علشان تضمن منع جلطة واحدة كاملة.\nحساب NNH: واحد على 0.067 يساوي 14.93؛ قرّبه لأسفل دايمًا ليصبح 14 للأمان السريري لأن الضرر بيظهر بدري.",
       "rule_en": "PEBC Biostatistics Rounding Rule: NNT = round UP (ceiling) to next whole integer; NNH = round DOWN (floor) to previous whole integer!",
       "rule_ar": "قاعدة تقريب الإحصاء في PEBC: NNT لأعلى دايمًا — وNNH لأسفل دايمًا!",
       "wrong": {
@@ -1455,7 +1455,7 @@
         "D": "Rounded NNH up instead of down.\nقرّبت NNH لأعلى بالغلط.",
         "E": "Reported percentages as counts without taking 1 ÷ ARR or 1 ÷ ARI.\nما قسمتش 1 على الكسر العشري!"
       },
-      "trap_en": "Standard arithmetic rounding (14.29 → 14, 14.93 → 15) gives the EXACT opposite of the right PEBC answer!",
+      "trap_en": "Standard arithmetic rounding (14.29 down to 14, and 14.93 up to 15) produces the exact opposite of the correct PEBC answer.",
       "trap_ar": "التقريب الحسابي العادي بيديك عكس الإجابة الصح بالظبط في الامتحان!",
       "source": "PEBC Biostatistics / EBM Standards",
       "flag2026": true,
@@ -1475,8 +1475,8 @@
       "ans": "B",
       "why_en": "Asymptomatic patient + NORMAL ECG + hemolyzed draw = classic PSEUDOHYPERKALEMIA (intracellular K+ leaked during phlebotomy!). Repeat a clean venous/plasma draw immediately BEFORE giving insulin/D50W (which would crash true normal K+ and glucose!).",
       "why_ar": "مريض بدون أعراض مع ECG طبيعي وعينة متحللة = فرط بوتاسيوم كاذب كلاسيكي (pseudohyperkalemia)! أعد سحب عينة جديدة فورًا بدون قبض يد أو ربط طويل قبل ما تدي أنسولين يوقّع البوتاسيوم والسكر الحقيقيين!",
-      "rule_en": "Pseudohyperkalemia triggers: hemolysis, prolonged tourniquet/fist clenching, platelets > 500, WBC > 100. Asymptomatic + normal ECG → REPEAT draw FIRST! True K+ > 6.0 or ECG changes → IV calcium gluconate FIRST!",
-      "rule_ar": "أسباب الكاذب: تحلل العينة، قبض اليد، صفائح فوق 500، أو بيضاء فوق 100. بدون أعراض وECG طبيعي ← أعد العينة الأول!",
+      "rule_en": "Common pseudohyperkalemia triggers: hemolysis, prolonged tourniquet or fist clenching, platelets above 500, or WBC above 100.\nWhen the patient is asymptomatic with a normal ECG, repeat a fresh blood draw FIRST.\nWhen potassium is truly above 6.0 mmol/L or ECG changes appear, give IV calcium gluconate FIRST.",
+      "rule_ar": "أسباب البوتاسيوم المرتفع الكاذب: تحلل العينة، قبض اليد، صفائح فوق 500، أو كريات بيضاء فوق 100.\nبدون أعراض ومع رسم قلب طبيعي: أعد العينة الأول.\nمع ارتفاع حقيقي فوق 6.0 أو تغييرات في رسم القلب: أعطِ جلوكونات كالسيوم وريد الأول.",
       "wrong": {
         "A": "IV insulin/D50W on a normal true K+ precipitates life-threatening hypokalemia and arrhythmia!\nالأنسولين مع بوتاسيوم حقيقي طبيعي بيعمل هبوط بوتاسيوم قاتل!",
         "C": "Unnecessary K+ binder before verifying true elevation.\nرابط بوتاسيوم بدون داعي قبل التأكد من التحليل!",
@@ -1503,8 +1503,8 @@
       "ans": "B",
       "why_en": "Hypomagnesemia (< 0.7 mmol/L — classic from chronic PPIs + loop diuretics!) leaves renal ROMK channels stuck open (wasting K+!) AND blocks PTH secretion/action (lowering Ca2+!). Neither K+ nor Ca2+ will normalize until Mg2+ is replaced FIRST!",
       "why_ar": "نقص المغنيسيوم (أقل من 0.7 mmol/L — شهير مع PPI المزمن والمدرات!) بيسيب قنوات ROMK الكلوية مفتوحة فتهرب البوتاسيوم وبيعطّل هرمون PTH فيوقّع الكالسيوم! ومش هيتصلّحوا غير لما تعوّض المغنيسيوم الأول!",
-      "rule_en": "Refractory hypokalemia or hypocalcemia → CHECK & REPLACE Mg2+ FIRST! Key culprits: chronic PPIs, loop/thiazide diuretics, alcohol, cisplatin, amphotericin B.",
-      "rule_ar": "نقص بوتاسيوم أو كالسيوم مقاوم للعلاج ← افحص وعوّض المغنيسيوم الأول!",
+      "rule_en": "When hypokalemia or hypocalcemia resists replacement, check and replace magnesium FIRST.\nKey culprits for hypomagnesemia include chronic PPIs, loop or thiazide diuretics, alcohol, cisplatin, and amphotericin B.",
+      "rule_ar": "لما نقص البوتاسيوم أو الكالسيوم يقاوم العلاج، افحص وعوّض المغنيسيوم الأول.\nأشهر الأسباب: استخدام PPIs المزمن، مدرات العروة والثيازيد، الكحول، سيسبلاتين، وأمفوتيريسين B.",
       "wrong": {
         "A": "Fast IV KCl burns veins, risks cardiac arrest, and still leaks out renally without Mg2+!\nزيادة KCl بدون مغنيسيوم خطر ومش هتحل التسريب الكلوي!",
         "C": "Does not fix the underlying Mg2+ depletion or hypocalcemia.\nمش هيعالج نقص المغنيسيوم أو الكالسيوم.",
@@ -1685,5 +1685,6 @@
       "flag2026": true,
       "auditNote": "Added in v2-m269 Phase 0 strategy expansion."
     }
-  ]
+  ],
+  "goldEnrichedCount": 60
 }
