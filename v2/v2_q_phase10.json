@@ -1779,17 +1779,21 @@
         "E": "Primaquine"
       },
       "ans": "A",
-      "why_ar": "mefloquine (وchloroquine) بيقللوا عتبة التشنج مع neuropsychiatric.",
+      "why_ar": "دواء mefloquine (وكمان chloroquine) بيقلل عتبة التشنجات وليه آثار نفسية وعصبية خطيرة—عشان كده ممنوع تمامًا عند مرضى الصرع أو تاريخ التشنجات (أو الاكتئاب والقلق والذهان)! (1) البدائل: atovaquone-proguanil أو doxycycline حسب المنطقة وأدوية الصرع.",
       "wrong": {
-        "B": "mefloquine بيعمل آثار نفسية (اكتئاب/قلق/ذهان) فلازم يتجنب.",
-        "C": "آمن.",
-        "D": "آمن (بس phenytoin بيقلل مستواه).",
-        "E": "ممنوع مع نقص G6PD والحمل، مش الصرع."
+        "B": "Mefloquine IS clearly contraindicated in epilepsy.\nالـ mefloquine ممنوع فعلًا في الصرع.",
+        "C": "Atovaquone-proguanil does not lower seizure threshold (preferred option in epilepsy).\nخيار مفضّل وآمن نسبيًا في الصرع.",
+        "D": "Doxycycline does not lower seizure threshold (check enzyme-inducer AED interactions).\nمش بيقلل عتبة التشنجات.",
+        "E": "Primaquine requires G6PD testing and pregnancy avoidance, not epilepsy contraindication.\nفحصه الأساسي G6PD."
       },
-      "trap_ar": "doxycycline.",
+      "trap_ar": "دواء doxycycline مش بيعمل تشنجات؛ Mefloquine هو الممنوع!",
       "source": "CATMAT malaria",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "MEFLOQUINE (and chloroquine) lowers the seizure threshold and carries serious neuropsychiatric adverse effects—it is CONTRAINDICATED in patients with epilepsy or seizure history (and active/prior depression, anxiety, or psychosis)! (1) In this patient, avoid mefloquine and consider atovaquone-proguanil (watch enzyme-inducer interactions with antiepileptics!) or doxycycline.",
+      "rule_en": "Mefloquine Absolute Contraindications: Epilepsy/seizure history, depression, anxiety, psychosis, cardiac conduction defects.",
+      "rule_ar": "موانع mefloquine المطلقة: الصرع والتشنجات، الاكتئاب، القلق، الذهان، ومشاكل كهرباء القلب.",
+      "trap_en": "Remember: doxycycline does NOT lower seizure threshold (watch photosensitivity and pill esophagitis instead!)."
     },
     {
       "id": "RQ-ID-006",
@@ -1803,17 +1807,21 @@
         "E": "Hypertension"
       },
       "ans": "D",
-      "why_ar": "chloroquine يسوء psoriasis ويقلل عتبة التشنج.",
+      "why_ar": "دواء chloroquine بيسوء مرض الصدفية (psoriasis) وبيقلل عتبة التشنجات (يُتجنب فيهم!)—بينما هو آمن ومقبول في الحمل للمناطق الحساسة للكلوروكين!",
       "wrong": {
-        "A": "مش مانع.",
-        "B": "مش مانع.",
-        "C": "آمن.",
-        "E": "مش مانع."
+        "A": "Diabetes is not a contraindication to chloroquine.\nالسكري مش مانع.",
+        "B": "Asthma is not a contraindication to chloroquine.\nالربو مش مانع.",
+        "C": "Chloroquine IS considered safe/acceptable in pregnancy for chloroquine-sensitive malaria.\nآمن في الحمل للمناطق الحساسة.",
+        "E": "Hypertension is not a contraindication to chloroquine.\nالضغط مش مانع."
       },
-      "trap_ar": "pregnancy.",
+      "trap_ar": "الكلوروكين آمن في الحمل! الصدفية والتشنجات هي الموانع!",
       "source": "CATMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "CHLOROQUINE can severely EXACERBATE PSORIASIS and lowers the seizure threshold (avoid in psoriasis and seizure history!), whereas it IS considered acceptable/safe in pregnancy for chloroquine-sensitive malaria areas!",
+      "rule_en": "Chloroquine Contraindications vs Pregnancy: AVOID in psoriasis and seizure history (and retinal disease); ACCEPTABLE in pregnancy!",
+      "rule_ar": "موانع chloroquine: الصدفية والتشنجات (والشبكية)؛ لكنه مقبول وآمن في الحمل!",
+      "trap_en": "Many candidates falsely flag pregnancy (option C)—chloroquine IS safe in pregnancy; psoriasis and seizures are the real avoids!"
     },
     {
       "id": "RQ-ID-026",
@@ -1827,17 +1835,21 @@
         "E": "Plasmodium spread person-to-person by droplets"
       },
       "ans": "C",
-      "why_ar": "malaria = Plasmodium (falciparum أخطرهم) عن طريق أنثى Anopheles (بالليل).",
+      "why_ar": "الملاريا سببها طفيل Plasmodium (أخطرهم falciparum) وتنتقل بلدغة أنثى بعوضة Anopheles المصابة (بتعض بالليل من المغرب للفجر!).",
       "wrong": {
-        "A": "ده Lyme.",
-        "B": "ده cholera/typhoid.",
-        "D": "ده dengue/Zika.",
-        "E": "مش بالرذاذ؛ بعضة الناموسة."
+        "A": "Tick-borne Borrelia causes Lyme disease, not malaria.\nده مرض لايم مش الملاريا.",
+        "B": "Contaminated water transmits typhoid/cholera/Hep A, not malaria.\nالمية الملوثة بتنقل تيفوئيد وكوليرا.",
+        "D": "Aedes transmits dengue, Zika, chikungunya, and yellow fever viruses—not malaria.\nAedes بتنقل زيكا ودينجي.",
+        "E": "Malaria is mosquito-borne, NOT spread by respiratory droplets.\nمش بتنتقل بالرذاذ."
       },
-      "trap_ar": "يخلط Anopheles (malaria، ليل) مع Aedes (dengue/Zika، نهار).",
+      "trap_ar": "متخلطش بين Anopheles (ملاريا، ليل) وAedes (زيكا ودينجي، نهار)!",
       "source": "CATMAT malaria",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Malaria is caused by protozoan PLASMODIUM species (P. falciparum is the most severe/deadly!) transmitted by the bite of an infected female ANOPHELES mosquito (bites primarily from DUSK TO DAWN at night!).",
+      "rule_en": "Vector Quick Map: (1) Malaria = Plasmodium via female Anopheles (NIGHT). (2) Dengue / Zika / Chikungunya / Yellow Fever = virus via Aedes (DAY). (3) Lyme = Borrelia via Ixodes tick.",
+      "rule_ar": "خريطة نواقل الأمراض: (1) الملاريا = Plasmodium عبر Anopheles (بالليل). (2) زيكا ودينجي والحمى الصفراء = فيروس عبر Aedes (بالنهار). (3) لايم = Borrelia عبر القُراد.",
+      "trap_en": "Do NOT mix up Anopheles (malaria, night) with Aedes (dengue/Zika, day)!"
     },
     {
       "id": "RQ-ID-030",
@@ -1851,17 +1863,21 @@
         "E": "Varicella vaccine"
       },
       "ans": "A",
-      "why_ar": "Shingrix مش live → آمن مع immunosuppression؛ Zostavax مش موجود في كندا أصلاً.",
+      "why_ar": "حسب إرشادات NACI الكندية، المريض اللي بياخد methotrexate لازم ياخد لقاح الحزام الناري المؤتلف (Shingrix) جرعتين بينهم 2 إلى 6 شهور! اللقاح غير حي وآمن تمامًا مع تثبيط المناعة (لـ 18 سنة فأكثر للمناعة الضعيفة)، وZostavax الحي مبقاش متاح في كندا!",
       "wrong": {
-        "B": "مش ضروري؛ Shingrix آمن أثناء العلاج.",
-        "C": "live مع مش متاح.",
-        "D": "Shingrix مش live فينفع مع MTX.",
-        "E": "live وللوقاية من الجديري مش zoster، وممنوع مع ضعف المناعة."
+        "B": "No need to hold methotrexate for 1 year—Shingrix is non-live and safe.\nمفيش داعي توقف methotrexate سنة.",
+        "C": "Zostavax was a live vaccine (contraindicated in immunosuppression and no longer marketed in Canada).\nZostavax حي وممنوع ومبقاش موجود.",
+        "D": "Shingrix IS safe and recommended for immunosuppressed patients.\nShingrix آمن ومُوصى به.",
+        "E": "Varicella vaccine is a live vaccine (contraindicated in immunosuppression) for chickenpox—not shingles prevention.\nلقاح الجديري حي ومختلف."
       },
-      "trap_ar": "Zostavax (إجابات قديمة).",
+      "trap_ar": "Zostavax قديم وحي ومبقاش موجود في كندا—Shingrix هو الصح دايمًا!",
       "source": "NACI; CIG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under NACI guidelines, a patient taking low-dose methotrexate SHOULD receive recombinant zoster vaccine (SHINGRIX, RZV)—2 doses given 2 to 6 months apart! It is NON-LIVE, safe during immunosuppression (recommended age >=18 if immunocompromised!), and Zostavax (live) is no longer marketed in Canada!",
+      "rule_en": "Shingrix (RZV) in Immunosuppression (NACI): NON-LIVE, safe, 2 doses (2 to 6 mo apart) for >=50 yr (or >=18 yr if immunocompromised!).",
+      "rule_ar": "لقاح Shingrix مع ضعف المناعة: غير حي وآمن، جرعتين (من 50 سنة فأكثر، أو 18 فأكثر مع ضعف المناعة!).",
+      "trap_en": "Outdated keys recommended live Zostavax (no longer marketed in Canada and contraindicated in immunosuppression!)—always pick Shingrix!"
     },
     {
       "id": "RQ-ID-031",
@@ -1875,17 +1891,21 @@
         "E": "Given to adults over 65"
       },
       "ans": "B",
-      "why_ar": "oral live، بيتشال في البراز → غسيل إيد. أول جرعة قبل 15 أسبوع وآخرها قبل 8 شهور.",
+      "why_ar": "لقاح الـ rotavirus لقاح حي مُضعّف بيتاخد بالفم للرضع لحمايتهم من النزلة المعوية الشديدة! (1) أهم نصيحة: الفيروس بيخرج في البراز شوية، فلازم غسيل إيدين كويس بعد تغيير الحفاضات (خصوصًا لو فيه حد مناعته ضعيفة في البيت!). (2) مواعيد صارمة (NACI): أول جرعة قبل 15 أسبوع وآخر جرعة قبل 8 شهور (خطر انغلاف الأمعاء intussusception!).",
       "wrong": {
-        "A": "diarrhea مش تنفسي.",
-        "C": "هو حي مضعف بالفم.",
-        "D": "فيه حد سن صارم.",
-        "E": "للرضع بس."
+        "A": "Rotavirus causes severe infant gastroenteritis (diarrhea/vomiting), not respiratory infections.\nبيحمي من النزلة المعوية مش العدوى التنفسية.",
+        "C": "It is oral and LIVE—not inactivated IM.\nده حي وبالفم مش عضل معطّل.",
+        "D": "Strict age cap: first dose <15 weeks, last dose by 8 months.\nلازم يبدأ قبل 15 أسبوع ويخلص قبل 8 شهور.",
+        "E": "Rotavirus vaccine is strictly an infant vaccine.\nللرضع فقط مش لكبار السن."
       },
-      "trap_ar": "يفكره IM inactivated.",
+      "trap_ar": "مش حقنة عضل وممنوع يبدأ متأخر بعد 15 أسبوع!",
       "source": "CIG rotavirus",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Rotavirus vaccine (Rotarix/RotaTeq) is a LIVE attenuated ORAL vaccine given to infants to prevent severe rotavirus gastroenteritis! (1) Key counselling: live virus sheds in stool briefly—strict HAND HYGIENE after diaper changes (especially around severely immunocompromised household contacts!). (2) Strict age limits (NACI): first dose MUST be given before 15 weeks (14 weeks + 6 days); final dose completed by 8 months (8 months + 0 days) due to intussusception risk!",
+      "rule_en": "Rotavirus Vaccine (NACI): ORAL live attenuated; strict hand hygiene post-diaper; 1st dose <15 wk, final dose <=8 mo.",
+      "rule_ar": "لقاح rotavirus: حي بالفم، غسيل إيد بعد الحفاض، أول جرعة قبل 15 أسبوع وآخر جرعة قبل 8 شهور.",
+      "trap_en": "Never start rotavirus late (after 15 weeks) or give it IM!"
     },
     {
       "id": "RQ-ID-033",
@@ -1899,17 +1919,21 @@
         "E": "Any previous severe allergic reaction (anaphylaxis) to a vaccine or its components"
       },
       "ans": "E",
-      "why_ar": "anaphylaxis لجرعة سابقة/مكوّن = contraindication. egg allergy مش مانع.",
+      "why_ar": "أهم سؤال أمان قبل إعطاء لقاح الإنفلونزا (أو أي لقاح) هو: هل حصل أي تفاعل حساسية شديد (anaphylaxis) قبل كده من جرعة سابقة أو مكون من اللقاح؟ (1) حسب NACI، حساسية البيض مش مانع أبدًا لأي لقاح إنفلونزا!",
       "wrong": {
-        "A": "مالوش علاقة بمكونات لقاح الأنفلونزا.",
-        "B": "NACI: مش contraindication.",
-        "C": "مالوش تأثير على أمان اللقاح.",
-        "D": "مرض بسيط مش مانع."
+        "A": "Penicillin is not a component of influenza vaccines.\nالبنسلين مش مكون في اللقاح.",
+        "B": "Per NACI, egg allergy (even anaphylaxis) is NOT a contraindication to influenza vaccine.\nحساسية البيض مش مانع للقاح الإنفلونزا.",
+        "C": "Fasting/eating is unrelated to routine flu-shot safety.\nالأكل مش مانع.",
+        "D": "A mild cold without fever does NOT contraindicate vaccination.\nالبرد البسيط من غير حرارة مش مانع."
       },
-      "trap_ar": "egg allergy.",
+      "trap_ar": "حساسية البيض فخ قديم جدًا—NACI بتسمح بكل لقاحات الإنفلونزا لمرضى حساسية البيض!",
       "source": "NACI influenza 2025–26",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Before administering an influenza vaccine (or ANY vaccine!), the #1 safety screening question is: ANY previous severe allergic reaction (ANAPHYLAXIS) to a prior dose or vaccine component! (1) Under NACI, EGG ALLERGY (even egg anaphylaxis!) is NOT a contraindication to any influenza vaccine!",
+      "rule_en": "Universal Pre-Vaccine Safety Check: Prior anaphylaxis to same vaccine or component = TRUE contraindication! Egg allergy = NOT a contraindication to flu shots!",
+      "rule_ar": "السؤال الأول قبل أي لقاح: anaphylaxis سابق من نفس اللقاح أو مكوناته! حساسية البيض مش مانع للقاح الإنفلونزا.",
+      "trap_en": "Option B (egg allergy) is one of the most repeated outdated exam distractors—NACI removed egg allergy as a flu-vaccine barrier years ago!"
     },
     {
       "id": "RQ-ID-038",
@@ -1923,17 +1947,21 @@
         "E": "Temperature 2–8 °C logged twice daily"
       },
       "ans": "B",
-      "why_ar": "الدرج والباب حرارتهم بتتغير → خارج 2–8.",
+      "why_ar": "تخزين اللقاحات في درج الخضار أو باب التلاجة بيكسر سلسلة التبريد (cold chain) لأن الحرارة هناك بتتغير باستمرار بره نطاق 2 إلى 8 مئوية! (بينما إزايز المية في الباب أو تحت بتساعد في ثبات الحرارة!)",
       "wrong": {
-        "A": "صح (بتثبّت الحرارة).",
-        "C": "ممارسة صح (حماية من الضوء)، مش بتكسر الـ cold chain.",
-        "D": "ممارسة صح.",
-        "E": "ممارسة صح."
+        "A": "Water bottles stabilize refrigerator temperature—recommended best practice.\nإزايز المية بتثبت الحرارة ومُوصى بيها.",
+        "C": "Keeping vaccines in original boxes protects from light and helps organization.\nالحفظ في العلب الأصلية صح.",
+        "D": "A purpose-built vaccine refrigerator is ideal.\nالتلاجة المخصصة ممتازة.",
+        "E": "Logging 2 to 8 C twice daily is the exact CIG standard.\nتسجيل الحرارة مرتين يوميًا هو المعيار."
       },
-      "trap_ar": "يفتكر water bottles غلط.",
+      "trap_ar": "إزايز المية في الباب مساعدة لتثبيت الحرارة ومش خطأ!",
       "source": "National Vaccine Storage & Handling Guidelines",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Storing vaccines in the VEGETABLE DRAWER or DOOR of a refrigerator BREAKS the cold chain (CIG) because temperatures fluctuate markedly outside the strict 2 to 8 C range there! (Water bottles in the door/bottom actually help stabilize fridge temperature during power outages!)",
+      "rule_en": "Vaccine Cold Chain (CIG): Store 2 to 8 C in centre of purpose-built fridge in original boxes; water bottles stabilize temp; NEVER store in door or vegetable drawers!",
+      "rule_ar": "سلسلة التبريد (CIG): 2 إلى 8 مئوية في منتصف تلاجة مخصصة في العلب الأصلية؛ ممنوع التخزين في الباب أو درج الخضار!",
+      "trap_en": "Students sometimes think water bottles in the door are an error (option A)—water bottles are actually an approved thermal buffer!"
     },
     {
       "id": "RQ-ID-039",
@@ -1947,17 +1975,21 @@
         "E": "Pneu-P-23 alone"
       },
       "ans": "C",
-      "why_ar": "NACI 2024: conjugate (Pneu-C-20 أو 21) جرعة واحدة؛ لو أخد Pneu-C-15 يكمل بـ Pneu-P-23.",
+      "why_ar": "حسب تحديث NACI لسنة 2024 فأكثر لتطعيم المكورات الرئوية للكبار، أي شخص عمره 65 سنة أو أكثر ومأخدش تطعيم قبل كده بياخد جرعة واحدة فقط من Pneu-C-20 أو Pneu-C-21!",
       "wrong": {
-        "A": "NACI بتوصي بلقاح pneumococcal لكل ≥65.",
-        "B": "النظام القديم.",
-        "D": "مش روتيني.",
-        "E": "إجابة قديمة؛ NACI دلوقتي Pneu-C-20/21."
+        "A": "Routine pneumococcal immunization IS recommended for all adults >=65.\nمُوصى به لكل الكبار 65 فأكثر.",
+        "B": "Old sequential PCV13 then PPSV23 recommendation has been replaced by single-dose Pneu-C-20 or Pneu-C-21.\nنظام قديم اتلغى بجرعة واحدة Pneu-C-20/21.",
+        "D": "Pneu-P-23 is NOT repeated every 5 years routinely.\nمش بيتكرر كل 5 سنين.",
+        "E": "Single-dose Pneu-C-20 or Pneu-C-21 is now preferred over Pneu-P-23 alone.\nالـ Pneu-C-20/21 حل محل Pneu-P-23."
       },
-      "trap_ar": "Pneu-P-23 (إجابات الـ recall القديمة).",
+      "trap_ar": "تجنب الإجابات القديمة (Pneu-P-23 لوحده أو PCV13 ثم PPSV23)!",
       "source": "NACI pneumococcal 2023–2024",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under UPDATED NACI 2024+ adult pneumococcal guidelines, a healthy adult aged 65 or older who has NEVER received a pneumococcal vaccine should receive ONE single dose of Pneu-C-20 (Prevnar 20) OR Pneu-C-21 (Capvaxive)!",
+      "rule_en": "NACI 2024+ Adult Pneumococcal Rule: Age >=65 (or high-risk adult) = ONE dose of Pneu-C-20 or Pneu-C-21 (replaces old PCV13 then PPSV23 sequence!).",
+      "rule_ar": "تحديث NACI 2024 للمكورات الرئوية: 65 سنة فأكثر = جرعة واحدة من Pneu-C-20 أو Pneu-C-21!",
+      "trap_en": "Do NOT pick old recall answers (Pneu-P-23 alone or PCV13 then PPSV23 a year later)—NACI replaced them with single-dose Pneu-C-20/21!"
     },
     {
       "id": "RQ-ID-043",
@@ -1971,17 +2003,21 @@
         "E": "Only start if bitten"
       },
       "ans": "C",
-      "why_ar": "الفرق في البداية والنهاية: AP 7 أيام بعد الرجوع، doxy/mefloquine/chloroquine 4 أسابيع بعد.",
+      "why_ar": "احفظ مواعيد كل أدوية الوقاية من الملاريا (CATMAT كندا): (1) atovaquone-proguanil: قبل السفر بـ 1 إلى 2 يوم، وبعد الرجوع 7 أيام فقط! (2) doxycycline: قبل بـ 1 إلى 2 يوم، وبعد الرجوع 4 أسابيع! (3) chloroquine: قبل بأسبوع، وبعد الرجوع 4 أسابيع! (4) mefloquine: قبل بـ 1 إلى 3 أسابيع (لاختبار الأعراض النفسية بدري!)، وبعد الرجوع 4 أسابيع!",
       "wrong": {
-        "A": "بدري زيادة لمعظمهم ومالوش داعي.",
-        "B": "متأخر؛ العدوى بتحصل أثناء السفر.",
-        "D": "كل دواء له ميعاد بداية: A-P/doxy يوم–يومين قبل، chloroquine/mefloquine أسبوع+ قبل.",
-        "E": "الوقاية لازم تبدأ قبل التعرض."
+        "A": "Each drug has its own specific lead-in window (AP/doxy only 1 to 2 days).\nكل دواء ليه ميعاد مختلف.",
+        "B": "Prophylaxis MUST start BEFORE entering the malaria area.\nلازم تبدأ قبل السفر مش بعد الرجوع.",
+        "D": "Starting on arrival fails to achieve protective levels in time (especially for mefloquine/chloroquine).\nالبدء عند الوصول متأخر.",
+        "E": "Waiting for a mosquito bite risks fatal P. falciparum malaria.\nخطر جدًا ومينفعش."
       },
-      "trap_ar": "ينسى إن mefloquine بيبدأ بدري عشان نختبر الأعراض النفسية.",
+      "trap_ar": "بنبدأ mefloquine بدري (2 إلى 3 أسابيع) عشان نكتشف أي أعراض نفسية قبل ما يسافر!",
       "source": "CATMAT malaria 2024",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Memorize ALL four malaria prophylaxis start/stop timelines (CATMAT Canada): (1) Atovaquone-proguanil: start 1 to 2 days before, stop 7 DAYS after return! (2) Doxycycline: start 1 to 2 days before, stop 4 WEEKS after return! (3) Chloroquine: start 1 week before, stop 4 WEEKS after return! (4) Mefloquine: start 1 to 3 weeks (ideally 2 to 3 wk to test neuropsychiatric tolerance!) before, stop 4 WEEKS after return!",
+      "rule_en": "Malaria Post-Return Rule: EVERYTHING continues 4 WEEKS after return — EXCEPT atovaquone-proguanil (only 7 DAYS after return!).",
+      "rule_ar": "قاعدة ما بعد الرجوع من الملاريا: كل الأدوية بتكمل 4 أسابيع بعد الرجوع — ما عدا atovaquone-proguanil (7 أيام فقط!).",
+      "trap_en": "Starting mefloquine 2 to 3 weeks early catches neuropsychiatric intolerance BEFORE boarding the plane!"
     },
     {
       "id": "RQ-ID-045",
@@ -1995,17 +2031,21 @@
         "E": "Vaccines are mandatory"
       },
       "ans": "D",
-      "why_ar": "الرد الصح: الندرة سببها التطعيم مع outbreaks (measles).",
+      "why_ar": "الرد العلمي الهادئ على جملة \"الأمراض دي خلاص اختفت\": الأمراض دي نادرة تحديدًا بسبب التطعيمات—لكنها لسه موجودة عالميًا وبتعمل تفشيات (زي الحصبة!) أول ما نسب التطعيم تقل!",
       "wrong": {
-        "A": "غلط أخلاقيًا وعلميًا.",
-        "B": "غلط علميًا.",
-        "C": "مضلل.",
-        "E": "مش صحيح في معظم المقاطعات."
+        "A": "Relying on herd immunity leaves the individual child vulnerable and erodes community protection.\nالاعتماد على مناعة القطيع بيعرض الطفل والمجتمع للخطر.",
+        "B": "Clean water helped GI infections, yet vaccines drove the collapse of measles, polio, and pertussis.\nالتطعيم هو السبب الحقيقي لاختفاء الحصبة وشلل الأطفال.",
+        "C": "Passively validating vaccine refusal fails public-health counselling responsibility.\nتجاهل التثقيف تقصير مهني.",
+        "E": "Vaccines are not federally mandatory across all of Canada.\nمش إجبارية في كل كندا."
       },
-      "trap_ar": "الاعتماد على herd immunity.",
+      "trap_ar": "متنصحش بالاعتماد على مناعة القطيع ولا تقول التطعيم إجباري قانونيًا!",
       "source": "CIG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Address the myth \"these diseases do not exist anymore\" with calm facts: vaccine-preventable diseases (measles, pertussis, polio) are rare specifically BECAUSE of vaccination—they still circulate globally, and outbreaks recur quickly whenever vaccination coverage drops!",
+      "rule_en": "Vaccine Hesitancy Fact: Rare diseases stay rare BECAUSE of high vaccine coverage; never rely on \"herd immunity\" to skip a healthy child's shots.",
+      "rule_ar": "الأمراض نادرة بسبب التطعيم، ومينفعش نعتمد على مناعة القطيع ونسيب الطفل من غير تطعيم.",
+      "trap_en": "Never endorse relying on herd immunity (option A) or falsely claim vaccines are federally mandatory (option E)!"
     },
     {
       "id": "RQ-ID-055",
@@ -2019,17 +2059,21 @@
         "E": "Loperamide daily"
       },
       "ans": "B",
-      "why_ar": "prophylaxis antibiotic بس للـ high-risk.",
+      "why_ar": "لمسافر سليم، المضاد الحيوي الوقائي لإسهال المسافرين غير مُوصى به روتينيًا (خطر مقاومة وC. difficile)—الأساس هو نظافة الأكل والمية، وممكن bismuth subsalicylate كخيار وقائي غير مضاد حيوي لرحلات قصيرة مختارة!",
       "wrong": {
-        "A": "مش روتيني (مقاومة وآثار جانبية).",
-        "C": "مش روتيني.",
-        "D": "مش روتيني.",
-        "E": "مش prophylaxis."
+        "A": "Routine daily ciprofloxacin is discouraged due to resistance and fluoroquinolone toxicity.\nممنوع روتينيًا.",
+        "C": "Dukoral is NOT routinely recommended for everyone (select high-risk travellers only).\nمش روتيني لكل المسافرين.",
+        "D": "Routine daily azithromycin prophylaxis is not indicated for healthy travellers.\nمش روتيني للأصحاء.",
+        "E": "Daily loperamide does not prevent infection and risks severe constipation/ileus.\nمش وسيلة وقاية."
       },
-      "trap_ar": "Dukoral لكل الناس.",
+      "trap_ar": "لقاح Dukoral مش روتيني لكل المسافرين الأصحاء!",
       "source": "CATMAT TD",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a healthy traveller, routine antibiotic prophylaxis for travellers' diarrhea is NOT recommended (resistance, C. difficile, adverse effects)—prioritize food/water precautions, pack ORS (and optional standby treatment if appropriate), and note bismuth subsalicylate is an optional non-antibiotic prophylaxis for select short trips!",
+      "rule_en": "Travellers' Diarrhea Prophylaxis (CATMAT): NO routine antibiotics in healthy travellers (reserve for severe immunosuppression/high-risk!). Bismuth subsalicylate is optional (avoid in kids/pregnancy/ASA allergy).",
+      "rule_ar": "وقاية إسهال المسافرين (CATMAT): ممنوع مضاد حيوي وقائي روتيني للأصحاء! الأساس نظافة الأكل والمية، مع خيار bismuth subsalicylate للحالات المناسبة.",
+      "trap_en": "Dukoral is NOT recommended routinely for all healthy travellers (option C)—only select high-risk individuals!"
     },
     {
       "id": "RQ-ID-059",
@@ -2043,17 +2087,21 @@
         "E": "Chloroquine"
       },
       "ans": "A",
-      "why_ar": "chloroquine-resistant → AP أو doxy (mefloquine مقاومة في حدود تايلاند).",
+      "why_ar": "جنوب شرق آسيا فيها مقاومة عالية للكلوروكين (ومقاومة mefloquine على بعض حدود تايلاند!)—الاختيار الصح هو atovaquone-proguanil أو doxycycline!",
       "wrong": {
-        "B": "حسب المنطقة.",
-        "C": "مش antimalarial.",
-        "D": "مش أول خط ومحتاج G6PD.",
-        "E": "المنطقة مقاومة."
+        "B": "Many areas of Southeast Asia have significant malaria risk.\nفيها خطر ملاريا حقيقي.",
+        "C": "Ciprofloxacin is NOT a malaria prophylaxis drug.\nمش دواء ملاريا.",
+        "D": "Primaquine is mainly for terminal anti-relapse (P. vivax/ovale) and requires G6PD testing.\nمش الخيار الأول للوقاية العامة هنا.",
+        "E": "Chloroquine fails in chloroquine-resistant Southeast Asia.\nالكلوروكين غير فعال بسبب المقاومة."
       },
-      "trap_ar": "chloroquine.",
+      "trap_ar": "الكلوروكين فاشل في معظم آسيا وأفريقيا بسبب المقاومة!",
       "source": "CATMAT 2024",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Southeast Asia has widespread CHLOROQUINE-resistant Plasmodium falciparum (and mefloquine-resistant pockets along Thai borders!)—choose ATOVAQUONE-PROGUANIL or DOXYCYCLINE (per CATMAT Canada).",
+      "rule_en": "Southeast Asia Malaria Prophylaxis: Atovaquone-proguanil or doxycycline (NO chloroquine!).",
+      "rule_ar": "وقاية الملاريا في جنوب شرق آسيا: atovaquone-proguanil أو doxycycline (ممنوع الكلوروكين!).",
+      "trap_en": "Chloroquine fails across most of Asia and sub-Saharan Africa due to widespread resistance!"
     },
     {
       "id": "RQ-ID-060",
@@ -2094,17 +2142,21 @@
         "E": "Varicella vaccine for adults ≥50"
       },
       "ans": "D",
-      "why_ar": "Shingrix ≥50 (≥18 مع ضعف مناعة).",
+      "why_ar": "ثلاثي الحزام الناري الكامل: (1) الوقاية: لقاح Shingrix (50 سنة فأكثر، أو 18 مع ضعف مناعة). (2) العلاج الحاد: مضاد فيروسات بالفم خلال 72 ساعة من ظهور الطفح. (3) ألم ما بعد الحزام الناري (PHN): gabapentin/pregabalin أو TCA أو lidocaine موضعي!",
       "wrong": {
-        "A": "مش بيمنع PHN.",
-        "B": "فيروس.",
-        "C": "مش أول خط.",
-        "E": "varicella للأطفال."
+        "A": "Six months of acyclovir is NOT indicated to prevent PHN.\nمش علاج صحيح.",
+        "B": "Shingles is viral (VZV), not bacterial.\nده فيروس مش بكتيريا.",
+        "C": "Opioids are NOT first-line for neuropathic PHN pain.\nالأفيونات مش خط أول.",
+        "E": "Use Shingrix—not varicella vaccine—for shingles prevention in adults >=50.\nالوقاية للكبار بـ Shingrix مش لقاح الجديري."
       },
-      "trap_ar": "varicella vaccine.",
+      "trap_ar": "متخلطش بين Shingrix (للحزام الناري) ولقاح الجديري المائي للأطفال!",
       "source": "NACI; CPS neuropathic pain",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Complete herpes zoster (shingles) triad: (1) PREVENTION: Shingrix (RZV, 2 doses, age >=50 or >=18 immunocompromised). (2) ACUTE TREATMENT: oral antiviral (valacyclovir/famciclovir/acyclovir) started within 72 HOURS of rash onset (lowers duration and acute pain). (3) POSTHERPETIC NEURALGIA (PHN): gabapentinoids (gabapentin/pregabalin), TCAs (nortriptyline/amitriptyline), or topical lidocaine/capsaicin!",
+      "rule_en": "Shingles Triad: Shingrix (prevent) + Oral antiviral within 72 h (acute) + Gabapentinoid/TCA/topical lidocaine (PHN).",
+      "rule_ar": "ثلاثي الحزام الناري: Shingrix للوقاية، مضاد فيروسات خلال 72 ساعة للحاد، وgabapentinoid/TCA/lidocaine للألم بعد الشفاء!",
+      "trap_en": "Never confuse adult shingles prevention (SHINGRIX) with childhood chickenpox vaccine (varicella), and never use opioids first-line for PHN!"
     },
     {
       "id": "RQ-ID-063",
@@ -2118,17 +2170,21 @@
         "E": "Only for adults"
       },
       "ans": "D",
-      "why_ar": "2 جرعات live.",
+      "why_ar": "في كندا، لقاح الجديري المائي (varicella) لقاح حي مُضعّف بيتاخد تحت الجلد (SC) على جرعتين: الأولى عند 12 إلى 15 شهر، والتانية بين 18 شهر و6 سنين!",
       "wrong": {
-        "A": "من 12 شهر.",
-        "B": "live بعد 12 شهر.",
-        "C": "جرعتين تحت الجلد.",
-        "E": "للأطفال أساساً."
+        "A": "Live varicella vaccine cannot be given at birth (maternal antibodies interfere).\nمش بيتاخد عند الولادة.",
+        "B": "Too early and requires 2 doses.\nبدري جدًا ومحتاج جرعتين.",
+        "C": "Varicella is a 2-dose SC (not 3-dose IM) vaccine.\nجرعتين تحت الجلد مش 3 عضل.",
+        "E": "It is a core routine childhood vaccine in Canada.\nتطعيم أطفال روتيني في كندا."
       },
-      "trap_ar": "جرعة واحدة.",
+      "trap_ar": "مش جرعة واحدة ومش عند الولادة—جرعتين تحت الجلد من عمر سنة!",
       "source": "CIG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In Canada, the routine childhood VARICELLA (chickenpox) vaccine is a LIVE attenuated SUBCUTANEOUS vaccine given as 2 DOSES: first dose at 12 to 15 months, second dose at 18 months to 6 years (typically 4 to 6 years, or combined MMRV!).",
+      "rule_en": "Canadian Varicella Schedule: 2 doses, live SC (12 to 15 mo, then 18 mo to 6 yr).",
+      "rule_ar": "جدول لقاح الجديري في كندا: جرعتين حيتين تحت الجلد (12 إلى 15 شهر، ثم 18 شهر إلى 6 سنين).",
+      "trap_en": "Not 1 dose, not IM, and never at birth (live vaccine requires age >=12 mo)!"
     },
     {
       "id": "RQ-ID-067",
@@ -2142,17 +2198,21 @@
         "E": "Lorazepam"
       },
       "ans": "D",
-      "why_ar": "dimenhydrinate للأطفال؛ scopolamine patch مش للأطفال صغيرين (≥12 بحذر) وفعّال للبالغين.",
+      "why_ar": "لدوار الحركة عند طفل 12 سنة، دواء dimenhydrinate قبل السفر بـ 30 إلى 60 دقيقة هو الخط الأول! (لاصقة scopolamine للكبار أساسًا، وondansetron مش فعال لدوار الحركة.)",
       "wrong": {
-        "A": "مش فعال لدوار الحركة.",
-        "B": "خطر EPS ومش فعال.",
-        "C": "للكبار.",
-        "E": "مش علاج دوار الحركة للأطفال."
+        "A": "Ondansetron is ineffective for vestibular motion sickness.\nمش فعال لدوار الحركة.",
+        "B": "Metoclopramide is ineffective for motion sickness and carries EPS risk.\nمش فعال وليه خطر EPS.",
+        "C": "Scopolamine patch is not first-line over dimenhydrinate in a 12-year-old.\nمش خط أول في سن 12.",
+        "E": "Lorazepam is not routine OTC/first-line motion sickness prevention.\nمش خط أول."
       },
-      "trap_ar": "scopolamine.",
+      "trap_ar": "دواء ondansetron وmetoclopramide مش فعالين لدوار الحركة!",
       "source": "CPhA Self-Care",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For motion sickness in a 12-year-old, DIMENHYDRINATE (Gravol) taken 30 to 60 minutes before travel is first-line! (Transdermal scopolamine is reserved mainly for adults/select ≥12 with caution, and ondansetron/metoclopramide do not prevent vestibular motion sickness.)",
+      "rule_en": "Motion Sickness 1st-Line = Dimenhydrinate 30 to 60 min pre-travel (scopolamine patch mainly adults!).",
+      "rule_ar": "الخط الأول لدوار الحركة = dimenhydrinate قبل السفر بـ 30 إلى 60 دقيقة.",
+      "trap_en": "Do not pick ondansetron or metoclopramide for motion sickness!"
     },
     {
       "id": "RQ-ID-071",
@@ -2166,17 +2226,21 @@
         "E": "Men 2 weeks"
       },
       "ans": "C",
-      "why_ar": "PHAC/CATMAT.",
+      "why_ar": "حسب إرشادات PHAC/CATMAT الكندية لفيروس زيكا، مدة تأجيل الحمل بعد الرجوع من منطقة زيكا هي: (1) للسيدات: شهرين (2 months). (2) للرجال: 3 شهور (3 months) لأن الفيروس بيفضل أطول في السائل المنوي!",
       "wrong": {
-        "A": "Zika بيعمل microcephaly؛ لازم انتظار.",
-        "B": "قصير.",
-        "D": "الستات شهرين والرجالة 3 شهور.",
-        "E": "قصير."
+        "A": "Zika risks severe congenital microcephaly—waiting is mandatory.\nخطر تشوهات دماغ الجنين.",
+        "B": "One week is far too short.\nأسبوع قصير جدًا.",
+        "D": "Older 6-month guideline was updated to 2 months women / 3 months men.\nتوصية قديمة اتحدثت.",
+        "E": "Men must wait 3 months (not 2 weeks).\nالراجل لازم يستنى 3 شهور."
       },
-      "trap_ar": "يخلط بين الرجال والستات.",
+      "trap_ar": "الراجل بيستنى أطول (3 شهور) من الست (شهرين)!",
       "source": "CATMAT Zika",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per PHAC/CATMAT Canadian Zika travel guidance, after returning from a Zika-risk area, delay conception / use condoms for: (1) WOMEN: 2 MONTHS after return (or symptom onset). (2) MEN: 3 MONTHS after return (or symptom onset) because Zika persists longer in semen!",
+      "rule_en": "Zika Post-Travel Conception Wait (PHAC/CATMAT): Women = 2 months; Men = 3 months!",
+      "rule_ar": "فترة تأجيل الحمل بعد السفر لمنطقة زيكا: الستات شهرين، والرجالة 3 شهور!",
+      "trap_en": "Remember: MEN wait LONGER (3 mo) than women (2 mo) — because Zika persists longer in semen!"
     },
     {
       "id": "RQ-ID-072",
@@ -2190,17 +2254,21 @@
         "E": "Single dose at airport"
       },
       "ans": "D",
-      "why_ar": "CATMAT: مش routine.",
+      "why_ar": "حسب إرشادات CATMAT الكندية، لقاح Dukoral (الكوليرا/ETEC) غير مُوصى به روتينيًا للمسافر السليم اللي رايح منتجع عادي! بيُدرس فقط للمسافرين عاليي الخطورة (زي ضعف المناعة أو IBD أو عمال الإغاثة في مناطق وباء الكوليرا).",
       "wrong": {
-        "A": "الاحتياطات أهم.",
-        "B": "مش روتيني لكل المسافرين.",
-        "C": "مالوش علاقة بالملاريا.",
-        "E": "جرعتين قبل السفر."
+        "A": "Dukoral NEVER replaces food and water hygiene precautions.\nمش بديل لنظافة الأكل والمية.",
+        "B": "NOT routinely recommended for all travellers.\nمش روتيني للكل.",
+        "C": "Dukoral has zero activity against malaria.\nملوش علاقة بالملاريا.",
+        "E": "It is a 2-dose oral regimen finished >=1 week BEFORE travel, not a single airport dose.\nجرعتين بالفم قبل السفر بأسبوع على الأقل."
       },
-      "trap_ar": "لكل المسافرين.",
+      "trap_ar": "مش بيمنع الملاريا ومش بيغني عن الحذر في الأكل والمية!",
       "source": "CATMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per CATMAT Canada, Dukoral (oral cholera/ETEC vaccine) is NOT routinely recommended for healthy travellers visiting standard all-inclusive resorts! Consider it ONLY for higher-risk travellers (e.g., immunocompromised, IBD, severe achlorhydria, aid/humanitarian workers in cholera outbreaks).",
+      "rule_en": "Dukoral (CATMAT Canada): NOT routine for healthy resort travellers; selective high-risk use only (never replaces food/water precautions!).",
+      "rule_ar": "لقاح Dukoral (كندا): مش روتيني للمسافرين الأصحاء؛ لفئات معينة فقط ومش بيغني عن نظافة الأكل والمية!",
+      "trap_en": "Dukoral does NOT prevent malaria and does NOT replace safe food/water habits!"
     },
     {
       "id": "RQ-ID-081",
@@ -2214,17 +2282,21 @@
         "E": "Pinch skin and inject at 15°"
       },
       "ans": "B",
-      "why_ar": "IM دايماً 90°. buttock ممنوع (sciatic، دهون).",
+      "why_ar": "أي حقنة تطعيم عضلية (IM) بتتاخد بزاوية 90 درجة في عضلة الكتف (deltoid) أو الفخذ الخارجي! في مسنّة ضعيفة وقليلة العضلات بنختار إبرة أقصر (5/8 إلى 1 بوصة)! وممنوع تمامًا حقن التطعيم في الأرداف (خطر إصابة العصب الوركي وامتصاص ضعيف في الدهون!).",
       "wrong": {
-        "A": "اللقاح IM.",
-        "C": "ممنوع.",
-        "D": "SC مش IM.",
-        "E": "دي intradermal."
+        "A": "Routine IM vaccines are not given intradermally (15 deg).\nالتطعيمات العادية عضلي مش داخل الجلد.",
+        "C": "The buttock (dorsogluteal) site is avoided due to sciatic nerve injury and poor absorption.\nالأرداف ممنوعة بسبب العصب الوركي والدهون.",
+        "D": "45 degrees is subcutaneous (SC), not IM.\nزاوية 45 لتحت الجلد.",
+        "E": "15 degrees is intradermal (ID), not IM.\nزاوية 15 لداخل الجلد."
       },
-      "trap_ar": "buttock.",
+      "trap_ar": "فرق الزوايا: عضل 90 درجة، تحت الجلد 45، داخل الجلد 15!",
       "source": "CIG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "ALL intramuscular (IM) vaccines are injected at a 90-DEGREE angle (deltoid or vastus lateralis anterolateral thigh)! For a frail elderly patient with low muscle mass, select a shorter needle (5/8 to 1 inch) to reach muscle cleanly without hitting bone/periosteum! NEVER use the dorsogluteal (buttock) site (sciatic nerve injury + poor absorption in gluteal fat!).",
+      "rule_en": "IM Vaccine Injection Technique (CIG): 90-degree angle, deltoid or vastus lateralis, shorter needle (5/8 to 1 in) if frail/low mass; NEVER buttock!",
+      "rule_ar": "تقنية الحقن العضلي للتطعيم (CIG): زاوية 90 درجة في الكتف أو الفخذ، إبرة أقصر للمسنّة النحيفة، وممنوع الأرداف!",
+      "trap_en": "Do not mix up SC (45 deg), ID (15 deg), and IM (90 deg)!"
     },
     {
       "id": "RQ-ID-082",
@@ -2238,17 +2310,21 @@
         "E": "No food/drink 1 h before and after; 2 doses 1–6 weeks apart, finished ≥1 week before travel"
       },
       "ans": "E",
-      "why_ar": "buffer في مية، أكل يقلل الحماية.",
+      "why_ar": "تعليمات لقاح Dukoral بالفم: (1) يُخلط الـ buffer في مية باردة (مش لبن أو عصير!). (2) ممنوع الأكل والشرب ساعة قبل وساعة بعد كل جرعة! (3) جرعتين بالفم بينهم 1 إلى 6 أسابيع وتنتهي قبل السفر بأسبوع على الأقل!",
       "wrong": {
-        "A": "مع الميه والبيكربونات بس.",
-        "B": "متأخر؛ لازم يخلص قبل السفر بأسبوع.",
-        "C": "العكس.",
-        "D": "بالفم وجرعتين."
+        "A": "Milk alters gastric pH/buffer protection—mix only with cool water and provided buffer.\nممنوع الخلط باللبن.",
+        "B": "Series must finish at least 1 week BEFORE departure.\nلازم تخلص قبل السفر بأسبوع.",
+        "C": "Food reduces vaccine efficacy—fast 1 h before and 1 h after.\nممنوع الأكل ساعة قبل وبعد.",
+        "D": "Dukoral is an ORAL 2-dose vaccine, not single IM.\nده جرعتين بالفم مش حقنة."
       },
-      "trap_ar": "جرعة واحدة.",
+      "trap_ar": "ممنوع اللبن أو العصير، وممنوع الأكل والشرب ساعة قبل وساعة بعد!",
       "source": "Dukoral PM",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dukoral (oral cholera/ETEC vaccine) counselling: (1) Mix buffer granules in cool water (never milk/juice!), then add vaccine vial. (2) NO food or drink for 1 HOUR BEFORE and 1 HOUR AFTER each dose! (3) For travellers' diarrhea/ETEC protection: 2 oral doses spaced 1 to 6 weeks apart, completed at least 1 week before travel!",
+      "rule_en": "Dukoral Oral Counselling: Cool water + buffer; NO food/drink 1 h before & after; 2 doses (1 to 6 wk apart), finish >=1 wk pre-travel.",
+      "rule_ar": "تعليمات Dukoral: مع المحلول في مية، ممنوع أكل وشرب ساعة قبل وبعد، جرعتين بينهم 1 إلى 6 أسابيع وتخلص قبل السفر بأسبوع!",
+      "trap_en": "Avoid mixing with milk/juice (inactivates acid-labile vaccine) and don't forget the 1 h fasting window before AND after!"
     },
     {
       "id": "RQ-ID-084",
@@ -2262,17 +2338,21 @@
         "E": "Mild constipation"
       },
       "ans": "B",
-      "why_ar": "أي fever بعد سفر منطقة malaria = malaria لحد ما يثبت العكس.",
+      "why_ar": "أي حرارة تظهر بعد أسابيع (أو حتى شهور!) من الرجوع من منطقة فيها ملاريا لازم تتعتبر ملاريا لحد ما يثبت العكس—تحويل عاجل فورًا للفحص المخبري!",
       "wrong": {
-        "A": "مش خطر.",
-        "C": "مش خطر.",
-        "D": "مش خطر.",
-        "E": "مش خطر."
+        "A": "Sunburn is routine self-care unless severe systemic symptoms occur.\nحرق الشمس العادي مش طوارئ ملاريا.",
+        "C": "Local insect-bite itch alone is benign unless fever/systemic illness develops.\nالحكة الموضعية لوحدها مش طوارئ.",
+        "D": "Mild jet lag resolves with rest.\nمش طوارئ.",
+        "E": "Mild constipation is non-urgent.\nمش طوارئ."
       },
-      "trap_ar": "none.",
+      "trap_ar": "حتى لو أخد وقاية، الملاريا لسه ممكن تحصل—أي حرارة بعد السفر طوارئ!",
       "source": "CATMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "ANY FEVER developing weeks (even months!) after returning from a malaria-endemic area (East Asia, Africa, South America) MUST be treated as MALARIA until proven otherwise—REFER URGENTLY for blood smear/rapid diagnostic testing!",
+      "rule_en": "Fever in a Returned Traveller from Malaria Area = MEDICAL EMERGENCY (rule out malaria immediately!).",
+      "rule_ar": "حرارة بعد السفر لمنطقة ملاريا = طوارئ طبية لاستبعاد الملاريا فورًا!",
+      "trap_en": "Even if the traveller took prophylaxis, breakthrough malaria still occurs—never dismiss post-travel fever!"
     },
     {
       "id": "RQ-ID-093",
@@ -2286,17 +2366,21 @@
         "E": "Only influenza"
       },
       "ans": "C",
-      "why_ar": "asplenia: encapsulated organisms.",
+      "why_ar": "استئصال الطحال (splenectomy) بيرفع جدًا خطر العدوى القاتلة من البكتيريا ذات الكبسولة (encapsulated bacteria)! (1) حسب NACI، التطعيم قبل العملية بأسبوعين على الأقل: المكورات الرئوية (Pneu-C-20 أو 21)، السحائي (Men-C-ACYW وMenB!)، الـ Hib، والإنفلونزا السنوي!",
       "wrong": {
-        "A": "خطر عدوى البكتيريا المغلفة.",
-        "B": "مش المطلوب؛ المطلوب للبكتيريا المغلفة.",
-        "D": "مش مطلوب.",
-        "E": "محتاج pneumococcal وmeningococcal وHib كمان (encapsulated bacteria)."
+        "A": "Asplenia is a top priority indication for multiple encapsulated-bacteria vaccines.\nضرورية جدًا.",
+        "B": "Hepatitis A does not address encapsulated-bacteria sepsis risk.\nمش كافي.",
+        "D": "BCG is not indicated for planned splenectomy.\nمش مطلوب.",
+        "E": "Influenza alone leaves the patient unprotected against fatal encapsulated-bacteria sepsis.\nمش كافي لوحده."
       },
-      "trap_ar": "pneumococcal بس.",
+      "trap_ar": "افتكر التلاتة مع بعض: المكورات الرئوية، والسحائي (ACYW مع B)، والـ Hib!",
       "source": "NACI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Asplenia / planned SPLENECTOMY dramatically raises risk of overwhelming infection from ENCAPSULATED BACTERIA (S. pneumoniae, N. meningitidis, H. influenzae type b)! (1) Per NACI, vaccinate ideally AT LEAST 2 WEEKS BEFORE planned splenectomy (or ~2 weeks after emergency splenectomy!) with: pneumococcal (Pneu-C-20 or Pneu-C-21), meningococcal (Men-C-ACYW AND MenB!), Hib, plus annual influenza!",
+      "rule_en": "Asplenia / Splenectomy Vaccines (NACI — SHIN!): Pneumococcal (Pneu-C-20/21), Meningococcal (ACYW + MenB), Hib, Influenza — ideally >=2 weeks pre-op!",
+      "rule_ar": "تطعيمات استئصال الطحال (NACI): Pneu-C-20/21، Men-C-ACYW مع MenB، Hib، وإنفلونزا سنوي — قبل العملية بأسبوعين على الأقل!",
+      "trap_en": "Do not stop at pneumococcal alone (option E/pneumo-only)—remember ALL THREE encapsulated organisms (Pneumo, Meningo ACYW+B, Hib)!"
     },
     {
       "id": "RQ-ID-094",
@@ -2310,17 +2394,21 @@
         "E": "No repellent needed"
       },
       "ans": "A",
-      "why_ar": "citronella قصير جداً.",
+      "why_ar": "زيت الـ citronella حمايته قصيرة جدًا ومش كافية أبدًا لمناطق الملاريا! الصح طارد حشرات معتمد من Health Canada زي DEET (لحد 30 في المية للكبار) أو icaridin 20 في المية!",
       "wrong": {
-        "B": "حمايته قصيرة جداً.",
-        "C": "مالوش دليل.",
-        "D": "غير فعال.",
-        "E": "لازم حماية."
+        "B": "Citronella lasts only ~20 to 30 minutes, not 12 hours.\nمفعوله قصير جدًا.",
+        "C": "Oral vitamin B1 provides zero mosquito protection.\nفيتامين B1 مش بيمنع الناموس.",
+        "D": "Repellent wristbands are ineffective.\nالأساور غير فعالة.",
+        "E": "Effective repellent IS essential alongside chemoprophylaxis in malaria areas.\nالطارد ضروري جدًا."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فيتامين B1 والأساور ملهمش أي فعالية مثبتة!",
       "source": "PHAC; CATMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Oil of citronella offers VERY brief, inadequate protection (~20 to 30 min) and is completely UNSUITABLE for malaria/Zika/dengue areas! Use Health Canada-approved DEET (20 to 30 percent for adults) or ICARIDIN 20 percent (equally effective, less odor/plastic damage!).",
+      "rule_en": "Effective Repellents (CATMAT/Health Canada): DEET (up to 30% adults; <=10% kids 6 mo–12 yr) or Icaridin 20% — NOT citronella, vitamin B1, or wristbands!",
+      "rule_ar": "طاردات الحشرات الفعالة: DEET أو icaridin 20 في المية — مش citronella ولا فيتامين B1 ولا الأساور!",
+      "trap_en": "Vitamin B1, garlic, and repellent wristbands have zero proven protection!"
     },
     {
       "id": "RQ-ID-100",
@@ -2334,17 +2422,21 @@
         "E": "Always double gloves"
       },
       "ans": "C",
-      "why_ar": "CIG.",
+      "why_ar": "حسب دليل التطعيم الكندي (CIG)، الجوانتيات مش مطلوبة بشكل روتيني للتطعيمات العادية—غسل أو تطهير الإيدين قبل كل مريض هو الأساس؛ الجوانتي فقط لو فيه احتمال ملامسة دم أو سوائل أو جلد مجروح!",
       "wrong": {
-        "A": "مش مطلوب.",
-        "B": "مش مطلوب.",
-        "D": "غسل الإيد أساسي.",
-        "E": "مش مطلوب."
+        "A": "N95 respirators are not required for routine IM vaccinations.\nمش مطلوب.",
+        "B": "Sterile gloves are not needed for routine IM vaccines.\nمش مطلوبة.",
+        "D": "Gloves NEVER replace proper hand hygiene.\nالجوانتي مش بديل لغسل الإيدين.",
+        "E": "Double gloves are for cytotoxic handling, not routine vaccines.\nمش مطلوب للتطعيمات."
       },
-      "trap_ar": "always.",
+      "trap_ar": "الجوانتي مش إلزامي روتينيًا لكل تطعيم عادي!",
       "source": "CIG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per the Canadian Immunization Guide (CIG), routine gloves are NOT required for standard IM vaccinations—perform hand hygiene before every patient; wear gloves ONLY if contact with blood, body fluids, or non-intact/broken skin is likely (gloves NEVER replace hand hygiene!).",
+      "rule_en": "CIG Vaccine PPE Rule: Hand hygiene always; gloves NOT routine unless blood/fluid/broken-skin exposure anticipated.",
+      "rule_ar": "قاعدة الجوانتي في التطعيمات (CIG): نظافة الإيدين دايمًا؛ الجوانتي فقط عند احتمال ملامسة دم أو جلد مجروح!",
+      "trap_en": "Many students pick \"always sterile/double gloves\"—CIG explicitly states gloves are NOT routine!"
     },
     {
       "id": "RQ-ID-102",
@@ -2358,17 +2450,21 @@
         "E": "Series must restart"
       },
       "ans": "A",
-      "why_ar": "CIG.",
+      "why_ar": "حسب دليل التطعيم الكندي (CIG)، لو نوع اللقاح السابق مش معروف أو مش متوفر، مسموح عمومًا التبديل بين شركات مختلفة من نفس نوع اللقاح ومن غير ما نعيد السلسلة من الأول!",
       "wrong": {
-        "B": "التبادل مسموح لنفس نوع اللقاح أياً كان حي أو مش حي.",
-        "C": "مسموح غالبًا لو النوع نفسه.",
-        "D": "القاعدة للكل، مش للأطفال بس.",
-        "E": "مفيش داعي؛ نكمل بالمتاح."
+        "B": "Interchangeability applies to many inactivated vaccines too (e.g., Hep A, Hep B, Tdap).\nبينطبق على المعطّلة كمان.",
+        "C": "Interchangeability IS generally permitted when same type.\nمسموح عمومًا.",
+        "D": "Applies to both children and adults.\nللكبار والصغار.",
+        "E": "Interrupted vaccine series do NOT need to be restarted.\nمبنعيدش السلسلة من الأول."
       },
-      "trap_ar": "restart.",
+      "trap_ar": "ممنوع تعيد سلسلة التطعيم من الصفر لمجرد تأخير أو تغيير الشركة!",
       "source": "CIG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per CIG vaccine interchangeability principles, when the same vaccine type/antigen is needed and the prior brand is unknown or unavailable, vaccines from different manufacturers are generally INTERCHANGEABLE without restarting the series!",
+      "rule_en": "Vaccine Interchangeability (CIG): Same antigen type can generally be interchanged across brands when prior product unavailable/unknown; NEVER restart an interrupted series!",
+      "rule_ar": "تبديل شركات اللقاحات (CIG): مسموح لنفس نوع اللقاح عند عدم توفر النوع الأول، ومبنعيدش السلسلة من الأول!",
+      "trap_en": "Never restart a vaccine series from scratch simply because a dose was delayed or from another brand!"
     },
     {
       "id": "RQ-ID-110",
@@ -2382,17 +2478,21 @@
         "E": "Shingrix"
       },
       "ans": "D",
-      "why_ar": "live ممنوع CD4 <200.",
+      "why_ar": "في مريض HIV مع CD4 أقل من 200 (هنا 150!)، اللقاحات الحية (MMR، الجديري المائي، الحمى الصفراء، بخاخ الإنفلونزا الحي) ممنوعة تمامًا (ممكن تتاخد لو CD4 يساوي 200 فأكثر!). أما اللقاحات غير الحية وShingrix فآمنة ومُوصى بها!",
       "wrong": {
-        "A": "inactivated = آمن مع أي CD4.",
-        "B": "inactivated = آمن ومُوصى بيه.",
-        "C": "inactivated = آمن.",
-        "E": "recombinant non-live = آمن."
+        "A": "Inactivated influenza vaccine is safe and strongly recommended in HIV.\nآمن ومُوصى به.",
+        "B": "Pneumococcal conjugate vaccine is safe and strongly recommended in HIV.\nآمن ومُوصى به.",
+        "C": "Hepatitis B vaccine is safe and recommended in HIV.\nآمن ومُوصى به.",
+        "E": "Shingrix is recombinant (non-live) and safe in HIV!\nShingrix غير حي وآمن!"
       },
-      "trap_ar": "Shingrix.",
+      "trap_ar": "لقاح Shingrix غير حي وآمن تمامًا في HIV!",
       "source": "NACI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In HIV with CD4 count BELOW 200 cells/uL (here CD4 = 150!), LIVE attenuated vaccines (MMR, varicella, yellow fever, LAIV) are CONTRAINDICATED (wait until CD4 >=200)! Inactivated vaccines AND recombinant Shingrix are safe and recommended!",
+      "rule_en": "HIV CD4 <200 Vaccine Cutoff (NACI): AVOID live vaccines (MMR, varicella, LAIV, yellow fever). SAFE: inactivated flu, Pneu-C-20/21, Hep B, Shingrix!",
+      "rule_ar": "قاعدة CD4 أقل من 200 في HIV: ممنوع اللقاحات الحية (MMR، varicella). آمن: الإنفلونزا المعطل، المكورات الرئوية، Hep B، وShingrix!",
+      "trap_en": "Do NOT pick Shingrix (recombinant NON-live—completely safe in HIV!)"
     },
     {
       "id": "RQ-ID-111",
@@ -2406,17 +2506,21 @@
         "E": "Only the adult with obesity"
       },
       "ans": "A",
-      "why_ar": "كل الناس ≥6 شهور.",
+      "why_ar": "حسب NACI، لقاح الإنفلونزا السنوي مُوصى به لكل شخص في كندا عمره 6 شهور فأكثر بدون موانع—إذن التلاتة كلهم لازم يتطعموا!",
       "wrong": {
-        "B": "NACI: الكل ≥6 شهور.",
-        "C": "الكل مستحق.",
-        "D": "NACI: كل الناس ≥6 شهور.",
-        "E": "الكل مستحق."
+        "B": "All three are eligible and recommended.\nالتلاتة كلهم لازم يتطعموا.",
+        "C": "LTC resident and BMI >=40 are also priority high-risk recipients.\nالتلاتة كلهم مش الرضيع فقط.",
+        "D": "Infant (7 mo) and BMI >=40 also need the vaccine.\nالتلاتة كلهم.",
+        "E": "Infant (7 mo) and LTC resident also need the vaccine.\nالتلاتة كلهم."
       },
-      "trap_ar": "high-risk بس.",
+      "trap_ar": "مش لفئات الخطورة العالية بس—للكل من عمر 6 شهور!",
       "source": "NACI influenza",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under NACI guidelines, annual seasonal influenza vaccination is recommended for ALL Canadians aged 6 MONTHS AND OLDER without contraindications—so ALL THREE (healthy 7-month-old, 19-year-old LTC resident, and adult with BMI 40) should receive it!",
+      "rule_en": "Universal Influenza Recommendation (NACI): EVERYONE >=6 months old annually!",
+      "rule_ar": "تطعيم الإنفلونزا السنوي (NACI): لكل الناس من عمر 6 شهور فأكثر!",
+      "trap_en": "Don't restrict flu shots only to high-risk groups—universal recommendation starts at 6 months!"
     },
     {
       "id": "RQ-ID-112",
@@ -2430,17 +2534,21 @@
         "E": "Skin test first"
       },
       "ans": "C",
-      "why_ar": "ORS بدون lower respiratory symptoms = OK.",
+      "why_ar": "احمرار العينين وتورم الوجه البسيط خلال 24 ساعة من لقاح الإنفلونزا من غير ضيق نفس شديد هو متلازمة oculorespiratory syndrome (ORS) — حالة بسيطة بتروح لوحدها ومش مانع للتطعيم في السنين الجاية!",
       "wrong": {
-        "A": "ORS مش anaphylaxis؛ مش محتاج مستشفى.",
-        "B": "ORS مش مانع للتطعيم.",
-        "D": "الجرعة الكاملة.",
-        "E": "مش مطلوب."
+        "A": "Hospital administration is unnecessary when severe lower respiratory symptoms are absent.\nمش محتاجة مستشفى.",
+        "B": "ORS is NOT a lifelong contraindication to flu shots.\nمش مانع أبدي للتطعيم.",
+        "D": "Give standard full age-appropriate dose next year.\nالجرعة الكاملة العادية.",
+        "E": "Skin testing is not indicated for ORS.\nمش محتاجة اختبار حساسية."
       },
-      "trap_ar": "never.",
+      "trap_ar": "متخلطش بينها وبين anaphylaxis—مسموح إعادة التطعيم السنوي!",
       "source": "NACI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Red eyes and mild facial swelling within 24 hours of influenza vaccine WITHOUT severe lower respiratory distress (wheeze/dyspnea/throat tightness) describes OCULO-RESPIRATORY SYNDROME (ORS)—a self-limited, non-IgE event! Per NACI, ORS without severe lower respiratory symptoms is NOT a contraindication to future influenza vaccines!",
+      "rule_en": "Oculorespiratory Syndrome (ORS, NACI): Bilateral red eyes/facial swelling/mild cough within 24 h; self-limited; safe to revaccinate if NO severe lower-respiratory distress.",
+      "rule_ar": "متلازمة ORS بعد لقاح الإنفلونزا: احمرار عينين وتورم بسيط خلال 24 ساعة؛ تروح لوحدها وينفع يتطعم تاني عادي!",
+      "trap_en": "Do not confuse ORS with IgE-mediated anaphylaxis—revaccination is safe!"
     },
     {
       "id": "RQ-ID-122",
@@ -2454,17 +2562,21 @@
         "E": "Canada"
       },
       "ans": "B",
-      "why_ar": "Asia = azithro.",
+      "why_ar": "المضاد الحيوي المفضّل لإسهال المسافرين في جنوب وجنوب شرق آسيا هو azithromycin بسبب ارتفاع مقاومة بكتيريا Campylobacter للفلوروكينولونات هناك!",
       "wrong": {
-        "A": "الـ FQ مناسب هناك.",
-        "C": "مش منطقة خطر عالي لإسهال المسافرين المقاوم.",
-        "D": "مش منطقة خطر عالي لإسهال المسافرين المقاوم.",
-        "E": "مش منطقة خطر عالي لإسهال المسافرين المقاوم."
+        "A": "Caribbean generally has lower FQ-resistant Campylobacter than South/SE Asia.\nأقل من آسيا.",
+        "C": "Australia is a low-risk travellers' diarrhea destination.\nخطر منخفض.",
+        "D": "Western Europe is a low-risk destination.\nخطر منخفض.",
+        "E": "Canada is low-risk domestic travel.\nمش منطقة سفر عالية الخطورة."
       },
-      "trap_ar": "cipro everywhere.",
+      "trap_ar": "متوصفش ciprofloxacin في كل حتة—آسيا عايزة azithromycin!",
       "source": "CATMAT TD",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "AZITHROMYCIN is the preferred self-treatment antibiotic for travellers' diarrhea in SOUTH AND SOUTHEAST ASIA due to very high rates of fluoroquinolone-resistant Campylobacter!",
+      "rule_en": "Regional TD Standby Antibiotic: South/Southeast Asia = AZITHROMYCIN (fluoroquinolone-resistant Campylobacter!).",
+      "rule_ar": "إسهال المسافرين في جنوب وجنوب شرق آسيا = azithromycin!",
+      "trap_en": "Don't prescribe ciprofloxacin everywhere—Asia requires azithromycin!"
     },
     {
       "id": "RQ-ID-123",
@@ -2478,17 +2590,21 @@
         "E": "Only the hotel rating"
       },
       "ans": "A",
-      "why_ar": "كل العوامل.",
+      "why_ar": "التقييم الصحيح لخطر الملاريا بيشمل كل العوامل سوا: الوجهة والمنطقة بالتحديد، الارتفاع عن سطح البحر، الموسم، مدة السفر، مكان الإقامة، والأنشطة الليلية!",
       "wrong": {
-        "B": "السن عامل واحد؛ الخطر بيتحدد بالمكان والموسم والمدة والنشاط.",
-        "C": "شركة الطيران مالهاش علاقة بخطر الملاريا.",
-        "D": "لازم تفاصيل أكتر.",
-        "E": "نوع السكن جزء بس؛ مش العامل الوحيد."
+        "B": "Age alone does not define malaria exposure risk.\nالسن لوحده مش كافي.",
+        "C": "Airline choice does not affect malaria exposure.\nشركة الطيران ملهاش علاقة.",
+        "D": "Country name alone ignores regional/altitude/seasonal differences.\nاسم الدولة لوحده ناقص جدًا.",
+        "E": "Hotel star rating alone cannot rule out mosquito exposure.\nتقييم الفندق لوحده مش كافي."
       },
-      "trap_ar": "country بس.",
+      "trap_ar": "اسم الدولة لوحده مش كافي أبدًا—الخطر بيختلف حسب المنطقة والارتفاع والموسم!",
       "source": "CATMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Proper CATMAT malaria risk assessment considers ALL travel details together: destination AND specific region/sub-region, altitude (lower risk high up!), season (rainy vs dry), duration, accommodation type (AC/screens vs rural), and evening/night outdoor activities!",
+      "rule_en": "Malaria Risk Assessment = Region + Altitude + Season + Duration + Accommodation + Activities (never country name alone!).",
+      "rule_ar": "تقييم خطر الملاريا = المنطقة، والارتفاع، والموسم، والمدة، والإقامة، والأنشطة!",
+      "trap_en": "Never rely on country name alone—big countries (e.g., Mexico, India, Thailand) vary wildly by region and altitude!"
     },
     {
       "id": "RQ-ID-128",
@@ -2502,17 +2618,21 @@
         "E": "None"
       },
       "ans": "A",
-      "why_ar": "كلهم high risk.",
+      "why_ar": "كل الفئات الأربع عالية الخطورة ومُوصى ليها بتطعيم فيروس الكبد B حسب NACI: مرضى الغسيل الكلوي (بجرعة أعلى!)، طلاب الطب، موظفو السجون، والأشخاص اللي بيشموا الكوكايين أو بيحقنوا مخدرات!",
       "wrong": {
-        "B": "كلهم high risk.",
-        "C": "كلهم high risk.",
-        "D": "كلهم high risk.",
-        "E": "كلهم معرضين للخطر."
+        "B": "All four groups—not just correctional staff—are high risk.\nكلهم الأربعة مش فئة واحدة.",
+        "C": "All four groups qualify for Hep B vaccination.\nكلهم الأربعة.",
+        "D": "All four groups qualify for Hep B vaccination.\nكلهم الأربعة.",
+        "E": "All four groups clearly carry increased Hep B exposure risk.\nكلهم الأربعة محتاجين التطعيم."
       },
-      "trap_ar": "none.",
+      "trap_ar": "طلاب كتير بينسوا إن استنشاق الكوكايين بأدوات مشتركة بينقل فيروس B!",
       "source": "CIG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "ALL four groups listed are HIGH-RISK indications for Hepatitis B vaccination under NACI (blood/body-fluid exposure!): hemodialysis patients (higher-dose formulation!), medical/healthcare students, correctional facility staff, AND people who snort/inject drugs (shared straws/needles transmit Hep B!).",
+      "rule_en": "High-Risk Hep B Vaccine Indications: Dialysis, healthcare/students, correctional staff/inmates, household/sexual contacts, injection/intranasal drug use, chronic liver disease, HIV/DM!",
+      "rule_ar": "دواعي لقاح Hep B العالية: الغسيل الكلوي، القطاع الصحي، السجون، تعاطي المخدرات (حقن أو استنشاق)، أمراض الكبد، HIV، والسكري!",
+      "trap_en": "Many students miss \"people who snort cocaine\" (shared nasal straws cause micro-bleeding and transmit Hep B and Hep C!)."
     },
     {
       "id": "RQ-ID-136",
@@ -2526,17 +2646,21 @@
         "E": "Wait until MTX stopped for 1 year"
       },
       "ans": "A",
-      "why_ar": "NACI: RZV preferred.",
+      "why_ar": "لمريض روماتويد بياخد methotrexate، انصحه بلقاح Shingrix (مؤتلف غير حي، جرعتين بينهم 2 إلى 6 شهور)—آمن تمامًا مع ضعف المناعة، وZostavax الحي ممنوع ومبقاش موجود في كندا!",
       "wrong": {
-        "B": "حي ومش للوقاية من الحزام.",
-        "C": "لقاح حي؛ خطر مع المثبطات ومش متاح.",
-        "D": "Shingrix غير حي وينفع.",
-        "E": "مالوش داعي؛ Shingrix non-live وينفع دلوقتي."
+        "B": "Varicella is a live vaccine (contraindicated on methotrexate) for chickenpox, not shingles.\nحي ومختلف.",
+        "C": "Zostavax is live (contraindicated on immunosuppression) and no longer marketed in Canada.\nممنوع ومبقاش متاح.",
+        "D": "Shingrix IS safe and recommended.\nShingrix متاح وآمن.",
+        "E": "No 1-year methotrexate stop is required for non-live Shingrix.\nمفيش داعي توقف methotrexate."
       },
-      "trap_ar": "Zostavax.",
+      "trap_ar": "Shingrix هو الخيار الصحيح دايمًا مش Zostavax!",
       "source": "NACI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For an RA patient on methotrexate asking about shingles vaccination: recommend SHINGRIX (RZV — recombinant, non-live, 2 doses 2 to 6 months apart)! Zostavax (live) is contraindicated in immunosuppression AND no longer marketed in Canada!",
+      "rule_en": "Shingles in Immunocompromised = SHINGRIX (2 doses, non-live, safe on methotrexate/biologics!).",
+      "rule_ar": "الحزام الناري مع ضعف المناعة = Shingrix (جرعتين، غير حي وآمن!).",
+      "trap_en": "Zostavax is obsolete in Canada—always choose Shingrix!"
     },
     {
       "id": "RQ-ID-137",
@@ -2577,17 +2701,21 @@
         "E": "IM"
       },
       "ans": "D",
-      "why_ar": "Dukoral oral مع buffer؛ الأكل بيقلل الفعالية.",
+      "why_ar": "لقاح Dukoral بالفم لازم يتخلط بالمحلول المرفق (buffer) في مية، وممنوع الأكل والشرب ساعة قبل وساعة بعد كل جرعة!",
       "wrong": {
-        "A": "جرعتين ومحتاج booster.",
-        "B": "لا أكل ساعة قبل وبعد.",
-        "C": "مع المحلول المنظم (buffer) والميه بس.",
-        "E": "بالفم."
+        "A": "Dukoral requires 2 doses (3 for kids 2 to 6) and boosters—not single lifelong dose.\nمش جرعة واحدة مدى الحياة.",
+        "B": "Take on an empty stomach (1 h before/after no food).\nممنوع مع الأكل.",
+        "C": "Do not mix with juice—acid harms the vaccine.\nممنوع مع العصير.",
+        "E": "Dukoral is an ORAL vaccine, not IM.\nبيتاخد بالفم مش عضل."
       },
-      "trap_ar": "none.",
+      "trap_ar": "العصير أو الأكل بيضعف مفعول اللقاح!",
       "source": "CIG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Dukoral oral cholera/ETEC vaccine MUST be mixed with the supplied bicarbonate buffer in cool water—and NO food or drink for 1 HOUR BEFORE and 1 HOUR AFTER each dose!",
+      "rule_en": "Dukoral Prep = Buffer + cool water; fast 1 h before and after.",
+      "rule_ar": "تحضير Dukoral = المحلول في مية، صيام ساعة قبل وساعة بعد.",
+      "trap_en": "Acidic juice or food breaks down the vaccine antigens—stick strictly to cool water + buffer!"
     },
     {
       "id": "RQ-ID-141",
@@ -2601,17 +2729,21 @@
         "E": "Only >80"
       },
       "ans": "A",
-      "why_ar": "Shingrix غير حي، جرعتين، ≥50 سنة.",
+      "why_ar": "لقاح Shingrix غير حي (recombinant)، مُوصى به من سن 50 سنة فأكثر (و18 سنة مع ضعف المناعة)، جرعتين عضل بينهم 2 إلى 6 شهور—حتى لو جاله حزام ناري قبل كده أو أخد Zostavax!",
       "wrong": {
-        "B": "جرعتين.",
-        "C": "ينفع بعد سنة من Zostavax.",
-        "D": "ده Zostavax القديم.",
-        "E": "من 50 سنة."
+        "B": "Shingrix is a 2-dose series, not 3 doses.\nجرعتين مش 3.",
+        "C": "Shingrix IS recommended even after prior Zostavax (wait >=1 year).\nينفع بعد Zostavax.",
+        "D": "Shingrix is non-live and 2 doses (that describes old Zostavax!).\nده وصف Zostavax القديم.",
+        "E": "Recommended from age 50 (not delayed until >80).\nمن سن 50 سنة."
       },
-      "trap_ar": "live.",
+      "trap_ar": "متخلطش بين Shingrix (غير حي، جرعتين) وZostavax القديم (حي، جرعة واحدة)!",
       "source": "NACI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Shingrix (RZV) is a RECOMBINANT, NON-LIVE zoster vaccine recommended for adults >=50 years (and immunocompromised >=18 years), given as 2 IM DOSES spaced 2 to 6 months apart (even after prior shingles or prior Zostavax—wait ~1 year after Zostavax!).",
+      "rule_en": "Shingrix Key Card: Recombinant non-live; >=50 yr (or >=18 IC); 2 doses 2 to 6 mo apart; OK after prior shingles/Zostavax.",
+      "rule_ar": "بطاقة Shingrix: غير حي، 50 سنة فأكثر (أو 18 مع ضعف مناعة)، جرعتين بينهم 2 إلى 6 شهور.",
+      "trap_en": "Do NOT confuse non-live 2-dose Shingrix with old live 1-dose Zostavax!"
     },
     {
       "id": "RQ-ID-142",
@@ -2625,17 +2757,21 @@
         "E": "Yearly PCV13"
       },
       "ans": "C",
-      "why_ar": "NACI 2024: Pneu-C-20 أو 21 جرعة واحدة بدل التسلسل القديم.",
+      "why_ar": "حسب تحديث NACI لسنة 2024، النظام القديم (PCV13 ثم PPSV23) اتبدل بجرعة واحدة من Pneu-C-20 أو Pneu-C-21 للبالغين 65 سنة فأكثر وعاليي الخطورة!",
       "wrong": {
-        "A": "NACI توصي بـPneu-C-20/21.",
-        "B": "قديم.",
-        "D": "قديم.",
-        "E": "PCV13 مش بيتكرر سنوياً؛ التوصية الحالية Pneu-C-20/21 جرعة واحدة."
+        "A": "Pneumococcal vaccination IS strongly recommended for >=65.\nمُوصى به بقوة.",
+        "B": "Pneu-C-20/21 replaced PPSV23 alone.\nاتبدل بـ Pneu-C-20/21.",
+        "D": "Old sequence has been updated.\nالنظام القديم اتحدث.",
+        "E": "Pneumococcal vaccine is NOT given yearly.\nمش بيتاخد سنويًا."
       },
-      "trap_ar": "old.",
+      "trap_ar": "اترك الجدول القديم—الحديث جرعة واحدة Pneu-C-20 أو Pneu-C-21!",
       "source": "NACI 2024",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Under NACI 2024+ updated guidelines, the old sequential PCV13 then PPSV23 schedule has been REPLACED for adults aged >=65 (and high-risk adults) by a SINGLE dose of Pneu-C-20 or Pneu-C-21!",
+      "rule_en": "Current NACI Pneumococcal = Single dose Pneu-C-20 or Pneu-C-21 for >=65 and high-risk adults!",
+      "rule_ar": "التوصية الحديثة (NACI 2024): جرعة واحدة Pneu-C-20 أو Pneu-C-21!",
+      "trap_en": "Leave old PCV13-PPSV23 recall sheets behind—Canada moved to single-dose Pneu-C-20/21!"
     },
     {
       "id": "RQ-ID-158",
@@ -2649,17 +2785,21 @@
         "E": "Citronella only"
       },
       "ans": "C",
-      "why_ar": "Health Canada: DEET ≤10% للأطفال 2–12 (≤3 مرات/يوم)، icaridin 20% آمن.",
+      "why_ar": "قواعد Health Canada لطاردات الحشرات للأطفال من 2 إلى 12 سنة: DEET بتركيز حتى 10 في المية (أقصى 3 مرات يوميًا) أو icaridin 20 في المية (آمن جدًا وفعال!).",
       "wrong": {
-        "A": "permethrin بيتحط على الهدوم مش الجلد.",
-        "B": "زيادة.",
-        "D": "DEET 10% مسموح من 6 شهور.",
-        "E": "ضعيف."
+        "A": "Permethrin for mosquito prevention is applied to clothing/nets, not directly to skin.\nالـ permethrin للهدوم والناموسيات.",
+        "B": "DEET 50 percent exceeds even the 30 percent Canadian adult limit!\nتركيز 50% ممنوع حتى للكبار في كندا.",
+        "D": "DEET <=10 percent and icaridin 20 percent ARE safe starting at 6 months.\nآمنة من 6 شهور.",
+        "E": "Citronella is too brief/weak for Zika areas.\nغير كافي لمناطق زيكا."
       },
-      "trap_ar": "none.",
+      "trap_ar": "الـ permethrin للهدوم والناموسيات مش كطارد على الجلد العادي للناموس!",
       "source": "CATMAT/Health Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Health Canada insect-repellent age rules for kids aged 2 and 8 (2 to 12 years): DEET up to 10 percent (max 3 times/day) OR ICARIDIN 20 percent (preferred by many pediatricians for up to 12 h protection and pleasant feel!).",
+      "rule_en": "Health Canada DEET / Icaridin Age Limits: (1) <6 mo: NONE (netting). (2) 6 mo to 2 yr: DEET <=10% ONCE daily (or icaridin 20%). (3) 2 to 12 yr: DEET <=10% up to 3x/day (or icaridin 20%). (4) >12 yr: DEET <=30%.",
+      "rule_ar": "حدود طاردات الحشرات (Health Canada): (1) أقل من 6 شهور: ممنوع (ناموسية فقط). (2) من 6 شهور لسنتين: DEET <=10% مرة واحدة يوميًا (أو icaridin 20%). (3) من 2 إلى 12 سنة: DEET <=10% لحد 3 مرات يوميًا (أو icaridin 20%). (4) فوق 12 سنة: DEET <=30%.",
+      "trap_en": "Permethrin is for CLOTHING/NETS only—never apply permethrin insect repellent spray directly on human skin for mosquitoes!"
     },
     {
       "id": "RQ-ID-160",
@@ -2673,17 +2813,21 @@
         "E": "Avoid sun"
       },
       "ans": "D",
-      "why_ar": "الملاريا وأمراض الحشرات أخطر حاجة في شرق أفريقيا → repellent.",
+      "why_ar": "في شرق أفريقيا (خطر عالي للملاريا وأمراض الحشرات!)، طارد الحشرات الفعال (DEET أو icaridin) مع الناموسية والملابس الطويلة أهم نصيحة غير دوائية!",
       "wrong": {
-        "A": "مهم بس malaria أخطر.",
-        "B": "عكس المطلوب.",
-        "C": "مهم بس الأهم منع لدغ الحشرات (ملاريا).",
-        "E": "أقل أهمية."
+        "A": "Sunscreen alone offers zero malaria/vector protection.\nمش بيحمي من الملاريا.",
+        "B": "Sandals expose skin to bites—closed footwear is safer.\nالصنادل بتعرض الجلد للدغ.",
+        "C": "Safe water prevents diarrhea/typhoid yet misses deadly malaria transmission.\nالمية مهمة بس الملاريا أخطر.",
+        "E": "Avoiding sun does not stop mosquito bites.\nمش بيمنع لدغ الناموس."
       },
-      "trap_ar": "water.",
+      "trap_ar": "الصنادل بتكشف القدمين للدغ الناموس—الصح أحذية مقفولة وطارد حشرات!",
       "source": "CATMAT",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In East Africa (high malaria and vector-borne disease risk!), effective INSECT REPELLENT (DEET 20 to 30% or icaridin 20%) combined with nets/clothing and chemoprophylaxis is the top non-drug priority!",
+      "rule_en": "East Africa Non-Drug Priority = Insect Repellent (DEET/Icaridin) + Treated Bed Nets + Long Light Clothing.",
+      "rule_ar": "أولوية شرق أفريقيا غير الدوائية = طارد حشرات (DEET أو icaridin) وناموسية وملابس فاتحة طويلة.",
+      "trap_en": "Sandals expose feet/ankles to evening mosquito bites—wear closed shoes/socks and repellent!"
     },
     {
       "id": "RQ-ID-161",
@@ -2697,17 +2841,21 @@
         "E": "Health worker vaccinated"
       },
       "ans": "B",
-      "why_ar": "في المناطق الاستوائية الجديري أقل في الطفولة → الكبار أكثر عرضة.",
+      "why_ar": "الكبار القادمون حديثًا من مناطق استوائية غالبًا مجلهمش الجديري المائي في طفولتهم (انتشاره أقل هناك)، عشان كده أكثر عرضة للإصابة بيه في الكبر (وبيكون أشد في الكبار!).",
       "wrong": {
-        "A": "غالبًا محصن.",
-        "C": "محصن.",
-        "D": "محصنة.",
-        "E": "محصن."
+        "A": "Adults born in Canada (especially before 1970 or vaccinated) are generally immune.\nغالبًا عندهم مناعة.",
+        "C": "Two doses of varicella vaccine confer strong immunity.\nمطعم بالكامل.",
+        "D": "Prior varicella infection confers lifelong immunity.\nعندها مناعة.",
+        "E": "Vaccinated healthcare workers have documented immunity.\nمطعم وعنده مناعة."
       },
-      "trap_ar": "none.",
+      "trap_ar": "المولودون في كندا قبل 1970 غالبًا عندهم مناعة—عكس المناطق الاستوائية!",
       "source": "CIG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Adults who grew up in TROPICAL countries often escaped childhood varicella infection (different epidemiology!), making recent immigrants from tropical regions notably MORE likely to be non-immune and susceptible to adult chickenpox (more severe in adults!)!",
+      "rule_en": "Adult Varicella Susceptibility: Recent immigrants from tropical countries are higher risk (check immunity/vaccinate if non-immune!).",
+      "rule_ar": "عرضة الجديري المائي في الكبار: المهاجرين الجدد من المناطق الاستوائية أكثر عرضة!",
+      "trap_en": "Canadian-born adults before 1970 are presumed immune; tropical immigrants may NOT be!"
     },
     {
       "id": "RQ-ID-163",
@@ -2721,17 +2869,21 @@
         "E": "Staphylococcus aureus"
       },
       "ans": "A",
-      "why_ar": "الـ cochlear implant عامل خطر قوي للـ pneumococcal meningitis (NACI بيوصي بتطعيم pneumococcal للي عندهم implant). من غير rash نرجح pneumococcus.",
+      "why_ar": "طفل 5 سنين بأعراض التهاب سحايا وعنده زراعة قوقعة (cochlear implant) بيشاور مباشرة على Streptococcus pneumoniae! (زراعة القوقعة عامل خطر كبير لالتهاب السحايا بالمكورات الرئوية وNACI بتوصي بتطعيمهم ضدها!)",
       "wrong": {
-        "B": "وارد في السن ده بس غالبًا مع petechial rash؛ والـ implant بيوجه لـ pneumococcus.",
-        "C": "حديثي الولادة وكبار السن وضعيفي المناعة.",
-        "D": "في حديثي الولادة.",
-        "E": "مع shunt أو trauma أو جراحة أعصاب."
+        "B": "N. meningitidis is common in teens/college/petechial rash, yet cochlear implant specifically flags S. pneumoniae.\nزراعة القوقعة بتشاور على S. pneumoniae.",
+        "C": "Listeria targets neonates, elderly, pregnant, and immunocompromised—not cochlear implants.\nمش مرتبطة بزراعة القوقعة.",
+        "D": "Group B Strep causes neonatal meningitis.\nلحديثي الولادة.",
+        "E": "S. aureus is less common than S. pneumoniae in cochlear-implant meningitis.\nأقل شيوعًا بكتير من S. pneumoniae."
       },
-      "trap_ar": "N. meningitidis علشان \"طفل مع meningitis\".",
+      "trap_ar": "مفتاح السؤال هنا هو \"cochlear implant\" — وده بيساوي S. pneumoniae!",
       "source": "CIG pneumococcal / CPS · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A 5-year-old with bacterial meningitis symptoms AND a COCHLEAR IMPLANT points directly to STREPTOCOCCUS PNEUMONIAE (cochlear implants carry a markedly elevated risk of pneumococcal meningitis—NACI specifically recommends pneumococcal conjugate vaccination for these patients!).",
+      "rule_en": "Cochlear Implant + Meningitis = STREPTOCOCCUS PNEUMONIAE!",
+      "rule_ar": "زراعة قوقعة مع التهاب سحايا = Streptococcus pneumoniae!",
+      "trap_en": "Don't reflexively pick N. meningitidis just because it says \"child with meningitis\"—the cochlear implant clue locks in S. pneumoniae!"
     },
     {
       "id": "RQ-ID-164",
@@ -2745,17 +2897,21 @@
         "E": "Recent influenza vaccination"
       },
       "ans": "C",
-      "why_ar": "cochlear implant (+ CSF leak، asplenia، immunodeficiency) = عامل خطر. otitis media حادة حديثة ممكن تكون مصدر، لكن نوبة من 3 سنين لا.",
+      "why_ar": "زراعة القوقعة (cochlear implant) عامل خطر معروف ومشهور لالتهاب السحايا بالمكورات الرئوية عند الأطفال (مع تسرب CSF، استئصال الطحال، وضعف المناعة)!",
       "wrong": {
-        "A": "قديمة جدًا ومش عامل خطر.",
-        "B": "مش عامل خطر خاص بـ pneumococcus.",
-        "D": "مالوش علاقة بالـ pneumococcus.",
-        "E": "اللقاح بيحمي مش بيزود الخطر."
+        "A": "A remote single ear infection 3 years ago does not confer ongoing risk.\nقديمة ومش عامل خطر.",
+        "B": "School attendance alone is not a specific cochlear/anatomic pneumococcal meningitis risk.\nمش عامل خطر محدد.",
+        "D": "Pets do not predispose to pneumococcal meningitis.\nمش عامل خطر.",
+        "E": "Influenza vaccination actually HELPS prevent secondary bacterial complications.\nالتطعيم بيحمي مش بيزود الخطر."
       },
-      "trap_ar": "otitis media علشان قريبة تشريحيًا؛ بس هنا قديمة.",
+      "trap_ar": "التهاب أذن قديم من 3 سنين مش عامل خطر—زراعة القوقعة هي السبب!",
       "source": "CIG · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A COCHLEAR IMPLANT is a classic high-yield risk factor for pediatric pneumococcal meningitis (alongside CSF leak, functional/anatomic asplenia, immunodeficiency, and sickle cell disease).",
+      "rule_en": "Pneumococcal Meningitis High-Risk Kids: Cochlear implant, CSF leak, asplenia/sickle cell, immunodeficiency!",
+      "rule_ar": "أطفال الخطورة العالية للسحايا بالمكورات الرئوية: زراعة قوقعة، تسرب CSF، استئصال الطحال، ضعف المناعة!",
+      "trap_en": "An isolated otitis media 3 years ago is NOT an ongoing meningitis risk factor—cochlear implant IS!"
     },
     {
       "id": "RQ-ID-167",
@@ -2769,17 +2925,21 @@
         "E": "Only DEET is needed"
       },
       "ans": "C",
-      "why_ar": "chloroquine/mefloquine: weekly تبدأ قبل بأسبوع (mefloquine 1–3 أسابيع)، وتكمل 4 أسابيع بعد. atovaquone-proguanil: يوم أو اتنين قبل و7 أيام بعد. doxycycline: يوم قبل و4 أسابيع بعد.",
+      "why_ar": "وقاية chloroquine للمناطق الحساسة ليه: تبدأ قبل السفر بأسبوع، مرة أسبوعيًا أثناء السفر، وتستمر 4 أسابيع بعد مغادرة المنطقة!",
       "wrong": {
-        "A": "متأخر.",
-        "B": "ده atovaquone-proguanil.",
-        "D": "مش prophylaxis.",
-        "E": "مهم بس مش بديل."
+        "A": "Starting on arrival fails to achieve protective blood levels in time.\nمتأخر.",
+        "B": "2 days before and 1 week after describes atovaquone-proguanil—NOT chloroquine.\nده موعد atovaquone-proguanil.",
+        "D": "Waiting for symptoms is treatment, not prophylaxis.\nمش وقاية.",
+        "E": "DEET alone is insufficient—combine with chemoprophylaxis.\nمش كافي لوحده."
       },
-      "trap_ar": "مدة بعد الرجوع: 4 أسابيع لكل حاجة ما عدا atovaquone-proguanil (7 أيام).",
+      "trap_ar": "فقط atovaquone-proguanil بيكمل 7 أيام بعد الرجوع—الباقي كله 4 أسابيع!",
       "source": "CATMAT · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Chloroquine prophylaxis for a chloroquine-sensitive malaria area: start 1 WEEK before entering, take ONCE WEEKLY during travel, and continue for 4 WEEKS after leaving!",
+      "rule_en": "Chloroquine Timing: 1 week before, weekly during, 4 weeks after!",
+      "rule_ar": "مواعيد chloroquine: أسبوع قبل، أسبوعي أثناء، و4 أسابيع بعد!",
+      "trap_en": "Only atovaquone-proguanil stops at 7 days after return—chloroquine, doxycycline, and mefloquine ALL continue 4 weeks after!"
     },
     {
       "id": "RQ-ID-168",
@@ -2793,17 +2953,21 @@
         "E": "5"
       },
       "ans": "D",
-      "why_ar": "1 قبل + 4 أثناء + 4 بعد = 9 (تقريبًا؛ أسبوع قبل → جرعة، 4 أسابيع سفر → 4، 4 بعد → 4).",
+      "why_ar": "حساب أقراص chloroquine الأسبوعية لرحلة 4 أسابيع: أسبوع قبل (1) مع 4 أسابيع أثناء السفر (4) مع 4 أسابيع بعد الرجوع (4) يساوي 9 أقراص!",
       "wrong": {
-        "A": "حساب يومي مش أسبوعي؛ الجرعة أسبوعية.",
-        "B": "عدّ غلط: 1 قبل + 4 أثناء + 4 بعد = 9.",
-        "C": "نسي جرعة البداية.",
-        "E": "نسي بعد الرجوع."
+        "A": "18 doubles the weekly count (e.g., if mistaking twice-weekly).\nضعف العدد الصحيح.",
+        "B": "12 overcounts by 3 weeks.\nأكثر من المطلوب.",
+        "C": "8 misses the 1 week before-departure dose.\nناقص جرعة ما قبل السفر.",
+        "E": "5 misses all 4 post-travel doses—fatal risk!\nناقص 4 أسابيع بعد الرجوع!"
       },
-      "trap_ar": "نسيان الـ 4 أسابيع بعد.",
+      "trap_ar": "نسيان الـ 4 أسابيع بعد الرجوع (الاختيار E = 5) هو أشهر غلطة في حسابات الملاريا!",
       "source": "CATMAT · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Calculate weekly chloroquine tablets for a 4-week trip: 1 week BEFORE (1 dose) plus 4 weeks DURING (4 doses) plus 4 weeks AFTER return (4 doses) = 9 WEEKLY TABLETS!",
+      "rule_en": "Weekly Malaria Calc Formula: (Weeks before) + (Weeks during) + (4 weeks after)!",
+      "rule_ar": "معادلة حساب أقراص الملاريا الأسبوعية: أسابيع قبل، وأسابيع السفر، و4 أسابيع بعد!",
+      "trap_en": "Forgetting the 4 weeks post-travel (option E = 5) is the #1 calculation error on malaria stems!"
     },
     {
       "id": "RQ-ID-170",
@@ -2817,17 +2981,21 @@
         "E": "Basement living"
       },
       "ans": "C",
-      "why_ar": "العدوى بالتلامس في الحضانة مع مش متطعم (vaccine 12–15 شهر و 4–6 سنين).",
+      "why_ar": "المخالطة المباشرة في الحضانة (day care) مع عدم أخذ لقاح الجديري المائي هو السبب الرئيسي لانتقال العدوى في طفل 3 سنين!",
       "wrong": {
-        "A": "مش عامل خطر لوحده.",
-        "B": "العرق مش risk factor.",
-        "D": "الجرب عدوى طفيلية مختلفة ومش بتعرّض للجديري.",
-        "E": "السكن في بدروم مش طريقة انتقال؛ الجديري بينتقل بالرذاذ والتلامس مع أطفال مصابين."
+        "A": "Age 3 alone without exposure does not cause varicella.\nالسن لوحده مش السبب.",
+        "B": "Ethnicity is not a varicella transmission risk factor.\nالعرق ملوش علاقة.",
+        "D": "Previous scabies is unrelated to varicella virus.\nالجرب ملوش علاقة.",
+        "E": "Basement living does not transmit VZV.\nالسكن ملوش علاقة."
       },
-      "trap_ar": "living conditions.",
+      "trap_ar": "السبب هو المخالطة في الحضانة وعدم التطعيم!",
       "source": "CIG varicella · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Close contact in a DAY CARE setting combined with lack of varicella vaccination is the main exposure risk factor for chickenpox in a 3-year-old!",
+      "rule_en": "Daycare + Unvaccinated = High Varicella Transmission Risk (routine vaccine at 12 to 15 mo and 18 mo to 6 yr).",
+      "rule_ar": "الحضانة مع عدم التطعيم = أعلى خطر لنقل الجديري المائي.",
+      "trap_en": "Unvaccinated close exposure drives transmission—not ethnicity, basement living, or prior scabies!"
     },
     {
       "id": "RQ-ID-171",
@@ -2841,17 +3009,21 @@
         "E": "2 inches"
       },
       "ans": "D",
-      "why_ar": "CIG: adults 25 mm (1\") عادي؛ 38 mm لوزن أكبر.",
+      "why_ar": "حسب دليل التطعيم الكندي (CIG)، الإبرة المناسبة للعضل (IM) في كتف شخص بالغ متوسط الحجم هي طول 1 إلى 1.5 بوصة (25 إلى 38 مم) ومقاس 22 إلى 25 gauge!",
       "wrong": {
-        "A": "intradermal.",
-        "B": "للحقن تحت الجلد.",
-        "C": "أطفال صغيرين/رفيعين.",
-        "E": "طويل."
+        "A": "3/8 inch is too short even for most SC injections.\nقصيرة جدًا.",
+        "B": "5/8 inch is standard for SC injections—not average-adult IM deltoid.\nللحقن تحت الجلد مش عضل الكبار.",
+        "C": "3/4 inch is generally too short for average adult deltoid IM deposition.\nقصيرة لعضلة الكبار.",
+        "E": "2 inches is unnecessarily long for an average adult deltoid.\nطويلة زيادة عن اللزوم."
       },
-      "trap_ar": "5/8 inch (SC).",
+      "trap_ar": "مقاس 5/8 بوصة لتحت الجلد (SC) ومش للعضل في الكبار!",
       "source": "CIG vaccine administration · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per the Canadian Immunization Guide (CIG), an IM vaccine into an average adult deltoid uses a 1-inch to 1.5-inch (25 to 38 mm), 22 to 25 gauge needle at a 90-degree angle! (Use 5/8 inch only for SC injections or very frail/low-weight adults!)",
+      "rule_en": "CIG Adult Deltoid IM Needle: 1 to 1.5 in (25 to 38 mm), 22 to 25 G, 90 degrees! (SC = 5/8 in, 45 deg.)",
+      "rule_ar": "إبرة التطعيم العضلي للكبار: 1 إلى 1.5 بوصة، مقاس 22 إلى 25 G، زاوية 90 درجة!",
+      "trap_en": "5/8 inch is the classic subcutaneous needle—too short to reach deep deltoid muscle in an average adult!"
     },
     {
       "id": "RQ-ID-173",
@@ -2865,17 +3037,21 @@
         "E": "Single dose"
       },
       "ans": "C",
-      "why_ar": "Twinrex: عادي 0,1,6 شهور؛ سريع 0,7,21 يوم مع booster 12 شهر.",
+      "why_ar": "الجدول السريع للقاح Twinrix (التهاب كبدي A وB معًا) قبل السفر: أيام 0، 7، و21 — مع جرعة منشطة (booster) إلزامية بعد 12 شهرًا للحماية طويلة المدى! (الجدول العادي 0، 1، 6 شهور.)",
       "wrong": {
-        "A": "ده الجدول العادي مش السريع.",
-        "B": "ده مش الجدول السريع.",
-        "D": "ده جدول Havrix.",
-        "E": "محتاج جرعات متعددة."
+        "A": "0, 1, and 6 months is the STANDARD schedule—not the rapid pre-travel schedule.\nده الجدول العادي مش السريع.",
+        "B": "Incorrect schedule interval.\nجدول غلط.",
+        "D": "0 and 6 months is for Hepatitis A alone (Havrix/Vaqta).\nده جدول A لوحده.",
+        "E": "Single dose does not complete Hepatitis B/Twinrix protection.\nجرعة واحدة مش كافية."
       },
-      "trap_ar": "نسيان booster 12 شهر.",
+      "trap_ar": "متنساش الجرعة المنشطة بعد 12 شهر في الجدول السريع!",
       "source": "CIG / monograph · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Twinrix (combined Hepatitis A and B vaccine) RAPID pre-travel schedule: days 0, 7, and 21—PLUS a mandatory BOOSTER at 12 MONTHS for long-term immunity! (Standard schedule is 0, 1, and 6 months.)",
+      "rule_en": "Twinrix Schedules (CIG): Standard = 0, 1, 6 mo; Rapid = 0, 7, 21 days PLUS 12-month booster!",
+      "rule_ar": "جدول Twinrix: العادي 0، 1، 6 شهور؛ السريع أيام 0، 7، 21 مع booster عند 12 شهر!",
+      "trap_en": "Don't forget the mandatory 12-month booster after the rapid 0-7-21 day schedule!"
     },
     {
       "id": "RQ-ID-175",
@@ -2889,17 +3065,21 @@
         "E": "Giardia"
       },
       "ans": "C",
-      "why_ar": "ETEC أشهر سبب.",
+      "why_ar": "بكتيريا ETEC (Enterotoxigenic E. coli) هي السبب الأشهر على الإطلاق لإسهال المسافرين عالميًا!",
       "wrong": {
-        "A": "نادر.",
-        "B": "شائع في الكروز بس.",
-        "D": "بعد antibiotics.",
-        "E": "طفيلي وأقل."
+        "A": "Vibrio cholerae is rare in ordinary travellers (mainly outbreaks/aid workers).\nالكوليرا نادرة.",
+        "B": "Norovirus causes cruise/outbreak viral diarrhea, not the #1 overall bacterial TD cause.\nمش الأشهر عمومًا.",
+        "D": "C. difficile causes antibiotic-associated diarrhea.\nمرتبطة بالمضادات الحيوية.",
+        "E": "Giardia causes prolonged persistent parasitic diarrhea, not acute common TD.\nللإسهال المزمن المطول."
       },
-      "trap_ar": "cholera.",
+      "trap_ar": "الكوليرا نادرة؛ ETEC هو السبب الأشهر!",
       "source": "CATMAT · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "ENTEROTOXIGENIC ESCHERICHIA COLI (ETEC) is the MOST common bacterial cause of travellers' diarrhea worldwide (followed by Campylobacter in SE Asia and norovirus).",
+      "rule_en": "Most Common Travellers' Diarrhea Cause = ETEC (Enterotoxigenic E. coli).",
+      "rule_ar": "أشهر سبب لإسهال المسافرين = ETEC.",
+      "trap_en": "Cholera is rare for typical travellers—ETEC dominates worldwide!"
     },
     {
       "id": "RQ-ID-176",
@@ -2913,17 +3093,21 @@
         "E": "Oral rehydration (fluids/ORS)"
       },
       "ans": "E",
-      "why_ar": "hydration أول حاجة؛ loperamide للكبار بس (مش للأطفال < 12 بدون استشارة)؛ bismuth salicylate تجنبه في الأطفال (Reye).",
+      "why_ar": "لإسهال المسافرين البسيط لكل أفراد العائلة (بما فيهم طفل 7 سنين)، الأولوية الأولى للكل هي تعويض السوائل بالفم (ORS)! (وتجنب loperamide للأطفال تحت 12 سنة وbismuth subsalicylate بسبب متلازمة Reye!)",
       "wrong": {
-        "A": "مش للأطفال وعليه تحذيرات.",
-        "B": "للمتوسط/الشديد.",
-        "C": "مش للأطفال في الحالة دي.",
-        "D": "salicylate؛ خطر Reye في الأطفال."
+        "A": "Ciprofloxacin is inappropriate for mild TD and avoided in children.\nمش مناسب للإسهال البسيط أو الأطفال.",
+        "B": "Antibiotics are NOT needed for mild TD.\nمش مطلوب في الإسهال البسيط.",
+        "C": "Loperamide is NOT recommended for children under 12 without medical direction.\nممنوع للأطفال الصغار بدون استشارة.",
+        "D": "Bismuth subsalicylate contains salicylate—avoid in children (Reye syndrome risk!).\nخطر متلازمة Reye!"
       },
-      "trap_ar": "loperamide.",
+      "trap_ar": "حساسية السلفا تمويه—الإسهال البسيط محتاج ORS فقط!",
       "source": "Patient Self-Care / CATMAT · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For mild travellers' diarrhea in BOTH adults and children (including this 7-year-old), FIRST self-care priority for EVERYONE is ORAL REHYDRATION (fluids / ORS)! (Avoid loperamide in children under 12 without medical advice and avoid bismuth subsalicylate in children due to Reye syndrome!)",
+      "rule_en": "Universal Mild TD First-Line = Oral Rehydration Solution (ORS)! (No bismuth salicylate/Reye in kids; no routine antibiotics for mild TD.)",
+      "rule_ar": "الخط الأول لإسهال المسافرين البسيط للكل = محلول الجفاف ORS!",
+      "trap_en": "Notice the red herring \"sulfa allergy\" trying to distract you toward antibiotics—mild TD only needs ORS!"
     },
     {
       "id": "RQ-ID-177",
@@ -5620,5 +5804,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 121
+  "goldEnrichedCount": 167
 }
