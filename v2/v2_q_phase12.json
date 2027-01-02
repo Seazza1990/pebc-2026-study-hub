@@ -16990,17 +16990,22 @@
         "E": "MS 10 mg q4h"
       },
       "ans": "C",
-      "why_ar": "ممنوع: OD، trailing zero، بدون leading zero، MS.",
+      "why_ar": "(1) حسب قواعد الكتابة الآمنة من ISMP Canada، الأمر الوحيد الصحيح هو \"Phenytoin 300 mg PO daily\" لأنه مكتوب بوضوح من غير اختصارات خطرة أو أخطاء علامة عشرية. (2) باقي الاختيارات فيها مخالفات قاتلة: غياب الصفر قبل العلامة (.5)، اختصار OD (يتقري العين اليمين)، صفر بعد العلامة (5.0)، واختصار MS (مورفين أو ماغنسيوم).",
       "wrong": {
-        "A": "مفيش صفر قبل العلامة فيتقري 5 mg.",
-        "B": "OD ممنوعة (تتقري right eye).",
-        "D": "الصفر بعد العلامة بيتقري 50 mg.",
-        "E": "MS ممكن تكون morphine أو magnesium sulfate."
+        "A": "Missing leading zero (.5 mg) can easily be misread as 5 mg, causing a tenfold overdose.\nغياب الصفر قبل العلامة (.5) ممكن يتقري 5 مجم وتبقى الجرعة عشر أضعاف.",
+        "B": "OD is prohibited on the ISMP Do-Not-Use list because it can be mistaken for oculus dexter (right eye).\nاختصار OD ممنوع لأنه ممكن يتقري العين اليمين.",
+        "D": "Trailing zero (5.0 mg) can be misread as 50 mg if the decimal point is missed.\nالصفر بعد العلامة (5.0) ممكن يتقري 50 مجم لو النقطة مختفية.",
+        "E": "MS is ambiguous and can mean either morphine sulfate or magnesium sulfate.\nاختصار MS ممنوع لأنه بيتلخبط بين المورفين وكبريتات الماغنسيوم."
       },
-      "trap_ar": "OD شكلها 'once daily'.",
+      "trap_ar": "الفخ إنك متعود تشوف OD معناها مرة يومياً؛ لكن في قائمة ISMP Canada هي ممنوعة تماماً لأنها بتتلخبط مع العين اليمين (right eye).",
       "source": "ISMP Canada Do Not Use",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under ISMP Canada Do-Not-Use safe-writing rules, \"Phenytoin 300 mg PO daily\" is the only error-free order because it avoids ambiguous abbreviations and unsafe decimal formats. (2) All other orders violate critical rules: missing leading zero (.5), OD (misread as right eye), trailing zero (5.0), and MS (morphine versus magnesium sulfate).",
+      "rule_en": "ISMP Canada safe writing: write daily in full (not OD/QD), always use a leading zero (0.5 mg), never use a trailing zero (5 mg), and avoid MS/MSO4.",
+      "rule_ar": "قواعد ISMP Canada: اكتب daily كاملة (مش OD أو QD)، حط صفر قبل الكسر (0.5)، ممنوع صفر بعد الرقم الصحيح (5 مش 5.0)، وممنوع MS.",
+      "trap_en": "Many students recognize \"OD\" as \"once daily\" from older prescriptions, yet in ISMP Canada OD means oculus dexter (right eye) and is strictly prohibited for dosing frequency.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-012",
@@ -17014,17 +17019,22 @@
         "E": "Delete the record"
       },
       "ans": "B",
-      "why_ar": "سلامة المريض أولًا.",
+      "why_ar": "(1) لما خطأ صرف يوصل للمريض (صرف amlodipine بدل amitriptyline)، سلامة المريض دايماً ليها الأولوية رقم واحد فوراً. (2) اتصل بالمريض حالاً، اعرف أخد كام جرعة، اطمّن على وجود أي أعراض ضرر (زي هبوط الضغط أو الدوخة)، وجّهه يوقف الدواء الغلط ويراجع الطبيب لو لازم، وبعدين اعمل disclosure وتوثيق.",
       "wrong": {
-        "A": "بعدين.",
-        "C": "لازم تتصل فوراً تقيّم الضرر وتصحح (disclosure).",
-        "D": "ثقافة اللوم مش أول خطوة؛ سلامة المريض الأول.",
-        "E": "غير قانوني وإخفاء للخطأ."
+        "A": "Incident reporting is required for learning, yet it comes after protecting the patient immediate safety.\nتقرير الحادثة مهم لكنه خطوة تيجي بعد ما تطمّن على المريض.",
+        "C": "Waiting passively for the patient to call delays urgent harm prevention and breaches duty of care.\nالانتظار لحد ما المريض يتصل تأخير خطر وبيخالف واجبك المهني.",
+        "D": "Blaming a technician undermines just safety culture and fails to protect the patient.\nلوم الفني مش بيحمي المريض وضد ثقافة الأمان.",
+        "E": "Deleting the record falsifies documentation, obstructs care, and is illegal.\nمسح السجل ده تزوير وإخفاء خطأ ومخالفة قانونية خطيرة."
       },
-      "trap_ar": "incident report.",
+      "trap_ar": "الفخ إنك تختار \"اعمل تقرير الحادثة الأول\". التقرير مهم جداً للتعلم، لكنه دايماً بعد ما تطمّن على سلامة المريض وتوقف الضرر.",
       "source": "ISMP Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a dispensing error reaches a patient (amlodipine dispensed instead of amitriptyline), patient safety is ALWAYS the number-one immediate priority. (2) Contact the patient right away to find out how many doses were taken, assess for harm (for example, hypotension or dizziness), advise stopping the wrong drug, provide medical follow-up if needed, then disclose openly and replace with the right medication.",
+      "rule_en": "When a medication error reaches the patient: prioritize immediate patient safety assessment FIRST, then disclose, correct therapy, and complete reporting.",
+      "rule_ar": "لما خطأ صرف يوصل للمريض: الأولوية الأولى دايماً هي تقييم سلامة المريض والتواصل معاه، وبعدين الإفصاح وتصحيح الدواء والتقرير.",
+      "trap_en": "Do not pick \"fill an incident report first.\" Paperwork and system reporting are vital, yet they always come AFTER checking on the patient immediate safety.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-014",
@@ -17038,17 +17048,22 @@
         "E": "Trailing zero – can be misread as 50 mg"
       },
       "ans": "E",
-      "why_ar": "trailing zero ممنوع (ISMP Canada).",
+      "why_ar": "(1) كتابة \"warfarin 5.0 mg\" فيها صفر بعد العلامة العشرية لرقم صحيح (trailing zero)، وده ممنوع تماماً في قائمة ISMP Canada. (2) لو النقطة العشرية مش واضحة، 5.0 ممكن تتقري 50 مجم يعني جرعة أكبر عشر أضعاف من دواء سيولة قاتل.",
       "wrong": {
-        "A": "leading zero مطلوب (0.5).",
-        "B": "mg اختصار مقبول.",
-        "C": "فيه خطأ: الصفر بعد العلامة.",
-        "D": "الاسم صح؛ المشكلة الصفر بعد العلامة."
+        "A": "Missing leading zero refers to decimal numbers below one written without a leading zero (such as .5 mg), not 5.0 mg.\nنقص الصفر قبل العلامة بيكون في الكسور الأصغر من واحد زي .5 مش 5.0.",
+        "B": "The metric abbreviation \"mg\" is standard and acceptable.\nاختصار mg قياسي ومقبول ومش فيه أي خطأ.",
+        "C": "There IS a serious formatting error: the trailing zero risks a tenfold warfarin overdose.\nفيه خطأ واضح وخطير وهو الصفر بعد العلامة.",
+        "D": "Warfarin is spelled correctly; the hazard lies in the trailing zero.\nاسم الدواء سليم؛ المشكلة كلها في كتابة 5.0."
       },
-      "trap_ar": "leading zero.",
+      "trap_ar": "فرّق بدقة بين trailing zero (زي 5.0 وهو ممنوع) وبين missing leading zero (زي .5 والصح 0.5).",
       "source": "ISMP Canada Do Not Use list",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Writing \"warfarin 5.0 mg\" includes a prohibited trailing zero after a whole number. (2) If the decimal point is faint, smudged, or overlooked, 5.0 mg can be misread as 50 mg—a potentially fatal tenfold anticoagulant overdose.",
+      "rule_en": "Never write a trailing zero (write 5 mg, NOT 5.0 mg) to prevent tenfold overdose errors.",
+      "rule_ar": "ممنوع كتابة صفر بعد الرقم الصحيح (اكتب 5 مش 5.0) لمنع خطأ الجرعة بعشر أضعاف.",
+      "trap_en": "Distinguish trailing zero (5.0 mg — prohibited) from missing leading zero (.5 mg — also prohibited; always write 0.5 mg).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-015",
@@ -17062,17 +17077,22 @@
         "E": "Verbal orders only"
       },
       "ans": "B",
-      "why_ar": "standardization + double check.",
+      "why_ar": "(1) الإنسولين من أخطر الأدوية عالية الخطورة (high-alert). منع أخطائه في أقسام المستشفى بيعتمد على: توحيد المنتجات المجهزة من الصيدلية، إزالة المخزون السائب (bulk stock) من الأقسام، ومراجعة مزدوجة مستقلة (independent double check) قبل الإعطاء. (2) الحلول النظامية دي أقوى بكتير من الاعتماد على الذاكرة أو الأوامر الشفهية.",
       "wrong": {
-        "A": "بيزود اللخبطة بين الأنواع.",
-        "C": "U ممنوعة (تتقري 0 أو 4).",
-        "D": "pens مش بتتشارك أبدًا.",
-        "E": "الأوامر الشفهية بتزود الأخطاء."
+        "A": "Grouping all insulins together increases look-alike selection errors between rapid, basal, and concentrated types.\nتخزين كل أنواع الإنسولين جنب بعض بيزود اللخبطة بينهم.",
+        "C": "Using the abbreviation \"U\" is banned by ISMP because it can be misread as 0 or 4.\nاختصار U ممنوع لأنه ممكن يتقري صفر أو 4.",
+        "D": "Insulin pens must never be shared between patients, even when a new needle is attached, due to blood backflow infection risk.\nمشاركة أقلام الإنسولين ممنوعة تماماً حتى بإبرة جديدة بسبب خطر العدوى.",
+        "E": "Relying only on verbal orders substantially increases transcription and dosing errors.\nالاعتماد على الأوامر الشفهية بس بيزود أخطاء الإنسولين."
       },
-      "trap_ar": "pens مع إبرة جديدة.",
+      "trap_ar": "ممنوع مشاركة أقلام الإنسولين حتى بإبرة جديدة، وممنوع اختصار U بدل كلمة units.",
       "source": "ISMP Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Insulin is one of the highest-risk ISMP high-alert medications. Preventing hospital ward errors combines pharmacy-supplied standardized products, removing bulk multi-dose ward stock, and requiring an independent double-check prior to administration. (2) System safeguards outperform memory-based fixes or dangerous abbreviations.",
+      "rule_en": "Insulin safety bundle: standardized pharmacy-supplied doses, remove bulk ward stock, independent double-check, and single-patient pens only.",
+      "rule_ar": "أمان الإنسولين في المستشفى: منتجات موحدة من الصيدلية، إزالة المخزون السائب من الأقسام، فحص مزدوج مستقل، وقلم خاص لكل مريض.",
+      "trap_en": "Never share insulin pens even with a fresh needle, and never write \"U\" for units (misread as zero or 4).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-017",
@@ -17086,17 +17106,22 @@
         "E": "Only premixed"
       },
       "ans": "A",
-      "why_ar": "ISMP: كل الإنسولين.",
+      "why_ar": "(1) حسب قائمة ISMP Canada للأدوية عالية الخطورة، كل أنواع الإنسولين تحت الجلد والوريدية — بما فيها insulin degludec طويل المفعول — مصنّفة كأدوية عالية الخطورة (high-alert). (2) لأن أي خطأ جرعة أو نوع في أي إنسولين ممكن يسبب هبوط سكر حاد ومهدد للحياة.",
       "wrong": {
-        "B": "كل الإنسولينات high-alert.",
-        "C": "كل الإنسولينات high-alert.",
-        "D": "كل الإنسولينات high-alert.",
-        "E": "كل الإنسولينات high-alert."
+        "B": "U-500 carries extra concentration risk, yet ALL insulins are designated high-alert.\nمش U-500 لوحده؛ كل الإنسولينات high-alert.",
+        "C": "Insulin degludec IS a high-alert drug; severe hypoglycemia can follow dosing errors.\nغلط؛ insulin degludec من الأدوية عالية الخطورة.",
+        "D": "Both subcutaneous and IV insulins carry high-alert classification.\nمش الوريدي بس؛ تحت الجلد كمان high-alert.",
+        "E": "Single-entity basal and rapid insulins are high-alert alongside premixed formulations.\nمش المخلوط بس؛ كل الأنواع عالية الخطورة."
       },
-      "trap_ar": "IV بس.",
+      "trap_ar": "الفخ إنك تفتكر الإنسولين الوريدي أو المركز U-500 بس هو اللي high-alert. الصح إن كل الإنسولينات في القائمة.",
       "source": "ISMP Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under the ISMP Canada High-Alert Medications list, ALL subcutaneous and intravenous insulins—including ultra-long-acting basal insulin degludec—are classified as high-alert medications. (2) An error with any insulin carries a heightened risk of severe hypoglycemia, neurologic injury, or death.",
+      "rule_en": "ALL insulins (IV, SC, basal, rapid, premixed, U-100 to U-500) are ISMP high-alert medications.",
+      "rule_ar": "كل أنواع الإنسولين بلا استثناء (وريدي، تحت الجلد، طويل، سريع، مخلوط، U-100 وU-500) هي high-alert حسب ISMP.",
+      "trap_en": "Students sometimes think only IV insulin or concentrated U-500 is high-alert. Remember: EVERY insulin counts.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-019",
@@ -17110,17 +17135,22 @@
         "E": "Insulin lispro 10 units subcut before meals"
       },
       "ans": "E",
-      "why_ar": "units مكتوبة كاملة.",
+      "why_ar": "(1) جملة \"Insulin lispro 10 units subcut before meals\" مكتوبة بشكل آمن تماماً: الاسم كامل، كلمة units كاملة، الطريق واضح، والتوقيت واضح، من غير أي اختصار ممنوع. (2) باقي الاختيارات كلها فيها اختصارات خطرة في قائمة ISMP: IU وHS وMSO4 وU.",
       "wrong": {
-        "A": "IU ممنوعة (تتقري IV أو 10).",
-        "B": "HS ممنوعة (half-strength أو bedtime).",
-        "C": "MSO4 ممنوعة.",
-        "D": "U ممنوعة."
+        "A": "IU is prohibited because it can be misread as IV (intravenous) or 10.\nاختصار IU ممنوع لأنه ممكن يتقري IV أو رقم 10.",
+        "B": "HS is ambiguous and can mean either half-strength or at bedtime.\nاختصار HS ممنوع لأنه بيتقري half-strength أو bedtime.",
+        "C": "MSO4 is prohibited because it can be confused with MgSO4 (magnesium sulfate).\nاختصار MSO4 ممنوع لأنه بيتلخبط مع كبريتات الماغنسيوم.",
+        "D": "U is prohibited because it can be misread as 0, 4, or cc.\nاختصار U ممنوع لأنه بيتقري صفر أو 4."
       },
-      "trap_ar": "HS.",
+      "trap_ar": "ناس كتير بتنسى إن اختصار HS من الاختصارات الممنوعة لأنه بيتلخبط بين \"قبل النوم\" و\"نصف التركيز\".",
       "source": "ISMP Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) \"Insulin lispro 10 units subcut before meals\" writes the full drug name, full word \"units\", clear route, and clear timing—zero dangerous abbreviations. (2) Every other choice contains a prohibited ISMP abbreviation: IU, HS, MSO4, or U.",
+      "rule_en": "Write \"units\" in full; avoid U, IU, MSO4, and ambiguous HS (half-strength vs bedtime).",
+      "rule_ar": "اكتب كلمة units كاملة؛ وتجنب U وIU وMSO4 واختصار HS الغامض (نصف قوة أو قبل النوم).",
+      "trap_en": "Candidates frequently miss \"HS\" because it looks routine—ISMP warns it can be confused between \"at bedtime\" (hora somni) and \"half-strength.\"",
+      "gold": true
     },
     {
       "id": "RQ-LAW-020",
@@ -17134,17 +17164,22 @@
         "E": "Share within same room"
       },
       "ans": "B",
-      "why_ar": "خطر عدوى (backflow).",
+      "why_ar": "(1) أقلام الإنسولين مخصصة لمريض واحد فقط (single-patient use) — ممنوع تماماً مشاركتها بين مريضين حتى لو ركّبت إبرة جديدة. (2) السبب إن الدم أو سوائل الجسم ممكن ترجع (backflow) جوه خرطوشة الإنسولين، وده بينقل فيروسات زي HIV وHBV وHCV.",
       "wrong": {
-        "A": "الدم بيرجع للخرطوشة؛ خطر عدوى.",
-        "C": "ممنوع.",
-        "D": "ممنوع.",
-        "E": "ممنوع."
+        "A": "Changing the needle does not prevent blood backflow contamination inside the cartridge.\nالإبرة الجديدة مش بتمنع تلوث الخرطوشة بارتجاع الدم.",
+        "C": "Wiping the outside of the pen cannot remove internal cartridge contamination.\nمسح القلم من بره مش بينضف التلوث الداخلي للخرطوشة.",
+        "D": "Sharing the same insulin type does not eliminate bloodborne pathogen transmission risk.\nحتى لو نفس نوع الإنسولين ممنوع المشاركة تماماً.",
+        "E": "Sharing pens between roommates remains strictly prohibited due to infection risk.\nممنوع المشاركة حتى لو المرضى في نفس الغرفة."
       },
-      "trap_ar": "new needle.",
+      "trap_ar": "أشهر فخ هو \"عادي لو حطيت إبرة جديدة\". Health Canada وISMP بيحذروا إن الخرطوشة نفسها بتتلوث بارتجاع الدم.",
       "source": "Health Canada / ISMP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Insulin pens are strictly SINGLE-PATIENT use only in hospitals and clinics—never share a pen between patients even if you change the needle. (2) After injection, microscopic blood and biological fluid can backflow into the insulin cartridge, risking transmission of HIV, HBV, or HCV.",
+      "rule_en": "Insulin pens are strictly single-patient use ONLY—NEVER share between patients even with a brand-new needle.",
+      "rule_ar": "قلم الإنسولين لمريض واحد فقط — ممنوع يتشارك حتى لو غيرت الإبرة بسبب خطر ارتجاع الدم والعدوى.",
+      "trap_en": "The classic temptation is \"safe if you attach a new sterile needle.\" Health Canada and ISMP explicitly warn that blood enters the cartridge itself.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-057",
@@ -17158,17 +17193,22 @@
         "E": "Replace the drug quietly"
       },
       "ans": "A",
-      "why_ar": "disclosure + safety + documentation.",
+      "why_ar": "(1) الالتزام بمبدأ الأمانة (fidelity) وعدم الإيذاء (non-maleficence) بعد خطأ صرف معناه الشفافية الكاملة: الصيدلي يتأكد من سلامة المريض، يفصح عن الخطأ بصدق، يعتذر، يوثق الواقعة، ويبلّغ عنها لمنع تكرارها. (2) إخفاء الخطأ أو تبديل الدواء في السر بيضيع الثقة وبيسيب خلل النظام زي ما هو.",
       "wrong": {
-        "B": "تأخير.",
-        "C": "غير مهني.",
-        "D": "غش.",
-        "E": "إخفاء للخطأ."
+        "B": "Deferring disclosure to a manager later delays urgent safety assessment and transparency.\nالتأجيل لحد ما المدير يتصرف بيأخر سلامة المريض والشفافية.",
+        "C": "Blaming the technician violates professionalism and just safety culture.\nإلقاء اللوم على الفني تصرف غير مهني ومش حل.",
+        "D": "Hiding the error deceives the patient and breaches fidelity and veracity.\nإخفاء الخطأ غش وخرق للصدق والأمانة.",
+        "E": "Quietly swapping medication conceals the error and may leave the patient unmonitored after wrong doses.\nتبديل الدواء سراً إخفاء للخطأ وممكن يعرض المريض لخطر لو أخد جرعة غلط."
       },
-      "trap_ar": "replace quietly.",
+      "trap_ar": "ابعد عن \"بدّل الدواء بهدوء\" أو \"خبي الخطأ عشان المريض ميتخضش\"؛ التغطية على الخطأ مخالفة أخلاقية وقانونية جسيمة.",
       "source": "NAPRA; ISMP Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Upholding fidelity (trustworthiness) and non-maleficence after a dispensing error requires transparent action: the responsible pharmacist ensures immediate patient safety, discloses the error honestly, apologizes sincerely, documents it, and reports it to prevent recurrence. (2) Concealing or quietly swapping medication destroys patient trust and leaves unsafe system flaws unaddressed.",
+      "rule_en": "Ethical error disclosure: verify patient safety, honestly disclose what happened, apologize, document, and submit a safety report.",
+      "rule_ar": "الإفصاح الأخلاقي عن الخطأ: طمّن سلامة المريض، اعترف بالخطأ بصدق، اعتذر، وثّق، وبلّغ لتحسين النظام.",
+      "trap_en": "Never pick \"replace the drug quietly\" or \"hide it to avoid panic\"—dishonest cover-ups breach both ethics and regulatory standards.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-058",
@@ -17182,17 +17222,22 @@
         "E": "Discipline the technician"
       },
       "ans": "D",
-      "why_ar": "السلامة الأول.",
+      "why_ar": "(1) لما مريض يستلم دواء غلط، أول خطوة مطلقاً هي تقييم سلامة المريض واحتمال الضرر. (2) اتصل بيه فوراً، قوله يوقف الدواء الغلط، اسأل هل أخده فعلاً واطمّن على أعراضه، ووجّهه للرعاية الطبية لو لازم، وبعدين اعمل التقرير والتوثيق.",
       "wrong": {
-        "A": "لازم نتأكد من سلامة المريض الأول، وبعدين باقي الإجراءات.",
-        "B": "مش مهم دلوقتي.",
-        "C": "لازم نتأكد من سلامة المريض الأول، وبعدين باقي الإجراءات.",
-        "E": "لازم نتأكد من سلامة المريض الأول، وبعدين باقي الإجراءات."
+        "A": "Updating the computer comes after confirming the patient immediate safety.\nتصحيح السجل على الكمبيوتر بييجي بعد الاطمئنان على سلامة المريض.",
+        "B": "Contacting the insurer is irrelevant during an acute patient-safety event.\nالتأمين مش أولوية خالص في أزمة سلامة مريض.",
+        "C": "Completing the incident report is required later, after patient safety is secured.\nملء تقرير الحادثة خطوة لاحقة بعد تأمين سلامة المريض.",
+        "E": "Disciplining staff is never the first step and undermines non-punitive safety reporting.\nمعاقبة الموظف مش أول خطوة ومش بتحمي المريض."
       },
-      "trap_ar": "incident report أول.",
+      "trap_ar": "خيارات الورق (\"تقرير الحادثة\" أو \"تصحيح الكمبيوتر\") دي فخاخ شهيرة عشان تبعدك عن الخطوة رقم واحد وهي الاتصال بالمريض فوراً.",
       "source": "ISMP Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a patient receives the wrong medication, the FIRST priority is ALWAYS assessing patient safety and harm. (2) Contact the patient immediately, advise not to take any further wrong doses, check whether doses were ingested, and direct urgent medical care if needed before tackling administrative paperwork.",
+      "rule_en": "Wrong medication dispensed: ALWAYS assess patient safety FIRST, then disclose, correct, document, and analyze.",
+      "rule_ar": "لو اتصرف دواء غلط: الأولوية المطلقة دايماً هي سلامة المريض الأول، وبعدين التقرير والتصحيح والتقييم.",
+      "trap_en": "Paperwork options (\"incident report\", \"correct computer record\") are classic PEBC distractors placed to tempt students away from contacting the patient immediately.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-061",
@@ -17206,17 +17251,22 @@
         "E": "Nowhere if no harm"
       },
       "ans": "C",
-      "why_ar": "internal + national.",
+      "why_ar": "(1) أخطاء الأدوية في المستشفيات (وحتى الـ near misses اللي محصلش منها ضرر) بتتبلّغ على نظام الحوادث الداخلي في المستشفى، وعلى المستوى الوطني في نظام CIHI NSIR التابع لمظلة CMIRPS. (2) التجميع المجهول ده بيكشف الأنماط المتكررة في البلد كلها وبيساعد في إصدار تنبيهات وقائية.",
       "wrong": {
-        "A": "مكتب المواد الخاضعة للرقابة (فقدان/سرقة CS).",
-        "B": "مش جهة الإبلاغ.",
-        "D": "مش جهة الإبلاغ.",
-        "E": "near misses كمان بتتسجل."
+        "A": "Health Canada OCS handles loss or theft of controlled substances, not general hospital medication errors.\nمكتب OCS مختص بفقدان وسرقة المواد الخاضعة للرقابة مش أخطاء الصرف العادية.",
+        "B": "Medication errors are non-punitive patient-safety events, not police matters.\nالشرطة مش جهة إبلاغ عن أخطاء الأدوية الطبية.",
+        "D": "Insurers are not medication-incident surveillance bodies.\nشركة التأمين مش جهة للإبلاغ عن حوادث الأدوية.",
+        "E": "Near misses and no-harm errors MUST still be reported so systems can be strengthened before harm occurs.\nحتى الأخطاء اللي محصلش فيها ضرر أو near misses لازم تتسجل للتعلم والوقاية."
       },
-      "trap_ar": "no harm.",
+      "trap_ar": "متخلطش بين مكتب OCS في Health Canada (المخصص لفقدان وسرقة المواد الخاضعة للرقابة خلال 10 أيام) وبين الإبلاغ عن أخطاء الأدوية (NSIR/CMIRPS).",
       "source": "CIHI NSIR",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Hospital medication errors (including near misses) are reported through the hospital internal incident reporting system and nationally to CIHI National System for Incident Reporting (NSIR), part of CMIRPS. (2) Aggregating anonymous reports nationally reveals system patterns and prevents similar errors across Canada.",
+      "rule_en": "Hospital medication errors (even near misses): report internally and nationally via NSIR / CMIRPS.",
+      "rule_ar": "أخطاء الأدوية بالمستشفى (حتى near misses بدون ضرر): تبلّغ داخلياً ووطنياً عبر نظام NSIR / CMIRPS.",
+      "trap_en": "Do not confuse Health Canada OCS (Office of Controlled Substances — for controlled-drug loss or theft within 10 days) with medication error reporting (NSIR/CMIRPS).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-097",
@@ -17230,17 +17280,22 @@
         "E": "Train staff once"
       },
       "ans": "C",
-      "why_ar": "system fix.",
+      "why_ar": "(1) خطأ حل اللقاح مرتين (diluted twice) بيحصل لما ميكونش باين على الفيال هل اتحلّ قبل كده ولا لأ. (2) أقوى حل نظامي هو توحيد الخطوات: حط ملصق فوري على الفيال بعد الحل (التاريخ والوقت والأحرف الأولى) وحضّر فيال واحد بس في المرة.",
       "wrong": {
-        "A": "مش كفاية لوحده؛ لازم labeling وتحضير واحد في كل مرة.",
-        "B": "حجم السرنجة مش سبب الخطأ؛ السبب عدم تعليم الـ vial.",
-        "D": "لوم الأفراد مش حل؛ لازم حل نظامي يمنع تكرار الخطأ.",
-        "E": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation)."
+        "A": "Separating diluent alone does not reveal whether a vial has already been reconstituted.\nفصل المذيب لوحده مش كفاية؛ لازم تعليم الفيال بعد الحل وتحضير واحد في المرة.",
+        "B": "Syringe size does not address the root cause of unlabelled reconstituted vials.\nحجم السرنجة مالوش علاقة بسبب الخطأ.",
+        "D": "Blaming individuals ignores workflow defects and fails to prevent recurrence.\nلوم الأفراد مش حل؛ لازم إصلاح النظام.",
+        "E": "One-time training relies on human memory and ranks among the weakest ISMP interventions.\nالتدريب لوحده أضعف إجراء في هرم ISMP لأنه بيعتمد على الذاكرة."
       },
-      "trap_ar": "training.",
+      "trap_ar": "في هرم ISMP للأمان، توحيد الإجراءات والملصقات الفورية أقوى بكتير من \"درّب الموظفين مرة\" أو \"لوم الممرضة\".",
       "source": "ISMP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Double-diluting a vaccine happens when staff cannot tell whether a vial has already been reconstituted. (2) The strongest system fix is standardizing workflow: clearly label every reconstituted vial with date, time, and initials immediately upon mixing, and prepare one vial at a time.",
+      "rule_en": "Prevent double-reconstitution with immediate vial labelling (date, time, initials) and preparing one vaccine at a time.",
+      "rule_ar": "لمنع حل اللقاح مرتين: ضع ملصقاً فورياً بعد الحل (تاريخ، وقت، أحرف أولى) وحضّر فيال واحد فقط في كل مرة.",
+      "trap_en": "In the ISMP hierarchy of effectiveness, standardization and workflow redesign beat \"train staff once\" or \"blame the nurse\" every time.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-106",
@@ -17254,17 +17309,22 @@
         "E": "mcg (also 'tid' is not on the Do-Not-Use list)"
       },
       "ans": "E",
-      "why_ar": "Do Not Use: U, IU, QD, QOD, OD, cc, µg, trailing zero, missing leading zero, MS/MSO4.",
+      "why_ar": "(1) طبقاً لقائمة ISMP Canada، اختصار \"mcg\" هو الاختصار الآمن والمعتمد لكلمة ميكروجرام (بعكس رمز الميكرو اليوناني µg الممنوع لأنه بيتقري mg). (2) أما IU وQD وµg وU فكلها اختصارات ممنوعة تماماً لأنها بتعمل أخطاء جرعة خطيرة.",
       "wrong": {
-        "A": "تتقري IV أو 10.",
-        "B": "تتلخبط مع QID.",
-        "C": "تتقري mg.",
-        "D": "تتقري 0."
+        "A": "IU can be misread as IV (intravenous) or 10.\nاختصار IU بيتقري IV أو رقم 10.",
+        "B": "QD can be misread as QID (four times daily).\nاختصار QD بيتلخبط مع QID (أربع مرات يومياً).",
+        "C": "The microgram symbol can be misread as mg, producing a 1,000-fold overdose.\nرمز µg بيتقري mg وتبقى الجرعة ألف ضعف.",
+        "D": "U can be misread as 0 or 4, causing dramatic insulin or heparin overdoses.\nاختصار U بيتقري صفر أو 4."
       },
-      "trap_ar": "IU.",
+      "trap_ar": "خد بالك من الفرق الخطير بين mcg (الصح) وµg (الممنوع لأنه بيتقري mg بجرعة ألف ضعف!).",
       "source": "ISMP Canada Do Not Use list",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) According to the ISMP Canada Do-Not-Use list, \"mcg\" is explicitly the preferred safe abbreviation for microgram (unlike the prohibited Greek symbol mu-g which gets misread as mg). (2) Conversely, IU, QD, mu-g, and U are all strictly prohibited due to tenfold to thousandfold dosing errors.",
+      "rule_en": "Use mcg (NOT the Greek micro-g symbol) and write units/daily in full; avoid U, IU, QD, QOD, OD, cc, MS, and MSO4.",
+      "rule_ar": "استخدم mcg (مش رمز µg)، واكتب units وdaily كاملة؛ وتجنب U وIU وQD وQOD وOD وcc وMS وMSO4.",
+      "trap_en": "Notice how similar \"mcg\" and \"µg\" look when rushed—only \"mcg\" is safe because handwritten \"µg\" looks like \"mg\" (a 1,000-fold overdose!).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-107",
@@ -17278,17 +17338,22 @@
         "E": "Tall-man lettering"
       },
       "ans": "C",
-      "why_ar": "leading zero ناقص (.5) يتقري 5 → جرعة ×10. اكتب 0.5 دايماً.",
+      "why_ar": "(1) كتابة \".5 mg lorazepam\" نسيت الصفر الإلزامي قبل العلامة العشرية (leading zero). (2) لو النقطة مختفية، الرقم بيتقري 5 مجم يعني جرعة أكبر 10 أضعاف؛ الصح دايماً تكتب \"0.5 mg\".",
       "wrong": {
-        "A": "ده 5.0.",
-        "B": "mg صحيح.",
-        "D": "الدواء صح؛ المشكلة النقطة اللي اتقرت غلط من غير صفر.",
-        "E": "للأسماء المتشابهة."
+        "A": "Trailing zero describes writing \"5.0 mg\" instead of \"5 mg\", not \".5 mg\".\nالـ trailing zero هو الصفر بعد الرقم الصحيح زي 5.0.",
+        "B": "The unit \"mg\" is proper and not the source of this tenfold error.\nوحدة mg مكتوبة صح ومش سبب الغلطة.",
+        "D": "The correct drug (lorazepam) was selected; only the decimal format caused the 10-fold error.\nالدواء نفسه صح؛ المشكلة إن النقطة متشافتش.",
+        "E": "Tall-man lettering prevents drug-name confusion, not decimal-point errors.\nالـ tall-man lettering للأسماء المتشابهة مش للكسور العشرية."
       },
-      "trap_ar": "trailing.",
+      "trap_ar": "متلخبطش بين غياب الـ leading zero (زي .5) وبين الـ trailing zero الزيادة (زي 5.0).",
       "source": "ISMP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Writing \".5 mg lorazepam\" omits the mandatory leading zero before the decimal point. (2) When the small decimal point is missed, \".5 mg\" is read as \"5 mg\"—a tenfold overdose. Always write \"0.5 mg\".",
+      "rule_en": "Always place a leading zero before a decimal less than 1 (0.5 mg, never .5 mg).",
+      "rule_ar": "لازم تحط صفر قبل العلامة العشرية في أي رقم أقل من واحد (0.5 مش .5).",
+      "trap_en": "Do not mix up leading zero (missing in .5) with trailing zero (excess in 5.0).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-108",
@@ -17302,17 +17367,22 @@
         "E": "Write brand only"
       },
       "ans": "C",
-      "why_ar": "XL/CR/SR بيختلفوا في الجرعة والتكرار؛ الناقص = خطأ صرف.",
+      "why_ar": "(1) الأدوية ممتدة المفعول (XL أو CR أو SR أو CD) بتختلف تماماً في الجرعة والتكرار عن الأدوية العادية سريعة المفعول. (2) عشان كده لازم كتابة الشكل الصيدلاني بالكامل مع التركيز والتكرار بوضوح، وتجنب العبارات الغامضة زي \"as directed\".",
       "wrong": {
-        "A": "غامض ومش بيوضح الجرعة.",
-        "B": "الاختصارات من أكبر أسباب الأخطاء (ISMP).",
-        "D": "من غير تكرار = جرعات غلط.",
-        "E": "لازم الشكل (XL/CR) والتركيز والتكرار."
+        "A": "\"As directed\" is vague and leaves patients and staff vulnerable to dosing errors.\nعبارة \"as directed\" غامضة وبتسبب أخطاء جرعات.",
+        "B": "Non-standard abbreviations are a major preventable cause of medication errors.\nالاختصارات من أكبر أسباب الأخطاء الدوائية حسب ISMP.",
+        "D": "Omitting frequency risks serious underdosing or toxicity with modified-release drugs.\nحذف التكرار بيخلي الجرعات تتاخد غلط.",
+        "E": "Brand name alone may omit critical release-rate suffixes and exact strengths.\nالاسم التجاري لوحده مش كفاية؛ لازم الشكل الممتد والتركيز والتكرار."
       },
-      "trap_ar": "none.",
+      "trap_ar": "كتابة الاسم التجاري بس أو حذف التكرار بيسبب لخبطة خطيرة بين الدواء الممتد والعادي.",
       "source": "ISMP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Modified-release formulations (XL, CR, SR, CD, ER) have completely different dosing intervals and peak profiles compared with immediate-release products. (2) Always write the FULL formulation suffix, exact strength, and explicit frequency—never vague terms like \"as directed.\"",
+      "rule_en": "For extended-release drugs, always specify the complete formulation suffix (XL/CR/SR/CD), strength, and dosing frequency.",
+      "rule_ar": "في الأدوية ممتدة المفعول، اكتب اللاحقة الكاملة (XL/CR/SR) مع التركيز والتكرار بوضوح.",
+      "trap_en": "Writing brand name alone or omitting frequency invites dangerous switching between once-daily XL and multiple-daily IR products.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-109",
@@ -17326,17 +17396,22 @@
         "E": "Blame technician"
       },
       "ans": "B",
-      "why_ar": "system > people.",
+      "why_ar": "(1) صرف sodium polystyrene sulfonate ثلاث مرات يومياً (TID) بدل ثلاث مرات أسبوعياً ده خطأ تكرار خطير ممكن يسبب نقص بوتاسيوم وتنخر بالأمعاء. (2) حسب هرم ISMP للأمان، الحل النظامي الأوتوماتيكي (تنبيه أو hard stop في الكمبيوتر مع فحص مستقل) أقوى بكتير من التذكيرات أو الملصقات أو لوم الموظف.",
       "wrong": {
-        "A": "الخطأ في النظام (order entry)؛ التعليم لوحده مش كفاية.",
-        "C": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation).",
-        "D": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation).",
-        "E": "لوم الأفراد مش حل؛ لازم حل نظامي يمنع تكرار الخطأ."
+        "A": "Patient education alone does not fix an order-entry system error allowing unsafe frequencies.\nالتعليم للمريض لوحده مش بيصلح خطأ إدخال الأوردر في النظام.",
+        "C": "Staff reminders depend on human memory and are weak ISMP interventions.\nالتذكير إجراء ضعيف لأنه بيعتمد على ذاكرة البشر.",
+        "D": "Bigger labels still rely on visual vigilance rather than blocking an erroneous frequency entry.\nالملصق الأكبر تنبيه ضعيف ومش بيمنع الغلطة من الأساس.",
+        "E": "Blaming the technician does nothing to fix the vulnerable order-entry system.\nلوم الفني مش حل؛ لازم إصلاح النظام لمنع التكرار."
       },
-      "trap_ar": "training.",
+      "trap_ar": "دايماً اختار حلول النظام (hard stop أو تنبيه كمبيوتر) فوق الحلول المعتمدة على انتباه الإنسان (تذكير أو ملصق أكبر).",
       "source": "ISMP hierarchy",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Dispensing sodium polystyrene sulfonate TID (three times daily) instead of three times weekly is a dangerous frequency error risking hypokalemia and bowel necrosis. (2) Per the ISMP hierarchy of effectiveness, system-level forcing functions/automation (computer alert or hard stop for high-risk frequencies plus independent verification) vastly outperform human reminders, labels, or blame.",
+      "rule_en": "ISMP hierarchy: automation, hard stops, and independent checks outperform education, reminders, and labels.",
+      "rule_ar": "هرم ISMP: الحلول النظامية (hard stops والأتمتة والفحص المستقل) أقوى من التعليم والتذكير والملصقات.",
+      "trap_en": "Always rank system fixes (\"hard stop / computer alert / forcing function\") ABOVE human-memory fixes (\"reminder / bigger label / education\").",
+      "gold": true
     },
     {
       "id": "RQ-LAW-110",
@@ -17350,17 +17425,22 @@
         "E": "Nurse double check only"
       },
       "ans": "C",
-      "why_ar": "forcing function.",
+      "why_ar": "(1) حقن سائل فموي في الوريد بالغلط خطأ قاتل (تسمم دم أو جلطة هوائية). (2) أقوى حماية في هرم ISMP هي المانع الفيزيائي (forcing function): استخدام سرنجات فموية (ENFit) مصممة بحيث مستحيل تركب على خطوط الوريد مع ملصق \"للاستخدام الفموي فقط\".",
       "wrong": {
-        "A": "سبب الخطأ نفسه.",
-        "B": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation).",
-        "D": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation).",
-        "E": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation)."
+        "A": "Using IV syringes for oral liquids is the exact root cause of wrong-route errors.\nاستخدام سرنجات الوريد للأدوية الفموية هو السبب المباشر للكارثة.",
+        "B": "Colour stickers rely on human attention and rank low in the ISMP hierarchy.\nالملصقات الملونة إجراء ضعيف بيعتمد على الانتباه.",
+        "D": "Training alone cannot eliminate predictable slips in busy hospital wards.\nالتدريب لوحده أضعف تدخل في هرم السلامة.",
+        "E": "Manual double-checks are helpful yet weaker than a physical forcing function.\nالفحص المزدوج أضعف من تصميم سرنجة مستحيل تركب في الوريد."
       },
-      "trap_ar": "training.",
+      "trap_ar": "الملصقات الملونة والتدريب والفحص البشري كلهم أضعف بكتير من السرنجة المصممة فيزيائياً إنها مترَكبش في الوريد.",
       "source": "ISMP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Giving oral liquid medications intravenously can be fatal (sepsis, embolism, toxicity). (2) The highest-tier ISMP prevention is a physical forcing function: ENFit oral/enteral syringes whose tip physically CANNOT connect to IV ports, paired with \"oral use only\" labelling.",
+      "rule_en": "Prevent wrong-route IV administration of oral liquids with physical forcing functions (ENFit incompatible oral syringes).",
+      "rule_ar": "لمنع حقن الأدوية الفموية بالوريد: استخدم سرنجات ENFit الفموية اللي مستحيل تركب على خطوط الوريد (forcing function).",
+      "trap_en": "Colour stickers, double checks, and training all rank far below an incompatible physical connector (forcing function).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-111",
@@ -17374,17 +17454,22 @@
         "E": "Remove concentrated KCl from patient-care areas; use premixed bags"
       },
       "ans": "E",
-      "why_ar": "KCl المركز من أخطر أدوية ISMP؛ الحل system: يتشال من الأقسام ويتصرف premixed.",
+      "why_ar": "(1) حقن كلوريد البوتاسيوم المركز (KCl) مباشرة في الوريد بالغلط بيسبب توقف قلب فوري وقاتل. (2) الحل الذهبي النظامي من ISMP Canada هو إزالة فيالات KCl المركز تماماً من أقسام المرضى واستبدالها بأكياس وريدية جاهزة ومخففة (premixed bags).",
       "wrong": {
-        "A": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation).",
-        "B": "لسه متاح في القسم.",
-        "C": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation).",
-        "D": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation)."
+        "A": "Education alone cannot safeguard against fatal KCl mix-ups under ward pressure.\nالتدريب لوحده أضعف حل في هرم ISMP.",
+        "B": "Keeping vials on a top shelf still leaves lethal concentrated KCl accessible on the ward.\nحطه على الرف العالي لسه بيخليه موجود في القسم ومتاح للغلط.",
+        "C": "Double-checking alone is inferior to eliminating ward access to concentrated vials.\nالفحص لوحده أضعف من إزالة الدواء المركز من القسم.",
+        "D": "Warning stickers are weak human-reliant defenses against lethal push errors.\nملصق التحذير دفاع ضعيف بيعتمد على الانتباه البشري."
       },
-      "trap_ar": "education.",
+      "trap_ar": "متكتفيش بـ \"حطه على الرف فوق\" أو \"اعمل ملصق تحذير\" أو \"درّب التمريض\"؛ الحل الأقوى هو إزالة الخطر نفسه من القسم.",
       "source": "ISMP Canada",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Concentrated potassium chloride (KCl) vials accidentally injected IV push cause immediate fatal cardiac arrest. (2) ISMP Canada gold-standard system fix is completely removing concentrated KCl vials from patient-care wards and supplying ready-to-use premixed IV bags instead.",
+      "rule_en": "ISMP KCl rule: remove concentrated KCl vials from all patient-care areas and standardize to premixed IV bags.",
+      "rule_ar": "قاعدة ISMP للبوتاسيوم: اشيل فيالات KCl المركز من كل أقسام المرضى واعتمد الأكياس المخففة الجاهزة (premixed).",
+      "trap_en": "Do not settle for \"top shelf\", \"warning label\", or \"educate nurses\" when a lethal drug can be physically removed from floor stock.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-112",
@@ -17398,17 +17483,22 @@
         "E": "Retrain"
       },
       "ans": "A",
-      "why_ar": "read-back = الممرض/الفني يعيد الطلب للطبيب للتأكد؛ أقوى من التدريب.",
+      "why_ar": "(1) الأوامر الشفهية معرضة جداً لسوء السمع والخلط بين الأسماء المتشابهة والأرقام. (2) لما تضطر تستلم أمر شفوي، القاعدة الذهبية للسلامة هي تكتبه وتعيد قراءته بالكامل للطبيب (read-back) عشان يأكد لك إنه صح.",
       "wrong": {
-        "B": "مش عملي.",
-        "C": "مش دايمًا متاح.",
-        "D": "الخطأ هيتكرر.",
-        "E": "إجراء ضعيف يعتمد على ذاكرة الناس أو التعليم؛ الأقوى إجراء نظامي (forcing function/automation)."
+        "B": "Banning verbal orders completely is impractical during emergencies and urgent clinical care.\nالمنع المطلق للأوامر الشفهية مش عملي في حالات الطوارئ.",
+        "C": "Fax is not always immediately available in urgent situations.\nالفاكس مش متاح دايماً في كل موقف عاجل.",
+        "D": "Ignoring the error risks repeated harmful mis-transcriptions.\nتجاهل الخطأ هيخليه يتكرر ويضر المرضى.",
+        "E": "Retraining alone is weaker than embedding mandatory read-back verification.\nالتدريب لوحده أضعف من فرض خطوة read-back."
       },
-      "trap_ar": "ban.",
+      "trap_ar": "منع الأوامر الشفهية تماماً مش عملي في الطوارئ؛ الـ read-back هو الإجراء المعتمد عالمياً.",
       "source": "ISMP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Verbal orders are prone to sound-alike and number mishearing errors. (2) When a verbal order is necessary (for example, urgent care), writing it down and reading it back verbatim to the prescriber for confirmation (\"write down and read-back\") is the essential safety standard.",
+      "rule_en": "Required safeguard for verbal orders: write down and perform verbatim read-back confirmation to the prescriber.",
+      "rule_ar": "حماية الأوامر الشفهية: اكتب الطلب واعمل read-back كامل للطبيب للتأكد من كل كلمة ورقم.",
+      "trap_en": "Total bans are impractical in emergencies; structured read-back directly prevents transcription mistakes.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-113",
@@ -17422,17 +17512,22 @@
         "E": "Count faster"
       },
       "ans": "A",
-      "why_ar": "عد مستقل من شخص تاني (independent double check) بيمسك أخطاء العد.",
+      "why_ar": "(1) صرف عدد أقراص ناقص (short count) بيحصل عادة بسبب المقاطعات أو السرحان أثناء العد. (2) العد المزدوج المستقل من شخص تاني (independent double-check) مع التوثيق بيمسك أغلب أخطاء العد قبل ما الكيس يوصل للمريض.",
       "wrong": {
-        "B": "مش الحل.",
-        "C": "مش مسؤوليته.",
-        "D": "فيه double-check.",
-        "E": "بيزود الخطأ."
+        "B": "Using larger vials does not prevent counting mistakes.\nحجم العلبة الأكبر مش بيحل خطأ العد.",
+        "C": "Making patients count medication at home shifts pharmacist quality-control duty onto the patient.\nدي مسؤولية الصيدلية مش المريض.",
+        "D": "Wrong counts are readily preventable with systematic independent verification.\nأخطاء العد ممكن منعها بسهولة بالفحص المزدوج المستقل.",
+        "E": "Counting faster increases distraction and error rates.\nالسرعة في العد بتزود الغلط مش بتمنعه."
       },
-      "trap_ar": "none.",
+      "trap_ar": "المهم كلمة \"independent\" يعني الشخص التاني يعد بنفسه من غير ما يصدّق على رقم الأول وخلاص.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A dispensing short count commonly results from human interruption or miscounting during filling. (2) An independent double-check of the medication count (with documentation) catches counting errors effectively before the bag reaches the patient.",
+      "rule_en": "Prevent wrong tablet counts using an independent double-check (second person counting independently) and documentation.",
+      "rule_ar": "لمنع أخطاء عد الأقراص: استخدم فحص وعد مزدوج مستقل مع التوثيق.",
+      "trap_en": "Remember \"independent\" means the second checker counts fresh without simply agreeing with the first person stated number.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-153",
@@ -17446,17 +17541,22 @@
         "E": "Saline"
       },
       "ans": "B",
-      "why_ar": "vincristine intrathecal = موت؛ ISMP: يتحضر في minibag بس.",
+      "why_ar": "(1) عقار vincristine (وكل عائلة vinca alkaloids) قاتل مئة بالمئة لو اتحقن بالغلط في السائل الشوكي (intrathecal) لأنه بيعمل سمية عصبية مدمرة وشلل تصاعدي. (2) عشان كده ISMP Canada بتفرض تحضيره وصرفه فقط في كيس وريدي صغير (minibag) وممنوع تماماً في سرنجة، لمنع خلطه مع أدوية الـ intrathecal زي الميثوتريكسات أو السيتارابين.",
       "wrong": {
-        "A": "بيتدي intrathecal.",
-        "C": "بيتدي intrathecal.",
-        "D": "بيتدي intrathecal.",
-        "E": "آمن."
+        "A": "Methotrexate is legitimately administered intrathecally for CNS leukemia/lymphoma.\nالميثوتريكسات فعلاً بيتعطى intrathecal طبياً.",
+        "C": "Hydrocortisone is safely administered intrathecally in selected oncology protocols.\nالهيدروكورتيزون بيتعطى بأمان intrathecal في بروتوكولات محددة.",
+        "D": "Cytarabine is routinely administered intrathecally.\nالسيتارابين بيتعطى فعلاً intrathecal.",
+        "E": "Preservative-free sterile normal saline is safe for intrathecal use.\nمحلول الملح الخالي من المواد الحافظة آمن intrathecal."
       },
-      "trap_ar": "MTX.",
+      "trap_ar": "اوعى تتلخبط بين methotrexate وcytarabine وhydrocortisone (اللي فعلاً بيتدوا intrathecal) وبين vincristine (وريدي فقط وقاتل لو اتحقن في الظهر!).",
       "source": "ISMP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Vincristine (and all vinca alkaloids) is universally FATAL if accidentally injected intrathecally (causing catastrophic ascending neurotoxicity and paralysis). (2) ISMP Canada mandates preparing and dispensing vincristine strictly in a minibag (never a syringe) so it cannot be mistaken for intrathecal chemotherapy like methotrexate or cytarabine.",
+      "rule_en": "Vincristine (vinca alkaloids) is FATAL intrathecally: prepare ONLY in a minibag, NEVER in a syringe.",
+      "rule_ar": "عقار vincristine قاتل لو اتأخد intrathecal: يتحضر فقط في كيس minibag وممنوع تماماً في سرنجة.",
+      "trap_en": "Do NOT confuse methotrexate, cytarabine, and hydrocortisone (which ARE intentionally given intrathecally!) with vincristine (strictly IV only!).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-163",
@@ -17470,17 +17570,22 @@
         "E": "hydrALAZINE – hydrOXYzine written all lowercase"
       },
       "ans": "A",
-      "why_ar": "tall man: كبر الجزء المختلف بس: lamiVUDine/lamoTRIgine، hydrALAZINE/hydrOXYzine، ARIPiprazole/RABEprazole، fentaNYL/SUFentanil.",
+      "why_ar": "(1) قاعدة Tall Man lettering بتكبّر بس الحروف المختلفة بين الاسمين المتشابهين عشان العين تفرّقهم فوراً، زي: lamiVUDine وlamoTRIgine. (2) ومن الأمثلة الرسمية التانية: hydrALAZINE وhydrOXYzine، وARIPiprazole وRABEprazole، وfentaNYL وSUFentanil.",
       "wrong": {
-        "B": "ISMP عاملها ARIPiprazole/RABEprazole.",
-        "C": "كله كابيتال مش tall-man.",
-        "D": "مش tall-man.",
-        "E": "مكتوب lowercase فمش tall-man."
+        "B": "Aripiprazole and rabeprazole DO have ISMP Tall Man lettering (ARIPiprazole and RABEprazole).\nالاسمين ليهم Tall Man رسمي من ISMP وهو ARIPiprazole وRABEprazole.",
+        "C": "All-capitals removes contrast and is NOT Tall Man lettering.\nكتابة الاسم كله كابيتال بتلغي الفكرة ومش Tall Man.",
+        "D": "All-lowercase fails to highlight the distinguishing syllables.\nالسمول كله مش Tall Man ومش بيساعد في التفرقة.",
+        "E": "All-lowercase fails to apply hydrALAZINE / hydrOXYzine Tall Man contrast.\nمكتوب سمول كله فمش بيطبق قاعدة Tall Man."
       },
-      "trap_ar": "كل الأزواج في السؤال الأصلي صح، فالسؤال غالبًا عن الشكل.",
+      "trap_ar": "خد بالك من الخيارات المكتوبة كلها كابيتال أو كلها سمول — دي مش Tall Man lettering لأنها مش بتبرز الفرق.",
       "source": "ISMP Canada · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) ISMP Tall Man lettering capitalizes ONLY the dissimilar mid- or distinguishing characters between look-alike drug names to break visual similarity: lamiVUDine versus lamoTRIgine. (2) Other official ISMP examples include hydrALAZINE / hydrOXYzine, ARIPiprazole / RABEprazole, and fentaNYL / SUFentanil.",
+      "rule_en": "Tall Man lettering capitalizes the DISTINCT parts of look-alike names (for example, lamiVUDine and lamoTRIgine), never all-caps or all-lowercase.",
+      "rule_ar": "قاعدة Tall Man: كبّر الجزء المختلف فقط من الاسم (زي lamiVUDine وlamoTRIgine)، ومش الكلمة كلها كابيتال أو سمول.",
+      "trap_en": "Watch for options formatted all-uppercase or all-lowercase—they completely defeat visual differentiation.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-165",
@@ -17494,17 +17599,22 @@
         "E": "Add more alerts"
       },
       "ans": "B",
-      "why_ar": "alert fatigue → نخلي الـ alerts مهمة بس ويراجعها الصيدلي.",
+      "why_ar": "(1) إرهاق التنبيهات (alert fatigue) بيحصل لما السيستم يطلّع تحذيرات كتير جداً ملهاش أهمية إكلينيكية، فالناس تبدأ تقفلها أوتوماتيك وتفوّت التحذيرات الخطيرة الحقيقية. (2) الحل من ISMP Canada هو تصنيف وتخصيص التنبيهات (tiering) بحيث التحذيرات المهمة إكلينيكياً بس هي اللي توقف الشغل ويراجعها الصيدلي.",
       "wrong": {
-        "A": "هتضيع التنبيهات المهمة.",
-        "C": "مش scope الفني.",
-        "D": "alert fatigue خطر على السلامة.",
-        "E": "هيزود alert fatigue."
+        "A": "Turning off all alerts disables critical drug-interaction and allergy safety nets.\nقفل كل التنبيهات هيضيع التحذيرات الخطيرة والمميتة.",
+        "C": "Overriding clinical drug alerts is outside pharmacy technician scope of practice.\nتقييم وتجاوز التنبيهات الإكلينيكية مش من صلاحيات الفني.",
+        "D": "Ignoring alert fatigue leaves severe interaction alerts likely to be clicked past automatically.\nتجاهل المشكلة بيهدد سلامة المرضى.",
+        "E": "Adding even more alerts directly worsens alert fatigue.\nإضافة تنبيهات أكتر هتزود المشكلة سوءاً."
       },
-      "trap_ar": "\"remove it\".",
+      "trap_ar": "اوعى تختار \"اقفل كل التنبيهات\" (هتفوت تداخلات قاتلة) أو \"خلي الفني يتخطاها\" (ده بره صلاحيته الإكلينيكية).",
       "source": "ISMP Canada · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Alert fatigue happens when dispensing software floods pharmacists with excessive low-value pop-up warnings, causing truly dangerous alerts to be reflexively bypassed. (2) The ISMP Canada fix is customizing and tiering alerts so only clinically significant warnings interrupt workflow for pharmacist review—never turning off all alerts or letting technicians override clinical warnings.",
+      "rule_en": "Fix alert fatigue by tiering/customizing alerts so only clinically significant ones interrupt workflow for pharmacist review.",
+      "rule_ar": "حل إرهاق التنبيهات (alert fatigue): صفّي التنبيهات ورتب أولوياتها بحيث المهمة إكلينيكياً بس توقف الشغل ويراجعها الصيدلي.",
+      "trap_en": "Do NOT select \"turn off all alerts\" (misses fatal interactions) or \"let technicians override all alerts\" (outside technician clinical scope).",
+      "gold": true
     },
     {
       "id": "RQ-LAW-175",
@@ -17518,17 +17628,22 @@
         "E": "Wait to see if the patient has symptoms"
       },
       "ans": "C",
-      "why_ar": "patient safety أولًا: إبلاغ الطبيب للتقييم، وبعدين disclosure وincident report.",
+      "why_ar": "(1) لما جرعة وريدية غلط توصل لمريض محجوز في المستشفى، أول خطوة هي سلامة المريض فوراً: بلّغ الطبيب المعالج والفريق الطبي حالاً لتقييم المريض وعلاج أي أثر محتمل. (2) بعد ما تطمّن وتأمن المريض، تيجي خطوات التوثيق والإفصاح وتقرير الحادثة.",
       "wrong": {
-        "A": "مش أولوية.",
-        "B": "غير أخلاقي.",
-        "D": "لازم الطبيب/الفريق يقيّم ويعالج.",
-        "E": "التأخير ممكن يأذي المريض؛ لازم إبلاغ فوري."
+        "A": "Family notification follows once urgent clinical evaluation with the medical team is initiated.\nإبلاغ العيلة خطوة بعد إبلاغ الطبيب وتأمين المريض.",
+        "B": "Altering the medical record is fraudulent and unethical.\nتعديل السجل لإخفاء الخطأ مخالفة جسيمة وغير أخلاقية.",
+        "D": "Paging only the nurse omits notifying the prescriber responsible for ordering monitoring or antidotes.\nلازم إبلاغ الطبيب والفريق الطبي المسؤول عن التقييم والعلاج.",
+        "E": "Waiting for symptoms exposes the patient to preventable deterioration.\nالانتظار ممكن يأخر التدخل العلاجي ويضر المريض."
       },
-      "trap_ar": "page the nurse.",
+      "trap_ar": "ممنوع تختار \"استنى شوف لو ظهرت أعراض\"؛ لازم إبلاغ فوري للطبيب لتقييم الحالة وتلافي الضرر قبل ما يتفاقم.",
       "source": "ISMP Canada / disclosure · recall May 2019",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) After a wrong IV dose reaches a hospital inpatient, immediate patient safety comes first: notify the attending prescriber/team RIGHT AWAY to assess and manage potential harm. (2) Documentation, honest disclosure, and internal/national incident reporting follow once urgent clinical stabilization is underway.",
+      "rule_en": "Inpatient wrong IV dose: notify the prescriber/team immediately to assess and treat BEFORE paperwork or waiting for symptoms.",
+      "rule_ar": "خطأ جرعة وريدية لمريض مستشفى: بلغ الطبيب والفريق فوراً لتقييم الحالة وعلاجها قبل أي ورق وقبل انتظار ظهور أعراض.",
+      "trap_en": "Never pick \"wait to see if symptoms appear\"—by the time toxicity shows, reversal windows may already be narrowing.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-180",
@@ -17542,17 +17657,22 @@
         "E": "PREDNISONE – prednisolone"
       },
       "ans": "D",
-      "why_ar": "الحروف الكبيرة على الجزء المختلف.",
+      "why_ar": "(1) الصيغة المعتمدة من ISMP لـ Tall Man lettering بتبرز الجزء المختلف بين الاسمين فقط: predniSONE وprednisoLONE. (2) أما تكبير الجزء المشترك في البداية (PREDNI) مش بيساعد العين تفرّق بينهم خالص.",
       "wrong": {
-        "A": "مش تنسيق tall-man الصح.",
-        "B": "ده الجزء المتشابه.",
-        "C": "مش الصيغة المعتمدة.",
-        "E": "مش تنسيق tall-man الصح."
+        "A": "Capitalizing one entire drug name while leaving the other lowercase is not standard Tall Man lettering.\nده مش تنسيق Tall Man المعتمد.",
+        "B": "PREDNI is identical in both names, so capitalizing it fails to distinguish them.\nالجزء PREDNI مشترك ومش بيفرّق بين الاسمين.",
+        "C": "predniSOne / predniSOLOne is not the official ISMP capitalization split.\nمش الصيغة المعتمدة من ISMP.",
+        "E": "All-caps prednisone versus lowercase prednisolone does not follow Tall Man conventions.\nده مش تنسيق Tall Man الصحيح."
       },
-      "trap_ar": "تكبير الجزء المشترك.",
+      "trap_ar": "خد بالك من فخ تكبير PREDNI المشترك؛ التكبير دايماً على الجزء المختلف بس.",
       "source": "ISMP · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Official ISMP Tall Man lettering contrasts the differing endings of prednisone and prednisolone by capitalizing ONLY the distinct portions: predniSONE versus prednisoLONE. (2) Capitalizing the shared prefix \"PREDNI\" gives the eye zero distinguishing signal.",
+      "rule_en": "ISMP Tall Man format: predniSONE and prednisoLONE (capitalize the differing ending, not the shared prefix).",
+      "rule_ar": "صيغة ISMP الصحيحة: predniSONE وprednisoLONE (كبّر النهاية المختلفة مش البداية المشتركة).",
+      "trap_en": "Be careful not to pick PREDNIsone/PREDNIsolone—that emphasizes the identical prefix instead of the difference.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-192",
@@ -17566,17 +17686,22 @@
         "E": "Morphine MS 10 mg q4h"
       },
       "ans": "B",
-      "why_ar": "ISMP Canada \"Do Not Use\": U، IU، OD، MS، trailing/leading zero.",
+      "why_ar": "(1) جملة \"Zopiclone 7.5 mg PO at bedtime as needed\" سليمة تماماً ومفيهاش أي اختصار خطر أو خطأ علامة عشرية. (2) باقي الخيارات فيها مخالفات واضحة لقائمة ISMP: اختصار IU وOD وU، غياب الصفر قبل العلامة (.1)، واختصار MS.",
       "wrong": {
-        "A": "IU وOD ممنوعين.",
-        "C": "U ممنوعة.",
-        "D": "غلط؛ leading zero.",
-        "E": "MS ممنوعة."
+        "A": "Contains two prohibited abbreviations: IU (misread as IV/10) and OD (misread as right eye).\nفيه اختصارين ممنوعين: IU وOD.",
+        "C": "Uses prohibited abbreviation \"U\" (misread as 0 or 4).\nفيه اختصار U الممنوع.",
+        "D": "Missing leading zero (.1 mg can be misread as 1 mg—a 10-fold levothyroxine overdose).\nناقص صفر قبل العلامة (.1 ممكن تتقري 1 مجم).",
+        "E": "Uses prohibited ambiguous abbreviation \"MS\" (morphine versus magnesium sulfate).\nفيه اختصار MS الممنوع."
       },
-      "trap_ar": "OD معناها once daily عندك.",
+      "trap_ar": "متتخدعش بـ Vitamin D 1000 IU OD لأنه فيتامين مألوف؛ فيه غلطتين: IU وOD الاتنين ممنوعين!",
       "source": "ISMP Canada · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) \"Zopiclone 7.5 mg PO at bedtime as needed\" uses the full drug name, proper leading zero style, valid unit \"mg\", clear route, and plain-English timing without any dangerous abbreviation. (2) Every other choice includes a banned ISMP symbol or abbreviation: IU, OD, U, leading-zero omission (.1), or MS.",
+      "rule_en": "ISMP Canada safe order check: watch out for U, IU, OD, MS, MSO4, trailing zeros (5.0), and missing leading zeros (.1).",
+      "rule_ar": "فحص ISMP السريع: استبعد فوراً U وIU وOD وMS وMSO4 والصفر بعد العلامة (5.0) أو غياب الصفر قبلها (.1).",
+      "trap_en": "Never pick \"Vitamin D 1000 IU OD\"—both \"IU\" and \"OD\" are on ISMP Canada Do-Not-Use list.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-196",
@@ -17617,17 +17742,22 @@
         "E": "Put water in clear bottles and methadone in dark bottles only"
       },
       "ans": "C",
-      "why_ar": "methadone high-alert. منع الخلط: تخزين منفصل (في مكان المواد الخاضعة للرقابة)، ملصقات واضحة، تلوين/نكهة مختلفة (زي Methadose الأحمر أو التحضير بعصير)، وفحص مستقل قبل الصرف.",
+      "why_ar": "(1) الميثادون أفيون عالي الخطورة (high-alert) وخطر الخلط بينه وبين المية المقطرة قاتل. (2) أفضل حماية هي نظام متعدد الطبقات: تخزين منفصل ومقفول مع المواد الخاضعة للرقابة، ملصقات تحذير واضحة، تلوين أو نكهة مميزة (زي Methadose الأحمر أو الخلط بعصير)، وفحص مستقل قبل الصرف.",
       "wrong": {
-        "A": "غلط: الـ methadone لازم يتخزن مع controlled substances ومتأمن.",
-        "B": "غلط: الكلام مش عن المية؛ المهم ضبط تخزين ووسم الـ methadone.",
-        "D": "غلط: الملصقات هي أهم أداة لمنع الخلط.",
-        "E": "غلط: لون الزجاجة لوحده حل ضعيف؛ لازم تخزين منفصل وملصقات وفحص."
+        "A": "Storing methadone with regular stock violates controlled-substance security and increases mix-up risk.\nالميثادون لازم يتخزن في مكان مقفول ومنفصل مع المواد الخاضعة للرقابة.",
+        "B": "Restricting water access does not address methadone labelling, separation, or verification.\nالمهم تأمين ووسم الميثادون نفسه مش منع الناس من المية.",
+        "D": "Removing labels eliminates crucial identification safeguards and causes fatal errors.\nإزالة الملصقات كارثة بتزود الخلط.",
+        "E": "Bottle colour alone is a weak single layer compared with colour/flavour, secure separation, labelling, and independent checks.\nلون الزجاجة لوحده حل ضعيف مقارنة بالنظام المتكامل."
       },
-      "trap_ar": "الحل الأقرب للبديهي (لون الزجاجة) أضعف من نظام متكامل.",
+      "trap_ar": "لون الزجاجة لوحده حل ضعيف؛ اختار دايماً الحل النظامي المتكامل.",
       "source": "ISMP Canada methadone safety; provincial OAT standards · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Methadone is an ISMP high-alert opioid with extreme fatal overdose risk if confused with clear liquids like distilled water. (2) Best prevention combines layered safeguards: store separately in the secured controlled-substance area, apply clear auxiliary labelling, use distinctly coloured/flavoured formulations (for example, cherry Methadose or mixed juice), and perform independent checks.",
+      "rule_en": "Methadone look-alike safety: layered system—secure separate storage, clear labels, distinct colour/flavour, and independent check.",
+      "rule_ar": "أمان الميثادون: حماية متعددة الطبقات (تخزين منفصل ومقفول، ملصقات واضحة، لون أو نكهة مميزة، وفحص مستقل).",
+      "trap_en": "Bottle colour alone is a weak single defense—always choose the comprehensive layered safety system.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-248",
@@ -17641,17 +17771,22 @@
         "E": "An apology"
       },
       "ans": "B",
-      "why_ar": "الـ disclosure: إيه اللي حصل، الأثر المتوقع، المتابعة، الاعتذار، وإزاي هنمنع تكراره. اسم الموظف بالتحديد مش مطلوب (التركيز على النظام مش اللوم).",
+      "why_ar": "(1) ده سؤال NOT required: حسب الإرشادات الكندية للإفصاح (CPSI وISMP Canada)، لازم تبلّغ المريض باللي حصل واسم الدواء اللي أخده، الآثار المحتملة وإزاي يتابعها، اعتذار صادق، والخطوات اللي هتتعمل لمنع التكرار. (2) أما ذكر اسم الموظف بعينه فده مش مطلوب خالص، لأن ثقافة الأمان الكندية بتعالج أخطاء النظام مش بتفضح الأفراد.",
       "wrong": {
-        "A": "مش ده: لازم المريض يعرف إيه اللي حصل والدوا اللي أخده.",
-        "C": "مش ده: خطة منع التكرار بتطمن المريض وجزء من الإفصاح.",
-        "D": "مش ده: الآثار والمتابعة جزء أساسي من الـ disclosure.",
-        "E": "مش ده: الاعتذار مطلوب وبيحافظ على الثقة."
+        "A": "Explaining clearly what happened and which drug was dispensed IS required.\nده مش المطلوب لأن توضيح اللي حصل واسم الدواء عنصر أساسي.",
+        "C": "Sharing concrete steps to prevent recurrence IS a core element of disclosure.\nده مش المطلوب لأن خطة منع التكرار جزء مهم من الإفصاح.",
+        "D": "Outlining potential effects and monitoring instructions IS essential for patient safety.\nده مش المطلوب لأن شرح الأعراض والمتابعة ضروري لحماية المريض.",
+        "E": "Offering a sincere apology IS a recognized part of compassionate Canadian disclosure.\nده مش المطلوب لأن الاعتذار الصادق جزء أساسي من الحفاظ على الثقة."
       },
-      "trap_ar": "الشفافية مش معناها تحديد شخص؛ ثقافة الأمان مش لوم.",
+      "trap_ar": "الشفافية مع المريض مش معناها كشف اسم الموظف؛ ثقافة الأمان بتركز على إصلاح النظام.",
       "source": "CPSI Canadian Disclosure Guidelines; ISMP Canada · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this is a NOT required question: under CPSI Canadian Disclosure Guidelines and ISMP Canada standards, disclosing a dispensing error requires explaining what happened and which drug was given, possible effects and monitoring steps, a sincere apology, and system changes being made to prevent recurrence. (2) Naming the individual staff member involved is NOT required because Canadian patient safety emphasizes non-punitive system learning over personal blame.",
+      "rule_en": "CPSI Disclosure elements: facts/drug given, clinical effects/monitoring, sincere apology, prevention plan—NOT individual staff blame or names.",
+      "rule_ar": "عناصر الإفصاح الكندي (CPSI): تفاصيل الحادثة، الأعراض والمتابعة، الاعتذار الصادق، وخطة منع التكرار — بدون ذكر أو لوم اسم الموظف.",
+      "trap_en": "Transparency does NOT mean exposing individual employees to blame. Focus on accountability of the pharmacy system.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-276",
@@ -26407,5 +26542,5 @@
       "auditNote": ""
     }
   ],
-  "goldEnrichedCount": 635
+  "goldEnrichedCount": 662
 }
