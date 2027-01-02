@@ -7251,17 +7251,21 @@
         "E": "Doxycycline"
       },
       "ans": "A",
-      "why_ar": "HAP risk.",
+      "why_ar": "حدوث التهاب رئوي بعد 3 أيام من خروج المريض من إقامة 7 أيام في المستشفى يعتبر خطر التهاب رئوي مكتسب من المستشفى (HAP)، ولازم تغطية Pseudomonas وMRSA تجريبياً (زي piperacillin-tazobactam مع أو بدون vancomycin حسب خطر MRSA).",
       "wrong": {
-        "B": "تغطية CAP بس؛ ده hospital-acquired.",
-        "C": "مش بيغطي Pseudomonas/MRSA.",
-        "D": "تغطية CAP بس.",
-        "E": "تغطية CAP بس."
+        "B": "Amoxicillin alone misses Pseudomonas, resistant Gram-negatives, and MRSA.\nدواء amoxicillin لوحده مش بيغطي Pseudomonas ولا MRSA.",
+        "C": "Cephalexin is completely inadequate for post-hospitalization pneumonia.\nدواء cephalexin غير مناسب تماماً.",
+        "D": "Azithromycin monotherapy misses hospital-acquired Gram-negatives and MRSA.\nدواء azithromycin لوحده غير كافي لبكتيريا المستشفى.",
+        "E": "Doxycycline alone misses Pseudomonas and serious MDR HAP pathogens.\nدواء doxycycline لوحده غير كافي لـ HAP."
       },
-      "trap_ar": "CAP regimen.",
+      "trap_ar": "فخ الامتحان: علاج التهاب رئوي بعد خروج حديث من المستشفى كأنه CAP بسيط بـ amoxicillin أو azithromycin.",
       "source": "HAP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Developing pneumonia 3 days after a 7-day hospital stay meets criteria for hospital-acquired pneumonia (HAP) risk, requiring empiric coverage for Pseudomonas aeruginosa and MRSA (e.g., piperacillin-tazobactam or cefepime/meropenem, with or without vancomycin depending on MRSA risk).",
+      "rule_en": "(1) HAP/recent hospitalization pneumonia (admitted 48 h or more, or discharged within 90 days with IV antibiotic/high risk): cover Pseudomonas (pip-tazo, cefepime, meropenem) and consider MRSA (vancomycin/linezolid).",
+      "rule_ar": "(1) الالتهاب الرئوي المرتبط بالمستشفى: غطّي Pseudomonas (بـ pip-tazo أو cefepime أو meropenem) وفكّر في MRSA (بـ vancomycin أو linezolid).",
+      "trap_en": "Exam trap: treating recent post-hospitalization pneumonia like simple healthy outpatient CAP with amoxicillin (B) or azithromycin alone (D)."
     },
     {
       "id": "RQ-ID-021",
@@ -7275,17 +7279,21 @@
         "E": "Anaerobes"
       },
       "ans": "B",
-      "why_ar": "healthy CAP.",
+      "why_ar": "في شاب سليم مصاب بـ CAP خارج المستشفى (خاصة في الصيف حيث تشيع البكتيريا غير النمطية زي Mycoplasma)، التوجيهات الكندية بتوصي بـ amoxicillin أو doxycycline (أو ماكرولايد لو المقاومة المحلية قليلة).",
       "wrong": {
-        "A": "مش متوقع.",
-        "C": "مش متوقع في شاب سليم.",
-        "D": "مش متوقع من غير عوامل خطر.",
-        "E": "للشفط (aspiration)."
+        "A": "Fungi are rare causes of CAP in healthy young adults without severe immunosuppression.\nالفطريات نادرة جداً في شاب سليم.",
+        "C": "Pseudomonas requires severe structural lung disease or recent hospital/IV antibiotic exposure.\nبكتيريا Pseudomonas بتحتاج عوامل خطر محددة.",
+        "D": "MRSA is reserved for severe post-influenza or documented MRSA risk factors.\nتغطية MRSA مش مطلوبة لشاب سليم.",
+        "E": "Anaerobic coverage is not routinely needed for uncomplicated community pneumonia.\nاللاهوائيات مش مطلوبة لـ CAP البسيط."
       },
-      "trap_ar": "broad.",
+      "trap_ar": "فخ الامتحان: اختيار تغطية واسعة جداً (Pseudomonas أو MRSA) لشاب سليم.",
       "source": "CAP",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In a healthy young adult with outpatient CAP (especially summer/mild walking pneumonia presentation where atypicals like Mycoplasma pneumoniae are common), Canadian guidelines recommend amoxicillin or doxycycline (or a macrolide where resistance is low) covering S. pneumoniae and atypicals.",
+      "rule_en": "(1) Healthy outpatient CAP: amoxicillin, doxycycline, or macrolide. (2) No empiric Pseudomonas, MRSA, fungi, or anaerobes without specific risk factors.",
+      "rule_ar": "(1) مريض CAP سليم بالخارج: amoxicillin أو doxycycline أو ماكرولايد. (2) مفيش داعي لـ Pseudomonas أو MRSA أو فطريات بدون عوامل خطر.",
+      "trap_en": "Exam trap: choosing overly broad coverage (Pseudomonas, MRSA, fungi) for a healthy young adult."
     },
     {
       "id": "RQ-ID-029",
@@ -7299,17 +7307,21 @@
         "E": "Ampicillin alone"
       },
       "ans": "C",
-      "why_ar": "أشهر organism في البالغين S. pneumoniae؛ dexamethasone قبل/مع أول جرعة.",
+      "why_ar": "في شخص بالغ سليم المناعة (25 إلى 50 سنة) عنده اشتباه التهاب سحايا بكتيري، العلاج التجريبي القياسي هو ceftriaxone وريدي مع vancomycin وريدي مع dexamethasone (قبل أو مع أول جرعة مضاد). وبنضيف ampicillin لـ Listeria فقط لو فوق 50 سنة أو حامل أو ضعيف المناعة.",
       "wrong": {
-        "A": "gentamicin ضعيف في CSF.",
-        "B": "الفم غلط في التهاب السحايا؛ لازم IV.",
-        "D": "metronidazole مش له دور.",
-        "E": "مش بيغطي pneumococcus المقاوم."
+        "A": "IV gentamicin penetrates CSF poorly and should not replace vancomycin.\nدواء gentamicin مش بيعبر CSF كويس.",
+        "B": "Oral ciprofloxacin is grossly inadequate for acute bacterial meningitis.\nدواء ciprofloxacin الفموي غير كافي إطلاقاً.",
+        "D": "Vancomycin plus metronidazole misses Gram-negative meningitis pathogens including N. meningitidis.\nالمزيج ده مش بيغطي N. meningitidis.",
+        "E": "Ampicillin alone misses resistant S. pneumoniae and N. meningitidis.\nدواء ampicillin لوحده مش بيغطي أغلب مسببات السحايا."
       },
-      "trap_ar": "ينسى إن ampicillin (Listeria) بيتضاف بس فوق 50 أو ضعف مناعة.",
+      "trap_ar": "فخ الامتحان: اختيار gentamicin (ضعيف العبور للـ CSF) أو نسيان dexamethasone.",
       "source": "Bugs & Drugs; AMMI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "In an immunocompetent adult aged 25 to 50 years with suspected bacterial meningitis, standard empiric therapy is IV ceftriaxone (or cefotaxime) plus IV vancomycin plus IV dexamethasone (given before/with the first antibiotic dose). Add ampicillin for Listeria only if age > 50, pregnant, or immunocompromised.",
+      "rule_en": "(1) Adult bacterial meningitis empiric matrix: age 18 to 50 healthy = ceftriaxone + vancomycin + dexamethasone; age > 50, pregnant, alcoholic, or immunocompromised = add ampicillin for Listeria!",
+      "rule_ar": "(1) جدول السحايا في الكبار: سن 18 إلى 50 سليم = ceftriaxone مع vancomycin مع dexamethasone؛ فوق 50 أو حامل أو مناعة ضعيفة = ضيف ampicillin لـ Listeria!",
+      "trap_en": "Exam trap: picking gentamicin (A, poor CSF penetration) or forgetting dexamethasone timing."
     },
     {
       "id": "RQ-ID-069",
@@ -7323,17 +7335,21 @@
         "E": "Ciprofloxacin for all"
       },
       "ans": "C",
-      "why_ar": "prophylaxis مش موصى.",
+      "why_ar": "حسب التوجيهات الكندية والعالمية، المضادات الحيوية الوقائية مش موصى بيها روتينياً في التهاب البنكرياس الحاد (حتى لو فيه نخر معقم). بنستخدمها فقط لو اتأكدنا أو اشتبهنا بقوة في عدوى بكتيرية بالنخر (infected necrosis — زي الكاربابينم).",
       "wrong": {
-        "A": "مش روتيني.",
-        "B": "مش روتيني.",
-        "D": "قديم.",
-        "E": "مش روتيني."
+        "A": "Metronidazole is not routinely given prophylactically in sterile acute pancreatitis.\nدواء metronidazole مش وقائي روتيني.",
+        "B": "Vancomycin has no routine prophylactic role in acute pancreatitis.\nدواء vancomycin مش وقائي هنا.",
+        "D": "Prophylactic imipenem is no longer routinely recommended for sterile pancreatitis.\nاستخدام imipenem وقائياً اتلغى من التوصيات.",
+        "E": "Routine ciprofloxacin prophylaxis drives resistance without improving survival.\nدواء ciprofloxacin مش موصى بيه كوقاية."
       },
-      "trap_ar": "prophylaxis.",
+      "trap_ar": "فخ الامتحان: اختيار مضاد حيوي وقائي روتيني من بروتوكولات قديمة.",
       "source": "ACG",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Per Canadian and international pancreatitis guidelines, prophylactic antibiotics are NOT routinely recommended for acute pancreatitis (even severe/necrotizing pancreatitis). Reserve broad-spectrum antibiotics (e.g., carbapenem) strictly for confirmed or strongly suspected INFECTED necrosis.",
+      "rule_en": "(1) Acute pancreatitis mainstay: aggressive IV fluid resuscitation, analgesia, early enteral nutrition — NO routine prophylactic antibiotics! (2) Treat with carbapenem only if infected necrosis occurs.",
+      "rule_ar": "(1) أساس التهاب البنكرياس الحاد: محاليل وريدية، مسكنات، وتغذية مبكرة — ممنوع مضاد حيوي وقائي روتيني! (2) المضاد فقط لو حصلت عدوى بالنخر.",
+      "trap_en": "Exam trap: picking routine prophylactic imipenem (D) or ciprofloxacin for all (E) from outdated protocols."
     },
     {
       "id": "RQ-ID-073",
@@ -7347,17 +7363,21 @@
         "E": "Dispense antibiotics on request"
       },
       "ans": "C",
-      "why_ar": "stewardship.",
+      "why_ar": "الاستخدام الرشيد للمضادات الحيوية (stewardship) بيحتم على الصيدلي يوعي المرضى والأطباء إن العدوى الفيروسية مش بتحتاج مضاد حيوي، ويدعم أقصر مدة علاج فعالة والوصف المؤجل (delayed prescribing) لما يناسب.",
       "wrong": {
-        "A": "بيزود المقاومة.",
-        "B": "عكس المطلوب.",
-        "D": "بيزود المقاومة.",
-        "E": "بيزود المقاومة."
+        "A": "Doubling durations increases resistance, toxicity, and C. difficile risk.\nمضاعفة المدة بيزود المقاومة وC. difficile.",
+        "B": "Saving leftover antibiotics encourages inappropriate self-medication and resistance.\nالاحتفاظ ببقايا المضادات بيزود سوء الاستخدام والمقاومة.",
+        "D": "Defaulting to broad-spectrum agents drives MDR organisms.\nالبدء بواسع الطيف بيزود البكتيريا المقاومة.",
+        "E": "Dispensing antibiotics purely on patient request violates stewardship and prescribing scope.\nصرف المضاد لمجرد طلب المريض خطأ مهني."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: تشجيع الاحتفاظ ببقايا المضاد الحيوي أو مضاعفة المدة.",
       "source": "AMMI; Choosing Wisely",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Antimicrobial stewardship requires pharmacists to educate patients and prescribers that viral infections do NOT need antibiotics, advocate shortest effective durations, and support delayed prescribing when appropriate.",
+      "rule_en": "(1) Core pharmacist stewardship actions: verify indication, avoid antibiotics for viral URIs/bronchitis, optimize narrow spectrum, shortest effective duration, early IV-to-PO switch.",
+      "rule_ar": "(1) أساسيات stewardship للصيدلي: تأكد من الداعي، تجنب المضادات للفيروسات، ضيّق الطيف، أقصر مدة فعالة، وتحويل مبكر لفموي.",
+      "trap_en": "Exam trap: supporting leftover antibiotic saving (B) or doubling durations (A)."
     },
     {
       "id": "RQ-ID-096",
@@ -7371,17 +7391,21 @@
         "E": "Vancomycin"
       },
       "ans": "D",
-      "why_ar": "bronchitis فيروسي غالباً.",
+      "why_ar": "التهاب الشعب الهوائية الحاد (acute bronchitis) في الأصحاء سببه فيروسي بأكثر من 90 في المئة (حتى لو البلغم ملون أو أصفر!). المضادات الحيوية ملهاش فايدة حقيقية وبتزود الأضرار. العلاج داعم فقط (سوائل، عسل/مص، مسكن).",
       "wrong": {
-        "A": "الالتهاب الشعبي الحاد غالبًا فيروسي؛ المضاد الروتيني بيزود المقاومة بدون فايدة.",
-        "B": "الالتهاب الشعبي الحاد غالبًا فيروسي؛ المضاد الروتيني بيزود المقاومة بدون فايدة.",
-        "C": "مفيش داعي لمضاد.",
-        "E": "مالوش مكان."
+        "A": "Routine azithromycin provides no meaningful benefit in viral acute bronchitis.\nدواء azithromycin مش مطلوب في التهاب الشعب الفيروسي.",
+        "B": "Routine doxycycline is unnecessary in viral acute bronchitis.\nدواء doxycycline مش مطلوب هنا.",
+        "C": "Moxifloxacin carries major class toxicities and has no role in routine viral bronchitis.\nدواء moxifloxacin غير مبرر وخطر هنا.",
+        "E": "Vancomycin has zero role in acute bronchitis.\nدواء vancomycin مالوش أي دور هنا."
       },
-      "trap_ar": "يختار antibiotic للحساسية.",
+      "trap_ar": "فخ الامتحان: تشتيتك بحساسية البنسلين وتدويرك على مضاد بديل، مع إن الحالة فيروسية ومش محتاجة مضاد أصلاً!",
       "source": "Choosing Wisely",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Acute bronchitis in otherwise healthy adults is over 90 percent VIRAL (even with coloured/yellow sputum!). Antibiotics provide minimal clinical benefit and cause unnecessary harm (and hives history adds risk). Recommend supportive care (hydration, honey/lozenges, acetaminophen).",
+      "rule_en": "(1) Choosing Wisely Canada: do NOT prescribe antibiotics for acute bronchitis in healthy adults — coloured sputum alone does NOT indicate bacterial infection! (2) Screen for pneumonia red flags (fever, tachypnea, hypoxia, focal chest findings).",
+      "rule_ar": "(1) توصية Choosing Wisely Canada: ممنوع مضادات حيوية لـ acute bronchitis — لون البلغم لوحده مش دليل عدوى بكتيرية! (2) استبعد علامات الالتهاب الرئوي (حرارة، سرعة تنفس، نقص أكسجين).",
+      "trap_en": "Exam trap: getting distracted by the penicillin/cephalosporin hives history and hunting for a non-beta-lactam antibiotic instead of saying NO antibiotic is needed!"
     },
     {
       "id": "RQ-ID-109",
@@ -7395,17 +7419,21 @@
         "E": "Levothyroxine"
       },
       "ans": "B",
-      "why_ar": "PPI.",
+      "why_ar": "مثبطات مضخة البروتون (PPIs) بتقلل حمض المعدة الحامي وتعتبر عامل خطر قابل للتعديل لحدوث وانتكاس عدوى C. difficile.",
       "wrong": {
-        "A": "مش بيأثر على حموضة المعدة أو الفلورا، فمش عامل خطر.",
-        "C": "مالوش علاقة بالـC. diff؛ الخطر من PPIs والمضادات الحيوية.",
-        "D": "مش مرتبط بـ CDI.",
-        "E": "مش بيغيّر حموضة المعدة ولا فلورا الأمعاء، فمش عامل خطر."
+        "A": "Acetaminophen does not increase CDI risk.\nدواء acetaminophen مش بيزود خطر CDI.",
+        "C": "Vitamin D does not increase CDI risk (deficiency may actually be linked to worse outcomes).\nفيتامين D مش بيزود خطر CDI.",
+        "D": "Metformin causes osmotic GI upset/diarrhea, not true C. difficile infection.\nدواء metformin مش عامل خطر لـ CDI.",
+        "E": "Levothyroxine does not elevate CDI risk.\nدواء levothyroxine مش بيزود خطر CDI."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: إغفال PPIs وسط الأدوية اليومية العادية.",
       "source": "AMMI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Proton pump inhibitors (PPIs) reduce gastric acid barrier protection and are a well-established modifiable risk factor for both incident AND recurrent Clostridioides difficile infection (CDI).",
+      "rule_en": "(1) Deprescribe unnecessary PPIs in patients with recent or recurrent CDI. (2) Other key CDI risk factors: antibiotics, age 65 or older, hospitalization.",
+      "rule_ar": "(1) راجع وأوقف الـ PPIs غير الضرورية في مرضى C. difficile. (2) عوامل خطر أخرى: المضادات، سن 65 أو أكثر، ودخول المستشفى.",
+      "trap_en": "Exam trap: overlooking PPIs among classic chronic medications."
     },
     {
       "id": "RQ-ID-115",
@@ -7419,17 +7447,21 @@
         "E": "Vancomycin or linezolid"
       },
       "ans": "E",
-      "why_ar": "daptomycin يتعطل بالـ surfactant.",
+      "why_ar": "الالتهاب الرئوي بـ MRSA بيتعالج بـ vancomycin وريدي أو linezolid. ممنوع تماماً استخدام daptomycin في الالتهاب الرئوي لأن مادة الـ surfactant في الرئة بترتبط بيه وتعطّل مفعوله بالكامل!",
       "wrong": {
-        "A": "beta-lactam مش بيغطي MRSA.",
-        "B": "beta-lactam مش بيغطي MRSA.",
-        "C": "بيتعطل بالـ surfactant في الرئة.",
-        "D": "beta-lactam مش بيغطي MRSA."
+        "A": "Cefazolin has NO activity against MRSA.\nدواء cefazolin مش بيغطي MRSA.",
+        "B": "Ceftriaxone has NO activity against MRSA.\nدواء ceftriaxone مش بيغطي MRSA.",
+        "C": "Daptomycin is inactivated by pulmonary surfactant and fails completely in pneumonia.\nدواء daptomycin بيتعطل في الرئة وممنوع للالتهاب الرئوي.",
+        "D": "Cloxacillin treats MSSA only, NOT MRSA.\nدواء cloxacillin لـ MSSA فقط مش MRSA."
       },
-      "trap_ar": "daptomycin.",
+      "trap_ar": "فخ الامتحان: اختيار daptomycin لمجرد إنه فعال ضد MRSA في الدم والجلد.",
       "source": "Bugs & Drugs",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "MRSA pneumonia is treated with IV VANCOMYCIN or LINEZOLID. NEVER use DAPTOMYCIN for pneumonia because pulmonary surfactant binds and completely INACTIVATES daptomycin!",
+      "rule_en": "(1) High-yield PEBC trap: daptomycin is inactivated by pulmonary surfactant — NEVER use for pneumonia (great for MRSA bacteremia/endocarditis/SSTI instead!). (2) MRSA pneumonia choices: vancomycin or linezolid.",
+      "rule_ar": "(1) فخ PEBC الشهير: دواء daptomycin بيتعطل بالـ surfactant في الرئة — ممنوع للالتهاب الرئوي! (2) علاج MRSA في الرئة: vancomycin أو linezolid.",
+      "trap_en": "Exam trap: picking daptomycin (C) simply because it kills MRSA elsewhere in the body."
     },
     {
       "id": "RQ-ID-134",
@@ -7470,17 +7502,21 @@
         "E": "Reduced renal elimination (longer half-life) → extend the interval (e.g., q12h) / re-dose by AUC"
       },
       "ans": "E",
-      "why_ar": "trough عالي = تراكم.",
+      "why_ar": "ارتفاع مستوى قاع (trough) vancomycin مع علامات سمية على جرعة كل 8 ساعات معناه ضعف إخراج كلوي وتراكم الدواء (زيادة نصف العمر). التصحيح بيكون بإطالة الفترة بين الجرعات (مثلاً كل 12 ساعة) وتظبيط الجرعة حسب AUC أو trough.",
       "wrong": {
-        "A": "العكس.",
-        "B": "red man syndrome مش trough.",
-        "C": "هيزود السمية.",
-        "D": "IV؛ مالوش علاقة."
+        "A": "Increasing the dose would worsen nephrotoxicity and accumulation.\nزيادة الجرعة هتزود السمية الكلوية.",
+        "B": "Slowing infusion rate prevents red-man flushing syndrome, not high trough accumulation.\nإطالة التسريب لـ red-man مش لتراكم المستوى.",
+        "C": "Giving a loading dose to a patient with high toxic trough worsens toxicity.\nجرعة التحميل هتزود التسمم.",
+        "D": "IV vancomycin toxicity is not driven by a food interaction.\nملوش علاقة بالأكل."
       },
-      "trap_ar": "increase.",
+      "trap_ar": "فخ الامتحان: اختيار إطالة مدة التسريب (ده بيحل red-man مش تراكم الكلى!).",
       "source": "PK",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "An elevated vancomycin trough with toxicity signs on 1 g q8h indicates reduced renal elimination and drug accumulation (prolonged half-life). Fix it by EXTENDING the dosing interval (e.g., to q12h) and/or lowering the dose using AUC-guided or trough-based TDM.",
+      "rule_en": "(1) Vancomycin high trough equals accumulation/impaired renal clearance — HOLD next dose if toxic, recheck SCr/level, and EXTEND interval (or adjust via AUC).",
+      "rule_ar": "(1) ارتفاع trough لـ vancomycin = تراكم بسبب ضعف الكلى — أوقف الجرعة لو فيه سمية، راجع الكرياتينين والمستوى، وطوّل الفترة بين الجرعات.",
+      "trap_en": "Exam trap: picking 'infuse longer' (B, which fixes red-man flushing, NOT high trough accumulation!)."
     },
     {
       "id": "RQ-ID-200",
@@ -7494,17 +7530,21 @@
         "E": "Moxifloxacin first-line"
       },
       "ans": "D",
-      "why_ar": "AMMI 2021: amoxicillin high dose أو doxycycline. FQ للـ comorbidities/حساسية.",
+      "why_ar": "لمريض بالغ سليم مصاب بـ CAP خارج المستشفى بدون أمراض مزمنة أو مضاد حيوي قريب، التوجيهات بتوصي بـ amoxicillin بجرعة عالية (1 جم 3 مرات يومياً) أو doxycycline (أو ماكرولايد لو المقاومة المحلية قليلة). واحجز الفلوروكينولون للأمراض المزمنة أو الحساسية.",
       "wrong": {
-        "A": "المريض outpatient.",
-        "B": "اتسحب.",
-        "C": "تهيج معدة ومقاومة.",
-        "E": "نحتفظ بيه للأمراض المصاحبة."
+        "A": "IV ceftriaxone is unnecessary for healthy low-risk outpatient CAP.\nالمضاد الوريدي مبالغ فيه لحالة خارجية بسيطة.",
+        "B": "Telithromycin is withdrawn/avoided due to severe hepatotoxicity warnings.\nدواء telithromycin اتسحب بسبب سمية الكبد.",
+        "C": "Erythromycin TID has high GI intolerance and resistance.\nدواء erythromycin تحمله سيء ومقاومته عالية.",
+        "E": "Moxifloxacin is reserved for comorbidities or true beta-lactam allergy, not healthy first-line CAP.\nدواء moxifloxacin للحالات المزمنة أو الحساسية مش الأصحاء."
       },
-      "trap_ar": "moxifloxacin.",
+      "trap_ar": "فخ الامتحان: استخدام moxifloxacin أو ceftriaxone وريدي لحالة خارجية بسيطة.",
       "source": "AMMI CAP 2021 · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a healthy adult outpatient with CAP and NO comorbidities or recent antibiotic exposure, Canadian/ATS/IDSA guidelines recommend high-dose amoxicillin (1 g PO TID) OR doxycycline (or a macrolide where local pneumococcal resistance is low). Reserve fluoroquinolones for comorbidities or beta-lactam allergies.",
+      "rule_en": "(1) Healthy outpatient CAP: amoxicillin 1 g TID, doxycycline, or macrolide (avoid routine fluoroquinolone first-line!).",
+      "rule_ar": "(1) مريض CAP سليم خارجي: amoxicillin 1 جم 3 مرات أو doxycycline أو ماكرولايد (تجنب الفلوروكينولون كخط أول).",
+      "trap_en": "Exam trap: escalating healthy outpatient CAP straight to moxifloxacin (E) or IV ceftriaxone (A)."
     },
     {
       "id": "RQ-ID-201",
@@ -7518,17 +7558,21 @@
         "E": "Doxycycline"
       },
       "ans": "C",
-      "why_ar": "الجرعة العالية بتغطي intermediate. levofloxacin بديل.",
+      "why_ar": "جرعة amoxicillin العالية (1 جم 3 مرات يومياً) بتوصل لتركيزات عالية في الرئة بتتغلب على مقاومة S. pneumoniae المتوسطة للبنسلين، وده بيخليه الخيار الفموي المفضل مع وجود مقاومة للتتراسيكلين والماكرولايد.",
       "wrong": {
-        "A": "high-dose amoxicillin بيتغلب على المقاومة المتوسطة.",
-        "B": "macrolide resistance شائعة مع pen-intermediate.",
-        "D": "المقاومة للبنسلين غالباً معاها مقاومة للماكروليد.",
-        "E": "مقاوم."
+        "A": "Effective oral therapy IS available: high-dose amoxicillin.\nفيه علاج فموي فعال وهو جرعة amoxicillin العالية.",
+        "B": "Erythromycin is likely ineffective due to macrolide cross-resistance.\nمقاومة الماكرولايد متوقعة هنا.",
+        "D": "Azithromycin faces likely macrolide resistance.\nدواء azithromycin عرضة للمقاومة المتقاطعة.",
+        "E": "Doxycycline is excluded because tetracycline resistance is explicitly stated.\nالبكتيريا مقاومة للتتراسيكلين حسب السؤال."
       },
-      "trap_ar": "levofloxacin (صح كمان، بس احتفظ بيه).",
+      "trap_ar": "فخ الامتحان: التخلي عن amoxicillin فوراً لما تقرأ 'مقاومة متوسطة للبنسلين'.",
       "source": "AMMI · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "High-dose amoxicillin (1 g PO TID) achieves high pulmonary concentrations that overcome intermediate penicillin resistance in Streptococcus pneumoniae, making it the preferred oral choice when tetracycline/macrolide resistance is present.",
+      "rule_en": "(1) High-dose amoxicillin overcomes intermediately penicillin-resistant S. pneumoniae (MIC up to ~2 mg/L). (2) Macrolide cross-resistance makes erythromycin/azithromycin poor backups here.",
+      "rule_ar": "(1) جرعة amoxicillin العالية بتتغلب على المقاومة المتوسطة للبنسلين في S. pneumoniae. (2) المقاومة المتقاطعة بتضعف الماكرولايد هنا.",
+      "trap_en": "Exam trap: abandoning amoxicillin completely whenever 'intermediate penicillin resistance' appears."
     },
     {
       "id": "RQ-ID-215",
@@ -7542,17 +7586,21 @@
         "E": "Switch to oral gentamicin"
       },
       "ans": "A",
-      "why_ar": "aminoglycosides concentration-dependent → نحافظ على peak عالي ونطوّل الفترة (extended-interval) ونراقب trough.",
+      "why_ar": "الأمينوجليكوزيدات (زي gentamicin) قتلها للبكتيريا بيعتمد على التركيز (concentration-dependent) وليها مفعول مستمر بعد نزول المستوى. في ضعف الكلى بنحافظ على جرعة المجم/كجم عالية (للحفاظ على قمة peak فعالة) ونطوّل الفترة بين الجرعات، مع متابعة المستويات.",
       "wrong": {
-        "B": "سمية.",
-        "C": "غلط؛ بيقلل peak ويزود toxicity.",
-        "D": "بتتراكم.",
-        "E": "غلط؛ مش بتتمتص."
+        "B": "Increasing the dose in renal failure increases toxicity unnecessarily.\nزيادة الجرعة في ضعف الكلى بتزود السمية.",
+        "C": "Reducing the dose blunts the peak concentration needed for efficacy, and shortening the interval causes toxic accumulation.\nتقليل الجرعة وتقصير الفترة أسوأ خيار ممكن.",
+        "D": "Gentamicin is renally cleared and MUST be adjusted in CKD.\nلازم تعديل gentamicin في ضعف الكلى.",
+        "E": "Oral gentamicin is NOT absorbed systemically.\nدواء gentamicin الفموي مش بيُمتص في الدم."
       },
-      "trap_ar": "decrease dose زي باقي الأدوية.",
+      "trap_ar": "فخ الامتحان: تقليل جرعة المجم/كجم زي باقي الأدوية، وده بيضيع فعالية القمة.",
       "source": "TC / hospital AG nomogram · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Aminoglycosides (e.g., gentamicin) exhibit concentration-dependent killing and a strong post-antibiotic effect. In reduced renal function, KEEP the mg/kg dose high (to preserve the optimal peak/MIC ratio) and EXTEND the dosing interval (e.g., q36h or q48h), guided by serum levels.",
+      "rule_en": "(1) Concentration-dependent killing (aminoglycosides): keep mg/kg dose, EXTEND interval in CKD! (2) Contrast with time-dependent beta-lactams: generally lower dose or adjust interval to keep levels above MIC.",
+      "rule_ar": "(1) القتل المعتمد على التركيز (الأمينوجليكوزيد): حافظ على الجرعة بالمجم/كجم وطوّل الفترة بين الجرعات في ضعف الكلى!",
+      "trap_en": "Exam trap: cutting the mg/kg dose (C) and shortening the interval, which sacrifices peak efficacy and raises toxicity."
     },
     {
       "id": "RQ-ID-343",
@@ -7566,17 +7614,21 @@
         "E": "Aztreonam plus moxifloxacin"
       },
       "ans": "B",
-      "why_ar": "المحجوز في القسم: beta-lactam (ceftriaxone/cefotaxime أو ampicillin) مع macrolide، أو respiratory FQ (levofloxacin/moxifloxacin) لوحده. IV في الأول للمرضى الشديد لأن الامتصاص والتركيز أسرع وأضمن.",
+      "why_ar": "البالغين المحجوزين في قسم عادي (مش عناية مركزة) بالتهاب رئوي (CAP) بياخدوا ceftriaxone وريدي مع azithromycin، أو فلوروكينولون تنفسي لوحده (levofloxacin أو moxifloxacin).",
       "wrong": {
-        "A": "Vancomycin لوحده مش بيغطي atypicals وgram-negatives.",
-        "C": "Amoxicillin لوحده للمرضى الخارجي الخفيف مش للمحجوز شديد.",
-        "D": "Macrolide لوحده مش كافي للمحجوز (مقاومة pneumococcus).",
-        "E": "Aztreonam بيغطي gram-negative بس ومش ضروري مع FQ."
+        "A": "Vancomycin alone misses Gram-negatives and atypicals.\nدواء vancomycin لوحده مش كافي.",
+        "C": "Oral amoxicillin alone is inadequate for high-severity hospitalized CAP.\nدواء amoxicillin الفموي ضعيف لحالة محجوزة شديدة.",
+        "D": "Azithromycin monotherapy is inadequate for high-severity hospitalized CAP.\nدواء azithromycin لوحده غير كافي.",
+        "E": "Aztreonam plus moxifloxacin is an alternative for severe beta-lactam anaphylaxis, not the standard first-line non-allergic regimen.\nالمزيج ده للحساسية الشديدة مش الخط الأول العادي."
       },
-      "trap_ar": "اختيار تركيبة beta-lactam + FQ (ازدواج غير ضروري).",
+      "trap_ar": "فخ الامتحان: اختيار دواء فموي بسيط لحالة شديدة محجوزة أو ازدواج غير ضروري.",
       "source": "AMMI Canada / IDSA-ATS 2019 CAP · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Adults hospitalized on a medical ward (non-ICU) with CAP receive empiric IV ceftriaxone (or cefotaxime/ampicillin) PLUS azithromycin (macrolide), OR a respiratory fluoroquinolone (levofloxacin/moxifloxacin) alone.",
+      "rule_en": "(1) Inpatient non-ICU CAP: beta-lactam + macrolide OR respiratory FQ alone — do NOT unnecessarily combine beta-lactam + FQ unless ICU/severe.",
+      "rule_ar": "(1) قسم عادي لـ CAP: بيتا لاكتام مع ماكرولايد أو فلوروكينولون تنفسي لوحده.",
+      "trap_en": "Exam trap: choosing beta-lactam plus FQ unnecessarily or oral amoxicillin alone (C) for high-severity admitted CAP."
     },
     {
       "id": "RQ-ID-349",
@@ -7590,17 +7642,21 @@
         "E": "Doxycycline"
       },
       "ans": "D",
-      "why_ar": "HAP/VAP متأخر مع عوامل خطر MDR → نغطي Pseudomonas: piperacillin-tazobactam أو cefepime أو meropenem (+ تغطية MRSA لو فيه خطر). Amoxicillin/cefazolin/azithro مش بيغطوا Pseudomonas.",
+      "why_ar": "الالتهاب الرئوي المرتبط بالمستشفى أو جهاز التنفس (HAP/VAP) بعد 6 أيام في العناية مع خطر Pseudomonas محتاج بيتا لاكتام مضاد لـ Pseudomonas: piperacillin-tazobactam أو cefepime أو meropenem (مع تغطية MRSA لو فيه عوامل خطر).",
       "wrong": {
-        "A": "Amoxicillin مش بيغطي Pseudomonas أو gram-negatives المستشفى.",
-        "B": "Azithromycin لوحده مش كافي لـ HAP.",
-        "C": "Cefazolin مش بيغطي Pseudomonas.",
-        "E": "Doxycycline مش بيغطي Pseudomonas."
+        "A": "Amoxicillin does not cover Pseudomonas.\nدواء amoxicillin مش بيغطي Pseudomonas.",
+        "B": "Azithromycin alone does not cover Pseudomonas.\nدواء azithromycin مش بيغطي Pseudomonas.",
+        "C": "Cefazolin lacks antipseudomonal activity.\nدواء cefazolin مش بيغطي Pseudomonas.",
+        "E": "Doxycycline does not cover Pseudomonas.\nدواء doxycycline مش بيغطي Pseudomonas."
       },
-      "trap_ar": "علاج HAP زي CAP.",
+      "trap_ar": "فخ الامتحان: علاج التهاب رئوي في العناية كأنه عدوى مجتمعية بسيطة.",
       "source": "IDSA/ATS HAP-VAP 2016 · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Hospital-acquired/ventilator-associated pneumonia (HAP/VAP) occurring 6 days into ICU stay with Pseudomonas risk requires an antipseudomonal beta-lactam: piperacillin-tazobactam, cefepime, or meropenem (plus MRSA coverage if risk factors exist).",
+      "rule_en": "(1) Late-onset HAP/VAP with Pseudomonas risk: pip-tazo, cefepime, or meropenem. (2) Amoxicillin, cefazolin, azithromycin, and doxycycline ALL miss Pseudomonas.",
+      "rule_ar": "(1) علاج HAP/VAP المتأخر: pip-tazo أو cefepime أو meropenem. (2) كل الباقي مش بيغطي Pseudomonas.",
+      "trap_en": "Exam trap: treating late ICU HAP like community-acquired pneumonia."
     },
     {
       "id": "RQ-ID-352",
@@ -7614,17 +7670,21 @@
         "E": "Serum creatinine and vancomycin levels (AUC or trough)"
       },
       "ans": "E",
-      "why_ar": "Vancomycin سُمّيته الأساسية nephrotoxicity، والجرعة بتتظبط على مستوى الدم (AUC-guided أو trough). عشان كده نتابع الكرياتينين والـ levels.",
+      "why_ar": "لأن vancomycin الوريدي بيخرج عن طريق الكلى وخطره الأساسي هو سمية الكلى، أهم متابعة هي الكرياتينين في الدم (وظائف الكلى) ومستوى vancomycin في الدم (AUC أو trough).",
       "wrong": {
-        "A": "Lipase مالوش علاقة بـ vancomycin.",
-        "B": "مفيش تأثير مهم على الغدة الدرقية.",
-        "C": "Vancomycin مش معروف بسُمّية كبدية مهمة؛ الكلى هي المشكلة.",
-        "D": "Vancomycin مالوش تأثير على السكر يستدعي متابعة كده."
+        "A": "Serum lipase monitors pancreatitis, not IV vancomycin.\nالليبيز للبنكرياس مش vancomycin.",
+        "B": "Thyroid function is unrelated to IV vancomycin.\nالغدة الدرقية ملهاش علاقة بـ vancomycin.",
+        "C": "Vancomycin is renally cleared; SCr and serum levels matter far more than weekly LFTs.\nالكلى ومستوى الدواء هم الأساس مش الكبد.",
+        "D": "Routine QID blood glucose is for diabetes/dysglycemia drugs, not vancomycin.\nالسكر مش المتابعة الأساسية لـ vancomycin."
       },
-      "trap_ar": "اختيار LFTs لأنها \"متابعة عامة\" بدل الكلى مع المستوى.",
+      "trap_ar": "فخ الامتحان: اختيار إنزيمات الكبد كمتابعة عامة ونسيان الكلى ومستوى الدواء.",
       "source": "Vancomycin monograph / ASHP-IDSA 2020 AUC consensus · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because IV vancomycin is renally cleared and carries a significant nephrotoxicity risk, the most important monitoring is SERUM CREATININE (renal function) AND vancomycin serum levels (AUC-guided or trough targeting efficacy while minimizing kidney injury).",
+      "rule_en": "(1) Vancomycin bacteremia monitoring: SCr/CrCl regularly, AUC/MIC (target 400 to 600) or trough, infusion rate >= 60 min/g, and clinical response/repeat blood cultures.",
+      "rule_ar": "(1) متابعة vancomycin في عدوى الدم: الكرياتينين، مستوى الدواء (AUC أو trough)، ومعدل التسريب، ومزارع الدم المتكررة.",
+      "trap_en": "Exam trap: picking weekly LFTs (C) as a generic monitoring guess."
     },
     {
       "id": "RQ-ID-090",
@@ -12840,5 +12900,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 429
+  "goldEnrichedCount": 444
 }
