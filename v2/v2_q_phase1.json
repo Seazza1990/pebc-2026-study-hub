@@ -73,20 +73,21 @@
         "E": "≥120/70"
       },
       "ans": "C",
-      "why_ar": "تحديث Hypertension Canada 2025: التشخيص ≥130/80 ملم زئبق والهدف SBP <130 ملم زئبق لجميع البالغين (وبخاصة السكري والخطر القلبي العالي)، والخط الأول تركيبة دوائية مزدوجة منخفضة الجرعة في قرص واحد (SPC).",
+      "why_ar": "حسب تحديث Hypertension Canada 2025 وDiabetes Canada، تشخيص ارتفاع الضغط يبدأ من 130/80 ملم زئبق أو أعلى.\nفي مرضى السكري، الهدف المطلوب هو ضغط أقل من 130/80 ملم زئبق طالما المريض متحمله.\nالخط الأول في العلاج الدوائي عند اللزوم بيكون غالبًا قرص مركّب من جرعتين منخفضتين (SPC).",
       "wrong": {
-        "A": "ده حد القياس المنزلي العام مش السكري.",
-        "B": "عالي جدًا.",
-        "D": "ده الحد العام مش السكري.",
-        "E": "واطي؛ الحد 130/80."
+        "A": "135/85 mmHg is an older home-BP reference, not the Canadian diabetes diagnostic threshold.\nده حد قياس منزلي قديم، مش حد تشخيص الضغط في السكري بكندا.",
+        "B": "160/100 mmHg is far too high and delays protection against stroke and nephropathy.\nرقم عالي جدًا وبيأخّر حماية المريض من الجلطات والكلى.",
+        "D": "140/90 mmHg is the outdated general cutoff replaced by Hypertension Canada 2025.\nده الحد القديم العام اللي اتغير في تحديث كندا 2025 إلى 130/80.",
+        "E": "120/70 mmHg is lower than the diagnostic threshold of 130/80 mmHg.\nده أقل من حد التشخيص اللي بيبدأ عند 130/80."
       },
-      "trap_ar": "140/90.",
+      "trap_ar": "إياك تعتمد على الحد القديم 140/90 ملم زئبق، لأنه بيأخّر علاج مريض السكري المعرض لخطر قلبي عالي.",
       "source": "Hypertension Canada",
       "flag2026": true,
       "auditNote": "Hypertension Canada 2025 update: Dx ≥130/80 mmHg, target SBP <130 mmHg, 1st-line low-dose 2-drug SPC!",
-      "why_en": "Hypertension Canada 2025 and Diabetes Canada define hypertension as BP ≥ 130/80 mmHg with a target SBP < 130 mmHg (< 130/80 mmHg in diabetes).",
-      "rule_en": "HTN Canada 2025: dx ≥ 130/80 mmHg; diabetes BP target < 130/80 mmHg.",
-      "trap_en": "Using the older 140/90 cutoff delays treatment in high-risk diabetic patients!"
+      "why_en": "Per Hypertension Canada 2025 and Diabetes Canada, hypertension is diagnosed at BP 130/80 mmHg or higher.\nIn adults with diabetes, the recommended target BP is below 130/80 mmHg when tolerated.",
+      "rule_en": "Hypertension Canada 2025 diagnoses hypertension at 130/80 mmHg or higher.\nFor patients with diabetes, target BP below 130/80 mmHg.",
+      "trap_en": "Do not apply the older 140/90 mmHg cutoff, which delays therapy in high-risk patients with diabetes.",
+      "rule_ar": "تحديث الضغط الكندي 2025 يشخّص ارتفاع الضغط عند 130/80 ملم زئبق أو أعلى.\nولمريض السكري، الهدف المطلوب هو ضغط أقل من 130/80 ملم زئبق."
     },
     {
       "id": "RQ-CVS-045",
@@ -128,20 +129,21 @@
         "E": "Ignore if home BP good"
       },
       "ans": "C",
-      "why_ar": "asymptomatic = urgency مش emergency.",
+      "why_ar": "قراءة ضغط مؤكدة 180/110 بدون أي أعراض تلف أعضاء هي ضغط عالي بدون طوارئ (urgency) مش emergency.\nالقرار الصحيح هو تحويل المريض للطبيب خلال أيام لتقييمه وتعديل الأدوية الفموية.\nلو ظهرت أعراض خطورة (ألم صدر، ضيق نفس، ضعف عصبي، تشويش، أو تغير في الرؤية)، نحوله للطوارئ فورًا.",
       "wrong": {
-        "A": "نزول مفاجئ للضغط = stroke/MI؛ ممنوع.",
-        "B": "تأخير خطير مع ضغط 180/110.",
-        "D": "الطوارئ لو فيه أعراض ضرر أعضاء؛ هنا مفيش.",
-        "E": "قراءة عالية جداً لازم تقييم."
+        "A": "Sublingual nifedipine causes unpredictable rapid BP drops that risk stroke and myocardial ischemia.\nنيفيديبين تحت اللسان بينزّل الضغط فجأة وممكن يعمل جلطة، وممنوع تمامًا.",
+        "B": "Waiting 6 months is dangerously slow for a confirmed BP of 180/110 mmHg.\nالانتظار 6 شهور تأخير خطير مع ضغط 180/110.",
+        "D": "Calling 911 is required when acute target-organ damage symptoms are present, not in asymptomatic elevation.\nالطوارئ و911 لما يكون في أعراض تلف أعضاء؛ هنا المريض بدون أعراض.",
+        "E": "A confirmed reading of 180/110 mmHg must never be ignored and requires prompt evaluation.\nقراءة 180/110 عالية جدًا ولازم تقييم طبي قريب."
       },
-      "trap_ar": "SL nifedipine.",
+      "trap_ar": "إياك تنصح بنيفيديبين تحت اللسان لأنه بيوقّع الضغط فجأة وممكن يعمل جلطة في المخ أو القلب.",
       "source": "Hypertension Canada ⚑",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
-      "why_en": "Asymptomatic severe BP (180/110 mmHg) with NO acute target-organ damage is hypertensive urgency — arrange prompt physician follow-up within days, NOT rapid IV lowering or sublingual nifedipine!",
-      "rule_en": "Severe BP ≥ 180/120: WITH organ damage = Emergency (ED/IV); WITHOUT = Urgency (oral adjustment & prompt MD follow-up).",
-      "trap_en": "Don't panic and recommend sublingual nifedipine — rapid drops risk watershed stroke!"
+      "why_en": "Confirmed BP 180/110 mmHg with NO symptoms of acute target-organ damage is severe asymptomatic hypertension (urgency), NOT a hypertensive emergency.\nArrange prompt physician follow-up within days rather than rapid IV lowering or sublingual nifedipine.",
+      "rule_en": "Severe BP 180/120 mmHg or higher is classified by acute target-organ damage.\nWhen organ damage symptoms are present, classify as hypertensive emergency and send to the ED for controlled IV lowering.\nWhen there are NO symptoms, classify as urgency and arrange prompt outpatient physician follow-up.",
+      "trap_en": "Do not panic and recommend sublingual nifedipine because rapid BP drops risk watershed stroke and myocardial ischemia.",
+      "rule_ar": "الضغط العالي الشديد (180/120 فأكثر) بيتحدد علاجه حسب وجود أعراض تلف أعضاء حيوية.\nلو في أعراض تلف أعضاء، دي طوارئ ضغط (emergency) والمريض يروح الطوارئ فورًا.\nولو مفيش أي أعراض، دي حالة urgency وتتحوّل للطبيب خلال أيام لمتابعة وضبط الأقراص."
     },
     {
       "id": "RQ-CVS-051",
@@ -336,7 +338,7 @@
       "auditNote": "",
       "why_en": "A cuff that is too large for the patient's arm underestimates arterial occlusion pressure, producing a FALSELY LOW BP reading.",
       "rule_en": "Cuff-size rule: too SMALL = falsely HIGH; too LARGE = falsely LOW. Bladder length ~80% and width ~40% of arm circumference.",
-      "rule_ar": "احفظها: كم صغير = قراءة عالية غلط | كم كبير = قراءة واطية غلط.",
+      "rule_ar": "احفظ قاعدة مقاس الكاف بسرعة:\nكاف صغير أوي يعطي قراءة عالية كاذبة.\nكاف كبير أوي يعطي قراءة واطية كاذبة.",
       "trap_en": "Mixing up direction of cuff-size error vs other measurement errors (which almost all push BP UP)."
     },
     {
@@ -379,20 +381,21 @@
         "E": "Losartan"
       },
       "ans": "B",
-      "why_ar": "beta-blocker lipophilic (propranolol) ⚑ الدليل ضعيف بس ده المعروف في الامتحان.",
+      "why_ar": "حاصرات بيتا المحبة للدهون (وأشهرها بروبرانولول) بتعدّي حاجز المخ بسهولة أكتر من الأنواع المحبة للماء.\nعلشان كده في الامتحان هي الإجابة الكلاسيكية المرتبطة بالإرهاق والأحلام المزعجة وأعراض الاكتئاب (ملاحظة علمية: الدليل الحديث على علاقتها المباشرة بالاكتئاب ضعيف نوعًا ما).",
       "wrong": {
-        "A": "أثره الكحة.",
-        "C": "أثره الأملاح.",
-        "D": "أثره تورم الرجلين.",
-        "E": "مش مرتبط بالاكتئاب."
+        "A": "Ramipril (an ACE inhibitor) is classically associated with dry cough and hyperkalemia, not depression.\nراميبريل عرض جانبي شهير ليه الكحة الجافة وارتفاع البوتاسيوم مش الاكتئاب.",
+        "C": "Hydrochlorothiazide causes electrolyte shifts (low Na+ and K+) and gout, not CNS depression.\nالهيدروكلوروثيازيد بيأثر على الأملاح واليوريك أسيد مش الاكتئاب.",
+        "D": "Amlodipine causes peripheral ankle edema, flushing, and headache, not depressive symptoms.\nالأملوديبين بيعمل تورم كاحل وصداع مش اكتئاب.",
+        "E": "Losartan (an ARB) is not classically associated with depressive symptoms.\nلوسارتان مش مرتبط بالاكتئاب."
       },
-      "trap_ar": "clonidine/methyldopa لو موجودين.",
+      "trap_ar": "خلي بالك إن بروبرانولول غير انتقائي فممنوع في الربو؛ ولو لقيت كلونيدين أو ميثيل دوبا في الاختيارات فهما كمان مرتبطين بالاكتئاب.",
       "source": "⚑ older literature",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
-      "why_en": "Lipophilic beta-blockers (classically propranolol) cross the blood-brain barrier more readily and are classically associated with fatigue, vivid dreams, and depressive symptoms (note modern causal evidence is modest).",
-      "rule_en": "Lipophilic BB (propranolol) = CNS SEs (fatigue, vivid dreams, depression); hydrophilic = less CNS entry.",
-      "trap_en": "Always watch for asthma bronchospasm too — propranolol is non-selective!"
+      "why_en": "Lipophilic beta-blockers (classically propranolol) cross the blood-brain barrier more readily than hydrophilic agents.\nIn exams, propranolol is the classic choice linked with fatigue, vivid dreams, and depressive symptoms (note that modern causal evidence for depression is modest).",
+      "rule_en": "Lipophilic beta-blockers such as propranolol enter the CNS more readily and cause fatigue, vivid dreams, and classic exam-tested depressive symptoms.\nHydrophilic beta-blockers (such as atenolol) enter the CNS less.",
+      "trap_en": "Also remember propranolol is non-selective, so avoid it in asthma; if clonidine or methyldopa appear as options, they also cause depression.",
+      "rule_ar": "حاصرات بيتا المحبة للدهون (زي بروبرانولول) بتدخل المخ أكتر، فبترتبط بالإرهاق والأحلام المزعجة والاكتئاب في أسئلة الامتحان.\nأما الأنواع المحبة للماء فدخولها للمخ أقل."
     },
     {
       "id": "RQ-CVS-105",
@@ -474,8 +477,8 @@
       "flag2026": false,
       "auditNote": "",
       "why_en": "ACEi-induced dry cough is mediated by bradykinin accumulation (class effect). Switching to an ARB preserves RAAS blockade without inhibiting bradykinin breakdown.",
-      "rule_en": "ACEi dry cough = bradykinin class effect → switch to an ARB. Note: switching to another ACEi will NOT stop the cough; antitussives fail.",
-      "rule_ar": "كحة ACEi = bradykinin → بدّل لـ ARB (تغيير لـ ACEi تاني أو أخذ دواء كحة مش بيحلها).",
+      "rule_en": "ACE inhibitor-induced dry cough is caused by bradykinin buildup, so switch the patient to an ARB.\nDo not switch to another ACE inhibitor because dry cough is a class effect.\nDo not treat it with antitussives because they do not address bradykinin.",
+      "rule_ar": "الكحة الجافة من أدوية ACEi سببها تراكم البراديكينين، فالقرار في الامتحان هو التحويل إلى ARB.\nلا تغيّر لـ ACEi تاني لأنها عرض جانبي للعيلة كلها.\nولا تعالجها بدواء كحة لأن ده مش بيحل سبب البراديكينين.",
       "trap_en": "Picking another ACEi or masking the symptom with dextromethorphan/codeine instead of fixing the drug class."
     },
     {
@@ -531,7 +534,7 @@
       "auditNote": "",
       "why_en": "An S3 ventricular gallop (rapid filling into a stiff/volume-overloaded LV) is a classic sign of decompensated systolic heart failure and poor prognosis in adults > 40 years.",
       "rule_en": "Heart sound quick ID: S1/S2 = normal; S3 = volume overload / HF poor prognosis; S4 = stiff ventricle (HTN/LVH); opening snap = mitral stenosis.",
-      "rule_ar": "تمييز أصوات القلب: S1 وS2 طبيعيان | S3 فشل قلب واحتقان | S4 تيبس بطين/ضغط | opening snap ضيق صمام ميتراالي.",
+      "rule_ar": "تمييز أصوات القلب في الامتحان:\nصوتا S1 وS2 طبيعيان.\nصوت S3 يظهر مع فشل القلب واحتقان السوائل.\nصوت S4 يظهر مع تيبّس البطين وارتفاع الضغط.\nصوت opening snap يميز ضيق الصمام الميترالي.",
       "trap_en": "Confusing opening snap or ejection click with heart-failure ventricular gallop."
     },
     {
@@ -782,7 +785,7 @@
       "flag2026": false,
       "auditNote": "",
       "why_en": "Felodipine is a dihydropyridine (DHP) CCB that causes peripheral arterial vasodilation with minimal direct SA/AV nodal depression, leading to reflex sympathetic tachycardia.",
-      "rule_en": "DHP-CCBs (-dipines) = vascular selective → reflex tachycardia + ankle edema. Non-DHPs (diltiazem, verapamil) = nodal selective → bradycardia/AV block.",
+      "rule_en": "Dihydropyridine CCBs (-dipines) are vascular-selective and cause reflex tachycardia and peripheral ankle edema.\nNon-dihydropyridine CCBs (diltiazem and verapamil) are nodal-selective and cause bradycardia and AV block.",
       "rule_ar": "DHP-CCBs (-dipine) = توسع شرايين وتسرّع نبض وتورم كاحل. Non-DHPs = تبطيء ضربات القلب.",
       "trap_en": "Treating all CCBs as if they have identical heart-rate effects."
     },
@@ -838,8 +841,8 @@
       "flag2026": false,
       "auditNote": "",
       "why_en": "Among the listed lifestyle changes, the DASH diet lowers systolic BP the MOST (~11 mmHg SBP reduction). Smoking cessation is crucial for overall CV mortality/events but produces minimal sustained drop in chronic BP numbers.",
-      "rule_en": "Read the exact outcome asked: BP mmHg drop → DASH (~11 mmHg), weight loss (~1 mmHg/kg), sodium reduction, exercise. Overall CV/mortality drop → smoking cessation #1.",
-      "rule_ar": "ركّز السؤال بيسأل عن إيه: خفض رقم الضغط ← DASH الأول؛ تقليل خطر الوفاة والجلطات ← وقف التدخين الأول.",
+      "rule_en": "Read the exact outcome the question asks for.\nWhen asked for the biggest mmHg BP reduction, pick DASH diet (about 11 mmHg), weight loss (about 1 mmHg/kg), sodium reduction, and exercise.\nWhen asked for the biggest overall CV and mortality reduction, pick smoking cessation first.",
+      "rule_ar": "ركّز السؤال طالب أنهي نتيجة بالظبط:\nلو سأل عن أكبر خفض في رقم الضغط (mmHg)، اختار نظام DASH الأول.\nلو سأل عن أكبر تقليل في خطر الوفاة والجلطات القلبية عمومًا، اختار وقف التدخين الأول.",
       "trap_en": "Reflexively choosing smoking cessation because it is the 'most important overall health change' without noticing the capitalized BLOOD PRESSURE target."
     },
     {
@@ -882,7 +885,7 @@
         "E": "Unnecessary drug therapy"
       },
       "ans": "D",
-      "why_ar": "جرعة HCTZ 50 mg فوق السقف الفعّال للضغط (12.5–25 mg/يوم)، فبتزود نقص البوتاسيوم والآثار الجانبية بأقل فايدة إضافية → الدواء جرعته عالية.",
+      "why_ar": "جرعة هيدروكلوروثيازيد 50 مجم يوميًا أعلى من السقف الفعّال للضغط (12.5 إلى 25 مجم)، فبتزود نقص البوتاسيوم والآثار الجانبية بأقل فائدة إضافية، وده معناه إن الجرعة عالية زيادة.",
       "wrong": {
         "A": "Hypokalemia reflects excessive thiazide dose, not underdosing.\nنقص البوتاسيوم من جرعة عالية مش واطية.",
         "B": "Amlodipine does not alter potassium — there is no DDI here.\namlodipine مبيأثرش على البوتاسيوم.",
@@ -893,7 +896,7 @@
       "source": "Hypertension Canada 2020/2025 · recall May 2015",
       "flag2026": false,
       "auditNote": "",
-      "why_en": "Hydrochlorothiazide 50 mg/day exceeds its flat antihypertensive dose-response ceiling (12.5–25 mg/day), adding marked hypokalemia/metabolic adverse effects with minimal extra BP lowering → 'Dose too high'.",
+      "why_en": "Hydrochlorothiazide 50 mg/day exceeds its flat antihypertensive dose-response ceiling (12.5 to 25 mg/day), adding marked hypokalemia and metabolic adverse effects with minimal extra BP lowering, which means the dose is too high.",
       "rule_en": "HCTZ HTN ceiling = 25 mg/day (12.5–25 mg). Above 25 mg, lower dose (or switch to chlorthalidone/indapamide) and optimize combination therapy rather than pushing HCTZ to 50 mg.",
       "rule_ar": "سقف HCTZ للضغط هو 25 mg/يوم؛ فوق كده قلل الجرعة أو بدّل لـ indapamide/chlorthalidone.",
       "trap_en": "Blaming a fictitious HCTZ–amlodipine interaction instead of catching the supratherapeutic 50 mg HCTZ dose."
@@ -1078,20 +1081,21 @@
         "E": "Just stop smoking"
       },
       "ans": "A",
-      "why_ar": "ضغط عالي جداً من غير أعراض = تقييم طبي سريع (أيام). لو فيه أعراض (ألم صدر، ضيق نفس، صداع شديد، ضعف، تغير نظر) = طوارئ فوراً.",
+      "why_ar": "ضغط عالي جدًا (175/110) من غير أي أعراض خطيرة محتاج تقييم طبي قريب خلال أيام مش طوارئ فورية.\nأما لو ظهرت أعراض تلف أعضاء (ألم صدر، ضيق نفس، صداع شديد، ضعف، أو تغير نظر) يبقى المريض يروح الطوارئ فورًا.",
       "wrong": {
-        "B": "غلط: من غير أعراض تلف أعضاء الطوارئ مش لازمة، وتنزيل الضغط بسرعة ممكن يضر.",
-        "C": "غلط: تقليل الملح مهم بس لوحده مش كفاية لضغط بالارتفاع ده.",
-        "D": "غلط: المهدئ بيخبي المشكلة ومش علاج للضغط.",
-        "E": "غلط: وقف التدخين مهم بس مش كفاية؛ لازم تقييم طبي."
+        "B": "Without target-organ damage symptoms, immediate ER care is unnecessary and rapid lowering can cause harm.\nبدون أعراض تلف أعضاء، الطوارئ مش لازمة والتنزيل السريع ممكن يضر المريض.",
+        "C": "Reducing salt is helpful long term, but lifestyle alone is not enough for BP of 175/110 mmHg.\nتقليل الملح مفيد، لكنه لوحده مش كفاية مع ضغط 175/110.",
+        "D": "Anxiolytics mask anxiety without treating severe underlying hypertension.\nالمهدئ بيخبي القلق ومش بيعالج ارتفاع الضغط نفسه.",
+        "E": "Smoking cessation reduces overall CV risk, but it does not replace prompt medical evaluation for BP 175/110 mmHg.\nوقف التدخين مهم للقلب، لكنه مش كفاية لوحده ولازم تقييم طبي سريع."
       },
-      "trap_ar": "إرسال أي ضغط عالي للطوارئ.",
+      "trap_ar": "لازم تسأل الأول عن ألم الصدر، ضيق النفس، الصداع الشديد أو التشويش، والضعف المفاجئ قبل ما تقول للمريض يتابع بالعيادة.",
       "source": "Hypertension Canada (hypertensive urgency/emergency) ⚑ · recall May 2014",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
-      "why_en": "Confirmed BP 175/110 mmHg with zero red-flag symptoms (no chest pain, dyspnea, neuro deficit, or vision loss) warrants prompt physician assessment within days, NOT 911/ED unless symptoms develop.",
-      "rule_en": "Red-flag symptoms decide ED vs prompt outpatient MD referral when BP is markedly elevated.",
-      "trap_en": "Always screen for chest pain, SOB, headache/confusion, and focal weakness first!"
+      "why_en": "Confirmed BP 175/110 mmHg with zero red-flag symptoms (no chest pain, dyspnea, neuro deficit, severe headache, or vision loss) warrants prompt physician assessment within days.\nImmediate ER care is reserved for patients with symptoms of acute target-organ damage.",
+      "rule_en": "When blood pressure is markedly elevated, red-flag symptoms determine ER versus prompt outpatient referral.\nWithout symptoms, refer to the physician promptly within days; with organ-damage symptoms, send to the ER immediately.",
+      "trap_en": "Always screen for chest pain, shortness of breath, confusion or severe headache, and focal weakness before choosing outpatient follow-up.",
+      "rule_ar": "لما الضغط يكون مرتفع جدًا، وجود أعراض خطورة هو اللي بيحدد القرار بين الطوارئ وتحويل الطبيب خلال أيام.\nبدون أعراض: تحويل قريب للطبيب. مع أعراض تلف أعضاء: طوارئ فورًا."
     },
     {
       "id": "RQ-CVS-258",
@@ -1105,20 +1109,21 @@
         "E": "Less than 140/90 mmHg"
       },
       "ans": "B",
-      "why_ar": "Diabetes Canada وHypertension Canada 2025: هدف الضغط في السكري <130/80 ملم زئبق (والعتبة العامة الجديدة في كندا 2025 هي التشخيص ≥130/80 والهدف SBP <130 لجميع البالغين بدل 140/90 القديمة!).",
+      "why_ar": "حسب Diabetes Canada وHypertension Canada 2025، هدف الضغط لمرضى السكري هو أقل من 130/80 ملم زئبق.\nوكمان التحديث الكندي الجديد لسنة 2025 خلّى التشخيص عند 130/80 والهدف الانقباضي أقل من 130 لكل البالغين بدل الحد القديم 140/90.",
       "wrong": {
-        "A": "غلط: الانبساطي 95 عالي جداً ومش هدف.",
-        "C": "غلط: 150/90 قريب من هدف SBP عند بعض كبار السن في أمريكا، مش كندا للسكر.",
-        "D": "غلط: 125/75 كان هدف قديم لبعض حالات الكلى، مش الهدف الحالي.",
-        "E": "غلط: 140/90 هدف عموم الناس مش مرضى السكر."
+        "A": "A diastolic BP of 95 mmHg is far too high and is not a target.\nالانبساطي 95 عالي جدًا ومش هدف علاجي.",
+        "C": "150/90 mmHg is an older US threshold for some older adults, not the Canadian diabetes target.\n150/90 هدف قديم لبعض كبار السن في أمريكا، مش هدف السكري في كندا.",
+        "D": "125/75 mmHg is an outdated renal target and is not the current diabetes goal.\n125/75 كان هدف قديم لبعض حالات الكلى، ومش الهدف الحالي.",
+        "E": "140/90 mmHg is outdated in Canada 2025 and too high for diabetes.\n140/90 حد قديم واتلغى في كندا 2025 ومش مناسب للسكري."
       },
-      "trap_ar": "تحديث كندا 2025: عتبة 140/90 العامة قديمة — الآن التشخيص ≥130/80 والهدف SBP <130 للجميع (وبخاصة السكري والخطر القلبي العالي).",
+      "trap_ar": "ما تتلخبطش بين التحديث الكندي 2025 وبين هدف 140/90 القديم.",
       "source": "Diabetes Canada CPG (Treatment of hypertension); Hypertension Canada · recall May 2014",
       "flag2026": true,
       "auditNote": "Updated to Hypertension Canada 2025 (replaced older general <140/90 wording with Dx ≥130/80 & target SBP <130 mmHg!).",
-      "why_en": "Canadian guidelines (Diabetes Canada / Hypertension Canada 2025) target BP < 130/80 mmHg in adults with diabetes when well tolerated.",
-      "rule_en": "Diabetes + HTN Canadian target = < 130/80 mmHg (HTN Canada 2025 universal SBP < 130 mmHg).",
-      "trap_en": "Don't confuse with older European 140/90 targets!"
+      "why_en": "Per Diabetes Canada and Hypertension Canada 2025, the target blood pressure for adults with diabetes is below 130/80 mmHg when well tolerated.",
+      "rule_en": "In Canada, adults with diabetes target BP below 130/80 mmHg.\nHypertension Canada 2025 also sets a universal systolic target below 130 mmHg for all adults.",
+      "trap_en": "Do not confuse Canadian guidelines with older 140/90 mmHg targets.",
+      "rule_ar": "في كندا، هدف الضغط لمريض السكري أقل من 130/80 ملم زئبق.\nوتحديث Hypertension Canada 2025 خلّى الهدف الانقباضي أقل من 130 لكل البالغين."
     },
     {
       "id": "RQ-CVS-259",
@@ -1300,20 +1305,21 @@
         "E": "Less than 150/90 mmHg"
       },
       "ans": "C",
-      "why_ar": "تحديث Hypertension Canada 2025: التشخيص ≥130/80 ملم زئبق، والهدف SBP <130 ملم زئبق لكل البالغين (وبخاصة السكري والخطر القلبي العالي)، والخط الأول تركيبة دوائية مزدوجة منخفضة الجرعة في قرص واحد (SPC)!",
+      "why_ar": "حسب تحديث Hypertension Canada 2025 وDiabetes Canada، مريضة سكري عمرها 52 سنة وضغطها 150/94 هدفها أقل من 130/80 ملم زئبق.\nالحالة دي تحتاج بداية دواء فورًا (يفضّل قرص مركّب من جرعتين منخفضتين SPC) مع نمط الحياة.",
       "wrong": {
-        "A": "140/90 كانت العتبة العامة القديمة قبل تحديث Hypertension Canada 2025 (الآن الهدف <130/80 أو SBP <130 للجميع).",
-        "B": "125/75 كان هدف قديم لبعض أمراض الكلى، ومش الهدف الحالي.",
-        "D": "أقل من 120/70 مش هدف موصى بيه وممكن يزوّد الأعراض الجانبية.",
-        "E": "أقل من 150/90 هدف قديم لكبار السن في إرشادات أمريكية، مش كندي."
+        "A": "140/90 mmHg was the old general threshold before Hypertension Canada 2025 updated it to below 130/80.\n140/90 كانت العتبة العامة القديمة قبل تحديث كندا 2025.",
+        "B": "125/75 mmHg is an outdated renal target and not the current standard goal.\n125/75 هدف قديم لبعض حالات الكلى ومش الهدف الحالي.",
+        "D": "Below 120/70 mmHg is unnecessarily low as a general target and may increase adverse effects.\nأقل من 120/70 منخفض زيادة وممكن يزود الأعراض الجانبية.",
+        "E": "Below 150/90 mmHg is an older US threshold for some older adults, not a Canadian diabetes target.\nأقل من 150/90 هدف أمريكي قديم مش كندي."
       },
-      "trap_ar": "تحديث كندا 2025: التشخيص ≥130/80 والهدف SBP <130 ملم زئبق لجميع البالغين (وليس فقط السكري! تم إلغاء عتبة 140/90 العامة القديمة).",
+      "trap_ar": "ما تستناش 3 إلى 6 شهور دايت لوحده مع ضغط 150/94 وسكري، وما تختارش الهدف القديم 140/90.",
       "source": "Hypertension Canada / Diabetes Canada · PharmacyPrep mock (paraphrased)",
       "flag2026": true,
       "auditNote": "Updated to Hypertension Canada 2025 across rationale, wrong-option A, and exam trap (Dx ≥130/80 & target SBP <130 mmHg!).",
-      "why_en": "Per Hypertension Canada 2025 and Diabetes Canada, target BP in a 52-year-old with T2D is < 130/80 mmHg (starting low-dose SPC upfront when BP ≥ 140/90 or ≥ 130/80 with high risk!).",
-      "rule_en": "Diabetes + BP 150/94 → immediate pharmacotherapy (low-dose SPC!) targeting < 130/80 mmHg.",
-      "trap_en": "Don't wait 3–6 months of lifestyle alone at BP 150/94 in diabetes!"
+      "why_en": "Per Hypertension Canada 2025 and Diabetes Canada, a 52-year-old woman with type 2 diabetes and BP 150/94 mmHg targets below 130/80 mmHg.\nShe qualifies for immediate pharmacotherapy (preferably a low-dose single-pill combination) alongside lifestyle changes.",
+      "rule_en": "In diabetes with BP 150/94 mmHg, start pharmacotherapy immediately (prefer low-dose single-pill combination) targeting below 130/80 mmHg.",
+      "trap_en": "Do not delay pharmacotherapy with 3 to 6 months of lifestyle alone at BP 150/94 mmHg in diabetes, and do not pick the obsolete 140/90 target.",
+      "rule_ar": "في السكري مع ضغط 150/94، ابدأ الدواء فورًا (يفضّل حبة مركّبة SPC) بهدف أقل من 130/80 ملم زئبق."
     },
     {
       "id": "RQ-CVS-304",
@@ -1423,7 +1429,7 @@
       "flag2026": false,
       "auditNote": "",
       "why_en": "Any ACEi or ARB (even combined with HCTZ) requires baseline SCr and K⁺, repeated 1–2 weeks after starting or dose increases (plus watch Na⁺/glucose/uric acid).",
-      "rule_en": "ACEi/ARB + thiazide monitoring: baseline → 1–2 wk SCr/eGFR/K⁺ (and Na⁺ for thiazide). Repeat after every dose escalation.",
+      "rule_en": "ACEi/ARB plus thiazide lab monitoring: draw baseline SCr, eGFR, and K+ (plus Na+ for thiazide), then repeat in 1 to 2 weeks.\nRepeat monitoring after every dose escalation.",
       "rule_ar": "متابعة ARB/ACEi مع thiazide: قبل البداية ثم بعد 1–2 أسبوع (كرياتينين وبوتاسيوم وصوديوم).",
       "trap_en": "Picking delayed checks (6 mo–1 y) — acute AKI or hyperkalemia/hyponatremia develops early."
     },
@@ -1507,7 +1513,7 @@
       "flag2026": false,
       "auditNote": "",
       "why_en": "Clarithromycin is a strong CYP3A4 inhibitor that significantly elevates tadalafil plasma exposure, risking severe hypotension and dizziness (compounded by candesartan). Prefer azithromycin or doxycycline, or adjust/hold tadalafil.",
-      "rule_en": "PDE5 inhibitors (tadalafil, sildenafil) are CYP3A4 substrates → strong CYP3A4 inhibitors (clarithromycin, ritonavir, ketoconazole) raise hypotension/priapism risk. Also: tadalafil + nitrates CI = 48 h!",
+      "rule_en": "PDE5 inhibitors (tadalafil, sildenafil) are CYP3A4 substrates; strong CYP3A4 inhibitors (clarithromycin, ritonavir, ketoconazole) raise hypotension and priapism risk.\nSeparate tadalafil from any nitrate by at least 48 hours (and sildenafil/vardenafil by at least 24 hours).",
       "rule_ar": "مثبطات CYP3A4 القوية (زي clarithromycin) بترفع tadalafil وتعمل هبوط ضغط. ملحوظة: فاصل tadalafil مع النترات 48 ساعة!",
       "trap_en": "Focusing on candesartan–clarithromycin (no classic DDI) and missing the strong CYP3A4–tadalafil interaction."
     },
@@ -14455,8 +14461,8 @@
       "flag2026": true,
       "auditNote": "Verified vs Hypertension Canada 2025 (Dx ≥130/80 mmHg, target SBP <130 mmHg, 1st-line low-dose 2-drug SPC!).",
       "why_en": "SCr jumped from 110 to 160 µmol/L = +45% rise (well above the 30% threshold!) in a 75-year-old smoker with PAD (strong risk factor for atherosclerotic renal artery stenosis!). Stop ramipril and refer urgently for assessment of bilateral RAS or volume depletion.",
-      "rule_en": "ACEi/ARB SCr 30% Rule: A rise ≤30% that stabilizes = expected efferent dilation → CONTINUE! A rise >30% (especially smoker/PAD/older adult!) = suspect bilateral renal artery stenosis, volume depletion, or NSAIDs → STOP/HOLD & investigate!",
-      "rule_ar": "قاعدة 30% مع ACEi/ARB: ارتفاع ≤30% واستقر ← كمل عادي. ارتفاع >30% (خصوصاً مدخن/PAD) ← اشتبه في ضيق الشريان الكلوي الثنائي ← وقّف وقيّم!",
+      "rule_en": "Apply the ACEi/ARB 30% SCr rule: when SCr rises by 30% or less and stabilizes (expected efferent dilation), continue therapy.\nWhen SCr rises by more than 30% (especially in smokers, PAD, or older adults), suspect bilateral renal artery stenosis, volume depletion, or NSAIDs, so stop or hold and investigate.",
+      "rule_ar": "طبّق قاعدة 30% مع ACEi وARB: لما ارتفاع الكرياتينين يكون 30% أو أقل ويستقر، كمّل العلاج عادي.\nلما الارتفاع يزيد عن 30% (خصوصًا مدخن أو PAD)، اشتبه في ضيق الشريان الكلوي الثنائي أو جفاف أو مسكنات، فأوقف الدواء وقيّم الحالة.",
       "trap_en": "Always CALCULATE the % rise: (160 − 110) ÷ 110 = +45.5% (>30%!), don't just eyeball 'it only went up 50 µmol/L'!"
     },
     {
@@ -14483,7 +14489,7 @@
       "flag2026": true,
       "auditNote": "Verified vs Hypertension Canada 2025 (Dx ≥130/80 mmHg, target SBP <130 mmHg, 1st-line low-dose 2-drug SPC!).",
       "why_en": "Any history of ACEi-induced angioedema prohibits ALL ACE inhibitors for life (and ARNI!). An ARB has low cross-reactivity and may be considered cautiously with specialist input and patient counseling on airway red flags.",
-      "rule_en": "ACEi Angioedema Cross-Reactivity: ACEi → ALL ACEis banned for life + ARNI banned! ARB may be tried cautiously if strongly indicated (educate on swelling/dyspnea!).",
+      "rule_en": "ACEi angioedema cross-reactivity: after true ACEi angioedema, all ACE inhibitors and ARNIs are banned for life.\nAn ARB may be tried cautiously if strongly indicated, with clear counseling on lip or tongue swelling and dyspnea.",
       "rule_ar": "الـ angioedema بتتكرر مع كل الـ ACEi ومع ARNI؛ الـ ARB تفاعله المتصالب منخفض فيُستخدم بحذر لو الحاجة ملحة.",
       "trap_en": "Treating ACEi angioedema as 'drug-specific' rather than a class-wide lifetime contraindication including ARNI!"
     },
@@ -14506,7 +14512,7 @@
         "D": "Oxybutynin (anticholinergic) worsens urinary retention in BPH and does not lower BP.\noxybutynin بيزود احتباس البول في BPH ومش بيوطّي الضغط.",
         "E": "Pseudoephedrine worsens BOTH hypertension AND BPH urinary retention!\npseudoephedrine بيسوء الضغط واحتباس البول الاتنين معاً!"
       },
-      "trap_ar": "انتبه للسؤال: «يفيد الاتنين» ← doxazosin! أما «مسن وضغطه مظبوط» ← tamsulosin.",
+      "trap_ar": "انتبه لصيغة السؤال: لو عايز دواء واحد يفيد الضغط والبروستاتا سوا، اختار دوكسازوسين.\nلو مسن وضغطه مظبوط ومش عايز هبوط ضغط انتصابي، اختار تامسولوسين.",
       "source": "PEBC 2026 Original QB (CVS-01, Dec 2026)",
       "flag2026": true,
       "auditNote": "Verified vs Hypertension Canada 2025 (Dx ≥130/80 mmHg, target SBP <130 mmHg, 1st-line low-dose 2-drug SPC!).",
@@ -14527,7 +14533,7 @@
         "E": "Indapamide + perindopril"
       },
       "ans": "B",
-      "why_ar": "جمع verapamil (أو diltiazem) مع metoprolol بيعمل تثبيط مضاعف لعقدة AV وضعف انقباض القلب ← بطء قلب شديد وإحصار AV!",
+      "why_ar": "جمع فيراباميل أو ديلتيازيم مع ميتوبرولول بيعمل تثبيط مضاعف لعقدة AV وضعف انقباض القلب، مما يؤدي إلى بطء قلب شديد وإحصار AV وهبوط ضغط.",
       "wrong": {
         "A": "Amlodipine is a dihydropyridine (DHP) CCB — primarily vascular, minimal AV-node slowing, safely paired with bisoprolol!\namlodipine آمن تماماً مع bisoprolol.",
         "C": "Ramipril + HCTZ is a classic first-line antihypertensive combo with no bradycardia risk.\nتركيبة ضغط ممتازة ومالهاش علاقة ببطء القلب.",
@@ -14538,7 +14544,7 @@
       "source": "PEBC 2026 Original QB (CVS-01, Dec 2026)",
       "flag2026": true,
       "auditNote": "Verified vs Hypertension Canada 2025 (Dx ≥130/80 mmHg, target SBP <130 mmHg, 1st-line low-dose 2-drug SPC!).",
-      "why_en": "Combining a non-DHP CCB (verapamil/diltiazem) with a beta-blocker (metoprolol) produces additive AV-node suppression and negative inotropy → severe bradycardia, AV heart block, and hypotension/HF.",
+      "why_en": "Combining a non-DHP CCB (verapamil or diltiazem) with a beta-blocker (metoprolol) causes additive AV-node suppression and negative inotropy, leading to severe bradycardia, AV heart block, and hypotension or heart failure.",
       "rule_en": "Cardiac Conduction Ban: Avoid combining non-DHP CCBs (verapamil, diltiazem) with beta-blockers. Safe alternative pair = DHP-CCB (amlodipine) + beta-blocker!",
       "rule_ar": "قاعدة التوصيل القلبي: تجنب جمع verapamil/diltiazem مع بيتا بلوكر؛ الجمع الآمن هو amlodipine مع بيتا بلوكر!",
       "trap_en": "Distinguish DHP (amlodipine/nifedipine — safe w/ BB!) from non-DHP (verapamil/diltiazem — AVOID w/ BB!)!"
@@ -14557,9 +14563,9 @@
       "ans": "B",
       "why_ar": "انقطاع clonidine يومين بيعمل ارتفاع ضغط ارتدادي خطير (192/112 مع صداع ورعشة)! أعد تشغيل clonidine فوراً ورتّب تقييم طبي عاجل في نفس اليوم — ولا توقفه أبداً فجأة (يتسحب بالتدريج).",
       "wrong": {
-        "A": "Starting metoprolol ALONE during clonidine withdrawal blocks vasodilatory beta-2 receptors, causing unopposed alpha-1 surge → WORSE crisis!\nإعطاء metoprolol لوحده بيخلّي alpha-1 تشتغل لوحدها فيرفع الضغط بجنون!",
+        "A": "Starting metoprolol alone during clonidine withdrawal blocks vasodilatory beta-2 receptors, causing unopposed alpha-1 surge and a worse crisis.\nإعطاء ميتوبرولول لوحده بيخلّي مستقبلات alpha-1 تشتغل لوحدها فيرفع الضغط بجنون.",
         "C": "Ignoring BP 192/112 with symptoms risks stroke, MI, or hypertensive emergency.\nتجاهل الضغط 192/112 مع الأعراض خطر جلطة ونزيف مخ.",
-        "D": "Sublingual nifedipine causes unpredictable precipitous drops → stroke/myocardial ischemia (BANNED for acute HTN!).\nnifedipine تحت اللسان ممنوع تماماً للضغط الحاد لأنه بيوقع الضغط فجأة!",
+        "D": "Sublingual nifedipine causes unpredictable precipitous drops risking stroke and myocardial ischemia, and is banned for acute hypertension.\nنيفيديبين تحت اللسان ممنوع تمامًا للضغط الحاد لأنه بيوقّع الضغط فجأة وممكن يعمل جلطة.",
         "E": "Adding HCTZ slowly does not reverse acute central alpha-2 rebound withdrawal.\nإضافة HCTZ مش بتعالج ارتداد clonidine الحاد."
       },
       "trap_ar": "فخ مزدوج: أوعى تختار metoprolol لوحده، وأوعى تختار nifedipine تحت اللسان!",
@@ -14567,7 +14573,7 @@
       "flag2026": true,
       "auditNote": "Verified vs Hypertension Canada 2025 (Dx ≥130/80 mmHg, target SBP <130 mmHg, 1st-line low-dose 2-drug SPC!).",
       "why_en": "Missing clonidine for 2 days triggers classic sympathetic rebound hypertension (192/112, headache, tremor) — restart clonidine promptly and arrange urgent same-day evaluation! Never stop clonidine abruptly (taper over 2–4 days+).",
-      "rule_en": "Clonidine Rebound Rule: Abrupt stop → severe sympathetic surge! WORSE if patient is on a beta-blocker alone (unopposed alpha-1 vasoconstriction!). Restart clonidine; if stopping a BB + clonidine combo, stop BB FIRST then taper clonidine.",
+      "rule_en": "Clonidine rebound rule: abrupt cessation triggers a severe sympathetic hypertensive crisis, which is even worse if a beta-blocker is left alone (unopposed alpha-1 vasoconstriction).\nRestart clonidine if withdrawn acutely; when stopping both drugs together, stop the beta-blocker FIRST and then taper clonidine.",
       "rule_ar": "قاعدة انسحاب clonidine: ممنوع الإيقاف المفاجئ، وممنوع تعطي بيتا بلوكر لوحده وسط الارتداد! لو هتوقف الاتنين، وقّف البيتا بلوكر الأول ثم اسحب clonidine بالتدريج.",
       "trap_en": "Classic double trap: never give beta-blocker alone for clonidine rebound, and NEVER pick SL nifedipine!"
     },
@@ -14702,7 +14708,7 @@
         "D": "Combines two BP-raising culprits: oral pseudoephedrine + ibuprofen (fluid retention & blunts ACEi/ARB/diuretics!).\nبيجمع اتنين بيرفعوا الضغط ويبطّلوا مفعول أدوية الضغط!",
         "E": "Incorrect — safe options (saline, cautious ≤3-day topical) clearly exist.\nغلط — فيه خيارات آمنة جداً زي المحلول الملحي."
       },
-      "trap_ar": "الفرق في السؤال: «الضغط مستقر» ← موضعي ≤3 أيام مسموح بحذر. «الضغط غير مستقر أو فشل قلب» ← ملحي فقط!",
+      "trap_ar": "الفرق في صيغة السؤال: لو الضغط مستقر، البخاخ الموضعي لاحتقان الأنف مسموح بحذر لمدة 3 أيام أو أقل.\nلو الضغط غير مستقر أو في فشل قلب، استخدم محلول ملحي فقط.",
       "source": "PEBC 2026 Original QB (CVS-01, Dec 2026)",
       "flag2026": true,
       "auditNote": "Verified vs Hypertension Canada 2025 (Dx ≥130/80 mmHg, target SBP <130 mmHg, 1st-line low-dose 2-drug SPC!).",
