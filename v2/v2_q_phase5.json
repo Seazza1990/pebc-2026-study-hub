@@ -2971,17 +2971,21 @@
         "E": "Tell her it causes cancer"
       },
       "ans": "A",
-      "why_ar": "autonomy.",
+      "why_ar": "احترم استقلالية المريضة بتوضيح أمين ومتوازن: اشرح التحذير الصندوقي لدواء tacrolimus الموضعي بأمانة (احتمال نظري غير مثبت سببياً في البشر والخطر ضعيف جداً لأن الامتصاص قليل)، نبّه لإحساس الحرقان/اللسع المؤقت الشائع في البداية، ووضّح إنه آمن على الوجه بدون ضمور الجلد عكس الكورتيزون القوي، وسيب لها القرار المستنير.",
       "wrong": {
-        "B": "كذب: فيه boxed warning ولازم نشرحه بأمانة.",
-        "C": "الدوا مناسب؛ دورنا نشرح التحذير بأمانة.",
-        "D": "clobetasol قوي جدًا على الوش = ضمور جلد وتوسع شعيرات.",
-        "E": "مضلل: التحذير موجود لكن مفيش علاقة سببية مثبتة والخطر ضعيف جدًا."
+        "B": "Denying the boxed warning violates veracity and destroys patient trust.\nإنكار التحذير يخرق الأمانة المهنية.",
+        "C": "Refusing to dispense appropriate facial therapy ignores valid clinical guidance.\nرفض صرف دواء مناسب بدون مبرر خطأ.",
+        "D": "Clobetasol is super-potent and causes severe facial atrophy, striae, and steroid rosacea.\nدواء clobetasol قوي جداً وممنوع على الوجه.",
+        "E": "Flatly claiming it 'causes cancer' exaggerates an unestablished causal signal and misleads the patient.\nالمبالغة بتخويف المريضة تضليل طبي."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: إنكار وجود التحذير أو التحويل لكورتيزون قوي جداً على الوجه.",
       "source": "CDA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Respect patient autonomy with honest, balanced counseling: accurately explain the boxed warning on topical tacrolimus (theoretical lymphoma/skin cancer signal; no causal link proven in humans, very low systemic absorption/risk), mention the common transient burning/stinging sensation when starting, note why it is preferred on the face over potent steroids (no skin atrophy!), and let her make an informed decision.",
+      "rule_en": "(1) Topical calcineurin inhibitors (tacrolimus, pimecrolimus): ideal for sensitive areas (face, eyelids, folds) because they do NOT cause skin atrophy! (2) Always counsel honest balanced risk/benefit — never hide warnings (veracity) or scare patients off valid therapy.",
+      "rule_ar": "(1) مثبطات الكالسينورين الموضعية (tacrolimus وpimecrolimus): مثالية للوجه والجفون والثنيات لأنها مش بتعمل ضمور جلد! (2) التزم بالأمانة الطبية واشرح التحذير بتوازن.",
+      "trap_en": "Exam trap: denying the warning exists (B) or swapping facial eczema to clobetasol (D, severe atrophy/rosacea!)."
     },
     {
       "id": "RQ-DERM_EYE-045",
@@ -2995,17 +2999,21 @@
         "E": "Hydrocortisone"
       },
       "ans": "C",
-      "why_ar": "impetigo.",
+      "why_ar": "البثور اللي عليها قشرة صفراء زي لون العسل حوالين الفم في طفل بدون حرارة هي العلامة الكلاسيكية للقوباء المحدودة (impetigo). العلاج الأول هو مضاد حيوي موضعي: mupirocin أو fusidic acid لمدة 5 إلى 7 أيام.",
       "wrong": {
-        "A": "القوباء معدية؛ العلاج الموضعي بيقصّر المدة ويمنع الانتشار.",
-        "B": "مش مناسب للأطفال ولا لمكورات الجلد؛ الموضعي كفاية للمحدود.",
-        "D": "acyclovir للهربس؛ القشرة العسلية = impetigo بكتيري.",
-        "E": "الكورتيزون بيزود العدوى البكتيرية."
+        "A": "Bacterial impetigo is contagious and warrants topical treatment to heal faster and stop spread.\nالـ impetigo معدي ومحتاج علاج موضعي.",
+        "B": "Oral ciprofloxacin misses GAS and is avoided in children.\nدواء ciprofloxacin غير مناسب للأطفال وضد GAS.",
+        "D": "Acyclovir treats herpes simplex vesicles, not honey-crusted bacterial impetigo.\nدواء acyclovir للهربس مش للقوباء البكتيرية.",
+        "E": "Hydrocortisone worsens bacterial impetigo.\nالكورتيزون بيزود العدوى البكتيرية."
       },
-      "trap_ar": "acyclovir.",
+      "trap_ar": "فخ الامتحان: الخلط بين قشور العسل (impetigo) والهربس (acyclovir).",
       "source": "AMMI",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Honey-coloured crusted lesions around the lips/mouth in a child without fever are classic for localized non-bullous IMPETIGO (S. aureus / GAS). Treat first-line with topical mupirocin or fusidic acid for 5 to 7 days.",
+      "rule_en": "(1) Localized impetigo (honey crusts, few lesions): topical mupirocin or fusidic acid × 5 to 7 d. (2) Extensive/bullous/systemic impetigo: oral cephalexin or cloxacillin × 7 d.",
+      "rule_ar": "(1) impetigo محدود (قشور عسلية): موضعي mupirocin أو fusidic acid لمدة 5 إلى 7 أيام. (2) واسع أو منتشر: فموي cephalexin أو cloxacillin 7 أيام.",
+      "trap_en": "Exam trap: confusing perioral honey-crusted impetigo with cold sores (acyclovir, D)."
     },
     {
       "id": "RQ-DERM_EYE-051",
@@ -3019,17 +3027,21 @@
         "E": "Culture and sensitivity (resistance/MRSA)"
       },
       "ans": "E",
-      "why_ar": "فشل mupirocin = مقاومة محتملة → C&S.",
+      "why_ar": "عدم تحسن القوباء (impetigo) بعد أسبوع كامل من mupirocin الموضعي بيشير لاحتمال مقاومة البكتيريا (زي MRSA) أو تشخيص مختلف. لازم عمل مزرعة وحساسية (C&S) لتحديد المضاد المناسب.",
       "wrong": {
-        "A": "العدوى محتاجة علاج بعد معرفة السبب.",
-        "B": "الفشل يعني مقاومة؛ لازم مزرعة.",
-        "C": "العدوى بكتيرية.",
-        "D": "الكورتيزون بيضعف المناعة الموضعية فالعدوى تزيد."
+        "A": "Stopping all therapy leaves contagious resistant infection untreated.\nترك العدوى بدون علاج خطر انتشار ومضاعفات.",
+        "B": "Continuing failed mupirocin delays proper therapy for resistant organisms.\nالاستمرار بدون فايدة بيأخر العلاج الصح.",
+        "C": "Impetigo is bacterial (Staph/Strep), not fungal.\nدي عدوى بكتيرية مش فطرية.",
+        "D": "Hydrocortisone worsens bacterial skin infection.\nالكورتيزون بيزود العدوى سوءاً."
       },
-      "trap_ar": "continue.",
+      "trap_ar": "فخ الامتحان: الاستمرار على نفس الدهان أسبوعين إضافيين رغم الفشل.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Failure of impetigo to improve after 1 week of proper topical mupirocin suggests possible antibiotic resistance (e.g., MRSA or mupirocin resistance) or incorrect diagnosis. Obtain a bacterial culture and sensitivity (C&S) to guide targeted oral therapy.",
+      "rule_en": "(1) Treatment-failed impetigo (7 days of mupirocin): swab for C&S to check MRSA/resistance and escalate to targeted oral antibiotic (cephalexin/cloxacillin vs TMP-SMX/doxycycline/clindamycin).",
+      "rule_ar": "(1) فشل علاج impetigo بعد أسبوع: اعمل مزرعة وحساسية لتأكيد MRSA أو المقاومة وحوّل لمضاد فموي موجه.",
+      "trap_en": "Exam trap: blindly continuing mupirocin for 2 more weeks (B) despite non-response."
     },
     {
       "id": "RQ-DERM_EYE-052",
@@ -3043,17 +3055,21 @@
         "E": "Triamcinolone 0.025%"
       },
       "ans": "D",
-      "why_ar": "clobetasol = super-high potency (class I).",
+      "why_ar": "دواء clobetasol propionate من أقوى الكورتيزونات الموضعية (الفئة الأولى فائقة القوة) — أقوى بوضوح من betamethasone valerate. ممنوع تماماً على الوجه والثنيات والأطفال.",
       "wrong": {
-        "A": "hydrocortisone أضعف (low potency).",
-        "B": "desonide أضعف (low).",
-        "C": "mometasone قوة متوسطة قريبة منه، مش أقوى.",
-        "E": "التركيز المنخفض أضعف."
+        "A": "Hydrocortisone is low potency (weakest class).\nدواء hydrocortisone ضعيف القوة.",
+        "B": "Desonide is low potency (suitable for face/folds).\nدواء desonide ضعيف القوة.",
+        "C": "Mometasone lotion is comparable to mid-potency, not super-potent like clobetasol.\nقوته مقاربة ومش أقوى بوضوح زي clobetasol.",
+        "E": "Triamcinolone 0.025 percent is lower potency than betamethasone valerate cream.\nتركيز 0.025% أقل قوة."
       },
-      "trap_ar": "none.",
+      "trap_ar": "فخ الامتحان: الخلط في ترتيب قوة الكورتيزونات الموضعية.",
       "source": "—",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Clobetasol propionate is a SUPER-HIGH potency (Class I / ultra-potent) topical corticosteroid—significantly more potent than mid-to-high potency betamethasone valerate cream. Avoid on face, groin, axilla, and children.",
+      "rule_en": "(1) Topical steroid potency anchors: Ultra-high (Class I) = clobetasol, halobetasol; High (II-III) = fluocinonide, betamethasone dipropionate; Mid (IV-V) = mometasone, betamethasone valerate, triamcinolone 0.1 percent; Low (VI-VII) = desonide, hydrocortisone 0.5 to 2.5 percent.",
+      "rule_ar": "(1) سلم قوة الكورتيزون الموضعي: فائق القوة = clobetasol؛ قوي = fluocinonide وbetamethasone dipropionate؛ متوسط = mometasone وbetamethasone valerate؛ ضعيف = desonide وهيدروكورتيزون.",
+      "trap_en": "Exam trap: thinking hydrocortisone or desonide is stronger than betamethasone valerate."
     },
     {
       "id": "RQ-DERM_EYE-090",
@@ -3067,17 +3083,21 @@
         "E": "Salicylic acid shampoo alone"
       },
       "ans": "A",
-      "why_ar": "seb derm = Malassezia → antifungal shampoo أولاً.",
+      "why_ar": "القشور الدهنية الصفراء في فروة الرأس (غير القشور الفضية السميكة بتاعة الصدفية) هي التهاب الجلد الدهني (seborrheic dermatitis) المرتبط بفطر Malassezia. العلاج الأول شامبو مضاد فطريات زي ketoconazole 2% (أو selenium sulfide أو zinc pyrithione).",
       "wrong": {
-        "B": "غلط؛ self-care مناسب.",
-        "C": "غلط؛ psoriasis.",
-        "D": "كورتيزون قوي مش أول خط للقشرة الدهنية؛ الأول ketoconazole.",
-        "E": "غلط؛ keratolytic مساعد."
+        "B": "Uncomplicated adult seborrheic dermatitis is easily managed with antifungal shampoo without mandatory referral.\nالحالة البسيطة مش محتاجة تحويل.",
+        "C": "Coal tar is typically reserved for psoriasis or stubborn scaling, whereas ketoconazole targets Malassezia directly.\nالقطران أكثر للصدفية مش خط أول للفطر.",
+        "D": "Clobetasol is super-potent and reserved for refractory severe psoriasis/dermatitis, not first-line seb derm.\nدواء clobetasol قوي جداً ومش خط أول.",
+        "E": "Salicylic acid lifts scale only and fails to target the underlying Malassezia yeast.\nحمض الساليسيليك لوحده مش بيعالج الفطر."
       },
-      "trap_ar": "tar لأن فيه قشور.",
+      "trap_ar": "فخ الامتحان: اختيار شامبو القطران أو clobetasol بدل شامبو مضاد الفطريات.",
       "source": "Patient Self-Care · recall May 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Greasy, yellowish scaly flaking on the scalp (rather than dry thick silvery plaques of psoriasis) characterizes SEBORRHEIC DERMATITIS, driven by Malassezia yeast. First-line therapy is an antifungal shampoo such as ketoconazole 2 percent (also ciclopirox, selenium sulfide, or zinc pyrithione).",
+      "rule_en": "(1) Scalp differential: greasy yellow flakes = seborrheic dermatitis (antifungal shampoo first); thick silvery demarcated plaques = psoriasis (topical steroid/vitamin D/coal tar).",
+      "rule_ar": "(1) فرق فروة الرأس: قشور دهنية صفراء = التهاب دهني (شامبو مضاد فطريات أولاً)؛ قشور فضية سميكة = صدفية (ستيرويد أو فيتامين D أو قطران).",
+      "trap_en": "Exam trap: picking coal tar shampoo (C) or super-potent clobetasol (D) first-line instead of ketoconazole 2 percent."
     },
     {
       "id": "RQ-DERM_EYE-116",
@@ -3091,17 +3111,21 @@
         "E": "Use ketoconazole 2% shampoo (antifungal targets Malassezia)"
       },
       "ans": "E",
-      "why_ar": "الـ seborrheic dermatitis مرتبط بفطر Malassezia؛ العلاج الأساسي antifungal (ketoconazole، ciclopirox، selenium، zinc pyrithione). الكورتيزون لفترات قصيرة للالتهاب.",
+      "why_ar": "لأن قشرة الشعر والتهاب الجلد الدهني مرتبط بفطر Malassezia، استخدام الهيدروكورتيزون لوحده غالباً بيفشل. حوّل لشامبو مضاد فطريات زي ketoconazole 2% (تترك الرغوة على الفروة 3 إلى 5 دقائق قبل الشطف، مرتين إلى 3 مرات أسبوعياً).",
       "wrong": {
-        "A": "غلط: لسه فيه خيار OTC فعال قبل التحويل.",
-        "B": "غلط: السالسيليك بيشيل القشر بس مش العلاج الأساسي.",
-        "C": "غلط: الـ humidifier مش علاج للـ seborrheic dermatitis.",
-        "D": "غلط: الكورتيزون الطويل على الوش/الراس بيعمل ضمور ومش بيعالج السبب."
+        "A": "Immediate dermatologist referral is premature before trying an antifungal shampoo.\nبدري جداً التحويل لجلدية قبل تجربة شامبو فطريات.",
+        "B": "Salicylic acid alone helps exfoliate scale but does not reduce Malassezia yeast.\nحمض الساليسيليك لوحده مش بيعالج الفطر.",
+        "C": "A humidifier does not treat Malassezia-driven seborrheic dermatitis.\nجهاز الترطيب مش علاج للفطر.",
+        "D": "Continuing failed hydrocortisone risks skin atrophy without addressing Malassezia.\nالاستمرار على الكورتيزون مش هيحل السبب."
       },
-      "trap_ar": "الاستمرار على الكورتيزون.",
+      "trap_ar": "فخ الامتحان: الاستمرار على الكورتيزون أسبوعين كمان بدل علاج الفطر.",
       "source": "Patient Self-Care – seborrheic dermatitis · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Because seborrheic dermatitis/dandruff is driven by Malassezia yeast, anti-inflammatory hydrocortisone alone often fails to clear it. Switch to an antifungal shampoo such as KETOCONAZOLE 2 percent (leaving lather on scalp 3 to 5 minutes before rinsing; 2 to 3 times weekly).",
+      "rule_en": "(1) Antifungal shampoo counseling: massage onto scalp, leave 3 to 5 minutes before rinsing, repeat 2 to 3 times weekly; use topical steroids only briefly for acute itching/inflammation.",
+      "rule_ar": "(1) نصيحة شامبو الفطريات: دلكه على الفروة وسيبه 3 إلى 5 دقائق قبل الغسيل، مرتين إلى 3 أسبوعياً.",
+      "trap_en": "Exam trap: continuing hydrocortisone another 2 weeks (D) when yeast is the underlying driver."
     },
     {
       "id": "RQ-DERM_EYE-156",
@@ -3115,17 +3139,21 @@
         "E": "Apply hydrocortisone cream"
       },
       "ans": "A",
-      "why_ar": "العلاج الأول للـ common warts: salicylic acid 17–40% يوميًا بعد نقع وبرد الجلد الميت، لحد 12 أسبوع. إحالة: الوش، الأعضاء التناسلية، سكري/ضعف دورة دموية، مناعة ضعيفة. Cryotherapy خيار تاني.",
+      "why_ar": "العلاج الأول بدون روشتة للثآليل العادية (common warts) في الأصابع لشاب سليم هو حمض الساليسيليك (17 إلى 40%) يومياً بعد نقعها في ماء دافئ وبرد الطبقة الميتة برفق، لمدة تصل إلى 12 أسبوع. وممنوع علاج الوجه أو المنطقة التناسلية أو مرضى السكر وضعف الدورة الدموية أو ضعف المناعة منزلياً (تحويل للطبيب!).",
       "wrong": {
-        "B": "المضاد الحيوي مش بيأثر على فيروس HPV.",
-        "C": "كتير من الثآليل بتختفي لوحدها بس بتاخد شهور لسنين، والعلاج مقبول.",
-        "D": "القطع في البيت خطر نزيف وعدوى وانتشار.",
-        "E": "الكورتيزون الموضعي ما بيعالجش الثآليل الفيروسية."
+        "B": "Warts are caused by HPV (virus); antibiotic ointment is ineffective.\nالثآليل فيروسية مش بكتيرية.",
+        "C": "Many warts slowly resolve over months to years, and OTC salicylic acid significantly speeds clearance.\nمش صحيح إنها عمرها ما بتخف.",
+        "D": "Cutting warts with scissors risks bleeding, infection, scarring, and spreading HPV.\nقصها بمقص خطر نزيف وعدوى وانتشار الفيروس.",
+        "E": "Hydrocortisone impairs local immunity and can worsen viral warts.\nالكورتيزون بيزود الثآليل سوءاً."
       },
-      "trap_ar": "نصيحة \"سيبها\" بدل العلاج المثبت.",
+      "trap_ar": "فخ الامتحان: نصيحة قص الثألول في البيت بمقص أو قول 'مفيش علاج'.",
       "source": "Patient Self-Care warts · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "First-line OTC therapy for common hand warts (verruca vulgaris) in healthy young adults is salicylic acid (17 to 40 percent liquid/gel/pad) applied daily AFTER soaking in warm water and gently filing away dead white tissue, for up to 12 weeks. Avoid face, genitals, diabetes, neuropathy, or immunocompromised patients (refer those!).",
+      "rule_en": "(1) Wart OTC counseling: soak 5 to 10 min, gently file dead tissue (dedicated file!), protect surrounding healthy skin with petrolatum, apply salicylic acid daily up to 12 weeks. (2) Refer: face, genitals, DM, PAD/neuropathy, immunocompromised.",
+      "rule_ar": "(1) خطوات الساليسيليك للثآليل: نقع 5 إلى 10 دقائق، برد الجلد الميت، حماية الجلد السليم بفازلين، ووضع الساليسيليك يومياً حتى 12 أسبوع. (2) حوّل للطبيب: الوجه أو التناسلية أو السكر أو ضعف التروية أو المناعة.",
+      "trap_en": "Exam trap: telling the patient to cut the wart off at home (D, bleeding/infection/scarring!) or applying antibiotics/steroids."
     },
     {
       "id": "RQ-DERM_EYE-158",
@@ -3139,17 +3167,21 @@
         "E": "Topical hydrocortisone"
       },
       "ans": "C",
-      "why_ar": "الـ impetigo المحدود: topical (mupirocin أو fusidic acid) 5–7 أيام. الواسع/المتعدد/bullous أو فشل الموضعي: oral (cephalexin أو cloxacillin؛ clindamycin أو SMX-TMP لو MRSA). المتكرر: فحص حمل S. aureus في الأنف وعلاجه.",
+      "why_ar": "القوباء المنتشرة أو المتكررة أو ذات الفقاعات (bullous) بتحتاج مضاد حيوي فموي — الخط الأول cephalexin (أو cloxacillin) لمدة 7 أيام (أو TMP-SMX أو doxycycline لو MRSA). وفي الحالات المتكررة فكّر في فحص وعلاج حمل S. aureus في الأنف.",
       "wrong": {
-        "A": "الحالة الواسعة لازم تتعالج لتقليل الانتشار.",
-        "B": "العلاج الموضعي مناسب للحالات المحدودة مش الواسعة.",
-        "D": "الفلوكونازول مضاد فطريات مش بكتيريا.",
-        "E": "الكورتيزون ممكن يسوء العدوى البكتيرية."
+        "A": "Extensive recurrent impetigo is contagious and risks deeper infection if untreated.\nالعدوى الواسعة لازم تتعالج.",
+        "B": "Topical mupirocin is reserved for localized lesions; widespread/recurrent impetigo requires oral antibiotics.\nالموضعي للآفات المحدودة فقط.",
+        "D": "Fluconazole treats fungi, not bacterial impetigo.\nدواء fluconazole للفطريات مش البكتيريا.",
+        "E": "Topical hydrocortisone worsens bacterial skin infection.\nالكورتيزون بيزود العدوى."
       },
-      "trap_ar": "اختيار الموضعي لكل الحالات.",
+      "trap_ar": "فخ الامتحان: اختيار الدهان الموضعي لوحده لحالة منتشرة وواسعة.",
       "source": "AMMI Canada / CPS impetigo · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Extensive, multiple, bullous, or recurrent impetigo requires SYSTEMIC oral antibiotics—first-line oral CEPHALEXIN (or cloxacillin) for 7 days (switch to TMP-SMX/doxycycline/clindamycin if MRSA). For recurrent episodes, consider evaluating nasal S. aureus colonization/decolonization.",
+      "rule_en": "(1) Impetigo localized = topical mupirocin/fusidic acid × 5 to 7 d; widespread/extensive/bullous = oral cephalexin/cloxacillin × 7 d.",
+      "rule_ar": "(1) impetigo محدود = موضعي 5 إلى 7 أيام؛ منتشر/واسع/متكرر = فموي cephalexin أو cloxacillin 7 أيام.",
+      "trap_en": "Exam trap: relying on topical mupirocin alone (B) for widespread/extensive impetigo."
     },
     {
       "id": "RQ-PEDS-004",
@@ -3163,17 +3195,21 @@
         "E": "Oral antibiotic"
       },
       "ans": "D",
-      "why_ar": "satellite lesions = Candida. بدون satellites = irritant → zinc oxide.",
+      "why_ar": "التهاب الحفاض المصحوب ببقع حمراء واضحة مع حبوب صغيرة متناثرة حول الحواف (satellite lesions) بيدل بقوة على عدوى فطرية (Candida). العلاج بيكون بكريم مضاد فطريات موضعي (clotrimazole أو miconazole أو nystatin) مع كريم حاجز بأكسيد الزنك.",
       "wrong": {
-        "A": "الزنك حاجز بس ومش بيعالج الفطر؛ النقط الجانبية (satellite) = كانديدا → محتاج antifungal موضعي.",
-        "B": "ناقص/مدة طويلة.",
-        "C": "البودرة ممكن الطفل يستنشقها (ضرر رئوي)، ومش بتعالج الكانديدا.",
-        "E": "satellite lesions = Candida؛ المضاد بيزودها."
+        "A": "Zinc oxide alone helps irritant rash but fails to eradicate Candida satellite lesions.\nالزنك لوحده مش بيعالج الفطريات.",
+        "B": "Topical hydrocortisone alone worsens fungal Candida infections.\nالهيدروكورتيزون لوحده بيزود الفطريات سوءاً.",
+        "C": "Talc powder poses inhalation/aspiration respiratory harm and does not treat Candida.\nبودرة التلك خطر على رئة الطفل.",
+        "E": "Oral antibiotics worsen yeast diaper rash by disturbing flora.\nالمضاد الحيوي بيزود الفطريات."
       },
-      "trap_ar": "zinc لوحده.",
+      "trap_ar": "فخ الامتحان: الاكتفاء بـ zinc oxide لوحده أو إعطاء كورتيزون لوحده (بيزود الفطريات!).",
       "source": "Patient Self-Care",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "A diaper rash with bright red BEEFY plaques and outlying SATELLITE papules/pustules strongly indicates secondary CANDIDA (yeast) diaper dermatitis. Treat with a topical antifungal (clotrimazole, miconazole, or nystatin) PLUS gentle zinc oxide barrier care.",
+      "rule_en": "(1) Diaper rash clue: sparing skin folds + no satellites = irritant (zinc oxide barrier + frequent changes); involving folds + red satellite papules (>3 days!) = Candida (topical azole/nystatin + barrier).",
+      "rule_ar": "(1) فرق التهاب الحفاض: بدون حبوب جانبية = تهيج بسيط (zinc oxide وتغيير متكرر)؛ داخل الثنيات مع حبوب satellite (أكثر من 3 أيام!) = فطريات Candida (مضاد فطريات موضعي مع حاجز).",
+      "trap_en": "Exam trap: using zinc oxide alone (A) or hydrocortisone alone for 2 weeks (B, worsens Candida!)."
     },
     {
       "id": "RQ-PEDS-022",
@@ -3187,17 +3223,21 @@
         "E": "Talc powder"
       },
       "ans": "B",
-      "why_ar": "barrier.",
+      "why_ar": "أساس علاج التهاب الحفاض البسيط بيعتمد على: تغيير الحفاض بانتظام، تهوية الجلد، وضع طبقة حاجز من zinc oxide أو فازلين، وتجنب بودرة التلك والمناديل المعطرة والملابس البلاستيك الضيقة.",
       "wrong": {
-        "A": "بتحبس الرطوبة وتسوّء الالتهاب.",
-        "C": "معظمه irritant؛ المضاد مش روتيني.",
-        "D": "الكورتيزون للحفاض أقصى أسبوع (ترقق جلد وامتصاص).",
-        "E": "البودرة ممكن تتستنشق وتأذي الرئة."
+        "A": "Tight plastic pants trap moisture and markedly worsen diaper rash.\nالبلاستيك الضيق بيحبس الرطوبة ويسوّء الالتهاب.",
+        "C": "Routine antibiotic cream is ineffective for irritant dermatitis and drives resistance.\nالمضاد الحيوي مش مطلوب لتهيج بسيط.",
+        "D": "Long-term hydrocortisone under occlusion (diaper) risks systemic absorption and skin atrophy.\nالهيدروكورتيزون طويل المدى تحت الحفاض خطر.",
+        "E": "Talc powder risks severe infant aspiration pneumonitis.\nبودرة التلك خطيرة على رئة الرضيع."
       },
-      "trap_ar": "talc.",
+      "trap_ar": "فخ الامتحان: اختيار بودرة التلك أو كريم مضاد حيوي روتينياً.",
       "source": "CPhA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Core management of uncomplicated irritant diaper dermatitis relies on the ABCDE rule: Air exposure, Barrier ointment (zinc oxide or petrolatum), frequent Cleansing/gentle water, frequent Diaper changes, and Educating caregivers to avoid talc powder and harsh/scented wipes.",
+      "rule_en": "(1) Avoid talc/baby powder (aspiration hazard!) and tight plastic pants (traps moisture!). (2) Apply thick zinc oxide paste at every change.",
+      "rule_ar": "(1) تجنب بودرة التلك (خطر استنشاق للرئة!) والسراويل البلاستيك الضيقة (بتحبس الرطوبة!). (2) ضع طبقة سميكة من zinc oxide عند كل تغيير.",
+      "trap_en": "Exam trap: recommending talc powder (E) or routine antibiotic cream (C)."
     },
     {
       "id": "RQ-PEDS-045",
@@ -3211,17 +3251,21 @@
         "E": "Scrub the area with soap often"
       },
       "ans": "D",
-      "why_ar": "air exposure، تغيير متكرر، zinc oxide barrier.",
+      "why_ar": "تغيير الحفاض بانتظام، وترك الجلد معرض للهواء أطول فترة ممكنة، والتنظيف اللطيف بالماء هي أفضل إجراءات غير دوائية لالتهاب الحفاض.",
       "wrong": {
-        "A": "الكحول بيهيّج الجلد الملتهب.",
-        "B": "occlusion يسوء.",
-        "C": "talc خطر استنشاق.",
-        "E": "الدعك والصابون بيهيّجوا الجلد؛ ميه وتنشيف بلطف."
+        "A": "Alcohol wipes sting broken skin and worsen irritation.\nالمناديل الكحولية بتحرق الجلد وتزود التهيج.",
+        "B": "Tight plastic pants trap urine/stool moisture and worsen dermatitis.\nالبلاستيك الضيق بيزود الرطوبة والالتهاب.",
+        "C": "Talc powder poses dangerous inhalation/aspiration risk.\nبودرة التلك خطيرة على التنفس.",
+        "E": "Vigorous soap scrubbing strips the protective barrier and aggravates rash.\nالفرك بالصابون بيدمر حاجز الجلد."
       },
-      "trap_ar": "washing more.",
+      "trap_ar": "فخ الامتحان: الفرك المتكرر بالصابون أو المناديل المحتوية على كحول.",
       "source": "Patient Self-Care · recall Nov 2018",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "Frequent diaper changes, leaving the skin exposed to air as much as possible, and gentle water cleansing represent the best non-drug care for irritant diaper dermatitis.",
+      "rule_en": "(1) Gentle pat-dry (no harsh scrubbing or alcohol wipes!) + frequent air time + barrier paste.",
+      "rule_ar": "(1) تجفيف لطيف بالتربيت بدون فرك أو مناديل بكحول مع تهوية ومرهم حاجز.",
+      "trap_en": "Exam trap: scrubbing with soap often (E) or using alcohol wipes (A), which damage the skin barrier further."
     },
     {
       "id": "RQ-PEDS-062",
@@ -3235,17 +3279,21 @@
         "E": "Use scented baby wipes at each change"
       },
       "ans": "B",
-      "why_ar": "الأساس: تغيير متكرر، تنضيف بمية، تنشيف بالهوا، وطبقة حماية زي zinc oxide. لو أكتر من 3 أيام أو بقع جانبية = Candida (azole موضعي).",
+      "why_ar": "لرضيع عمره شهرين مصاب بالتهاب حفاض، أفضل نصيحة هي التغيير المتكرر للحفاض، والتنظيف اللطيف بالماء، والتهوية والتجفيف، ووضع طبقة حاجز من zinc oxide في كل تغيير. لو استمر أكثر من 3 أيام أو ظهرت حبوب جانبية (satellite) نفكر في فطريات Candida.",
       "wrong": {
-        "A": "غلط: الـ talc ممكن يتشم ويضر الرئة.",
-        "C": "غلط: الحفاضات القماش مش أحسن؛ الحفاضات الحديثة بتمتص أحسن.",
-        "D": "غلط: الكورتيزون القوي ممنوع تحت الحفاضة في الرضع (امتصاص عالي).",
-        "E": "غلط: المناديل المعطرة بتهيّج الجلد."
+        "A": "Talc powder poses severe infant aspiration risk.\nبودرة التلك خطر على رئة الطفل.",
+        "C": "Cloth diapers do not wick moisture away as efficiently as super-absorbent disposables.\nالقماش مش بيسحب الرطوبة زي عالية الامتصاص.",
+        "D": "Potent topical steroids under diaper occlusion risk systemic absorption and skin atrophy.\nالكورتيزون القوي تحت الحفاض خطر جداً.",
+        "E": "Scented wipes irritate broken baby skin.\nالمناديل المعطرة بتزود التهيج."
       },
-      "trap_ar": "اختيار حل \"طبيعي\" زي القماش أو البودرة.",
+      "trap_ar": "فخ الامتحان: افتكار إن الحفاضات القماش أو بودرة التلك أحسن.",
       "source": "Patient Self-Care – diaper dermatitis · recall Nov 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "For a 2-month-old with diaper dermatitis, advise frequent diaper changes, gentle water cleansing, air-drying, and applying a thick zinc oxide barrier paste at every change. If persisting > 3 days or satellite lesions appear, suspect Candida and add a topical antifungal.",
+      "rule_en": "(1) Super-absorbent disposable diapers actually wick moisture better than simple cloth diapers. (2) Avoid scented wipes, talc powder, and potent steroids.",
+      "rule_ar": "(1) الحفاضات الورقية عالية الامتصاص بتسحب الرطوبة أحسن من القماش العادي. (2) تجنب المناديل المعطرة وبودرة التلك والكورتيزون القوي.",
+      "trap_en": "Exam trap: assuming cloth diapers only (C) or generous talc powder (A) is gentler/better."
     },
     {
       "id": "RQ-DERM_EYE-014",
@@ -13714,5 +13762,5 @@
       "gold": true
     }
   ],
-  "goldEnrichedCount": 398
+  "goldEnrichedCount": 410
 }
