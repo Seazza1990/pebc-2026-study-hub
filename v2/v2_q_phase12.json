@@ -11703,17 +11703,22 @@
         "E": "When required by a court order"
       },
       "ans": "A",
-      "why_ar": "الأهل (حتى من الدرجة الأولى) مش من حقهم معلومات المريض البالغ من غير موافقته. الاستثناءات: أمر محكمة، warrant، مفتش الهيئة، ودايرة الرعاية للعلاج.",
+      "why_ar": "(1) ده سؤال EXCEPT: في قوانين الخصوصية الكندية يجوز الإفصاح عن بيانات المريض من غير موافقته لفريق الرعاية المباشر (circle of care)، لمفتش هيئة الصيدلة المخوّل قانونياً، أو بأمر محكمة أو warrant سليم. (2) لكن أفراد العيلة حتى من الدرجة الأولى مالهمش أي حق قانوني تلقائي في معرفة بيانات مريض بالغ من غير موافقته.",
       "wrong": {
-        "B": "مش ده: الـ warrant السليم استثناء قانوني من السرية.",
-        "C": "مش ده: مفتش هيئة الصيدلة من حقه بالقانون يطلع على السجلات.",
-        "D": "مش ده: مشاركة المعلومة مع فريق العلاج (circle of care) مسموحة بموافقة ضمنية.",
-        "E": "مش ده: أمر المحكمة استثناء قانوني من السرية."
+        "B": "A valid police warrant legally compels disclosure without patient consent.\nده مش الاختيار المطلوب لأن الـ warrant السليم استثناء قانوني من السرية.",
+        "C": "An authorized provincial pharmacy inspector has statutory power to inspect pharmacy records.\nده مش المطلوب لأن مفتش هيئة الصيدلة من حقه بالقانون يطلع على السجلات.",
+        "D": "Sharing relevant info within the circle of care for treatment operates under implied consent.\nده مش المطلوب لأن مشاركة المعلومة مع فريق العلاج مسموحة ضمن دايرة الرعاية.",
+        "E": "A valid court order legally overrides confidentiality obligations.\nده مش المطلوب لأن أمر المحكمة استثناء قانوني ملزم من السرية."
       },
-      "trap_ar": "افتكار إن الأهل ليهم حق تلقائي.",
+      "trap_ar": "الفخ إنك تفتكر قريب الدرجة الأولى ليه حق تلقائي. من غير موافقة المريض البالغ، ممنوع كشف أي معلومة حتى للزوج أو الأب.",
       "source": "Provincial health-information acts; NAPRA standards · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this is an EXCEPT question: under Canadian privacy laws, confidential health information may be disclosed without consent to the circle of care for direct treatment, to authorized provincial pharmacy inspectors, or when required by a court order or valid warrant. (2) A first-degree family member (parent, spouse, sibling, adult child) has NO automatic legal right to an adult patient health information without explicit consent.",
+      "rule_en": "Disclosure exceptions without consent: circle of care, court order/warrant, authorized inspector, mandatory reporting—NEVER family members automatically.",
+      "rule_ar": "استثناءات الإفصاح بدون موافقة: فريق الرعاية، أمر محكمة أو warrant، مفتش الهيئة، والتبليغ الإلزامي — ومش الأهل تلقائياً أبداً.",
+      "trap_en": "Many candidates assume a spouse or parent automatically qualifies for disclosure. Always verify explicit patient consent before sharing health details with family.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-237",
@@ -11727,17 +11732,22 @@
         "E": "Ask his family doctor for approval"
       },
       "ans": "C",
-      "why_ar": "المعلومة ملك المريض؛ بموافقته (مكتوبة يفضل) نبعتها لأي حد هو يحدده، حتى بره البلد. موافقة الدكتور مش مطلوبة.",
+      "why_ar": "(1) حسب PIPEDA وقوانين المقاطعات، المريض هو صاحب الحق في تحديد مين يستلم سجل أدويته، حتى لو طبيب بره كندا. (2) خد موافقة المريض نفسه (ويفضل مكتوبة وموثقة) وابعت السجل مباشرة، وموافقة طبيبه مش مطلوبة خالص.",
       "wrong": {
-        "A": "غلط: المريض من حقه يشارك معلوماته مع أي جهة يختارها.",
-        "B": "غلط: موافقة الدكتور مش مطلوبة؛ المريض صاحب القرار.",
-        "D": "غلط: لازم موافقة المريض الموثقة قبل الإرسال.",
-        "E": "غلط: دكتور الأسرة مالوش سلطة على معلومات المريض."
+        "A": "Refusing solely because the recipient physician is outside Canada denies the patient access rights.\nرفض الإرسال لمجرد إنه بره كندا بيمنع حق المريض في مشاركة بياناته.",
+        "B": "Physician approval is unnecessary; the patient controls their own personal health information.\nموافقة الطبيب مش مطلوبة لأن المريض هو صاحب المعلومة.",
+        "D": "Sending health records anywhere without documented patient consent violates privacy law.\nإرسال الملف من غير موافقة موثقة من المريض خرق للسرية.",
+        "E": "The family doctor has no legal veto over sharing a pharmacy record at the patient request.\nطبيب الأسرة مالوش سلطة لمنع أو السماح بمشاركة ملف المريض."
       },
-      "trap_ar": "افتكار إن الدكتور لازم يوافق.",
+      "trap_ar": "متفترضش إن السفر بره كندا أو إذن الدكتور شرط؛ موافقة المريض الموثقة كافية جداً.",
       "source": "PIPEDA; provincial health-information acts · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under PIPEDA and provincial health-information laws, a capable patient owns the right to direct where their own medication record is sent—including to a physician outside Canada. (2) Obtain the patient own consent (preferably written and documented) and send the record directly; physician approval is NOT required.",
+      "rule_en": "Patients control their own health records: send a medication profile anywhere requested (even abroad) with documented patient consent—no physician permission needed.",
+      "rule_ar": "المريض صاحب القرار في ملفه: ابعت سجل الأدوية لأي جهة يطلبها (حتى بره كندا) بموافقته الموثقة، من غير حاجة لإذن الطبيب.",
+      "trap_en": "Avoid assuming that international transfers or physician sign-off block a patient from accessing and sharing their own pharmacy profile.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-241",
@@ -11751,17 +11761,22 @@
         "E": "Profiles are public health information"
       },
       "ans": "D",
-      "why_ar": "السرية: الوصول للملف على قد الحاجة (need-to-know) لموظفي الصيدلية المسؤولين عن الرعاية بس. موظف الـ front shop مالوش access. نطمن المريض بالسياسة دي.",
+      "why_ar": "(1) حسب معايير الخصوصية الكندية (PIPEDA وNAPRA)، الدخول لملفات الأدوية بيكون بمبدأ \"الحاجة للمعرفة فقط\" (need-to-know). (2) طمّن المريض بوضوح إن سجله سري، واللي يقدر يشوفه بس موظفي الصيدلية المشاركين فعلياً في رعايته، وموظف الـ front-shop مالوش أي صلاحية دخول.",
       "wrong": {
-        "A": "غلط: مش كل الموظفين؛ الوصول محدود باللي محتاجينه للرعاية (need-to-know).",
-        "B": "غلط: توقيع الموظف على السرية مايديهوش حق إنه يفتح الملف من غير داعي.",
-        "C": "غلط: نطمنه ونحمي خصوصيته بدل ما نبعده؛ ده هروب من المشكلة.",
-        "E": "غلط: ملف الأدوية معلومة صحية شخصية محمية مش عامة."
+        "A": "Not all employees may view profiles; browsing without a care-related reason violates privacy law.\nمش كل الموظفين مسموح لهم يفتحوا الملفات؛ الدخول للرعاية فقط.",
+        "B": "A signed confidentiality agreement never permits unnecessary access to patient records.\nتوقيع ورقة السرية مش بيدي حق فتح الملف من غير داعي.",
+        "C": "Suggesting he switch pharmacies avoids addressing privacy protection and damages patient trust.\nإنك تقترح عليه يروح صيدلية تانية ده هروب من المشكلة مش طمأنة وحماية لخصوصيته.",
+        "E": "Medication profiles are protected confidential health information, never public data.\nملفات الأدوية معلومات صحية شخصية سرية ومحمية بالقانون."
       },
-      "trap_ar": "\"all pharmacy staff\" مقابل \"staff who need it\"؛ الأدق هو need-to-know.",
+      "trap_ar": "الفخ إنك تفتكر توقيع إقرار سرية يدي أي موظف حق يفتح الملف. الصح هو تقييد الدخول حسب الدور والحاجة للرعاية فقط (need-to-know).",
       "source": "NAPRA Model Standards (privacy); PIPEDA · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under Canadian privacy standards (PIPEDA and NAPRA), access to personal health information follows strict need-to-know limits. (2) Reassure the patient clearly that records are confidential, restricted only to pharmacy staff directly involved in his care, and inaccessible to front-shop clerks.",
+      "rule_en": "Health-record access follows need-to-know rules: only authorized pharmacy staff involved in patient care may view profiles—front-shop clerks cannot.",
+      "rule_ar": "الدخول لملف المريض بمبدأ need-to-know: فقط موظفو الصيدلية المشاركون في رعايته يقدروا يشوفوه، مش موظفي البيع الأمامي.",
+      "trap_en": "Signing a confidentiality pledge does NOT entitle every employee to browse patient profiles; access must be role-based and strictly need-to-know.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-243",
@@ -11775,17 +11790,22 @@
         "E": "Autonomy"
       },
       "ans": "E",
-      "why_ar": "احترام حق المريضة في تقرير صحتها = autonomy. Plan B مش بيضر لو اتكرر، ونستغل الفرصة ننصحها بوسيلة منتظمة من غير ما نرفض.",
+      "why_ar": "(1) صرف حبة الطوارئ Plan B بناءً على طلب مريضة واعية بعد تقديم الاستشارة المناسبة من غير رفض أو حكم أخلاقي بيحترم حقها في القرار الصحي عن جسمها، وده مبدأ Autonomy. (2) تكرار استخدام Plan B آمن طبياً، ودي فرصة لطيفة تعرض عليها وسائل منع حمل منتظمة من غير إجبار أو رفض.",
       "wrong": {
-        "A": "غلط: justice = العدالة في توزيع الموارد، مش موضوع السؤال.",
-        "B": "غلط: non-maleficence = عدم الضرر؛ صحيح عموماً لكن قرار الصرف هنا مبني على احترام اختيارها.",
-        "C": "غلط: fidelity = الوفاء بالوعد والالتزام، مش المقصود هنا.",
-        "D": "غلط: paternalism = الصيدلي يقرر بدلها ويرفض؛ ده عكس اللي حصل."
+        "A": "Justice concerns fair distribution of resources across patients rather than reproductive autonomy.\nالعدالة خاصة بتوزيع الموارد مش حق المريضة في اختيارها.",
+        "B": "Non-maleficence means avoiding harm; while repeated Plan B is safe, honoring her request centers on autonomy.\nمبدأ عدم الضرر صحيح عموماً، لكن جوهر احترام قرارها الشخصي هو Autonomy.",
+        "C": "Fidelity relates to loyalty and keeping promises rather than reproductive choice.\nالوفاء بالوعد مش هو المبدأ اللي بيجسده الموقف.",
+        "D": "Paternalism would mean refusing or overriding her decision for what the pharmacist thinks is best.\nالأبوية (paternalism) معناها الصيدلي يمنعها ويقرر بدلها وده عكس اللي حصل."
       },
-      "trap_ar": "اختيار beneficence أو non-maleficence؛ الكلمة المفتاحية إنها هي اللي طلبت وقررت.",
+      "trap_ar": "انتبه إن الرفض للتحكم في سلوكها ده paternalism؛ أما الكلمة المفتاحية هنا إن المريضة هي اللي طلبت وقررت فالإجابة Autonomy.",
       "source": "NAPRA Code of Ethics; SOGC EC guideline · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Providing Plan B (levonorgestrel emergency contraception) upon a competent woman informed request after appropriate counselling respects her right to make decisions about her own reproductive health, which is Autonomy. (2) Repeated use of levonorgestrel is safe, and non-judgmental counselling offers regular contraception options without refusing care.",
+      "rule_en": "Honoring a patient informed request for emergency contraception (even repeatedly) without judgment exemplifies Autonomy.",
+      "rule_ar": "احترام طلب المريضة الواعية لحبة الطوارئ (حتى لو تكررت) من غير رفض أو حكم أخلاقي يمثّل مبدأ Autonomy.",
+      "trap_en": "Watch out for \"paternalism\" (refusing to teach her a lesson) or \"non-maleficence.\" The key cue is respecting HER request and choice.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-247",
@@ -11799,17 +11819,22 @@
         "E": "Train technicians to inject"
       },
       "ans": "A",
-      "why_ar": "التطعيم بالحقن تابع لتشريعات المقاطعة (شروط: تدريب معتمد، CPR/First aid، authorization). أول خطوة نتأكد من القانون والشروط.",
+      "why_ar": "(1) في كندا، صلاحيات الحقن والتطعيم بتتحدد على مستوى المقاطعة (شروط تسجيل، تدريب معتمد، شهادة CPR وإسعافات أولية، ومتطلبات تخزين). (2) عشان كده أول خطوة قبل ما تطلب لقاحات أو تعمل إعلان هي مراجعة قوانين ولوائح المقاطعة وشروط الترخيص.",
       "wrong": {
-        "B": "غلط: الصلاحيات بتختلف من مقاطعة لمقاطعة.",
-        "C": "غلط: نتأكد من الشروط والتخزين (cold chain) قبل الطلب.",
-        "D": "غلط: الإعلان بعد ما الخدمة تبقى قانونية وجاهزة.",
-        "E": "غلط: الحقن من صلاحيات الصيدلي المؤهل؛ الـ technician في معظم المقاطعات مايحقنش."
+        "B": "Injection scopes differ by province; pharmacists may not inject without specific authorization.\nالصلاحيات بتختلف بين المقاطعات ومش متاحة تلقائياً من غير ترخيص.",
+        "C": "Ordering vaccines before securing legal authorization and cold-chain readiness risks wasted stock.\nطلب اللقاحات قبل ما تتأكد من القانون والتبريد قرار متسرع.",
+        "D": "Advertising an unauthorized service violates regulatory standards and misleads patients.\nالإعلان لازم ييجي بعد ما الخدمة تبقى قانونية وجاهزة.",
+        "E": "Pharmacy technicians do not independently inject in many jurisdictions and cannot replace pharmacist authorization.\nالحقن في معظم المقاطعات من صلاحيات الصيدلي المرخص مش الفني."
       },
-      "trap_ar": "كورس الـ first aid مطلوب، لكنه جزء من الشروط اللي بنعرفها من القانون الأول.",
+      "trap_ar": "شراء اللقاحات أو الإعلان أو الكورسات كلها خطوات تيجي بعد ما تعرف المتطلبات القانونية الخاصة بمقاطعتك الأول.",
       "source": "Provincial scope of practice (NAPRA) · recall May 2013",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) In Canada, pharmacist injection and immunization authority is governed provincially/territorially, including required certification, valid CPR/first-aid training, regulatory authorization, and facility standards. (2) Therefore, the FIRST consideration before ordering vaccines or advertising is verifying provincial regulations and authorization requirements.",
+      "rule_en": "Before launching pharmacist injection services, check provincial regulations and authorization requirements FIRST.",
+      "rule_ar": "قبل بدء خدمة التطعيم والحقن في الصيدلية، أول خطوة دايماً مراجعة لوائح المقاطعة وشروط التصريح.",
+      "trap_en": "Ordering vaccines or taking first-aid courses come AFTER confirming what your specific provincial college legally requires and permits.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-256",
@@ -11823,17 +11848,22 @@
         "E": "Ensure timely access by referring her to another pharmacist or pharmacy without delay, judgment or obstruction"
       },
       "ans": "E",
-      "why_ar": "الـ conscientious objection مسموح، لكن الصيدلي لازم يضمن وصول المريضة للعلاج في الوقت المناسب (referral فوري)، من غير حكم أو تعطيل. الـ EC حساس للوقت.",
+      "why_ar": "(1) الاعتراض الشخصي بالضمير مسموح للصيدلي في حالة حبوب الطوارئ (ومفيش شرط موافقة أهل في كندا لقاصرة 16 سنة مؤهلة). (2) لكن واجبك المهني يضمن وصولها للدواء فوراً بدون تأخير أو حكم أخلاقي أو كذب أو تعطيل بتحويلها مباشرة لصيدلي أو صيدلية تانية، لأن فعالية حبوب الطوارئ بتقل مع الوقت.",
       "wrong": {
-        "A": "الرفض من غير referral = obstruction، ومفيش شرط موافقة أهل.",
-        "B": "الكذب إنه مش متوفر مخالف للأخلاق ويعطّل الوصول.",
-        "C": "الحكم الأخلاقي على المريضة مخالف للمعايير المهنية.",
-        "D": "مفيش شرط موافقة ولي أمر للـ EC، والتأخير يقلل الفعالية."
+        "A": "Refusing without effective referral obstructs care, and parental consent is not required for capable teens.\nالرفض من غير تحويل عرقلة للخدمة، ومفيش شرط موافقة الأهل.",
+        "B": "Falsely claiming EC is unavailable breaches veracity and causes harmful delay.\nالكذب إن الدواء مش متاح مخالفة للصدق وبيعطل وصولها للعلاج.",
+        "C": "Lecturing her about abstinence imposes personal morals and violates non-judgmental professionalism.\nإلقاء محاضرة أخلاقية على المريضة تصرف غير مهني.",
+        "D": "Delaying for parental consent violates mature minor rights and reduces EC effectiveness.\nتأخير العلاج لحين موافقة ولي الأمر بيقلل الفعالية ومش شرط قانوني."
       },
-      "trap_ar": "الـ objection حقك، لكن الـ access حقها.",
+      "trap_ar": "احفظ القاعدة الذهبية: \"الاعتراض حقك، لكن الوصول السريع للعلاج حقها\". ممنوع تعطلها أو تشترط موافقة ولي الأمر.",
       "source": "Conscientious objection · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A pharmacist may hold a personal moral objection to dispensing emergency contraception (EC), even for a 16-year-old (no parental consent is required in Canada for a capable adolescent). (2) However, timely access is mandatory: the pharmacist MUST immediately and effectively refer her to another pharmacist or pharmacy without delay, deception, judgment, or obstruction, because EC efficacy drops with time.",
+      "rule_en": "Conscientious objection with EC: ensure immediate, non-judgmental referral to prevent delay—no parental consent requirement for capable teens.",
+      "rule_ar": "الاعتراض بالضمير في حبوب الطوارئ: لازم تحويل فوري ومحترم بدون تأخير أو حكم أخلاقي، ومفيش شرط موافقة أهل لمراهقة مؤهلة.",
+      "trap_en": "Remember the golden PEBC mantra: \"objection is your right, timely access is her right.\" Never delay EC for parental permission.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-263",
@@ -11847,17 +11877,22 @@
         "E": "Ignore the call completely and do not call back"
       },
       "ans": "C",
-      "why_ar": "المريض اللي قدامك له الأولوية في الـ counselling (خصوصية وتركيز). خلي الـ technician ياخد بيانات الطبيب وسؤاله، وانت ترجع تكلمه بعد ما تخلص. لو المكالمة طارئة، الوضع يختلف.",
+      "why_ar": "(1) المريض اللي واقف قدامك أثناء الاستشارة ليه الأولوية في التركيز والخصوصية ومينفعش تسيبه في نص الكلام عشان سؤال غير طارئ. (2) خلي فني الصيدلة ياخد اسم الطبيب ورقم تليفونه وسؤاله، واتصل بيه فوراً أول ما تخلص الاستشارة.",
       "wrong": {
-        "A": "تأجيل المريض ليوم تاني بيأخر رعايته من غير سبب حقيقي.",
-        "B": "الـ technician مش مسموح له يجاوب أسئلة إكلينيكية، دي مسؤولية الصيدلي.",
-        "D": "سيبان المريض في نص الـ counselling بيقلل جودة الرعاية ومش مبرر لسؤال مش طارئ.",
-        "E": "تجاهل الطبيب تماماً غلط لأن سؤاله ممكن يأثر على علاج مريض تاني."
+        "A": "Sending the patient away another day unnecessarily delays care for a non-urgent phone call.\nتأجيل المريض ليوم تاني بيأخر رعايته من غير سبب طارئ.",
+        "B": "Pharmacy technicians may not answer clinical drug therapy questions; that is strictly pharmacist scope.\nفني الصيدلة غير مصرح ليه يجاوب أسئلة إكلينيكية؛ دي مسؤولية الصيدلي.",
+        "D": "Abandoning a patient mid-counselling for a non-urgent call disrupts privacy and quality of care.\nترك المريض في نص الاستشارة لمكالمة غير طارئة بيقلل جودة الرعاية.",
+        "E": "Ignoring the call entirely risks missing an important issue affecting another patient therapy.\nتجاهل الطبيب تماماً غلط لأنه ممكن يخص علاج مريض تاني."
       },
-      "trap_ar": "افتكار إن الطبيب له أولوية دايماً؛ الصح: خد رسالة وارجع اتصل.",
+      "trap_ar": "الفخ إنك تفتكر الطبيب دايماً له أولوية حتى على المريض اللي قدامك. خد بالك من كلمة \"non-urgent\" (غير طارئ).",
       "source": "Practice management · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The patient standing in front of you during active counselling deserves uninterrupted attention and privacy. (2) For a NON-urgent physician phone call, ask your technician to politely take the caller name, phone number, and question so you can call back promptly once counselling concludes.",
+      "rule_en": "During active counselling, a non-urgent physician call waits: have the technician log contact info and question, then call back promptly.",
+      "rule_ar": "أثناء استشارة مريض، لو مكالمة الطبيب غير طارئة: خلي الفني ياخد الاسم والرقم والسؤال، وكلم الطبيب بعد ما تخلص.",
+      "trap_en": "Test-takers often assume a physician phone call always interrupts everything. Notice the word \"non-urgent\"—if it were an emergency, priorities would differ.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-264",
@@ -11871,17 +11906,22 @@
         "E": "Fidelity"
       },
       "ans": "D",
-      "why_ar": "الـ Justice = العدل والمساواة في توزيع الخدمة. تقديم صاحبك على الناس اللي في الطابور ظلم للباقيين.",
+      "why_ar": "(1) تقديم صديق مقرب على الناس الواقفة في الطابور ده تمييز شخصي ومجاملة على حساب المساواة بين المرضى. (2) المبدأ الأخلاقي المنتهك هنا هو العدالة (Justice).",
       "wrong": {
-        "A": "الـ Beneficence معناها عمل الخير للمريض، ومش ده المبدأ المكسور هنا.",
-        "B": "الـ Autonomy معناها احترام قرار المريض، ومفيش قرار مريض اتجاهل هنا.",
-        "C": "الـ Veracity معناها قول الحقيقة، ومفيش هنا كذب على حد.",
-        "E": "الـ Fidelity معناها الوفاء بالوعود والالتزامات، ومش هي اللي بتتخرق بالدور في الطابور."
+        "A": "Beneficence focuses on acting for patient health benefit rather than queue favoritism.\nالـ Beneficence خاص بفعل الخير مش المحسوبية في الطابور.",
+        "B": "Autonomy protects patient informed choice, which is not violated here.\nالـ Autonomy يخص قرار المريض ومفيش قرار اتصادر هنا.",
+        "C": "Veracity addresses truth-telling rather than unfair line priority.\nالـ Veracity خاص بالصدق ومفيش كذب هنا.",
+        "E": "Fidelity means keeping promises and loyalty, whereas unfair queue skipping specifically violates justice.\nالـ Fidelity مش المبدأ المنتهك بتقديم صاحبك في الدور."
       },
-      "trap_ar": "كلمة \"صاحبك\" بتشد لـ fidelity؛ الصح: الدور والتوزيع العادل = Justice.",
+      "trap_ar": "كلمة \"صديق مقرب\" بتغريك تختار Fidelity، لكن تخطي الطابور والمحاباة دايماً إجابتهم Justice.",
       "source": "Ethics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Serving a close friend ahead of waiting patients treats people unequally based on personal relationship rather than fair queuing or clinical urgency. (2) That violates Justice (fairness and impartiality).",
+      "rule_en": "Skipping the queue for a personal friend instead of serving fairly or triaging by urgency violates Justice.",
+      "rule_ar": "تخطي الدور لصالح صديق شخصي بيخالف مبدأ العدالة (Justice).",
+      "trap_en": "The word \"friend\" lures candidates toward fidelity, yet queue jumping and favoritism ALWAYS test Justice.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-268",
@@ -11895,17 +11935,22 @@
         "E": "Contact the dentist to discuss: back pain is outside dental scope of practice, so the prescription should not be filled as written"
       },
       "ans": "E",
-      "why_ar": "طبيب الأسنان يقدر يكتب أدوية مخدرة بس لعلاج مرتبط بالأسنان والفم في حدود ممارسته. ألم الضهر برا الـ scope، فكلّمه ووضح، وما تصرفش الروشتة بالشكل ده. المريض يتوجه لطبيبه.",
+      "why_ar": "(1) طبيب الأسنان يقدر يكتب مخدرات زي acetaminophen-codeine بس لألم أو حالات مرتبطة بالفم والأسنان. (2) ألم الضهر المزمن بره نطاق تخصصه تماماً؛ عشان كده ماتصرفش الروشتة، وكلم الطبيب بهدوء لمناقشة الموضوع وتوجيه المريض لطبيبه المعالج.",
       "wrong": {
-        "A": "مفيش دليل على تزوير أو جريمة، فالبوليس مبالغة.",
-        "B": "إضافة مسكن OTC مش حل لمشكلة إن الروشتة نفسها برا الـ scope.",
-        "C": "صلاحية طبيب الأسنان مقصورة على العلاج المرتبط بالأسنان، مش أي ألم.",
-        "D": "تغيير الدوا من غير تواصل مع الكاتب مش من حق الصيدلي هنا."
+        "A": "Calling police is excessive without evidence of forgery, fraud, or criminal activity.\nمفيش دليل على تزوير أو جريمة، فالاتصال بالبوليس مبالغة.",
+        "B": "Adding an OTC analgesic does not resolve the invalid out-of-scope prescription.\nإضافة مسكن بدون روشتة مش بيحل إن الوصفة نفسها خارج نطاق التخصص.",
+        "C": "Dentists may only prescribe narcotics within dental practice, never for chronic back pain.\nصلاحية طبيب الأسنان مقصورة على الأسنان والفم مش أي ألم بالجسم.",
+        "D": "Substituting OTC codeine 8 mg unilaterally fails to address the improper prescription with the dentist.\nتغيير الدواء من نفسك بدون تواصل مع الطبيب مش إجراء صحيح."
       },
-      "trap_ar": "\"illegal + refer\" مقابل \"discuss with dentist\"؛ ابدأ بالتواصل مع الكاتب.",
+      "trap_ar": "متتسرعش وتقول \"كلم البوليس\" طالما مفيش دليل تزوير؛ ابدأ بالتواصل المهني مع طبيب الأسنان وماتصرفش الروشتة.",
       "source": "Scope of practice · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Dentists may prescribe narcotics such as acetaminophen-codeine ONLY for conditions within the scope of dental practice (oral/dental pain or procedures). (2) Chronic back pain is clearly outside dentistry; therefore, do NOT dispense as written—contact the dentist professionally to discuss the scope issue and guide the patient to their physician.",
+      "rule_en": "A dental narcotic prescribed for a non-dental condition (for example, back pain) is outside scope: contact the dentist and do not dispense as written.",
+      "rule_ar": "روشتة مخدر من طبيب أسنان لحالة بره تخصصه (زي ألم الضهر) خارج الصلاحية: كلم الطبيب وماتصرفهاش زي ما هي.",
+      "trap_en": "Avoid jumping straight to calling police when there is no sign of forgery—start with a direct professional discussion with the dentist.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-269",
@@ -11919,17 +11964,22 @@
         "E": "Fidelity"
       },
       "ans": "B",
-      "why_ar": "الـ Nonmaleficence = لا ضرر. تجربة سيئة التصميم بتعرض الناس لضرر من غير فايدة علمية. (لو المشكلة كانت في الموافقة المستنيرة يبقى Autonomy.)",
+      "why_ar": "(1) إن شركة أدوية تعمل تجربة سريرية سيئة التصميم تعرّض المشاركين لضرر ممكن تجنّبه ده خرق مباشر لمبدأ عدم الإيذاء (Nonmaleficence). (2) (أما لو المشكلة كانت في إخفاء المعلومات عن المشاركين، فده بيكون انتهاك للاستقلالية Autonomy.)",
       "wrong": {
-        "A": "الـ Autonomy عن الموافقة المستنيرة، والسؤال مش بيتكلم عن الموافقة.",
-        "C": "الـ Justice عن العدل في اختيار المشاركين وتوزيع الأعباء، مش هو المشكلة الأساسية هنا.",
-        "D": "الـ Veracity عن الصدق، والسؤال مش عن كذب على المشاركين.",
-        "E": "الـ Fidelity عن الوفاء بالالتزامات، ومش هو جوهر الضرر في التجربة."
+        "A": "Autonomy governs informed consent, which is not the flaw described in this stem.\nالـ Autonomy يخص الموافقة المستنيرة والسؤال مش بيتكلم عنها.",
+        "C": "Justice concerns fair participant selection and equitable burden sharing.\nالـ Justice خاص بالعدل في اختيار المشاركين مش سوء التصميم المؤدي للضرر.",
+        "D": "Veracity addresses honesty and truth-telling rather than avoidable physical harm.\nالـ Veracity خاص بالصدق والسؤال مش عن كذب.",
+        "E": "Fidelity concerns promise-keeping rather than preventing preventable trial injury.\nالـ Fidelity خاص بالوفاء بالالتزامات مش جوهر الضرر هنا."
       },
-      "trap_ar": "Beneficence وNonmaleficence قريبين؛ \"ضرر ممكن تتجنبه\" = Nonmaleficence.",
+      "trap_ar": "أول ما تقرأ عبارة \"ضرر ممكن تجنبه\" (avoidable harm) يبقى المبدأ المكسور فوراً هو Nonmaleficence.",
       "source": "Ethics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A poorly designed clinical trial that exposes human participants to avoidable harm with little scientific value directly breaks the duty to avoid harm, which is Nonmaleficence. (2) (By contrast, hiding risks on the consent form would primarily violate Autonomy.)",
+      "rule_en": "Exposing trial participants to avoidable harm through poor study design directly violates Nonmaleficence.",
+      "rule_ar": "تعريض المشاركين في تجربة سريرية لضرر يمكن تجنبه بسبب سوء التصميم بيخالف مبدأ Nonmaleficence.",
+      "trap_en": "Look for the exact cue \"avoidable harm\"—in ethics exams, avoidable harm maps directly to Nonmaleficence.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-270",
@@ -11943,17 +11993,22 @@
         "E": "Ask the physician to change to an oral analgesic so it can wait"
       },
       "ans": "D",
-      "why_ar": "الـ Beneficence = تعمل الخير للمريض. مريض في ألم شديد له أولوية؛ جهّز الطلب فوراً ووصله، حتى لو الصيدلية مشغولة.",
+      "why_ar": "(1) مبدأ Beneficence بيفرض عليك تتصرف إيجابياً لرفع المعاناة وتحقيق مصلحة المريض. (2) حتى لو الصيدلية مضغوطة وعدد الموظفين قليل، إعطاء أولوية فورية لتحضير وتوصيل المورفين لمريض بيتألم بشدة هو التطبيق الصح للـ Beneficence.",
       "wrong": {
-        "A": "الترتيب العادي بيتجاهل إن المريض في ألم شديد ومحتاج أولوية.",
-        "B": "استخدام أدوية مريض تاني مخالف للقواعد وخطر على السلامة.",
-        "C": "تأجيل الاستلام بيأخر تسكين الألم من غير داعي.",
-        "E": "تغيير العلاج عشان راحة الصيدلية مش في مصلحة المريض."
+        "A": "Filling in routine order ignores urgent severe pain that needs immediate triage.\nالالتزام بالدور العادي بيتجاهل معاناة المريض وحاجته العاجلة.",
+        "B": "Borrowing another patient supply violates controlled-substance controls and medication safety.\nاستخدام دواء مريض تاني مخالفة خطيرة وخطر على السلامة.",
+        "C": "Waiting for a volunteer delays urgent pain relief unnecessarily.\nانتظار متطوع بيأخر تسكين الألم بدون مبرر.",
+        "E": "Changing an acute IV/urgent regimen to oral merely for pharmacy convenience puts staff ease above patient care.\nتغيير علاج المريض عشان راحة الصيدلية ضد مصلحة المريض."
       },
-      "trap_ar": "ضغط الشغل مش مبرر؛ beneficence = المريض أولاً.",
+      "trap_ar": "إياك تختار \"استخدم دواء مريض تاني\" أو \"خليه يستنى في الدور العادي\"؛ مريض الألم الشديد أولوية قصوى.",
       "source": "Ethics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Beneficence directs the pharmacist to act proactively to relieve suffering and promote the patient best interest. (2) Even in a busy, short-staffed hospital pharmacy, prioritizing urgent morphine preparation for severe pain and arranging immediate delivery best reflects beneficence.",
+      "rule_en": "Severe acute pain requires urgent prioritization and delivery, placing patient relief ahead of routine workflow convenience (Beneficence).",
+      "rule_ar": "الألم الشديد الحاد ليه أولوية قصوى في التحضير والتوصيل حتى وسط ضغط العمل (تطبيق لمبدأ Beneficence).",
+      "trap_en": "Never choose \"borrow another patient drug\" or \"fill in routine queue order\" when severe acute pain demands timely safe relief.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-272",
@@ -11967,17 +12022,22 @@
         "E": "Advertising the service at nearby clinics"
       },
       "ans": "D",
-      "why_ar": "صلاحيات الحقن والتطعيم بتتحدد على مستوى المقاطعة (تدريب، شهادة CPR/first aid، تسجيل). اتأكد من اللوايح الأول قبل أي خطوة.",
+      "why_ar": "(1) صلاحية إعطاء الحقن واللقاحات في الصيدلية بتتحكم فيها لوائح المقاطعة (شروط تدريب، CPR وإسعافات أولية، تسجيل وترخيص). (2) عشان كده أول حاجة تتأكد منها قبل التسعير أو الثلاجة أو الإعلانات هي قوانين المقاطعة وشروط التصريح.",
       "wrong": {
-        "A": "التسعير تفصيلة بتيجي بعد ما تتأكد من الصلاحية والمتطلبات.",
-        "B": "الثلاجة مهمة، بس من غير تصريح الخدمة نفسها مش ممكنة.",
-        "C": "صلاحية الـ technician في الحقن بتختلف حسب المقاطعة، ومش الخطوة الأولى.",
-        "E": "الإعلان يجي بعد ما تتأكد إنك مسموح لك قانونياً تقدم الخدمة."
+        "A": "Setting service fees comes only after confirming legal authority and service requirements.\nالتسعير خطوة لاحقة بعد التأكد من القانون والمتطلبات.",
+        "B": "Buying a larger vaccine fridge helps later, but authorization must be established first.\nشراء الثلاجة خطوة مهمة لكن بعد التأكد من التصريح القانوني.",
+        "C": "Technician injection authority varies by province and is not the pharmacist first regulatory step.\nصلاحية الفني في الحقن تختلف حسب المقاطعة ومش الخطوة الأولى.",
+        "E": "Advertising a service before confirming legal eligibility is premature and non-compliant.\nالإعلان لازم ييجي بعد ما تكون الخدمة قانونية ومصرّح بيها."
       },
-      "trap_ar": "كل الاختيارات مفيدة؛ الأولوية = القانون الإقليمي.",
+      "trap_ar": "كل الاختيارات التانية تبدو عملية ومفيدة، لكن مفيش أي واحدة منهم تنفع قبل ما تتأكد من القانون الإقليمي الأول.",
       "source": "Scope of practice · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Pharmacist authorization to administer vaccines is governed by provincial/territorial pharmacy regulations (covering required injection training, CPR/first-aid certification, registration, and practice standards). (2) Always check those provincial regulations and authorization rules FIRST before investing in fees, equipment, staff courses, or marketing.",
+      "rule_en": "First step before offering vaccine injections: verify provincial regulations and authorization requirements.",
+      "rule_ar": "أول خطوة قبل تقديم خدمة التطعيم في الصيدلية: التحقق من قوانين المقاطعة وشروط التصريح.",
+      "trap_en": "All other choices sound practical, yet NONE of them is lawful or valid until provincial authorization rules are confirmed first.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-275",
@@ -11991,17 +12051,22 @@
         "E": "Discuss the situation privately with the patient and check the provincial prescription monitoring record"
       },
       "ans": "E",
-      "why_ar": "الخطوة الأولى: كلام خاص مع المريض واستخدم برنامج المراقبة الإقليمي (PMP/PharmaNet/Netcare) للتأكد. بعدها تواصل مع الطبيب لو فيه double doctoring. ما تحكمش إنه مدمن من غير تقييم.",
+      "why_ar": "(1) لو افتكرت إن المريض صرف lorazepam من يومين في صيدلية تانية وجاي يصرفه تاني، أول خطوة هي التحدث معاه على انفراد والتحقق من نظام مراقبة الوصفات الإقليمي (PMP/PharmaNet/Netcare). (2) بعدها بس، لو اتأكدت من وجود تكرار، تتواصل مع الطبيب؛ وممنوع تحكم على المريض إنه مدمن من غير تقييم.",
       "wrong": {
-        "A": "الصرف من غير تقييم بيتجاهل علامة واضحة لسوء الاستخدام.",
-        "B": "الرفض من غير نقاش ممكن يكون ظلم لو فيه تفسير منطقي.",
-        "C": "البوليس مش أول خطوة من غير ما تقيّم وتتأكد.",
-        "D": "وصفه بالإدمان للطبيب حكم من غير دليل."
+        "A": "Filling blindly without investigating ignores a serious potential safety and diversion red flag.\nالصرف من غير تقييم بيتجاهل علامة خطر واضحة.",
+        "B": "Refusing abruptly without speaking privately misses legitimate explanations or supportive care.\nالرفض من غير نقاش خاص ممكن يظلم المريض لو فيه سبب منطقي.",
+        "C": "Calling police is unjustified before investigating and confirming illegal conduct.\nالبوليس مش أول خطوة قبل التقييم والتحقق.",
+        "D": "Labelling a patient as addicted without full clinical evaluation is stigmatizing and unprofessional.\nوصم المريض بالإدمان للطبيب من غير دليل تصرف غير مهني."
       },
-      "trap_ar": "\"call doctor: addictive\"؛ الأول اتكلم مع المريض واتحقق.",
+      "trap_ar": "ابعد عن الحكم المسبق (\"قول للدكتور إنه مدمن\") أو إبلاغ البوليس؛ ممكن يكون فيه مبرر منطقي أو خطأ في السجل، فالتحقق الأول واجب.",
       "source": "Ethics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Suspected duplicate benzodiazepine fills (possible double doctoring) require calm, non-judgmental verification FIRST: speak privately with the patient and check the provincial prescription monitoring program (PMP/PharmaNet/Netcare). (2) Only after confirming objective facts should you contact prescribers to coordinate safe care—never label the patient \"addicted\" without clinical assessment.",
+      "rule_en": "Suspected duplicate controlled/targeted fills: speak privately with the patient and check the provincial PMP FIRST before judging or escalating.",
+      "rule_ar": "عند الاشتباه في تكرار صرف دواء مهدئ أو مخدر: اتكلم مع المريض في خصوصية وراجع نظام المراقبة الإقليمي الأول قبل ما تصعد أو تحكم.",
+      "trap_en": "Avoid stigmatizing labels like \"tell the prescriber the patient is addicted\" or premature police calls before checking the PMP and hearing the patient explanation.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-286",
@@ -12015,17 +12080,22 @@
         "E": "Give day 3 dose now and day 4 dose tomorrow"
       },
       "ans": "C",
-      "why_ar": "الجرعات الفايتة في الميثادون مش بتتعوض (خطر overdose). يصرف جرعة اليوم بس ويبلغ الطبيب. لو فاتت 3 جرعات متتالية أو أكتر → يوقف ويتواصل مع الطبيب لإعادة التقييم وتقليل الجرعة.",
+      "why_ar": "(1) حسب معايير علاج الأفيون بالميثادون (OAT) في كندا، الجرعات الفايتة ممنوع تتعوض أو تتضاعف أبداً لأن احتمال الجرعة الزائدة وتوقف التنفس بيبقى قاتل. (2) اصرف فقط جرعة اليوم الرابع وبلّغ الطبيب. (ملاحظة هامة جداً: لو فاتت 3 جرعات متتالية أو أكتر، وقّف الصرف واتواصل مع الطبيب فوراً لإعادة التقييم وتخفيض الجرعة.)",
       "wrong": {
-        "A": "صرف الجرعتين خطر إنه ياخدهم مع بعض ويحصل overdose.",
-        "B": "إيقاف الميثادون فجأة بيعمل انسحاب ويزود خطر الانتكاس.",
-        "D": "مضاعفة الجرعة ممكن تعمل تثبيط تنفسي قاتل.",
-        "E": "تأخير الجدول بيعقد المتابعة ومش ممارسة صحيحة."
+        "A": "Handing him both doses risks him taking them close together and suffering fatal overdose.\nصرف الجرعتين مع بعض فيه خطر كبير إنه ياخدهم ويموت بجرعة زائدة.",
+        "B": "Stopping methadone abruptly precipitates painful withdrawal and elevates relapse/overdose risk.\nإيقاف الميثادون فجأة بيسبب أعراض انسحاب وانتكاس خطير.",
+        "D": "Doubling a methadone dose can cause fatal respiratory depression.\nمضاعفة الجرعة ممكن تسبب تثبيط تنفسي قاتل.",
+        "E": "Shifting doses out of schedule disrupts supervised monitoring and safe OAT protocols.\nلخبطة الجدول بتخالف بروتوكولات المتابعة الآمنة."
       },
-      "trap_ar": "تعويض الجرعة الفايتة زي أي دواء تاني.",
+      "trap_ar": "اوعى تعامل الميثادون زي أي دواء عادي؛ صرف جرعة أمس مع اليوم بيعرّض المريض لـ overdose قاتلة.",
       "source": "Provincial OAT standards · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under Canadian Opioid Agonist Therapy (OAT) standards, missed methadone doses are NEVER doubled or made up retroactively because tolerance drops rapidly and stacked doses can cause fatal respiratory depression. (2) Dispense ONLY today (day 4) dose and inform the prescriber. (Note: if 3 or more consecutive doses are missed, hold dispensing and contact the prescriber for reassessment and dose reduction.)",
+      "rule_en": "OAT methadone: NEVER make up or double missed doses; dispense today dose only and notify prescriber (hold if 3 or more consecutive missed doses).",
+      "rule_ar": "الميثادون: ممنوع تعويض أو مضاعفة أي جرعة فايتة؛ اصرف جرعة اليوم فقط وبلغ الطبيب (لو فاتت 3 جرعات متتالية أو أكتر، وقف الصرف وارجع للطبيب).",
+      "trap_en": "Do NOT treat methadone like a missed levothyroxine or statin dose—giving both day 3 and day 4 doses risks fatal opioid overdose.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-287",
@@ -12039,17 +12109,22 @@
         "E": "When a neighbour is worried about the patient"
       },
       "ans": "A",
-      "why_ar": "الخصوصية (PIPEDA والقوانين الإقليمية): الإفصاح من غير موافقة بس لو القانون بيطلبه (أمراض واجبة الإبلاغ، أمر محكمة)، أو لمنع ضرر خطير ووشيك. الأمراض نفسها مش سبب، المهم هل في إلزام قانوني.",
+      "why_ar": "(1) بموجب قوانين الخصوصية الكندية (PIPEDA وقوانين المقاطعات)، يجوز إفشاء المعلومات الصحية بدون موافقة المريض فقط لو القانون نفسه بيلزم بده (زي الأمراض الواجب الإبلاغ عنها للصحة العامة أو أمر محكمة أو حماية طفل) أو لمنع خطر جسيم ووشيك. (2) لكن نوع المرض نفسه (حتى لو HIV) مش مبرر أبداً إنك تقوله لأهله أو صاحب الشغل أو جاره.",
       "wrong": {
-        "B": "أفراد الأسرة محتاجين موافقة المريض حتى لو قريبين.",
-        "C": "صاحب العمل مالوش حق في معلومات المريض الصحية.",
-        "D": "شركات الأدوية مش لها حق في بيانات تعريفية.",
-        "E": "القلق مش سبب قانوني للإفصاح عن معلومات المريض."
+        "B": "Family members have no automatic right to know an adult patient HIV medication without consent.\nأفراد الأسرة محتاجين موافقة المريض الصريحة حتى لو قريبين منه.",
+        "C": "Employers have zero legal right to access employee pharmacy health records.\nصاحب العمل مالوش أي حق في معرفة ملف المريض الدوائي.",
+        "D": "Pharmaceutical companies cannot access identifiable patient information without consent.\nشركات الأدوية ممنوعة من الوصول لبيانات مرضى محددة بدون موافقة.",
+        "E": "A neighbour concern does not create any legal exception to health confidentiality.\nقلق الجيران مش سبب قانوني لإفشاء خصوصية المريض."
       },
-      "trap_ar": "افتكار إن HIV نفسه يبرر الإفصاح لأي حد.",
+      "trap_ar": "الفخ هو إن كلمة HIV تخليك تفتكر ينفع تبلغ الأهل؛ الإفصاح بيكون فقط للجهة القانونية المختصة (الصحة العامة) لو القانون ألزم بده.",
       "source": "PIPEDA / provincial privacy law · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under PIPEDA and provincial privacy laws, personal health information may be disclosed without patient consent ONLY when required by law (for example, mandatory reporting of notifiable diseases to public health, court orders, child protection) or to avert imminent serious harm. (2) Having a sensitive diagnosis like HIV alone NEVER permits sharing details with family, employers, or neighbours.",
+      "rule_en": "Permitted disclosure without consent: when required by law (for example, notifiable disease to public health, warrant, mandatory reporting) or imminent serious harm.",
+      "rule_ar": "الإفصاح المسموح بدون موافقة: فقط عند وجود إلزام قانوني (زي إبلاغ الصحة العامة بمرض مُبلّغ عنه أو أمر قضائي) أو لمنع ضرر خطير ووشيك.",
+      "trap_en": "The diagnosis HIV lures students into worrying about transmission; remember disclosure goes strictly to authorized PUBLIC HEALTH when legally mandated—never family or employers.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-291",
@@ -12063,17 +12138,22 @@
         "E": "Drop the issue and document nothing"
       },
       "ans": "B",
-      "why_ar": "لو المشكلة مش طارئة والمريض مستقر: كمل التواصل بطريقة تانية (توصية مكتوبة مع المريض للطبيب)، وثّق، وتابع. الصيدلي ما يغيرش من غير صلاحية (إلا لو المقاطعة بتسمح بـ adaptation وفي حدودها)، وما يحرضش المريض ضد الطبيب.",
+      "why_ar": "(1) لو المشكلة غير طارئة والمريض مستقر، والدكتور مش بيرد على التليفون أو الفاكس بقاله أيام، الصح إنك تدي المريض توصية مكتوبة واضحة ياخدها للدكتور، توثّق كل محاولات التواصل، وتتابع الحالة. (2) ممنوع تغيّر الدواء من نفسك بره صلاحياتك، وممنوع تحرض المريض إنه يسيب دكتوره.",
       "wrong": {
-        "A": "عدم الرد مش سبب كافي لشكوى تأديبية.",
-        "C": "التغيير من غير تصريح خارج صلاحية الصيدلي في الحالة دي.",
-        "D": "تحريض المريض على تغيير الطبيب مش مهني ومش ضروري.",
-        "E": "التجاهل وعدم التوثيق بيخالف مسؤولية الصيدلي."
+        "A": "Filing a disciplinary complaint solely for delayed phone response is disproportionate escalation.\nتأخر الرد لوحده مش سبب كافي لشكوى تأديبية ضد الطبيب.",
+        "C": "Changing the drug without authorization exceeds pharmacist authority in this scenario.\nتغيير الدواء من غير تصريح أو صلاحية قانونية غير مسموح.",
+        "D": "Urging the patient to drop their doctor damages interprofessional trust and is unprofessional.\nتحريض المريض على تغيير دكتوره تصرف غير مهني.",
+        "E": "Ignoring the recommendation and failing to document neglects professional duty of care.\nتجاهل التوصية وعدم التوثيق إخلال بمسؤولية الصيدلي."
       },
-      "trap_ar": "اختيار حل متطرف بدل التواصل والتوثيق.",
+      "trap_ar": "ابعد عن ردود الفعل المتطرفة زي شكوى تأديبية للهيئة أو إنك تطنش المشكلة ومتوثقهاش.",
       "source": "NAPRA Model Standards of Practice · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) For a non-urgent recommendation in a stable patient when repeated phone calls and faxes go unanswered, maintain professional continuity by providing the patient with a clear written note/recommendation to take to the prescriber, documenting every contact attempt, and following up. (2) Never unilaterally alter therapy outside authorized scope or urge the patient to abandon their doctor.",
+      "rule_en": "Unanswered non-urgent recommendation in a stable patient: give a written recommendation via the patient, document attempts, and follow up.",
+      "rule_ar": "في توصية غير طارئة لمريض مستقر بدون رد من الطبيب: سلم توصية مكتوبة مع المريض، وثّق المحاولات، وتابع.",
+      "trap_en": "Avoid extreme overreactions like filing a disciplinary college complaint or abandoning documentation completely.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-292",
@@ -12114,17 +12194,22 @@
         "E": "Print everything for him immediately"
       },
       "ans": "C",
-      "why_ar": "الخصوصية: المعلومات الصحية لكل شخص تخصه. الزوجة/الزوج بالغ ولازم موافقته. المراهق (16) لو capable ممكن يكون ليه حق الخصوصية حسب القانون والمقاطعة. الطفل الصغير: الوالد بيتصرف نيابة عنه. الإيصالات للضرائب مقبولة.",
+      "why_ar": "(1) طبقاً لقوانين الخصوصية الكندية، كل بالغ ليه استقلالية تامة؛ عشان كده الأب لازم ياخد موافقة زوجته الأول قبل ما يستلم إيصالات أدويتها. (2) بالنسبة للابن/البنت عمر 16 سنة لازم تراعي أهلية القاصر الناضج (mature minor) وتاخد موافقته لو مؤهل، أما الطفل الصغير (10 سنين) فالأب ينوب عنه. وإيصالات الدواء مقبولة فعلاً للضرائب في كندا.",
       "wrong": {
-        "A": "الإيصالات الطبية مقبولة للضرائب في كندا.",
-        "B": "ممكن يطبع للآخرين بموافقتهم مش ممنوع مطلقًا.",
-        "D": "الطبيب مش هو صاحب الإذن في الإفصاح عن سجلات الصيدلية.",
-        "E": "طباعة كل حاجة بدون موافقة البالغين تنتهك الخصوصية."
+        "A": "Eligible prescription medication receipts ARE deductible medical expenses for Canadian income taxes.\nإيصالات الأدوية مقبولة فعلاً للخصم الضريبي في كندا.",
+        "B": "You may print receipts for other family members once valid consent is obtained—it is not banned permanently.\nينفع تطبع للآخرين لو موافقتهم موجودة، مش ممنوع مطلقاً.",
+        "D": "A physician does not hold authority to release pharmacy records; the individual patients do.\nالطبيب مش صاحب القرار في تسليم سجلات الصيدلية.",
+        "E": "Printing adult and capable teen records without consent breaches privacy legislation.\nطباعة كل الإيصالات فوراً من غير موافقة البالغين خرق للخصوصية."
       },
-      "trap_ar": "افتكار إن رب الأسرة له حق في كل السجلات.",
+      "trap_ar": "كونه رب الأسرة أو بيدفع التأمين مش بيديله حق تلقائي في طباعة أسماء أدوية زوجته أو ابنه المراهق المؤهل.",
       "source": "PIPEDA / provincial privacy laws · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under PIPEDA and provincial privacy rules, each adult holds independent privacy rights—so the father needs his spouse consent before receiving her prescription receipts. (2) For the 16-year-old, consider mature minor capacity and obtain consent if capable (depending on provincial law), whereas a parent may normally request receipts for a young 10-year-old child. Prescription receipts are legitimately accepted for Canadian income tax.",
+      "rule_en": "Tax receipts for family: adult spouses require consent; capable 16-year-olds merit consent assessment (mature minor); young children may be represented by a parent.",
+      "rule_ar": "إيصالات الضرايب للأسرة: الزوج/الزوجة البالغة لازم موافقتهم؛ المراهق 16 سنة المؤهل تراعى موافقته؛ الطفل الصغير الأب ينوب عنه.",
+      "trap_en": "Being head of household or paying for insurance does NOT automatically authorize printing another adult or mature minor prescription details.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-304",
@@ -12138,17 +12223,22 @@
         "E": "Tell him to contact his insurer"
       },
       "ans": "A",
-      "why_ar": "المريض له الحق يوصل لمعلوماته الصحية الخاصة (PIPEDA/قوانين المقاطعات). السرية بتحمي المعلومات من الآخرين، مش من صاحبها. نتأكد من الهوية ونسلمه نسخة.",
+      "why_ar": "(1) حسب PIPEDA وقوانين المقاطعات، المريض ليه حق قانوني كامل إنه ياخد نسخة من ملف أدويته الخاص في الصيدلية. (2) السرية بتحمي البيانات من الغير مش من صاحبها! اتأكد من هويته وسلمه نسخته.",
       "wrong": {
-        "B": "السرية مش ضد المريض نفسه؛ ده حقه.",
-        "C": "إرسالها لصاحب العمل من غير طلب وموافقة صريحة انتهاك للخصوصية.",
-        "D": "الطبيب مش هو المسؤول عن سجل الصيدلية؛ الصيدلي يقدر يديله.",
-        "E": "شركة التأمين مالهاش علاقة بحق المريض في سجله."
+        "B": "Confidentiality restricts unauthorized outsiders, never the patient from seeing his own record.\nالسرية لحماية المريض من الغرباء مش لمنع المريض نفسه.",
+        "C": "Sending a patient record to his employer without explicit consent is a serious privacy breach.\nإرسال الملف لصاحب العمل من غير طلب وموافقة صريحة انتهاك خطير.",
+        "D": "The pharmacist is the custodian of pharmacy records and does not need physician approval to share them with the patient.\nالطبيب مش مسؤول عن ملف الصيدلية؛ الصيدلي يسلم النسخة مباشرة للمريض.",
+        "E": "The patient insurer has no authority over the patient statutory right of access.\nشركة التأمين مالهاش علاقة بحق المريض في استلام ملفه."
       },
-      "trap_ar": "افتكار إن السرية تمنع حتى المريض نفسه.",
+      "trap_ar": "متخلطش بين السرية وبين حجب الملف عن صاحبه؛ المريض من حقه الكامل ياخد نسخة من ملفه.",
       "source": "PIPEDA right of access · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under PIPEDA and provincial health-information laws, patients hold a fundamental legal right to access a copy of their own pharmacy medication record. (2) Confidentiality protects patient records from unauthorized THIRD parties—never from the patient himself. Verify identity and provide the requested copy.",
+      "rule_en": "Right of access: always provide patients a copy of their own pharmacy medication record after verifying identity.",
+      "rule_ar": "حق الاطلاع: المريض من حقه ياخد نسخة من ملف أدويته بعد التأكد من هويته؛ السرية مش ضده.",
+      "trap_en": "Do not mistake \"confidential\" for \"secret even from the patient.\" The patient owns access to their own profile.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-305",
@@ -12162,17 +12252,22 @@
         "E": "Give the full list because it is for a health purpose"
       },
       "ans": "B",
-      "why_ar": "المعلومات الصحية متتديش لطرف تالت لغرض مش متعلق برعاية المريض المباشرة من غير موافقته، حتى لو الغرض صحي. ممكن الصيدلية نفسها تبلغ مرضاها بالسيمينار.",
+      "why_ar": "(1) إعطاء أسماء أو عناوين أو أمراض المرضى لممرضة خارجية عشان ندوة تطعيم ده مش رعاية مباشرة جوه دايرة الرعاية (circle of care)، فممنوع الإفصاح عن أي بيانات شخصية من غير موافقة المرضى. (2) حتى مجرد ربط اسم مريض بمرض مزمن (سكر أو ربو أو قلب) يعتبر إفشاء لمعلومة سرية. الحل الآمن إن الصيدلية نفسها هي اللي تبلغ مرضاها.",
       "wrong": {
-        "A": "كون الشخص مهني صحي مش بيلغي شرط الموافقة لغرض مش رعاية مباشرة.",
-        "C": "أرقام التليفون معلومات شخصية متتديش من غير موافقة.",
-        "D": "حتى الأسماء مع ربطها بمرض = معلومة صحية سرية.",
-        "E": "الغرض الصحي العام مش مبرر كافي من غير موافقة."
+        "A": "Regulated professional status does not grant access to patient lists outside direct circle-of-care treatment.\nكونها مهنية مسجلة مش بيلغي شرط الموافقة خارج الرعاية المباشرة.",
+        "C": "Phone numbers remain protected personal information requiring consent before release.\nأرقام التليفونات معلومات شخصية محمية مينفعش تتسلم من غير موافقة.",
+        "D": "Names linked to chronic disease risk directly disclose confidential health status.\nالأسماء المربوطة بمرض معين إفشاء مباشر لمعلومات صحية سرية.",
+        "E": "A general public-health seminar does not override individual consent rules for patient lists.\nالغرض الصحي العام مش مبرر لتسليم قوائم المرضى من غير موافقتهم."
       },
-      "trap_ar": "افتكار إن \"الغرض الصحي\" يبرر الإفصاح.",
+      "trap_ar": "النية الكويسة (\"الغرض صحي\" أو \"الممرضة مسجلة\") مش بتسقط شرط الموافقة طالما مش رعاية مباشرة للمريض.",
       "source": "Privacy legislation; NAPRA code · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Sharing patient names, addresses, or diagnoses with an outside nurse for a seminar is NOT direct patient care within the circle of care, so disclosing ANY identifiable data without explicit patient consent violates privacy law. (2) Even linking a name to a chronic condition (diabetes, asthma, heart disease) discloses confidential health information. The pharmacy itself could instead invite its own patients.",
+      "rule_en": "Never disclose identifiable patient lists or disease-linked contact info to third parties for seminars or outreach without explicit consent.",
+      "rule_ar": "ممنوع تسليم قوائم أسماء أو أرقام أو أمراض المرضى لأي طرف تالت لندوة أو حملة توعية من غير موافقة صريحة.",
+      "trap_en": "Good intentions (\"it is for a health seminar\" or \"she is a regulated nurse\") NEVER waive the requirement for patient consent outside direct care.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-307",
@@ -12186,17 +12281,22 @@
         "E": "Autonomy"
       },
       "ans": "E",
-      "why_ar": "Autonomy = احترام حق المريض الواعي في اتخاذ قراره بعد ما يتعرف بالمعلومات (informed refusal). الصيدلي يوثق ويسيب الباب مفتوح.",
+      "why_ar": "(1) بعد ما الصيدلي شرح فوائد الستاتين ومخاطره، المريضة رفضت واختارت أعشاب، فالصيدلي احترم قرارها ووثّقه (informed refusal). ده تجسيد واضح لمبدأ الاستقلالية (Autonomy). (2) احترام الرفض الواعي مع ترك الباب مفتوح للحوار المستقبلي هو قمة الأخلاقيات المهنية.",
       "wrong": {
-        "A": "Veracity = الصدق في المعلومات.",
-        "B": "Justice = العدل في توزيع الموارد.",
-        "C": "Beneficence = عمل الخير للمريض (اللي هو الإرشاد) مش قبول رفضه.",
-        "D": "Non-maleficence = عدم الإيذاء، مش احترام القرار."
+        "A": "Veracity means telling the truth rather than respecting an informed refusal.\nالصدق في المعلومة مش هو المبدأ المقصود هنا.",
+        "B": "Justice deals with fair resource distribution rather than individual treatment refusal.\nالعدالة خاصة بتوزيع الموارد مش رفض علاج فردي.",
+        "C": "Beneficence motivated the initial statin counselling, whereas respecting her refusal reflects autonomy.\nالـ Beneficence كان في النصيحة، لكن احترام رفضها هو Autonomy.",
+        "D": "Non-maleficence means avoiding harm rather than honoring self-determination.\nعدم الإيذاء مش هو المبدأ اللي بيحكم احترام الرفض الواعي."
       },
-      "trap_ar": "اختيار beneficence لأن الصيدلي \"نصح\" المريض.",
+      "trap_ar": "الفخ إنك تختار Beneficence عشان الصيدلي نصحها؛ لكن السؤال بيركز على احترام وتوثيق قرارها بالرفض، وده Autonomy.",
       "source": "Pharmacy ethics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Accepting and documenting a capable patient informed refusal of a statin after clearly explaining its benefits and risks honors her right to self-determination, which is Autonomy. (2) Respecting informed refusal while keeping the door open for future dialogue is a hallmark of patient-centered ethics.",
+      "rule_en": "Honoring and documenting a capable patient informed refusal after counselling exemplifies Autonomy.",
+      "rule_ar": "احترام وتوثيق الرفض الواعي للمريض (informed refusal) بعد الشرح يمثّل مبدأ Autonomy.",
+      "trap_en": "Counselling earlier reflects beneficence, yet the specific act of respecting and documenting her refusal reflects Autonomy.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-322",
@@ -12210,17 +12310,22 @@
         "E": "$36"
       },
       "ans": "B",
-      "why_ar": "المطلوب: نصيب المريض. أول 50 دولار عليه (deductible). الباقي 130 × 20% (coinsurance) = 26. المجموع 50 + 26 = 76 دولار.",
+      "why_ar": "(1) الخطوة الأولى: المريض يدفع الباقي من الـ deductible السنوي الأول، وهو 50 دولار. المتبقي من سعر الروشتة = 180 ناقص 50 = 130 دولار. (2) الخطوة الثانية: بعد الـ deductible، الخطة بتدفع 80 بالمئة، يعني نصيب المريض (coinsurance) 20 بالمئة من المتبقي (130) = 26 دولار. (3) الخطوة الثالثة: إجمالي اللي يدفعه المريض = 50 زائد 26 = 76 دولار.",
       "wrong": {
-        "A": "86 بيطلع لو حسبت 20% على كامل 180 وزودت 50.",
-        "C": "144 = 80% من 180، وده نصيب الخطة تقريبًا مش المريض.",
-        "D": "50 = الـ deductible بس؛ نسيت الـ 20% من الباقي.",
-        "E": "36 = 20% من 180 بس؛ نسيت الـ deductible."
+        "A": "86 dollars mistakenly applies 20 percent to the full 180 dollars before subtracting the 50 dollar deductible.\n86 بيطلع لو حسبت 20 بالمئة على الـ 180 كاملة وزودت 50.",
+        "C": "144 dollars equals 80 percent of 180 dollars, representing the insurer share without the deductible calculation.\n144 ده 80 بالمئة من 180 يعني تقريباً نصيب التأمين مش المريض.",
+        "D": "50 dollars counts only the remaining deductible and forgets the 20 percent coinsurance on 130 dollars.\n50 ده الـ deductible بس ونسي يحسب 20 بالمئة على المتبقي.",
+        "E": "36 dollars is 20 percent of 180 dollars and completely omits the 50 dollar deductible.\n36 ده 20 بالمئة من 180 ونسي الـ deductible خالص."
       },
-      "trap_ar": "حساب الـ coinsurance على المبلغ الكامل قبل طرح الـ deductible.",
+      "trap_ar": "الفخ الأشهر هو الخيار A (86 دولار) لأنه بيحسب 20 بالمئة على الـ 180 كلها وبعدين يزود 50! لازم دايماً تطرح الـ deductible الأول.",
       "source": "Drug plan cost-sharing basics · MG Comprehensive / Marian calculations (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Step 1: Patient pays the remaining annual deductible first: 50 dollars. Remaining prescription cost = 180 minus 50 = 130 dollars. (2) Step 2: After the deductible is met, the plan pays 80 percent, so the patient coinsurance share is 20 percent of the remaining 130 dollars = 0.20 times 130 = 26 dollars. (3) Step 3: Total patient payment = 50 deductible plus 26 coinsurance = 76 dollars.",
+      "rule_en": "Patient cost-sharing order: subtract deductible first, then apply coinsurance percentage to the REMAINING balance only.",
+      "rule_ar": "ترتيب حساب مشاركة المريض: اطرح الـ deductible الأول، وبعدين احسب نسبة الـ coinsurance على المبلغ المتبقي بس.",
+      "trap_en": "Trap A (86 dollars) calculates 20 percent on the FULL 180 dollars (36 dollars) and then adds 50 dollars! Always subtract the deductible before applying coinsurance.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-324",
@@ -12288,17 +12393,22 @@
         "E": "Only counselling"
       },
       "ans": "A",
-      "why_ar": "licence.",
+      "why_ar": "(1) لما ترخيص الصيدلي ينتهي، الشخص ده غير مصرح ليه قانونياً يمارس مهنة الصيدلة في كندا لحد ما يتم التجديد رسمياً. (2) مفيش فترة سماح تلقائية (30 يوم)، وممنوع يمارس صرف أو استشارة كصيدلي حتى تحت إشراف.",
       "wrong": {
-        "B": "الترخيص المنتهي = مش صيدلي ممارس.",
-        "C": "الصرف عمل صيدلي محتاج ترخيص.",
-        "D": "مفيش فترة سماح للممارسة.",
-        "E": "الاستشارة برضه عمل مهني محتاج ترخيص."
+        "B": "Working as a pharmacist under supervision still requires active appropriate registration.\nالممارسة بترخيص منتهي غير مسموحة حتى تحت إشراف.",
+        "C": "Dispensing medications is a regulated pharmacist act requiring a valid active licence.\nالصرف عمل مهني محتاج ترخيص ساري.",
+        "D": "There is no automatic 30-day grace period allowing practice with an expired licence.\nمفيش فترة سماح تلقائية 30 يوم للممارسة بترخيص منتهي.",
+        "E": "Clinical counselling is likewise a regulated act requiring current licensure.\nالاستشارة الدوائية برضه عمل مهني محتاج ترخيص ساري."
       },
-      "trap_ar": "grace period.",
+      "trap_ar": "الفخ إنك تفتكر فيه فترة سماح 30 يوم أو ينفع يشتغل تحت إشراف. هيئات الصيدلة الكندية بتمنع الممارسة كصيدلي تماماً بترخيص منتهي.",
       "source": "Provincial regulation",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) An expired pharmacist licence means the person is NOT legally authorized to practise pharmacy in Canada until renewal is completed. (2) There is NO automatic 30-day grace period, and core activities such as dispensing or counselling cannot be performed even under supervision as a pharmacist.",
+      "rule_en": "Expired pharmacist licence equals zero authority to practise (no dispensing, counselling, or automatic grace period) until formally renewed.",
+      "rule_ar": "انتهاء ترخيص الصيدلي يعني وقف الممارسة تماماً (لا صرف ولا استشارة ولا فترة سماح) لحد ما يتجدد رسمياً.",
+      "trap_en": "Candidates sometimes guess \"yes for 30 days\" or \"yes under supervision.\" Provincial colleges strictly prohibit practising as a pharmacist on an expired licence.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-080",
@@ -12312,17 +12422,22 @@
         "E": "Discipline the technician first"
       },
       "ans": "B",
-      "why_ar": "cold-chain break: ما تستخدمش وما ترميش. افصلها، اكتب DO NOT USE، خليها في تبريد سليم، سجل درجات الحرارة والمدة، وكلم public health يقرروا. وبعدين دور على السبب.",
+      "why_ar": "(1) لو لقيت ثلاجة اللقاحات مطفية لمدة غير معروفة (انقطاع سلسلة التبريد cold-chain break): ممنوع تستخدم اللقاحات وممنوع ترميها فوراً من نفسك! (2) اعزلها في تبريد سليم (من 2 إلى 8 درجات)، حط عليها ملصق واضح \"DO NOT USE\"، سجل درجات الحرارة والمدة، وكلم الصحة العامة (public health) هما اللي يقرروا إيه صالح وإيه يتعدم.",
       "wrong": {
-        "A": "غلط: ثلاجة البيت درجتها مش ثابتة ومش مناسبة لتخزين اللقاحات.",
-        "C": "غلط: استخدامها ممكن يدي لقاح مش فعال للناس.",
-        "D": "غلط: الرمي من غير استشارة ممكن يضيع لقاحات لسه صالحة؛ القرار لـ public health.",
-        "E": "غلط: العقاب مش أولوية؛ الأولوية حماية اللقاحات والمرضى."
+        "A": "Household refrigerators lack stable pharmaceutical temperature control and must not store vaccines.\nثلاجة البيت درجتها مش ثابتة ومش مناسبة لتخزين اللقاحات.",
+        "C": "Administering potentially compromised vaccines leaves patients unprotected against preventable disease.\nاستخدام اللقاحات بعد انقطاع التبريد ممكن يدي تطعيم غير فعّال.",
+        "D": "Immediate disposal may waste thousands of dollars of still-viable vaccines before public health reviews stability.\nالرمي الفوري ممكن يضيع لقاحات لسه صالحة؛ القرار للصحة العامة.",
+        "E": "Disciplining staff comes far behind safeguarding vaccines and protecting patients.\nالعقاب مش الأولوية؛ الأولوية حماية اللقاحات وسلامة المرضى."
       },
-      "trap_ar": "الرمي الفوري أو الاستمرار في الاستخدام.",
+      "trap_ar": "الطرفين غلط: لا تكمل استخدامهم ولا ترميهم فوراً؛ الصح تعزلهم وتحفظهم في التبريد وتستنى قرار الصحة العامة.",
       "source": "PHAC National Vaccine Storage and Handling Guidelines · recall May 2014",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) When a vaccine refrigerator is found off for an unknown period (cold-chain break), do NOT administer the vaccines AND do NOT discard them prematurely. (2) Quarantine them under proper refrigeration (2 to 8 degrees Celsius), label them clearly \"DO NOT USE,\" document minimum/maximum temperatures and outage details, and contact local public health for stability decisions.",
+      "rule_en": "Cold-chain break protocol: quarantine refrigerated (2 to 8 C), label DO NOT USE, log temperatures/duration, and call public health—never use or discard blindly.",
+      "rule_ar": "انقطاع تبريد اللقاحات: اعزلها مبردة مع ملصق DO NOT USE، سجل درجات الحرارة والمدة، وبلغ الصحة العامة — لا تستخدم ولا ترمي فوراً.",
+      "trap_en": "Both extremes (\"keep using\" and \"discard all immediately\") are wrong. Quarantine first so public health can assess stability with manufacturer data.",
+      "gold": true
     },
     {
       "id": "RQ-OTHER-176",
@@ -12336,17 +12451,22 @@
         "E": "Cephalexin reduced infections and the difference is statistically significant"
       },
       "ans": "E",
-      "why_ar": "p أقل من 0.05 → الفرق ذو دلالة إحصائية وفي صالح cephalexin. ARR = 17 − 12 = 5%، وRRR = 5/17 ≈ 29%. NNT = 1/0.05 = 20.",
+      "why_ar": "(1) بما إن قيمة p أقل من 0.05، فالفرق بين cephalexin (عدوى 12 بالمئة) والبلاسيبو (17 بالمئة) له دلالة إحصائية وفي صالح الدواء. (2) احسب الأرقام عشان تتأكد: ARR = 17 ناقص 12 = 5 بالمئة (مش 29 بالمئة!)؛ وRRR = 5 على 17 = حوالي 29 بالمئة؛ وNNT = 1 على 0.05 = 20.",
       "wrong": {
-        "A": "29% هو الـ RRR مش الـ ARR؛ الـ ARR = 5%.",
-        "B": "الـ type II error = إنك ما تلاقيش فرق موجود، وهنا لقينا فرق.",
-        "C": "p < 0.05 معناها إن الفرق ذو دلالة إحصائية.",
-        "D": "البلاسيبو نسبة العدوى فيه أعلى (17%) فمش أحسن."
+        "A": "29 percent is the relative risk reduction (RRR = 5 divided by 17), whereas ARR is only 5 percent (17 minus 12).\n29 بالمئة ده الـ RRR مش الـ ARR؛ الصح الـ ARR = 5 بالمئة.",
+        "B": "Type II error occurs when a study misses a real difference, whereas this trial found a significant reduction.\nالخطأ من النوع التاني بيحصل لما متلاقيش فرق حقيقي، وهنا ظهر فرق دال إحصائياً.",
+        "C": "Because p is less than 0.05, the result IS statistically significant.\nلما p تكون أقل من 0.05 معناها الفرق ذو دلالة إحصائية فعلاً.",
+        "D": "Infection was higher with placebo (17 percent) than with cephalexin (12 percent), so cephalexin performed better.\nنسبة العدوى كانت أعلى مع البلاسيبو (17 بالمئة) فمش أفضل."
       },
-      "trap_ar": "الخلط بين ARR وRRR.",
+      "trap_ar": "الفخ في الخيار A إنه كتب قيمة RRR (29 بالمئة) على إنها ARR (اللي هي 5 بالمئة)! اطرح الأول عشان ARR، واقسم بعدها عشان RRR.",
       "source": "Biostatistics · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Because p is less than 0.05, the difference between cephalexin (12 percent infection) and placebo (17 percent infection) is statistically significant in favor of cephalexin. (2) Verify the key metrics: ARR = 17 minus 12 = 5 percent (NOT 29 percent!); RRR = 5 divided by 17 = 29.4 percent (about 29 percent); NNT = 1 divided by 0.05 = 20.",
+      "rule_en": "Biostats check: p less than 0.05 means statistically significant; ARR = CER minus EER (5%); RRR = ARR divided by CER (29%); NNT = 1 divided by ARR (20).",
+      "rule_ar": "تحقق إحصائي: p أقل من 0.05 يعني دلالة إحصائية؛ ARR = فرق النسبتين (5 بالمئة)؛ RRR = 5 على 17 (29 بالمئة)؛ NNT = 1 على 0.05 (20).",
+      "trap_en": "Option A swaps RRR (29 percent) into the label ARR (5 percent). Always subtract first for ARR before dividing for RRR.",
+      "gold": true
     },
     {
       "id": "QB-NC-07-O01",
@@ -26287,5 +26407,5 @@
       "auditNote": ""
     }
   ],
-  "goldEnrichedCount": 611
+  "goldEnrichedCount": 635
 }
