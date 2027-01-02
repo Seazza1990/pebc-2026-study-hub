@@ -2381,8 +2381,8 @@
       "flag2026": false,
       "auditNote": "",
       "why_en": "Nitrates are strictly contraindicated within 48 hours of tadalafil (fatal refractory hypotension), and ASA is contraindicated due to anaphylaxis. Call 911 immediately without giving either nitroglycerin or ASA.",
-      "rule_en": "PDE5i–nitrate washout: sildenafil/vardenafil = 24 h | tadalafil = 48 h. Severe ASA anaphylaxis = DO NOT give ASA in suspected ACS; call 911 immediately.",
-      "rule_ar": "فاصل PDE5i مع النترات: sildenafil وvardenafil = 24 ساعة | tadalafil = 48 ساعة. ومع حساسية ASA الشديدة ممنوع إعطاؤه — اتصل بـ 911 فورًا.",
+      "rule_en": "PDE5 inhibitor and nitrate washout rules:\nWait at least 24 hours after sildenafil or vardenafil before any nitrate.\nWait at least 48 hours after tadalafil before any nitrate.\nWith documented severe ASA anaphylaxis, do NOT give ASA in suspected ACS; call 911 immediately.",
+      "rule_ar": "فواصل الأمان بين PDE5i والنترات:\nبعد سيلدينافيل أو فاردينافيل انتظر 24 ساعة على الأقل.\nبعد تادالافيل انتظر 48 ساعة على الأقل.\nومع حساسية أسبرين شديدة (anaphylaxis) ممنوع إعطاء الأسبرين، واتصل بـ 911 فورًا.",
       "trap_en": "Reflexively giving SL nitroglycerin for chest pain without noticing 'took tadalafil 12 h ago' and 'ASA anaphylaxis'."
     },
     {
@@ -2397,20 +2397,21 @@
         "E": "Add digoxin"
       },
       "ans": "B",
-      "why_ar": "طالما المريض لسه بتجيله نوبات ذبحة صدرية على metoprolol 100 mg BID (يعني غير مسيطر عليه)، بنضيف عامل مضاد للذبحة تاني زي long-acting nitrate أو DHP-CCB (amlodipine).",
+      "why_ar": "طالما المريض لسه بتجيله نوبات ذبحة صدرية رغم جرعة كافية من ميتوبرولول (100 مجم مرتين)، يبقى العلاج الوقائي غير كافي.\nالقرار الصحيح هو إضافة دواء تاني مضاد للذبحة زي نايتريت ممتد المفعول (مع فاصل يومي 10 إلى 12 ساعة بدون نايتريت لمنع التعود) أو حاصر كالسيوم (DHP-CCB مثل أملوديبين).",
       "wrong": {
-        "A": "محتاج علاج وقائي.",
-        "C": "وقف BB فجأة = rebound angina/MI.",
-        "D": "ممكن بس الأفضل تحسين.",
-        "E": "مش مضاد للذبحة؛ مش بيقلل احتياج القلب للأكسجين."
+        "A": "Relying only on more SL nitroglycerin treats attacks without preventing them.\nزيادة استخدام البخاخ تحت اللسان بتعالج النوبة بس ومش بتمنعها.",
+        "C": "Stopping a beta-blocker abruptly triggers rebound tachycardia, angina, or MI.\nوقف حاصر بيتا فجأة بيعمل ارتداد خطير وممكن يسبب ذبحة أو جلطة.",
+        "D": "Making no change leaves frequent breakthrough angina untreated.\nتسيب الحالة من غير تعديل مع استمرار النوبات غلط.",
+        "E": "Digoxin is not an antianginal drug and increases myocardial oxygen demand.\nالديجوكسين مش مضاد للذبحة ومش بيقلل احتياج القلب للأكسجين."
       },
-      "trap_ar": "no change.",
+      "trap_ar": "لازم دايمًا تنبّه المريض على فاصل يومي 10 إلى 12 ساعة بدون نايتريت علشان ما يحصلش تعوّد ويفقد الدواء مفعوله.",
       "source": "CCS ⚑",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
-      "why_en": "Breakthrough angina despite adequate beta-blocker (metoprolol 100 mg BID) warrants adding a long-acting nitrate (with 10–12 h nitrate-free interval!) or a DHP-CCB (e.g., amlodipine).",
-      "rule_en": "Chronic stable angina: Step 1 BB (HR 55–60) or CCB → Step 2 add long-acting nitrate (10–12 h off-interval!) or DHP-CCB.",
-      "trap_en": "Always counsel daily 10–12 h nitrate-free interval to prevent tolerance!"
+      "why_en": "Breakthrough angina despite an adequate beta-blocker (metoprolol 100 mg BID) means the patient needs a second antianginal agent.\nAdd either a long-acting nitrate (with a mandatory daily 10 to 12 hour nitrate-free interval to prevent tolerance) or a dihydropyridine CCB such as amlodipine.",
+      "rule_en": "Chronic stable angina stepwise therapy:\nStep 1: beta-blocker (targeting resting HR 55 to 60 bpm) or CCB.\nStep 2: add a long-acting nitrate (with 10 to 12 hour nitrate-free interval) or a DHP-CCB.",
+      "trap_en": "Always counsel patients on a daily 10 to 12 hour nitrate-free interval to prevent nitrate tolerance.",
+      "rule_ar": "علاج الذبحة الصدرية المستقرة خطوة بخطوة:\nالخطوة 1: حاصر بيتا (النبض المستهدف 55 إلى 60) أو حاصر كالسيوم.\nالخطوة 2: أضف نايتريت ممتد المفعول (بفاصل 10 إلى 12 ساعة بدون دواء) أو أملوديبين (DHP-CCB)."
     },
     {
       "id": "RQ-CVS-061",
@@ -2424,20 +2425,21 @@
         "E": "Class II"
       },
       "ans": "B",
-      "why_ar": "CCS III = أقل من النشاط العادي (1–2 block).",
+      "why_ar": "حسب تصنيف الجمعية الكندية للقلب (CCS)، الفئة III معناها تحديد واضح في النشاط العادي.\nالذبحة بتظهر مع المشي مسافة 1 إلى 2 بلوك على أرض مستوية أو طلوع دور سلم واحد.",
       "wrong": {
-        "A": "class I = ذبحة مع مجهود شديد بس.",
-        "C": "class IV = مع أقل مجهود أو راحة.",
-        "D": "ده CCS class III.",
-        "E": "مجهود عادي بسيط."
+        "A": "Class I causes angina only with strenuous or prolonged exertion, not 1 block.\nالفئة I بتحصل مع مجهود عنيف جدًا فقط مش بلوك واحد.",
+        "C": "Class IV causes angina with any activity or at rest.\nالفئة IV بتحصل مع أقل حركة أو وقت الراحة.",
+        "D": "Walking 1 block fits clearly into CCS Class III.\nالمشي بلوك واحد هو التعريف الدقيق للفئة III.",
+        "E": "Class II represents slight limitation (more than 2 blocks or climbing uphill).\nالفئة II معناها تحديد بسيط (أكتر من 2 بلوك أو مطلع)."
       },
-      "trap_ar": "NYHA vs CCS.",
+      "trap_ar": "ما تخلطش بين الفئة II (تحديد بسيط) والفئة III (1 إلى 2 بلوك)، وما تخلطش بين تصنيف CCS للذبحة وتصنيف NYHA لفشل القلب.",
       "source": "CCS angina ⚑",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
-      "why_en": "Canadian Cardiovascular Society (CCS) Angina Class III = marked limitation of ordinary physical activity (angina walking 1–2 blocks on level ground or climbing 1 flight of stairs!).",
-      "rule_en": "CCS Angina Classes: I = strenuous only | II = slight limit (> 2 blocks) | III = marked limit (1–2 blocks) | IV = rest!",
-      "trap_en": "Don't confuse Class II (slight) with Class III (1–2 blocks / marked)!"
+      "why_en": "Canadian Cardiovascular Society (CCS) Angina Class III describes marked limitation of ordinary physical activity.\nWalking 1 to 2 blocks on level ground or climbing 1 flight of stairs at a normal pace triggers angina.",
+      "rule_en": "CCS Angina Classes:\nClass I: strenuous or prolonged exertion only.\nClass II: slight limitation (more than 2 blocks, rapid stairs, uphill).\nClass III: marked limitation (1 to 2 blocks on level ground or 1 flight of stairs).\nClass IV: any physical activity or at rest.",
+      "trap_en": "Do not confuse CCS Class II (slight limitation) with Class III (marked limitation at 1 to 2 blocks), and do not confuse CCS angina classes with NYHA heart failure classes.",
+      "rule_ar": "درجات CCS للذبحة الصدرية:\nالفئة I: مجهود عنيف أو طويل فقط.\nالفئة II: تحديد بسيط (أكثر من 2 بلوك أو سلم بسرعة أو مطلع).\nالفئة III: تحديد واضح (1 إلى 2 بلوك على أرض مستوية أو دور سلم).\nالفئة IV: مع أي حركة أو وقت الراحة."
     },
     {
       "id": "RQ-CVS-062",
@@ -2535,20 +2537,21 @@
         "E": "Coronary artery calcium (CAC) score"
       },
       "ans": "E",
-      "why_ar": "CAC (و Lp(a) مرة واحدة للكل). ⚑ hs-CRP قديم.",
+      "why_ar": "حسب جايدلاين CCS 2021، فحص الكالسيوم بالشرايين التاجية (CAC) هو الأداة اللي بتحسم القرار للمريض متوسط الخطورة (FRS بين 10% و19.9%) اللي متردد في بدء الستاتين.\nلو النتيجة صفر ممكن نأجل الستاتين (مع إعادة التقييم)، ولو أعلى من 100 بنشجع بقوة على بدء الستاتين.",
       "wrong": {
-        "A": "مالوش علاقة بقرار الـ statin.",
-        "B": "مش للـreclassification.",
-        "C": "CK لتقييم العضلات مش خطر القلب.",
-        "D": "TSH للغدة الدرقية."
+        "A": "Serum potassium does not assess atherosclerotic risk or guide statin initiation.\nالبوتاسيوم ملوش علاقة بتقييم خطر تصلب الشرايين أو بدء الستاتين.",
+        "B": "A resting ECG is not a standard reclassification tool for intermediate-risk statin decisions.\nرسم القلب العادي مش أداة إعادة تصنيف لقرار الستاتين.",
+        "C": "CK evaluates muscle injury (for SAMS), not future cardiovascular risk.\nتحليل CK لمتابعة العضلات مش لتحديد خطر القلب.",
+        "D": "TSH screens thyroid function, not atherosclerotic calcium burden.\nتحليل TSH للغدة الدرقية مش لتصنيف خطر الشرايين."
       },
-      "trap_ar": "hs-CRP لو موجود.",
+      "trap_ar": "لا تطلب CAC لمريض خطورته عالية أصلًا (عالجه مباشرة)، وخلي بالك إن hs-CRP فحص قديم مقارنة بـ CAC وLp(a) في كندا.",
       "source": "CCS dyslipidemia 2021",
       "flag2026": true,
       "auditNote": "⚑ Disputed / guideline-sensitive recall item — verify against current Canadian CPS/guideline text.",
-      "why_en": "Per CCS 2021 Dyslipidemia, Coronary Artery Calcium (CAC) scoring helps reclassify intermediate-risk adults (FRS 10–19%) who are hesitant about starting a statin (CAC = 0 supports deferring; CAC > 0 favors statin!).",
-      "rule_en": "CCS 2021 intermediate-risk tie-breaker: CAC score (or Lp(a) ≥ 50 mg/dL / ≥ 100 nmol/L once in a lifetime!).",
-      "trap_en": "CAC is NOT recommended for already-high-risk ASCVD patients (treat them directly!)."
+      "why_en": "Per CCS 2021 dyslipidemia guidelines, coronary artery calcium (CAC) scoring helps reclassify intermediate-risk adults (FRS 10% to 19.9%) who are uncertain about starting a statin.\nA CAC of 0 supports deferring therapy, whereas CAC above 100 AU favors starting a statin.",
+      "rule_en": "CCS 2021 intermediate-risk statin tie-breaker: use coronary artery calcium (CAC) scoring (also check Lp(a) once in a lifetime; high is 50 mg/dL or higher or 100 nmol/L or higher).",
+      "trap_en": "Do not order CAC for high-risk or ASCVD patients (treat them directly), and note that hs-CRP is outdated compared with CAC and Lp(a) in CCS 2021.",
+      "rule_ar": "أداة حسم القرار للخطر المتوسط في كندا (CCS 2021): فحص CAC (ومعاه فحص Lp(a) مرة واحدة في العمر؛ العالي 50 مجم/دسل أو 100 نانومول/لتر فأكثر)."
     },
     {
       "id": "RQ-CVS-244",
@@ -2602,8 +2605,8 @@
       "flag2026": false,
       "auditNote": "",
       "why_en": "Before escalating or switching therapy, FIRST assess adherence and administration technique — improper application, poor site rotation, or failing to remove the patch for 10–12 h/day (nitrate tolerance) explains apparent failure.",
-      "rule_en": "PEBC clinical-reasoning rule: apparent 'treatment failure' → ALWAYS assess adherence & device/patch technique FIRST before modifying the regimen.",
-      "rule_ar": "قاعدة تفكير PEBC: عند فشل العلاج ظاهريًا ← قيّم الالتزام وطريقة الاستخدام أولًا قبل أي تعديل.",
+      "rule_en": "PEBC clinical-reasoning rule: when therapy appears to fail, always assess adherence and inhaler, patch, or device technique FIRST before modifying the regimen.",
+      "rule_ar": "قاعدة تفكير البيبك: لما العلاج يبان كأنه فشل، قيّم الالتزام وطريقة الاستخدام الأول قبل ما تغيّر أو تزوّد أي دواء.",
       "trap_en": "Jumping straight to prescribing a second drug (amlodipine/beta-blocker) or recommending 24-h wear."
     },
     {
@@ -2714,8 +2717,8 @@
       "flag2026": false,
       "auditNote": "",
       "why_en": "Even PRN nitroglycerin spray creates an absolute contraindication with sildenafil due to life-threatening hypotension — contact the prescriber BEFORE dispensing to address the conflict.",
-      "rule_en": "Active PRN nitrate on profile + new PDE5i Rx → HOLD dispensing and contact prescriber! Never rely on 'space by 2 h' or 'half dose'.",
-      "rule_ar": "وجود نيترو PRN في ملف المريض مع روشتة PDE5i جديدة ← وقف الصرف وتواصل مع الطبيب فورًا.",
+      "rule_en": "When an active PRN nitrate is on the patient profile and a new PDE5 inhibitor prescription arrives, HOLD dispensing and contact the prescriber immediately. Never rely on 'space by 2 hours' or 'take half dose'.",
+      "rule_ar": "لما يكون في نايتريت PRN على ملف المريض وتجيلك روشتة PDE5i جديدة، أوقف الصرف فورًا واتصل بالطبيب. وممنوع تعتمد على فصل ساعتين أو نص جرعة.",
       "trap_en": "Dispensing with a counseling note or telling the patient to separate doses by 2 hours (24 h needed after sildenafil!)."
     },
     {
@@ -9809,14 +9812,14 @@
         "D": "Replacing chronic bisoprolol with diltiazem adds unnecessary perioperative instability and does NOT prevent beta-blocker withdrawal.\nتبديله بديلتيازيم مش بيمنع أعراض انسحاب البيتا بلوكر!",
         "E": "Doubling the dose before surgery triggers excessive hypotension and bradycardia under anesthesia.\nتدبيل الجرعة بيعمل هبوط ضغط شديد وبطء نبض أثناء التخدير!"
       },
-      "trap_ar": "القاعدة من كلمتين (من جامعة McMaster الكندية!): ماشي عليه ← كمّله! مش ماشي عليه ← متبداهوش فجأة قبل العملية!",
+      "trap_ar": "احفظها من جملتين: ماشي عليه يبقى كمّله؛ مش ماشي عليه يبقى ما تبداهوش فجأة قبل العملية.",
       "source": "PEBC 2026 Original QB (CVS-03, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Per Canadian Cardiovascular Society (CCS) Perioperative Guidelines (POISE!), patients ALREADY taking chronic beta-blockers (e.g., bisoprolol for angina!) MUST CONTINUE them throughout the perioperative period (including the morning of surgery with a sip of water!). Abrupt discontinuation triggers dangerous rebound tachycardia, hypertension, acute MI, and death! (Contrast: do NOT initiate a brand-new high-dose beta-blocker right before surgery!)",
-      "rule_en": "CCS Perioperative Beta-Blocker Rule (POISE!): CHRONIC beta-blocker user → CONTINUE perioperatively (including morning of surgery!). Abrupt withdrawal = rebound tachycardia/ischemia/MI! Beta-blocker NAIVE patient → do NOT start high-dose BB immediately pre-op (↑ stroke & mortality!).",
-      "rule_ar": "قاعدة بيتا بلوكر قبل العمليات في كندا (POISE): مريض بياخده مزمن ← كمّله يوم العملية (ممنوع توقفه فجأة!). مريض مش بياخده ← ممنوع تبدأ جرعة عالية فجأة قبل العملية (بيزود السكتة والوفاة!).",
-      "trap_en": "Split the rule cleanly: 'Already ON BB → KEEP IT!' vs 'Starting NEW BB right before surgery → DON'T!' (POISE trial led by McMaster University, Canada!)"
+      "rule_en": "CCS perioperative beta-blocker rule (POISE trial, led by McMaster University):\nChronic beta-blocker users MUST continue perioperatively (including morning of surgery) because abrupt withdrawal causes rebound tachycardia, ischemia, and MI.\nBeta-blocker-naïve patients must NOT start a high-dose beta-blocker immediately before surgery because it increases stroke and mortality.",
+      "rule_ar": "قاعدة بيتا بلوكر قبل العمليات في كندا (دراسة POISE من جامعة McMaster):\nالمريض اللي ماشي عليه بشكل مزمن يكمله يوم العملية (ممنوع توقفه فجأة).\nالمريض اللي مش بياخده ممنوع يبدأ جرعة عالية فجأة قبل العملية لأنها بتزود السكتة والوفاة.",
+      "trap_en": "Keep the split crystal clear: already taking a beta-blocker means keep it; starting a new one right before surgery means do NOT start it."
     },
     {
       "id": "QB-CVS-03-Q19",
@@ -9837,14 +9840,14 @@
         "D": "Clopidogrel alone from day 1 after a DES carries unacceptable acute stent-thrombosis risk.\nكلوبيدوجريل لوحده من أول يوم بعد الدعامة بيعمل انسداد حاد للدعامة!",
         "E": "Zero antiplatelet therapy post-DES causes catastrophic stent thrombosis and death.\nعدم إعطاء مضاد صفائح بعد الدعامة قاتل!"
       },
-      "trap_ar": "اقرأ الكلمتين المفتاحيتين سوا: «elective PCI» (= clopidogrel مش ticagrelor!) + «سن 82 ونزيف معدة ووزن 52» (= 1–3 شهور بس!).",
+      "trap_ar": "اقرأ الكلمتين المفتاحيتين سوا: دعامة اختيارية (elective PCI) معناها كلوبيدوجريل مش تيكاجريلور، ومع خطر النزيف العالي (سن 82، نزيف معدة سابق، وزن 52) المدة تنزل إلى 1 إلى 3 شهور بس.",
       "source": "PEBC 2026 Original QB (CVS-03, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "This 82-year-old woman with elective (non-ACS!) DES placement has MULTIPLE high bleeding risk (HBR) criteria (age ≥75, low weight 52 kg, prior GI bleed, CKD!). Per CCS/CAIC 2023 Antiplatelet Guidelines, elective PCI uses CLOPIDOGREL (NOT potent ticagrelor/prasugrel!), and with HBR, shorten DAPT to 1–3 months followed by single antiplatelet therapy (plus ongoing PPI!).",
-      "rule_en": "Elective PCI vs ACS PCI DAPT (CCS/CAIC 2023): Elective PCI (stable CAD) → ASA + CLOPIDOGREL (6 mo standard; 1–3 mo if high bleed risk — NOT ticagrelor/prasugrel!). ACS PCI → ASA + ticagrelor/prasugrel preferred (12 mo standard; 1–3 mo on clopidogrel if HBR!).",
-      "rule_ar": "الفرق بين دعامة اختيارية ودعامة الجلطة (CCS/CAIC 2023): دعامة اختيارية (ذبحة مستقرة) ← أسبرين مع clopidogrel (6 شهور عادي، أو 1–3 شهور مع خطر نزيف عالي — ومش ticagrelor!). دعامة ACS ← أسبرين مع ticagrelor/prasugrel (12 شهر عادي، أو 1–3 مع HBR!).",
-      "trap_en": "Watch TWO clues at once: 'elective PCI' (→ clopidogrel, NOT ticagrelor!) AND 'prior GI bleed/82 yo/52 kg/CKD' (→ shorten to 1–3 mo!)."
+      "rule_en": "Elective PCI vs ACS PCI dual antiplatelet therapy (CCS/CAIC 2023):\nElective PCI (stable CAD): ASA with CLOPIDOGREL (6 months standard, or 1 to 3 months if high bleeding risk; NOT ticagrelor/prasugrel).\nACS PCI: ASA with ticagrelor or prasugrel preferred (12 months standard, or 1 to 3 months transitioning to clopidogrel/monotherapy if high bleeding risk).",
+      "rule_ar": "الفرق بين الدعامة الاختيارية ودعامة الجلطة (CCS/CAIC 2023):\nدعامة اختيارية (ذبحة مستقرة): أسبرين مع كلوبيدوجريل (6 شهور عادي، أو 1 إلى 3 شهور مع خطر نزيف عالي، ومش تيكاجريلور).\nدعامة جلطة (ACS): أسبرين مع تيكاجريلور أو براسوجريل (12 شهر عادي، أو 1 إلى 3 شهور مع خطر نزيف عالي).",
+      "trap_en": "Spot BOTH clues together: 'elective PCI' favors clopidogrel over ticagrelor, and high bleeding risk (prior GI bleed, age 82, 52 kg, CKD) shortens DAPT to 1 to 3 months."
     },
     {
       "id": "QB-CVS-03-Q20",
@@ -9977,14 +9980,14 @@
         "D": "Stopping all antianginals precipitates worsening angina/acute ischemia.\nوقف كل أدوية الذبحة خطر جداً وبيخلي الألم يزيد.",
         "E": "Hydrochlorothiazide is ineffective for precapillary vasodilatory edema and adds unnecessary electrolyte/gout risks.\nالهيدروكلوروثيازيد مش بيعالج التورم ده."
       },
-      "trap_ar": "أشهر مثال على prescribing cascade في الامتحان! طالما الوزن ثابت وJVP طبيعي مع amlodipine 10 ← أوعى تضيف مدر بول!",
+      "trap_ar": "أشهر مثال لشلال الوصفات (prescribing cascade) في الامتحان: طالما الوزن ثابت وJVP طبيعي مع أملوديبين 10 مجم، أوعى تضيف فوروسيميد.",
       "source": "PEBC 2026 Original QB (CVS-03, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-03 (Dec 2026 original Canadian PEBC-style MCQ).",
-      "why_en": "Dihydropyridine (DHP) CCB peripheral edema (amlodipine 10 mg!) is caused by precapillary arteriolar vasodilation with elevated capillary hydrostatic pressure — NOT systemic fluid/volume overload (normal JVP, stable weight, no dyspnea!). Therefore, loop/thiazide diuretics work poorly and risk dehydration/AKI. Reduce amlodipine (e.g., 10 → 5 mg) and optimize a beta-blocker/nitrate (or add an ACEi/ARB, which dilates postcapillary venules and directly eases DHP edema!).",
+      "why_en": "DHP-CCB peripheral edema (amlodipine 10 mg) comes from precapillary arteriolar vasodilation with raised capillary hydrostatic pressure, NOT systemic fluid overload (normal JVP, stable weight, no dyspnea).\nDiuretics work poorly and risk dehydration and AKI. Lower amlodipine (for example 10 down to 5 mg) and optimize a beta-blocker or nitrate (or add an ACEi/ARB to dilate postcapillary venules).",
       "rule_en": "DHP CCB Ankle Edema (Prescribing Cascade Trap!): Dose-dependent arteriolar dilation (NOT fluid overload!). Do NOT treat with furosemide/HCTZ! Best options: halve dose, switch to evening dosing/alternate agent, OR add an ACEi/ARB (venodilation reduces capillary pressure!).",
       "rule_ar": "تورم الرجل من amlodipine (فخ prescribing cascade!): مش احتباس سوائل — ده توسع شرياني معتمد على الجرعة! ممنوع تدي مدر بول (furosemide/HCTZ)! الحل: قلّل الجرعة أو أضف ACEi/ARB!",
-      "trap_en": "PEBC's #1 'prescribing cascade' example! Spot normal JVP + stable weight + no dyspnea on amlodipine 10 mg → NEVER add furosemide!"
+      "trap_en": "PEBC's #1 prescribing-cascade trap: when you see normal JVP, stable weight, and no dyspnea on amlodipine 10 mg, NEVER add furosemide."
     },
     {
       "id": "QB-CVS-03-Q25",
@@ -9998,7 +10001,7 @@
         "E": "Ephedrine"
       },
       "ans": "C",
-      "why_ar": "مزيلات الاحتقان الفموية (pseudoephedrine، phenylephrine، ephedrine) بتضيق الأوعية الدموية وترفع الضغط والنبض واستهلاك القلب للأكسجين ← ممكن تهيّج الذبحة وترفع الضغط! الخط الأول الآمن لمريض الذبحة والضغط: بخاخ/غسول محلول ملحي للأنف (وممكن بخاخ مزيل احتقان موضعي بحد أقصى 3 أيام لو شديد، مع التنبيه على احتقان ارتدادي!).",
+      "why_ar": "مزيلات الاحتقان الفموية (سودوإفيدرين، فينيل إفرين، إفيدرين) بتضيق الأوعية وترفع الضغط والنبض واستهلاك القلب للأكسجين، فممكن تهيّج الذبحة وترفع الضغط.\nالخط الأول الآمن لمريض الذبحة والضغط هو بخاخ أو غسول محلول ملحي للأنف (وممكن بخاخ موضعي بحد أقصى 3 أيام لو شديد، مع التنبيه على الاحتقان الارتدادي).",
       "wrong": {
         "A": "Pseudoephedrine 60 mg QID causes systemic vasoconstriction, raising BP and HR and precipitating angina.\nالسودوإيفيدرين بيرفع الضغط والنبض ويهيّج الذبحة الصدرية!",
         "B": "Oral phenylephrine is BOTH a systemic vasoconstrictor (avoid in HTN/angina) AND ineffective orally as a nasal decongestant!\nالـ phenylephrine الفموي بيرفع الضغط وكمان ضعيف جداً كمزيل احتقان!",
@@ -10033,13 +10036,13 @@
         "D": "Class IV involves angina at rest or with minimal/any physical activity.\nالدرجة الرابعة فيها ألم مع أقل مجهود أو وقت الراحة!",
         "E": "Unstable angina presents at rest, new-onset severe, or rapidly accelerating (crescendo) — not predictable exertional pain.\nالذبحة غير المستقرة بتيجي وقت الراحة أو بتزيد بسرعة فجأة — مش ألم متوقع مع مجهود ثابت."
       },
-      "trap_ar": "احفظ المفاتيح: «1–2 بلوك مستوي» = III | «وقت الراحة» = IV | «مشي عادي كويس بس يتعب مع سلم بسرعة أو مطلع» = II!",
+      "trap_ar": "احفظ المفاتيح: 1 إلى 2 بلوك مستوي = III؛ وقت الراحة = IV؛ مشي عادي كويس بس يتعب مع مطلع أو سلم سريع = II.",
       "source": "PEBC 2026 Original QB (CVS-03, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-03 (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Canadian Cardiovascular Society (CCS) Functional Angina Grading: Class I = ordinary activity (walking, climbing stairs) does NOT cause angina (only strenuous/rapid/prolonged exertion). Class II = SLIGHT limitation of ordinary activity (walking >2 blocks level, walking uphill, climbing >1 flight of stairs at a normal pace, or climbing rapidly/cold/wind/meals). Class III = MARKED limitation (1–2 blocks level, 1 flight stairs). Class IV = inability to do ANY physical activity without discomfort, or angina AT REST!",
-      "rule_en": "CCS Angina Classes: I = strenuous/prolonged exertion ONLY | II = SLIGHT limitation (rapid stairs, uphill, >2 blocks, cold/meals) | III = MARKED limitation (1–2 blocks level / 1 flight) | IV = ANY activity or AT REST.",
-      "rule_ar": "درجات CCS للذبحة الصدرية: I مجهود عنيف فقط | II تحديد بسيط (سلم بسرعة، طالع مطلع، برد/أكل) | III تحديد واضح (1–2 بلوك أو دور سلم) | IV مع أي حركة أو وقت الراحة.",
+      "rule_en": "CCS Angina Classes:\nClass I: strenuous or prolonged exertion only.\nClass II: slight limitation (rapid stairs, uphill, over 2 blocks, cold/meals).\nClass III: marked limitation (1 to 2 blocks level or 1 flight of stairs).\nClass IV: any activity or at rest.",
+      "rule_ar": "درجات CCS للذبحة الصدرية:\nI: مجهود عنيف فقط.\nII: تحديد بسيط (سلم بسرعة، مطلع، أكثر من 2 بلوك، برد أو أكل).\nIII: تحديد واضح (1 إلى 2 بلوك مستوي أو دور سلم).\nIV: مع أي حركة أو وقت الراحة.",
       "trap_en": "Compare the hallmark phrases: '1–2 blocks level' = Class III; 'at rest' = Class IV; 'ordinary walking fine, slight limitation on rapid stairs/uphill/cold' = Class II!"
     },
     {
@@ -10054,7 +10057,7 @@
         "E": "Ketorolac PO for 4 weeks"
       },
       "ans": "C",
-      "why_ar": "كل الـ NSAIDs بترفع خطر جلطات القلب والضغط والكلى ونزيف المعدة! لو مضطرين لها تماماً في مريض قلب بياخد أسبرين 81 مع sertraline (خطر نزيف معدة عالي جداً!) ← أفضل اختيار نسبي هو naproxen بأقل جرعة فعّالة ولأقصر مدة، مع حماية معدة إجبارية بـ PPI (pantoprazole) ومتابعة الضغط والكلى!",
+      "why_ar": "كل المسكنات الفموية (NSAIDs) بترفع خطر جلطات القلب والضغط والكلى ونزيف المعدة.\nلو مضطرين لها تمامًا في مريض قلب بياخد أسبرين 81 مع سيرترالين (خطر نزيف معدة عالي جدًا)، أفضل اختيار نسبي هو نابروكسين بأقل جرعة فعّالة ولأقصر مدة، مع حماية معدة إجبارية ببانتوبرازول ومتابعة الضغط والكلى.",
       "wrong": {
         "A": "Diclofenac carries one of the HIGHEST cardiovascular thrombotic risks among traditional NSAIDs (similar to high-dose COX-2 inhibitors — avoid in CAD!).\nالديكلوفيناك من أعلى المسكنات في خطر جلطات القلب (ممنوع طويل المدى في CAD!).",
         "B": "High-dose celecoxib (400 mg/day) long-term significantly elevates CV thrombotic risk and BP without PPI protection against triple ASA + SSRI + NSAID bleeding.\nسيليكوكسيب 400 مجم طويل المدى بيرفع خطر الجلطات والضغط!",
@@ -13757,7 +13760,7 @@
         "D": "Stopping all statins in CAD markedly raises recurrent MI and mortality — simply lower simvastatin to ≤20 mg or switch statins!\nوقف الستاتين في مريض شرايين قلب غلط كبير؛ عدّل الجرعة أو غيّر النوع!",
         "E": "Morning dosing actually lowers simvastatin efficacy (short t½!) and does NOT prevent CYP3A4 inhibition by ranolazine.\nأخده الصبح بيقلل مفعوله ومش بيمنع التداخل!"
       },
-      "trap_ar": "احفظ سلّم simvastatin: 10 (ديلتيازيم/فيراباميل) | 20 (أملوديبين/أميودارون/رانولازين) | 40 (تيكاجريلور)!",
+      "trap_ar": "احفظ سلّم أسقف سيمفاستاتين اليومية: 10 مجم مع ديلتيازيم أو فيراباميل؛ 20 مجم مع أملوديبين أو أميودارون أو رانولازين؛ 40 مجم مع تيكاجريلور.",
       "source": "PEBC 2026 Original QB (CVS-03-TOPUP, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-03-TOPUP (Dec 2026 original Canadian PEBC-style MCQ).",
@@ -13790,8 +13793,8 @@
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-03-TOPUP (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Ranolazine inhibits renal organic cation transporter 2 (OCT2), elevating metformin plasma levels ~1.4–1.8× at the 1000 mg BID dose (risking GI intolerance and lactic acidosis in predisposed patients!). Per Health Canada labelling, cap METFORMIN at ≤1700 mg/day when co-administered with ranolazine 1000 mg BID (minimal interaction at ranolazine 500 mg BID) and monitor glucose!",
-      "rule_en": "Ranolazine 1000 mg BID + Metformin Cap (Health Canada Corzyna PM): OCT2 inhibition raises metformin AUC ~1.4–1.8× → LIMIT metformin to ≤1700 mg/day! (No cap needed at ranolazine 500 mg BID.) Also note ranolazine raises digoxin (~1.5×) and simvastatin (≤20 mg)!",
-      "rule_ar": "تداخل ranolazine 1000 مرتين مع metformin: بسبب تثبيط OCT2 ← أقصى جرعة metformin = 1700 مجم/يوم! (مش محتاجين قيد عند ranolazine 500 مرتين.) وكمان ranolazine بيرفع digoxin (~1.5×) وsimvastatin (حد أقصى 20 مجم)!",
+      "rule_en": "Ranolazine 1,000 mg BID with metformin cap (Health Canada Corzyna PM): OCT2 inhibition raises metformin exposure 1.4 to 1.8 times, so cap metformin at 1,700 mg/day maximum (no cap needed at ranolazine 500 mg BID).\nRanolazine also raises digoxin (about 1.5 times) and caps simvastatin at 20 mg/day.",
+      "rule_ar": "تداخل رانولازين 1,000 مرتين مع ميتفورمين: بسبب تثبيط OCT2، أقصى جرعة ميتفورمين هي 1,700 مجم يوميًا (لا قيد مع رانولازين 500 مرتين).\nوكمان رانولازين بيرفع الديجوكسين (~1.5 ضعف) وبيحط سقف سيمفاستاتين عند 20 مجم.",
       "trap_en": "Ultra-specific Health Canada monograph number: 1700 mg/day! Remember it triggers specifically at ranolazine 1000 mg BID (NOT 500 mg BID)."
     },
     {
@@ -13806,7 +13809,7 @@
         "E": "No monitoring is needed"
       },
       "ans": "A",
-      "why_ar": "عشان ranolazine بيطوّل QTc بشكل معتمد على الجرعة (وبيزيد مع نقص البوتاسيوم/المغنيسيوم/الكالسيوم) وكمان بيخرج عن طريق الكلى ومرتبط بفشل كلوي حاد لو CrCl <30 ← لازم نعمل قبل البداية: رسم قلب (QTc)، أملاح (K, Mg, Ca)، ووظائف كلى، ونتابعها دورياً!",
+      "why_ar": "لأن رانولازين بيطيل QTc حسب الجرعة (وبيزيد مع نقص البوتاسيوم والمغنيسيوم والكالسيوم) وبيخرج عن طريق الكلى ومرتبط بفشل كلوي حاد لو CrCl أقل من 30، فلازم قبل البداية نعمل رسم قلب (QTc) وأملاح (K وMg وCa) ووظائف كلى ونتابعهم دوريًا.",
       "wrong": {
         "B": "Ranolazine does not require weekly INR monitoring (not an anticoagulant!).\nالرانولازين مش دواء سيولة ومالوش علاقة بـ INR.",
         "C": "Therapeutic serum ranolazine drug levels are NOT routinely measured in clinical practice.\nمفيش تحليل لمستوى ranolazine في الدم روتينياً.",
@@ -13834,20 +13837,20 @@
         "E": "Take them 2 hours apart from ranolazine"
       },
       "ans": "C",
-      "why_ar": "الرانولازين بيتكسر بشكل أساسي عبر CYP3A4! عشان كده نشرة كندا بتمنع الاتنين سوا: عصير الجريب فروت (مثبط CYP3A4 قوي ← يرفع الدواء ويعمل تسمم وQTc خطير!) ونبتة سانت جون (St. John's wort — محفز قوي ← يقلل الدواء ويضيّع مفعوله!)، وفصل المواعيد مش بيحل التداخل!",
+      "why_ar": "الرَانولازين بيتكسر أساسًا عن طريق CYP3A4.\nعلشان كده نشرة كندا بتمنع الاتنين سوا: عصير الجريب فروت (مثبط قوي يرفع الدواء ويعمل تسمم وQTc خطير) ونبتة سانت جون (محفز قوي يقلل الدواء ويضيّع مفعوله).\nوفصل المواعيد مش بيحل تداخل الإنزيمات.",
       "wrong": {
         "A": "Both grapefruit juice and St. John's wort are contraindicated with ranolazine via CYP3A4.\nالاتنين ممنوعين تماماً مع ranolazine!",
         "B": "Grapefruit juice is NOT safe — it inhibits intestinal CYP3A4 and spikes ranolazine exposure and QTc.\nعصير الجريب فروت خطر وممنوع لأنه بيرفع الدواء جداً!",
         "D": "St. John's wort strongly induces CYP3A4 and abolishes ranolazine's antianginal efficacy.\nنبتة سانت جون بتكسّر الدواء بسرعة وتضيّع مفعوله!",
         "E": "Separating doses by 2 hours does NOT work — CYP3A4 inhibition/induction persists for days!\nفصل الجرعات ساعتين مش بينفع لأن تأثير CYP3A4 مستمر أيام!"
       },
-      "trap_ar": "احفظ المعادلة السهلة: جريب فروت = سمّية عالية | سانت جون = فشل العلاج — وممنوع تختار «افصل ساعتين» لتداخلات الإنزيمات!",
+      "trap_ar": "احفظها ببساطة: جريب فروت يعني تسمم عالي، وسانت جون يعني فشل العلاج. وممنوع تختار «افصل ساعتين» لتداخلات الإنزيمات.",
       "source": "PEBC 2026 Original QB (CVS-03-TOPUP, Dec 2026)",
       "flag2026": true,
       "auditNote": "Added from Drive QB – CVS-03-TOPUP (Dec 2026 original Canadian PEBC-style MCQ).",
       "why_en": "Ranolazine is extensively metabolized by CYP3A4! BOTH strong CYP3A4 inhibitors (including GRAPEFRUIT juice, clarithromycin, ketoconazole, ritonavir!) AND CYP3A4 inducers (including ST. JOHN'S WORT, rifampin, carbamazepine, phenytoin!) are explicitly CONTRAINDICATED with ranolazine per Health Canada labelling — grapefruit causes dangerous toxic QTc spikes, while St. John's wort destroys efficacy!",
-      "rule_en": "Ranolazine Herbal & Food Contraindications (CYP3A4): AVOID BOTH grapefruit/grapefruit juice (strong inhibitor → ↑↑ toxicity/QTc) AND St. John's wort (strong inducer → ↓↓ levels/angina failure)! Separating dosing times does NOT prevent enzyme interaction.",
-      "rule_ar": "ممنوعات الطعام والأعشاب مع ranolazine: ابعد عن الاتنين: عصير الجريب فروت (مثبط قوي ← تسمم/QT) ونبتة سانت جون (محفز قوي ← فشل العلاج!). وفصل المواعيد مش بينفع!",
+      "rule_en": "Ranolazine food and herbal contraindications (CYP3A4): avoid BOTH grapefruit/grapefruit juice (strong inhibitor causing toxicity and QTc prolongation) AND St. John's wort (strong inducer causing treatment failure).\nSeparating dosing times does NOT prevent enzyme interactions.",
+      "rule_ar": "ممنوعات الطعام والأعشاب مع رانولازين: ابعد عن عصير الجريب فروت (مثبط قوي يسبب تسمم وQT) ونبتة سانت جون (محفز قوي يسبب فشل العلاج).\nفصل المواعيد مش بيمنع التداخل.",
       "trap_en": "Both extremes hurt CYP3A4 drugs! Remember: 'grapefruit = TOO MUCH drug; St. John's wort = TOO LITTLE drug' — and NEVER pick 'separate by 2 hours' for CYP interactions!"
     },
     {
