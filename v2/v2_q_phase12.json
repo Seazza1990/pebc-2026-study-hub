@@ -26721,17 +26721,22 @@
         "E": "Ignore; it was an accident"
       },
       "ans": "C",
-      "why_ar": "احترام مع تصحيح مع تدريب (insurer name ممكن يفضل للفوترة بس مش في التعامل).",
+      "why_ar": "(1) طبقاً لقوانين حقوق الإنسان الكندية ومعايير NAPRA للمساواة والتنوع (EDI)، لازم نعامل المرضى العابرين جنسياً باحترام ونناديهم بالاسم والضمائر اللي اختاروها — ومفيش شرط ورق قانوني لتغيير الاسم في التعامل اليومي! (2) اعتذر بصدق، اشكر المريض على التنبيه، عدّل الملف بالاسم المختار (مع بقاء الاسم الرسمي للفوترة التأمينية بس لو لازم)، ودرّب الطاقم.",
       "wrong": {
-        "A": "ممكن للفوترة بس.",
-        "B": "تمييز.",
-        "D": "الاسم المختار مش محتاج ورق قانوني؛ ده احترام للمريض.",
-        "E": "مش مهني؛ لازم اعتذار وتصحيح."
+        "A": "Insurance legal name is reserved solely for billing claims, not verbal address or labels where chosen name can appear.\nالاسم الرسمي للفوترة فقط مش للتعامل اليومي.",
+        "B": "Transferring a patient away because of gender identity is unlawful discrimination.\nده تمييز غير قانوني.",
+        "D": "No legal documents are required to respect a patient chosen name and pronouns.\nالاسم المختار مش محتاج أوراق قانونية.",
+        "E": "Ignoring distress dismisses patient dignity and misses a chance to fix staff conduct.\nالتجاهل غير مهني؛ لازم اعتذار وتصحيح."
       },
-      "trap_ar": "insurance name.",
+      "trap_ar": "المناداة بالاسم القديم بتاع التأمين قدام الناس تصرف غير محترم؛ يُستخدم في الفوترة الخلفية فقط.",
       "source": "Human rights codes; NAPRA",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Under Canadian human rights codes and NAPRA EDI standards, respectful care requires addressing transgender patients by their chosen name and pronouns—no legal name-change documents are required! (2) Apologize sincerely, thank the patient for speaking up, update the profile (keeping legal/insurance name strictly for billing claims where required), and educate staff.",
+      "rule_en": "EDI respect: apologize, update chosen name/pronouns without demanding legal documents, and reserve legal name strictly for insurance billing when required.",
+      "rule_ar": "معايير EDI: اعتذر، عدّل الاسم والضمائر المختارة من غير طلب ورق قانوني، وسيب الاسم القانوني للفوترة التأمينية فقط لو لازم.",
+      "trap_en": "Using the insurance-card name aloud at the counter embarrasses patients and breaches respectful inclusive care.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-209",
@@ -26745,17 +26750,22 @@
         "E": "Seniors in Ontario"
       },
       "ans": "C",
-      "why_ar": "الفيدرالية بتغطي مجموعات معينة: First Nations وInuit (NIHB)، المحاربين القدامى، القوات المسلحة، RCMP، المساجين الفيدراليين، واللاجئين (IFHP). الباقي مسؤولية المقاطعات.",
+      "why_ar": "(1) الحكومة الفيدرالية بتغطي أدوية فئات محددة، وأهمها السكان الأصليون المؤهلون (First Nations وInuit) من خلال برنامج NIHB. (2) باقي الفئات الفيدرالية: المحاربون القدامى، القوات المسلحة، RCMP، نزلاء السجون الفيدرالية، وطالبو اللجوء (IFHP). أما كبار السن والمساعدة الاجتماعية فهي برامج مقاطعات.",
       "wrong": {
-        "A": "غلط: ده تمويل مستشفيات/مقاطعة.",
-        "B": "غلط: الكارت الصحي للمقاطعة، والأدوية خارج المستشفى مش مغطاة للكل.",
-        "D": "غلط: المساعدة الاجتماعية برامج مقاطعات.",
-        "E": "غلط: كبار السن في Ontario تبع ODB (مقاطعة)."
+        "A": "Hospital outpatient budgets are provincially funded.\nده تمويل مستشفيات على مستوى المقاطعة.",
+        "B": "A provincial health card covers hospital/physician services under CHA, not universal federal outpatient drugs.\nالكارت الصحي للمقاطعة ومش بيغطي الأدوية للجميع.",
+        "D": "Social assistance drug benefits are administered by provincial programs.\nالمساعدة الاجتماعية برامج مقاطعات.",
+        "E": "Ontario Drug Benefit (ODB) for seniors is a provincial program.\nبرنامج كبار السن في أونتاريو مقاطعي."
       },
-      "trap_ar": "افتكار إن كل الأدوية مسؤولية فيدرالية.",
+      "trap_ar": "معظم برامج الأدوية العامة في كندا (زي كبار السن في أونتاريو ODB) تابعة للمقاطعات مش الفيدرالية!",
       "source": "Health Canada NIHB; Canada Health Act · recall May 2015",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) The federal government funds prescription drug coverage for specific designated groups—most notably eligible First Nations and Inuit through the Non-Insured Health Benefits (NIHB) program. (2) Other federally covered populations include Veterans Affairs (VAC), Canadian Armed Forces, RCMP, federal inmates, and refugee claimants (IFHP). General provincial residents, seniors, and social-assistance plans are provincial.",
+      "rule_en": "Federally funded drug plans: NIHB (First Nations/Inuit), CAF, Veterans Affairs, RCMP, federal inmates, and IFHP (refugees).",
+      "rule_ar": "البرامج الفيدرالية للأدوية: NIHB (السكان الأصليين)، القوات المسلحة، المحاربين القدامى، RCMP، السجون الفيدرالية، وIFHP (اللاجئين).",
+      "trap_en": "Most public drug coverage in Canada (seniors, Trillium, social assistance) is PROVINCIAL—not federal!",
+      "gold": true
     },
     {
       "id": "RQ-LAW-301",
@@ -26769,17 +26779,22 @@
         "E": "Only private employer plans"
       },
       "ans": "C",
-      "why_ar": "الحكومة الفدرالية بتمول أدوية فئات معينة: First Nations & Inuit (NIHB)، المحاربين القدامى (VAC)، القوات المسلحة، RCMP، المسجونين الفدراليين، وبعض اللاجئين (IFHP). باقي البرامج العامة مقاطعية.",
+      "why_ar": "(1) البرامج التلاتة المذكورة كلهم فيدرالية: NIHB (First Nations وInuit)، وشؤون المحاربين القدامى (VAC)، والقوات المسلحة الكندية (CAF). (2) أما برامج كبار السن الإقليمية (زي ODB) وخطط أصحاب العمل فمش فيدرالية.",
       "wrong": {
-        "A": "برامج كبار السن تابعة للمقاطعات مش الفدرالية.",
-        "B": "Ontario Drug Benefit برنامج مقاطعي.",
-        "D": "formularies المستشفيات إدارية مش برنامج تمويل فدرالي.",
-        "E": "خطط أصحاب العمل تأمين خاص مش فدرالي."
+        "A": "Provincial seniors plans are funded and run by provinces, not federally.\nبرامج كبار السن مقاطعية.",
+        "B": "Ontario Drug Benefit (ODB) is a provincial program.\nبرنامج ODB مقاطعي.",
+        "D": "Hospital formularies manage inpatient drug lists, not federal benefit coverage.\nقوائم المستشفيات إدارية مش برنامج تمويل فيدرالي.",
+        "E": "Private employer plans are commercial insurance, not federal government plans.\nخطط أصحاب العمل تأمين خاص."
       },
-      "trap_ar": "افتكار إن كل التمويل العام فدرالي.",
+      "trap_ar": "متخلطش بين البرامج الإقليمية لكبار السن وبين التمويل الفيدرالي.",
       "source": "Health Canada federal drug benefit programs · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) ALL three listed programs—NIHB (eligible First Nations and Inuit), Veterans Affairs Canada (VAC), and the Canadian Armed Forces (CAF)—are federally funded prescription drug benefit programs. (2) Provincial seniors plans (for example, ODB), hospital formularies, and private employer plans are NOT federal benefit programs.",
+      "rule_en": "Federal drug plans include NIHB, Veterans Affairs Canada, Canadian Armed Forces, RCMP, federal inmates, and IFHP.",
+      "rule_ar": "برامج الأدوية الفيدرالية بتضم: NIHB وVeterans Affairs وCAF وRCMP والسجون الفيدرالية وIFHP.",
+      "trap_en": "Do not mistake provincial seniors programs (like Ontario ODB) for federal funding.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-309",
@@ -26793,17 +26808,22 @@
         "E": "It represents the owners' residual claim on the business"
       },
       "ans": "D",
-      "why_ar": "معادلة الميزانية: Assets = Liabilities + Net worth، لازم دايمًا تتساوى. فالجملة اللي بتقول مش لازم تتساوى هي الغلط.",
+      "why_ar": "(1) ده سؤال FALSE: المعادلة المحاسبية الأساسية للميزانية (balance sheet) هي: الأصول تساوي الخصوم زائد صافي القيمة (Assets = Liabilities زائد Net Worth)، يعني لازم دايماً يتساووا! (2) عشان كده الجملة اللي بتقول مش لازم يتساووا هي الغلط.",
       "wrong": {
-        "A": "مش ده: دي هي التعريف الصحيح (أصول − خصوم).",
-        "B": "مش ده: هو قيمة دفترية وممكن تختلف عن سعر السوق.",
-        "C": "مش ده: بيظهر في الـ balance sheet مش الـ income statement.",
-        "E": "مش ده: صافي القيمة هو حق الملاك المتبقي بعد الديون."
+        "A": "Net worth equals total assets minus total liabilities—that definition IS true.\nده التعريف الصحيح فمش المطلوب.",
+        "B": "Net worth is an accounting book value that can differ from market value—true.\nدي حقيقة صحيحة فمش المطلوب.",
+        "C": "Net worth appears on the balance sheet—true.\nفعلاً بيظهر في الـ balance sheet.",
+        "E": "It represents owners residual claim after liabilities are satisfied—true.\nده حق الملاك المتبقي بعد الديون."
       },
-      "trap_ar": "الخلط بين balance sheet وincome statement.",
+      "trap_ar": "متخلطش بين الميزانية العمومية (balance sheet) وبين قائمة الدخل (income statement)!",
       "source": "Pharmacy management – balance sheet · PharmacyPrep mock (paraphrased)",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Notice this is a FALSE statement question: the fundamental accounting identity of a balance sheet is Assets = Liabilities + Net Worth (Owner Equity), so liabilities plus net worth MUST ALWAYS equal total assets! (2) Net worth equals Assets minus Liabilities, reflects book value (not necessarily market value), and appears on the balance sheet.",
+      "rule_en": "Balance sheet identity (ALWAYS holds): Total Assets = Total Liabilities + Net Worth (Owner Equity).",
+      "rule_ar": "معادلة الميزانية (ثابتة دايماً): إجمالي الأصول = إجمالي الخصوم زائد صافي القيمة (Net Worth).",
+      "trap_en": "Do not confuse the balance sheet (snapshot: Assets = Liabilities + Equity) with the income statement (revenues minus expenses over a period).",
+      "gold": true
     },
     {
       "id": "QB-NC-16-O01",
@@ -27310,17 +27330,22 @@
         "E": "Refuse to serve him"
       },
       "ans": "D",
-      "why_ar": "الهدف منع الضرر: ماتسوقش، رتب له توصيلة.",
+      "why_ar": "(1) مريض دخّن حشيش من ساعة واحدة وساق للعربة لسه تحت التأثير وبيشكّل خطر كبير على نفسه وعلى الناس. (2) أحسن تصرف لمنع الضرر: انصحه بلطف واحترام إنه ما يسوقش، وساعده يرتب توصيلة آمنة (تاكسي أو حد من أهله) بدل تجاهله أو الاتصال الفوري بالشرطة.",
       "wrong": {
-        "A": "مش آمن.",
-        "B": "إهمال لسلامة المريض والناس؛ لازم ننصحه مايسوقش.",
-        "C": "مش أول خطوة.",
-        "E": "مايحلش المشكلة."
+        "A": "Coffee does not reverse THC cognitive or psychomotor impairment.\nالقهوة مش بتزيل تأثير الحشيش ومش آمن.",
+        "B": "Ignoring impaired driving neglects patient and public safety.\nإهمال خطير لسلامة المريض والناس.",
+        "C": "Calling police immediately is not the preferred first step before counselling and arranging safe transport.\nالشرطة مش أول خطوة قبل النصيحة وترتيب توصيلة.",
+        "E": "Refusing to serve fails to address the impaired driving hazard.\nالرفض لوحده مش بيمنعه إنه يسوق."
       },
-      "trap_ar": "الشرطة.",
+      "trap_ar": "القهوة مش بتشيل تأثير الحشيش أبداً! والاتصال الفوري بالشرطة مش أول خطوة إلا لو أصر على القيادة ويشكل خطر وشيك.",
       "source": "Ethics / harm prevention",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) A patient who smoked cannabis 1 hour ago is actively impaired and poses serious driving danger to himself and the public. (2) Harm-prevention best practice: respectfully advise him NOT to drive and help arrange safe alternative transportation (taxi, ride-share, or family member) rather than jumping immediately to police or letting him drive.",
+      "rule_en": "Impaired patient at the pharmacy: prioritize compassionate harm prevention—advise NOT to drive and help arrange a safe ride home.",
+      "rule_ar": "مريض تحت تأثير مخدر في الصيدلية: امنع الضرر بلطف — انصحه ما يسوقش وساعده في ترتيب توصيلة آمنة.",
+      "trap_en": "Coffee does NOT sober up THC impairment, and calling police immediately is usually not the first collaborative harm-prevention step unless imminent refusal/danger persists.",
+      "gold": true
     },
     {
       "id": "RQ-LAW-006",
@@ -27334,18 +27359,23 @@
         "E": "Only edibles matter"
       },
       "ans": "A",
-      "why_ar": "Health Canada guidance.",
+      "why_ar": "(1) حسب إرشادات Health Canada، ممنوع القيادة لمدة 6 ساعات على الأقل بعد استنشاق القنب (التدخين أو الفيب)، و8 ساعات على الأقل بعد الأكل (edibles) — ومدة أطول لو معاه كحول أو مهدئات أو لو التأثير لسه مستمر. (2) وكون القنب بوصفة طبية مش بيعفي المريض من خطر القيادة ولا من قانون السياقة تحت التأثير.",
       "wrong": {
-        "B": "الوصفة مش بتلغي خطر القيادة.",
-        "C": "التأثير بيستمر ساعات (≥6 بعد الاستنشاق).",
-        "D": "بيقلل الانتباه ورد الفعل.",
-        "E": "الاستنشاق برضه بيأثر."
+        "B": "Medical authorization never eliminates driving impairment risk or legal liability.\nالوصفة الطبية مش بتلغي خطر القيادة.",
+        "C": "1 hour is dangerously short—impairment lasts at least 6 hours after inhalation.\nساعة واحدة قليلة وخطرة جداً.",
+        "D": "Cannabis slows reaction time, attention, and coordination—impairing driving.\nبالعكس القنب بيضعف التركيز ورد الفعل.",
+        "E": "Both inhaled and ingested cannabis impair driving significantly.\nالاستنشاق والأكل الاتنين بيأثروا على القيادة."
       },
-      "trap_ar": "'medical = مسموح'.",
+      "trap_ar": "الفخ إنك تفتكر \"القنب الطبي مسموح تسوق بعده\". قانون القيادة تحت التأثير يطبق على الطبي والترفيهي سواء!",
       "source": "Health Canada cannabis",
       "flag2026": false,
-      "auditNote": ""
+      "auditNote": "",
+      "why_en": "(1) Per Health Canada Lower-Risk Cannabis Use and driving safety guidance, wait AT LEAST 6 hours after inhaling cannabis (smoking/vaping) and AT LEAST 8 hours after ingesting edibles before driving—and even longer if alcohol or other sedatives are also used, or if any impairment persists. (2) Having a medical cannabis authorization does NOT exempt a driver from impairment risk or impaired-driving laws.",
+      "rule_en": "Health Canada cannabis driving rule: wait at least 6 h after inhaling and at least 8 h after ingesting (even longer with alcohol/sedatives).",
+      "rule_ar": "قاعدة Health Canada للقيادة بعد القنب: انتظر 6 ساعات على الأقل بعد الاستنشاق و8 ساعات على الأقل بعد الأكل (وأطول لو مع كحول).",
+      "trap_en": "Never assume \"medical cannabis equals safe to drive.\" Impairment laws apply identically to prescribed and recreational cannabis.",
+      "gold": true
     }
   ],
-  "goldEnrichedCount": 823
+  "goldEnrichedCount": 829
 }
